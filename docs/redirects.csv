@@ -664,3 +664,4 @@ https://www.chantastic.fm/*,https://chantastic.fm/*,301,custom domain (Nov 29 20
 /episodes/123-XHRPTLZZ,/episodes/123,301,wayback (Simplecast v2 site 2020-2021),
 /episodes/123/transcript,/episodes/123/transcript,200,live sitemap,transcript page rebuilt
 /episodes/123-XHRPTLZZ/transcript,/episodes/123/transcript,301,wayback,
+/people/chris-on-code,/people/chris-sev,301,person slug rename,"Chris on Code display name is now Chris Sev; old person URL 301s to /people/chris-sev"
