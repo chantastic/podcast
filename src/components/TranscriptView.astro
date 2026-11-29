@@ -1,8 +1,9 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { episodePath, canonicalOrigin } from '../site.js';
+import { episodePath } from '../site.js';
+import * as LD from '../structured-data.js';
 const { show, env, e } = Astro.props;
-const ld = { '@type': 'WebPage', name: `Transcript: ${e.title}`, about: { '@id': `${canonicalOrigin(show)}${episodePath(e)}` } };
+const ld = LD.transcriptLd(show, e);
 ---
 <Layout show={show} env={env} title={`Transcript: ${e.title} | ${show.title}`} description={`Transcript of ${e.title}`} path={`${episodePath(e)}/transcript`} ld={ld}>
 <article><h1>Transcript: {e.title}</h1><p class="meta"><a href={episodePath(e)}>← Back to the episode</a></p><div class="notes" set:html={e.transcriptHtml}></div></article>

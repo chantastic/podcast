@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/defs.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "showId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Show id, shows/<id>.json"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80,
+      "description": "Lower-case ASCII words joined by hyphens. Permanent once published."
+    },
+    "episodeSlug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Episode URL slug (/episodes/<slug>); the episode number for imported shows"
+    },
+    "guid": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500,
+      "description": "RSS <guid>, verbatim and permanent"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "httpUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "dateTimeUtc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$"
+    },
+    "rfc2822": {
+      "type": "string",
+      "pattern": "^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), \\d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{4} \\d{2}:\\d{2}:\\d{2} ([+-]\\d{4}|GMT)$"
+    },
+    "position": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Order on the page (0 first)"
+    },
+    "nullableString": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

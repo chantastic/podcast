@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/person.schema.json",
+  "title": "Person (host or guest)",
+  "description": "Assembled from the D1 people, person_aliases and person_links tables (entities.json `people` has the same shape). Durable facts only: employer, company, job title, role or bio fields are not allowed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slug",
+    "name",
+    "aliases",
+    "links"
+  ],
+  "properties": {
+    "slug": {
+      "$ref": "defs.schema.json#/$defs/slug",
+      "description": "Permanent speaker id (transcripts pipeline). Rename by changing name."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "aliases": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Other spellings and handles, for matching names"
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "type": "string",
+          "$ref": "defs.schema.json#/$defs/httpsUrl",
+          "pattern": "^https://(twitter\\.com|x\\.com)/[A-Za-z0-9_]{1,15}/?$"
+        },
+        "github": {
+          "type": "string",
+          "$ref": "defs.schema.json#/$defs/httpsUrl",
+          "pattern": "^https://github\\.com/[A-Za-z0-9-]+/?$"
+        },
+        "website": {
+          "$ref": "defs.schema.json#/$defs/httpUrl"
+        }
+      }
+    }
+  }
+}

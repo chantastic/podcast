@@ -9,37 +9,7 @@ export const jsonLd = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 // Canonical URLs always use the production origin so staging never competes with it.
 export const canonicalOrigin = (show) => show.environments.production.siteOrigin;
 
-export function series(show) {
-  return {
-    '@type': 'PodcastSeries',
-    '@id': `${canonicalOrigin(show)}/#series`,
-    name: show.title,
-    description: show.description,
-    url: `${canonicalOrigin(show)}/`,
-    image: imageUrl(show, show.environments.production),
-    webFeed: feedUrl(show, show.environments.production),
-    author: { '@type': 'Person', name: show.author },
-    inLanguage: show.language,
-  };
-}
-
-export function episodeLd(show, e) {
-  const prod = show.environments.production;
-  const path = episodePath(e);
-  return {
-    '@type': 'PodcastEpisode',
-    '@id': `${canonicalOrigin(show)}${path}`,
-    url: `${canonicalOrigin(show)}${path}`,
-    name: e.title,
-    episodeNumber: e.number,
-    datePublished: e.publishedAt,
-    timeRequired: isoDuration(e.durationSeconds),
-    description: e.summary || e.subtitle || '',
-    image: imageUrl(show, prod, e),
-    associatedMedia: { '@type': 'MediaObject', contentUrl: mediaUrl(prod, e.audioKey), encodingFormat: e.audioType, contentSize: String(e.audioBytes), duration: isoDuration(e.durationSeconds) },
-    partOfSeries: series(show),
-  };
-}
+// JSON-LD lives in src/structured-data.js.
 
 export const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
 

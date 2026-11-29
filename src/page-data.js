@@ -12,7 +12,8 @@ export async function loadPage(Astro, expected) {
   const episodes = await listEpisodes(bindings.DB, show.id);
   if (route.page === expected) {
     const db = bindings.DB;
-    if (expected === 'home' || expected === 'episodes') return { view: expected, show, env, episodes };
+    if (expected === 'home') return { view: 'home', show, env, episodes, hosts: (await listPeople(db, show.id)).filter((p) => p.hostCount > 0) };
+    if (expected === 'episodes') return { view: 'episodes', show, env, episodes };
     if (expected === 'people') return { view: 'people', show, env, people: await listPeople(db, show.id) };
     if (expected === 'sponsors') return { view: 'sponsors', show, env, sponsors: await listSponsors(db, show.id) };
     if (expected === 'person') {

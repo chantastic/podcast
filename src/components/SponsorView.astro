@@ -1,9 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { episodePath, sponsorPath, fmtDate, canonicalOrigin } from '../site.js';
+import { episodePath, sponsorPath, fmtDate } from '../site.js';
+import * as LD from '../structured-data.js';
 const { show, env, sponsor } = Astro.props;
 const n = sponsor.episodes.length;
-const ld = { '@type': 'Organization', '@id': `${canonicalOrigin(show)}${sponsorPath(sponsor)}`, name: sponsor.name, ...(sponsor.url ? { url: sponsor.url } : {}) };
+const ld = LD.sponsorLd(show, sponsor);
 ---
 <Layout show={show} env={env} title={`${sponsor.name} | Sponsors | ${show.title}`} description={`${sponsor.name} sponsored ${n} episode${n === 1 ? '' : 's'} of ${show.title}.`} path={sponsorPath(sponsor)} ld={ld}>
 <h1>{sponsor.name}</h1>

@@ -9,10 +9,15 @@
     "deploy": "astro build && wrangler deploy",
     "feed:production": "node scripts/build-feed.mjs reactpodcast production > feeds/reactpodcast.production.xml",
     "feed:staging": "node scripts/build-feed.mjs reactpodcast staging > feeds/reactpodcast.staging.xml",
-    "test": "node --test test/*.mjs && vitest run"
+    "test": "node --test test/*.mjs && vitest run",
+    "validate:seed": "node scripts/validate-records.mjs --seed reactpodcast",
+    "validate:d1": "node scripts/export-d1.mjs > /tmp/podcast-d1-export.json && node scripts/validate-records.mjs /tmp/podcast-d1-export.json",
+    "check:structured-data": "node scripts/check-structured-data.mjs https://chantastic.fm"
   },
   "devDependencies": {
     "@astrojs/cloudflare": "^14.4.9",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
     "astro": "^7.4.13",
     "vitest": "^5.1.2",
     "wrangler": "^4.169.1"
