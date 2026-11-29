@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { episodePath, mediaUrl, imageUrl, fmtDate, episodeLd } from '../site.js';
+const { show, env, e } = Astro.props;
+const path = episodePath(e);
+const audio = mediaUrl(env, e.audioKey);
+---
+<Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={(e.summary || e.subtitle || show.description).slice(0, 300)} path={path} ld={episodeLd(show, e)} image={imageUrl(show, env, e)}>
+<article>
+<h1>{e.title}</h1>
+<div class="meta">Episode {e.number} · {fmtDate(e.publishedAt)} · {e.duration}</div>
+<audio controls preload="none" src={audio}></audio>
+<p class="meta"><a href={audio} download>Download MP3</a>{e.transcriptHtml && <Fragment> · <a href={`${path}/transcript`}>Read the transcript</a></Fragment>}</p>
+<div class="notes" set:html={e.contentHtml || e.descriptionHtml || ''}></div>
+</article>
+</Layout>

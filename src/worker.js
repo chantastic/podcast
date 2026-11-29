@@ -1,0 +1,10 @@
+// Worker entry. Non-HTML requests (feed, media, redirects, robots, sitemap) are answered by src/edge.js
+// exactly as before Astro; HTML routes are handed to Astro (src/pages) through the Cloudflare adapter.
+import { handle } from '@astrojs/cloudflare/handler';
+import { handleEdge } from './edge.js';
+
+export default {
+  async fetch(request, env, ctx) {
+    return (await handleEdge(request, env, ctx)) ?? handle(request, env, ctx);
+  },
+};

@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EpisodeItem from './EpisodeItem.astro';
+import { episodePath, feedUrl, mediaUrl, series } from '../site.js';
+const { show, env, episodes } = Astro.props;
+const latest = episodes[0];
+---
+<Layout show={show} env={env} title={show.title} description={show.description} path="/" ld={series(show)}>
+<h1>{show.title}</h1>
+<p>{show.description}</p>
+<nav class="sub"><a href={feedUrl(show, env)}>Subscribe via RSS</a>{show.links?.applePodcasts && <a href={show.links.applePodcasts}>Apple Podcasts</a>}{show.links?.overcast && <a href={show.links.overcast}>Overcast</a>}<a href="/episodes">All episodes</a></nav>
+{latest && latest.audioKey && <Fragment><h2>Latest: <a href={episodePath(latest)}>{latest.title}</a></h2>
+<audio controls preload="none" src={mediaUrl(env, latest.audioKey)}></audio>
+<p class="meta"><a href={mediaUrl(env, latest.audioKey)} download>Download MP3</a></p></Fragment>}{'\n'}<h2>Latest episodes</h2>
+<ol class="eps">{episodes.slice(0, 10).map((e) => <EpisodeItem e={e} />)}</ol>
+<p><a href="/episodes">See all {episodes.length} episodes →</a></p>
+</Layout>

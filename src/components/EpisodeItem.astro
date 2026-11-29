@@ -1,0 +1,5 @@
+---
+import { episodePath, fmtDate } from '../site.js';
+const { e } = Astro.props;
+---
+<li><a href={episodePath(e)}>{e.title}</a><div class="meta">{fmtDate(e.publishedAt)} · {e.duration}</div></li>

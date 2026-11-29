@@ -1,0 +1,10 @@
+---
+import HomeView from './HomeView.astro';
+import EpisodesView from './EpisodesView.astro';
+import EpisodeView from './EpisodeView.astro';
+import TranscriptView from './TranscriptView.astro';
+import NotFoundView from './NotFoundView.astro';
+const { view, ...props } = Astro.props;
+const View = { home: HomeView, episodes: EpisodesView, episode: EpisodeView, transcript: TranscriptView, notFound: NotFoundView }[view];
+---
+<View {...props} />
