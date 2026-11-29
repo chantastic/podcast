@@ -155,13 +155,21 @@ for label, c in sorted(dropped_labels.items()):
     review.append({'kind': 'link', 'text': f'links labelled "{label}" not stored ({c}x): only x/github/personal site are kept'})
 
 # ---------- sponsors ----------
-SEC = re.compile(r'<h2>(.*?)</h2>|<p><strong>([^<]*)</strong></p>', re.S)
+# Section headings: <h2>, a <p><strong> line, a stray Markdown heading line ("## Sponsers" in ep 63), or any
+# <h1>-<h6> whose text names a sponsor section. <h3> is otherwise a sponsor's own sub-heading inside the section.
+SEC = re.compile(r'<h2>(.*?)</h2>|<p><strong>([^<]*)</strong></p>|^[ \t]*#{1,6}[ \t]+([^<\n]+)$|<h[1-6]>([^<]*spons[^<]*)</h[1-6]>', re.S | re.M | re.I)
+SPONSOR_HEADING = re.compile(r'(?i)\bspons(?:e|o)r|\bsponsored\b|brought to you by|supported by')
 def sponsor_sections(h):
-    marks = [(m.start(), html.unescape(re.sub('<[^>]+>', '', m.group(1) or m.group(2) or ''))) for m in SEC.finditer(h)]
+    marks = [(m.start(), html.unescape(re.sub('<[^>]+>', '', next(g for g in m.groups() if g is not None) or ''))) for m in SEC.finditer(h)]
     out = []
     for i, (s, t) in enumerate(marks):
         end = marks[i + 1][0] if i + 1 < len(marks) else len(h)
-        if re.search(r'(?i)spons[eo]r', t): out.append(h[s:end])
+        if SPONSOR_HEADING.search(t):
+            sec = h[s:end]
+            # an <h3>Sponsor</h3> section ends at the next <h3> (ep 99: "<h3>Black Lives Matter</h3>" follows)
+            lvl = re.match(r'<h([3-6])>', sec)
+            if lvl and (nxt := re.search(rf'<h[1-{lvl.group(1)}]>', sec[4:])): sec = sec[:4 + nxt.start()]
+            out.append(sec)
     return out
 def clean(u):
     p = urlsplit(html.unescape(u)); return urlunsplit((p.scheme or 'https', p.netloc, p.path, '', ''))
@@ -169,6 +177,14 @@ sponsors, srels = {}, []
 for n, e in sorted(eps.items()):
     if e['guid'] not in repo_guids: continue
     secs = sponsor_sections(notes(e))
+    if not secs:
+        # sponsor reads with no Sponsors heading at all (ep 73): an <h3> naming a known sponsor whose block links to it
+        for m in re.finditer(r'<h3>(.*?)</h3>(.*?)(?=<h[1-3]>|$)', notes(e), re.S):
+            t = html.unescape(re.sub('<[^>]+>', '', m.group(1)))
+            sp = next((sp for sp in ov['sponsors'] if re.search(sp['match'], t)), None)
+            if sp and any(re.search(sp['match'], u) for u, _ in A.findall(m.group(2))):
+                secs.append(m.group(0))
+                review.append({'kind': 'sponsor', 'episode': n, 'text': f'{sp["name"]} credited from a sponsor read with no Sponsors heading ("<h3>{t}</h3>")'})
     found = []
     for sec in secs:
         # in the order the notes list them
@@ -183,7 +199,7 @@ for n, e in sorted(eps.items()):
                 if url: s['urls'][url] = s['urls'].get(url, 0) + 1
         for h3 in re.findall(r'<h3>(.*?)</h3>', sec):
             t = html.unescape(re.sub('<[^>]+>', '', h3))
-            if not any(re.search(sp['match'], t) for sp in ov['sponsors']):
+            if not SPONSOR_HEADING.search(t) and not any(re.search(sp['match'], t) for sp in ov['sponsors']):
                 review.append({'kind': 'sponsor', 'episode': n, 'text': f'unrecognised item in Sponsors section: "{t}"'})
     if secs and not found: review.append({'kind': 'sponsor', 'episode': n, 'text': 'Sponsors section with no recognised sponsor'})
     for i, slug in enumerate(found):
