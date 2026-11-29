@@ -150,17 +150,9 @@ def normalize_headings(html, n):
     )
     if c:
         record('heading-ep99-sponsor', n, '')
-    # ep 99: BLM was a sibling of <h3>Sponsor</h3>. After that becomes an h2 section,
-    # promote BLM to h2 so it matches episodes 100–104 and is not inside Sponsors.
-    if n == 99:
-        html, c2 = re.subn(
-            r'<h3>\s*Black Lives Matter\s*</h3>',
-            '<h2>Black Lives Matter</h2>',
-            html,
-            count=1,
-        )
-        if c2:
-            record('heading-ep99-blm', n, '')
+    # ep 99 historically had a sibling <h3>Black Lives Matter</h3> after the sponsor
+    # block; that callout is now stripped via content-fixes.json (including the raw
+    # h3 form), so it is not promoted into a heading.
     return html
 
 
