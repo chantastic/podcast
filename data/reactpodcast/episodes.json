@@ -3478,7 +3478,7 @@
   "audioKey": "reactpodcast/audio/109.mp3",
   "audioBytes": 50964689,
   "audioType": "audio/mpeg",
-  "imageKey": null,
+  "imageKey": "reactpodcast/artwork/show-3000x3000.jpg",
   "slug": "109",
   "legacyToken": "jLFE3Phe",
   "source": {
@@ -3670,7 +3670,7 @@
   "audioKey": "reactpodcast/audio/115.mp3",
   "audioBytes": 67823904,
   "audioType": "audio/mpeg",
-  "imageKey": null,
+  "imageKey": "reactpodcast/artwork/show-3000x3000.jpg",
   "slug": "115",
   "legacyToken": "QAyfO8eN",
   "source": {
@@ -3702,7 +3702,7 @@
   "audioKey": "reactpodcast/audio/116.mp3",
   "audioBytes": 52740160,
   "audioType": "audio/mpeg",
-  "imageKey": null,
+  "imageKey": "reactpodcast/artwork/show-3000x3000.jpg",
   "slug": "116",
   "legacyToken": "gCLmQ1vp",
   "source": {
