@@ -74,7 +74,7 @@ No page code changes: the Astro pages read the show from the hostname.
 
 ## Show identity
 All of it lives in `shows/reactpodcast.json`: `title` (now "chantastic.fm"; feed `<title>`, page titles, OG tags, header),
-`description`/`summary`, `image.key` (art), `keywords`, `links`. Change a field there, run `npm run feed:production` and
+`description`/`summary`/`subtitle` (channel `<itunes:subtitle>`), `image.key` (art), `keywords`, `links`. Change a field there, run `npm run feed:production` and
 `npm run feed:staging`, refresh the page fixtures (`UPDATE_FIXTURES=1 npx vitest run test/pages.test.js`, review the diff),
 `npm test`, `npm run deploy`. `legacyHosts` lists old hostnames whose absolute links in show notes are rewritten to the
 production origin at render time (stored episode records stay verbatim). The show id/R2 prefix `reactpodcast` is internal and stays.

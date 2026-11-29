@@ -35,6 +35,10 @@
     "summary": {
       "type": "string"
     },
+    "subtitle": {
+      "type": "string",
+      "description": "Optional channel itunes:subtitle"
+    },
     "author": {
       "type": "string",
       "minLength": 1

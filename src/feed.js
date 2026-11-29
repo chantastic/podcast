@@ -44,6 +44,7 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
   L.push(`    <itunes:type>${esc(show.type)}</itunes:type>`);
   L.push(`    <itunes:summary>${esc(show.summary || show.description)}</itunes:summary>`);
+  if (show.subtitle) L.push(`    <itunes:subtitle>${esc(show.subtitle)}</itunes:subtitle>`);
   L.push(`    <itunes:author>${esc(show.author)}</itunes:author>`);
   L.push(`    <itunes:explicit>${explicitValue(show.explicit)}</itunes:explicit>`);
   L.push(`    <itunes:image href="${esc(showImg)}"/>`);
