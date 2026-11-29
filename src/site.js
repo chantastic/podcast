@@ -1,5 +1,5 @@
 // Helpers shared by the Astro pages. Everything show-specific comes from shows/<id>.json.
-import { mediaUrl, episodePath, feedUrl, imageUrl } from './urls.js';
+import { mediaUrl, episodePath, feedUrl, imageUrl, canonicalizeLinks } from './urls.js';
 import { legacyRedirect } from './redirects.js';
 
 export const isoDuration = (s) => `PT${Math.floor(s / 3600) ? Math.floor(s / 3600) + 'H' : ''}${Math.floor((s % 3600) / 60)}M${s % 60}S`;
@@ -59,4 +59,4 @@ export function legacyOrNull(show, pathname, episodes) {
   return r ? redirect(r.location, r.status) : null;
 }
 
-export { mediaUrl, episodePath, feedUrl, imageUrl };
+export { mediaUrl, episodePath, feedUrl, imageUrl, canonicalizeLinks };
