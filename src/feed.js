@@ -1,5 +1,5 @@
 import { esc, cdata } from './xml.js';
-import { mediaUrl, episodeUrl, feedUrl, imageUrl } from './urls.js';
+import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks } from './urls.js';
 
 // Validator-driven output normalisation. These never touch GUIDs, titles, pubDates or durations.
 // itunes:explicit must be "true"/"false" (Apple accepts yes/no, the RSS validators do not).
@@ -61,11 +61,11 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
     L.push('    <item>');
     L.push(`      <guid isPermaLink="${e.guidIsPermaLink ? 'true' : 'false'}">${esc(e.guid)}</guid>`);
     L.push(`      <title>${esc(e.title)}</title>`);
-    L.push(`      <description>${cdata(cleanHtml(e.descriptionHtml))}</description>`);
+    L.push(`      <description>${cdata(cleanHtml(canonicalizeLinks(show, e.descriptionHtml)))}</description>`);
     L.push(`      <pubDate>${esc(e.pubDate)}</pubDate>`);
     if (e.rssAuthor) L.push(`      <author>${esc(rssAuthor(e.rssAuthor))}</author>`);
     L.push(`      <link>${esc(episodeUrl(env, e))}</link>`);
-    if (e.contentHtml) L.push(`      <content:encoded>${cdata(cleanHtml(e.contentHtml))}</content:encoded>`);
+    if (e.contentHtml) L.push(`      <content:encoded>${cdata(cleanHtml(canonicalizeLinks(show, e.contentHtml)))}</content:encoded>`);
     L.push(`      <enclosure url="${esc(mediaUrl(env, e.audioKey))}" length="${e.audioBytes}" type="${esc(e.audioType)}"/>`);
     L.push(`      <itunes:title>${esc(e.itunesTitle || e.title)}</itunes:title>`);
     if (e.author) L.push(`      <itunes:author>${esc(e.author)}</itunes:author>`);

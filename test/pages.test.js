@@ -1,6 +1,6 @@
 import { describe, test, expect, beforeAll } from 'vitest';
 import { experimental_AstroContainer as AstroContainer } from 'astro/container';
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { resolveHost } from '../shows/index.js';
 import { matchRoute } from '../src/site.js';
 import HomePage from '../src/pages/index.astro';
@@ -10,12 +10,17 @@ import TranscriptPage from '../src/pages/episodes/[slug]/transcript.astro';
 import CatchAllPage from '../src/pages/[...path].astro';
 import { onRequest } from '../src/middleware.js';
 
-// Golden files in test/fixtures/pages were rendered by the pre-Astro src/render.js from the same data.
+// Golden files in test/fixtures/pages. First rendered by the pre-Astro src/render.js; refreshed for the
+// chantastic.fm move with `UPDATE_FIXTURES=1 npx vitest run test/pages.test.js` (review the git diff).
 // Astro writes <!DOCTYPE html> and escapes ' as &#39;; both are the same HTML, so they are normalized.
-const golden = (name) => readFileSync(new URL(`./fixtures/pages/${name}.html`, import.meta.url), 'utf8');
+const fixture = (name) => new URL(`./fixtures/pages/${name}.html`, import.meta.url);
+const golden = (name, actual) => {
+  if (process.env.UPDATE_FIXTURES) writeFileSync(fixture(name), actual);
+  return readFileSync(fixture(name), 'utf8');
+};
 const norm = (s) => s.replace(/^<!DOCTYPE html>\n?/i, '<!doctype html>\n').replace(/&#39;/g, "'");
 
-const ORIGINS = { staging: 'https://podcast-host.chantastic.workers.dev', production: 'https://reactpodcast.com' };
+const ORIGINS = { staging: 'https://podcast-host.chantastic.workers.dev', production: 'https://chantastic.fm' };
 let container;
 beforeAll(async () => { container = await AstroContainer.create(); });
 
@@ -37,21 +42,34 @@ for (const envName of ['staging', 'production']) {
     ])('%s', async (name, Page, path) => {
       const res = await render(Page, envName, path);
       expect(res.status).toBe(200);
-      expect(norm(await res.text())).toBe(golden(`${envName}-${name}`));
+      const html = norm(await res.text());
+      expect(html).toBe(golden(`${envName}-${name}`, html));
     });
 
     test('404 page', async () => {
       const res = await render(CatchAllPage, envName, '/no-such-page');
       expect(res.status).toBe(404);
-      expect(norm(await res.text())).toBe(golden(`${envName}-404`));
+      const html = norm(await res.text());
+      expect(html).toBe(golden(`${envName}-404`, html));
     });
   });
 }
 
-describe('robots: staging is noindex, production is indexable', () => {
-  test('meta robots', async () => {
-    expect(await (await render(HomePage, 'staging', '/')).text()).toContain('<meta name="robots" content="noindex, nofollow">');
-    expect(await (await render(HomePage, 'production', '/')).text()).not.toContain('name="robots"');
+describe('robots: staging and chantastic.fm stay noindex until the cutover is approved', () => {
+  test.each(['staging', 'production'])('%s meta robots', async (envName) => {
+    expect(await (await render(HomePage, envName, '/')).text()).toContain('<meta name="robots" content="noindex, nofollow">');
+  });
+});
+
+describe('chantastic.fm content', () => {
+  test('title, canonical, OG and media use chantastic.fm; legacy show-note links are rewritten', async () => {
+    const html = await (await render(EpisodePage, 'production', '/episodes/100')).text();
+    expect(html).toContain('| chantastic.fm</title>');
+    expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/episodes/100">');
+    expect(html).toContain('<meta property="og:url" content="https://chantastic.fm/episodes/100">');
+    expect(html).toContain('src="https://chantastic.fm/media/reactpodcast/audio/');
+    expect(html).not.toContain('reactpodcast.com');
+    expect(await (await render(EpisodePage, 'staging', '/episodes/101')).text()).not.toContain('reactpodcast.com');
   });
 });
 
@@ -98,12 +116,12 @@ describe('middleware', () => {
     expect(c.locals.host.show.id).toBe('reactpodcast');
     expect(Object.fromEntries(res.headers)).toEqual({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300', 'x-robots-tag': 'noindex' });
   });
-  test('production HTML has no x-robots-tag', async () => {
-    const res = await onRequest(ctx('https://reactpodcast.com/'), page);
-    expect(res.headers.get('x-robots-tag')).toBeNull();
+  test('chantastic.fm HTML is noindex too (not indexable until the cutover)', async () => {
+    const res = await onRequest(ctx('https://chantastic.fm/'), page);
+    expect(res.headers.get('x-robots-tag')).toBe('noindex');
   });
   test('redirects pass through untouched', async () => {
-    const res = await onRequest(ctx('https://reactpodcast.com/42'), async () => new Response(null, { status: 301, headers: { location: '/episodes/42' } }));
+    const res = await onRequest(ctx('https://chantastic.fm/42'), async () => new Response(null, { status: 301, headers: { location: '/episodes/42' } }));
     expect(res.status).toBe(301);
     expect(res.headers.get('content-type')).toBeNull();
   });

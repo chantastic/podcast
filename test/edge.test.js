@@ -42,3 +42,31 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
     expect((await edge('/media/othershow/a.mp3')).status).toBe(404);
   });
 });
+
+describe('chantastic.fm (production environment, not indexable until the cutover)', () => {
+  const at = (url, init) => handleEdge(new Request(url, init), bindings, { waitUntil() {} });
+  test('www.chantastic.fm redirects to the apex, keeping path and query', async () => {
+    const res = await at('https://www.chantastic.fm/episodes/12?x=1');
+    expect([res.status, res.headers.get('location')]).toEqual([301, 'https://chantastic.fm/episodes/12?x=1']);
+  });
+  test('reactpodcast.com (once its DNS points here) redirects to chantastic.fm', async () => {
+    const res = await at('https://reactpodcast.com/42');
+    expect([res.status, res.headers.get('location')]).toEqual([301, 'https://chantastic.fm/42']);
+  });
+  test('feed: chantastic.fm URLs, title, itunes:block, no reactpodcast.com', async () => {
+    const xml = await (await at('https://chantastic.fm/feed.xml')).text();
+    expect(xml).toBe(readFileSync(new URL('../feeds/reactpodcast.production.xml', import.meta.url), 'utf8'));
+    expect(xml).toContain('<atom:link href="https://chantastic.fm/feed.xml" rel="self" type="application/rss+xml"/>');
+    expect(xml).toContain('<title>chantastic.fm</title>');
+    expect(xml).toContain('<link>https://chantastic.fm/</link>');
+    expect(xml).toContain('<itunes:block>yes</itunes:block>');
+    expect(xml).toContain('url="https://chantastic.fm/media/reactpodcast/audio/');
+    expect(xml).not.toContain('reactpodcast.com');
+  });
+  test('robots.txt disallows everything', async () => {
+    expect(await (await at('https://chantastic.fm/robots.txt')).text()).toBe('User-agent: *\nDisallow: /\n');
+  });
+  test('media outside the show prefix is 404 on chantastic.fm/media', async () => {
+    expect((await at('https://chantastic.fm/media/other/a.mp3')).status).toBe(404);
+  });
+});

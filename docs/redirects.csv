@@ -1,6 +1,7 @@
 old,new,status,evidence,note
-http://reactpodcast.com/*,https://reactpodcast.com/*,301,scheme,"Worker forces https (and enable ""Always Use HTTPS"" on the zone)"
-https://www.reactpodcast.com/*,https://reactpodcast.com/*,301,live DNS (www CNAME site.simplecast.com),path and query preserved
+http://reactpodcast.com/*,https://chantastic.fm/*,301,scheme + domain move,"Worker forces https; once reactpodcast.com points at the Worker it 301s to chantastic.fm (redirect-apex)"
+https://www.reactpodcast.com/*,https://chantastic.fm/*,301,live DNS (www CNAME site.simplecast.com),path and query preserved; not attached until the reactpodcast.com DNS move
+https://www.chantastic.fm/*,https://chantastic.fm/*,301,custom domain (Nov 29 2026),path and query preserved
 /,/,200,live,server-rendered home
 /episodes,/episodes,200,live + sitemap,server-rendered list
 /episodes/,/episodes,301,wayback/live,

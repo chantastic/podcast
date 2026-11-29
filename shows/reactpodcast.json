@@ -1,6 +1,6 @@
 {
   "id": "reactpodcast",
-  "title": "React Podcast",
+  "title": "chantastic.fm",
   "description": "Conversations about React with your favorite developers.",
   "summary": "Conversations about React with your favorite developers.",
   "author": "Michael Chan",
@@ -29,14 +29,16 @@
   "channelPubDate": "Thu, 17 Dec 2020 13:00:00 +0000",
   "environments": {
     "production": {
-      "siteOrigin": "https://reactpodcast.com",
-      "mediaOrigin": "https://media.reactpodcast.com",
+      "siteOrigin": "https://chantastic.fm",
+      "mediaOrigin": "https://chantastic.fm/media",
       "hostnames": {
-        "reactpodcast.com": "site",
+        "chantastic.fm": "site+media",
+        "www.chantastic.fm": "redirect-apex",
+        "reactpodcast.com": "redirect-apex",
         "www.reactpodcast.com": "redirect-apex",
         "media.reactpodcast.com": "media"
       },
-      "indexable": true
+      "indexable": false
     },
     "staging": {
       "siteOrigin": "https://podcast-host.chantastic.workers.dev",
@@ -47,6 +49,10 @@
       "indexable": false
     }
   },
+  "legacyHosts": [
+    "reactpodcast.com",
+    "www.reactpodcast.com"
+  ],
   "links": {
     "applePodcasts": "https://podcasts.apple.com/us/podcast/react-podcast/id1341969432",
     "overcast": "https://overcast.fm/itunes1341969432",
@@ -85,5 +91,5 @@
     },
     "notes": "Episode patterns (/N, /episodes/N-TOKEN, /episodes/N/) and WordPress-era patterns are handled in src/redirects.js using episode numbers from the database."
   },
-  "feedUpdatedAt": "Sun, 29 Nov 2026 17:00:00 +0000"
+  "feedUpdatedAt": "Sun, 29 Nov 2026 19:00:00 +0000"
 }
