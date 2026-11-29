@@ -77,7 +77,8 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
     L.push(`      <itunes:explicit>${explicitValue(e.explicit)}</itunes:explicit>`);
     L.push(`      <itunes:episodeType>${esc(e.episodeType)}</itunes:episodeType>`);
     L.push(`      <itunes:episode>${e.number}</itunes:episode>`);
-    if (e.transcriptHtml) L.push(`      <podcast:transcript url="${esc(episodeUrl(env, e))}/transcript" type="text/html"/>`);
+    if (e.hasTranscript || e.transcriptHtml) L.push(`      <podcast:transcript url="${esc(episodeUrl(env, e))}/transcript" type="text/html"/>`);
+    if (e.transcriptVttKey) L.push(`      <podcast:transcript url="${esc(episodeUrl(env, e))}/transcript.vtt" type="text/vtt"/>`);
     L.push('    </item>');
   }
   L.push('  </channel>');

@@ -13,7 +13,7 @@ const audio = mediaUrl(env, e.audioKey);
 <div class="meta">Episode {e.number} · {fmtDate(e.publishedAt)} · {e.duration}</div>
 <Credits people={people} sponsors={sponsors} />
 <audio controls preload="none" src={audio}></audio>
-<p class="meta"><a href={audio} download>Download MP3</a>{e.transcriptHtml && <Fragment> · <a href={`${path}/transcript`}>Read the transcript</a></Fragment>}</p>
+<p class="meta"><a href={audio} download>Download MP3</a>{e.hasTranscript && <Fragment> · <a href={`${path}/transcript`}>Read the transcript</a></Fragment>}</p>
 <div class="notes" set:html={canonicalizeLinks(show, e.contentHtml || e.descriptionHtml || '')}></div>
 </article>
 </Layout>

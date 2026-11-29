@@ -112,14 +112,14 @@ export function episodeLd(show, e, { people = [], sponsors = [] } = {}) {
     ...(hosts.length ? { actor: hosts.map((p) => ref(I.person(p))) } : {}),
     ...(guests.length ? { contributor: guests.map((p) => ref(I.person(p))) } : {}),
     ...(sponsors.length ? { sponsor: sponsors.map((s) => ref(I.organization(s))) } : {}),
-    ...(e.transcriptHtml ? { subjectOf: ref(I.transcript(e)) } : {}),
+    ...((e.hasTranscript || e.transcriptHtml) ? { subjectOf: ref(I.transcript(e)) } : {}),
     mainEntityOfPage: ref(I.page(path)),
   };
   const crumbs = [['Episodes', '/episodes'], [e.title, path]];
   return graph(
     pageNode(show, 'WebPage', path, e.title, crumbs, { mainEntity: ref(I.episode(e)), primaryImageOfPage: imageUrl(show, prod, e) }),
     episode,
-    e.transcriptHtml && { '@type': 'WebPage', '@id': I.transcript(e), url: I.transcript(e), name: `Transcript: ${e.title}`, about: ref(I.episode(e)) },
+    (e.hasTranscript || e.transcriptHtml) && { '@type': 'WebPage', '@id': I.transcript(e), url: I.transcript(e), name: `Transcript: ${e.title}`, about: ref(I.episode(e)) },
     people.map((p) => personNode(show, p)),
     sponsors.map((s) => orgNode(show, s)),
     breadcrumbs(show, path, crumbs),
@@ -145,14 +145,15 @@ export const plainText = (html) => html
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'")
   .replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 
-export function transcriptLd(show, e) {
+export function transcriptLd(show, e, transcriptText) {
   const I = ids(show);
   const path = `${episodePath(e)}/transcript`;
   const crumbs = [['Episodes', '/episodes'], [e.title, episodePath(e)], ['Transcript', path]];
+  const text = transcriptText || (e.transcriptHtml ? plainText(e.transcriptHtml) : '');
   return graph(
     pageNode(show, 'WebPage', path, `Transcript: ${e.title}`, crumbs, { about: ref(I.episode(e)), mainEntity: ref(I.audio(e)) }),
     { '@type': 'PodcastEpisode', '@id': I.episode(e), name: e.title, url: I.page(episodePath(e)), associatedMedia: ref(I.audio(e)), subjectOf: ref(I.transcript(e)) },
-    audioNode(show, e, plainText(e.transcriptHtml)),
+    audioNode(show, e, text),
     breadcrumbs(show, path, crumbs),
   );
 }

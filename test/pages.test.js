@@ -119,6 +119,34 @@ describe('chantastic.fm content', () => {
   });
 });
 
+describe('D1 transcripts', () => {
+  test('episode 18 links named speakers and #t= timestamps', async () => {
+    const ep = await (await render(EpisodePage, 'production', '/episodes/18')).text();
+    expect(ep).toContain('href="/episodes/18/transcript"');
+    expect(ep).toContain('Read the transcript');
+    const res = await render(TranscriptPage, 'production', '/episodes/18/transcript');
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain('<a class="t" href="#t=00:20">[00:00:20]</a>');
+    expect(html).toContain('<a href="/people/michael-chan">Michael Chan</a>');
+    expect(html).toContain('<a href="/people/nikolai-tillmann">Nikolai Tillmann</a>');
+    expect(html).toContain('Sponsor:');
+    expect(html).not.toContain('/people/sponsor');
+    expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
+  });
+
+  test('pending episode 14 keeps generic speaker labels', async () => {
+    const res = await render(TranscriptPage, 'production', '/episodes/14/transcript');
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain('Speaker A:');
+    expect(html).toContain('Speaker B:');
+    expect(html).toContain('Speaker C:');
+    expect(html).not.toMatch(/href="\/people\/[^"]+">Speaker /);
+    expect(html).toContain('href="#t=05:57"');
+  });
+});
+
 describe('fallbacks keep the pre-Astro routing', () => {
   const cases = [
     [EpisodePage, '/episodes/123-XHRPTLZZ', 301, '/episodes/123'],

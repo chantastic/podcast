@@ -11,6 +11,7 @@ const db = new DatabaseSync(':memory:');
 db.exec('PRAGMA foreign_keys = ON;');
 for (const f of readdirSync(`${root}migrations`).filter((f) => f.endsWith('.sql')).sort()) db.exec(readFileSync(`${root}migrations/${f}`, 'utf8'));
 for (const script of ['seed-d1.py', 'seed-entities.py']) db.exec(execFileSync('python3', [`scripts/${script}`, 'reactpodcast'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }));
+db.exec(readFileSync(`${root}test/fixtures/d1/transcripts.sql`, 'utf8'));
 
 const plain = (r) => (r ? { ...r } : null);
 function statement(sql, params = []) {
@@ -22,4 +23,19 @@ function statement(sql, params = []) {
   };
 }
 
-export const env = { DB: { prepare: (sql) => statement(sql) } };
+const vttBody = new TextEncoder().encode('WEBVTT\n\n1\n00:00:06.660 --> 00:00:20.510\nSponsor: This episode of React Podcast is brought to you by ReactTraining.com.\n');
+const mediaObject = (key, body) => ({
+  body, size: body.byteLength, httpEtag: '"fixture-vtt"', uploaded: new Date('2026-11-29T00:00:00Z'),
+  writeHttpMetadata(h) { h.set('content-type', key.endsWith('.vtt') ? 'text/vtt; charset=utf-8' : 'application/octet-stream'); },
+});
+const objects = new Map([
+  ['transcripts/18.vtt', vttBody],
+  ['transcripts/14.vtt', vttBody],
+]);
+export const env = {
+  DB: { prepare: (sql) => statement(sql) },
+  MEDIA: {
+    async head(key) { const body = objects.get(key); return body ? mediaObject(key, body) : null; },
+    async get(key) { const body = objects.get(key); return body ? mediaObject(key, body) : null; },
+  },
+};
