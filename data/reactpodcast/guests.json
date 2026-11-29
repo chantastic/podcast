@@ -856,7 +856,7 @@
     "host_source": "unclear_panel",
     "cohosts": [],
     "guests": [
-      "Sebastian Markb\u00e5ge",
+      "Sebastian Markbåge",
       "Sophie Alpert",
       "Dan Abramov",
       "Andrew Clark",
@@ -866,7 +866,7 @@
     "guest_source": "featuring",
     "title_guests": [],
     "featuring_raw": [
-      "Sebastian Markb\u00e5ge",
+      "Sebastian Markbåge",
       "Sophie Alpert",
       "Dan Abramov",
       "Andrew Clark",
@@ -1472,7 +1472,7 @@
     "episode": 47,
     "slug": "47",
     "guid": "0fcfb302-a1c9-4f63-94f9-678cd16512ed",
-    "title": "47: Develop Your Career with Kent C Dodds",
+    "title": "47: Develop Your Career with Kent C. Dodds",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -1481,7 +1481,7 @@
     ],
     "guest_source": "featuring",
     "title_guests": [
-      "Kent C Dodds"
+      "Kent C. Dodds"
     ],
     "featuring_raw": [
       "Kent C. Dodds",
@@ -1601,7 +1601,7 @@
     "episode": 51,
     "slug": "51",
     "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
-    "title": "51: Michel Westrate Wants You To Stop Writing State Reducers",
+    "title": "51: Michel Weststrate Wants You To Stop Writing State Reducers",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -2034,7 +2034,7 @@
     "episode": 65,
     "slug": "65",
     "guid": "85087943-e8a4-4372-bc02-b2e6c846afe2",
-    "title": "65: Jonathan Cutrell on The Future of Work \u2014 Part 1",
+    "title": "65: Jonathan Cutrell on The Future of Work — Part 1",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -2064,7 +2064,7 @@
     "episode": 66,
     "slug": "66",
     "guid": "4fa38568-210d-4242-aa70-d9f10dbc5043",
-    "title": "66: Jonathan Cutrell on The Future of Work \u2014 Part 2",
+    "title": "66: Jonathan Cutrell on The Future of Work — Part 2",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -2162,7 +2162,7 @@
     "episode": 69,
     "slug": "69",
     "guid": "5dc206ad-f4b7-495f-bae1-b98fbf91834c",
-    "title": "69: The Suspense is Almost Over \u2014 A Pre-ReactConf Concurrent React Rundown with Swyx",
+    "title": "69: The Suspense is Almost Over — A Pre-ReactConf Concurrent React Rundown with Swyx",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -2397,7 +2397,7 @@
     "episode": 77,
     "slug": "77",
     "guid": "66609bbf-8ad9-49cc-9c13-1d8fc04115e6",
-    "title": "77: Lee Byron \u2014 From PHP to React and GraphQL",
+    "title": "77: Lee Byron — From PHP to React and GraphQL",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -2577,7 +2577,7 @@
     "episode": 83,
     "slug": "83",
     "guid": "33c1e4b7-5bfa-471e-8cfe-4d55e3a1f730",
-    "title": "83: David Khourshid on XState, Statecharts, and the Future of Designer\u2014Coder Collaboration",
+    "title": "83: David Khourshid on XState, Statecharts, and the Future of Designer—Coder Collaboration",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -3001,19 +3001,19 @@
     "episode": 97,
     "slug": "97",
     "guid": "64d7d1c0-b76a-464b-8573-f85754b41575",
-    "title": "97: Tomasz \u0141akomy on Serverless with AWS",
+    "title": "97: Tomasz Łakomy on Serverless with AWS",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
     "guests": [
-      "Tomasz \u0141akomy"
+      "Tomasz Łakomy"
     ],
     "guest_source": "featuring",
     "title_guests": [
       "AWS"
     ],
     "featuring_raw": [
-      "Tomasz \u0141akomy",
+      "Tomasz Łakomy",
       "chantastic"
     ],
     "brands_ignored": [],
@@ -3234,19 +3234,19 @@
     "episode": 104,
     "slug": "104",
     "guid": "019edabd-ac55-4758-9e65-8da46dbc971e",
-    "title": "104: Jani Ev\u00e4kallio on Foam",
+    "title": "104: Jani Eväkallio on Foam",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
     "guests": [
-      "Jani Ev\u00e4kallio"
+      "Jani Eväkallio"
     ],
     "guest_source": "featuring",
     "title_guests": [
-      "Jani Ev\u00e4kallio"
+      "Jani Eväkallio"
     ],
     "featuring_raw": [
-      "Jani Ev\u00e4kallio",
+      "Jani Eväkallio",
       "chantastic"
     ],
     "brands_ignored": [],
@@ -3714,7 +3714,7 @@
     "episode": 120,
     "slug": "120",
     "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
-    "title": "120: Tyler Mcginnis on ui.dev and Early React",
+    "title": "120: Tyler McGinnis on ui.dev and Early React",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -3723,7 +3723,7 @@
     ],
     "guest_source": "featuring",
     "title_guests": [
-      "Tyler Mcginnis"
+      "Tyler McGinnis"
     ],
     "featuring_raw": [
       "Tyler McGinnis",
