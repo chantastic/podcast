@@ -23,7 +23,7 @@ test('feed keeps every GUID, pubDate, title and duration verbatim', () => {
 test('channel copy, subtitle, keywords, Technology category and itunes:block stay as configured', () => {
   const blocked = { ...env, block: !show.environments.production.indexable };
   const xml = buildFeed(show, blocked, eps);
-  const line = 'Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.';
+  const line = 'Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.';
   const channel = xml.slice(0, xml.indexOf('<item>'));
   assert.equal(show.environments.production.indexable, false);
   assert.equal(show.environments.staging.indexable, false);

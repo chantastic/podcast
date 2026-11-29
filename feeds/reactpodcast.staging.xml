@@ -3,7 +3,7 @@
   <channel>
     <atom:link href="https://podcast-host.chantastic.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <title>chantastic.fm</title>
-    <description>Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.</description>
+    <description>Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.</description>
     <link>https://podcast-host.chantastic.workers.dev/</link>
     <copyright>All rights reserved</copyright>
     <language>en-us</language>
@@ -18,8 +18,8 @@
     <podcast:guid>8c5ef15f-90a8-5bfd-a70e-2dcbd04f1231</podcast:guid>
     <itunes:new-feed-url>https://podcast-host.chantastic.workers.dev/feed.xml</itunes:new-feed-url>
     <itunes:type>episodic</itunes:type>
-    <itunes:summary>Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.</itunes:summary>
-    <itunes:subtitle>Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.</itunes:subtitle>
+    <itunes:summary>Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.</itunes:summary>
+    <itunes:subtitle>Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.</itunes:subtitle>
     <itunes:author>Michael Chan</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg"/>

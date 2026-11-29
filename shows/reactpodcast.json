@@ -1,9 +1,9 @@
 {
   "id": "reactpodcast",
   "title": "chantastic.fm",
-  "description": "Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.",
-  "summary": "Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.",
-  "subtitle": "Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.",
+  "description": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
+  "summary": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
+  "subtitle": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
   "author": "Michael Chan",
   "owner": {
     "name": "Spec",
