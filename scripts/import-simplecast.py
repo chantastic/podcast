@@ -75,12 +75,21 @@ def main(show, feed, api_dir=None):
         for e in out:
             for fx in fixes.get(str(e['number']), []):
                 for f in fx['field']:
-                    assert fx['find'] in (e[f] or ''), (e['number'], f)
-                    e[f] = e[f].replace(fx['find'], fx['replace'])
+                    src = e[f] or ''
+                    find, repl = fx['find'], fx['replace']
+                    if repl.startswith(find) and repl != find:
+                        extra = re.escape(repl[len(find):])
+                        if re.search(re.escape(find) + r'(?!' + extra + r')', src) is None:
+                            continue
+                        e[f] = re.sub(re.escape(find) + r'(?!' + extra + r')', repl, src)
+                    else:
+                        assert find in src, (e['number'], f)
+                        e[f] = src.replace(find, repl)
     out.sort(key=lambda e: e['number'])
     os.makedirs(f'data/{show}', exist_ok=True)
     json.dump(out, open(f'data/{show}/episodes.json', 'w'), indent=1, ensure_ascii=False)
     print(f'wrote {len(out)} episodes to data/{show}/episodes.json')
+    print(f'then run: python3 scripts/normalize-episode-data.py {show}')
 
 if __name__ == '__main__':
     main(*sys.argv[1:])

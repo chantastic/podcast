@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Extract people (hosts, guests) and sponsors for a show into data/<show>/entities.json.
 
-usage: scripts/extract-entities.py <show-id> <archive episodes.json>
+usage: scripts/extract-entities.py <show-id> <episodes.json>
+  episodes.json may be the archive export or data/<show>/episodes.json (preferred after
+  scripts/normalize-episode-data.py, so links and headings match the cleaned notes).
   roles/names: data/<show>/guests.json (transcripts pipeline: Featuring blocks + titles, typo fixes)
   links:       "Name — Twitter, GitHub, Website" lines in the show notes
   sponsors:    Sponsor(s)/Sponsored By sections of the show notes
@@ -14,10 +16,25 @@ import html, json, re, sys, unicodedata
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
-show, archive = sys.argv[1], sys.argv[2]
+show, notes_path = sys.argv[1], sys.argv[2]
 root = Path(__file__).resolve().parent.parent
 D = root / 'data' / show
-eps = {int(e['episode']): e for e in json.load(open(archive))}
+
+def load_notes(path):
+    """Accept the archive export ({episode, content_encoded, ...}) or repo episodes.json."""
+    rows = json.load(open(path))
+    out = {}
+    for e in rows:
+        if 'number' in e and 'contentHtml' in e:
+            out[int(e['number'])] = {
+                'episode': e['number'], 'guid': e['guid'],
+                'content_encoded': e.get('contentHtml'), 'description': e.get('descriptionHtml'),
+            }
+        else:
+            out[int(e['episode'])] = e
+    return out
+
+eps = load_notes(notes_path)
 guests = {g['episode']: g for g in json.load(open(D / 'guests.json'))}
 ov = json.load(open(D / 'entities-overrides.json'))
 repo_guids = {e['guid'] for e in json.load(open(D / 'episodes.json'))}
@@ -42,6 +59,21 @@ def person_slug(name):
 A = re.compile(r'<a\s+href="([^"]*)"[^>]*>(.*?)</a>', re.S)
 SOCIAL = re.compile(r'https?://(?:www\.|mobile\.)?(twitter\.com|x\.com|github\.com)/([A-Za-z0-9_.-]+)/?$', re.I)
 KIND = {'twitter': 'x', 'x': 'x', 'github': 'github', 'website': 'website', 'site': 'website', 'blog': 'website', 'medium': 'website'}
+def canon_social(url, kind):
+    """Profile URLs only: strip mobile., repo/gist paths, and query strings."""
+    u = html.unescape(url).strip()
+    m = re.match(r'https?://gist\.github\.com/([A-Za-z0-9-]+)', u, re.I)
+    if kind == 'github' and m:
+        return f'https://github.com/{m.group(1)}'
+    m = re.match(r'https?://(?:www\.)?github\.com/([A-Za-z0-9-]+)', u, re.I)
+    if kind == 'github' and m:
+        return f'https://github.com/{m.group(1)}'
+    m = re.match(r'https?://(?:www\.|mobile\.)?(twitter\.com|x\.com)/([A-Za-z0-9_]{1,15})', u, re.I)
+    if kind == 'x' and m:
+        host = 'x.com' if m.group(1).lower() == 'x.com' else 'twitter.com'
+        return f'https://{host}/{m.group(2)}'
+    return u
+
 def notes(e):
     return e['content_encoded'] or e['description'] or ''
 def person_lines(h):
@@ -75,6 +107,7 @@ for n, e in sorted(eps.items()):
             if kind in seen and kind != 'website': continue
             seen.add(kind)
             if kind == 'website' and label.lower() != 'website' and links.get(slug, {}).get('website', (0, ''))[0] == n: continue
+            url = canon_social(url, kind)
             votes.setdefault(slug, {}).setdefault(kind, {}).setdefault(url.rstrip('/') if kind != 'website' else url, []).append(n)
 # x/github: the URL seen most often (ties -> most recent); website: the most recent (people move sites)
 for slug, ks in votes.items():
@@ -213,7 +246,7 @@ for x in ov.get('notSponsors', []):
     review.append({'kind': 'sponsor', 'episode': x['episode'], 'text': f'not recorded as a sponsor: {x["text"]} ({x["why"]})'})
 
 out = {
-    'source': {'archive': str(archive), 'guests': f'data/{show}/guests.json', 'overrides': f'data/{show}/entities-overrides.json'},
+    'source': {'archive': str(notes_path), 'guests': f'data/{show}/guests.json', 'overrides': f'data/{show}/entities-overrides.json'},
     'people': [{'slug': s, 'name': p['name'], 'aliases': sorted(p['aliases']),
                 'links': {k: v[1] for k, v in sorted(links.get(s, {}).items())}} for s, p in sorted(people.items())],
     'episodePeople': rels,

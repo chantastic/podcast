@@ -1,6 +1,6 @@
 {
   "source": {
-    "archive": "/workspace/reactpodcast-archive/episodes.json",
+    "archive": "data/reactpodcast/episodes.json",
     "guests": "data/reactpodcast/guests.json",
     "overrides": "data/reactpodcast/entities-overrides.json"
   },
@@ -71,7 +71,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/bradfrost",
-        "website": "http://bradfrost.com",
+        "website": "https://bradfrost.com",
         "x": "https://twitter.com/brad_frost"
       }
     },
@@ -81,7 +81,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/bvaughn",
-        "website": "http://www.briandavidvaughn.com/#/home",
+        "website": "https://www.briandavidvaughn.com/#/home",
         "x": "https://twitter.com/brian_d_vaughn"
       }
     },
@@ -198,7 +198,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/devonbl",
-        "website": "http://devonbrookelindsey.com",
+        "website": "https://devonbrookelindsey.com",
         "x": "https://twitter.com/devonbl"
       }
     },
@@ -208,7 +208,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/broccolini",
-        "website": "http://broccolini.net",
+        "website": "https://broccolini.net",
         "x": "https://twitter.com/broccolini"
       }
     },
@@ -302,7 +302,7 @@
       "name": "Harrison Shoff",
       "aliases": [],
       "links": {
-        "github": "https://github.com/hshoff/vx",
+        "github": "https://github.com/hshoff",
         "website": "https://medium.com/@hshoff",
         "x": "https://twitter.com/hshoff"
       }
@@ -333,7 +333,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/CompuIves",
-        "website": "http://ivesvh.com",
+        "website": "https://ivesvh.com",
         "x": "https://twitter.com/compuives"
       }
     },
@@ -343,7 +343,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/jamesknelson",
-        "website": "http://jamesknelson.com/",
+        "website": "https://jamesknelson.com/",
         "x": "https://twitter.com/james_k_nelson"
       }
     },
@@ -364,7 +364,7 @@
       "links": {
         "github": "https://github.com/jergason",
         "website": "https://jamison.dance",
-        "x": "https://mobile.twitter.com/jamison_dance"
+        "x": "https://twitter.com/jamison_dance"
       }
     },
     {
@@ -432,7 +432,7 @@
       "name": "Jenn Creighton",
       "aliases": [],
       "links": {
-        "github": "https://gist.github.com/jcreighton",
+        "github": "https://github.com/jcreighton",
         "website": "https://noti.st",
         "x": "https://twitter.com/gurlcode"
       }
@@ -443,7 +443,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/josephsavona",
-        "x": "https://twitter.com/en_js?lang=en"
+        "x": "https://twitter.com/en_js"
       }
     },
     {
@@ -462,7 +462,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/jonrohan",
-        "website": "http://jonrohan.codes",
+        "website": "https://jonrohan.codes",
         "x": "https://twitter.com/jonrohan"
       }
     },
@@ -491,7 +491,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/kenwheeler",
-        "website": "http://kenwheeler.github.io",
+        "website": "https://kenwheeler.github.io",
         "x": "https://twitter.com/ken_wheeler"
       }
     },
@@ -521,7 +521,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/kkemple",
-        "website": "http://kurtiskemple.com",
+        "website": "https://kurtiskemple.com",
         "x": "https://twitter.com/kurtiskemple"
       }
     },
@@ -572,7 +572,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/seldo",
-        "website": "http://seldo.com",
+        "website": "https://seldo.com",
         "x": "https://twitter.com/seldo"
       }
     },
@@ -581,8 +581,8 @@
       "name": "Lee Byron",
       "aliases": [],
       "links": {
-        "github": "https://leebyron.com",
-        "website": "https://github.com/leebyron",
+        "github": "https://github.com/leebyron",
+        "website": "https://leebyron.com",
         "x": "https://twitter.com/leeb"
       }
     },
@@ -676,7 +676,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/necolas",
-        "website": "http://nicolasgallagher.com",
+        "website": "https://nicolasgallagher.com",
         "x": "https://twitter.com/necolas"
       }
     },
@@ -695,7 +695,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/nikolasburk",
-        "x": "https://mobile.twitter.com/nikolasburk"
+        "x": "https://twitter.com/nikolasburk"
       }
     },
     {
@@ -722,7 +722,7 @@
       "aliases": [],
       "links": {
         "website": "https://blacktechpipeline.substack.com/p/coming-soon",
-        "x": "https://mobile.twitter.com/ParissAthena"
+        "x": "https://twitter.com/ParissAthena"
       }
     },
     {
@@ -749,7 +749,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/phanatic",
-        "website": "http://phanatic.github.io",
+        "website": "https://phanatic.github.io",
         "x": "https://twitter.com/PhaniRajuyn"
       }
     },
@@ -779,7 +779,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/ryanflorence",
-        "website": "http://ryanflorence.com",
+        "website": "https://ryanflorence.com",
         "x": "https://twitter.com/ryanflorence"
       }
     },
@@ -818,7 +818,8 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/stolinski",
-        "website": "https://www.scotttolinski.com"
+        "website": "https://www.scotttolinski.com",
+        "x": "https://twitter.com/stolinski"
       }
     },
     {
@@ -851,7 +852,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/sxywu",
-        "website": "http://sxywu.com",
+        "website": "https://sxywu.com",
         "x": "https://twitter.com/sxywu"
       }
     },
@@ -919,7 +920,7 @@
       "links": {
         "github": "https://github.com/tmeasday",
         "website": "http://tom.thesnail.org",
-        "x": "https://mobile.twitter.com/tmeasday"
+        "x": "https://twitter.com/tmeasday"
       }
     },
     {
@@ -958,7 +959,7 @@
       "aliases": [],
       "links": {
         "github": "https://github.com/vaidehijoshi",
-        "website": "http://vaidehi.com",
+        "website": "https://vaidehi.com",
         "x": "https://twitter.com/vaidehijoshi"
       }
     },
@@ -2845,7 +2846,7 @@
     {
       "slug": "infinite-red",
       "name": "Infinite Red",
-      "url": "http://reactpodcast.infinite.red/"
+      "url": "https://reactpodcast.infinite.red/"
     },
     {
       "slug": "level-up-tutorials",

@@ -22,14 +22,14 @@ Rename a person by changing `people.name`; add the old name to `person_aliases`.
 
 ## Regenerating and seeding
 ```
-python3 scripts/extract-entities.py reactpodcast /path/to/reactpodcast-archive/episodes.json   # writes entities.json
+python3 scripts/normalize-episode-data.py reactpodcast   # after import; typo/link/heading cleanup (never titles, GUIDs, dates, or durations)
+python3 scripts/extract-entities.py reactpodcast data/reactpodcast/episodes.json   # writes entities.json from the cleaned notes
 python3 scripts/seed-entities.py reactpodcast > entities.sql            # adds missing rows; edits made in D1 win
 python3 scripts/seed-entities.py reactpodcast --replace > entities.sql  # JSON wins; rewrites this show's relations
 npx wrangler d1 execute podcast-host --remote --file entities.sql
 ```
 Inputs: roles come from `guests.json` (host/cohosts → host, guests → guest); links from the "Name — Twitter, GitHub,
-Website" lines in the show notes; sponsors from the Sponsor sections (any spelling or level: `<h2>Sponser</h2>`,
-`## Sponsers`, `<h3>Sponsor</h3>`, "Sponsored By:", "Thank you to our sponsor: …"), or, when an episode has no such
+Website" lines in the show notes; sponsors from the Sponsor sections (the normalize script folds typo and variant headings — `<h2>Sponser</h2>`, `## Sponsers`, `<h3>Sponsor</h3>`, "Sponsored By:", "Thank you to our sponsor: …" — into `<h2>Sponsors</h2>`; the extractor still accepts the old spellings), or, when an episode has no such
 heading, from an `<h3>` naming a known sponsor whose block links to it (flagged for review). Hand decisions live in
 `data/<show>/entities-overrides.json` (aliases, canonical names, organisations that are not people, bad links,
 sponsor patterns, promos that are not sponsors). Existing slugs in entities.json are kept on regeneration.
