@@ -1,0 +1,9 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EpisodeItem from './EpisodeItem.astro';
+import { series } from '../site.js';
+const { show, env, episodes } = Astro.props;
+---
+<Layout show={show} env={env} title={`Episodes | ${show.title}`} description={`All ${episodes.length} episodes of ${show.title}.`} path="/episodes" ld={series(show)}>
+<h1>All episodes</h1><ol class="eps">{episodes.map((e) => <EpisodeItem e={e} />)}</ol>
+</Layout>

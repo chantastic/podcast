@@ -1,0 +1,6 @@
+node_modules/
+bundle/
+.wrangler/
+__pycache__/
+dist/
+.astro/

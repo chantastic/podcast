@@ -1,0 +1,665 @@
+old,new,status,evidence,note
+http://reactpodcast.com/*,https://reactpodcast.com/*,301,scheme,"Worker forces https (and enable ""Always Use HTTPS"" on the zone)"
+https://www.reactpodcast.com/*,https://reactpodcast.com/*,301,live DNS (www CNAME site.simplecast.com),path and query preserved
+/,/,200,live,server-rendered home
+/episodes,/episodes,200,live + sitemap,server-rendered list
+/episodes/,/episodes,301,wayback/live,
+/privacy,/,301,wayback/live,
+/rss,/feed.xml,301,wayback/live,
+/feed,/feed.xml,301,wayback/live,
+/feed/,/feed.xml,301,wayback/live,
+/atom.xml,/feed.xml,301,wayback/live,
+/index.xml,/feed.xml,301,wayback/live,
+/feeds/all.atom.xml,/feed.xml,301,wayback/live,
+/comments/feed/,/feed.xml,301,wayback/live,
+/home/feed/,/feed.xml,301,wayback/live,
+/category/episodes/feed/,/feed.xml,301,wayback/live,
+/news,/,301,wayback/live,
+/android,/,301,wayback/live,
+/pcast,/feed.xml,301,wayback/live,
+/about/,/,301,wayback/live,
+/gallery/,/,301,wayback/live,
+/contact-us/,/,301,wayback/live,
+/link-to-us/,/,301,wayback/live,
+/category/podcastepisodes/,/episodes,301,wayback/live,
+/category/episodes/,/episodes,301,wayback/live,
+/apple,https://podcasts.apple.com/us/podcast/react-podcast/id1341969432,302,wayback (2019-2021 short links),external; 302 so the target can change
+/itunes,https://podcasts.apple.com/us/podcast/react-podcast/id1341969432,302,wayback (2019-2021 short links),external; 302 so the target can change
+/overcast,https://overcast.fm/itunes1341969432,302,wayback (2019-2021 short links),external; 302 so the target can change
+/chat,https://discord.gg/dx7ZWCy,302,wayback (2019-2021 short links),external; 302 so the target can change
+/discord,https://discord.gg/dx7ZWCy,302,wayback (2019-2021 short links),external; 302 so the target can change
+/?p={N},/episodes,301,wayback (WordPress 2015-2016),posts not in Simplecast feed
+/{YYYY}/{MM}/{slug}/  and /{YYYY}/{MM}/{DD}/,/episodes,301,wayback (WordPress 2015-2016),e.g. /2015/08/webpack-vs-browserify/
+/{YYYY}/{MM}/{slug}/feed/,/feed.xml,301,wayback (WordPress),
+"/tag/*, /category/*, /author/*",/episodes,301,wayback (WordPress),
+/wp-content/uploads/*.mp3,/episodes,301,wayback (WordPress),"old 2015 audio, not in archive"
+/p/*,/episodes,301,wayback (seen once: /p/episode-12/125/),unknown origin
+/sitemap.xml,/sitemap.xml,200,live,replaced (old one listed http://reactpodcast.com/ 123x)
+/robots.txt,/robots.txt,200,live,old one returned the HTML shell
+"/wp-login.php, /xmlrpc.php, /.well-known/*, anything else",404,404,wayback (bot probes),intentionally not redirected
+/1,/episodes/1,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/1,/episodes/1,200,live (current Simplecast site),
+/episodes/1/,/episodes/1,301,wayback,
+/episodes/1-918c37f6,/episodes/1,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/1/transcript,/episodes/1,301,SPA route,no transcript exists
+/2,/episodes/2,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/2,/episodes/2,200,live (current Simplecast site),
+/episodes/2/,/episodes/2,301,wayback,
+/episodes/2-83ed3a87,/episodes/2,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/2/transcript,/episodes/2,301,SPA route,no transcript exists
+/3,/episodes/3,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/3,/episodes/3,200,live (current Simplecast site),
+/episodes/3/,/episodes/3,301,wayback,
+/episodes/3-60786edf,/episodes/3,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/3/transcript,/episodes/3,301,SPA route,no transcript exists
+/4,/episodes/4,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/4,/episodes/4,200,live (current Simplecast site),
+/episodes/4/,/episodes/4,301,wayback,
+/episodes/4-45102273,/episodes/4,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/4/transcript,/episodes/4,301,SPA route,no transcript exists
+/5,/episodes/5,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/5,/episodes/5,200,live (current Simplecast site),
+/episodes/5/,/episodes/5,301,wayback,
+/episodes/5-c716f34b,/episodes/5,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/5/transcript,/episodes/5,301,SPA route,no transcript exists
+/6,/episodes/6,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/6,/episodes/6,200,live (current Simplecast site),
+/episodes/6/,/episodes/6,301,wayback,
+/episodes/6-aff88f2a,/episodes/6,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/6/transcript,/episodes/6,301,SPA route,no transcript exists
+/7,/episodes/7,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/7,/episodes/7,200,live (current Simplecast site),
+/episodes/7/,/episodes/7,301,wayback,
+/episodes/7-7dd94913,/episodes/7,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/7/transcript,/episodes/7,301,SPA route,no transcript exists
+/8,/episodes/8,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/8,/episodes/8,200,live (current Simplecast site),
+/episodes/8/,/episodes/8,301,wayback,
+/episodes/8-8a154124,/episodes/8,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/8/transcript,/episodes/8,301,SPA route,no transcript exists
+/9,/episodes/9,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/9,/episodes/9,200,live (current Simplecast site),
+/episodes/9/,/episodes/9,301,wayback,
+/episodes/9-0f290b90,/episodes/9,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/9/transcript,/episodes/9,301,SPA route,no transcript exists
+/10,/episodes/10,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/10,/episodes/10,200,live (current Simplecast site),
+/episodes/10/,/episodes/10,301,wayback,
+/episodes/10-62e16cff,/episodes/10,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/10/transcript,/episodes/10,301,SPA route,no transcript exists
+/11,/episodes/11,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/11,/episodes/11,200,live (current Simplecast site),
+/episodes/11/,/episodes/11,301,wayback,
+/episodes/11-bf943136,/episodes/11,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/11/transcript,/episodes/11,301,SPA route,no transcript exists
+/12,/episodes/12,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/12,/episodes/12,200,live (current Simplecast site),
+/episodes/12/,/episodes/12,301,wayback,
+/episodes/12-04ad82d0,/episodes/12,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/12/transcript,/episodes/12,301,SPA route,no transcript exists
+/13,/episodes/13,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/13,/episodes/13,200,live (current Simplecast site),
+/episodes/13/,/episodes/13,301,wayback,
+/episodes/13-981d8ad3,/episodes/13,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/13/transcript,/episodes/13,301,SPA route,no transcript exists
+/14,/episodes/14,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/14,/episodes/14,200,live (current Simplecast site),
+/episodes/14/,/episodes/14,301,wayback,
+/episodes/14-b838df56,/episodes/14,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/14/transcript,/episodes/14,301,SPA route,no transcript exists
+/15,/episodes/15,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/15,/episodes/15,200,live (current Simplecast site),
+/episodes/15/,/episodes/15,301,wayback,
+/episodes/15-961649c3,/episodes/15,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/15/transcript,/episodes/15,301,SPA route,no transcript exists
+/16,/episodes/16,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/16,/episodes/16,200,live (current Simplecast site),
+/episodes/16/,/episodes/16,301,wayback,
+/episodes/16-ffccb458,/episodes/16,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/16/transcript,/episodes/16,301,SPA route,no transcript exists
+/17,/episodes/17,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/17,/episodes/17,200,live (current Simplecast site),
+/episodes/17/,/episodes/17,301,wayback,
+/episodes/17-7a1b9431,/episodes/17,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/17/transcript,/episodes/17,301,SPA route,no transcript exists
+/18,/episodes/18,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/18,/episodes/18,200,live (current Simplecast site),
+/episodes/18/,/episodes/18,301,wayback,
+/episodes/18-d5a0e2a6,/episodes/18,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/18/transcript,/episodes/18,301,SPA route,no transcript exists
+/19,/episodes/19,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/19,/episodes/19,200,live (current Simplecast site),
+/episodes/19/,/episodes/19,301,wayback,
+/episodes/19-240a762e,/episodes/19,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/19/transcript,/episodes/19,301,SPA route,no transcript exists
+/20,/episodes/20,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/20,/episodes/20,200,live (current Simplecast site),
+/episodes/20/,/episodes/20,301,wayback,
+/episodes/20-d468c7d7,/episodes/20,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/20/transcript,/episodes/20,301,SPA route,no transcript exists
+/21,/episodes/21,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/21,/episodes/21,200,live (current Simplecast site),
+/episodes/21/,/episodes/21,301,wayback,
+/episodes/21-608c5989,/episodes/21,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/21/transcript,/episodes/21,301,SPA route,no transcript exists
+/22,/episodes/22,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/22,/episodes/22,200,live (current Simplecast site),
+/episodes/22/,/episodes/22,301,wayback,
+/episodes/22-6d0eb252,/episodes/22,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/22/transcript,/episodes/22,301,SPA route,no transcript exists
+/23,/episodes/23,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/23,/episodes/23,200,live (current Simplecast site),
+/episodes/23/,/episodes/23,301,wayback,
+/episodes/23-1fadd67a,/episodes/23,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/23/transcript,/episodes/23,301,SPA route,no transcript exists
+/24,/episodes/24,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/24,/episodes/24,200,live (current Simplecast site),
+/episodes/24/,/episodes/24,301,wayback,
+/episodes/24-22454973,/episodes/24,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/24/transcript,/episodes/24,301,SPA route,no transcript exists
+/25,/episodes/25,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/25,/episodes/25,200,live (current Simplecast site),
+/episodes/25/,/episodes/25,301,wayback,
+/episodes/25-3c088e7f,/episodes/25,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/25/transcript,/episodes/25,301,SPA route,no transcript exists
+/26,/episodes/26,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/26,/episodes/26,200,live (current Simplecast site),
+/episodes/26/,/episodes/26,301,wayback,
+/episodes/26-dbeb471c,/episodes/26,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/26/transcript,/episodes/26,301,SPA route,no transcript exists
+/27,/episodes/27,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/27,/episodes/27,200,live (current Simplecast site),
+/episodes/27/,/episodes/27,301,wayback,
+/episodes/27-4fbaa68e,/episodes/27,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/27/transcript,/episodes/27,301,SPA route,no transcript exists
+/28,/episodes/28,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/28,/episodes/28,200,live (current Simplecast site),
+/episodes/28/,/episodes/28,301,wayback,
+/episodes/28-6e14dac5,/episodes/28,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/28/transcript,/episodes/28,301,SPA route,no transcript exists
+/29,/episodes/29,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/29,/episodes/29,200,live (current Simplecast site),
+/episodes/29/,/episodes/29,301,wayback,
+/episodes/29-4aed4f1b,/episodes/29,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/29/transcript,/episodes/29,301,SPA route,no transcript exists
+/30,/episodes/30,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/30,/episodes/30,200,live (current Simplecast site),
+/episodes/30/,/episodes/30,301,wayback,
+/episodes/30-79772187,/episodes/30,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/30/transcript,/episodes/30,301,SPA route,no transcript exists
+/31,/episodes/31,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/31,/episodes/31,200,live (current Simplecast site),
+/episodes/31/,/episodes/31,301,wayback,
+/episodes/31-6495881a,/episodes/31,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/31/transcript,/episodes/31,301,SPA route,no transcript exists
+/32,/episodes/32,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/32,/episodes/32,200,live (current Simplecast site),
+/episodes/32/,/episodes/32,301,wayback,
+/episodes/32-3264eac4,/episodes/32,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/32/transcript,/episodes/32,301,SPA route,no transcript exists
+/33,/episodes/33,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/33,/episodes/33,200,live (current Simplecast site),
+/episodes/33/,/episodes/33,301,wayback,
+/episodes/33-798b674f,/episodes/33,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/33/transcript,/episodes/33,301,SPA route,no transcript exists
+/34,/episodes/34,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/34,/episodes/34,200,live (current Simplecast site),
+/episodes/34/,/episodes/34,301,wayback,
+/episodes/34-ee61e41c,/episodes/34,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/34/transcript,/episodes/34,301,SPA route,no transcript exists
+/35,/episodes/35,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/35,/episodes/35,200,live (current Simplecast site),
+/episodes/35/,/episodes/35,301,wayback,
+/episodes/35-ba412db1,/episodes/35,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/35/transcript,/episodes/35,301,SPA route,no transcript exists
+/36,/episodes/36,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/36,/episodes/36,200,live (current Simplecast site),
+/episodes/36/,/episodes/36,301,wayback,
+/episodes/36-e1f1aa8b,/episodes/36,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/36/transcript,/episodes/36,301,SPA route,no transcript exists
+/37,/episodes/37,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/37,/episodes/37,200,live (current Simplecast site),
+/episodes/37/,/episodes/37,301,wayback,
+/episodes/37-9b818c1a,/episodes/37,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/37/transcript,/episodes/37,301,SPA route,no transcript exists
+/38,/episodes/38,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/38,/episodes/38,200,live (current Simplecast site),
+/episodes/38/,/episodes/38,301,wayback,
+/episodes/38-15456372,/episodes/38,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/38/transcript,/episodes/38,301,SPA route,no transcript exists
+/39,/episodes/39,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/39,/episodes/39,200,live (current Simplecast site),
+/episodes/39/,/episodes/39,301,wayback,
+/episodes/39-4792927a,/episodes/39,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/39/transcript,/episodes/39,301,SPA route,no transcript exists
+/40,/episodes/40,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/40,/episodes/40,200,live (current Simplecast site),
+/episodes/40/,/episodes/40,301,wayback,
+/episodes/40-d1a1ce49,/episodes/40,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/40/transcript,/episodes/40,301,SPA route,no transcript exists
+/41,/episodes/41,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/41,/episodes/41,200,live (current Simplecast site),
+/episodes/41/,/episodes/41,301,wayback,
+/episodes/41-bb64ed8d,/episodes/41,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/41/transcript,/episodes/41,301,SPA route,no transcript exists
+/42,/episodes/42,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/42,/episodes/42,200,live (current Simplecast site),
+/episodes/42/,/episodes/42,301,wayback,
+/episodes/42-b378f2ba,/episodes/42,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/42/transcript,/episodes/42,301,SPA route,no transcript exists
+/43,/episodes/43,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/43,/episodes/43,200,live (current Simplecast site),
+/episodes/43/,/episodes/43,301,wayback,
+/episodes/43-a00c20ad,/episodes/43,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/43/transcript,/episodes/43,301,SPA route,no transcript exists
+/44,/episodes/44,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/44,/episodes/44,200,live (current Simplecast site),
+/episodes/44/,/episodes/44,301,wayback,
+/episodes/44-bb7f1c9a,/episodes/44,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/44/transcript,/episodes/44,301,SPA route,no transcript exists
+/45,/episodes/45,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/45,/episodes/45,200,live (current Simplecast site),
+/episodes/45/,/episodes/45,301,wayback,
+/episodes/45-36b52a2a,/episodes/45,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/45/transcript,/episodes/45,301,SPA route,no transcript exists
+/46,/episodes/46,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/46,/episodes/46,200,live (current Simplecast site),
+/episodes/46/,/episodes/46,301,wayback,
+/episodes/46-18788608,/episodes/46,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/46/transcript,/episodes/46,301,SPA route,no transcript exists
+/47,/episodes/47,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/47,/episodes/47,200,live (current Simplecast site),
+/episodes/47/,/episodes/47,301,wayback,
+/episodes/47-c0f4189d,/episodes/47,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/47/transcript,/episodes/47,301,SPA route,no transcript exists
+/48,/episodes/48,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/48,/episodes/48,200,live (current Simplecast site),
+/episodes/48/,/episodes/48,301,wayback,
+/episodes/48-2aa3e674,/episodes/48,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/48/transcript,/episodes/48,301,SPA route,no transcript exists
+/49,/episodes/49,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/49,/episodes/49,200,live (current Simplecast site),
+/episodes/49/,/episodes/49,301,wayback,
+/episodes/49-247d736b,/episodes/49,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/49/transcript,/episodes/49,301,SPA route,no transcript exists
+/50,/episodes/50,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/50,/episodes/50,200,live (current Simplecast site),
+/episodes/50/,/episodes/50,301,wayback,
+/episodes/50-1def6b04,/episodes/50,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/50/transcript,/episodes/50,301,SPA route,no transcript exists
+/51,/episodes/51,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/51,/episodes/51,200,live (current Simplecast site),
+/episodes/51/,/episodes/51,301,wayback,
+/episodes/51-5dbc42dd,/episodes/51,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/51/transcript,/episodes/51,301,SPA route,no transcript exists
+/52,/episodes/52,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/52,/episodes/52,200,live (current Simplecast site),
+/episodes/52/,/episodes/52,301,wayback,
+/episodes/52-3416c713,/episodes/52,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/52/transcript,/episodes/52,301,SPA route,no transcript exists
+/53,/episodes/53,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/53,/episodes/53,200,live (current Simplecast site),
+/episodes/53/,/episodes/53,301,wayback,
+/episodes/53-9b41534f,/episodes/53,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/53/transcript,/episodes/53,301,SPA route,no transcript exists
+/54,/episodes/54,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/54,/episodes/54,200,live (current Simplecast site),
+/episodes/54/,/episodes/54,301,wayback,
+/episodes/54-5aab9914,/episodes/54,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/54/transcript,/episodes/54,301,SPA route,no transcript exists
+/55,/episodes/55,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/55,/episodes/55,200,live (current Simplecast site),
+/episodes/55/,/episodes/55,301,wayback,
+/episodes/55-490d4fbd,/episodes/55,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/55/transcript,/episodes/55,301,SPA route,no transcript exists
+/56,/episodes/56,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/56,/episodes/56,200,live (current Simplecast site),
+/episodes/56/,/episodes/56,301,wayback,
+/episodes/56-8434d8bf,/episodes/56,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/56/transcript,/episodes/56,301,SPA route,no transcript exists
+/57,/episodes/57,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/57,/episodes/57,200,live (current Simplecast site),
+/episodes/57/,/episodes/57,301,wayback,
+/episodes/57-67ea975f,/episodes/57,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/57/transcript,/episodes/57,301,SPA route,no transcript exists
+/58,/episodes/58,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/58,/episodes/58,200,live (current Simplecast site),
+/episodes/58/,/episodes/58,301,wayback,
+/episodes/58-8fe8f675,/episodes/58,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/58/transcript,/episodes/58,301,SPA route,no transcript exists
+/59,/episodes/59,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/59,/episodes/59,200,live (current Simplecast site),
+/episodes/59/,/episodes/59,301,wayback,
+/episodes/59-7bb720e4,/episodes/59,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/59/transcript,/episodes/59,301,SPA route,no transcript exists
+/60,/episodes/60,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/60,/episodes/60,200,live (current Simplecast site),
+/episodes/60/,/episodes/60,301,wayback,
+/episodes/60-8bb5b0f6,/episodes/60,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/60/transcript,/episodes/60,301,SPA route,no transcript exists
+/61,/episodes/61,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/61,/episodes/61,200,live (current Simplecast site),
+/episodes/61/,/episodes/61,301,wayback,
+/episodes/61-e23c0137,/episodes/61,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/61/transcript,/episodes/61,301,SPA route,no transcript exists
+/62,/episodes/62,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/62,/episodes/62,200,live (current Simplecast site),
+/episodes/62/,/episodes/62,301,wayback,
+/episodes/62-854e1a33,/episodes/62,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/62/transcript,/episodes/62,301,SPA route,no transcript exists
+/63,/episodes/63,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/63,/episodes/63,200,live (current Simplecast site),
+/episodes/63/,/episodes/63,301,wayback,
+/episodes/63-cba30a51,/episodes/63,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/63/transcript,/episodes/63,301,SPA route,no transcript exists
+/64,/episodes/64,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/64,/episodes/64,200,live (current Simplecast site),
+/episodes/64/,/episodes/64,301,wayback,
+/episodes/64-818accea,/episodes/64,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/64/transcript,/episodes/64,301,SPA route,no transcript exists
+/65,/episodes/65,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/65,/episodes/65,200,live (current Simplecast site),
+/episodes/65/,/episodes/65,301,wayback,
+/episodes/65-55ec7a40,/episodes/65,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/65/transcript,/episodes/65,301,SPA route,no transcript exists
+/66,/episodes/66,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/66,/episodes/66,200,live (current Simplecast site),
+/episodes/66/,/episodes/66,301,wayback,
+/episodes/66-64db2719,/episodes/66,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/66/transcript,/episodes/66,301,SPA route,no transcript exists
+/67,/episodes/67,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/67,/episodes/67,200,live (current Simplecast site),
+/episodes/67/,/episodes/67,301,wayback,
+/episodes/67-80520991,/episodes/67,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/67/transcript,/episodes/67,301,SPA route,no transcript exists
+/68,/episodes/68,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/68,/episodes/68,200,live (current Simplecast site),
+/episodes/68/,/episodes/68,301,wayback,
+/episodes/68-56d20a41,/episodes/68,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/68/transcript,/episodes/68,301,SPA route,no transcript exists
+/69,/episodes/69,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/69,/episodes/69,200,live (current Simplecast site),
+/episodes/69/,/episodes/69,301,wayback,
+/episodes/69-2457a473,/episodes/69,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/69/transcript,/episodes/69,301,SPA route,no transcript exists
+/70,/episodes/70,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/70,/episodes/70,200,live (current Simplecast site),
+/episodes/70/,/episodes/70,301,wayback,
+/episodes/70-152d95b4,/episodes/70,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/70/transcript,/episodes/70,301,SPA route,no transcript exists
+/71,/episodes/71,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/71,/episodes/71,200,live (current Simplecast site),
+/episodes/71/,/episodes/71,301,wayback,
+/episodes/71-71302ef6,/episodes/71,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/71/transcript,/episodes/71,301,SPA route,no transcript exists
+/72,/episodes/72,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/72,/episodes/72,200,live (current Simplecast site),
+/episodes/72/,/episodes/72,301,wayback,
+/episodes/72-f8c97222,/episodes/72,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/72/transcript,/episodes/72,301,SPA route,no transcript exists
+/73,/episodes/73,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/73,/episodes/73,200,live (current Simplecast site),
+/episodes/73/,/episodes/73,301,wayback,
+/episodes/73-17b41789,/episodes/73,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/73/transcript,/episodes/73,301,SPA route,no transcript exists
+/74,/episodes/74,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/74,/episodes/74,200,live (current Simplecast site),
+/episodes/74/,/episodes/74,301,wayback,
+/episodes/74-1bbda7f4,/episodes/74,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/74/transcript,/episodes/74,301,SPA route,no transcript exists
+/75,/episodes/75,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/75,/episodes/75,200,live (current Simplecast site),
+/episodes/75/,/episodes/75,301,wayback,
+/episodes/75-bde8d55b,/episodes/75,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/75/transcript,/episodes/75,301,SPA route,no transcript exists
+/76,/episodes/76,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/76,/episodes/76,200,live (current Simplecast site),
+/episodes/76/,/episodes/76,301,wayback,
+/episodes/76-3265b0d9,/episodes/76,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/76/transcript,/episodes/76,301,SPA route,no transcript exists
+/77,/episodes/77,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/77,/episodes/77,200,live (current Simplecast site),
+/episodes/77/,/episodes/77,301,wayback,
+/episodes/77-08cde6f1,/episodes/77,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/77/transcript,/episodes/77,301,SPA route,no transcript exists
+/78,/episodes/78,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/78,/episodes/78,200,live (current Simplecast site),
+/episodes/78/,/episodes/78,301,wayback,
+/episodes/78-63a2d5ab,/episodes/78,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/78/transcript,/episodes/78,301,SPA route,no transcript exists
+/79,/episodes/79,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/79,/episodes/79,200,live (current Simplecast site),
+/episodes/79/,/episodes/79,301,wayback,
+/episodes/79-a04df2f2,/episodes/79,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/79/transcript,/episodes/79,301,SPA route,no transcript exists
+/80,/episodes/80,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/80,/episodes/80,200,live (current Simplecast site),
+/episodes/80/,/episodes/80,301,wayback,
+/episodes/80-e12f06e4,/episodes/80,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/80/transcript,/episodes/80,301,SPA route,no transcript exists
+/81,/episodes/81,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/81,/episodes/81,200,live (current Simplecast site),
+/episodes/81/,/episodes/81,301,wayback,
+/episodes/81-7cf352f9,/episodes/81,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/81/transcript,/episodes/81,301,SPA route,no transcript exists
+/82,/episodes/82,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/82,/episodes/82,200,live (current Simplecast site),
+/episodes/82/,/episodes/82,301,wayback,
+/episodes/82-6e11cc41,/episodes/82,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/82/transcript,/episodes/82,301,SPA route,no transcript exists
+/83,/episodes/83,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/83,/episodes/83,200,live (current Simplecast site),
+/episodes/83/,/episodes/83,301,wayback,
+/episodes/83-dd8ac8f4,/episodes/83,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/83/transcript,/episodes/83,301,SPA route,no transcript exists
+/84,/episodes/84,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/84,/episodes/84,200,live (current Simplecast site),
+/episodes/84/,/episodes/84,301,wayback,
+/episodes/84-243d82e0,/episodes/84,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/84/transcript,/episodes/84,301,SPA route,no transcript exists
+/85,/episodes/85,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/85,/episodes/85,200,live (current Simplecast site),
+/episodes/85/,/episodes/85,301,wayback,
+/episodes/85-abc27410,/episodes/85,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/85/transcript,/episodes/85,301,SPA route,no transcript exists
+/86,/episodes/86,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/86,/episodes/86,200,live (current Simplecast site),
+/episodes/86/,/episodes/86,301,wayback,
+/episodes/86-68306578,/episodes/86,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/86/transcript,/episodes/86,301,SPA route,no transcript exists
+/87,/episodes/87,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/87,/episodes/87,200,live (current Simplecast site),
+/episodes/87/,/episodes/87,301,wayback,
+/episodes/87-2df82632,/episodes/87,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/87/transcript,/episodes/87,301,SPA route,no transcript exists
+/88,/episodes/88,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/88,/episodes/88,200,live (current Simplecast site),
+/episodes/88/,/episodes/88,301,wayback,
+/episodes/88-66de5b46,/episodes/88,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/88/transcript,/episodes/88,301,SPA route,no transcript exists
+/89,/episodes/89,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/89,/episodes/89,200,live (current Simplecast site),
+/episodes/89/,/episodes/89,301,wayback,
+/episodes/89-0595be33,/episodes/89,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/89/transcript,/episodes/89,301,SPA route,no transcript exists
+/90,/episodes/90,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/90,/episodes/90,200,live (current Simplecast site),
+/episodes/90/,/episodes/90,301,wayback,
+/episodes/90-361f208e,/episodes/90,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/90/transcript,/episodes/90,301,SPA route,no transcript exists
+/91,/episodes/91,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/91,/episodes/91,200,live (current Simplecast site),
+/episodes/91/,/episodes/91,301,wayback,
+/episodes/91-d724cc65,/episodes/91,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/91/transcript,/episodes/91,301,SPA route,no transcript exists
+/92,/episodes/92,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/92,/episodes/92,200,live (current Simplecast site),
+/episodes/92/,/episodes/92,301,wayback,
+/episodes/92-7787641e,/episodes/92,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/92/transcript,/episodes/92,301,SPA route,no transcript exists
+/93,/episodes/93,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/93,/episodes/93,200,live (current Simplecast site),
+/episodes/93/,/episodes/93,301,wayback,
+/episodes/93-77f59f5d,/episodes/93,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/93/transcript,/episodes/93,301,SPA route,no transcript exists
+/94,/episodes/94,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/94,/episodes/94,200,live (current Simplecast site),
+/episodes/94/,/episodes/94,301,wayback,
+/episodes/94-ae929499,/episodes/94,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/94/transcript,/episodes/94,301,SPA route,no transcript exists
+/95,/episodes/95,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/95,/episodes/95,200,live (current Simplecast site),
+/episodes/95/,/episodes/95,301,wayback,
+/episodes/95-147f5100,/episodes/95,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/95/transcript,/episodes/95,301,SPA route,no transcript exists
+/96,/episodes/96,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/96,/episodes/96,200,live (current Simplecast site),
+/episodes/96/,/episodes/96,301,wayback,
+/episodes/96-5aaff74f,/episodes/96,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/96/transcript,/episodes/96,301,SPA route,no transcript exists
+/97,/episodes/97,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/97,/episodes/97,200,live (current Simplecast site),
+/episodes/97/,/episodes/97,301,wayback,
+/episodes/97-ksP7md8o,/episodes/97,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/97/transcript,/episodes/97,301,SPA route,no transcript exists
+/98,/episodes/98,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/98,/episodes/98,200,live (current Simplecast site),
+/episodes/98/,/episodes/98,301,wayback,
+/episodes/98-a4H0ZL3P,/episodes/98,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/98/transcript,/episodes/98,301,SPA route,no transcript exists
+/99,/episodes/99,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/99,/episodes/99,200,live (current Simplecast site),
+/episodes/99/,/episodes/99,301,wayback,
+/episodes/99-q6AycRtp,/episodes/99,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/99/transcript,/episodes/99,301,SPA route,no transcript exists
+/100,/episodes/100,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/100,/episodes/100,200,live (current Simplecast site),
+/episodes/100/,/episodes/100,301,wayback,
+/episodes/100-a_ef81A0,/episodes/100,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/100/transcript,/episodes/100,301,SPA route,no transcript exists
+/101,/episodes/101,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/101,/episodes/101,200,live (current Simplecast site),
+/episodes/101/,/episodes/101,301,wayback,
+/episodes/101-pHh8EYvU,/episodes/101,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/101/transcript,/episodes/101,301,SPA route,no transcript exists
+/102,/episodes/102,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/102,/episodes/102,200,live (current Simplecast site),
+/episodes/102/,/episodes/102,301,wayback,
+/episodes/102-fnk8fNcD,/episodes/102,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/102/transcript,/episodes/102,301,SPA route,no transcript exists
+/103,/episodes/103,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/103,/episodes/103,200,live (current Simplecast site),
+/episodes/103/,/episodes/103,301,wayback,
+/episodes/103-9RmqZLD_,/episodes/103,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/103/transcript,/episodes/103,301,SPA route,no transcript exists
+/104,/episodes/104,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/104,/episodes/104,200,live (current Simplecast site),
+/episodes/104/,/episodes/104,301,wayback,
+/episodes/104-BdWHTCrd,/episodes/104,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/104/transcript,/episodes/104,301,SPA route,no transcript exists
+/105,/episodes/105,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/105,/episodes/105,200,live (current Simplecast site),
+/episodes/105/,/episodes/105,301,wayback,
+/episodes/105-XdhHgskI,/episodes/105,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/105/transcript,/episodes/105,301,SPA route,no transcript exists
+/106,/episodes/106,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/106,/episodes/106,200,live (current Simplecast site),
+/episodes/106/,/episodes/106,301,wayback,
+/episodes/106-DW1AdYlD,/episodes/106,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/106/transcript,/episodes/106,301,SPA route,no transcript exists
+/107,/episodes/107,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/107,/episodes/107,200,live (current Simplecast site),
+/episodes/107/,/episodes/107,301,wayback,
+/episodes/107-0gCz87ZG,/episodes/107,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/107/transcript,/episodes/107,301,SPA route,no transcript exists
+/108,/episodes/108,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/108,/episodes/108,200,live (current Simplecast site),
+/episodes/108/,/episodes/108,301,wayback,
+/episodes/108-t5ZseGvu,/episodes/108,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/108/transcript,/episodes/108,301,SPA route,no transcript exists
+/109,/episodes/109,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/109,/episodes/109,200,live (current Simplecast site),
+/episodes/109/,/episodes/109,301,wayback,
+/episodes/109-jLFE3Phe,/episodes/109,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/109/transcript,/episodes/109,301,SPA route,no transcript exists
+/110,/episodes/110,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/110,/episodes/110,200,live (current Simplecast site),
+/episodes/110/,/episodes/110,301,wayback,
+/episodes/110-X1swadgC,/episodes/110,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/110/transcript,/episodes/110,301,SPA route,no transcript exists
+/111,/episodes/111,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/111,/episodes/111,200,live (current Simplecast site),
+/episodes/111/,/episodes/111,301,wayback,
+/episodes/111-nwqt_yx9,/episodes/111,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/111/transcript,/episodes/111,301,SPA route,no transcript exists
+/112,/episodes/112,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/112,/episodes/112,200,live (current Simplecast site),
+/episodes/112/,/episodes/112,301,wayback,
+/episodes/112-3zIiPgYH,/episodes/112,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/112/transcript,/episodes/112/transcript,200,live sitemap,transcript page rebuilt
+/episodes/112-3zIiPgYH/transcript,/episodes/112/transcript,301,wayback,
+/113,/episodes/113,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/113,/episodes/113,200,live (current Simplecast site),
+/episodes/113/,/episodes/113,301,wayback,
+/episodes/113-7dkVBC3s,/episodes/113,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/113/transcript,/episodes/113/transcript,200,live sitemap,transcript page rebuilt
+/episodes/113-7dkVBC3s/transcript,/episodes/113/transcript,301,wayback,
+/114,/episodes/114,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/114,/episodes/114,200,live (current Simplecast site),
+/episodes/114/,/episodes/114,301,wayback,
+/episodes/114-RAYmLDAG,/episodes/114,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/114/transcript,/episodes/114/transcript,200,live sitemap,transcript page rebuilt
+/episodes/114-RAYmLDAG/transcript,/episodes/114/transcript,301,wayback,
+/115,/episodes/115,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/115,/episodes/115,200,live (current Simplecast site),
+/episodes/115/,/episodes/115,301,wayback,
+/episodes/115-QAyfO8eN,/episodes/115,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/115/transcript,/episodes/115/transcript,200,live sitemap,transcript page rebuilt
+/episodes/115-QAyfO8eN/transcript,/episodes/115/transcript,301,wayback,
+/116,/episodes/116,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/116,/episodes/116,200,live (current Simplecast site),
+/episodes/116/,/episodes/116,301,wayback,
+/episodes/116-gCLmQ1vp,/episodes/116,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/116/transcript,/episodes/116/transcript,200,live sitemap,transcript page rebuilt
+/episodes/116-gCLmQ1vp/transcript,/episodes/116/transcript,301,wayback,
+/117,/episodes/117,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/117,/episodes/117,200,live (current Simplecast site),
+/episodes/117/,/episodes/117,301,wayback,
+/episodes/117-6_mirYS8,/episodes/117,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/117/transcript,/episodes/117/transcript,200,live sitemap,transcript page rebuilt
+/episodes/117-6_mirYS8/transcript,/episodes/117/transcript,301,wayback,
+/118,/episodes/118,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/118,/episodes/118,200,live (current Simplecast site),
+/episodes/118/,/episodes/118,301,wayback,
+/episodes/118-o6ZbUh5K,/episodes/118,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/118/transcript,/episodes/118/transcript,200,live sitemap,transcript page rebuilt
+/episodes/118-o6ZbUh5K/transcript,/episodes/118/transcript,301,wayback,
+/119,/episodes/119,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/119,/episodes/119,200,live (current Simplecast site),
+/episodes/119/,/episodes/119,301,wayback,
+/episodes/119-vGJqv5dy,/episodes/119,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/119/transcript,/episodes/119/transcript,200,live sitemap,transcript page rebuilt
+/episodes/119-vGJqv5dy/transcript,/episodes/119/transcript,301,wayback,
+/120,/episodes/120,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/120,/episodes/120,200,live (current Simplecast site),
+/episodes/120/,/episodes/120,301,wayback,
+/episodes/120-UX647J_L,/episodes/120,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/120/transcript,/episodes/120/transcript,200,live sitemap,transcript page rebuilt
+/episodes/120-UX647J_L/transcript,/episodes/120/transcript,301,wayback,
+/121,/episodes/121,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/121,/episodes/121,200,live (current Simplecast site),
+/episodes/121/,/episodes/121,301,wayback,
+/episodes/121-Y3_VBKrH,/episodes/121,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/121/transcript,/episodes/121/transcript,200,live sitemap,transcript page rebuilt
+/episodes/121-Y3_VBKrH/transcript,/episodes/121/transcript,301,wayback,
+/122,/episodes/122,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/122,/episodes/122,200,live (current Simplecast site),
+/episodes/122/,/episodes/122,301,wayback,
+/episodes/122-s3UbrNTU,/episodes/122,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/122/transcript,/episodes/122,301,SPA route,no transcript exists
+/123,/episodes/123,301,wayback (Simplecast legacy site 2018-2019),
+/episodes/123,/episodes/123,200,live (current Simplecast site),
+/episodes/123/,/episodes/123,301,wayback,
+/episodes/123-XHRPTLZZ,/episodes/123,301,wayback (Simplecast v2 site 2020-2021),
+/episodes/123/transcript,/episodes/123/transcript,200,live sitemap,transcript page rebuilt
+/episodes/123-XHRPTLZZ/transcript,/episodes/123/transcript,301,wayback,

@@ -1,0 +1,59 @@
+import { resolveHost } from '../shows/index.js';
+import { buildFeed } from './feed.js';
+import { sitemap, robots } from './seo.js';
+import { serveMedia } from './media.js';
+import { legacyQueryRedirect } from './redirects.js';
+import { listEpisodes } from './db.js';
+
+const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
+
+// Everything that is not an HTML page: host resolution, https, apex redirect, R2 media, method check,
+// ?p=N redirects, the RSS feed, robots.txt and sitemap.xml. Returns a Response, or null when the request
+// is for an HTML route, which the Worker entry (src/worker.js) then hands to Astro.
+// This is the pre-Astro src/index.js with only the HTML branches removed; the code paths are unchanged.
+export async function handleEdge(request, bindings, ctx) {
+  const url = new URL(request.url);
+  const host = resolveHost(url.hostname);
+  if (!host) return new Response('Unknown host', { status: 404 });
+  const { show, env, role } = host;
+
+  if (url.protocol === 'http:') { url.protocol = 'https:'; return redirect(url.toString()); }
+  if (role === 'redirect-apex') return redirect(`${env.siteOrigin}${url.pathname}${url.search}`);
+
+  const isMediaHost = role === 'media';
+  const mediaPrefix = new URL(env.mediaOrigin).pathname.replace(/\/$/, '');
+  if (isMediaHost || (role === 'site+media' && mediaPrefix && url.pathname.startsWith(mediaPrefix + '/'))) {
+    const key = decodeURIComponent(url.pathname.slice(isMediaHost ? 1 : mediaPrefix.length + 1));
+    if (!key.startsWith(show.r2Prefix)) return new Response('Not found', { status: 404 });
+    return serveMedia(request, bindings, ctx, key);
+  }
+  if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405 });
+
+  const p = url.pathname;
+  const q = legacyQueryRedirect(url);
+  if (q) return redirect(q.location, q.status);
+
+  if (p === show.feedPath) {
+    const eps = await listEpisodes(bindings.DB, show.id, { full: true });
+    const xml = new TextEncoder().encode(buildFeed(show, env, eps, { lastBuildDate: show.feedUpdatedAt }));
+    const digest = await crypto.subtle.digest('SHA-256', xml);
+    const etag = '"' + [...new Uint8Array(digest)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('') + '"';
+    const headers = { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=900', 'access-control-allow-origin': '*', etag, 'last-modified': new Date(show.feedUpdatedAt).toUTCString(), 'content-length': String(xml.byteLength) };
+    const inm = (request.headers.get('if-none-match') || '').split(',').map((t) => t.trim().replace(/^W\//, '').replace(/-gz"$/, '"'));
+    if (inm.includes(etag)) {
+      const { 'content-length': _cl, ...h304 } = headers;
+      return new Response(null, { status: 304, headers: h304 });
+    }
+    headers.vary = 'Accept-Encoding';
+    // Pre-compress so the response keeps an exact Content-Length (some podcast apps rely on it).
+    if (/\bgzip\b/.test(request.headers.get('accept-encoding') || '')) {
+      const gz = new Uint8Array(await new Response(new Blob([xml]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer());
+      return new Response(request.method === 'HEAD' ? null : gz, { headers: { ...headers, etag: etag.replace(/"$/, '-gz"'), 'content-encoding': 'gzip', 'content-length': String(gz.byteLength) }, encodeBody: 'manual' });
+    }
+    return new Response(request.method === 'HEAD' ? null : xml, { headers });
+  }
+  if (p === '/robots.txt') return new Response(robots(show, env), { headers: { 'content-type': 'text/plain' } });
+
+  if (p === '/sitemap.xml') return new Response(sitemap(show, env, await listEpisodes(bindings.DB, show.id)), { headers: { 'content-type': 'application/xml; charset=utf-8' } });
+  return null;
+}

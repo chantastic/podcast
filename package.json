@@ -1,0 +1,20 @@
+{
+  "name": "podcast-host",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro build && wrangler dev -c dist/server/wrangler.json",
+    "deploy": "astro build && wrangler deploy",
+    "feed:production": "node scripts/build-feed.mjs reactpodcast production > feeds/reactpodcast.production.xml",
+    "feed:staging": "node scripts/build-feed.mjs reactpodcast staging > feeds/reactpodcast.staging.xml",
+    "test": "node --test test/*.mjs && vitest run"
+  },
+  "devDependencies": {
+    "@astrojs/cloudflare": "^14.4.9",
+    "astro": "^7.4.13",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.1"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "Literal string replacements applied to show-notes HTML at import time. The untouched originals stay in the Simplecast archive.",
+  "41": [{ "field": ["descriptionHtml", "contentHtml"], "find": "href=\"@babel/preset-typescript\"", "replace": "href=\"https://www.npmjs.com/package/@babel/preset-typescript\"", "why": "relative link in the original notes (broken on any site)" }]
+}

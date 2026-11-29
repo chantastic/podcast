@@ -1,0 +1,20 @@
+import { esc } from './xml.js';
+import { episodePath } from './urls.js';
+
+// sitemap.xml and robots.txt (served by src/edge.js, unchanged from the pre-Astro renderer).
+export function sitemap(show, env, episodes) {
+  const base = env.siteOrigin;
+  const urls = [
+    { loc: `${base}/`, lastmod: episodes[0]?.publishedAt },
+    { loc: `${base}/episodes`, lastmod: episodes[0]?.publishedAt },
+    ...episodes.flatMap((e) => [
+      { loc: `${base}${episodePath(e)}`, lastmod: e.publishedAt },
+      ...(e.transcriptHtml ? [{ loc: `${base}${episodePath(e)}/transcript`, lastmod: e.publishedAt }] : []),
+    ]),
+  ];
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod.slice(0, 10)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
+}
+
+export function robots(show, env) {
+  return env.indexable ? `User-agent: *\nAllow: /\nSitemap: ${env.siteOrigin}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n';
+}
