@@ -117,8 +117,14 @@ describe('people and sponsors', () => {
     expect(ep1).toContain('https://reactnative.dev/docs/components-and-apis');
     expect(ep1).not.toContain('facebook.github.io/react-native');
     const ep69 = await (await render(EpisodePage, 'production', '/episodes/69')).text();
-    expect(ep69).toContain('https://www.youtube.com/watch?v=9JZHodNR184');
-    expect(ep69).not.toContain('event.html?frank');
+    expect(ep69).toContain('https://conf2019.reactjs.org/event.html?frank');
+    expect(ep69).not.toContain('https://www.youtube.com/watch?v=9JZHodNR184');
+    expect(ep69).not.toContain('https://conf.reactjs.org/event.html?frank');
+    const ep120 = await (await render(EpisodePage, 'production', '/episodes/120')).text();
+    expect(ep120).toContain('https://conf2017.reactjs.org');
+    expect(ep120).not.toContain('web.archive.org/web/20200208101702');
+    expect(ep120).toContain('https://conf2015.reactjs.org');
+    expect(ep120).not.toContain('conf2015.reactjs.org/schedule.html');
   });
 
   test('Chris Sev and swyx use the approved display names; the old Chris slug redirects', async () => {
