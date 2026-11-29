@@ -13,6 +13,7 @@ import PersonPage from '../src/pages/people/[slug].astro';
 import SponsorsPage from '../src/pages/sponsors/index.astro';
 import SponsorPage from '../src/pages/sponsors/[slug].astro';
 import { onRequest } from '../src/middleware.js';
+import { env } from 'cloudflare:workers'; // in-memory D1 (test/support)
 
 // Golden files in test/fixtures/pages. First rendered by the pre-Astro src/render.js; refreshed for the
 // chantastic.fm move with `UPDATE_FIXTURES=1 npx vitest run test/pages.test.js` (review the git diff).
@@ -187,6 +188,22 @@ describe('fallbacks keep the pre-Astro routing', () => {
       expect(res.headers.get('location')).toBe(location);
       expect(res.headers.get('cache-control')).toBe('public, max-age=86400');
     }
+  });
+
+  // Short links (/N) are resolved from D1 episode numbers at request time, not a hardcoded list.
+  test('a newly added episode number gets a short link with no config change', async () => {
+    expect((await render(CatchAllPage, 'production', '/124')).status).toBe(404);
+    await env.DB.prepare(`INSERT INTO episodes
+      (show_id, number, guid, title, pub_date, published_at, duration, duration_seconds, audio_key, audio_bytes, audio_type, slug)
+      VALUES ('reactpodcast', 124, 'test-short-link-124', '124: Test', 'Thu, 01 Jan 2026 00:00:00 +0000', '2026-01-01T00:00:00Z', '00:01:00', 60, 'reactpodcast/audio/124.mp3', 1, 'audio/mpeg', '124')`).run();
+    try {
+      const res = await render(CatchAllPage, 'production', '/124');
+      expect(res.status).toBe(301);
+      expect(res.headers.get('location')).toBe('/episodes/124');
+    } finally {
+      await env.DB.prepare("DELETE FROM episodes WHERE show_id = 'reactpodcast' AND guid = 'test-short-link-124'").run();
+    }
+    expect((await render(CatchAllPage, 'production', '/124')).status).toBe(404);
   });
 });
 
