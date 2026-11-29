@@ -490,9 +490,18 @@
         "descriptionHtml",
         "contentHtml"
       ],
-      "find": "href=\"https://conf2017.reactjs.org\"",
-      "replace": "href=\"https://web.archive.org/web/20200208101702/http://conf2017.reactjs.org/\"",
-      "why": "dead React Conf 2017 site; no 200 HTML snapshot exists (SPA shell was served/captured as 404). Closest archived shell around the episode date, with assets also in Wayback."
+      "find": "href=\"https://web.archive.org/web/20200208101702/http://conf2017.reactjs.org/\"",
+      "replace": "href=\"https://conf2017.reactjs.org\"",
+      "why": "restore official React Conf 2017 site listed on conf.react.dev (renders in a browser despite HTTP 404)"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf2015.reactjs.org/schedule.html\"",
+      "replace": "href=\"https://conf2015.reactjs.org\"",
+      "why": "conf.react.dev lists the 2015 year archive homepage, matching the other year links in this list"
     }
   ],
   "122": [
@@ -585,9 +594,18 @@
         "descriptionHtml",
         "contentHtml"
       ],
+      "find": "href=\"https://www.youtube.com/watch?v=9JZHodNR184\"",
+      "replace": "href=\"https://conf2019.reactjs.org/event.html?frank\"",
+      "why": "2019 archive talk page listed from conf.react.dev (conf2019.reactjs.org) covers this talk; used instead of the YouTube substitute"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
       "find": "href=\"https://conf.reactjs.org/event.html?frank\"",
-      "replace": "href=\"https://www.youtube.com/watch?v=9JZHodNR184\"",
-      "why": "dead React Conf 2019 event page; official recording of the same talk (Frank Yan)"
+      "replace": "href=\"https://conf2019.reactjs.org/event.html?frank\"",
+      "why": "same talk page on the 2019 year archive; original conf.reactjs.org/event.html?frank is a 404 on the 2021 site (raw-import form)"
     }
   ],
   "73": [
@@ -619,6 +637,59 @@
       "find": "href=\"https://facebook.github.io/react-native/docs/getting-started\"",
       "replace": "href=\"https://reactnative.dev/docs/getting-started\"",
       "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf.reactjs.org\"",
+      "replace": "href=\"https://conf2019.reactjs.org\"",
+      "why": "conf.react.dev lists conf2019.reactjs.org as the 2019 archive; conf.reactjs.org is now the 2021 site"
+    }
+  ],
+  "29": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf.reactjs.org\"",
+      "replace": "href=\"https://conf2018.reactjs.org\"",
+      "why": "conf.react.dev lists conf2018.reactjs.org as the 2018 archive; conf.reactjs.org is now the 2021 site"
+    }
+  ],
+  "36": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf.reactjs.org\"",
+      "replace": "href=\"https://conf2018.reactjs.org\"",
+      "why": "conf.react.dev lists conf2018.reactjs.org as the 2018 archive; conf.reactjs.org is now the 2021 site"
+    }
+  ],
+  "37": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf.reactjs.org\"",
+      "replace": "href=\"https://conf2018.reactjs.org\"",
+      "why": "conf.react.dev lists conf2018.reactjs.org as the 2018 archive; conf.reactjs.org is now the 2021 site"
+    }
+  ],
+  "59": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf.reactjs.org\"",
+      "replace": "href=\"https://conf2019.reactjs.org\"",
+      "why": "conf.react.dev lists conf2019.reactjs.org as the 2019 archive; conf.reactjs.org is now the 2021 site"
     }
   ]
 }
