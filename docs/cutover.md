@@ -8,7 +8,7 @@ Production feed (after step 3): https://reactpodcast.com/feed.xml
       per-episode, listening methods, locations). Analytics do not transfer and may disappear once the 301 is set.
 - [ ] **Decide the owner email.** The feed reuses Simplecast's `itunes:owner` = **Spec / shows@spec.fm**.
       Spotify, YouTube and Podcast Index verification codes go to this address. If Chan can't read shows@spec.fm,
-      change `owner` in shows/reactpodcast.json (e.g. hi@chan.dev) and redeploy *before* step 4.
+      change `owner` in shows/reactpodcast.json (e.g. hi@chan.dev) and redeploy (`npm run deploy`) *before* step 4.
 - [ ] Confirm Chan still has access to Apple Podcasts Connect for show id 1341969432 (it may live under Spec's account).
 - [ ] Approve the feed (feed-rebuild/diff-production-vs-simplecast.txt) and the redirect table (docs/redirects.csv).
 
@@ -32,7 +32,7 @@ Current records (recreate first so nothing breaks while nameservers propagate):
 - [ ] Workers → podcast-host → Settings → Domains & Routes → add **Custom Domains**:
       `reactpodcast.com`, `www.reactpodcast.com`, `media.reactpodcast.com`
       (Cloudflare creates the proxied records and certificates; equivalently add
-      `"routes": [{"pattern":"reactpodcast.com","custom_domain":true}, …]` to wrangler.jsonc and deploy).
+      `"routes": [{"pattern":"reactpodcast.com","custom_domain":true}, …]` to wrangler.jsonc and `npm run deploy`).
 - [ ] SSL/TLS → Edge Certificates → **Always Use HTTPS: on**.
 - [ ] Verify: `curl -I https://reactpodcast.com/feed.xml` (200, rss), `curl -I -H 'Range: bytes=0-99' https://media.reactpodcast.com/reactpodcast/audio/001.mp3` (206),
       second request shows `cf-cache-status: HIT`, `https://www.reactpodcast.com/episodes/1` → 301, `https://reactpodcast.com/42` → 301 `/episodes/42`.
