@@ -20,6 +20,22 @@ test('feed keeps every GUID, pubDate, title and duration verbatim', () => {
   assert.equal((xml.match(/<item>/g) || []).length, eps.length);
 });
 
+test('channel copy, subtitle, keywords, Technology category and itunes:block stay as configured', () => {
+  const blocked = { ...env, block: !show.environments.production.indexable };
+  const xml = buildFeed(show, blocked, eps);
+  const line = 'Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.';
+  const channel = xml.slice(0, xml.indexOf('<item>'));
+  assert.equal(show.environments.production.indexable, false);
+  assert.equal(show.environments.staging.indexable, false);
+  assert.ok(channel.includes(`<description>${line}</description>`));
+  assert.ok(channel.includes(`<itunes:summary>${line}</itunes:summary>`));
+  assert.ok(channel.includes(`<itunes:subtitle>${line}</itunes:subtitle>`));
+  assert.ok(channel.includes('<itunes:keywords>AI, Software, Hardware, Content Creation, React, React Podcast, JavaScript, Programming</itunes:keywords>'));
+  assert.ok(channel.includes('<itunes:category text="Technology"/>'));
+  assert.ok(channel.includes('<itunes:block>yes</itunes:block>'));
+  assert.equal((channel.match(/<itunes:subtitle>/g) || []).length, 1);
+});
+
 test('legacy URLs redirect to episode pages', () => {
   const nums = new Set(eps.map((e) => e.number));
   assert.deepEqual(legacyRedirect(show, '/42', nums), { location: '/episodes/42', status: 301 });

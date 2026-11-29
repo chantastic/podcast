@@ -1,8 +1,9 @@
 {
   "id": "reactpodcast",
   "title": "chantastic.fm",
-  "description": "Conversations about React with your favorite developers.",
-  "summary": "Conversations about React with your favorite developers.",
+  "description": "Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.",
+  "summary": "Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.",
+  "subtitle": "Chats with the best people in tech, hosted by chantastic. Formerly React Podcast.",
   "author": "Michael Chan",
   "owner": {
     "name": "Spec",
@@ -17,7 +18,7 @@
       "text": "Technology"
     }
   ],
-  "keywords": "React, ReactJS, React Native, JavaScript, Web Development, Programming, Coding, Software Development, Frontend",
+  "keywords": "AI, Software, Hardware, Content Creation, React, React Podcast, JavaScript, Programming",
   "podcastGuid": "8c5ef15f-90a8-5bfd-a70e-2dcbd04f1231",
   "image": {
     "key": "reactpodcast/artwork/show-3000x3000.jpg",
