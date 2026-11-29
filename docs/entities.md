@@ -28,7 +28,9 @@ python3 scripts/seed-entities.py reactpodcast --replace > entities.sql  # JSON w
 npx wrangler d1 execute podcast-host --remote --file entities.sql
 ```
 Inputs: roles come from `guests.json` (host/cohosts → host, guests → guest); links from the "Name — Twitter, GitHub,
-Website" lines in the show notes; sponsors from the Sponsor sections. Hand decisions live in
+Website" lines in the show notes; sponsors from the Sponsor sections (any spelling or level: `<h2>Sponser</h2>`,
+`## Sponsers`, `<h3>Sponsor</h3>`, "Sponsored By:", "Thank you to our sponsor: …"), or, when an episode has no such
+heading, from an `<h3>` naming a known sponsor whose block links to it (flagged for review). Hand decisions live in
 `data/<show>/entities-overrides.json` (aliases, canonical names, organisations that are not people, bad links,
 sponsor patterns, promos that are not sponsors). Existing slugs in entities.json are kept on regeneration.
 Everything the script could not decide is listed under `review` in entities.json.

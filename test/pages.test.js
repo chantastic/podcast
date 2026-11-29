@@ -79,6 +79,13 @@ describe('people and sponsors', () => {
     expect(ep13).toContain('Hosted by <a href="/people/michael-jackson">Michael Jackson</a> and <a href="/people/michael-chan">Michael Chan</a>');
   });
 
+  test('sponsor headings in any spelling are credited (ep 63 "## Sponsers", ep 99 <h3>Sponsor</h3>)', async () => {
+    const html = await (await render(SponsorPage, 'production', '/sponsors/level-up-tutorials')).text();
+    expect(html).toContain('<a href="/episodes/63">');
+    expect(html).toContain('<a href="/episodes/65">');
+    expect(await (await render(EpisodePage, 'production', '/episodes/99')).text()).toContain('Sponsored by <a href="/sponsors/infinite-red">Infinite Red</a>');
+  });
+
   test('person pages carry only durable data: name, personal links, episodes', async () => {
     const html = await (await render(PersonPage, 'production', '/people/michael-chan')).text();
     expect(html).toContain('<h1>Michael Chan</h1>');

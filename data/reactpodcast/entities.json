@@ -3013,6 +3013,18 @@
       "position": 1
     },
     {
+      "episode": 63,
+      "guid": "4edc0fe7-2671-4b84-b44c-3420613b240e",
+      "sponsor": "level-up-tutorials",
+      "position": 0
+    },
+    {
+      "episode": 63,
+      "guid": "4edc0fe7-2671-4b84-b44c-3420613b240e",
+      "sponsor": "g2i",
+      "position": 1
+    },
+    {
       "episode": 64,
       "guid": "75a79578-bfd2-460e-8f90-f694b9949ab9",
       "sponsor": "linode",
@@ -3118,6 +3130,18 @@
       "episode": 72,
       "guid": "4357db5e-0c28-4762-a6cd-9ba4dee7229e",
       "sponsor": "clubhouse",
+      "position": 1
+    },
+    {
+      "episode": 73,
+      "guid": "dc1f412e-e108-4497-9c62-a152c21a488a",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 73,
+      "guid": "dc1f412e-e108-4497-9c62-a152c21a488a",
+      "sponsor": "infinite-red",
       "position": 1
     },
     {
@@ -3237,6 +3261,12 @@
     {
       "episode": 98,
       "guid": "26ac6fb5-e3ae-45a4-a108-e902fc869258",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 99,
+      "guid": "083c1020-7816-4389-9431-b2120c05e4a6",
       "sponsor": "infinite-red",
       "position": 0
     },
@@ -3671,6 +3701,16 @@
       "kind": "sponsor",
       "episode": 66,
       "text": "unrecognised item in Sponsors section: \"Get 15% off React Day Berlin\""
+    },
+    {
+      "kind": "sponsor",
+      "episode": 73,
+      "text": "G2i credited from a sponsor read with no Sponsors heading (\"<h3>G2i</h3>\")"
+    },
+    {
+      "kind": "sponsor",
+      "episode": 73,
+      "text": "Infinite Red credited from a sponsor read with no Sponsors heading (\"<h3>Infinite Red</h3>\")"
     },
     {
       "kind": "sponsor",
