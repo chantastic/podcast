@@ -1,4 +1,195 @@
 {
-  "_comment": "Literal string replacements applied to show-notes HTML at import time. The untouched originals stay in the Simplecast archive.",
-  "41": [{ "field": ["descriptionHtml", "contentHtml"], "find": "href=\"@babel/preset-typescript\"", "replace": "href=\"https://www.npmjs.com/package/@babel/preset-typescript\"", "why": "relative link in the original notes (broken on any site)" }]
+  "_comment": "Literal string replacements applied at import (scripts/import-simplecast.py) and again, idempotently, by scripts/normalize-episode-data.py. The untouched originals stay in the Simplecast archive. Structural heading normalisation and http→https upgrades live in the normalize script, not here. Never list title or itunesTitle — those are feed identity fields.",
+  "41": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"@babel/preset-typescript\"",
+      "replace": "href=\"https://www.npmjs.com/package/@babel/preset-typescript\"",
+      "why": "relative link in the original notes (broken on any site)"
+    }
+  ],
+  "18": [
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Nikolai Tillman",
+      "replace": "Nikolai Tillmann",
+      "why": "misspelling of the guest's name (title already has Tillmann)"
+    }
+  ],
+  "35": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://mattperry.photography\">Github</a>, <a href=\"https://github.com/InventingWithMonster\">Website</a>",
+      "replace": "<a href=\"https://github.com/InventingWithMonster\">GitHub</a>, <a href=\"https://mattperry.photography\">Website</a>",
+      "why": "GitHub and Website labels were swapped"
+    }
+  ],
+  "49": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://twitter.com/mweststrate\"",
+      "replace": "href=\"https://twitter.com/stolinski\"",
+      "why": "Scott Tolinski's Twitter was pasted as Michel Weststrate's handle"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Level Up Totorials",
+      "replace": "Level Up Tutorials",
+      "why": "typo"
+    }
+  ],
+  "50": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"\">How to Build a Magical Living Room by Saron Yitbarek</a>",
+      "replace": "<a href=\"https://www.youtube.com/watch?v=nOscsODuol4\">How to Build a Magical Living Room by Saron Yitbarek</a>",
+      "why": "empty href; official RubyConf 2018 keynote recording"
+    }
+  ],
+  "51": [
+    {
+      "field": [
+        "summary",
+        "subtitle",
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Michel Westrate wants",
+      "replace": "Michel Weststrate wants",
+      "why": "misspelling of the guest's name (title typo is listed for review, not changed)"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Michel Westrate —",
+      "replace": "Michel Weststrate —",
+      "why": "misspelling of the guest's name in the Featuring line"
+    }
+  ],
+  "63": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "web developmer",
+      "replace": "web developer",
+      "why": "typo"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "using using",
+      "replace": "using",
+      "why": "doubled word"
+    }
+  ],
+  "77": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://github.com/leebyron\">Website</a>, <a href=\"https://leebyron.com\">GitHub</a>",
+      "replace": "<a href=\"https://github.com/leebyron\">GitHub</a>, <a href=\"https://leebyron.com\">Website</a>",
+      "why": "GitHub and Website labels were swapped"
+    }
+  ],
+  "95": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://mastery.games/\">Twitter</a>",
+      "replace": "<a href=\"https://twitter.com/geddski\">Twitter</a>",
+      "why": "links list labelled Twitter but pointed at mastery.games"
+    }
+  ],
+  "99": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "join us a donating",
+      "replace": "join us in donating",
+      "why": "typo"
+    }
+  ],
+  "121": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Tim Neutkens — <a href=\"https://twitter.com/timneutkens\">Twitter</a>, <a href=\"https://github.com/tylermcginnis\">GitHub</a>",
+      "replace": "Tim Neutkens — <a href=\"https://twitter.com/timneutkens\">Twitter</a>, <a href=\"https://github.com/timneutkens\">GitHub</a>",
+      "why": "Tim's and Chan's GitHub URLs were swapped"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/timneutkens\">GitHub</a>",
+      "replace": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/chantastic\">GitHub</a>",
+      "why": "Tim's and Chan's GitHub URLs were swapped"
+    }
+  ],
+  "14": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://github.com/hshoff/vx\">GitHub</a>",
+      "replace": "href=\"https://github.com/hshoff\">GitHub</a>",
+      "why": "GitHub label pointed at the vx repo; use the profile (the vx repo link in the list stays)"
+    }
+  ],
+  "71": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://twitter.com/en_js?lang=en\"",
+      "replace": "href=\"https://twitter.com/en_js\"",
+      "why": "tracking query on the Twitter profile URL"
+    }
+  ],
+  "118": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://gist.github.com/jcreighton\"",
+      "replace": "href=\"https://github.com/jcreighton\"",
+      "why": "GitHub label pointed at a gist; use the profile"
+    }
+  ]
 }
