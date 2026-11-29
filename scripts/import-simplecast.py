@@ -85,6 +85,18 @@ def main(show, feed, api_dir=None):
                     else:
                         assert find in src, (e['number'], f)
                         e[f] = src.replace(find, repl)
+    titles_path = f'data/{show}/title-fixes.json'
+    if os.path.exists(titles_path):
+        titles = json.load(open(titles_path))
+        for e in out:
+            fx = titles.get(str(e['number']))
+            if not fx:
+                continue
+            for f in ('title', 'itunesTitle'):
+                if e[f] == fx['from']:
+                    e[f] = fx['to']
+                elif e[f] != fx['to']:
+                    raise SystemExit(f"title-fixes.json episode {e['number']} {f} is {e[f]!r}, expected {fx['from']!r} or {fx['to']!r}")
     out.sort(key=lambda e: e['number'])
     os.makedirs(f'data/{show}', exist_ok=True)
     json.dump(out, open(f'data/{show}/episodes.json', 'w'), indent=1, ensure_ascii=False)

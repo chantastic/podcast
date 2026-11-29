@@ -1,0 +1,18 @@
+{
+  "_comment": "Chan-approved corrections to episode title and itunes:title only. scripts/diff-feed.py treats these exact diffs as expected; every other must-match field (GUID, pubDate, duration, enclosure) must still be identical. GUIDs are never changed. Applied at import by scripts/import-simplecast.py.",
+  "47": {
+    "from": "47: Develop Your Career with Kent C Dodds",
+    "to": "47: Develop Your Career with Kent C. Dodds",
+    "why": "period in Kent C. Dodds, to match episodes 21 and 112"
+  },
+  "51": {
+    "from": "51: Michel Westrate Wants You To Stop Writing State Reducers",
+    "to": "51: Michel Weststrate Wants You To Stop Writing State Reducers",
+    "why": "misspelling of Michel Weststrate"
+  },
+  "120": {
+    "from": "120: Tyler Mcginnis on ui.dev and Early React",
+    "to": "120: Tyler McGinnis on ui.dev and Early React",
+    "why": "capitalization of McGinnis"
+  }
+}

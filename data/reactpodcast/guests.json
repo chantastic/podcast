@@ -1472,7 +1472,7 @@
     "episode": 47,
     "slug": "47",
     "guid": "0fcfb302-a1c9-4f63-94f9-678cd16512ed",
-    "title": "47: Develop Your Career with Kent C Dodds",
+    "title": "47: Develop Your Career with Kent C. Dodds",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -1481,7 +1481,7 @@
     ],
     "guest_source": "featuring",
     "title_guests": [
-      "Kent C Dodds"
+      "Kent C. Dodds"
     ],
     "featuring_raw": [
       "Kent C. Dodds",
@@ -1601,7 +1601,7 @@
     "episode": 51,
     "slug": "51",
     "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
-    "title": "51: Michel Westrate Wants You To Stop Writing State Reducers",
+    "title": "51: Michel Weststrate Wants You To Stop Writing State Reducers",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -3714,7 +3714,7 @@
     "episode": 120,
     "slug": "120",
     "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
-    "title": "120: Tyler Mcginnis on ui.dev and Early React",
+    "title": "120: Tyler McGinnis on ui.dev and Early React",
     "host": "Michael Chan",
     "host_source": "featuring_plus_era",
     "cohosts": [],
@@ -3723,7 +3723,7 @@
     ],
     "guest_source": "featuring",
     "title_guests": [
-      "Tyler Mcginnis"
+      "Tyler McGinnis"
     ],
     "featuring_raw": [
       "Tyler McGinnis",
