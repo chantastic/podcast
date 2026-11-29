@@ -6,10 +6,9 @@ Production feed (after step 3): https://reactpodcast.com/feed.xml
 ## 0. Before anything
 - [ ] **Export Simplecast analytics** (Simplecast → React Podcast → Analytics → export CSVs for all-time downloads,
       per-episode, listening methods, locations). Analytics do not transfer and may disappear once the 301 is set.
-- [ ] **Decide the owner email.** The feed reuses Simplecast's `itunes:owner` = **Spec / shows@spec.fm**.
-      Spotify, YouTube and Podcast Index verification codes go to this address. If Chan can't read shows@spec.fm,
-      change `owner` in shows/reactpodcast.json (e.g. hi@chan.dev) and redeploy (`npm run deploy`) *before* step 4.
+- [x] **Owner email decided:** `itunes:owner` email is **hi+podcast@chan.dev** (set in `shows/reactpodcast.json`). Per-episode `<author>` still carries Simplecast's shows@spec.fm.
 - [ ] Confirm Chan still has access to Apple Podcasts Connect for show id 1341969432 (it may live under Spec's account).
+- [ ] **Ask Spec to hand Apple Podcasts Connect back to Chan** (before the Simplecast 301): Spec adds Chan's Apple ID as an Admin on the show's provider in Podcasts Connect (Users and Roles), or transfers the show to Chan's own provider. Draft email in `docs/spec-apple-connect-email.md`.
 - [ ] Approve the feed (feed-rebuild/diff-production-vs-simplecast.txt) and the redirect table (docs/redirects.csv).
 
 ## 1. Move DNS for reactpodcast.com to Cloudflare (DNS change — needs approval)
