@@ -8,6 +8,10 @@ import EpisodesPage from '../src/pages/episodes/index.astro';
 import EpisodePage from '../src/pages/episodes/[slug].astro';
 import TranscriptPage from '../src/pages/episodes/[slug]/transcript.astro';
 import CatchAllPage from '../src/pages/[...path].astro';
+import PeoplePage from '../src/pages/people/index.astro';
+import PersonPage from '../src/pages/people/[slug].astro';
+import SponsorsPage from '../src/pages/sponsors/index.astro';
+import SponsorPage from '../src/pages/sponsors/[slug].astro';
 import { onRequest } from '../src/middleware.js';
 
 // Golden files in test/fixtures/pages. First rendered by the pre-Astro src/render.js; refreshed for the
@@ -39,6 +43,11 @@ for (const envName of ['staging', 'production']) {
       ['episode-112', EpisodePage, '/episodes/112'],
       ['episode-123', EpisodePage, '/episodes/123'],
       ['transcript-112', TranscriptPage, '/episodes/112/transcript'],
+      ['people', PeoplePage, '/people'],
+      ['person-michael-chan', PersonPage, '/people/michael-chan'],
+      ['person-cassidy-williams', PersonPage, '/people/cassidy-williams'],
+      ['sponsors', SponsorsPage, '/sponsors'],
+      ['sponsor-infinite-red', SponsorPage, '/sponsors/infinite-red'],
     ])('%s', async (name, Page, path) => {
       const res = await render(Page, envName, path);
       expect(res.status).toBe(200);
@@ -54,6 +63,36 @@ for (const envName of ['staging', 'production']) {
     });
   });
 }
+
+describe('people and sponsors', () => {
+  test.each([
+    [PersonPage, '/people/no-such-person'], [PersonPage, '/people/Michael-Chan'], [SponsorPage, '/sponsors/no-such-sponsor'],
+  ])('unknown slug %s is a 404', async (Page, path) => {
+    expect((await render(Page, 'production', path)).status).toBe(404);
+  });
+
+  test('episode pages link hosts, guests and sponsors in show-note order', async () => {
+    const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
+    expect(html).toContain('Hosted by <a href="/people/michael-chan">Michael Chan</a> · With <a href="/people/cassidy-williams">Cassidy Williams</a>');
+    expect(html).toContain('Sponsored by <a href="/sponsors/retool">Retool</a> and <a href="/sponsors/honeybadger">Honeybadger</a>');
+    const ep13 = await (await render(EpisodePage, 'production', '/episodes/13')).text();
+    expect(ep13).toContain('Hosted by <a href="/people/michael-jackson">Michael Jackson</a> and <a href="/people/michael-chan">Michael Chan</a>');
+  });
+
+  test('person pages carry only durable data: name, personal links, episodes', async () => {
+    const html = await (await render(PersonPage, 'production', '/people/michael-chan')).text();
+    expect(html).toContain('<h1>Michael Chan</h1>');
+    expect(html).toContain('<a href="https://chan.dev" rel="me noopener">Website</a>');
+    expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
+    expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/people/michael-chan">');
+  });
+
+  test('every person and sponsor in entities.json has a page', async () => {
+    const ents = JSON.parse(readFileSync(new URL('../data/reactpodcast/entities.json', import.meta.url)));
+    for (const p of ents.people) expect((await render(PersonPage, 'production', `/people/${p.slug}`)).status, p.slug).toBe(200);
+    for (const s of ents.sponsors) expect((await render(SponsorPage, 'production', `/sponsors/${s.slug}`)).status, s.slug).toBe(200);
+  });
+});
 
 describe('robots: staging and chantastic.fm stay noindex until the cutover is approved', () => {
   test.each(['staging', 'production'])('%s meta robots', async (envName) => {

@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { episodePath, personPath, fmtDate, canonicalOrigin, LINK_LABELS } from '../site.js';
+const { show, env, person } = Astro.props;
+const links = Object.entries(LINK_LABELS).filter(([k]) => person.links[k]).map(([k, label]) => ({ label, url: person.links[k] }));
+const ld = { '@type': 'Person', '@id': `${canonicalOrigin(show)}${personPath(person)}`, name: person.name, url: `${canonicalOrigin(show)}${personPath(person)}`, sameAs: links.map((l) => l.url) };
+const n = person.episodes.length;
+---
+<Layout show={show} env={env} title={`${person.name} | ${show.title}`} description={`${person.name} on ${n} episode${n === 1 ? '' : 's'} of ${show.title}.`} path={personPath(person)} ld={ld}>
+<h1>{person.name}</h1>
+{links.length > 0 && <nav class="sub">{links.map((l) => <a href={l.url} rel="me noopener">{l.label}</a>)}</nav>}
+<h2>Episodes</h2>
+<ol class="eps">{person.episodes.map((e) => <li><a href={episodePath(e)}>{e.title}</a><div class="meta">{e.role === 'host' ? 'Host' : 'Guest'} · {fmtDate(e.publishedAt)} · {e.duration}</div></li>)}</ol>
+<p><a href="/people">All people →</a></p>
+</Layout>

@@ -1,0 +1,126 @@
+{
+  "_comment": "Curation rules for scripts/extract-entities.py (show-specific). Roles and name corrections come from data/reactpodcast/guests.json (transcripts pipeline, GLI-22); this file adds what that list doesn't cover.",
+  "aliases": {
+    "michael-chan": [
+      "chantastic",
+      "Chantastic"
+    ],
+    "shawn-wang": [
+      "swyx",
+      "Shawn Swyx Wang",
+      "swyx (Shawn Wang)"
+    ]
+  },
+  "notPeople": [
+    "Level Up Tutorials",
+    "CodeNewbie",
+    "Codeland",
+    "chromatic"
+  ],
+  "dropLinks": [
+    {
+      "episode": 49,
+      "name": "Scott Tolinski",
+      "url": "https://twitter.com/mweststrate",
+      "why": "handle belongs to Michel Weststrate (episode 51); likely a copy-paste error"
+    },
+    {
+      "episode": 121,
+      "name": "Tim Neutkens",
+      "url": "https://github.com/tylermcginnis",
+      "why": "swapped in episode 121 notes (Tim's GitHub is timneutkens, as in episode 53)"
+    },
+    {
+      "episode": 121,
+      "name": "chantastic",
+      "url": "https://github.com/timneutkens",
+      "why": "swapped in episode 121 notes (Chan's GitHub is chantastic)"
+    }
+  ],
+  "sponsors": [
+    {
+      "slug": "infinite-red",
+      "name": "Infinite Red",
+      "match": "infinite\\.red|Infinite Red"
+    },
+    {
+      "slug": "linode",
+      "name": "Linode",
+      "match": "linode\\.com|Linode"
+    },
+    {
+      "slug": "g2i",
+      "name": "G2i",
+      "match": "g2i\\.co|G2i"
+    },
+    {
+      "slug": "gitprime",
+      "name": "GitPrime",
+      "match": "GitPrime|gitprime"
+    },
+    {
+      "slug": "toptal",
+      "name": "Toptal",
+      "match": "toptal\\.com|Toptal"
+    },
+    {
+      "slug": "level-up-tutorials",
+      "name": "Level Up Tutorials",
+      "match": "leveluptutorials\\.com|Level Up Tutorials"
+    },
+    {
+      "slug": "clubhouse",
+      "name": "Clubhouse",
+      "match": "clubhouse\\.io|Clubhouse"
+    },
+    {
+      "slug": "testcafe",
+      "name": "TestCafe",
+      "match": "testcafe|TestCafe"
+    },
+    {
+      "slug": "honeybadger",
+      "name": "Honeybadger",
+      "match": "honeybadger\\.io|Honeybadger"
+    },
+    {
+      "slug": "retool",
+      "name": "Retool",
+      "match": "retool\\.com|Retool"
+    },
+    {
+      "slug": "imgix",
+      "name": "imgix",
+      "match": "imgix|imgIX"
+    },
+    {
+      "slug": "aws-amplify",
+      "name": "AWS Amplify",
+      "match": "AWS Amplify|awsamplify|aws-amplify"
+    }
+  ],
+  "notSponsors": [
+    {
+      "episode": 31,
+      "text": "\"silent sponsor\": a GoFundMe for Gabe (Reactiflux)",
+      "why": "a fundraiser, not a paid sponsor"
+    },
+    {
+      "episode": 44,
+      "text": "Manning discount code podreact19",
+      "why": "promo outside a Sponsors section; sponsor or listener perk?"
+    },
+    {
+      "episode": 66,
+      "text": "React Day Berlin discount code SpecFM (under Sponsored By)",
+      "why": "conference discount listed with sponsors; sponsor or Spec network promo?"
+    }
+  ],
+  "canonicalNames": {
+    "chantastic": "Michael Chan",
+    "Chantastic": "Michael Chan",
+    "swyx (Shawn Wang)": "Shawn Wang",
+    "Shawn Swyx Wang": "Shawn Wang"
+  },
+  "roleOverrides": {}
+}

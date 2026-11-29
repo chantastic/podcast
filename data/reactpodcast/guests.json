@@ -1,0 +1,3833 @@
+[
+  {
+    "episode": 1,
+    "slug": "1",
+    "guid": "http://api.spreaker.com/episode/13919448",
+    "title": "1: React Native for web with Nicolas Gallagher",
+    "host": "Michael Jackson",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Nicolas Gallagher"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Nicolas Gallagher"
+    ],
+    "featuring_raw": [
+      "Nicolas Gallagher",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "nicolas-gallagher"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 2,
+    "slug": "2",
+    "guid": "http://api.spreaker.com/episode/14095350",
+    "title": "2: Razzle, After.js, and Formik with Jared Palmer",
+    "host": "Michael Jackson",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Jared Palmer"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jared Palmer"
+    ],
+    "featuring_raw": [
+      "Jared Palmer",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "jared-palmer"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 3,
+    "slug": "3",
+    "guid": "http://api.spreaker.com/episode/14151269",
+    "title": "3: The Future of React with Dan Abramov",
+    "host": "Michael Jackson",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Dan Abramov"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Dan Abramov"
+    ],
+    "featuring_raw": [
+      "Dan Abramov",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "dan-abramov"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 4,
+    "slug": "4",
+    "guid": "changelog.com/8/499",
+    "title": "4: Babel and open source sustainability with Henry Zhu",
+    "host": "Michael Jackson",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Henry Zhu"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Henry Zhu"
+    ],
+    "featuring_raw": [
+      "Henry Zhu",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "henry-zhu"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 5,
+    "slug": "5",
+    "guid": "changelog.com/8/500",
+    "title": "5: Finite State Machines with David Khourshid",
+    "host": "Michael Jackson",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "David Khourshid"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "David Khourshid"
+    ],
+    "featuring_raw": [
+      "David Khourshid",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "david-khourshid"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 6,
+    "slug": "6",
+    "guid": "changelog.com/8/506",
+    "title": "6: Async React with Andrew Clark",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Andrew Clark"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Andrew Clark"
+    ],
+    "featuring_raw": [
+      "Andrew Clark",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "andrew-clark"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 7,
+    "slug": "7",
+    "guid": "changelog.com/8/515",
+    "title": "7: React and Electron with James Long",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
+    "guests": [
+      "James Long",
+      "Jed Watson"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "James Long"
+    ],
+    "featuring_raw": [
+      "James Long",
+      "Michael Jackson",
+      "Michael Chan",
+      "Jed Watson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "multiple_guests",
+      "cohost_listed",
+      "extra_people_in_featuring"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "james-long",
+      "jed-watson"
+    ],
+    "cohost_slugs": [
+      "michael-chan"
+    ]
+  },
+  {
+    "episode": 8,
+    "slug": "8",
+    "guid": "changelog.com/8/523",
+    "title": "8: React Perf Devtool with Nitin Tulswani",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Nitin Tulswani"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Nitin Tulswani"
+    ],
+    "featuring_raw": [
+      "Kurt Kemple",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [
+      {
+        "from": "Kurt Kemple",
+        "to": "Nitin Tulswani",
+        "reason": "Featuring lists 'Kurt Kemple' but the Twitter/GitHub links and title are Nitin Tulswani (Kurt Kemple is the guest on episode 13)."
+      }
+    ],
+    "flags": [
+      "shownotes_typo_corrected"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "nitin-tulswani"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 9,
+    "slug": "9",
+    "guid": "changelog.com/8/524",
+    "title": "9: Emotion with Kye Hohenberger",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Kye Hohenberger"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kye Hohenberger"
+    ],
+    "featuring_raw": [
+      "Kye Hohenberger",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "kye-hohenberger"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 10,
+    "slug": "10",
+    "guid": "changelog.com/8/528",
+    "title": "10: Codesandbox with Ives van Hoorne",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Ives van Hoorne"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Ives van Hoorne"
+    ],
+    "featuring_raw": [
+      "Ives van Hoorne",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "ives-van-hoorne"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 11,
+    "slug": "11",
+    "guid": "changelog.com/8/532",
+    "title": "11: Inside React with Sophie Alpert",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
+    "guests": [
+      "Sophie Alpert"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Sophie Alpert"
+    ],
+    "featuring_raw": [
+      "Sophie Alpert",
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "cohost_listed"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "sophie-alpert"
+    ],
+    "cohost_slugs": [
+      "michael-chan"
+    ]
+  },
+  {
+    "episode": 12,
+    "slug": "12",
+    "guid": "changelog.com/8/537",
+    "title": "12: Coming to React with Sara Vieira",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
+    "guests": [
+      "Sara Vieira"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Sara Vieira"
+    ],
+    "featuring_raw": [
+      "Sara Vieira",
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "cohost_listed"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "sara-vieira"
+    ],
+    "cohost_slugs": [
+      "michael-chan"
+    ]
+  },
+  {
+    "episode": 13,
+    "slug": "13",
+    "guid": "f41ce96d-bae4-4dc3-b2f0-6685b2db3943",
+    "title": "13: Gatsby and GraphQL with Kurt Kemple",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
+    "guests": [
+      "Kurt Kemple"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kurt Kemple"
+    ],
+    "featuring_raw": [
+      "Kurt Kemple",
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "cohost_listed"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "kurt-kemple"
+    ],
+    "cohost_slugs": [
+      "michael-chan"
+    ]
+  },
+  {
+    "episode": 14,
+    "slug": "14",
+    "guid": "091eeb77-e18a-439a-b0e7-63f8b51800a9",
+    "title": "14: VX and D3 Charting with Harrison Shoff",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
+    "guests": [
+      "Harrison Shoff"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Harrison Shoff"
+    ],
+    "featuring_raw": [
+      "Harrison Shoff",
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "cohost_listed"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "harrison-shoff"
+    ],
+    "cohost_slugs": [
+      "michael-chan"
+    ]
+  },
+  {
+    "episode": 15,
+    "slug": "15",
+    "guid": "6e92e11c-1452-4a3e-986c-b35147182ad8",
+    "title": "15: Data Visualization with Shirley Wu",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
+    "guests": [
+      "Shirley Wu"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Shirley Wu"
+    ],
+    "featuring_raw": [
+      "Shirley Wu",
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "cohost_listed"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "shirley-wu"
+    ],
+    "cohost_slugs": [
+      "michael-chan"
+    ]
+  },
+  {
+    "episode": 16,
+    "slug": "16",
+    "guid": "6d6c74a6-9ac6-4bae-b9c6-a9e9d36d1e5f",
+    "title": "16: The Good, Bad, and Ugly of Open Source with Ken Wheeler",
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
+    "guests": [
+      "Ken Wheeler"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Ken Wheeler"
+    ],
+    "featuring_raw": [
+      "Ken Wheeler",
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "cohost_listed"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-jackson",
+    "guest_slugs": [
+      "ken-wheeler"
+    ],
+    "cohost_slugs": [
+      "michael-chan"
+    ]
+  },
+  {
+    "episode": 17,
+    "slug": "17",
+    "guid": "a2aca906-a9aa-4e45-9de8-d0604a6bc299",
+    "title": "17: Fast, Accessible, and Beautiful Drag and Drop with Alex Reardon",
+    "host": "Michael Chan",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Alex Reardon"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Alex Reardon"
+    ],
+    "featuring_raw": [
+      "Alex Reardon",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "alex-reardon"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 18,
+    "slug": "18",
+    "guid": "834995c3-83b4-4743-94f1-17eb523b715d",
+    "title": "18: Prepack and the Future of JavaScript Performance with Nikolai Tillmann",
+    "host": "Michael Chan",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Nikolai Tillmann"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Nikolai Tillmann"
+    ],
+    "featuring_raw": [
+      "Nikolai Tillmann",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "nikolai-tillmann"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 19,
+    "slug": "19",
+    "guid": "4c3002bd-c2f6-485d-b6b8-88be523649a5",
+    "title": "19: Supporting Open Source with Michael Jackson",
+    "host": "Michael Chan",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Michael Jackson"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Michael Jackson"
+    ],
+    "featuring_raw": [
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "michael-jackson"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 20,
+    "slug": "20",
+    "guid": "ced50a35-05ca-4ed9-8e4b-0ff9c1f3e57a",
+    "title": "20: Foster Vibrant and Inclusive Communities with Devon Lindsey",
+    "host": "Michael Chan",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Devon Lindsey"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Devon Lindsey"
+    ],
+    "featuring_raw": [
+      "Devon Lindsey",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "devon-lindsey"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 21,
+    "slug": "21",
+    "guid": "db92948d-c23a-402d-9f31-d59027c863a3",
+    "title": "21: Delete Your Components with Kent C. Dodds",
+    "host": "Michael Chan",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Kent C. Dodds"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kent C. Dodds"
+    ],
+    "featuring_raw": [
+      "Kent C. Dodds",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "kent-c-dodds"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 22,
+    "slug": "22",
+    "guid": "a44faabe-96f8-45ff-87b6-70352b995451",
+    "title": "22: Promise Accessibility with Ryan Florence",
+    "host": "Michael Chan",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Ryan Florence"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Ryan Florence"
+    ],
+    "featuring_raw": [
+      "Ryan Florence",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "ryan-florence"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 23,
+    "slug": "23",
+    "guid": "65415b65-f88f-4133-bc58-a5acd79603a0",
+    "title": "23: Ditch Authority with Sunil Pai",
+    "host": "Michael Chan",
+    "host_source": "description_blurb",
+    "cohosts": [],
+    "guests": [
+      "Sunil Pai"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Sunil Pai"
+    ],
+    "featuring_raw": [
+      "Sunil Pai",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "sunil-pai"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 24,
+    "slug": "24",
+    "guid": "504a6f7e-01b3-4823-9871-2202628a89bf",
+    "title": "24: Chase Whimsy with Burke Holland",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Burke Holland"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Burke Holland"
+    ],
+    "featuring_raw": [
+      "Burke Holland",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "burke-holland"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 25,
+    "slug": "25",
+    "guid": "4930b9f0-535a-4e8d-a8d1-988a57b743ee",
+    "title": "25: Make Brilliant Messes with Diana Mounter and Emily Plummer",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Diana Mounter",
+      "Emily Plummer"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Diana Mounter",
+      "Emily Plummer"
+    ],
+    "featuring_raw": [
+      "Diana Mounter",
+      "Emily Plummer",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "multiple_guests"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "diana-mounter",
+      "emily-plummer"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 26,
+    "slug": "26",
+    "guid": "17da9841-caed-4eb1-a459-0c5709c1ffa9",
+    "title": "26: Chill Out and Listen with Brad Frost",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Brad Frost"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Brad Frost"
+    ],
+    "featuring_raw": [
+      "Brad Frost",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "brad-frost"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 27,
+    "slug": "27",
+    "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+    "title": "27: React Today and Tomorrow with the React Core Team",
+    "host": "unconfirmed",
+    "host_source": "unclear_panel",
+    "cohosts": [],
+    "guests": [
+      "Sebastian Markb\u00e5ge",
+      "Sophie Alpert",
+      "Dan Abramov",
+      "Andrew Clark",
+      "Brian Vaughn",
+      "Michael Jackson"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [],
+    "featuring_raw": [
+      "Sebastian Markb\u00e5ge",
+      "Sophie Alpert",
+      "Dan Abramov",
+      "Andrew Clark",
+      "Brian Vaughn",
+      "Michael Jackson"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "multiple_guests",
+      "panel",
+      "no_individual_names_in_title",
+      "host_unclear"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": null,
+    "guest_slugs": [
+      "sebastian-markbage",
+      "sophie-alpert",
+      "dan-abramov",
+      "andrew-clark",
+      "brian-vaughn",
+      "michael-jackson"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 28,
+    "slug": "28",
+    "guid": "468345d5-de1e-4a9c-858c-68fdd115b53e",
+    "title": "28: Be Healthy and Love Gatsby with Jason Lengstorf",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jason Lengstorf"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jason Lengstorf"
+    ],
+    "featuring_raw": [
+      "Jason Lengstorf",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jason-lengstorf"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 29,
+    "slug": "29",
+    "guid": "03efe8ed-0120-49cc-9e0f-28e9d1893f3c",
+    "title": "29: Don't Rewrite Your App for Hooks and Suspense with Jared Palmer",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jared Palmer"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jared Palmer"
+    ],
+    "featuring_raw": [
+      "Jared Palmer",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jared-palmer"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 30,
+    "slug": "30",
+    "guid": "2bfb85bc-711b-48dc-867f-358ae77b6827",
+    "title": "30: Develop in the Cloud with Christina Holland",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Christina Holland"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Christina Holland"
+    ],
+    "featuring_raw": [
+      "Christina Holland",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "christina-holland"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 31,
+    "slug": "31",
+    "guid": "14f2f7ba-2299-48cd-888d-27aa8e87ca15",
+    "title": "31: Hooks are Mixins with Ryan Florence",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Ryan Florence"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Ryan Florence"
+    ],
+    "featuring_raw": [
+      "Ryan Florence",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "ryan-florence"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 32,
+    "slug": "32",
+    "guid": "f3cfcc6e-ca3a-4f50-86b7-01d49ee6216d",
+    "title": "32: Steal the Platform with Vincent Riemer",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Vincent Riemer"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Vincent Riemer"
+    ],
+    "featuring_raw": [
+      "Vincent Riemer",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "vincent-riemer"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 33,
+    "slug": "33",
+    "guid": "cdd366fe-5f5c-4982-bedd-d50c74e1a718",
+    "title": "33: Transcendence and the Future of React with Laurie Voss",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Laurie Voss"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Laurie Voss"
+    ],
+    "featuring_raw": [
+      "Laurie Voss",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "laurie-voss"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 34,
+    "slug": "34",
+    "guid": "e70eb782-e916-49c2-a023-afaee8acb725",
+    "title": "34: Just Use a Button with Jen Luker",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jen Luker"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jen Luker"
+    ],
+    "featuring_raw": [
+      "Jen Luker",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jen-luker"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 35,
+    "slug": "35",
+    "guid": "ddd38f0d-63d3-49fc-aabc-fcd0709f8517",
+    "title": "35: Make the Web Look Great with Matt Perry. On declarative animation, open source management, and importance of the open web",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Matt Perry"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Matt Perry"
+    ],
+    "featuring_raw": [
+      "Matt Perry",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "matt-perry"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 36,
+    "slug": "36",
+    "guid": "300c5293-2d80-41c9-9161-5ab819c76469",
+    "title": "36: Be Wrong with Shawn Swyx Wang. On what's new in React, how best to learn, and what's going on in r/reactjs",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Shawn Swyx Wang"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Shawn Swyx Wang"
+    ],
+    "featuring_raw": [
+      "Shawn Swyx Wang",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "shawn-wang"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 37,
+    "slug": "37",
+    "guid": "cb7640ef-fba0-4a7e-b5ee-335bd3ba5637",
+    "title": "37: Decide with Your Human Brain, with Brian Vaughn. On the new React profiler, windowing, and intelligent performance tuning.",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Brian Vaughn"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Your Human Brain",
+      "with Brian Vaughn"
+    ],
+    "featuring_raw": [
+      "Brian Vaughn",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "brian-vaughn"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 38,
+    "slug": "38",
+    "guid": "ee83dfb9-c69c-4d72-9008-6fe8bd4b0ec7",
+    "title": "38: Learn to Learn with Kyle Shevlin. Building a great career, finding your tribe, learning how to learn, and shipping your side projects.",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Kyle Shevlin"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kyle Shevlin. Building a great career",
+      "finding your tribe",
+      "learning how to learn",
+      "and shipping your side projects"
+    ],
+    "featuring_raw": [
+      "Kyle Shevlin",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "kyle-shevlin"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 39,
+    "slug": "39",
+    "guid": "e1cb2e8d-2913-405e-b040-01c15e93aeec",
+    "title": "39: Take Your Time with Kyle Shevlin. On healing from burnout, interviewing as a senior dev, building your brand, knowing your worth, and overcoming the desire for more.",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Kyle Shevlin"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kyle Shevlin"
+    ],
+    "featuring_raw": [
+      "Kyle Shevlin",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "kyle-shevlin"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 40,
+    "slug": "40",
+    "guid": "bc504c18-43ad-4faf-ae0a-29f2a98ea5fd",
+    "title": "40: Lift as you Climb with Cassidy Williams. On React, Redux, and GraphQL at CodePen, teaching, @smkmeetup, following your dreams (literally), and building your dream network.",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Cassidy Williams"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Cassidy Williams"
+    ],
+    "featuring_raw": [
+      "Cassidy Williams",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "cassidy-williams"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 41,
+    "slug": "41",
+    "guid": "1069ea5f-7fb9-4741-94b1-6bc97c123980",
+    "title": "41: Be Super with TypeScript and Jared Palmer. On the when, where, what, why, and how much of TypeScript in React.",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jared Palmer"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jared Palmer"
+    ],
+    "featuring_raw": [
+      "Jared Palmer",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jared-palmer"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 42,
+    "slug": "42",
+    "guid": "058caa50-1e24-4641-aa66-72db175047b8",
+    "title": "42: Build Dumb Shit with Sara Vieira. On being you, \"change the world\" bullshit, succeeding against mental illness, and teaching what you know.",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Sara Vieira"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Sara Vieira"
+    ],
+    "featuring_raw": [
+      "Sara Vieira",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "sara-vieira"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 43,
+    "slug": "43",
+    "guid": "946e2c93-e93d-421c-8b9b-9f5e6a065a3d",
+    "title": "43: Dive In with Jamon Holmgren. On Career, Consultancy, Conference Organization, Open Source, and Courageous Entrepreneurship",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jamon Holmgren"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jamon Holmgren"
+    ],
+    "featuring_raw": [
+      "Jamon Holmgren",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jamon-holmgren"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 44,
+    "slug": "44",
+    "guid": "379fee42-6bd8-4aff-bc31-c5422a950315",
+    "title": "44: Create Value for Others with Nader Dabit. On podcasting, speaking, mobile devrel at AWS Amplify, AppSync for simple GraphQL servers, and his new book React Native in Action.",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Nader Dabit"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Nader Dabit"
+    ],
+    "featuring_raw": [
+      "Nader Dabit",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "nader-dabit"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 45,
+    "slug": "45",
+    "guid": "e349dbd0-5e4a-479a-b8e6-3eff3807df97",
+    "title": "45: Version Responsibly with Michael Jackson",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Michael Jackson"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Michael Jackson"
+    ],
+    "featuring_raw": [
+      "Michael Jackson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "michael-jackson"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 46,
+    "slug": "46",
+    "guid": "4ca73a6f-5003-4cb2-8c9c-57eb2509d285",
+    "title": "46: Progress with Houssein Djirdeh, on Progressive Web Apps and the Story of Building GitPoint with React Native",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Houssein Djirdeh"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Houssein Djirdeh"
+    ],
+    "featuring_raw": [
+      "Houssein Djirdeh",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "houssein-djirdeh"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 47,
+    "slug": "47",
+    "guid": "0fcfb302-a1c9-4f63-94f9-678cd16512ed",
+    "title": "47: Develop Your Career with Kent C Dodds",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Kent C. Dodds"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kent C Dodds"
+    ],
+    "featuring_raw": [
+      "Kent C. Dodds",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "kent-c-dodds"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 48,
+    "slug": "48",
+    "guid": "0bff62d9-c5f8-4223-86f5-aa954a272255",
+    "title": "48: Open Source It with Jon Rohan",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jon Rohan"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jon Rohan"
+    ],
+    "featuring_raw": [
+      "Jon Rohan",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jon-rohan"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 49,
+    "slug": "49",
+    "guid": "4d51b2aa-2026-42ff-9f5b-4ad895aed68f",
+    "title": "49: Break In with Scott Tolinski",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Scott Tolinski"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Scott Tolinski"
+    ],
+    "featuring_raw": [
+      "Scott Tolinski",
+      "Michael Chan"
+    ],
+    "brands_ignored": [
+      "Level Up Tutorials"
+    ],
+    "corrections": [],
+    "flags": [
+      "brand_in_featuring"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "scott-tolinski"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 50,
+    "slug": "50",
+    "guid": "7be02217-7e94-4abe-861b-49b3f80470a5",
+    "title": "50: Code and Trust with Saron Yitbarek",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Saron Yitbarek"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Saron Yitbarek"
+    ],
+    "featuring_raw": [
+      "Saron Yitbarek",
+      "Michael Chan"
+    ],
+    "brands_ignored": [
+      "CodeNewbie",
+      "Codeland"
+    ],
+    "corrections": [],
+    "flags": [
+      "brand_in_featuring"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "saron-yitbarek"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 51,
+    "slug": "51",
+    "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+    "title": "51: Michel Westrate Wants You To Stop Writing State Reducers",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Michel Weststrate"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Michel Weststrate"
+    ],
+    "featuring_raw": [
+      "Michel Westrate",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [
+      {
+        "from": "Michel Westrate",
+        "to": "Michel Weststrate",
+        "reason": "Title and Featuring omit the second 's' in Weststrate (MobX author)."
+      },
+      {
+        "from": "Michel Westrate",
+        "to": "Michel Weststrate",
+        "reason": "Title and Featuring omit the second 's' in Weststrate (MobX author)."
+      }
+    ],
+    "flags": [
+      "shownotes_typo_corrected"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "michel-weststrate"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 52,
+    "slug": "52",
+    "guid": "46e9e7dc-b485-44cc-b126-417f3843adc5",
+    "title": "52: Be Visible with Sophia Shoemaker",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Sophia Shoemaker"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Sophia Shoemaker"
+    ],
+    "featuring_raw": [
+      "Sophia Shoemaker",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "sophia-shoemaker"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 53,
+    "slug": "53",
+    "guid": "9de0c66e-89aa-42a4-a3da-709690e1099a",
+    "title": "53: Embrace the PHP with Next.js, Featuring Tim Neutkens",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Tim Neutkens"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Tim Neutkens"
+    ],
+    "featuring_raw": [
+      "Tim Neutkens",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "tim-neutkens"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 54,
+    "slug": "54",
+    "guid": "84f712a0-1dcd-498b-b717-c9ab020b9e4f",
+    "title": "54: Get Access with Aaron Cannon",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Aaron Cannon"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Aaron Cannon"
+    ],
+    "featuring_raw": [
+      "Aaron Cannon",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "aaron-cannon"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 55,
+    "slug": "55",
+    "guid": "1b846805-daa4-489c-8ae0-102d5e2805b9",
+    "title": "55: Erik Rasmussen on Final Form",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Erik Rasmussen"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Erik Rasmussen"
+    ],
+    "featuring_raw": [
+      "Erik Rasmussen",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "erik-rasmussen"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 56,
+    "slug": "56",
+    "guid": "fbec790e-1031-4c9b-b0d1-dc96422ca3f6",
+    "title": "56: Paul Henschel on React Spring",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Paul Henschel"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Paul Henschel"
+    ],
+    "featuring_raw": [
+      "Paul Henschel",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "paul-henschel"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 57,
+    "slug": "57",
+    "guid": "b48f5d65-c4cb-4454-8e06-eeca489f6ad2",
+    "title": "57: Emma Bostian on Mentorship and codingcoach.io",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Emma Bostian"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Emma Bostian"
+    ],
+    "featuring_raw": [
+      "Emma Bostian",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "emma-bostian"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 58,
+    "slug": "58",
+    "guid": "149a9843-3bc8-41b6-a84a-34841316a30f",
+    "title": "58: Eve Porcello on Learning GraphQL",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Eve Porcello"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Eve Porcello"
+    ],
+    "featuring_raw": [
+      "Eve Porcello",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "eve-porcello"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 59,
+    "slug": "59",
+    "guid": "bac6b9c2-c78b-460b-891d-9656ad7e3107",
+    "title": "59: Jamison Dance on Soft Skills and React Rally",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jamison Dance"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jamison Dance"
+    ],
+    "featuring_raw": [
+      "Jamison Dance",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jamison-dance"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 60,
+    "slug": "60",
+    "guid": "0db45a74-5922-4631-addc-59b061aec0a0",
+    "title": "60: James K Nelson on React with the Buzzwords",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "James K Nelson"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "the Buzzwords"
+    ],
+    "featuring_raw": [
+      "James K Nelson",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "james-k-nelson"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 61,
+    "slug": "61",
+    "guid": "aaa7ff9d-4b56-48f5-bab8-9512f22894f0",
+    "title": "61: Phani Raju on the GitHub Package Registry",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Phani Raju"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Phani Raju"
+    ],
+    "featuring_raw": [
+      "Phani Raju",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "phani-raju"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 62,
+    "slug": "62",
+    "guid": "711a7452-bd41-43d2-a5c0-94d84a596ffb",
+    "title": "62: Chris Biscardi on Gatsby Themes and Developing a Content Pipeline",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Chris Biscardi"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Chris Biscardi"
+    ],
+    "featuring_raw": [
+      "Chris Biscardi",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "chris-biscardi"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 63,
+    "slug": "63",
+    "guid": "4edc0fe7-2671-4b84-b44c-3420613b240e",
+    "title": "63: Val Geisler on Communicating with Your Audience",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Val Geisler"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Your Audience"
+    ],
+    "featuring_raw": [
+      "Val Geisler",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "val-geisler"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 64,
+    "slug": "64",
+    "guid": "75a79578-bfd2-460e-8f90-f694b9949ab9",
+    "title": "64: Chris Toomey on TypeScript, GraphQL, and Product Thinking",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Chris Toomey"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Chris Toomey"
+    ],
+    "featuring_raw": [
+      "Chris Toomey",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "chris-toomey"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 65,
+    "slug": "65",
+    "guid": "85087943-e8a4-4372-bc02-b2e6c846afe2",
+    "title": "65: Jonathan Cutrell on The Future of Work \u2014 Part 1",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jonathan Cutrell"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jonathan Cutrell"
+    ],
+    "featuring_raw": [
+      "Jonathan Cutrell",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jonathan-cutrell"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 66,
+    "slug": "66",
+    "guid": "4fa38568-210d-4242-aa70-d9f10dbc5043",
+    "title": "66: Jonathan Cutrell on The Future of Work \u2014 Part 2",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jonathan Cutrell"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jonathan Cutrell"
+    ],
+    "featuring_raw": [
+      "Jonathan Cutrell",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jonathan-cutrell"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 67,
+    "slug": "67",
+    "guid": "6d16ac78-99cc-4d21-98b3-c5b68c1e8186",
+    "title": "67: Swizec Teller on Hustle and Focus",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Swizec Teller"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Swizec Teller"
+    ],
+    "featuring_raw": [
+      "Swizec Teller",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "swizec-teller"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 68,
+    "slug": "68",
+    "guid": "722f752b-192b-4fc7-9e4b-3075c68a50c3",
+    "title": "68: Lara Schenck on CSS Algorithms and Turd-Driven Development",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Lara Schenck"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Lara Schenck"
+    ],
+    "featuring_raw": [
+      "Lara Schenk",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [
+      {
+        "from": "Lara Schenk",
+        "to": "Lara Schenck",
+        "reason": "Featuring spells 'Lara Schenk'; the title and her name are Lara Schenck."
+      }
+    ],
+    "flags": [
+      "shownotes_typo_corrected"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "lara-schenck"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 69,
+    "slug": "69",
+    "guid": "5dc206ad-f4b7-495f-bae1-b98fbf91834c",
+    "title": "69: The Suspense is Almost Over \u2014 A Pre-ReactConf Concurrent React Rundown with Swyx",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "swyx (Shawn Wang)"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Shawn Wang"
+    ],
+    "featuring_raw": [
+      "swyx (Shawn Wang)",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "shawn-wang"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 70,
+    "slug": "70",
+    "guid": "52b56e6c-4890-49cf-9640-cd5f44126f55",
+    "title": "70: Andrew Clark on Concurrent Mode",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Andrew Clark"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Andrew Clark"
+    ],
+    "featuring_raw": [
+      "Andrew Clark",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "andrew-clark"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 71,
+    "slug": "71",
+    "guid": "888632fe-f6b6-49f5-b5b6-b0876d79f678",
+    "title": "71: Joe Savona on Relay and Data Fetching with Suspense",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Joe Savona"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Suspense"
+    ],
+    "featuring_raw": [
+      "Joe Savona",
+      "Michael Chan"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "joe-savona"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 72,
+    "slug": "72",
+    "guid": "4357db5e-0c28-4762-a6cd-9ba4dee7229e",
+    "title": "72: Kitze on Surviving Hype Driven Development Culture",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Kitze"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kitze"
+    ],
+    "featuring_raw": [
+      "Kitze",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "kitze"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 73,
+    "slug": "73",
+    "guid": "dc1f412e-e108-4497-9c62-a152c21a488a",
+    "title": "73: Brian Vaughn on Fast Refresh for Web and Concurrent React Dev Tools",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Brian Vaughn"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Brian Vaughn"
+    ],
+    "featuring_raw": [
+      "Brian Vaughn",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "brian-vaughn"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 74,
+    "slug": "74",
+    "guid": "9da5eb8a-31c3-47cd-87a9-446fb72cd7cb",
+    "title": "74: Holiday Update with Chantastic (Short. 4 Minutes)",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [],
+    "guest_source": "none",
+    "title_guests": [],
+    "featuring_raw": [
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "solo_host"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 75,
+    "slug": "75",
+    "guid": "8a239885-0d1a-4dfb-b137-c4c7025cc5ea",
+    "title": "75: Sunil Pai on The Future of UI Frameworks",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Sunil Pai"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Sunil Pai"
+    ],
+    "featuring_raw": [
+      "Sunil Pai",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "sunil-pai"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 76,
+    "slug": "76",
+    "guid": "299c0e17-ebe7-45a2-9a97-2ad0f2b34d2c",
+    "title": "76: Rachel Nabors on React Community Empowerment",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Rachel Nabors"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Rachel Nabors"
+    ],
+    "featuring_raw": [
+      "Rachel Nabors",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "rachel-nabors"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 77,
+    "slug": "77",
+    "guid": "66609bbf-8ad9-49cc-9c13-1d8fc04115e6",
+    "title": "77: Lee Byron \u2014 From PHP to React and GraphQL",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Lee Byron"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Lee Byron"
+    ],
+    "featuring_raw": [
+      "Lee Byron",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "lee-byron"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 78,
+    "slug": "78",
+    "guid": "ee84cc08-6152-45e3-bca8-b5258c8b6cd1",
+    "title": "78: Norma Miller on Captioning Tech",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Norma Miller"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Norma Miller"
+    ],
+    "featuring_raw": [
+      "Norma Miller",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "norma-miller"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 79,
+    "slug": "79",
+    "guid": "80cc716c-7389-4765-a6f2-2aba3ab05291",
+    "title": "79: Justin E. Samuels on Render(ATL)",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Justin E. Samuels"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Justin E. Samuels"
+    ],
+    "featuring_raw": [
+      "Justin E. Samuels",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "justin-e-samuels"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 80,
+    "slug": "80",
+    "guid": "c5f7f6de-408b-492e-94d5-f1439bd6d445",
+    "title": "80: Daria Caraway on Building Considerate React Component APIs with TypeScript",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Daria Caraway"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "TypeScript"
+    ],
+    "featuring_raw": [
+      "Daria Caraway",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "daria-caraway"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 81,
+    "slug": "81",
+    "guid": "07a677a3-8a26-4a31-8081-245ddc0f91ef",
+    "title": "81: Evan Bacon on Expo and the Future of \"Build Once; Run Anywhere\"",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Evan Bacon"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Evan Bacon"
+    ],
+    "featuring_raw": [
+      "Evan Bacon",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "evan-bacon"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 82,
+    "slug": "82",
+    "guid": "235cad0e-b284-4777-9500-d8ce3e2bac62",
+    "title": "82: Becca Bailey on Refactoring React Components",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Becca Bailey"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Becca Bailey"
+    ],
+    "featuring_raw": [
+      "Becca Bailey",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "becca-bailey"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 83,
+    "slug": "83",
+    "guid": "33c1e4b7-5bfa-471e-8cfe-4d55e3a1f730",
+    "title": "83: David Khourshid on XState, Statecharts, and the Future of Designer\u2014Coder Collaboration",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "David Khourshid"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "David Khourshid"
+    ],
+    "featuring_raw": [
+      "David Khourshid",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "david-khourshid"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 84,
+    "slug": "84",
+    "guid": "cf28fc2c-2469-4e7f-b7ec-8d7de7d190be",
+    "title": "84: Max Stoiber on Finding Luck in Open Source",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Max Stoiber"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Max Stoiber"
+    ],
+    "featuring_raw": [
+      "Max Stoiber",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "max-stoiber"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 85,
+    "slug": "85",
+    "guid": "46667560-0d5b-4aed-934d-37be6be888a3",
+    "title": "85: Michael Jackson on React Router v6 and Empathy in Open Source",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Michael Jackson"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Michael Jackson"
+    ],
+    "featuring_raw": [
+      "Michael Jackson",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "michael-jackson"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 86,
+    "slug": "86",
+    "guid": "13a18bbf-ba7c-4701-a7ca-2717a84b1221",
+    "title": "86: Maggie Appleton on the Power of Mental Models",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Maggie Appleton"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Maggie Appleton"
+    ],
+    "featuring_raw": [
+      "Maggie Appleton",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "maggie-appleton"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 87,
+    "slug": "87",
+    "guid": "cbdee67b-d977-480a-a9d5-93db2d0d1d8b",
+    "title": "87: Chris Biscardi on a Post-Webpack Web Development",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Chris Biscardi"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Chris Biscardi"
+    ],
+    "featuring_raw": [
+      "Chris Biscardi",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "chris-biscardi"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 88,
+    "slug": "88",
+    "guid": "7b592beb-3ec1-4b9a-af7b-426c6e1ea909",
+    "title": "88: Adam Wathan on Making Your Own Money, Refactoring UI, and tailwindcss",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Adam Wathan"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Adam Wathan"
+    ],
+    "featuring_raw": [
+      "Adam Wathan",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "adam-wathan"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 89,
+    "slug": "89",
+    "guid": "983b28ab-767c-40a4-b4ef-1cb054323b10",
+    "title": "89: Laurie Barth on Building a Career in Tech",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Laurie Barth"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Laurie Barth"
+    ],
+    "featuring_raw": [
+      "Laurie Barth",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "laurie-barth"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 90,
+    "slug": "90",
+    "guid": "291c5204-4da0-42bb-b333-0bd5692cb5a9",
+    "title": "90: chantastic on Faith, Family, and Finding Your Place",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Max Stoiber"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [],
+    "featuring_raw": [
+      "chantastic",
+      "Max Stoiber"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "unexpected_guest_on_solo_title"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "max-stoiber"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 91,
+    "slug": "91",
+    "guid": "083812cb-8d9e-4547-ae12-f37d7cc582a6",
+    "title": "91: Dominic Nguyen on Chromatic and Visual Regression Testing",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Dominic Nguyen"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Dominic Nguyen"
+    ],
+    "featuring_raw": [
+      "chantastic",
+      "Dominic Nguyen"
+    ],
+    "brands_ignored": [
+      "chromatic"
+    ],
+    "corrections": [],
+    "flags": [
+      "brand_in_featuring"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "dominic-nguyen"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 92,
+    "slug": "92",
+    "guid": "95f932ae-1b7d-4539-a052-c6d06f936bf0",
+    "title": "92: Chance Strickland on Reach UI and Building Composable Open Source",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Chance Strickland"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Chance Strickland"
+    ],
+    "featuring_raw": [
+      "Chance Strickland",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "chance-strickland"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 93,
+    "slug": "93",
+    "guid": "9bf7ea9a-a974-4007-8adf-2f4f20163a64",
+    "title": "93: Domitrius Clark on Building Community and Surviving Code Bootcamp",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Domitrius Clark"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Domitrius Clark"
+    ],
+    "featuring_raw": [
+      "Domitrius Clark",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "domitrius-clark"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 94,
+    "slug": "94",
+    "guid": "0f0c449a-5e90-40cd-b41b-716f74ffe191",
+    "title": "94: Matt Perry on Magic Motion and React Performance Anxiety",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Matt Perry"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Matt Perry"
+    ],
+    "featuring_raw": [
+      "Matt Perry",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "matt-perry"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 95,
+    "slug": "95",
+    "guid": "c9440380-f221-45c7-8ec3-d130179c0ef5",
+    "title": "95: Dave Geddes on Mastery Games and the key to learning everything",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Dave Geddes"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Dave Geddes"
+    ],
+    "featuring_raw": [
+      "Dave Geddes",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "dave-geddes"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 96,
+    "slug": "96",
+    "guid": "0fd6287a-62c3-4297-a7b6-8ff95e1b4656",
+    "title": "96: Pete Hunt on Seven Years of Reconsidering Best Practices",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Pete Hunt"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Pete Hunt"
+    ],
+    "featuring_raw": [
+      "Pete Hunt",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "pete-hunt"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 97,
+    "slug": "97",
+    "guid": "64d7d1c0-b76a-464b-8573-f85754b41575",
+    "title": "97: Tomasz \u0141akomy on Serverless with AWS",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Tomasz \u0141akomy"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "AWS"
+    ],
+    "featuring_raw": [
+      "Tomasz \u0141akomy",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "tomasz-lakomy"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 98,
+    "slug": "98",
+    "guid": "26ac6fb5-e3ae-45a4-a108-e902fc869258",
+    "title": "98: Joel Hooks on Building egghead.io",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Joel Hooks"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Joel Hooks"
+    ],
+    "featuring_raw": [
+      "Joel Hooks",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "joel-hooks"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 99,
+    "slug": "99",
+    "guid": "083c1020-7816-4389-9431-b2120c05e4a6",
+    "title": "99: Michael Jackson and Ryan Florence on Remix",
+    "host": "Michael Chan",
+    "host_source": "era_rule",
+    "cohosts": [],
+    "guests": [
+      "Michael Jackson",
+      "Ryan Florence"
+    ],
+    "guest_source": "title",
+    "title_guests": [
+      "Michael Jackson",
+      "Ryan Florence"
+    ],
+    "featuring_raw": [],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "multiple_guests",
+      "no_featuring_block"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "michael-jackson",
+      "ryan-florence"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 100,
+    "slug": "100",
+    "guid": "4c84c96d-c8d1-426b-8d5f-916be6a0e075",
+    "title": "100: The Business of Remix with Ryan Florence and Michael Jackson",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Ryan Florence",
+      "Michael Jackson"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Ryan Florence",
+      "Michael Jackson"
+    ],
+    "featuring_raw": [
+      "Ryan Florence",
+      "Michael Jackson",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "multiple_guests"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "ryan-florence",
+      "michael-jackson"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 101,
+    "slug": "101",
+    "guid": "77f33c02-fe32-472a-9f04-7002d16b620a",
+    "title": "101: Chris on Code on Scotch.io and Learning by Building",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Chris on Code"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Chris"
+    ],
+    "featuring_raw": [
+      "Chris on Code",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "chris-on-code"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 102,
+    "slug": "102",
+    "guid": "7da73588-ed00-4d1d-838c-1f21aace48a1",
+    "title": "102: Eve and Alex on Learning React",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Eve Porcello",
+      "Alex Banks"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Eve",
+      "Alex"
+    ],
+    "featuring_raw": [
+      "Eve Porcello",
+      "Adam Banks",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [
+      {
+        "from": "Adam Banks",
+        "to": "Alex Banks",
+        "reason": "Featuring lists 'Adam Banks' with twitter.com/moontahoe and github.com/moontahoe, which is Alex Banks, co-author of Learning React. The title says 'Eve and Alex'."
+      }
+    ],
+    "flags": [
+      "multiple_guests",
+      "title_first_names_only",
+      "shownotes_typo_corrected"
+    ],
+    "needs_review": true,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "eve-porcello",
+      "alex-banks"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 103,
+    "slug": "103",
+    "guid": "831ae811-c77f-407a-ac34-270411a00513",
+    "title": "103: Pariss Athena on Black Tech Pipeline",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Pariss Athena"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Pariss Athena"
+    ],
+    "featuring_raw": [
+      "Pariss Athena",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "pariss-athena"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 104,
+    "slug": "104",
+    "guid": "019edabd-ac55-4758-9e65-8da46dbc971e",
+    "title": "104: Jani Ev\u00e4kallio on Foam",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jani Ev\u00e4kallio"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jani Ev\u00e4kallio"
+    ],
+    "featuring_raw": [
+      "Jani Ev\u00e4kallio",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jani-evakallio"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 105,
+    "slug": "105",
+    "guid": "91e3c78a-1d09-4af4-b91f-aa27e61bee67",
+    "title": "105: Tom Coleman on Storybook v6",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Tom Coleman"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Tom Coleman"
+    ],
+    "featuring_raw": [
+      "Tom Coleman",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "tom-coleman"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 106,
+    "slug": "106",
+    "guid": "84af2ded-26ea-455c-8e0e-20f93c7efc4a",
+    "title": "106: Nikolas Burk on Prisma 2",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Nikolas Burk"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Nikolas Burk"
+    ],
+    "featuring_raw": [
+      "Nikolas Burk",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "nikolas-burk"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 107,
+    "slug": "107",
+    "guid": "085adf46-4629-4338-94e2-301d72db447f",
+    "title": "107: Sara Vieira on The Opinionated Guide to React",
+    "host": "Michael Chan",
+    "host_source": "era_rule",
+    "cohosts": [],
+    "guests": [
+      "Sara Vieira"
+    ],
+    "guest_source": "title",
+    "title_guests": [
+      "Sara Vieira"
+    ],
+    "featuring_raw": [],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "no_featuring_block",
+      "featuring_missing_but_title_clear"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "sara-vieira"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 108,
+    "slug": "108",
+    "guid": "9831b594-6dff-48f8-8668-13ffe3688c1c",
+    "title": "108: Vaidehi Joshi on Building BaseCS",
+    "host": "Michael Chan",
+    "host_source": "era_rule",
+    "cohosts": [],
+    "guests": [
+      "Vaidehi Joshi"
+    ],
+    "guest_source": "title",
+    "title_guests": [
+      "Vaidehi Joshi"
+    ],
+    "featuring_raw": [],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [
+      "no_featuring_block",
+      "featuring_missing_but_title_clear"
+    ],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "vaidehi-joshi"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 109,
+    "slug": "109",
+    "guid": "60c3fa2e-0f4c-441c-984b-cb8cca1e0105",
+    "title": "109: Gant Laborde on Machine Learning",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Gant Laborde"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Gant Laborde"
+    ],
+    "featuring_raw": [
+      "Gant Laborde",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "gant-laborde"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 110,
+    "slug": "110",
+    "guid": "436c4ca5-748d-4e09-8360-d4daf5e7cd4d",
+    "title": "110: Sam Selikoff on Finding a Full Stack React",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Sam Selikoff"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Sam Selikoff"
+    ],
+    "featuring_raw": [
+      "Sam Selikoff",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "sam-selikoff"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 111,
+    "slug": "111",
+    "guid": "adf3e70b-2e9c-42b6-bed8-fabf08d616ca",
+    "title": "111: Chris Biscardi on Building Online Community",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Chris Biscardi"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Chris Biscardi"
+    ],
+    "featuring_raw": [
+      "Chris Biscardi",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "chris-biscardi"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 112,
+    "slug": "112",
+    "guid": "dddd9445-54cd-4057-be50-5cd92b88a610",
+    "title": "112: Kent C. Dodds on Epic React",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Kent C. Dodds"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Kent C. Dodds"
+    ],
+    "featuring_raw": [
+      "Kent C. Dodds",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "kent-c-dodds"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 113,
+    "slug": "113",
+    "guid": "7ceb45cb-4fe0-40e7-8cae-d30305874955",
+    "title": "113: Rick Casey on Building DIM (Destiny Item Manager)",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Rick Casey"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Rick Casey"
+    ],
+    "featuring_raw": [
+      "Rick Casey",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "rick-casey"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 114,
+    "slug": "114",
+    "guid": "c6fae041-7286-4b86-a92d-f01ab955c79a",
+    "title": "114: Shawn Swyx Wang on The Coding Career Handbook",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Shawn Swyx Wang"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Shawn Swyx Wang"
+    ],
+    "featuring_raw": [
+      "Shawn Swyx Wang",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "shawn-wang"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 115,
+    "slug": "115",
+    "guid": "4c96bb77-1b69-450a-9a65-e4ce19d99f6c",
+    "title": "115: Eli White on Principles and React Native",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Eli White"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Eli White"
+    ],
+    "featuring_raw": [
+      "Eli White",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "eli-white"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 116,
+    "slug": "116",
+    "guid": "9952bb97-c7c7-4de8-a8ae-32cb4ff61301",
+    "title": "116: Marcy Sutton on Accessibility and Fighting for Work You Believe In",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Marcy Sutton"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Marcy Sutton"
+    ],
+    "featuring_raw": [
+      "Marcy Sutton",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "marcy-sutton"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 117,
+    "slug": "117",
+    "guid": "295ab005-6933-4b49-8a0b-841e7931ba76",
+    "title": "117: Tom Preston-Werner on RedwoodJS",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Tom Preston-Werner"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Tom Preston-Werner"
+    ],
+    "featuring_raw": [
+      "Tom Preston-Werner",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "tom-preston-werner"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 118,
+    "slug": "118",
+    "guid": "a6450012-1a7f-462f-9f7b-652cd15a3fae",
+    "title": "118: Jenn Creighton on Composition and Architecture",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Jenn Creighton"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Jenn Creighton"
+    ],
+    "featuring_raw": [
+      "Jenn Creighton",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "jenn-creighton"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 119,
+    "slug": "119",
+    "guid": "888bddc3-aa00-4552-8098-20f9b32ff790",
+    "title": "119: Henry Zhu on Building Babel",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Henry Zhu"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Henry Zhu"
+    ],
+    "featuring_raw": [
+      "Henry Zhu",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "henry-zhu"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 120,
+    "slug": "120",
+    "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
+    "title": "120: Tyler Mcginnis on ui.dev and Early React",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Tyler McGinnis"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Tyler Mcginnis"
+    ],
+    "featuring_raw": [
+      "Tyler McGinnis",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "tyler-mcginnis"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 121,
+    "slug": "121",
+    "guid": "56a7e94a-db73-4030-a708-61ec8bc9e51d",
+    "title": "121: Tim Neutkens on Next.js 10",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Tim Neutkens"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Tim Neutkens"
+    ],
+    "featuring_raw": [
+      "Tim Neutkens",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "tim-neutkens"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 122,
+    "slug": "122",
+    "guid": "439bcdfd-0811-4cd5-a069-5e850ec18f38",
+    "title": "122: TJ VanToll on Online Events that Work",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "TJ VanToll"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "TJ VanToll"
+    ],
+    "featuring_raw": [
+      "TJ VanToll",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": false,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "tj-vantoll"
+    ],
+    "cohost_slugs": []
+  },
+  {
+    "episode": 123,
+    "slug": "123",
+    "guid": "990a9681-9752-44cf-8821-650f267b2b87",
+    "title": "123: Cassidy Williams on Dreams and Disasters in 2020",
+    "host": "Michael Chan",
+    "host_source": "featuring_plus_era",
+    "cohosts": [],
+    "guests": [
+      "Cassidy Williams"
+    ],
+    "guest_source": "featuring",
+    "title_guests": [
+      "Cassidy Williams"
+    ],
+    "featuring_raw": [
+      "Cassidy Williams",
+      "chantastic"
+    ],
+    "brands_ignored": [],
+    "corrections": [],
+    "flags": [],
+    "needs_review": false,
+    "existing_transcript": true,
+    "host_slug": "michael-chan",
+    "guest_slugs": [
+      "cassidy-williams"
+    ],
+    "cohost_slugs": []
+  }
+]

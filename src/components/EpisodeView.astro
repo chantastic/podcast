@@ -1,7 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Credits from './Credits.astro';
 import { episodePath, mediaUrl, imageUrl, fmtDate, episodeLd, canonicalizeLinks } from '../site.js';
-const { show, env, e } = Astro.props;
+const { show, env, e, people = [], sponsors = [] } = Astro.props;
 const path = episodePath(e);
 const audio = mediaUrl(env, e.audioKey);
 ---
@@ -9,6 +10,7 @@ const audio = mediaUrl(env, e.audioKey);
 <article>
 <h1>{e.title}</h1>
 <div class="meta">Episode {e.number} · {fmtDate(e.publishedAt)} · {e.duration}</div>
+<Credits people={people} sponsors={sponsors} />
 <audio controls preload="none" src={audio}></audio>
 <p class="meta"><a href={audio} download>Download MP3</a>{e.transcriptHtml && <Fragment> · <a href={`${path}/transcript`}>Read the transcript</a></Fragment>}</p>
 <div class="notes" set:html={canonicalizeLinks(show, e.contentHtml || e.descriptionHtml || '')}></div>

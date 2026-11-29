@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { episodePath, sponsorPath, fmtDate, canonicalOrigin } from '../site.js';
+const { show, env, sponsor } = Astro.props;
+const n = sponsor.episodes.length;
+const ld = { '@type': 'Organization', '@id': `${canonicalOrigin(show)}${sponsorPath(sponsor)}`, name: sponsor.name, ...(sponsor.url ? { url: sponsor.url } : {}) };
+---
+<Layout show={show} env={env} title={`${sponsor.name} | Sponsors | ${show.title}`} description={`${sponsor.name} sponsored ${n} episode${n === 1 ? '' : 's'} of ${show.title}.`} path={sponsorPath(sponsor)} ld={ld}>
+<h1>{sponsor.name}</h1>
+{sponsor.url && <nav class="sub"><a href={sponsor.url} rel="sponsored noopener">Website</a></nav>}
+<h2>Sponsored episodes</h2>
+<ol class="eps">{sponsor.episodes.map((e) => <li><a href={episodePath(e)}>{e.title}</a><div class="meta">{fmtDate(e.publishedAt)} · {e.duration}</div></li>)}</ol>
+<p><a href="/sponsors">All sponsors →</a></p>
+</Layout>

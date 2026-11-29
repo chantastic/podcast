@@ -1,0 +1,8 @@
+---
+import { loadPage } from '../../page-data.js';
+import Page from '../../components/Page.astro';
+
+const data = await loadPage(Astro, 'people');
+if (data instanceof Response) return data;
+---
+<Page {...data} />

@@ -50,6 +50,10 @@ export function matchRoute(pathname) {
   if (pathname === '/episodes') return { page: 'episodes' };
   const m = pathname.match(/^\/episodes\/([^/]+)(\/transcript)?$/);
   if (m) return { page: m[2] ? 'transcript' : 'episode', slug: m[1] };
+  if (pathname === '/people') return { page: 'people' };
+  if (pathname === '/sponsors') return { page: 'sponsors' };
+  const e = pathname.match(/^\/(people|sponsors)\/([a-z0-9-]+)$/);
+  if (e) return { page: e[1] === 'people' ? 'person' : 'sponsor', slug: e[2] };
   return { page: null };
 }
 
@@ -58,5 +62,9 @@ export function legacyOrNull(show, pathname, episodes) {
   const r = legacyRedirect(show, pathname, new Set(episodes.map((e) => e.number)));
   return r ? redirect(r.location, r.status) : null;
 }
+
+export const personPath = (p) => `/people/${p.slug}`;
+export const sponsorPath = (s) => `/sponsors/${s.slug}`;
+export const LINK_LABELS = { x: 'X', github: 'GitHub', website: 'Website' };
 
 export { mediaUrl, episodePath, feedUrl, imageUrl, canonicalizeLinks };

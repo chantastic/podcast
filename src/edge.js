@@ -4,6 +4,7 @@ import { sitemap, robots } from './seo.js';
 import { serveMedia } from './media.js';
 import { legacyQueryRedirect } from './redirects.js';
 import { listEpisodes } from './db.js';
+import { listPeople, listSponsors } from './entities.js';
 
 const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
 
@@ -54,6 +55,9 @@ export async function handleEdge(request, bindings, ctx) {
   }
   if (p === '/robots.txt') return new Response(robots(show, env), { headers: { 'content-type': 'text/plain' } });
 
-  if (p === '/sitemap.xml') return new Response(sitemap(show, env, await listEpisodes(bindings.DB, show.id)), { headers: { 'content-type': 'application/xml; charset=utf-8' } });
+  if (p === '/sitemap.xml') {
+    const [eps, people, sponsors] = await Promise.all([listEpisodes(bindings.DB, show.id), listPeople(bindings.DB, show.id), listSponsors(bindings.DB, show.id)]);
+    return new Response(sitemap(show, env, eps, { people, sponsors }), { headers: { 'content-type': 'application/xml; charset=utf-8' } });
+  }
   return null;
 }
