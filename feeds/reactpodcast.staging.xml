@@ -238,6 +238,7 @@ Tom is a co-founder of GitHub, creator of Jekyll (the OG static site…</itunes:
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/116.mp3" length="52740160" type="audio/mpeg"/>
       <itunes:title>116: Marcy Sutton on Accessibility and Fighting for Work You Believe In</itunes:title>
       <itunes:author>Spec</itunes:author>
+      <itunes:image href="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg"/>
       <itunes:duration>00:54:54</itunes:duration>
       <itunes:summary>Marcy Sutton cares about the humans trying to use your site.
 
@@ -265,6 +266,7 @@ In this episode Marcy illuminates the value of accessibility on the web, her fav
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/115.mp3" length="67823904" type="audio/mpeg"/>
       <itunes:title>115: Eli White on Principles and React Native</itunes:title>
       <itunes:author>Spec</itunes:author>
+      <itunes:image href="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg"/>
       <itunes:duration>01:10:19</itunes:duration>
       <itunes:summary>Eli White shares the five core principles guiding React Native devolvement: native experience, at massive scale, fueling developer velocity, on every platform, with declarative ui.
 
@@ -435,6 +437,7 @@ They discuss the virtues of full stack frameworks, common…</itunes:subtitle>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/109.mp3" length="50964689" type="audio/mpeg"/>
       <itunes:title>109: Gant Laborde on Machine Learning</itunes:title>
       <itunes:author>Spec</itunes:author>
+      <itunes:image href="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg"/>
       <itunes:duration>00:52:45</itunes:duration>
       <itunes:summary>Gant Laborde tells us how to present ourselves well, virtually.
 In the world of online conferences, streaming, and meetings at a distance, your screen presence is your only presence.
