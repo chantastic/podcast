@@ -3,9 +3,14 @@
   // Custom entry: src/edge.js answers feed/media/redirects; Astro (via @astrojs/cloudflare) renders pages.
   "main": "./src/worker.js",
   "compatibility_date": "2025-11-01",
-  "workers_dev": true,
+  "workers_dev": true, // https://podcast-host.chantastic.workers.dev stays up as staging
+  // chantastic.fm (zone in this account) serves site + /media; www.chantastic.fm 301s to the apex (shows/*.json roles).
+  "routes": [
+    { "pattern": "chantastic.fm", "custom_domain": true },
+    { "pattern": "www.chantastic.fm", "custom_domain": true }
+  ],
   "d1_databases": [{ "binding": "DB", "database_name": "podcast-host", "database_id": "d5e36e7d-67c2-4f91-acdc-08c672990f85" }],
   "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "reactpodcast-media" }]
-  // Production (cutover, needs approval): add custom domains reactpodcast.com, www.reactpodcast.com and
-  // media.reactpodcast.com here as "routes": [{ "pattern": "reactpodcast.com", "custom_domain": true }, ...]
+  // reactpodcast.com is NOT attached. After its DNS moves to Cloudflare (docs/cutover.md, needs approval), add
+  // { "pattern": "reactpodcast.com", "custom_domain": true } and www: both 301 to chantastic.fm (already in config).
 }
