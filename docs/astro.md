@@ -31,7 +31,8 @@ legacy URLs Astro would otherwise match (`/episodes/114/`, `/episodes/123-XHRPTL
 `src/middleware.js` resolves the show from the hostname (multi-tenant) into `Astro.locals.host` and sets the HTML
 headers: `text/html; charset=utf-8`, `cache-control: public, max-age=300`, and `x-robots-tag: noindex` when the
 environment is not indexable. `Layout.astro` adds `<meta name="robots" content="noindex, nofollow">` on staging.
-Canonical URLs and JSON-LD always use the production origin. All show values come from `shows/<id>.json`.
+Canonical URLs and JSON-LD always use the production origin (https://chantastic.fm). All show values come from
+`shows/<id>.json`; links to `legacyHosts` in show notes are rewritten to that origin (`canonicalizeLinks` in src/urls.js).
 
 ## Config choices (astro.config.mjs)
 - `session: false` and `imageService: 'passthrough'`: no SESSION KV namespace or Images binding is
@@ -43,7 +44,8 @@ Canonical URLs and JSON-LD always use the production origin. All show values com
 ## Tests
 - `test/feed.test.mjs` (node --test): every GUID/pubDate/title/duration, legacy redirect patterns.
 - `test/pages.test.js` (vitest + Astro Container API): every page for staging and production compared with
-  `test/fixtures/pages/*.html`, rendered by the pre-Astro `src/render.js` from the same data; fallbacks
+  `test/fixtures/pages/*.html`, first rendered by the pre-Astro `src/render.js` from the same data, refreshed for chantastic.fm with
+  `UPDATE_FIXTURES=1`; fallbacks
   (redirects, 404); middleware headers. `cloudflare:workers` is aliased to a fake D1 (test/support).
 - `test/edge.test.js`: HTML routes go to Astro; the staging feed equals `feeds/reactpodcast.staging.xml` byte for byte.
 

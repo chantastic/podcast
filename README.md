@@ -4,7 +4,7 @@ Repo: [chantastic/podcast](https://github.com/chantastic/podcast) (Cloudflare Wo
 
 Multi-tenant podcast hosting on Cloudflare: one Worker routed by hostname, D1 for episode
 metadata, R2 for media, and [Astro](https://astro.build) (with `@astrojs/cloudflare`) for the site pages.
-Phase 1 hosts **React Podcast** (reactpodcast.com) after leaving Simplecast.
+Phase 1 hosts **chantastic.fm** (formerly React Podcast, reactpodcast.com) after leaving Simplecast.
 
 ## How a request is handled
 ```
@@ -57,4 +57,13 @@ No page code changes: the Astro pages read the show from the hostname.
 
 ## Environments
 - staging: https://podcast-host.chantastic.workers.dev (feed, site and media at `/media/...`; `noindex`, `itunes:block`)
-- production: https://reactpodcast.com + https://media.reactpodcast.com — **not live**; needs the DNS cutover in docs/cutover.md.
+- production: https://chantastic.fm (site, feed and media at `/media/...`; www.chantastic.fm 301s to the apex). Live but
+  **not indexable yet** (`indexable: false` → `noindex`, `itunes:block`) until the cutover in docs/cutover.md is approved.
+- reactpodcast.com / www.reactpodcast.com: mapped to 301 → chantastic.fm in config, **not attached** (its DNS is still at Squarespace).
+
+## Show identity
+All of it lives in `shows/reactpodcast.json`: `title` (now "chantastic.fm"; feed `<title>`, page titles, OG tags, header),
+`description`/`summary`, `image.key` (art), `keywords`, `links`. Change a field there, run `npm run feed:production` and
+`npm run feed:staging`, refresh the page fixtures (`UPDATE_FIXTURES=1 npx vitest run test/pages.test.js`, review the diff),
+`npm test`, `npm run deploy`. `legacyHosts` lists old hostnames whose absolute links in show notes are rewritten to the
+production origin at render time (stored episode records stay verbatim). The show id/R2 prefix `reactpodcast` is internal and stays.
