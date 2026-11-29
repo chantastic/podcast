@@ -26,5 +26,6 @@ test('legacy URLs redirect to episode pages', () => {
   assert.deepEqual(legacyRedirect(show, '/episodes/123-XHRPTLZZ', nums), { location: '/episodes/123', status: 301 });
   assert.deepEqual(legacyRedirect(show, '/episodes/114/', nums), { location: '/episodes/114', status: 301 });
   assert.deepEqual(legacyRedirect(show, '/rss', nums), { location: '/feed.xml', status: 301 });
+  assert.deepEqual(legacyRedirect(show, '/people/chris-on-code', nums), { location: '/people/chris-sev', status: 301 });
   assert.equal(legacyRedirect(show, '/999', nums), null);
 });

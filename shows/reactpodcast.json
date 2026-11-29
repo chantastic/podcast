@@ -80,7 +80,8 @@
       "/contact-us/": "/",
       "/link-to-us/": "/",
       "/category/podcastepisodes/": "/episodes",
-      "/category/episodes/": "/episodes"
+      "/category/episodes/": "/episodes",
+      "/people/chris-on-code": "/people/chris-sev"
     },
     "external": {
       "/apple": "applePodcasts",

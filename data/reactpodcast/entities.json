@@ -125,9 +125,11 @@
       }
     },
     {
-      "slug": "chris-on-code",
-      "name": "Chris on Code",
-      "aliases": [],
+      "slug": "chris-sev",
+      "name": "Chris Sev",
+      "aliases": [
+        "Chris on Code"
+      ],
       "links": {
         "github": "https://github.com/chris-on-code",
         "website": "https://learn.chrisoncode.io",
@@ -834,10 +836,10 @@
     },
     {
       "slug": "shawn-wang",
-      "name": "Shawn Wang",
+      "name": "swyx",
       "aliases": [
         "Shawn Swyx Wang",
-        "swyx",
+        "Shawn Wang",
         "swyx (Shawn Wang)"
       ],
       "links": {
@@ -2492,7 +2494,7 @@
     {
       "episode": 101,
       "guid": "77f33c02-fe32-472a-9f04-7002d16b620a",
-      "person": "chris-on-code",
+      "person": "chris-sev",
       "role": "guest",
       "position": 1
     },
@@ -3615,13 +3617,13 @@
     },
     {
       "kind": "name",
-      "person": "kitze",
-      "text": "\"Kitze\" looks like a handle or nickname; full name not in the notes"
+      "person": "shawn-wang",
+      "text": "\"swyx\" looks like a handle or nickname; full name not in the notes"
     },
     {
       "kind": "name",
-      "person": "chris-on-code",
-      "text": "\"Chris on Code\" looks like a handle or nickname; full name not in the notes"
+      "person": "kitze",
+      "text": "\"Kitze\" looks like a handle or nickname; full name not in the notes"
     },
     {
       "kind": "link",

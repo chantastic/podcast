@@ -6,9 +6,12 @@
       "Chantastic"
     ],
     "shawn-wang": [
-      "swyx",
       "Shawn Swyx Wang",
-      "swyx (Shawn Wang)"
+      "swyx (Shawn Wang)",
+      "Shawn Wang"
+    ],
+    "chris-sev": [
+      "Chris on Code"
     ]
   },
   "notPeople": [
@@ -119,8 +122,10 @@
   "canonicalNames": {
     "chantastic": "Michael Chan",
     "Chantastic": "Michael Chan",
-    "swyx (Shawn Wang)": "Shawn Wang",
-    "Shawn Swyx Wang": "Shawn Wang"
+    "swyx (Shawn Wang)": "swyx",
+    "Shawn Swyx Wang": "swyx",
+    "Shawn Wang": "swyx",
+    "Chris on Code": "Chris Sev"
   },
   "roleOverrides": {}
 }

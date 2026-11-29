@@ -19,6 +19,9 @@ A person's slug (e.g. `michael-chan`) is permanent. The transcripts pipeline (GL
 slugs, and `scripts/extract-entities.py` fails if they disagree with the `*_slug` fields in
 `data/<show>/guests.json` (copied from the transcripts pipeline). Slugs are ASCII (`Tomasz Łakomy` → `tomasz-lakomy`).
 Rename a person by changing `people.name`; add the old name to `person_aliases`.
+If the slug itself must change, keep a 301 from `/people/<old-slug>` in the show's
+`legacyRedirects.exact`, update `guest_slugs` and transcript speaker slugs, and do not leave the old
+people row in D1 (otherwise the old URL still renders).
 
 ## Regenerating and seeding
 ```

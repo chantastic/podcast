@@ -99,6 +99,26 @@ describe('people and sponsors', () => {
     for (const p of ents.people) expect((await render(PersonPage, 'production', `/people/${p.slug}`)).status, p.slug).toBe(200);
     for (const s of ents.sponsors) expect((await render(SponsorPage, 'production', `/sponsors/${s.slug}`)).status, s.slug).toBe(200);
   });
+
+  test('Chris Sev and swyx use the approved display names; the old Chris slug redirects', async () => {
+    const chris = await render(PersonPage, 'production', '/people/chris-sev');
+    expect(chris.status).toBe(200);
+    const chrisHtml = await chris.text();
+    expect(chrisHtml).toContain('<h1>Chris Sev</h1>');
+    expect(chrisHtml).toContain('<a href="/episodes/101">');
+    const redir = await render(PersonPage, 'production', '/people/chris-on-code');
+    expect(redir.status).toBe(301);
+    expect(redir.headers.get('location')).toBe('/people/chris-sev');
+    const swyx = await (await render(PersonPage, 'production', '/people/shawn-wang')).text();
+    expect(swyx).toContain('<h1>swyx</h1>');
+    expect(swyx).toContain('<a href="/episodes/36">');
+    expect(swyx).toContain('<a href="/episodes/69">');
+    expect(swyx).toContain('<a href="/episodes/114">');
+    const ep101 = await (await render(EpisodePage, 'production', '/episodes/101')).text();
+    expect(ep101).toContain('<a href="/people/chris-sev">Chris Sev</a>');
+    const ep36 = await (await render(EpisodePage, 'production', '/episodes/36')).text();
+    expect(ep36).toContain('<a href="/people/shawn-wang">swyx</a>');
+  });
 });
 
 describe('robots: staging and chantastic.fm stay noindex until the cutover is approved', () => {
