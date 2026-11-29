@@ -1,0 +1,3691 @@
+{
+  "source": {
+    "archive": "/workspace/reactpodcast-archive/episodes.json",
+    "guests": "data/reactpodcast/guests.json",
+    "overrides": "data/reactpodcast/entities-overrides.json"
+  },
+  "people": [
+    {
+      "slug": "aaron-cannon",
+      "name": "Aaron Cannon",
+      "aliases": [],
+      "links": {
+        "website": "https://www.cannonaccess.com",
+        "x": "https://twitter.com/cannona"
+      }
+    },
+    {
+      "slug": "adam-wathan",
+      "name": "Adam Wathan",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/adamwathan",
+        "website": "https://adamwathan.me",
+        "x": "https://twitter.com/adamwathan"
+      }
+    },
+    {
+      "slug": "alex-banks",
+      "name": "Alex Banks",
+      "aliases": [
+        "Adam Banks"
+      ],
+      "links": {
+        "github": "https://github.com/moontahoe",
+        "website": "https://moonhighway.com",
+        "x": "https://twitter.com/moontahoe"
+      }
+    },
+    {
+      "slug": "alex-reardon",
+      "name": "Alex Reardon",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/alexreardon",
+        "website": "https://medium.com/@alexandereardon",
+        "x": "https://twitter.com/alexandereardon"
+      }
+    },
+    {
+      "slug": "andrew-clark",
+      "name": "Andrew Clark",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/acdlite",
+        "x": "https://twitter.com/acdlite"
+      }
+    },
+    {
+      "slug": "becca-bailey",
+      "name": "Becca Bailey",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/beccanelson",
+        "website": "https://becca.is",
+        "x": "https://twitter.com/beccaliz"
+      }
+    },
+    {
+      "slug": "brad-frost",
+      "name": "Brad Frost",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/bradfrost",
+        "website": "http://bradfrost.com",
+        "x": "https://twitter.com/brad_frost"
+      }
+    },
+    {
+      "slug": "brian-vaughn",
+      "name": "Brian Vaughn",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/bvaughn",
+        "website": "http://www.briandavidvaughn.com/#/home",
+        "x": "https://twitter.com/brian_d_vaughn"
+      }
+    },
+    {
+      "slug": "burke-holland",
+      "name": "Burke Holland",
+      "aliases": [],
+      "links": {
+        "website": "https://burkeknowswords.com/",
+        "x": "https://twitter.com/burkeholland"
+      }
+    },
+    {
+      "slug": "cassidy-williams",
+      "name": "Cassidy Williams",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/cassidoo",
+        "website": "https://cassidoo.co",
+        "x": "https://twitter.com/cassidoo"
+      }
+    },
+    {
+      "slug": "chance-strickland",
+      "name": "Chance Strickland",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/chancestrickland",
+        "website": "https://chances.dev",
+        "x": "https://twitter.com/chancethedev"
+      }
+    },
+    {
+      "slug": "chris-biscardi",
+      "name": "Chris Biscardi",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/ChristopherBiscardi",
+        "website": "https://www.christopherbiscardi.com",
+        "x": "https://twitter.com/chrisbiscardi"
+      }
+    },
+    {
+      "slug": "chris-on-code",
+      "name": "Chris on Code",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/chris-on-code",
+        "website": "https://learn.chrisoncode.io",
+        "x": "https://twitter.com/chrisoncode"
+      }
+    },
+    {
+      "slug": "chris-toomey",
+      "name": "Chris Toomey",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/christoomey",
+        "website": "https://ctoomey.com",
+        "x": "https://twitter.com/christoomey"
+      }
+    },
+    {
+      "slug": "christina-holland",
+      "name": "Christina Holland",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/hsubox76",
+        "x": "https://twitter.com/americanwombat"
+      }
+    },
+    {
+      "slug": "dan-abramov",
+      "name": "Dan Abramov",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/gaearon",
+        "website": "https://medium.com/@dan_abramov",
+        "x": "https://twitter.com/dan_abramov"
+      }
+    },
+    {
+      "slug": "daria-caraway",
+      "name": "Daria Caraway",
+      "aliases": [],
+      "links": {
+        "website": "https://www.dariacaraway.com/",
+        "x": "https://twitter.com/dariacaraway"
+      }
+    },
+    {
+      "slug": "dave-geddes",
+      "name": "Dave Geddes",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/geddski",
+        "website": "https://mastery.games",
+        "x": "https://twitter.com/geddski"
+      }
+    },
+    {
+      "slug": "david-khourshid",
+      "name": "David Khourshid",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/davidkpiano",
+        "website": "https://codepen.io/davidkpiano/",
+        "x": "https://twitter.com/davidkpiano"
+      }
+    },
+    {
+      "slug": "devon-lindsey",
+      "name": "Devon Lindsey",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/devonbl",
+        "website": "http://devonbrookelindsey.com",
+        "x": "https://twitter.com/devonbl"
+      }
+    },
+    {
+      "slug": "diana-mounter",
+      "name": "Diana Mounter",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/broccolini",
+        "website": "http://broccolini.net",
+        "x": "https://twitter.com/broccolini"
+      }
+    },
+    {
+      "slug": "dominic-nguyen",
+      "name": "Dominic Nguyen",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/domyen",
+        "x": "https://twitter.com/domyen"
+      }
+    },
+    {
+      "slug": "domitrius-clark",
+      "name": "Domitrius Clark",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/domitriusclark",
+        "x": "https://twitter.com/domitriusclark"
+      }
+    },
+    {
+      "slug": "eli-white",
+      "name": "Eli White",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/TheSavior",
+        "website": "https://www.eli-white.com",
+        "x": "https://twitter.com/eli_white"
+      }
+    },
+    {
+      "slug": "emily-plummer",
+      "name": "Emily Plummer",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/emplums",
+        "x": "https://twitter.com/emplums"
+      }
+    },
+    {
+      "slug": "emma-bostian",
+      "name": "Emma Bostian",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/emmawedekind",
+        "website": "https://emmawedekind.com",
+        "x": "https://twitter.com/EmmaWedekind"
+      }
+    },
+    {
+      "slug": "erik-rasmussen",
+      "name": "Erik Rasmussen",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/erikras",
+        "x": "https://twitter.com/erikras"
+      }
+    },
+    {
+      "slug": "evan-bacon",
+      "name": "Evan Bacon",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/EvanBacon",
+        "x": "https://twitter.com/Baconbrix"
+      }
+    },
+    {
+      "slug": "eve-porcello",
+      "name": "Eve Porcello",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/eveporcello",
+        "website": "https://moonhighway.com",
+        "x": "https://twitter.com/eveporcello"
+      }
+    },
+    {
+      "slug": "gant-laborde",
+      "name": "Gant Laborde",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/GantMan",
+        "website": "https://gantlaborde.com",
+        "x": "https://twitter.com/gantlaborde"
+      }
+    },
+    {
+      "slug": "harrison-shoff",
+      "name": "Harrison Shoff",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/hshoff/vx",
+        "website": "https://medium.com/@hshoff",
+        "x": "https://twitter.com/hshoff"
+      }
+    },
+    {
+      "slug": "henry-zhu",
+      "name": "Henry Zhu",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/hzoo",
+        "website": "https://www.henryzoo.com",
+        "x": "https://twitter.com/left_pad"
+      }
+    },
+    {
+      "slug": "houssein-djirdeh",
+      "name": "Houssein Djirdeh",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/housseindjirdeh",
+        "website": "https://houssein.me",
+        "x": "https://twitter.com/hdjirdeh"
+      }
+    },
+    {
+      "slug": "ives-van-hoorne",
+      "name": "Ives van Hoorne",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/CompuIves",
+        "website": "http://ivesvh.com",
+        "x": "https://twitter.com/compuives"
+      }
+    },
+    {
+      "slug": "james-k-nelson",
+      "name": "James K Nelson",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jamesknelson",
+        "website": "http://jamesknelson.com/",
+        "x": "https://twitter.com/james_k_nelson"
+      }
+    },
+    {
+      "slug": "james-long",
+      "name": "James Long",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jlongster",
+        "website": "https://jlongster.com",
+        "x": "https://twitter.com/jlongster"
+      }
+    },
+    {
+      "slug": "jamison-dance",
+      "name": "Jamison Dance",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jergason",
+        "website": "https://jamison.dance",
+        "x": "https://mobile.twitter.com/jamison_dance"
+      }
+    },
+    {
+      "slug": "jamon-holmgren",
+      "name": "Jamon Holmgren",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jamonholmgren",
+        "website": "https://jamonholmgren.com",
+        "x": "https://twitter.com/jamonholmgren"
+      }
+    },
+    {
+      "slug": "jani-evakallio",
+      "name": "Jani Eväkallio",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jevakallio",
+        "website": "https://jevakallio.dev",
+        "x": "https://twitter.com/jevakallio"
+      }
+    },
+    {
+      "slug": "jared-palmer",
+      "name": "Jared Palmer",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jaredpalmer",
+        "website": "https://jaredpalmer.com",
+        "x": "https://twitter.com/jaredpalmer"
+      }
+    },
+    {
+      "slug": "jason-lengstorf",
+      "name": "Jason Lengstorf",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jlengstorf",
+        "website": "https://lengstorf.com",
+        "x": "https://twitter.com/jlengstorf"
+      }
+    },
+    {
+      "slug": "jed-watson",
+      "name": "Jed Watson",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/JedWatson",
+        "website": "https://www.thinkmill.com.au",
+        "x": "https://twitter.com/jedwatson"
+      }
+    },
+    {
+      "slug": "jen-luker",
+      "name": "Jen Luker",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/knitcodemonkey",
+        "website": "https://www.jenluker.com/",
+        "x": "https://twitter.com/knitcodemonkey"
+      }
+    },
+    {
+      "slug": "jenn-creighton",
+      "name": "Jenn Creighton",
+      "aliases": [],
+      "links": {
+        "github": "https://gist.github.com/jcreighton",
+        "website": "https://noti.st",
+        "x": "https://twitter.com/gurlcode"
+      }
+    },
+    {
+      "slug": "joe-savona",
+      "name": "Joe Savona",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/josephsavona",
+        "x": "https://twitter.com/en_js?lang=en"
+      }
+    },
+    {
+      "slug": "joel-hooks",
+      "name": "Joel Hooks",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/joelhooks",
+        "website": "https://joelhooks.com",
+        "x": "https://twitter.com/jhooks"
+      }
+    },
+    {
+      "slug": "jon-rohan",
+      "name": "Jon Rohan",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jonrohan",
+        "website": "http://jonrohan.codes",
+        "x": "https://twitter.com/jonrohan"
+      }
+    },
+    {
+      "slug": "jonathan-cutrell",
+      "name": "Jonathan Cutrell",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/jcutrell",
+        "website": "https://jonathancutrell.com",
+        "x": "https://twitter.com/jcutrell"
+      }
+    },
+    {
+      "slug": "justin-e-samuels",
+      "name": "Justin E. Samuels",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/thugdebugger",
+        "x": "https://twitter.com/ThugDebugger"
+      }
+    },
+    {
+      "slug": "ken-wheeler",
+      "name": "Ken Wheeler",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/kenwheeler",
+        "website": "http://kenwheeler.github.io",
+        "x": "https://twitter.com/ken_wheeler"
+      }
+    },
+    {
+      "slug": "kent-c-dodds",
+      "name": "Kent C. Dodds",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/kentcdodds",
+        "website": "https://kentcdodds.com",
+        "x": "https://twitter.com/kentcdodds"
+      }
+    },
+    {
+      "slug": "kitze",
+      "name": "Kitze",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/kitze",
+        "website": "https://kitze.io",
+        "x": "https://twitter.com/thekitze"
+      }
+    },
+    {
+      "slug": "kurt-kemple",
+      "name": "Kurt Kemple",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/kkemple",
+        "website": "http://kurtiskemple.com",
+        "x": "https://twitter.com/kurtiskemple"
+      }
+    },
+    {
+      "slug": "kye-hohenberger",
+      "name": "Kye Hohenberger",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/tkh44",
+        "x": "https://twitter.com/tkh44"
+      }
+    },
+    {
+      "slug": "kyle-shevlin",
+      "name": "Kyle Shevlin",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/kyleshevlin",
+        "website": "https://kyleshevlin.com/",
+        "x": "https://twitter.com/kyleshevlin"
+      }
+    },
+    {
+      "slug": "lara-schenck",
+      "name": "Lara Schenck",
+      "aliases": [
+        "Lara Schenk"
+      ],
+      "links": {
+        "github": "https://github.com/laras126",
+        "website": "https://notlaura.com",
+        "x": "https://twitter.com/laras126"
+      }
+    },
+    {
+      "slug": "laurie-barth",
+      "name": "Laurie Barth",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/laurieontech",
+        "website": "https://laurieontech.com",
+        "x": "https://twitter.com/laurieontech"
+      }
+    },
+    {
+      "slug": "laurie-voss",
+      "name": "Laurie Voss",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/seldo",
+        "website": "http://seldo.com",
+        "x": "https://twitter.com/seldo"
+      }
+    },
+    {
+      "slug": "lee-byron",
+      "name": "Lee Byron",
+      "aliases": [],
+      "links": {
+        "github": "https://leebyron.com",
+        "website": "https://github.com/leebyron",
+        "x": "https://twitter.com/leeb"
+      }
+    },
+    {
+      "slug": "maggie-appleton",
+      "name": "Maggie Appleton",
+      "aliases": [],
+      "links": {
+        "website": "https://maggieappleton.com",
+        "x": "https://twitter.com/mappletons"
+      }
+    },
+    {
+      "slug": "marcy-sutton",
+      "name": "Marcy Sutton",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/marcysutton",
+        "website": "https://marcysutton.com",
+        "x": "https://twitter.com/marcysutton"
+      }
+    },
+    {
+      "slug": "matt-perry",
+      "name": "Matt Perry",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/InventingWithMonster",
+        "website": "https://inventingwithmonster.io",
+        "x": "https://twitter.com/mattgperry"
+      }
+    },
+    {
+      "slug": "max-stoiber",
+      "name": "Max Stoiber",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/mxstbr",
+        "website": "https://mxstbr.com",
+        "x": "https://twitter.com/mxstbr"
+      }
+    },
+    {
+      "slug": "michael-chan",
+      "name": "Michael Chan",
+      "aliases": [
+        "Chantastic",
+        "chantastic"
+      ],
+      "links": {
+        "github": "https://github.com/chantastic",
+        "website": "https://chan.dev",
+        "x": "https://twitter.com/chantastic"
+      }
+    },
+    {
+      "slug": "michael-jackson",
+      "name": "Michael Jackson",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/mjackson",
+        "website": "https://mjackson.me",
+        "x": "https://twitter.com/mjackson"
+      }
+    },
+    {
+      "slug": "michel-weststrate",
+      "name": "Michel Weststrate",
+      "aliases": [
+        "Michel Westrate"
+      ],
+      "links": {
+        "github": "https://github.com/mweststrate",
+        "website": "https://michel.codes",
+        "x": "https://twitter.com/mweststrate"
+      }
+    },
+    {
+      "slug": "nader-dabit",
+      "name": "Nader Dabit",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/dabit3",
+        "website": "https://medium.com/@dabit3",
+        "x": "https://twitter.com/dabit3"
+      }
+    },
+    {
+      "slug": "nicolas-gallagher",
+      "name": "Nicolas Gallagher",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/necolas",
+        "website": "http://nicolasgallagher.com",
+        "x": "https://twitter.com/necolas"
+      }
+    },
+    {
+      "slug": "nikolai-tillmann",
+      "name": "Nikolai Tillmann",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/NTillmann",
+        "x": "https://twitter.com/nikolaitillmann"
+      }
+    },
+    {
+      "slug": "nikolas-burk",
+      "name": "Nikolas Burk",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/nikolasburk",
+        "x": "https://mobile.twitter.com/nikolasburk"
+      }
+    },
+    {
+      "slug": "nitin-tulswani",
+      "name": "Nitin Tulswani",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/nitin42",
+        "x": "https://twitter.com/NTulswani"
+      }
+    },
+    {
+      "slug": "norma-miller",
+      "name": "Norma Miller",
+      "aliases": [],
+      "links": {
+        "website": "https://whitecoatcaptioning.com",
+        "x": "https://twitter.com/whitecoatcapxg"
+      }
+    },
+    {
+      "slug": "pariss-athena",
+      "name": "Pariss Athena",
+      "aliases": [],
+      "links": {
+        "website": "https://blacktechpipeline.substack.com/p/coming-soon",
+        "x": "https://mobile.twitter.com/ParissAthena"
+      }
+    },
+    {
+      "slug": "paul-henschel",
+      "name": "Paul Henschel",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/drcmda",
+        "x": "https://twitter.com/0xca0a"
+      }
+    },
+    {
+      "slug": "pete-hunt",
+      "name": "Pete Hunt",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/petehunt",
+        "x": "https://twitter.com/floydophone"
+      }
+    },
+    {
+      "slug": "phani-raju",
+      "name": "Phani Raju",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/phanatic",
+        "website": "http://phanatic.github.io",
+        "x": "https://twitter.com/PhaniRajuyn"
+      }
+    },
+    {
+      "slug": "rachel-nabors",
+      "name": "Rachel Nabors",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/rachelnabors",
+        "website": "http://rachelnabors.com",
+        "x": "https://twitter.com/rachelnabors"
+      }
+    },
+    {
+      "slug": "rick-casey",
+      "name": "Rick Casey",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/SunburnedGoose",
+        "website": "https://controlactual.io",
+        "x": "https://twitter.com/RickCasey"
+      }
+    },
+    {
+      "slug": "ryan-florence",
+      "name": "Ryan Florence",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/ryanflorence",
+        "website": "http://ryanflorence.com",
+        "x": "https://twitter.com/ryanflorence"
+      }
+    },
+    {
+      "slug": "sam-selikoff",
+      "name": "Sam Selikoff",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/samselikoff",
+        "website": "https://samselikoff.com",
+        "x": "https://twitter.com/samselikoff"
+      }
+    },
+    {
+      "slug": "sara-vieira",
+      "name": "Sara Vieira",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/SaraVieira",
+        "website": "https://sara.fail",
+        "x": "https://twitter.com/nikkitaftw"
+      }
+    },
+    {
+      "slug": "saron-yitbarek",
+      "name": "Saron Yitbarek",
+      "aliases": [],
+      "links": {
+        "website": "https://saron.io",
+        "x": "https://twitter.com/saronyitbarek"
+      }
+    },
+    {
+      "slug": "scott-tolinski",
+      "name": "Scott Tolinski",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/stolinski",
+        "website": "https://www.scotttolinski.com"
+      }
+    },
+    {
+      "slug": "sebastian-markbage",
+      "name": "Sebastian Markbåge",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/sebmarkbage",
+        "website": "https://medium.com/@sebmarkbage",
+        "x": "https://twitter.com/sebmarkbage"
+      }
+    },
+    {
+      "slug": "shawn-wang",
+      "name": "Shawn Wang",
+      "aliases": [
+        "Shawn Swyx Wang",
+        "swyx",
+        "swyx (Shawn Wang)"
+      ],
+      "links": {
+        "github": "https://github.com/sw-yx",
+        "website": "https://www.swyx.io",
+        "x": "https://twitter.com/swyx"
+      }
+    },
+    {
+      "slug": "shirley-wu",
+      "name": "Shirley Wu",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/sxywu",
+        "website": "http://sxywu.com",
+        "x": "https://twitter.com/sxywu"
+      }
+    },
+    {
+      "slug": "sophia-shoemaker",
+      "name": "Sophia Shoemaker",
+      "aliases": [],
+      "links": {
+        "x": "https://twitter.com/wisecobbler"
+      }
+    },
+    {
+      "slug": "sophie-alpert",
+      "name": "Sophie Alpert",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/sophiebits",
+        "website": "https://sophiebits.com",
+        "x": "https://twitter.com/sophiebits"
+      }
+    },
+    {
+      "slug": "sunil-pai",
+      "name": "Sunil Pai",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/threepointone",
+        "x": "https://twitter.com/threepointone"
+      }
+    },
+    {
+      "slug": "swizec-teller",
+      "name": "Swizec Teller",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/Swizec",
+        "website": "https://swizec.com",
+        "x": "https://twitter.com/swizec"
+      }
+    },
+    {
+      "slug": "tim-neutkens",
+      "name": "Tim Neutkens",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/timneutkens",
+        "website": "https://timn.tech",
+        "x": "https://twitter.com/timneutkens"
+      }
+    },
+    {
+      "slug": "tj-vantoll",
+      "name": "TJ VanToll",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/tjvantoll",
+        "website": "https://www.tjvantoll.com",
+        "x": "https://twitter.com/tjvantoll"
+      }
+    },
+    {
+      "slug": "tom-coleman",
+      "name": "Tom Coleman",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/tmeasday",
+        "website": "http://tom.thesnail.org",
+        "x": "https://mobile.twitter.com/tmeasday"
+      }
+    },
+    {
+      "slug": "tom-preston-werner",
+      "name": "Tom Preston-Werner",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/mojombo",
+        "website": "https://tom.preston-werner.com",
+        "x": "https://twitter.com/mojombo"
+      }
+    },
+    {
+      "slug": "tomasz-lakomy",
+      "name": "Tomasz Łakomy",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/tlakomy",
+        "website": "https://djquery.com",
+        "x": "https://twitter.com/tlakomy"
+      }
+    },
+    {
+      "slug": "tyler-mcginnis",
+      "name": "Tyler McGinnis",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/tylermcginnis",
+        "website": "https://ui.dev",
+        "x": "https://twitter.com/tylermcginnis"
+      }
+    },
+    {
+      "slug": "vaidehi-joshi",
+      "name": "Vaidehi Joshi",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/vaidehijoshi",
+        "website": "http://vaidehi.com",
+        "x": "https://twitter.com/vaidehijoshi"
+      }
+    },
+    {
+      "slug": "val-geisler",
+      "name": "Val Geisler",
+      "aliases": [],
+      "links": {
+        "website": "https://www.valgeisler.com",
+        "x": "https://twitter.com/lovevalgeisler"
+      }
+    },
+    {
+      "slug": "vincent-riemer",
+      "name": "Vincent Riemer",
+      "aliases": [],
+      "links": {
+        "github": "https://github.com/vincentriemer",
+        "website": "https://vincentriemer.com",
+        "x": "https://twitter.com/vincentriemer"
+      }
+    }
+  ],
+  "episodePeople": [
+    {
+      "episode": 1,
+      "guid": "http://api.spreaker.com/episode/13919448",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 1,
+      "guid": "http://api.spreaker.com/episode/13919448",
+      "person": "nicolas-gallagher",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 2,
+      "guid": "http://api.spreaker.com/episode/14095350",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 2,
+      "guid": "http://api.spreaker.com/episode/14095350",
+      "person": "jared-palmer",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 3,
+      "guid": "http://api.spreaker.com/episode/14151269",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 3,
+      "guid": "http://api.spreaker.com/episode/14151269",
+      "person": "dan-abramov",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 4,
+      "guid": "changelog.com/8/499",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 4,
+      "guid": "changelog.com/8/499",
+      "person": "henry-zhu",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 5,
+      "guid": "changelog.com/8/500",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 5,
+      "guid": "changelog.com/8/500",
+      "person": "david-khourshid",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 6,
+      "guid": "changelog.com/8/506",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 6,
+      "guid": "changelog.com/8/506",
+      "person": "andrew-clark",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 7,
+      "guid": "changelog.com/8/515",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 7,
+      "guid": "changelog.com/8/515",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 1
+    },
+    {
+      "episode": 7,
+      "guid": "changelog.com/8/515",
+      "person": "james-long",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 7,
+      "guid": "changelog.com/8/515",
+      "person": "jed-watson",
+      "role": "guest",
+      "position": 3
+    },
+    {
+      "episode": 8,
+      "guid": "changelog.com/8/523",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 8,
+      "guid": "changelog.com/8/523",
+      "person": "nitin-tulswani",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 9,
+      "guid": "changelog.com/8/524",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 9,
+      "guid": "changelog.com/8/524",
+      "person": "kye-hohenberger",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 10,
+      "guid": "changelog.com/8/528",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 10,
+      "guid": "changelog.com/8/528",
+      "person": "ives-van-hoorne",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 11,
+      "guid": "changelog.com/8/532",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 11,
+      "guid": "changelog.com/8/532",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 1
+    },
+    {
+      "episode": 11,
+      "guid": "changelog.com/8/532",
+      "person": "sophie-alpert",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 12,
+      "guid": "changelog.com/8/537",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 12,
+      "guid": "changelog.com/8/537",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 1
+    },
+    {
+      "episode": 12,
+      "guid": "changelog.com/8/537",
+      "person": "sara-vieira",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 13,
+      "guid": "f41ce96d-bae4-4dc3-b2f0-6685b2db3943",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 13,
+      "guid": "f41ce96d-bae4-4dc3-b2f0-6685b2db3943",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 1
+    },
+    {
+      "episode": 13,
+      "guid": "f41ce96d-bae4-4dc3-b2f0-6685b2db3943",
+      "person": "kurt-kemple",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 14,
+      "guid": "091eeb77-e18a-439a-b0e7-63f8b51800a9",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 14,
+      "guid": "091eeb77-e18a-439a-b0e7-63f8b51800a9",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 1
+    },
+    {
+      "episode": 14,
+      "guid": "091eeb77-e18a-439a-b0e7-63f8b51800a9",
+      "person": "harrison-shoff",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 15,
+      "guid": "6e92e11c-1452-4a3e-986c-b35147182ad8",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 15,
+      "guid": "6e92e11c-1452-4a3e-986c-b35147182ad8",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 1
+    },
+    {
+      "episode": 15,
+      "guid": "6e92e11c-1452-4a3e-986c-b35147182ad8",
+      "person": "shirley-wu",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 16,
+      "guid": "6d6c74a6-9ac6-4bae-b9c6-a9e9d36d1e5f",
+      "person": "michael-jackson",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 16,
+      "guid": "6d6c74a6-9ac6-4bae-b9c6-a9e9d36d1e5f",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 1
+    },
+    {
+      "episode": 16,
+      "guid": "6d6c74a6-9ac6-4bae-b9c6-a9e9d36d1e5f",
+      "person": "ken-wheeler",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 17,
+      "guid": "a2aca906-a9aa-4e45-9de8-d0604a6bc299",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 17,
+      "guid": "a2aca906-a9aa-4e45-9de8-d0604a6bc299",
+      "person": "alex-reardon",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 18,
+      "guid": "834995c3-83b4-4743-94f1-17eb523b715d",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 18,
+      "guid": "834995c3-83b4-4743-94f1-17eb523b715d",
+      "person": "nikolai-tillmann",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 19,
+      "guid": "4c3002bd-c2f6-485d-b6b8-88be523649a5",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 19,
+      "guid": "4c3002bd-c2f6-485d-b6b8-88be523649a5",
+      "person": "michael-jackson",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 20,
+      "guid": "ced50a35-05ca-4ed9-8e4b-0ff9c1f3e57a",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 20,
+      "guid": "ced50a35-05ca-4ed9-8e4b-0ff9c1f3e57a",
+      "person": "devon-lindsey",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 21,
+      "guid": "db92948d-c23a-402d-9f31-d59027c863a3",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 21,
+      "guid": "db92948d-c23a-402d-9f31-d59027c863a3",
+      "person": "kent-c-dodds",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 22,
+      "guid": "a44faabe-96f8-45ff-87b6-70352b995451",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 22,
+      "guid": "a44faabe-96f8-45ff-87b6-70352b995451",
+      "person": "ryan-florence",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 23,
+      "guid": "65415b65-f88f-4133-bc58-a5acd79603a0",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 23,
+      "guid": "65415b65-f88f-4133-bc58-a5acd79603a0",
+      "person": "sunil-pai",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 24,
+      "guid": "504a6f7e-01b3-4823-9871-2202628a89bf",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 24,
+      "guid": "504a6f7e-01b3-4823-9871-2202628a89bf",
+      "person": "burke-holland",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 25,
+      "guid": "4930b9f0-535a-4e8d-a8d1-988a57b743ee",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 25,
+      "guid": "4930b9f0-535a-4e8d-a8d1-988a57b743ee",
+      "person": "diana-mounter",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 25,
+      "guid": "4930b9f0-535a-4e8d-a8d1-988a57b743ee",
+      "person": "emily-plummer",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 26,
+      "guid": "17da9841-caed-4eb1-a459-0c5709c1ffa9",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 26,
+      "guid": "17da9841-caed-4eb1-a459-0c5709c1ffa9",
+      "person": "brad-frost",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "sebastian-markbage",
+      "role": "guest",
+      "position": 0
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "sophie-alpert",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "dan-abramov",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "andrew-clark",
+      "role": "guest",
+      "position": 3
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "brian-vaughn",
+      "role": "guest",
+      "position": 4
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "michael-jackson",
+      "role": "guest",
+      "position": 5
+    },
+    {
+      "episode": 28,
+      "guid": "468345d5-de1e-4a9c-858c-68fdd115b53e",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 28,
+      "guid": "468345d5-de1e-4a9c-858c-68fdd115b53e",
+      "person": "jason-lengstorf",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 29,
+      "guid": "03efe8ed-0120-49cc-9e0f-28e9d1893f3c",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 29,
+      "guid": "03efe8ed-0120-49cc-9e0f-28e9d1893f3c",
+      "person": "jared-palmer",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 30,
+      "guid": "2bfb85bc-711b-48dc-867f-358ae77b6827",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 30,
+      "guid": "2bfb85bc-711b-48dc-867f-358ae77b6827",
+      "person": "christina-holland",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 31,
+      "guid": "14f2f7ba-2299-48cd-888d-27aa8e87ca15",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 31,
+      "guid": "14f2f7ba-2299-48cd-888d-27aa8e87ca15",
+      "person": "ryan-florence",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 32,
+      "guid": "f3cfcc6e-ca3a-4f50-86b7-01d49ee6216d",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 32,
+      "guid": "f3cfcc6e-ca3a-4f50-86b7-01d49ee6216d",
+      "person": "vincent-riemer",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 33,
+      "guid": "cdd366fe-5f5c-4982-bedd-d50c74e1a718",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 33,
+      "guid": "cdd366fe-5f5c-4982-bedd-d50c74e1a718",
+      "person": "laurie-voss",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 34,
+      "guid": "e70eb782-e916-49c2-a023-afaee8acb725",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 34,
+      "guid": "e70eb782-e916-49c2-a023-afaee8acb725",
+      "person": "jen-luker",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 35,
+      "guid": "ddd38f0d-63d3-49fc-aabc-fcd0709f8517",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 35,
+      "guid": "ddd38f0d-63d3-49fc-aabc-fcd0709f8517",
+      "person": "matt-perry",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 36,
+      "guid": "300c5293-2d80-41c9-9161-5ab819c76469",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 36,
+      "guid": "300c5293-2d80-41c9-9161-5ab819c76469",
+      "person": "shawn-wang",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 37,
+      "guid": "cb7640ef-fba0-4a7e-b5ee-335bd3ba5637",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 37,
+      "guid": "cb7640ef-fba0-4a7e-b5ee-335bd3ba5637",
+      "person": "brian-vaughn",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 38,
+      "guid": "ee83dfb9-c69c-4d72-9008-6fe8bd4b0ec7",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 38,
+      "guid": "ee83dfb9-c69c-4d72-9008-6fe8bd4b0ec7",
+      "person": "kyle-shevlin",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 39,
+      "guid": "e1cb2e8d-2913-405e-b040-01c15e93aeec",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 39,
+      "guid": "e1cb2e8d-2913-405e-b040-01c15e93aeec",
+      "person": "kyle-shevlin",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 40,
+      "guid": "bc504c18-43ad-4faf-ae0a-29f2a98ea5fd",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 40,
+      "guid": "bc504c18-43ad-4faf-ae0a-29f2a98ea5fd",
+      "person": "cassidy-williams",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 41,
+      "guid": "1069ea5f-7fb9-4741-94b1-6bc97c123980",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 41,
+      "guid": "1069ea5f-7fb9-4741-94b1-6bc97c123980",
+      "person": "jared-palmer",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 42,
+      "guid": "058caa50-1e24-4641-aa66-72db175047b8",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 42,
+      "guid": "058caa50-1e24-4641-aa66-72db175047b8",
+      "person": "sara-vieira",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 43,
+      "guid": "946e2c93-e93d-421c-8b9b-9f5e6a065a3d",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 43,
+      "guid": "946e2c93-e93d-421c-8b9b-9f5e6a065a3d",
+      "person": "jamon-holmgren",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 44,
+      "guid": "379fee42-6bd8-4aff-bc31-c5422a950315",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 44,
+      "guid": "379fee42-6bd8-4aff-bc31-c5422a950315",
+      "person": "nader-dabit",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 45,
+      "guid": "e349dbd0-5e4a-479a-b8e6-3eff3807df97",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 45,
+      "guid": "e349dbd0-5e4a-479a-b8e6-3eff3807df97",
+      "person": "michael-jackson",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 46,
+      "guid": "4ca73a6f-5003-4cb2-8c9c-57eb2509d285",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 46,
+      "guid": "4ca73a6f-5003-4cb2-8c9c-57eb2509d285",
+      "person": "houssein-djirdeh",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 47,
+      "guid": "0fcfb302-a1c9-4f63-94f9-678cd16512ed",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 47,
+      "guid": "0fcfb302-a1c9-4f63-94f9-678cd16512ed",
+      "person": "kent-c-dodds",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 48,
+      "guid": "0bff62d9-c5f8-4223-86f5-aa954a272255",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 48,
+      "guid": "0bff62d9-c5f8-4223-86f5-aa954a272255",
+      "person": "jon-rohan",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 49,
+      "guid": "4d51b2aa-2026-42ff-9f5b-4ad895aed68f",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 49,
+      "guid": "4d51b2aa-2026-42ff-9f5b-4ad895aed68f",
+      "person": "scott-tolinski",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 50,
+      "guid": "7be02217-7e94-4abe-861b-49b3f80470a5",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 50,
+      "guid": "7be02217-7e94-4abe-861b-49b3f80470a5",
+      "person": "saron-yitbarek",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 51,
+      "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 51,
+      "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+      "person": "michel-weststrate",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 52,
+      "guid": "46e9e7dc-b485-44cc-b126-417f3843adc5",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 52,
+      "guid": "46e9e7dc-b485-44cc-b126-417f3843adc5",
+      "person": "sophia-shoemaker",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 53,
+      "guid": "9de0c66e-89aa-42a4-a3da-709690e1099a",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 53,
+      "guid": "9de0c66e-89aa-42a4-a3da-709690e1099a",
+      "person": "tim-neutkens",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 54,
+      "guid": "84f712a0-1dcd-498b-b717-c9ab020b9e4f",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 54,
+      "guid": "84f712a0-1dcd-498b-b717-c9ab020b9e4f",
+      "person": "aaron-cannon",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 55,
+      "guid": "1b846805-daa4-489c-8ae0-102d5e2805b9",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 55,
+      "guid": "1b846805-daa4-489c-8ae0-102d5e2805b9",
+      "person": "erik-rasmussen",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 56,
+      "guid": "fbec790e-1031-4c9b-b0d1-dc96422ca3f6",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 56,
+      "guid": "fbec790e-1031-4c9b-b0d1-dc96422ca3f6",
+      "person": "paul-henschel",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 57,
+      "guid": "b48f5d65-c4cb-4454-8e06-eeca489f6ad2",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 57,
+      "guid": "b48f5d65-c4cb-4454-8e06-eeca489f6ad2",
+      "person": "emma-bostian",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 58,
+      "guid": "149a9843-3bc8-41b6-a84a-34841316a30f",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 58,
+      "guid": "149a9843-3bc8-41b6-a84a-34841316a30f",
+      "person": "eve-porcello",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 59,
+      "guid": "bac6b9c2-c78b-460b-891d-9656ad7e3107",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 59,
+      "guid": "bac6b9c2-c78b-460b-891d-9656ad7e3107",
+      "person": "jamison-dance",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 60,
+      "guid": "0db45a74-5922-4631-addc-59b061aec0a0",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 60,
+      "guid": "0db45a74-5922-4631-addc-59b061aec0a0",
+      "person": "james-k-nelson",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 61,
+      "guid": "aaa7ff9d-4b56-48f5-bab8-9512f22894f0",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 61,
+      "guid": "aaa7ff9d-4b56-48f5-bab8-9512f22894f0",
+      "person": "phani-raju",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 62,
+      "guid": "711a7452-bd41-43d2-a5c0-94d84a596ffb",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 62,
+      "guid": "711a7452-bd41-43d2-a5c0-94d84a596ffb",
+      "person": "chris-biscardi",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 63,
+      "guid": "4edc0fe7-2671-4b84-b44c-3420613b240e",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 63,
+      "guid": "4edc0fe7-2671-4b84-b44c-3420613b240e",
+      "person": "val-geisler",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 64,
+      "guid": "75a79578-bfd2-460e-8f90-f694b9949ab9",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 64,
+      "guid": "75a79578-bfd2-460e-8f90-f694b9949ab9",
+      "person": "chris-toomey",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 65,
+      "guid": "85087943-e8a4-4372-bc02-b2e6c846afe2",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 65,
+      "guid": "85087943-e8a4-4372-bc02-b2e6c846afe2",
+      "person": "jonathan-cutrell",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 66,
+      "guid": "4fa38568-210d-4242-aa70-d9f10dbc5043",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 66,
+      "guid": "4fa38568-210d-4242-aa70-d9f10dbc5043",
+      "person": "jonathan-cutrell",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 67,
+      "guid": "6d16ac78-99cc-4d21-98b3-c5b68c1e8186",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 67,
+      "guid": "6d16ac78-99cc-4d21-98b3-c5b68c1e8186",
+      "person": "swizec-teller",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 68,
+      "guid": "722f752b-192b-4fc7-9e4b-3075c68a50c3",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 68,
+      "guid": "722f752b-192b-4fc7-9e4b-3075c68a50c3",
+      "person": "lara-schenck",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 69,
+      "guid": "5dc206ad-f4b7-495f-bae1-b98fbf91834c",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 69,
+      "guid": "5dc206ad-f4b7-495f-bae1-b98fbf91834c",
+      "person": "shawn-wang",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 70,
+      "guid": "52b56e6c-4890-49cf-9640-cd5f44126f55",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 70,
+      "guid": "52b56e6c-4890-49cf-9640-cd5f44126f55",
+      "person": "andrew-clark",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 71,
+      "guid": "888632fe-f6b6-49f5-b5b6-b0876d79f678",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 71,
+      "guid": "888632fe-f6b6-49f5-b5b6-b0876d79f678",
+      "person": "joe-savona",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 72,
+      "guid": "4357db5e-0c28-4762-a6cd-9ba4dee7229e",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 72,
+      "guid": "4357db5e-0c28-4762-a6cd-9ba4dee7229e",
+      "person": "kitze",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 73,
+      "guid": "dc1f412e-e108-4497-9c62-a152c21a488a",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 73,
+      "guid": "dc1f412e-e108-4497-9c62-a152c21a488a",
+      "person": "brian-vaughn",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 74,
+      "guid": "9da5eb8a-31c3-47cd-87a9-446fb72cd7cb",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 75,
+      "guid": "8a239885-0d1a-4dfb-b137-c4c7025cc5ea",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 75,
+      "guid": "8a239885-0d1a-4dfb-b137-c4c7025cc5ea",
+      "person": "sunil-pai",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 76,
+      "guid": "299c0e17-ebe7-45a2-9a97-2ad0f2b34d2c",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 76,
+      "guid": "299c0e17-ebe7-45a2-9a97-2ad0f2b34d2c",
+      "person": "rachel-nabors",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 77,
+      "guid": "66609bbf-8ad9-49cc-9c13-1d8fc04115e6",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 77,
+      "guid": "66609bbf-8ad9-49cc-9c13-1d8fc04115e6",
+      "person": "lee-byron",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 78,
+      "guid": "ee84cc08-6152-45e3-bca8-b5258c8b6cd1",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 78,
+      "guid": "ee84cc08-6152-45e3-bca8-b5258c8b6cd1",
+      "person": "norma-miller",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 79,
+      "guid": "80cc716c-7389-4765-a6f2-2aba3ab05291",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 79,
+      "guid": "80cc716c-7389-4765-a6f2-2aba3ab05291",
+      "person": "justin-e-samuels",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 80,
+      "guid": "c5f7f6de-408b-492e-94d5-f1439bd6d445",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 80,
+      "guid": "c5f7f6de-408b-492e-94d5-f1439bd6d445",
+      "person": "daria-caraway",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 81,
+      "guid": "07a677a3-8a26-4a31-8081-245ddc0f91ef",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 81,
+      "guid": "07a677a3-8a26-4a31-8081-245ddc0f91ef",
+      "person": "evan-bacon",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 82,
+      "guid": "235cad0e-b284-4777-9500-d8ce3e2bac62",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 82,
+      "guid": "235cad0e-b284-4777-9500-d8ce3e2bac62",
+      "person": "becca-bailey",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 83,
+      "guid": "33c1e4b7-5bfa-471e-8cfe-4d55e3a1f730",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 83,
+      "guid": "33c1e4b7-5bfa-471e-8cfe-4d55e3a1f730",
+      "person": "david-khourshid",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 84,
+      "guid": "cf28fc2c-2469-4e7f-b7ec-8d7de7d190be",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 84,
+      "guid": "cf28fc2c-2469-4e7f-b7ec-8d7de7d190be",
+      "person": "max-stoiber",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 85,
+      "guid": "46667560-0d5b-4aed-934d-37be6be888a3",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 85,
+      "guid": "46667560-0d5b-4aed-934d-37be6be888a3",
+      "person": "michael-jackson",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 86,
+      "guid": "13a18bbf-ba7c-4701-a7ca-2717a84b1221",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 86,
+      "guid": "13a18bbf-ba7c-4701-a7ca-2717a84b1221",
+      "person": "maggie-appleton",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 87,
+      "guid": "cbdee67b-d977-480a-a9d5-93db2d0d1d8b",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 87,
+      "guid": "cbdee67b-d977-480a-a9d5-93db2d0d1d8b",
+      "person": "chris-biscardi",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 88,
+      "guid": "7b592beb-3ec1-4b9a-af7b-426c6e1ea909",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 88,
+      "guid": "7b592beb-3ec1-4b9a-af7b-426c6e1ea909",
+      "person": "adam-wathan",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 89,
+      "guid": "983b28ab-767c-40a4-b4ef-1cb054323b10",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 89,
+      "guid": "983b28ab-767c-40a4-b4ef-1cb054323b10",
+      "person": "laurie-barth",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 90,
+      "guid": "291c5204-4da0-42bb-b333-0bd5692cb5a9",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 90,
+      "guid": "291c5204-4da0-42bb-b333-0bd5692cb5a9",
+      "person": "max-stoiber",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 91,
+      "guid": "083812cb-8d9e-4547-ae12-f37d7cc582a6",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 91,
+      "guid": "083812cb-8d9e-4547-ae12-f37d7cc582a6",
+      "person": "dominic-nguyen",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 92,
+      "guid": "95f932ae-1b7d-4539-a052-c6d06f936bf0",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 92,
+      "guid": "95f932ae-1b7d-4539-a052-c6d06f936bf0",
+      "person": "chance-strickland",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 93,
+      "guid": "9bf7ea9a-a974-4007-8adf-2f4f20163a64",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 93,
+      "guid": "9bf7ea9a-a974-4007-8adf-2f4f20163a64",
+      "person": "domitrius-clark",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 94,
+      "guid": "0f0c449a-5e90-40cd-b41b-716f74ffe191",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 94,
+      "guid": "0f0c449a-5e90-40cd-b41b-716f74ffe191",
+      "person": "matt-perry",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 95,
+      "guid": "c9440380-f221-45c7-8ec3-d130179c0ef5",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 95,
+      "guid": "c9440380-f221-45c7-8ec3-d130179c0ef5",
+      "person": "dave-geddes",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 96,
+      "guid": "0fd6287a-62c3-4297-a7b6-8ff95e1b4656",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 96,
+      "guid": "0fd6287a-62c3-4297-a7b6-8ff95e1b4656",
+      "person": "pete-hunt",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 97,
+      "guid": "64d7d1c0-b76a-464b-8573-f85754b41575",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 97,
+      "guid": "64d7d1c0-b76a-464b-8573-f85754b41575",
+      "person": "tomasz-lakomy",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 98,
+      "guid": "26ac6fb5-e3ae-45a4-a108-e902fc869258",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 98,
+      "guid": "26ac6fb5-e3ae-45a4-a108-e902fc869258",
+      "person": "joel-hooks",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 99,
+      "guid": "083c1020-7816-4389-9431-b2120c05e4a6",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 99,
+      "guid": "083c1020-7816-4389-9431-b2120c05e4a6",
+      "person": "michael-jackson",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 99,
+      "guid": "083c1020-7816-4389-9431-b2120c05e4a6",
+      "person": "ryan-florence",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 100,
+      "guid": "4c84c96d-c8d1-426b-8d5f-916be6a0e075",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 100,
+      "guid": "4c84c96d-c8d1-426b-8d5f-916be6a0e075",
+      "person": "ryan-florence",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 100,
+      "guid": "4c84c96d-c8d1-426b-8d5f-916be6a0e075",
+      "person": "michael-jackson",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 101,
+      "guid": "77f33c02-fe32-472a-9f04-7002d16b620a",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 101,
+      "guid": "77f33c02-fe32-472a-9f04-7002d16b620a",
+      "person": "chris-on-code",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 102,
+      "guid": "7da73588-ed00-4d1d-838c-1f21aace48a1",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 102,
+      "guid": "7da73588-ed00-4d1d-838c-1f21aace48a1",
+      "person": "eve-porcello",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 102,
+      "guid": "7da73588-ed00-4d1d-838c-1f21aace48a1",
+      "person": "alex-banks",
+      "role": "guest",
+      "position": 2
+    },
+    {
+      "episode": 103,
+      "guid": "831ae811-c77f-407a-ac34-270411a00513",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 103,
+      "guid": "831ae811-c77f-407a-ac34-270411a00513",
+      "person": "pariss-athena",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 104,
+      "guid": "019edabd-ac55-4758-9e65-8da46dbc971e",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 104,
+      "guid": "019edabd-ac55-4758-9e65-8da46dbc971e",
+      "person": "jani-evakallio",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 105,
+      "guid": "91e3c78a-1d09-4af4-b91f-aa27e61bee67",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 105,
+      "guid": "91e3c78a-1d09-4af4-b91f-aa27e61bee67",
+      "person": "tom-coleman",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 106,
+      "guid": "84af2ded-26ea-455c-8e0e-20f93c7efc4a",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 106,
+      "guid": "84af2ded-26ea-455c-8e0e-20f93c7efc4a",
+      "person": "nikolas-burk",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 107,
+      "guid": "085adf46-4629-4338-94e2-301d72db447f",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 107,
+      "guid": "085adf46-4629-4338-94e2-301d72db447f",
+      "person": "sara-vieira",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 108,
+      "guid": "9831b594-6dff-48f8-8668-13ffe3688c1c",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 108,
+      "guid": "9831b594-6dff-48f8-8668-13ffe3688c1c",
+      "person": "vaidehi-joshi",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 109,
+      "guid": "60c3fa2e-0f4c-441c-984b-cb8cca1e0105",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 109,
+      "guid": "60c3fa2e-0f4c-441c-984b-cb8cca1e0105",
+      "person": "gant-laborde",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 110,
+      "guid": "436c4ca5-748d-4e09-8360-d4daf5e7cd4d",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 110,
+      "guid": "436c4ca5-748d-4e09-8360-d4daf5e7cd4d",
+      "person": "sam-selikoff",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 111,
+      "guid": "adf3e70b-2e9c-42b6-bed8-fabf08d616ca",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 111,
+      "guid": "adf3e70b-2e9c-42b6-bed8-fabf08d616ca",
+      "person": "chris-biscardi",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 112,
+      "guid": "dddd9445-54cd-4057-be50-5cd92b88a610",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 112,
+      "guid": "dddd9445-54cd-4057-be50-5cd92b88a610",
+      "person": "kent-c-dodds",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 113,
+      "guid": "7ceb45cb-4fe0-40e7-8cae-d30305874955",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 113,
+      "guid": "7ceb45cb-4fe0-40e7-8cae-d30305874955",
+      "person": "rick-casey",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 114,
+      "guid": "c6fae041-7286-4b86-a92d-f01ab955c79a",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 114,
+      "guid": "c6fae041-7286-4b86-a92d-f01ab955c79a",
+      "person": "shawn-wang",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 115,
+      "guid": "4c96bb77-1b69-450a-9a65-e4ce19d99f6c",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 115,
+      "guid": "4c96bb77-1b69-450a-9a65-e4ce19d99f6c",
+      "person": "eli-white",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 116,
+      "guid": "9952bb97-c7c7-4de8-a8ae-32cb4ff61301",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 116,
+      "guid": "9952bb97-c7c7-4de8-a8ae-32cb4ff61301",
+      "person": "marcy-sutton",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 117,
+      "guid": "295ab005-6933-4b49-8a0b-841e7931ba76",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 117,
+      "guid": "295ab005-6933-4b49-8a0b-841e7931ba76",
+      "person": "tom-preston-werner",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 118,
+      "guid": "a6450012-1a7f-462f-9f7b-652cd15a3fae",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 118,
+      "guid": "a6450012-1a7f-462f-9f7b-652cd15a3fae",
+      "person": "jenn-creighton",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 119,
+      "guid": "888bddc3-aa00-4552-8098-20f9b32ff790",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 119,
+      "guid": "888bddc3-aa00-4552-8098-20f9b32ff790",
+      "person": "henry-zhu",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 120,
+      "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 120,
+      "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
+      "person": "tyler-mcginnis",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 121,
+      "guid": "56a7e94a-db73-4030-a708-61ec8bc9e51d",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 121,
+      "guid": "56a7e94a-db73-4030-a708-61ec8bc9e51d",
+      "person": "tim-neutkens",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 122,
+      "guid": "439bcdfd-0811-4cd5-a069-5e850ec18f38",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 122,
+      "guid": "439bcdfd-0811-4cd5-a069-5e850ec18f38",
+      "person": "tj-vantoll",
+      "role": "guest",
+      "position": 1
+    },
+    {
+      "episode": 123,
+      "guid": "990a9681-9752-44cf-8821-650f267b2b87",
+      "person": "michael-chan",
+      "role": "host",
+      "position": 0
+    },
+    {
+      "episode": 123,
+      "guid": "990a9681-9752-44cf-8821-650f267b2b87",
+      "person": "cassidy-williams",
+      "role": "guest",
+      "position": 1
+    }
+  ],
+  "sponsors": [
+    {
+      "slug": "aws-amplify",
+      "name": "AWS Amplify",
+      "url": "https://awsamplify.info/react"
+    },
+    {
+      "slug": "clubhouse",
+      "name": "Clubhouse",
+      "url": "https://clubhouse.io/react"
+    },
+    {
+      "slug": "g2i",
+      "name": "G2i",
+      "url": "https://www.g2i.co/"
+    },
+    {
+      "slug": "gitprime",
+      "name": "GitPrime",
+      "url": "https://www.gitprime.com"
+    },
+    {
+      "slug": "honeybadger",
+      "name": "Honeybadger",
+      "url": "https://www.honeybadger.io"
+    },
+    {
+      "slug": "imgix",
+      "name": "imgix",
+      "url": "https://imgix.com/reactpodcast"
+    },
+    {
+      "slug": "infinite-red",
+      "name": "Infinite Red",
+      "url": "http://reactpodcast.infinite.red/"
+    },
+    {
+      "slug": "level-up-tutorials",
+      "name": "Level Up Tutorials",
+      "url": "https://www.leveluptutorials.com"
+    },
+    {
+      "slug": "linode",
+      "name": "Linode",
+      "url": "https://linode.com/react/"
+    },
+    {
+      "slug": "retool",
+      "name": "Retool",
+      "url": "https://retool.com/reactpodcast"
+    },
+    {
+      "slug": "testcafe",
+      "name": "TestCafe",
+      "url": "https://devexpress.github.io/testcafe/"
+    },
+    {
+      "slug": "toptal",
+      "name": "Toptal",
+      "url": "https://www.toptal.com/freelance/jobs"
+    }
+  ],
+  "episodeSponsors": [
+    {
+      "episode": 37,
+      "guid": "cb7640ef-fba0-4a7e-b5ee-335bd3ba5637",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 38,
+      "guid": "ee83dfb9-c69c-4d72-9008-6fe8bd4b0ec7",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 39,
+      "guid": "e1cb2e8d-2913-405e-b040-01c15e93aeec",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 40,
+      "guid": "bc504c18-43ad-4faf-ae0a-29f2a98ea5fd",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 41,
+      "guid": "1069ea5f-7fb9-4741-94b1-6bc97c123980",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 42,
+      "guid": "058caa50-1e24-4641-aa66-72db175047b8",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 46,
+      "guid": "4ca73a6f-5003-4cb2-8c9c-57eb2509d285",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 47,
+      "guid": "0fcfb302-a1c9-4f63-94f9-678cd16512ed",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 48,
+      "guid": "0bff62d9-c5f8-4223-86f5-aa954a272255",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 51,
+      "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 52,
+      "guid": "46e9e7dc-b485-44cc-b126-417f3843adc5",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 53,
+      "guid": "9de0c66e-89aa-42a4-a3da-709690e1099a",
+      "sponsor": "gitprime",
+      "position": 0
+    },
+    {
+      "episode": 53,
+      "guid": "9de0c66e-89aa-42a4-a3da-709690e1099a",
+      "sponsor": "g2i",
+      "position": 1
+    },
+    {
+      "episode": 54,
+      "guid": "84f712a0-1dcd-498b-b717-c9ab020b9e4f",
+      "sponsor": "gitprime",
+      "position": 0
+    },
+    {
+      "episode": 55,
+      "guid": "1b846805-daa4-489c-8ae0-102d5e2805b9",
+      "sponsor": "gitprime",
+      "position": 0
+    },
+    {
+      "episode": 56,
+      "guid": "fbec790e-1031-4c9b-b0d1-dc96422ca3f6",
+      "sponsor": "gitprime",
+      "position": 0
+    },
+    {
+      "episode": 57,
+      "guid": "b48f5d65-c4cb-4454-8e06-eeca489f6ad2",
+      "sponsor": "gitprime",
+      "position": 0
+    },
+    {
+      "episode": 58,
+      "guid": "149a9843-3bc8-41b6-a84a-34841316a30f",
+      "sponsor": "gitprime",
+      "position": 0
+    },
+    {
+      "episode": 59,
+      "guid": "bac6b9c2-c78b-460b-891d-9656ad7e3107",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 60,
+      "guid": "0db45a74-5922-4631-addc-59b061aec0a0",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 61,
+      "guid": "aaa7ff9d-4b56-48f5-bab8-9512f22894f0",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 62,
+      "guid": "711a7452-bd41-43d2-a5c0-94d84a596ffb",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 62,
+      "guid": "711a7452-bd41-43d2-a5c0-94d84a596ffb",
+      "sponsor": "g2i",
+      "position": 1
+    },
+    {
+      "episode": 64,
+      "guid": "75a79578-bfd2-460e-8f90-f694b9949ab9",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 64,
+      "guid": "75a79578-bfd2-460e-8f90-f694b9949ab9",
+      "sponsor": "g2i",
+      "position": 1
+    },
+    {
+      "episode": 65,
+      "guid": "85087943-e8a4-4372-bc02-b2e6c846afe2",
+      "sponsor": "level-up-tutorials",
+      "position": 0
+    },
+    {
+      "episode": 65,
+      "guid": "85087943-e8a4-4372-bc02-b2e6c846afe2",
+      "sponsor": "toptal",
+      "position": 1
+    },
+    {
+      "episode": 66,
+      "guid": "4fa38568-210d-4242-aa70-d9f10dbc5043",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 66,
+      "guid": "4fa38568-210d-4242-aa70-d9f10dbc5043",
+      "sponsor": "toptal",
+      "position": 1
+    },
+    {
+      "episode": 67,
+      "guid": "6d16ac78-99cc-4d21-98b3-c5b68c1e8186",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 67,
+      "guid": "6d16ac78-99cc-4d21-98b3-c5b68c1e8186",
+      "sponsor": "toptal",
+      "position": 1
+    },
+    {
+      "episode": 68,
+      "guid": "722f752b-192b-4fc7-9e4b-3075c68a50c3",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 68,
+      "guid": "722f752b-192b-4fc7-9e4b-3075c68a50c3",
+      "sponsor": "g2i",
+      "position": 1
+    },
+    {
+      "episode": 69,
+      "guid": "5dc206ad-f4b7-495f-bae1-b98fbf91834c",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 69,
+      "guid": "5dc206ad-f4b7-495f-bae1-b98fbf91834c",
+      "sponsor": "g2i",
+      "position": 1
+    },
+    {
+      "episode": 70,
+      "guid": "52b56e6c-4890-49cf-9640-cd5f44126f55",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 70,
+      "guid": "52b56e6c-4890-49cf-9640-cd5f44126f55",
+      "sponsor": "clubhouse",
+      "position": 1
+    },
+    {
+      "episode": 71,
+      "guid": "888632fe-f6b6-49f5-b5b6-b0876d79f678",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 71,
+      "guid": "888632fe-f6b6-49f5-b5b6-b0876d79f678",
+      "sponsor": "clubhouse",
+      "position": 1
+    },
+    {
+      "episode": 72,
+      "guid": "4357db5e-0c28-4762-a6cd-9ba4dee7229e",
+      "sponsor": "g2i",
+      "position": 0
+    },
+    {
+      "episode": 72,
+      "guid": "4357db5e-0c28-4762-a6cd-9ba4dee7229e",
+      "sponsor": "clubhouse",
+      "position": 1
+    },
+    {
+      "episode": 74,
+      "guid": "9da5eb8a-31c3-47cd-87a9-446fb72cd7cb",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 74,
+      "guid": "9da5eb8a-31c3-47cd-87a9-446fb72cd7cb",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 75,
+      "guid": "8a239885-0d1a-4dfb-b137-c4c7025cc5ea",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 75,
+      "guid": "8a239885-0d1a-4dfb-b137-c4c7025cc5ea",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 76,
+      "guid": "299c0e17-ebe7-45a2-9a97-2ad0f2b34d2c",
+      "sponsor": "linode",
+      "position": 0
+    },
+    {
+      "episode": 76,
+      "guid": "299c0e17-ebe7-45a2-9a97-2ad0f2b34d2c",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 85,
+      "guid": "46667560-0d5b-4aed-934d-37be6be888a3",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 86,
+      "guid": "13a18bbf-ba7c-4701-a7ca-2717a84b1221",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 87,
+      "guid": "cbdee67b-d977-480a-a9d5-93db2d0d1d8b",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 88,
+      "guid": "7b592beb-3ec1-4b9a-af7b-426c6e1ea909",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 89,
+      "guid": "983b28ab-767c-40a4-b4ef-1cb054323b10",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 90,
+      "guid": "291c5204-4da0-42bb-b333-0bd5692cb5a9",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 91,
+      "guid": "083812cb-8d9e-4547-ae12-f37d7cc582a6",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 92,
+      "guid": "95f932ae-1b7d-4539-a052-c6d06f936bf0",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 93,
+      "guid": "9bf7ea9a-a974-4007-8adf-2f4f20163a64",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 94,
+      "guid": "0f0c449a-5e90-40cd-b41b-716f74ffe191",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 95,
+      "guid": "c9440380-f221-45c7-8ec3-d130179c0ef5",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 96,
+      "guid": "0fd6287a-62c3-4297-a7b6-8ff95e1b4656",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 97,
+      "guid": "64d7d1c0-b76a-464b-8573-f85754b41575",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 98,
+      "guid": "26ac6fb5-e3ae-45a4-a108-e902fc869258",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 100,
+      "guid": "4c84c96d-c8d1-426b-8d5f-916be6a0e075",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 100,
+      "guid": "4c84c96d-c8d1-426b-8d5f-916be6a0e075",
+      "sponsor": "testcafe",
+      "position": 1
+    },
+    {
+      "episode": 101,
+      "guid": "77f33c02-fe32-472a-9f04-7002d16b620a",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 101,
+      "guid": "77f33c02-fe32-472a-9f04-7002d16b620a",
+      "sponsor": "testcafe",
+      "position": 1
+    },
+    {
+      "episode": 102,
+      "guid": "7da73588-ed00-4d1d-838c-1f21aace48a1",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 102,
+      "guid": "7da73588-ed00-4d1d-838c-1f21aace48a1",
+      "sponsor": "testcafe",
+      "position": 1
+    },
+    {
+      "episode": 103,
+      "guid": "831ae811-c77f-407a-ac34-270411a00513",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 103,
+      "guid": "831ae811-c77f-407a-ac34-270411a00513",
+      "sponsor": "honeybadger",
+      "position": 1
+    },
+    {
+      "episode": 104,
+      "guid": "019edabd-ac55-4758-9e65-8da46dbc971e",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 104,
+      "guid": "019edabd-ac55-4758-9e65-8da46dbc971e",
+      "sponsor": "honeybadger",
+      "position": 1
+    },
+    {
+      "episode": 105,
+      "guid": "91e3c78a-1d09-4af4-b91f-aa27e61bee67",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 106,
+      "guid": "84af2ded-26ea-455c-8e0e-20f93c7efc4a",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 107,
+      "guid": "085adf46-4629-4338-94e2-301d72db447f",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 108,
+      "guid": "9831b594-6dff-48f8-8668-13ffe3688c1c",
+      "sponsor": "retool",
+      "position": 0
+    },
+    {
+      "episode": 108,
+      "guid": "9831b594-6dff-48f8-8668-13ffe3688c1c",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 109,
+      "guid": "60c3fa2e-0f4c-441c-984b-cb8cca1e0105",
+      "sponsor": "retool",
+      "position": 0
+    },
+    {
+      "episode": 109,
+      "guid": "60c3fa2e-0f4c-441c-984b-cb8cca1e0105",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 110,
+      "guid": "436c4ca5-748d-4e09-8360-d4daf5e7cd4d",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 110,
+      "guid": "436c4ca5-748d-4e09-8360-d4daf5e7cd4d",
+      "sponsor": "imgix",
+      "position": 1
+    },
+    {
+      "episode": 111,
+      "guid": "adf3e70b-2e9c-42b6-bed8-fabf08d616ca",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 111,
+      "guid": "adf3e70b-2e9c-42b6-bed8-fabf08d616ca",
+      "sponsor": "imgix",
+      "position": 1
+    },
+    {
+      "episode": 112,
+      "guid": "dddd9445-54cd-4057-be50-5cd92b88a610",
+      "sponsor": "infinite-red",
+      "position": 0
+    },
+    {
+      "episode": 112,
+      "guid": "dddd9445-54cd-4057-be50-5cd92b88a610",
+      "sponsor": "imgix",
+      "position": 1
+    },
+    {
+      "episode": 113,
+      "guid": "7ceb45cb-4fe0-40e7-8cae-d30305874955",
+      "sponsor": "aws-amplify",
+      "position": 0
+    },
+    {
+      "episode": 113,
+      "guid": "7ceb45cb-4fe0-40e7-8cae-d30305874955",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 114,
+      "guid": "c6fae041-7286-4b86-a92d-f01ab955c79a",
+      "sponsor": "aws-amplify",
+      "position": 0
+    },
+    {
+      "episode": 114,
+      "guid": "c6fae041-7286-4b86-a92d-f01ab955c79a",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 115,
+      "guid": "4c96bb77-1b69-450a-9a65-e4ce19d99f6c",
+      "sponsor": "aws-amplify",
+      "position": 0
+    },
+    {
+      "episode": 115,
+      "guid": "4c96bb77-1b69-450a-9a65-e4ce19d99f6c",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 116,
+      "guid": "9952bb97-c7c7-4de8-a8ae-32cb4ff61301",
+      "sponsor": "aws-amplify",
+      "position": 0
+    },
+    {
+      "episode": 116,
+      "guid": "9952bb97-c7c7-4de8-a8ae-32cb4ff61301",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 117,
+      "guid": "295ab005-6933-4b49-8a0b-841e7931ba76",
+      "sponsor": "aws-amplify",
+      "position": 0
+    },
+    {
+      "episode": 117,
+      "guid": "295ab005-6933-4b49-8a0b-841e7931ba76",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 118,
+      "guid": "a6450012-1a7f-462f-9f7b-652cd15a3fae",
+      "sponsor": "aws-amplify",
+      "position": 0
+    },
+    {
+      "episode": 118,
+      "guid": "a6450012-1a7f-462f-9f7b-652cd15a3fae",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 119,
+      "guid": "888bddc3-aa00-4552-8098-20f9b32ff790",
+      "sponsor": "aws-amplify",
+      "position": 0
+    },
+    {
+      "episode": 119,
+      "guid": "888bddc3-aa00-4552-8098-20f9b32ff790",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 120,
+      "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
+      "sponsor": "honeybadger",
+      "position": 0
+    },
+    {
+      "episode": 120,
+      "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 121,
+      "guid": "56a7e94a-db73-4030-a708-61ec8bc9e51d",
+      "sponsor": "honeybadger",
+      "position": 0
+    },
+    {
+      "episode": 121,
+      "guid": "56a7e94a-db73-4030-a708-61ec8bc9e51d",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 122,
+      "guid": "439bcdfd-0811-4cd5-a069-5e850ec18f38",
+      "sponsor": "honeybadger",
+      "position": 0
+    },
+    {
+      "episode": 122,
+      "guid": "439bcdfd-0811-4cd5-a069-5e850ec18f38",
+      "sponsor": "infinite-red",
+      "position": 1
+    },
+    {
+      "episode": 123,
+      "guid": "990a9681-9752-44cf-8821-650f267b2b87",
+      "sponsor": "retool",
+      "position": 0
+    },
+    {
+      "episode": 123,
+      "guid": "990a9681-9752-44cf-8821-650f267b2b87",
+      "sponsor": "honeybadger",
+      "position": 1
+    }
+  ],
+  "review": [
+    {
+      "kind": "role",
+      "episode": 7,
+      "text": "guests.json needs_review (multiple_guests, cohost_listed, extra_people_in_featuring): hosts ['Michael Jackson', 'Michael Chan'], guests ['James Long', 'Jed Watson']"
+    },
+    {
+      "kind": "role",
+      "episode": 11,
+      "text": "guests.json needs_review (cohost_listed): hosts ['Michael Jackson', 'Michael Chan'], guests ['Sophie Alpert']"
+    },
+    {
+      "kind": "role",
+      "episode": 12,
+      "text": "guests.json needs_review (cohost_listed): hosts ['Michael Jackson', 'Michael Chan'], guests ['Sara Vieira']"
+    },
+    {
+      "kind": "role",
+      "episode": 13,
+      "text": "guests.json needs_review (cohost_listed): hosts ['Michael Jackson', 'Michael Chan'], guests ['Kurt Kemple']"
+    },
+    {
+      "kind": "role",
+      "episode": 14,
+      "text": "guests.json needs_review (cohost_listed): hosts ['Michael Jackson', 'Michael Chan'], guests ['Harrison Shoff']"
+    },
+    {
+      "kind": "role",
+      "episode": 15,
+      "text": "guests.json needs_review (cohost_listed): hosts ['Michael Jackson', 'Michael Chan'], guests ['Shirley Wu']"
+    },
+    {
+      "kind": "role",
+      "episode": 16,
+      "text": "guests.json needs_review (cohost_listed): hosts ['Michael Jackson', 'Michael Chan'], guests ['Ken Wheeler']"
+    },
+    {
+      "kind": "role",
+      "episode": 25,
+      "text": "guests.json needs_review (multiple_guests): hosts ['Michael Chan'], guests ['Diana Mounter', 'Emily Plummer']"
+    },
+    {
+      "kind": "role",
+      "episode": 27,
+      "text": "no host recorded"
+    },
+    {
+      "kind": "role",
+      "episode": 27,
+      "text": "guests.json needs_review (multiple_guests, panel, no_individual_names_in_title, host_unclear): hosts [], guests ['Sebastian Markbåge', 'Sophie Alpert', 'Dan Abramov', 'Andrew Clark', 'Brian Vaughn', 'Michael Jackson']"
+    },
+    {
+      "kind": "role",
+      "episode": 90,
+      "text": "guests.json needs_review (unexpected_guest_on_solo_title): hosts ['Michael Chan'], guests ['Max Stoiber']"
+    },
+    {
+      "kind": "role",
+      "episode": 99,
+      "text": "guests.json needs_review (multiple_guests, no_featuring_block): hosts ['Michael Chan'], guests ['Michael Jackson', 'Ryan Florence']"
+    },
+    {
+      "kind": "role",
+      "episode": 100,
+      "text": "guests.json needs_review (multiple_guests): hosts ['Michael Chan'], guests ['Ryan Florence', 'Michael Jackson']"
+    },
+    {
+      "kind": "role",
+      "episode": 102,
+      "text": "guests.json needs_review (multiple_guests, title_first_names_only, shownotes_typo_corrected): hosts ['Michael Chan'], guests ['Eve Porcello', 'Alex Banks']"
+    },
+    {
+      "kind": "name",
+      "person": "kitze",
+      "text": "\"Kitze\" looks like a handle or nickname; full name not in the notes"
+    },
+    {
+      "kind": "name",
+      "person": "chris-on-code",
+      "text": "\"Chris on Code\" looks like a handle or nickname; full name not in the notes"
+    },
+    {
+      "kind": "link",
+      "episode": 49,
+      "text": "dropped https://twitter.com/mweststrate from Scott Tolinski: handle belongs to Michel Weststrate (episode 51); likely a copy-paste error"
+    },
+    {
+      "kind": "link",
+      "episode": 121,
+      "text": "dropped https://github.com/tylermcginnis from Tim Neutkens: swapped in episode 121 notes (Tim's GitHub is timneutkens, as in episode 53)"
+    },
+    {
+      "kind": "link",
+      "episode": 121,
+      "text": "dropped https://github.com/timneutkens from chantastic: swapped in episode 121 notes (Chan's GitHub is chantastic)"
+    },
+    {
+      "kind": "person",
+      "text": "\"Level Up Tutorials\" is listed in a Featuring block but is an organisation; not a person"
+    },
+    {
+      "kind": "person",
+      "text": "\"CodeNewbie\" is listed in a Featuring block but is an organisation; not a person"
+    },
+    {
+      "kind": "person",
+      "text": "\"Codeland\" is listed in a Featuring block but is an organisation; not a person"
+    },
+    {
+      "kind": "person",
+      "text": "\"chromatic\" is listed in a Featuring block but is an organisation; not a person"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Accessible360\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"CodePen\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Consultancy\" not stored (2x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Dribbble\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Fix My Churn\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Fullstack React\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Instagram\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Newsletter\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"Writing\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"YouTube\" not stored (1x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "link",
+      "text": "links labelled \"egghead\" not stored (8x): only x/github/personal site are kept"
+    },
+    {
+      "kind": "sponsor",
+      "episode": 66,
+      "text": "unrecognised item in Sponsors section: \"Get 15% off React Day Berlin\""
+    },
+    {
+      "kind": "sponsor",
+      "episode": 31,
+      "text": "not recorded as a sponsor: \"silent sponsor\": a GoFundMe for Gabe (Reactiflux) (a fundraiser, not a paid sponsor)"
+    },
+    {
+      "kind": "sponsor",
+      "episode": 44,
+      "text": "not recorded as a sponsor: Manning discount code podreact19 (promo outside a Sponsors section; sponsor or listener perk?)"
+    },
+    {
+      "kind": "sponsor",
+      "episode": 66,
+      "text": "not recorded as a sponsor: React Day Berlin discount code SpecFM (under Sponsored By) (conference discount listed with sponsors; sponsor or Spec network promo?)"
+    }
+  ]
+}

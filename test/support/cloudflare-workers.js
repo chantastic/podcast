@@ -1,24 +1,25 @@
-// Test stand-in for `cloudflare:workers`: env.DB answers the two queries src/db.js makes,
-// from data/reactpodcast/episodes.json, in the same row shape D1 returns.
-import { readFileSync } from 'node:fs';
+// Test stand-in for `cloudflare:workers`: env.DB is an in-memory SQLite database (node:sqlite) built the same
+// way production D1 is: every migrations/*.sql file, then the SQL emitted by scripts/seed-d1.py and
+// scripts/seed-entities.py. It implements the slice of the D1 API the app uses: prepare().bind().all()/first().
+import { DatabaseSync } from 'node:sqlite';
+import { readFileSync, readdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 
-const eps = JSON.parse(readFileSync(new URL('../../data/reactpodcast/episodes.json', import.meta.url)));
-const snake = (k) => (k === 'guidIsPermaLink' ? 'guid_is_permalink' : k.replace(/[A-Z]/g, (c) => '_' + c.toLowerCase()));
-const row = (e) => Object.fromEntries(Object.entries(e).map(([k, v]) => [snake(k), k === 'guidIsPermaLink' ? (v ? 1 : 0) : v]));
-const rows = eps.map(row).sort((a, b) => b.published_at.localeCompare(a.published_at));
+const root = fileURLToPath(new URL('../../', import.meta.url));
+const db = new DatabaseSync(':memory:');
+db.exec('PRAGMA foreign_keys = ON;');
+for (const f of readdirSync(`${root}migrations`).filter((f) => f.endsWith('.sql')).sort()) db.exec(readFileSync(`${root}migrations/${f}`, 'utf8'));
+for (const script of ['seed-d1.py', 'seed-entities.py']) db.exec(execFileSync('python3', [`scripts/${script}`, 'reactpodcast'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }));
 
-export const env = {
-  DB: {
-    prepare(sql) {
-      return {
-        bind(showId, slug) {
-          const mine = showId === 'reactpodcast' ? rows : [];
-          return {
-            async all() { return { results: mine.map((r) => ({ ...r, has_transcript: r.transcript_html ? 1 : 0 })) }; },
-            async first() { return mine.find((r) => r.slug === slug) ?? null; },
-          };
-        },
-      };
-    },
-  },
-};
+const plain = (r) => (r ? { ...r } : null);
+function statement(sql, params = []) {
+  return {
+    bind: (...p) => statement(sql, p),
+    async all() { return { results: db.prepare(sql).all(...params).map(plain), success: true }; },
+    async first(col) { const r = plain(db.prepare(sql).get(...params)); return col ? (r?.[col] ?? null) : r; },
+    async run() { db.prepare(sql).run(...params); return { success: true }; },
+  };
+}
+
+export const env = { DB: { prepare: (sql) => statement(sql) } };

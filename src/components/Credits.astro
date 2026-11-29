@@ -1,0 +1,10 @@
+---
+// "Hosted by … · With …" and "Sponsored by …" lines on an episode page.
+import { personPath, sponsorPath } from '../site.js';
+const { people = [], sponsors = [] } = Astro.props;
+const hosts = people.filter((p) => p.role === 'host');
+const guests = people.filter((p) => p.role === 'guest');
+const sep = (i, n) => (i === 0 ? '' : i === n - 1 ? ' and ' : ', ');
+---
+{people.length > 0 && <p class="meta credits">{hosts.length > 0 && <Fragment>Hosted by {hosts.map((p, i) => <Fragment>{sep(i, hosts.length)}<a href={personPath(p)}>{p.name}</a></Fragment>)}</Fragment>}{hosts.length > 0 && guests.length > 0 && ' · '}{guests.length > 0 && <Fragment>With {guests.map((p, i) => <Fragment>{sep(i, guests.length)}<a href={personPath(p)}>{p.name}</a></Fragment>)}</Fragment>}</p>}
+{sponsors.length > 0 && <p class="meta sponsors">Sponsored by {sponsors.map((s, i) => <Fragment>{sep(i, sponsors.length)}<a href={sponsorPath(s)}>{s.name}</a></Fragment>)}</p>}

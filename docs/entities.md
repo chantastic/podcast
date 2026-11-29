@@ -1,0 +1,34 @@
+# People and sponsors
+
+Hosts, guests and sponsors are entities in D1 (`migrations/0002_entities.sql`). D1 is the source of truth;
+`data/<show>/entities.json` is the reviewed seed it was loaded from.
+
+## Tables
+- `people (slug, name)`: global, one row per person across all shows.
+- `person_aliases (alias, person_slug)`: other spellings seen in show notes or transcripts (typos, handles), for
+  matching names to people (e.g. AssemblyAI speaker labels in the transcripts worker).
+- `person_links (person_slug, kind, url)`: `kind` is `x`, `github` or `website` (personal site). Nothing else.
+- `episode_people (show_id, episode_guid, person_slug, role, position)`: `role` is `host` or `guest`.
+- `sponsors (slug, name, url)` and `episode_sponsors (show_id, episode_guid, sponsor_slug, position)`.
+
+Only durable facts are stored: no employer, company, job title or bio. Show notes that mention an employer stay as
+episode content.
+
+## Slugs are speaker ids
+A person's slug (e.g. `michael-chan`) is permanent. The transcripts pipeline (GLI-22) maps speaker labels to these
+slugs, and `scripts/extract-entities.py` fails if they disagree with the `*_slug` fields in
+`data/<show>/guests.json` (copied from the transcripts pipeline). Slugs are ASCII (`Tomasz Łakomy` → `tomasz-lakomy`).
+Rename a person by changing `people.name`; add the old name to `person_aliases`.
+
+## Regenerating and seeding
+```
+python3 scripts/extract-entities.py reactpodcast /path/to/reactpodcast-archive/episodes.json   # writes entities.json
+python3 scripts/seed-entities.py reactpodcast > entities.sql            # adds missing rows; edits made in D1 win
+python3 scripts/seed-entities.py reactpodcast --replace > entities.sql  # JSON wins; rewrites this show's relations
+npx wrangler d1 execute podcast-host --remote --file entities.sql
+```
+Inputs: roles come from `guests.json` (host/cohosts → host, guests → guest); links from the "Name — Twitter, GitHub,
+Website" lines in the show notes; sponsors from the Sponsor sections. Hand decisions live in
+`data/<show>/entities-overrides.json` (aliases, canonical names, organisations that are not people, bad links,
+sponsor patterns, promos that are not sponsors). Existing slugs in entities.json are kept on regeneration.
+Everything the script could not decide is listed under `review` in entities.json.

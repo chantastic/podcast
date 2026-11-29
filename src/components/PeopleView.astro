@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { personPath, series } from '../site.js';
+const { show, env, people } = Astro.props;
+const hosts = people.filter((p) => p.hostCount > 0);
+const guests = people.filter((p) => p.guestCount > 0);
+const count = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+---
+<Layout show={show} env={env} title={`People | ${show.title}`} description={`Hosts and guests of ${show.title}.`} path="/people" ld={series(show)}>
+<h1>People</h1>
+<h2>Hosts</h2>
+<ol class="eps">{hosts.map((p) => <li><a href={personPath(p)}>{p.name}</a><div class="meta">Host on {count(p.hostCount, 'episode')}</div></li>)}</ol>
+<h2>Guests</h2>
+<ol class="eps">{guests.map((p) => <li><a href={personPath(p)}>{p.name}</a><div class="meta">{count(p.guestCount, 'episode')}</div></li>)}</ol>
+</Layout>

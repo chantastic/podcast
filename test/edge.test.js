@@ -7,7 +7,7 @@ const S = 'https://podcast-host.chantastic.workers.dev';
 const edge = (path, init) => handleEdge(new Request(S + path, init), bindings, { waitUntil() {} });
 
 describe('src/edge.js hands HTML routes to Astro and keeps everything else', () => {
-  test.each(['/', '/episodes', '/episodes/112', '/episodes/112/transcript', '/42', '/nope'])('%s -> Astro', async (p) => {
+  test.each(['/', '/episodes', '/episodes/112', '/episodes/112/transcript', '/people', '/people/michael-chan', '/sponsors', '/sponsors/retool', '/42', '/nope'])('%s -> Astro', async (p) => {
     expect(await edge(p)).toBeNull();
   });
   test('feed is byte-identical to feeds/reactpodcast.staging.xml (the live staging feed)', async () => {
@@ -25,7 +25,11 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
   test('sitemap', async () => {
     const res = await edge('/sitemap.xml');
     expect(res.headers.get('content-type')).toBe('application/xml; charset=utf-8');
-    expect(await res.text()).toContain(`<loc>${S}/episodes/112/transcript</loc>`);
+    const xml = await res.text();
+    expect(xml).toContain(`<loc>${S}/episodes/112/transcript</loc>`);
+    for (const p of ['/people', '/people/michael-chan', '/people/cassidy-williams', '/sponsors', '/sponsors/infinite-red']) expect(xml).toContain(`<loc>${S}${p}</loc>`);
+    expect(xml.match(/<loc>[^<]*\/people\/[^<]+<\/loc>/g)).toHaveLength(99);
+    expect(xml.match(/<loc>[^<]*\/sponsors\/[^<]+<\/loc>/g)).toHaveLength(12);
   });
   test('?p=N', async () => {
     const res = await edge('/?p=12');
