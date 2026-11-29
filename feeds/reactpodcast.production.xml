@@ -7786,6 +7786,8 @@ They talk Rails, Lerna, monorepos, Figma…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>18</itunes:episode>
+      <podcast:transcript url="https://chantastic.fm/episodes/18/transcript" type="text/html"/>
+      <podcast:transcript url="https://chantastic.fm/episodes/18/transcript.vtt" type="text/vtt"/>
     </item>
     <item>
       <guid isPermaLink="false">a2aca906-a9aa-4e45-9de8-d0604a6bc299</guid>
@@ -8014,6 +8016,8 @@ They talk Rails, Lerna, monorepos, Figma…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>14</itunes:episode>
+      <podcast:transcript url="https://chantastic.fm/episodes/14/transcript" type="text/html"/>
+      <podcast:transcript url="https://chantastic.fm/episodes/14/transcript.vtt" type="text/vtt"/>
     </item>
     <item>
       <guid isPermaLink="false">f41ce96d-bae4-4dc3-b2f0-6685b2db3943</guid>

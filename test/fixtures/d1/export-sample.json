@@ -8198,19 +8198,22 @@
      "label": "A",
      "name": "Sponsor",
      "talk_time_ms": 13850,
-     "turns": 1
+     "turns": 1,
+     "slug": null
     },
     {
      "label": "B",
      "name": "Michael Chan",
      "talk_time_ms": 314770,
-     "turns": 26
+     "turns": 26,
+     "slug": "michael-chan"
     },
     {
      "label": "C",
      "name": "Nikolai Tillmann",
      "talk_time_ms": 1031839,
-     "turns": 26
+     "turns": 26,
+     "slug": "nikolai-tillmann"
     }
    ],
    "speaker_map": {

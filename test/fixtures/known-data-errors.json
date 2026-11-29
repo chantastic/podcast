@@ -10,9 +10,6 @@
     "person lee-byron: links.website https://github.com/leebyron is an X/GitHub profile (misfiled link)",
     "person nikolas-burk: /links/x must match pattern \"^https://(twitter\\.com|x\\.com)/[A-Za-z0-9_]{1,15}/?$\"",
     "person pariss-athena: /links/x must match pattern \"^https://(twitter\\.com|x\\.com)/[A-Za-z0-9_]{1,15}/?$\"",
-    "person tom-coleman: /links/x must match pattern \"^https://(twitter\\.com|x\\.com)/[A-Za-z0-9_]{1,15}/?$\"",
-    "transcript reactpodcast/18: /speakers/0 must have required property 'slug'",
-    "transcript reactpodcast/18: /speakers/1 must have required property 'slug'",
-    "transcript reactpodcast/18: /speakers/2 must have required property 'slug'"
+    "person tom-coleman: /links/x must match pattern \"^https://(twitter\\.com|x\\.com)/[A-Za-z0-9_]{1,15}/?$\""
   ]
 }

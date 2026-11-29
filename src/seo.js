@@ -9,7 +9,7 @@ export function sitemap(show, env, episodes, { people = [], sponsors = [] } = {}
     { loc: `${base}/episodes`, lastmod: episodes[0]?.publishedAt },
     ...episodes.flatMap((e) => [
       { loc: `${base}${episodePath(e)}`, lastmod: e.publishedAt },
-      ...(e.transcriptHtml ? [{ loc: `${base}${episodePath(e)}/transcript`, lastmod: e.publishedAt }] : []),
+      ...((e.hasTranscript || e.transcriptHtml) ? [{ loc: `${base}${episodePath(e)}/transcript`, lastmod: e.publishedAt }] : []),
     ]),
     ...(people.length ? [{ loc: `${base}/people`, lastmod: episodes[0]?.publishedAt }] : []),
     ...people.map((p) => ({ loc: `${base}/people/${p.slug}`, lastmod: p.lastAt })),

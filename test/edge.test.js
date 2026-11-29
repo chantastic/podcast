@@ -27,6 +27,8 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
     expect(res.headers.get('content-type')).toBe('application/xml; charset=utf-8');
     const xml = await res.text();
     expect(xml).toContain(`<loc>${S}/episodes/112/transcript</loc>`);
+    expect(xml).toContain(`<loc>${S}/episodes/18/transcript</loc>`);
+    expect(xml).toContain(`<loc>${S}/episodes/14/transcript</loc>`);
     for (const p of ['/people', '/people/michael-chan', '/people/cassidy-williams', '/sponsors', '/sponsors/infinite-red']) expect(xml).toContain(`<loc>${S}${p}</loc>`);
     expect(xml.match(/<loc>[^<]*\/people\/[^<]+<\/loc>/g)).toHaveLength(99);
     expect(xml.match(/<loc>[^<]*\/sponsors\/[^<]+<\/loc>/g)).toHaveLength(12);
@@ -44,6 +46,15 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
   });
   test('media outside the show prefix is 404', async () => {
     expect((await edge('/media/othershow/a.mp3')).status).toBe(404);
+  });
+  test('unknown episode transcript.vtt is 404', async () => {
+    expect((await edge('/episodes/999/transcript.vtt')).status).toBe(404);
+  });
+  test('D1 transcript.vtt is served from R2 with a text/vtt type', async () => {
+    const res = await edge('/episodes/18/transcript.vtt');
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('text/vtt; charset=utf-8');
+    expect(await res.text()).toMatch(/^WEBVTT/m);
   });
 });
 

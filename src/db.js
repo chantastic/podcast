@@ -5,16 +5,60 @@ const ROW = (r) => ({
   subtitle: r.subtitle, keywords: r.keywords, descriptionHtml: r.description_html, contentHtml: r.content_html,
   transcriptHtml: r.transcript_html, audioKey: r.audio_key, audioBytes: r.audio_bytes, audioType: r.audio_type,
   imageKey: r.image_key, slug: r.slug, legacyToken: r.legacy_token,
+  hasTranscript: !!(r.has_transcript ?? r.transcript_html ?? r.transcript_vtt_key),
+  transcriptVttKey: r.transcript_vtt_key ?? null,
 });
-const LIST_COLS = 'number, guid, title, pub_date, published_at, duration, duration_seconds, slug, audio_key, audio_type, transcript_html IS NOT NULL AS has_transcript';
+const LIST_COLS = `e.number, e.guid, e.title, e.pub_date, e.published_at, e.duration, e.duration_seconds, e.slug, e.audio_key, e.audio_type,
+  (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript,
+  t.r2_vtt_key AS transcript_vtt_key`;
 
 export async function listEpisodes(db, showId, { full = false } = {}) {
-  const sql = `SELECT ${full ? '*' : LIST_COLS} FROM episodes WHERE show_id = ? ORDER BY published_at DESC`;
+  const sql = full
+    ? `SELECT e.*, (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript, t.r2_vtt_key AS transcript_vtt_key
+       FROM episodes e
+       LEFT JOIN transcripts t ON t.show_id = e.show_id AND t.slug = e.slug
+       WHERE e.show_id = ? ORDER BY e.published_at DESC`
+    : `SELECT ${LIST_COLS} FROM episodes e
+       LEFT JOIN transcripts t ON t.show_id = e.show_id AND t.slug = e.slug
+       WHERE e.show_id = ? ORDER BY e.published_at DESC`;
   const { results } = await db.prepare(sql).bind(showId).all();
   return results.map((r) => (full ? ROW(r) : { ...ROW(r), transcriptHtml: r.has_transcript ? true : null }));
 }
 
 export async function getEpisode(db, showId, slug) {
-  const r = await db.prepare('SELECT * FROM episodes WHERE show_id = ? AND slug = ?').bind(showId, slug).first();
+  const r = await db.prepare(
+    `SELECT e.*, (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript, t.r2_vtt_key AS transcript_vtt_key
+     FROM episodes e
+     LEFT JOIN transcripts t ON t.show_id = e.show_id AND t.slug = e.slug
+     WHERE e.show_id = ? AND e.slug = ?`,
+  ).bind(showId, slug).first();
   return r ? ROW(r) : null;
+}
+
+const parseJson = (s) => {
+  if (s == null || s === '') return null;
+  try { return JSON.parse(s); } catch { return null; }
+};
+
+export async function getTranscript(db, showId, slug) {
+  const r = await db.prepare('SELECT * FROM transcripts WHERE show_id = ? AND slug = ?').bind(showId, slug).first();
+  if (!r) return null;
+  return {
+    showId: r.show_id,
+    slug: r.slug,
+    guid: r.guid,
+    text: r.text,
+    segments: parseJson(r.segments) || [],
+    speakers: parseJson(r.speakers) || [],
+    speakerMap: parseJson(r.speaker_map),
+    r2JsonKey: r.r2_json_key,
+    r2MdKey: r.r2_md_key,
+    r2VttKey: r.r2_vtt_key,
+    audioDurationSeconds: r.audio_duration_seconds,
+  };
+}
+
+export async function listTranscriptSlugs(db, showId) {
+  const { results } = await db.prepare('SELECT slug FROM transcripts WHERE show_id = ?').bind(showId).all();
+  return results.map((r) => r.slug);
 }

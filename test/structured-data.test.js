@@ -33,7 +33,9 @@ const node = (block, type, id) => block['@graph'].find((n) => [].concat(n['@type
 
 const PAGES = [
   [HomePage, '/'], [EpisodesPage, '/episodes'], [EpisodePage, '/episodes/123'], [EpisodePage, '/episodes/1'], [EpisodePage, '/episodes/27'],
-  [TranscriptPage, '/episodes/112/transcript'], [PeoplePage, '/people'], [PersonPage, '/people/michael-chan'], [PersonPage, '/people/kitze'],
+  [EpisodePage, '/episodes/18'], [EpisodePage, '/episodes/14'],
+  [TranscriptPage, '/episodes/112/transcript'], [TranscriptPage, '/episodes/18/transcript'], [TranscriptPage, '/episodes/14/transcript'],
+  [PeoplePage, '/people'], [PersonPage, '/people/michael-chan'], [PersonPage, '/people/kitze'],
   [SponsorsPage, '/sponsors'], [SponsorPage, '/sponsors/infinite-red'],
 ];
 
@@ -87,6 +89,15 @@ describe('page shapes', () => {
     expect(node(b, 'PodcastEpisode')).toMatchObject({ subjectOf: { '@id': `${O}/episodes/112/transcript` }, associatedMedia: { '@id': `${O}/episodes/112#audio` } });
   });
 
+  test('D1 transcript: AudioObject.transcript is the plain text; episode 18 links the page', async () => {
+    const ep = node(await ld(EpisodePage, '/episodes/18'), 'PodcastEpisode');
+    expect(ep.subjectOf).toEqual({ '@id': `${O}/episodes/18/transcript` });
+    const b = await ld(TranscriptPage, '/episodes/18/transcript');
+    const a = node(b, 'AudioObject', `${O}/episodes/18#audio`);
+    expect(a.transcript).toContain("I'm Chantastic");
+    expect(a.transcript).not.toMatch(/<[a-z]/i);
+  });
+
   test('person: name, url, sameAs (website, X, GitHub); ProfilePage', async () => {
     const b = await ld(PersonPage, '/people/michael-chan');
     expect(node(b, 'Person')).toEqual({
@@ -114,7 +125,7 @@ describe('across the site', () => {
     const pages = [
       ...PAGES,
       ...episodes.map((e) => [EpisodePage, `/episodes/${e.slug}`]),
-      ...episodes.filter((e) => e.transcriptHtml).map((e) => [TranscriptPage, `/episodes/${e.slug}/transcript`]),
+      ...episodes.filter((e) => e.transcriptHtml || ['14', '18'].includes(String(e.slug))).map((e) => [TranscriptPage, `/episodes/${e.slug}/transcript`]),
       ...ents.people.map((p) => [PersonPage, `/people/${p.slug}`]),
       ...ents.sponsors.map((s) => [SponsorPage, `/sponsors/${s.slug}`]),
     ];

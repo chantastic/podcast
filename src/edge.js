@@ -3,7 +3,7 @@ import { buildFeed } from './feed.js';
 import { sitemap, robots } from './seo.js';
 import { serveMedia } from './media.js';
 import { legacyQueryRedirect } from './redirects.js';
-import { listEpisodes } from './db.js';
+import { listEpisodes, getTranscript } from './db.js';
 import { listPeople, listSponsors } from './entities.js';
 
 const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
@@ -53,6 +53,18 @@ export async function handleEdge(request, bindings, ctx) {
     }
     return new Response(request.method === 'HEAD' ? null : xml, { headers });
   }
+  const vtt = p.match(/^\/episodes\/([^/]+)\/transcript\.vtt$/);
+  if (vtt) {
+    if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
+    const row = await getTranscript(bindings.DB, show.id, decodeURIComponent(vtt[1]));
+    if (!row?.r2VttKey) return new Response('Not found', { status: 404 });
+    const obj = await bindings.MEDIA.get(row.r2VttKey);
+    if (!obj) return new Response('Not found', { status: 404 });
+    const headers = { 'content-type': 'text/vtt; charset=utf-8', 'cache-control': 'public, max-age=86400', 'access-control-allow-origin': '*' };
+    if (obj.size != null) headers['content-length'] = String(obj.size);
+    return new Response(request.method === 'HEAD' ? null : obj.body, { status: 200, headers });
+  }
+
   if (p === '/robots.txt') return new Response(robots(show, env), { headers: { 'content-type': 'text/plain' } });
 
   if (p === '/sitemap.xml') {
