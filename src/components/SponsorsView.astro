@@ -1,10 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { sponsorPath, fmtDate, series } from '../site.js';
+import { sponsorPath, fmtDate } from '../site.js';
+import * as LD from '../structured-data.js';
 const { show, env, sponsors } = Astro.props;
 const year = (iso) => fmtDate(iso).slice(-4);
 ---
-<Layout show={show} env={env} title={`Sponsors | ${show.title}`} description={`Sponsors of ${show.title}.`} path="/sponsors" ld={series(show)}>
+<Layout show={show} env={env} title={`Sponsors | ${show.title}`} description={`Sponsors of ${show.title}.`} path="/sponsors" ld={LD.sponsorsLd(show, sponsors)}>
 <h1>Sponsors</h1>
 <p>Thank you to everyone who supported the show.</p>
 <ol class="eps">{sponsors.map((s) => <li><a href={sponsorPath(s)}>{s.name}</a><div class="meta">{s.episodeCount} episode{s.episodeCount === 1 ? '' : 's'} · {year(s.firstAt) === year(s.lastAt) ? year(s.firstAt) : `${year(s.firstAt)}–${year(s.lastAt)}`}</div></li>)}</ol>

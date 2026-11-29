@@ -1,9 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { episodePath, personPath, fmtDate, canonicalOrigin, LINK_LABELS } from '../site.js';
+import { episodePath, personPath, fmtDate, LINK_LABELS } from '../site.js';
+import * as LD from '../structured-data.js';
 const { show, env, person } = Astro.props;
 const links = Object.entries(LINK_LABELS).filter(([k]) => person.links[k]).map(([k, label]) => ({ label, url: person.links[k] }));
-const ld = { '@type': 'Person', '@id': `${canonicalOrigin(show)}${personPath(person)}`, name: person.name, url: `${canonicalOrigin(show)}${personPath(person)}`, sameAs: links.map((l) => l.url) };
+const ld = LD.personLd(show, person);
 const n = person.episodes.length;
 ---
 <Layout show={show} env={env} title={`${person.name} | ${show.title}`} description={`${person.name} on ${n} episode${n === 1 ? '' : 's'} of ${show.title}.`} path={personPath(person)} ld={ld}>

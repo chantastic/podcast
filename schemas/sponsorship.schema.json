@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/sponsorship.schema.json",
+  "title": "Sponsorship (sponsor on an episode)",
+  "description": "D1 episode_sponsors row.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "show_id",
+    "episode_guid",
+    "sponsor_slug",
+    "position"
+  ],
+  "properties": {
+    "show_id": {
+      "$ref": "defs.schema.json#/$defs/showId"
+    },
+    "episode_guid": {
+      "$ref": "defs.schema.json#/$defs/guid"
+    },
+    "sponsor_slug": {
+      "$ref": "defs.schema.json#/$defs/slug"
+    },
+    "position": {
+      "$ref": "defs.schema.json#/$defs/position"
+    }
+  }
+}

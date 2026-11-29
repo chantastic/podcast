@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/entities.schema.json",
+  "title": "Entities seed (data/<show>/entities.json)",
+  "description": "Output of scripts/extract-entities.py, loaded into D1 by scripts/seed-entities.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source",
+    "people",
+    "episodePeople",
+    "sponsors",
+    "episodeSponsors",
+    "review"
+  ],
+  "properties": {
+    "source": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "people": {
+      "type": "array",
+      "items": {
+        "$ref": "person.schema.json"
+      }
+    },
+    "episodePeople": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "episode",
+          "guid",
+          "person",
+          "role",
+          "position"
+        ],
+        "properties": {
+          "episode": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "guid": {
+            "$ref": "defs.schema.json#/$defs/guid"
+          },
+          "person": {
+            "$ref": "defs.schema.json#/$defs/slug"
+          },
+          "role": {
+            "enum": [
+              "host",
+              "guest"
+            ]
+          },
+          "position": {
+            "$ref": "defs.schema.json#/$defs/position"
+          }
+        }
+      }
+    },
+    "sponsors": {
+      "type": "array",
+      "items": {
+        "$ref": "sponsor.schema.json"
+      }
+    },
+    "episodeSponsors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "episode",
+          "guid",
+          "sponsor",
+          "position"
+        ],
+        "properties": {
+          "episode": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "guid": {
+            "$ref": "defs.schema.json#/$defs/guid"
+          },
+          "sponsor": {
+            "$ref": "defs.schema.json#/$defs/slug"
+          },
+          "position": {
+            "$ref": "defs.schema.json#/$defs/position"
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "text"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "episode",
+              "role",
+              "name",
+              "link",
+              "person",
+              "sponsor"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

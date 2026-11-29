@@ -1,8 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { series } from '../site.js';
 const { show, env } = Astro.props;
 ---
-<Layout show={show} env={env} title={`Not found | ${show.title}`} description={show.description} path="/404" ld={series(show)}>
+<Layout show={show} env={env} title={`Not found | ${show.title}`} description={show.description} path="/404">
 <h1>Not found</h1><p><a href="/episodes">Browse all episodes</a></p>
 </Layout>

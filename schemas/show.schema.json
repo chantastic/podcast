@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/show.schema.json",
+  "title": "Show config (shows/<id>.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "description",
+    "author",
+    "owner",
+    "language",
+    "explicit",
+    "type",
+    "categories",
+    "podcastGuid",
+    "image",
+    "r2Prefix",
+    "feedPath",
+    "environments"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "defs.schema.json#/$defs/showId"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "email"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        }
+      }
+    },
+    "copyright": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "explicit": {
+      "enum": [
+        "yes",
+        "no",
+        "true",
+        "false",
+        "clean"
+      ]
+    },
+    "type": {
+      "enum": [
+        "episodic",
+        "serial"
+      ]
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "subcategories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "keywords": {
+      "type": "string"
+    },
+    "podcastGuid": {
+      "type": "string",
+      "format": "uuid",
+      "description": "podcast:guid (UUIDv5 of the feed URL); permanent"
+    },
+    "locked": {
+      "enum": [
+        "yes",
+        "no"
+      ]
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1400,
+          "maximum": 3000
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1400,
+          "maximum": 3000
+        }
+      }
+    },
+    "r2Prefix": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+/$"
+    },
+    "feedPath": {
+      "type": "string",
+      "pattern": "^/"
+    },
+    "channelPubDate": {
+      "$ref": "defs.schema.json#/$defs/rfc2822"
+    },
+    "feedUpdatedAt": {
+      "$ref": "defs.schema.json#/$defs/rfc2822"
+    },
+    "environments": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "production"
+      ],
+      "properties": {
+        "production": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "siteOrigin",
+            "mediaOrigin",
+            "hostnames",
+            "indexable"
+          ],
+          "properties": {
+            "siteOrigin": {
+              "type": "string",
+              "$ref": "defs.schema.json#/$defs/httpsUrl",
+              "pattern": "^https://[^/]+$"
+            },
+            "mediaOrigin": {
+              "$ref": "defs.schema.json#/$defs/httpsUrl"
+            },
+            "hostnames": {
+              "type": "object",
+              "minProperties": 1,
+              "propertyNames": {
+                "pattern": "^[a-z0-9.-]+$"
+              },
+              "additionalProperties": {
+                "enum": [
+                  "site+media",
+                  "site",
+                  "media",
+                  "redirect-apex"
+                ]
+              }
+            },
+            "indexable": {
+              "type": "boolean",
+              "description": "false = noindex headers/meta, robots.txt Disallow and <itunes:block>"
+            }
+          }
+        },
+        "staging": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "siteOrigin",
+            "mediaOrigin",
+            "hostnames",
+            "indexable"
+          ],
+          "properties": {
+            "siteOrigin": {
+              "type": "string",
+              "$ref": "defs.schema.json#/$defs/httpsUrl",
+              "pattern": "^https://[^/]+$"
+            },
+            "mediaOrigin": {
+              "$ref": "defs.schema.json#/$defs/httpsUrl"
+            },
+            "hostnames": {
+              "type": "object",
+              "minProperties": 1,
+              "propertyNames": {
+                "pattern": "^[a-z0-9.-]+$"
+              },
+              "additionalProperties": {
+                "enum": [
+                  "site+media",
+                  "site",
+                  "media",
+                  "redirect-apex"
+                ]
+              }
+            },
+            "indexable": {
+              "type": "boolean",
+              "description": "false = noindex headers/meta, robots.txt Disallow and <itunes:block>"
+            }
+          }
+        }
+      }
+    },
+    "legacyHosts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9.-]+$"
+      },
+      "uniqueItems": true
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "defs.schema.json#/$defs/httpsUrl"
+      }
+    },
+    "legacyRedirects": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "exact": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^/"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^/"
+          }
+        },
+        "external": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^/"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "description": "key in links"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

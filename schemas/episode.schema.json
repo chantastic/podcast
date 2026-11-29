@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/episode.schema.json",
+  "title": "Episode (D1 episodes row)",
+  "description": "One row of the D1 episodes table. data/<show>/episodes.json holds the same fields in camelCase (plus `source`, the original Simplecast URLs, which is not stored); scripts/seed-d1.py maps one to the other.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "show_id",
+    "number",
+    "guid",
+    "guid_is_permalink",
+    "title",
+    "pub_date",
+    "published_at",
+    "duration",
+    "duration_seconds",
+    "episode_type",
+    "explicit",
+    "audio_key",
+    "audio_bytes",
+    "audio_type",
+    "slug"
+  ],
+  "properties": {
+    "show_id": {
+      "$ref": "defs.schema.json#/$defs/showId"
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "guid": {
+      "$ref": "defs.schema.json#/$defs/guid"
+    },
+    "guid_is_permalink": {
+      "enum": [
+        0,
+        1
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "itunes_title": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "pub_date": {
+      "$ref": "defs.schema.json#/$defs/rfc2822",
+      "description": "verbatim from the source feed"
+    },
+    "published_at": {
+      "$ref": "defs.schema.json#/$defs/dateTimeUtc",
+      "description": "pub_date in UTC, for sorting"
+    },
+    "duration": {
+      "type": "string",
+      "pattern": "^\\d{2}:[0-5]\\d:[0-5]\\d$",
+      "description": "verbatim itunes:duration, HH:MM:SS"
+    },
+    "duration_seconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "episode_type": {
+      "enum": [
+        "full",
+        "trailer",
+        "bonus"
+      ]
+    },
+    "explicit": {
+      "enum": [
+        "yes",
+        "no",
+        "true",
+        "false",
+        "clean"
+      ]
+    },
+    "author": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "rss_author": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "summary": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "subtitle": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "keywords": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "description_html": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "content_html": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "transcript_html": {
+      "$ref": "defs.schema.json#/$defs/nullableString"
+    },
+    "audio_key": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+/audio/[^/]+\\.(mp3|m4a)$",
+      "description": "R2 object key"
+    },
+    "audio_bytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "audio_type": {
+      "enum": [
+        "audio/mpeg",
+        "audio/x-m4a",
+        "audio/mp4"
+      ]
+    },
+    "image_key": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9-]+/artwork/[^/]+\\.(jpg|jpeg|png)$",
+      "description": "R2 object key; null = show artwork"
+    },
+    "slug": {
+      "$ref": "defs.schema.json#/$defs/episodeSlug"
+    },
+    "legacy_token": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "description": "Simplecast short token used in /episodes/<n>-<token> URLs"
+    }
+  }
+}

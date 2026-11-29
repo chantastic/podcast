@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/appearance.schema.json",
+  "title": "Appearance (person on an episode)",
+  "description": "D1 episode_people row.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "show_id",
+    "episode_guid",
+    "person_slug",
+    "role",
+    "position"
+  ],
+  "properties": {
+    "show_id": {
+      "$ref": "defs.schema.json#/$defs/showId"
+    },
+    "episode_guid": {
+      "$ref": "defs.schema.json#/$defs/guid"
+    },
+    "person_slug": {
+      "$ref": "defs.schema.json#/$defs/slug"
+    },
+    "role": {
+      "enum": [
+        "host",
+        "guest"
+      ]
+    },
+    "position": {
+      "$ref": "defs.schema.json#/$defs/position"
+    }
+  }
+}

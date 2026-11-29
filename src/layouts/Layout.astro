@@ -23,7 +23,7 @@ const lang = show.language.split('-')[0];
 <meta property="og:image" content={image || imageUrl(show, env)}>
 <meta name="twitter:card" content="summary">
 <link rel="icon" href={imageUrl(show, env)}>
-<script is:inline type="application/ld+json" set:html={jsonLd({ "@context": "https://schema.org", ...ld })}></script>
+{ld && <script is:inline type="application/ld+json" set:html={jsonLd(ld)}></script>}
 <style is:inline>
 :root{color-scheme:light dark;--fg:#111;--bg:#fff;--mut:#666;--acc:#087ea4}
 @media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--mut:#999;--acc:#58c4dc}}
