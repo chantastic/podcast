@@ -9,6 +9,15 @@
       "find": "href=\"@babel/preset-typescript\"",
       "replace": "href=\"https://www.npmjs.com/package/@babel/preset-typescript\"",
       "why": "relative link in the original notes (broken on any site)"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/create-react-app/docs/adding-typescript\"",
+      "replace": "href=\"https://create-react-app.dev/docs/adding-typescript\"",
+      "why": "dead facebook.github.io CRA docs; official successor is create-react-app.dev"
     }
   ],
   "18": [
@@ -115,6 +124,15 @@
       "find": "<a href=\"https://github.com/leebyron\">Website</a>, <a href=\"https://leebyron.com\">GitHub</a>",
       "replace": "<a href=\"https://github.com/leebyron\">GitHub</a>, <a href=\"https://leebyron.com\">Website</a>",
       "why": "GitHub and Website labels were swapped"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/jsx/\"",
+      "replace": "href=\"https://web.archive.org/web/20200123143855/https://facebook.github.io/jsx/\"",
+      "why": "dead JSX spec site; no live rendered copy, closest Wayback snapshot to the episode date (2020-01-16)"
     }
   ],
   "95": [
@@ -137,6 +155,24 @@
       "find": "join us a donating",
       "replace": "join us in donating",
       "why": "typo"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove the same callout in the pre-normalize h3 form (ep 99 raw import)"
     }
   ],
   "121": [
@@ -157,6 +193,15 @@
       "find": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/timneutkens\">GitHub</a>",
       "replace": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/chantastic\">GitHub</a>",
       "why": "Tim's and Chan's GitHub URLs were swapped"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
     }
   ],
   "14": [
@@ -190,6 +235,390 @@
       "find": "href=\"https://gist.github.com/jcreighton\"",
       "replace": "href=\"https://github.com/jcreighton\"",
       "why": "GitHub label pointed at a gist; use the profile"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "31": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Help Gabe Get Healthy</h2>\n<p><a href=\"https://twitter.com/gabe_g2i\">Gabe Greenberg</a> is a friend and community organizer of Reactiflux. Our silent sponsor this week encourages you to support Gabe in getting the treatment he needs to regain a healthy life. Read more and donate <a href=\"https://www.gofundme.com/help-gabe-get-healthy1\">here</a></p>\n",
+      "replace": "",
+      "why": "remove cause-style fundraiser callout (GoFundMe for Gabe Greenberg)"
+    }
+  ],
+  "100": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "101": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "102": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "103": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "104": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "105": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "106": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "107": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "108": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "109": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "110": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "111": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "112": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "113": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "114": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "</p>As an Amazon Associate I earn from qualifying Amazon purchases.",
+      "replace": "</p>\nAs an Amazon Associate I earn from qualifying Amazon purchases.",
+      "why": "after removing the adjacent Get involved block, put the Amazon Associate disclosure on its own line"
+    }
+  ],
+  "115": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "116": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "117": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "119": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "120": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf2017.reactjs.org\"",
+      "replace": "href=\"https://web.archive.org/web/20200208101702/http://conf2017.reactjs.org/\"",
+      "why": "dead React Conf 2017 site; no 200 HTML snapshot exists (SPA shell was served/captured as 404). Closest archived shell around the episode date, with assets also in Wayback."
+    }
+  ],
+  "122": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "123": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
+      "replace": "",
+      "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    }
+  ],
+  "1": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/react-native/docs/components-and-apis.html\"",
+      "replace": "href=\"https://reactnative.dev/docs/components-and-apis\"",
+      "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
+    }
+  ],
+  "55": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/flux/\"",
+      "replace": "href=\"https://facebookarchive.github.io/flux/\"",
+      "why": "dead facebook.github.io Flux docs; official archive is facebookarchive.github.io/flux"
+    }
+  ],
+  "56": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/react-native/docs/animated\"",
+      "replace": "href=\"https://reactnative.dev/docs/animated\"",
+      "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
+    }
+  ],
+  "81": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/react-native/docs/animated\"",
+      "replace": "href=\"https://reactnative.dev/docs/animated\"",
+      "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/metro/\"",
+      "replace": "href=\"https://metrobundler.dev/\"",
+      "why": "dead facebook.github.io Metro docs; official successor is metrobundler.dev"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/react-native/\"",
+      "replace": "href=\"https://reactnative.dev/\"",
+      "why": "dead facebook.github.io React Native homepage; official successor is reactnative.dev"
+    }
+  ],
+  "69": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://conf.reactjs.org/event.html?frank\"",
+      "replace": "href=\"https://www.youtube.com/watch?v=9JZHodNR184\"",
+      "why": "dead React Conf 2019 event page; official recording of the same talk (Frank Yan)"
+    }
+  ],
+  "73": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/react-native/docs/fast-refresh\"",
+      "replace": "href=\"https://reactnative.dev/docs/fast-refresh\"",
+      "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/metro/\"",
+      "replace": "href=\"https://metrobundler.dev/\"",
+      "why": "dead facebook.github.io Metro docs; official successor is metrobundler.dev"
+    }
+  ],
+  "76": [
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://facebook.github.io/react-native/docs/getting-started\"",
+      "replace": "href=\"https://reactnative.dev/docs/getting-started\"",
+      "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
     }
   ]
 }

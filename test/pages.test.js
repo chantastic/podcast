@@ -101,6 +101,26 @@ describe('people and sponsors', () => {
     for (const s of ents.sponsors) expect((await render(SponsorPage, 'production', `/sponsors/${s.slug}`)).status, s.slug).toBe(200);
   });
 
+  test('show notes drop cause-style callouts and replace the dead facebook.github.io / conf links', async () => {
+    const ep31 = await (await render(EpisodePage, 'production', '/episodes/31')).text();
+    expect(ep31).not.toContain('Help Gabe Get Healthy');
+    expect(ep31).not.toContain('gofundme.com');
+    expect(ep31).toContain('React Holiday');
+    const ep123 = await (await render(EpisodePage, 'production', '/episodes/123')).text();
+    expect(ep123).not.toContain('Black Lives Matter');
+    expect(ep123).not.toContain('eji.org');
+    expect(ep123).not.toContain('Equal Justice Initiative');
+    const ep114 = await (await render(EpisodePage, 'production', '/episodes/114')).text();
+    expect(ep114).not.toContain('Black Lives Matter');
+    expect(ep114).toContain('As an Amazon Associate I earn from qualifying Amazon purchases.');
+    const ep1 = await (await render(EpisodePage, 'production', '/episodes/1')).text();
+    expect(ep1).toContain('https://reactnative.dev/docs/components-and-apis');
+    expect(ep1).not.toContain('facebook.github.io/react-native');
+    const ep69 = await (await render(EpisodePage, 'production', '/episodes/69')).text();
+    expect(ep69).toContain('https://www.youtube.com/watch?v=9JZHodNR184');
+    expect(ep69).not.toContain('event.html?frank');
+  });
+
   test('Chris Sev and swyx use the approved display names; the old Chris slug redirects', async () => {
     const chris = await render(PersonPage, 'production', '/people/chris-sev');
     expect(chris.status).toBe(200);
