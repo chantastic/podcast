@@ -1,0 +1,10 @@
+{
+  "name": "podcast-host",
+  "main": "src/index.js",
+  "compatibility_date": "2025-11-01",
+  "workers_dev": true,
+  "d1_databases": [{ "binding": "DB", "database_name": "podcast-host", "database_id": "d5e36e7d-67c2-4f91-acdc-08c672990f85" }],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "reactpodcast-media" }]
+  // Production (cutover, needs approval): add custom domains reactpodcast.com, www.reactpodcast.com and
+  // media.reactpodcast.com here as "routes": [{ "pattern": "reactpodcast.com", "custom_domain": true }, ...]
+}

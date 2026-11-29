@@ -1,0 +1,89 @@
+{
+  "id": "reactpodcast",
+  "title": "React Podcast",
+  "description": "Conversations about React with your favorite developers.",
+  "summary": "Conversations about React with your favorite developers.",
+  "author": "Michael Chan",
+  "owner": {
+    "name": "Spec",
+    "email": "shows@spec.fm"
+  },
+  "copyright": "All rights reserved",
+  "language": "en-us",
+  "explicit": "no",
+  "type": "episodic",
+  "categories": [
+    {
+      "text": "Technology"
+    }
+  ],
+  "keywords": "React, ReactJS, React Native, JavaScript, Web Development, Programming, Coding, Software Development, Frontend",
+  "podcastGuid": "8c5ef15f-90a8-5bfd-a70e-2dcbd04f1231",
+  "image": {
+    "key": "reactpodcast/artwork/show-3000x3000.jpg",
+    "width": 3000,
+    "height": 3000
+  },
+  "r2Prefix": "reactpodcast/",
+  "feedPath": "/feed.xml",
+  "channelPubDate": "Thu, 17 Dec 2020 13:00:00 +0000",
+  "environments": {
+    "production": {
+      "siteOrigin": "https://reactpodcast.com",
+      "mediaOrigin": "https://media.reactpodcast.com",
+      "hostnames": {
+        "reactpodcast.com": "site",
+        "www.reactpodcast.com": "redirect-apex",
+        "media.reactpodcast.com": "media"
+      },
+      "indexable": true
+    },
+    "staging": {
+      "siteOrigin": "https://podcast-host.chantastic.workers.dev",
+      "mediaOrigin": "https://podcast-host.chantastic.workers.dev/media",
+      "hostnames": {
+        "podcast-host.chantastic.workers.dev": "site+media"
+      },
+      "indexable": false
+    }
+  },
+  "links": {
+    "applePodcasts": "https://podcasts.apple.com/us/podcast/react-podcast/id1341969432",
+    "overcast": "https://overcast.fm/itunes1341969432",
+    "discord": "https://discord.gg/dx7ZWCy",
+    "twitter": "https://twitter.com/reactpodcast"
+  },
+  "legacyRedirects": {
+    "exact": {
+      "/episodes/": "/episodes",
+      "/privacy": "/",
+      "/rss": "/feed.xml",
+      "/feed": "/feed.xml",
+      "/feed/": "/feed.xml",
+      "/atom.xml": "/feed.xml",
+      "/index.xml": "/feed.xml",
+      "/feeds/all.atom.xml": "/feed.xml",
+      "/comments/feed/": "/feed.xml",
+      "/home/feed/": "/feed.xml",
+      "/category/episodes/feed/": "/feed.xml",
+      "/news": "/",
+      "/android": "/",
+      "/pcast": "/feed.xml",
+      "/about/": "/",
+      "/gallery/": "/",
+      "/contact-us/": "/",
+      "/link-to-us/": "/",
+      "/category/podcastepisodes/": "/episodes",
+      "/category/episodes/": "/episodes"
+    },
+    "external": {
+      "/apple": "applePodcasts",
+      "/itunes": "applePodcasts",
+      "/overcast": "overcast",
+      "/chat": "discord",
+      "/discord": "discord"
+    },
+    "notes": "Episode patterns (/N, /episodes/N-TOKEN, /episodes/N/) and WordPress-era patterns are handled in src/redirects.js using episode numbers from the database."
+  },
+  "feedUpdatedAt": "Sun, 29 Nov 2026 17:00:00 +0000"
+}
