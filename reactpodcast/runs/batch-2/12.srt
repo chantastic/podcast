@@ -1,0 +1,4559 @@
+1
+00:00:06,180 --> 00:00:11,110
+Michael Jackson: This episode of the React Podcast is brought to you by ReactTraining.com.
+
+2
+00:00:11,110 --> 00:00:13,575
+Michael Jackson: In-person, hands-on training for development
+
+3
+00:00:13,575 --> 00:00:16,630
+Michael Jackson: teams from React community leaders and experts.
+
+4
+00:00:16,630 --> 00:00:20,190
+Michael Jackson: Visit ReactTraining.com to learn more.
+
+5
+00:00:25,540 --> 00:00:31,277
+Michael Jackson: Hello, everybody, and welcome back to another exciting episode of the React Podcast.
+
+6
+00:00:31,277 --> 00:00:36,730
+Michael Jackson: I am your I'm your host Michael Jackson, and I'm here with my co-host Michael Chan.
+
+7
+00:00:36,910 --> 00:00:38,090
+chantastic: How's it going, everybody?
+
+8
+00:00:38,400 --> 00:00:43,690
+Michael Jackson: And we have a very special guest for you today, Miss Sara Vieira.
+
+9
+00:00:44,000 --> 00:00:44,730
+Sara Vieira: Hello, everyone.
+
+10
+00:00:45,020 --> 00:00:47,610
+Michael Jackson: Sara is joining us from Portugal.
+
+11
+00:00:47,780 --> 00:00:48,330
+Sara Vieira: Yes.
+
+12
+00:00:48,550 --> 00:00:49,610
+Michael Jackson: Whereabouts in Portugal?
+
+13
+00:00:49,840 --> 00:00:52,650
+Sara Vieira: Uh, I live in a very small town near Porto.
+
+14
+00:00:53,160 --> 00:00:55,383
+Sara Vieira: I've actually usually joke about this in conferences
+
+15
+00:00:55,383 --> 00:00:57,690
+Sara Vieira: that my town has less people than the Apollo Slack.
+
+16
+00:01:03,320 --> 00:01:05,590
+Michael Jackson: So that puts you- that puts you in what?
+
+17
+00:01:05,590 --> 00:01:09,345
+Michael Jackson: I mean, Apollo Slack has probably got a couple thousand, so yeah,
+
+18
+00:01:09,345 --> 00:01:11,370
+Sara Vieira: we have 5K people, about that.
+
+19
+00:01:11,780 --> 00:01:12,686
+Michael Jackson: Oh really?
+
+20
+00:01:12,686 --> 00:01:16,750
+Sara Vieira: So yeah, wow, Slack has about 6, I think, 6,000.
+
+21
+00:01:17,140 --> 00:01:20,187
+Michael Jackson: Wow, that's awesome. Like, is it a one
+
+22
+00:01:20,187 --> 00:01:21,200
+Sara Vieira: ATM? Yeah, it's cool.
+
+23
+00:01:21,610 --> 00:01:24,690
+Michael Jackson: Is- do you have any- do you have any, uh, traffic lights?
+
+24
+00:01:24,690 --> 00:01:28,482
+Sara Vieira: No, and the nearest roundabout is in like 3 kilometers, I think.
+
+25
+00:01:28,482 --> 00:01:30,880
+Sara Vieira: Wow, that's amazing. The nearest traffic light is in like 5.
+
+26
+00:01:31,610 --> 00:01:35,160
+Michael Jackson: So the nearest like real intersection is 3 kilometers away.
+
+27
+00:01:35,340 --> 00:01:36,870
+Michael Jackson: Beyond that, everybody just sort of,
+
+28
+00:01:37,410 --> 00:01:40,220
+Michael Jackson: sort of like waves and says, okay, you go first, not me.
+
+29
+00:01:40,360 --> 00:01:42,790
+Michael Jackson: Or there's probably not enough traffic to really warrant a,
+
+30
+00:01:43,230 --> 00:01:45,810
+Michael Jackson: uh, an interaction at an intersection, right?
+
+31
+00:01:46,140 --> 00:01:49,980
+Sara Vieira: No, I don't think there's- yeah, no, there's not enough traffic.
+
+32
+00:01:50,700 --> 00:01:54,243
+Sara Vieira: But, uh, the, the downside of this is I live right next to the highway,
+
+33
+00:01:54,243 --> 00:01:56,320
+Sara Vieira: so if you hear cars, it's the highway.
+
+34
+00:01:56,790 --> 00:01:58,774
+Michael Jackson: Oh, okay. Yeah, no worries.
+
+35
+00:01:58,860 --> 00:02:00,160
+Michael Jackson: We'll just, we'll just edit that out.
+
+36
+00:02:00,880 --> 00:02:02,378
+Michael Jackson: Well, welcome to the podcast, Sara.
+
+37
+00:02:02,378 --> 00:02:05,523
+Michael Jackson: Thank you so much for agreeing graciously to be our guest.
+
+38
+00:02:05,523 --> 00:02:07,394
+Michael Jackson: I have to be honest, I've been looking forward
+
+39
+00:02:07,410 --> 00:02:09,836
+Michael Jackson: to this episode for quite some time now.
+
+40
+00:02:09,836 --> 00:02:12,921
+Michael Jackson: I think we scheduled, uh, we scheduled this one about a month ago.
+
+41
+00:02:12,921 --> 00:02:16,800
+Michael Jackson: Yeah, you and I ended up chatting about like crappy movies
+
+42
+00:02:16,950 --> 00:02:20,160
+Michael Jackson: or something for the next like 20 minutes after we-
+
+43
+00:02:20,310 --> 00:02:25,120
+Sara Vieira: I was keeping obligating people, forcing people to watch really, really bad movies.
+
+44
+00:02:25,190 --> 00:02:29,270
+Michael Jackson: So, so, so tell us, have you seen any really bad movies uh recently?
+
+45
+00:02:29,900 --> 00:02:31,750
+Sara Vieira: Yes, let me think about the name.
+
+46
+00:02:31,940 --> 00:02:36,130
+Sara Vieira: Oh, I've watched Tremors 2, which was a um um an experience.
+
+47
+00:02:36,440 --> 00:02:41,230
+Sara Vieira: Oh, and I I've watched uh Truth or Dare, which is just bad.
+
+48
+00:02:41,230 --> 00:02:42,590
+Michael Jackson: Truth or Dare, huh?
+
+49
+00:02:43,180 --> 00:02:43,830
+chantastic: Is this new?
+
+50
+00:02:44,020 --> 00:02:45,081
+Sara Vieira: Yeah, this is actually new.
+
+51
+00:02:45,210 --> 00:02:49,810
+Sara Vieira: Yeah, so it's about these kids Like, there's always this movie about a curse,
+
+52
+00:02:50,200 --> 00:02:52,837
+Sara Vieira: and it's usually fun because it's like a fun curse.
+
+53
+00:02:52,860 --> 00:02:56,930
+Sara Vieira: I don't know what this means, but like, it warrants some funness in the movie.
+
+54
+00:02:56,940 --> 00:03:00,130
+Sara Vieira: But this one is just like- so there's a bunch of kids,
+
+55
+00:03:00,250 --> 00:03:03,650
+Sara Vieira: they're playing truth or dare, and then they get stuck in this curse.
+
+56
+00:03:04,120 --> 00:03:06,210
+Sara Vieira: And then every time someone says "truth or dare,"
+
+57
+00:03:06,390 --> 00:03:12,050
+Sara Vieira: they have to either answer correctly or do the dare, otherwise they die.
+
+58
+00:03:12,510 --> 00:03:16,210
+Sara Vieira: And it's like, who came up with this?
+
+59
+00:03:16,210 --> 00:03:17,267
+Sara Vieira: What year is this?
+
+60
+00:03:17,267 --> 00:03:18,834
+Sara Vieira: And how old am I? Sounds
+
+61
+00:03:18,834 --> 00:03:21,470
+Michael Jackson: kind of like a really bad version of Jumanji.
+
+62
+00:03:21,970 --> 00:03:26,008
+Sara Vieira: Oh yeah, exactly. Like, yeah, Jumanji, like, it was a good curse.
+
+63
+00:03:26,008 --> 00:03:27,100
+Sara Vieira: Like, it's fun to watch.
+
+64
+00:03:27,100 --> 00:03:29,710
+Sara Vieira: And this one is just like kids playing truth or dare.
+
+65
+00:03:29,860 --> 00:03:31,923
+Sara Vieira: You're like, who's the last guy you slept with?
+
+66
+00:03:31,923 --> 00:03:34,117
+Sara Vieira: Like, oh my god, I can't tell you. And she dies.
+
+67
+00:03:34,117 --> 00:03:34,835
+Michael Jackson: She dies.
+
+68
+00:03:34,835 --> 00:03:35,790
+Sara Vieira: That's the movie.
+
+69
+00:03:36,500 --> 00:03:38,030
+chantastic: What a thing to die over.
+
+70
+00:03:38,500 --> 00:03:40,157
+Sara Vieira: I didn't watch it till the end. I couldn't do it.
+
+71
+00:03:40,157 --> 00:03:41,440
+Michael Jackson: All you had to tell was the truth.
+
+72
+00:03:41,680 --> 00:03:43,310
+Michael Jackson: That's all you had to do is tell us the truth.
+
+73
+00:03:44,250 --> 00:03:48,770
+Michael Jackson: So Sara has been— uh sorry, back on topic, back on topic, everybody.
+
+74
+00:03:48,810 --> 00:03:52,510
+Michael Jackson: So Sara has been uh conducting some some awesome React workshops.
+
+75
+00:03:52,510 --> 00:03:55,770
+Michael Jackson: You might have seen her give her React testing workshop in London
+
+76
+00:03:55,910 --> 00:03:59,603
+Michael Jackson: or at React Finland if you were there a couple of months ago.
+
+77
+00:03:59,603 --> 00:04:03,370
+Michael Jackson: What was that, maybe March you were doing that? April time? Yeah.
+
+78
+00:04:03,800 --> 00:04:09,530
+Michael Jackson: So, uh, so Sara's been doing some, uh, some React workshops, uh, across, uh, Europe.
+
+79
+00:04:10,160 --> 00:04:13,637
+Michael Jackson: Uh, tell us, uh, tell us a little bit about, about what you do for,
+
+80
+00:04:13,637 --> 00:04:15,850
+Michael Jackson: uh, you know, for, from, from day to day, Sara.
+
+81
+00:04:15,850 --> 00:04:18,010
+Michael Jackson: What, what does your, uh, what is your current role?
+
+82
+00:04:18,200 --> 00:04:22,451
+Sara Vieira: Right now, uh, I got a- like, uh, my company I used to work for,
+
+83
+00:04:22,451 --> 00:04:24,810
+Sara Vieira: I used to be like a full-stack developer.
+
+84
+00:04:24,810 --> 00:04:28,010
+Sara Vieira: Now I currently got switched to being more of,
+
+85
+00:04:28,010 --> 00:04:32,010
+Sara Vieira: um, developer relationships- relations.
+
+86
+00:04:32,040 --> 00:04:32,370
+Michael Jackson: Got it.
+
+87
+00:04:32,540 --> 00:04:38,437
+Sara Vieira: Uh, and, uh, so right now I am mostly doing conferences or doing some projects.
+
+88
+00:04:38,437 --> 00:04:43,829
+Sara Vieira: Like, the, the Make Frontend Shit Again was not a project by the company.
+
+89
+00:04:43,829 --> 00:04:48,319
+Sara Vieira: I was just very bored at a Reason- at a Reason hackathon
+
+90
+00:04:48,319 --> 00:04:50,070
+Sara Vieira: because I couldn't install Reason on my computer.
+
+91
+00:04:51,660 --> 00:04:53,670
+Michael Jackson: So you're like, I'm just gonna make something else.
+
+92
+00:04:54,250 --> 00:04:56,565
+Sara Vieira: Yeah, I'm just gonna make something else. That was literally it.
+
+93
+00:04:56,565 --> 00:04:57,744
+chantastic: Did you still win though?
+
+94
+00:04:57,744 --> 00:05:00,230
+chantastic: I mean, I feel like you should have won even though it wasn't Reason.
+
+95
+00:05:00,410 --> 00:05:02,350
+Sara Vieira: There wasn't a prize, so I didn't even compete.
+
+96
+00:05:03,500 --> 00:05:04,230
+Michael Jackson: Oh man,
+
+97
+00:05:05,380 --> 00:05:07,135
+Sara Vieira: it wasn't a prize. Yeah, that was very sad.
+
+98
+00:05:07,135 --> 00:05:08,610
+Sara Vieira: I was like, that's not a hackathon, man.
+
+99
+00:05:08,610 --> 00:05:09,366
+Michael Jackson: That's just like-
+
+100
+00:05:09,366 --> 00:05:10,447
+Sara Vieira: you have to fight for something.
+
+101
+00:05:10,447 --> 00:05:11,990
+Michael Jackson: That's just like forced labor.
+
+102
+00:05:12,660 --> 00:05:15,016
+Michael Jackson: You know, like hopefully these developers will come
+
+103
+00:05:15,016 --> 00:05:17,880
+Michael Jackson: up with something cool and then we can steal it. So cool.
+
+104
+00:05:17,880 --> 00:05:19,627
+Michael Jackson: So, so you're working on- you said you're
+
+105
+00:05:19,627 --> 00:05:22,048
+Michael Jackson: working on a lot of backend stuff these days,
+
+106
+00:05:22,048 --> 00:05:24,720
+Michael Jackson: or is it totally full stack, a lot of frontend stuff as well?
+
+107
+00:05:25,490 --> 00:05:27,431
+Sara Vieira: No, it's mostly frontend stuff. Okay.
+
+108
+00:05:27,431 --> 00:05:30,458
+Sara Vieira: So the last project that I was in also included doing
+
+109
+00:05:30,458 --> 00:05:34,371
+Sara Vieira: like a GraphQL server to communicate with some weird SDK. Nice.
+
+110
+00:05:34,371 --> 00:05:37,640
+Sara Vieira: It was really an API, but people- I don't think people know what SDK means.
+
+111
+00:05:38,180 --> 00:05:42,510
+Sara Vieira: And, um, uh, but mostly I just do front end. Uh, okay.
+
+112
+00:05:42,700 --> 00:05:45,668
+Sara Vieira: I do, do like building APIs and stuff, but it's mostly front end.
+
+113
+00:05:45,930 --> 00:05:46,625
+Michael Jackson: Got it, got it.
+
+114
+00:05:47,100 --> 00:05:50,323
+Michael Jackson: Okay, yeah, you had mentioned in, in when we chatted that you're doing, uh,
+
+115
+00:05:50,323 --> 00:05:53,206
+Michael Jackson: that you were doing some stuff with GraphQL, so I was thinking,
+
+116
+00:05:53,206 --> 00:05:55,830
+Michael Jackson: oh, maybe she's doing some stuff on the back end too. Okay, cool.
+
+117
+00:05:55,830 --> 00:05:59,500
+Michael Jackson: So, so what kinds of things then, uh, have you been building with React?
+
+118
+00:05:59,550 --> 00:06:02,590
+Michael Jackson: For example, this API that you built, what was that, uh, what was that all about?
+
+119
+00:06:02,870 --> 00:06:06,070
+Sara Vieira: Oh, so it's actually fine because the project is open source.
+
+120
+00:06:06,070 --> 00:06:09,398
+Sara Vieira: So it was the last project that I was in actually
+
+121
+00:06:09,398 --> 00:06:12,097
+Sara Vieira: working as a like full-stack developer at the company.
+
+122
+00:06:12,097 --> 00:06:13,550
+Sara Vieira: We were working for Joyent,
+
+123
+00:06:13,850 --> 00:06:16,767
+Sara Vieira: the cloud computing thing that made Node thing and all that stuff.
+
+124
+00:06:17,220 --> 00:06:19,390
+Sara Vieira: I wasn't really coding back then, I didn't know who they were.
+
+125
+00:06:19,940 --> 00:06:24,110
+Sara Vieira: But yeah, uh, and, uh, so, uh, they, uh,
+
+126
+00:06:24,220 --> 00:06:26,740
+Sara Vieira: what they did was wanted to like do their new portal,
+
+127
+00:06:27,280 --> 00:06:30,610
+Sara Vieira: and so we made this, uh, GraphQL server that communicated
+
+128
+00:06:30,610 --> 00:06:32,670
+Sara Vieira: with their API instead of dealing with their API.
+
+129
+00:06:32,940 --> 00:06:33,163
+Michael Jackson: Okay,
+
+130
+00:06:33,163 --> 00:06:38,194
+Sara Vieira: so in order to just get some stuff And, um, yeah, and all the front end was GraphQL,
+
+131
+00:06:38,194 --> 00:06:41,650
+Sara Vieira: and all the state management at the end was also GraphQL.
+
+132
+00:06:41,960 --> 00:06:45,330
+Sara Vieira: It was just like GQL, all the things, everything was GQL.
+
+133
+00:06:45,690 --> 00:06:46,382
+Michael Jackson: Interesting.
+
+134
+00:06:46,382 --> 00:06:48,850
+Sara Vieira: And everything was styled components as well.
+
+135
+00:06:49,440 --> 00:06:53,490
+Sara Vieira: It was a, it was a really cool project. I think it still is.
+
+136
+00:06:53,560 --> 00:06:55,415
+Michael Jackson: I take it you were using, uh, Apollo,
+
+137
+00:06:55,415 --> 00:06:58,148
+Michael Jackson: because just because you mentioned the Apollo Slack earlier,
+
+138
+00:06:58,148 --> 00:07:00,290
+Michael Jackson: were you using, uh, the Apollo for all the
+
+139
+00:07:00,290 --> 00:07:01,810
+Michael Jackson: state management and stuff on the front end?
+
+140
+00:07:02,100 --> 00:07:05,702
+Sara Vieira: Uh, yeah, at the beginning we were using Redux, then we changed to, uh, Apollo.
+
+141
+00:07:05,702 --> 00:07:08,050
+Sara Vieira: And I've actually never used Relay in my life.
+
+142
+00:07:08,600 --> 00:07:14,930
+Sara Vieira: I have no idea if it's actually better, worse, just different, interesting. No idea.
+
+143
+00:07:15,170 --> 00:07:16,610
+Sara Vieira: I've only used Apollo.
+
+144
+00:07:17,060 --> 00:07:20,607
+Sara Vieira: Uh, so I have actually- I've had problems with Apollo,
+
+145
+00:07:20,607 --> 00:07:23,877
+Sara Vieira: but that's mainly because I'm- we know we're not very-
+
+146
+00:07:23,950 --> 00:07:26,138
+Sara Vieira: we think we're very smart as developers, but we're not.
+
+147
+00:07:26,180 --> 00:07:27,593
+chantastic: We aren't. So sad.
+
+148
+00:07:27,593 --> 00:07:28,300
+Sara Vieira: We're not.
+
+149
+00:07:28,320 --> 00:07:33,180
+Sara Vieira: Oh my gosh, I had such a battle in the last 2 days to get server-side React to work.
+
+150
+00:07:34,090 --> 00:07:36,753
+Sara Vieira: It's just a- it's just- it's a- it's, it's a pain.
+
+151
+00:07:36,753 --> 00:07:40,460
+Sara Vieira: If you, if you scroll through my commits, it's the funniest thing ever.
+
+152
+00:07:41,130 --> 00:07:45,060
+Michael Jackson: Maybe this will work. No. Maybe this. Maybe this time. No,
+
+153
+00:07:45,060 --> 00:07:46,980
+Sara Vieira: no, there's one like, try again.
+
+154
+00:07:47,090 --> 00:07:51,191
+Sara Vieira: And then there's- I think the best one was actually posted on Twitter, which,
+
+155
+00:07:51,210 --> 00:07:54,567
+Sara Vieira: if I- and it's basically like, work in progress,
+
+156
+00:07:54,600 --> 00:07:57,010
+Sara Vieira: move to SSR, and there's 24 commits.
+
+157
+00:07:57,640 --> 00:08:02,290
+Sara Vieira: Oh, there's one that says like, push through, girl, you can do this.
+
+158
+00:08:05,370 --> 00:08:08,450
+Sara Vieira: Oh, and there- oh wait, fix local storage.
+
+159
+00:08:08,560 --> 00:08:10,619
+Sara Vieira: And then there's like, move Apollo, fix local storage.
+
+160
+00:08:10,619 --> 00:08:13,240
+Sara Vieira: There's one that just says holy fuck in capital letters.
+
+161
+00:08:13,400 --> 00:08:14,990
+Sara Vieira: I have no idea what I did in here.
+
+162
+00:08:15,240 --> 00:08:17,290
+Sara Vieira: And then it was like, add helmet, React helmet.
+
+163
+00:08:17,310 --> 00:08:19,730
+Sara Vieira: And then it's like, Apollo is being a bitch.
+
+164
+00:08:20,680 --> 00:08:23,528
+Sara Vieira: And then the next one is like 10 minutes later,
+
+165
+00:08:23,528 --> 00:08:25,660
+Sara Vieira: he's like, so Apollo is not dumb, I am.
+
+166
+00:08:26,450 --> 00:08:27,140
+Michael Jackson: Oh
+
+167
+00:08:28,370 --> 00:08:28,780
+Sara Vieira: yeah,
+
+168
+00:08:29,470 --> 00:08:29,735
+Michael Jackson: that's,
+
+169
+00:08:29,735 --> 00:08:34,730
+chantastic: uh, it's like a real-time commentary, uh, on your own, uh, your own work.
+
+170
+00:08:35,040 --> 00:08:38,590
+Sara Vieira: Yeah, there's also, there's like the push through and the next one is like so close.
+
+171
+00:08:39,410 --> 00:08:42,620
+Michael Jackson: Isn't that, isn't that kind of like typical though of like the,
+
+172
+00:08:42,730 --> 00:08:44,433
+Michael Jackson: the software development cycle?
+
+173
+00:08:44,433 --> 00:08:47,028
+Michael Jackson: I mean, there's like, there's like the initial sort of
+
+174
+00:08:47,028 --> 00:08:51,370
+Michael Jackson: joy of like I am going to create something new here. This will be fun.
+
+175
+00:08:51,430 --> 00:08:54,530
+Michael Jackson: Oh, hey, I get to use some shiny new tech. That looks cool.
+
+176
+00:08:54,760 --> 00:08:56,740
+Michael Jackson: Install, try to use it.
+
+177
+00:08:57,080 --> 00:09:00,290
+Michael Jackson: You get some sort of initial results, right, that are encouraging.
+
+178
+00:09:00,290 --> 00:09:03,130
+Michael Jackson: You're like, oh, that's, that's kind of neat. Hmm.
+
+179
+00:09:03,130 --> 00:09:07,430
+Michael Jackson: You run into like a, a problem and then you like hop into the chat room and,
+
+180
+00:09:07,750 --> 00:09:10,050
+Michael Jackson: and you kind of ask around a few people.
+
+181
+00:09:10,440 --> 00:09:14,730
+Michael Jackson: Um, maybe somebody makes like, you know, some comment and you're like,
+
+182
+00:09:14,730 --> 00:09:17,810
+Michael Jackson: uh, you know, he kind of, he kind of confuses you.
+
+183
+00:09:18,200 --> 00:09:22,145
+Michael Jackson: Fast forward a couple hours later, you're kind of like swearing at your computer.
+
+184
+00:09:22,145 --> 00:09:24,880
+Michael Jackson: You're like, you're like, I just need some time to think.
+
+185
+00:09:24,880 --> 00:09:29,279
+Michael Jackson: Maybe like somebody who you love very much comes into the room and you
+
+186
+00:09:29,279 --> 00:09:32,350
+Michael Jackson: start yelling at them because you're like just blowing some steam.
+
+187
+00:09:32,650 --> 00:09:35,840
+Michael Jackson: And then, and then all of a sudden it's like, oh,
+
+188
+00:09:36,390 --> 00:09:41,513
+Michael Jackson: I found out uh I was missing a comma on the on line 10 and everything works. Yeah.
+
+189
+00:09:41,513 --> 00:09:43,713
+chantastic: And then you feel like the smartest- you totally swing the
+
+190
+00:09:43,713 --> 00:09:46,240
+chantastic: other way and you feel like the smartest person who ever lived.
+
+191
+00:09:46,900 --> 00:09:47,246
+Sara Vieira: Exactly.
+
+192
+00:09:47,246 --> 00:09:49,556
+Michael Jackson: And then you apologize to that person who you offended.
+
+193
+00:09:49,556 --> 00:09:52,457
+Michael Jackson: Oh, I'm so sorry, it was just a comma that was missing on line 10.
+
+194
+00:09:52,457 --> 00:09:54,095
+Michael Jackson: Everything's good now, we're friends again.
+
+195
+00:09:54,095 --> 00:09:55,500
+Sara Vieira: I'm sorry, Apollo.
+
+196
+00:09:58,130 --> 00:10:01,270
+chantastic: So, so, Sara, you mentioned that you, you weren't programming back,
+
+197
+00:10:01,340 --> 00:10:04,140
+chantastic: um, in the kind of Joyent, Node early days.
+
+198
+00:10:04,570 --> 00:10:08,397
+chantastic: Um, what is your, what is your history with, uh, with, with programming?
+
+199
+00:10:08,397 --> 00:10:09,407
+chantastic: How did you get into it?
+
+200
+00:10:09,407 --> 00:10:12,468
+chantastic: Kind of what were some of your first technologies
+
+201
+00:10:12,468 --> 00:10:14,610
+chantastic: and how did you end up come into React,
+
+202
+00:10:14,650 --> 00:10:16,700
+chantastic: GraphQL, all of those things?
+
+203
+00:10:17,860 --> 00:10:19,335
+Sara Vieira: How did I become cool in tech?
+
+204
+00:10:19,335 --> 00:10:21,010
+chantastic: How did you become cool in technology?
+
+205
+00:10:21,820 --> 00:10:25,010
+Sara Vieira: Thanks. I was- I was totally fishing for compliments, but it totally worked.
+
+206
+00:10:25,750 --> 00:10:29,532
+Sara Vieira: Um, so I started work- I, I went to college.
+
+207
+00:10:29,532 --> 00:10:32,454
+Sara Vieira: You can't see me, but I'm quoting because it's like this weird-ass thing.
+
+208
+00:10:32,454 --> 00:10:33,940
+Sara Vieira: It doesn't really count as college, it doesn't matter.
+
+209
+00:10:34,550 --> 00:10:36,700
+Sara Vieira: And then I got a job in an agency,
+
+210
+00:10:37,080 --> 00:10:41,015
+Sara Vieira: so I was doing PHP and WordPress So like every good frontend developer,
+
+211
+00:10:41,015 --> 00:10:42,050
+Sara Vieira: I started with WordPress.
+
+212
+00:10:42,710 --> 00:10:44,227
+Sara Vieira: And I'm just gonna check when that was.
+
+213
+00:10:44,227 --> 00:10:46,690
+Sara Vieira: That was in uh 2014.
+
+214
+00:10:46,990 --> 00:10:47,330
+chantastic: Okay.
+
+215
+00:10:47,440 --> 00:10:47,780
+Sara Vieira: Apparently.
+
+216
+00:10:48,650 --> 00:10:53,840
+Sara Vieira: Uh then I started working more on the frontend, which basically jQuery and stuff.
+
+217
+00:10:53,840 --> 00:10:56,947
+Sara Vieira: And back when Angular 1 was cool, I changed projects.
+
+218
+00:10:56,947 --> 00:10:58,200
+Sara Vieira: I'm like, I'm gonna learn Angular.
+
+219
+00:10:58,220 --> 00:10:59,660
+Sara Vieira: Angular is dope.
+
+220
+00:10:59,660 --> 00:11:01,330
+Sara Vieira: And then I cried.
+
+221
+00:11:01,640 --> 00:11:02,770
+Sara Vieira: And um
+
+222
+00:11:03,560 --> 00:11:04,783
+chantastic: so so I'm curious.
+
+223
+00:11:04,783 --> 00:11:06,903
+chantastic: So I had I had kind of a similar trajectory.
+
+224
+00:11:06,903 --> 00:11:10,410
+chantastic: So I'm curious, like at what point in your Angular journey did you start,
+
+225
+00:11:10,960 --> 00:11:13,610
+chantastic: start realizing that this was, this was sad for you?
+
+226
+00:11:14,720 --> 00:11:16,952
+Sara Vieira: I think, I think the most horrible thing was
+
+227
+00:11:16,952 --> 00:11:19,383
+Sara Vieira: like I was in this project and the part that we,
+
+228
+00:11:19,383 --> 00:11:23,840
+Sara Vieira: that I was assigned to was, uh, payments and registration.
+
+229
+00:11:24,510 --> 00:11:26,170
+Sara Vieira: Registration, it was like the only,
+
+230
+00:11:26,220 --> 00:11:29,370
+Sara Vieira: the good thing that Angular had supposedly was the forms.
+
+231
+00:11:30,840 --> 00:11:32,970
+Sara Vieira: We had so many timeouts.
+
+232
+00:11:33,170 --> 00:11:38,020
+Sara Vieira: Oh, so many timeouts because, because of this, is the digesting of the scope.
+
+233
+00:11:38,140 --> 00:11:43,110
+Sara Vieira: Yeah, I remember that I once did a PR, which had a timeout of 13 milliseconds.
+
+234
+00:11:43,540 --> 00:11:46,670
+Sara Vieira: And the other person in my team was just like, why 13?
+
+235
+00:11:46,670 --> 00:11:48,750
+Sara Vieira: And I was like, that's the first one that worked.
+
+236
+00:11:48,750 --> 00:11:51,362
+Sara Vieira: And she was like, okay. And she merged it.
+
+237
+00:11:51,362 --> 00:11:52,190
+Michael Jackson: That's a magic number.
+
+238
+00:11:52,190 --> 00:11:53,869
+Sara Vieira: And that was it.
+
+239
+00:11:53,869 --> 00:11:54,970
+chantastic: Oh gosh.
+
+240
+00:11:55,150 --> 00:11:57,367
+Sara Vieira: The first file, I don't actually remember the name,
+
+241
+00:11:57,367 --> 00:11:59,360
+Sara Vieira: but the file that we had to do to start everything
+
+242
+00:11:59,390 --> 00:12:01,590
+Sara Vieira: that had to import all the things and then start them.
+
+243
+00:12:02,350 --> 00:12:07,573
+Sara Vieira: Like this model is this model, like the name. Oh yeah. Yeah. I don't remember. Yeah.
+
+244
+00:12:07,573 --> 00:12:10,230
+Sara Vieira: The huge file. Cause we are also using RequireJS.
+
+245
+00:12:11,020 --> 00:12:16,340
+Sara Vieira: So it was like a huge RequireJS file and it had so many comments of stuff like,
+
+246
+00:12:16,490 --> 00:12:18,380
+Sara Vieira: I know this sounds dumb, but please don't touch it.
+
+247
+00:12:19,250 --> 00:12:21,846
+Sara Vieira: And I just remember one comment that I never forgot
+
+248
+00:12:21,846 --> 00:12:24,117
+Sara Vieira: was this guy was like, init data equals data.
+
+249
+00:12:24,117 --> 00:12:27,740
+Sara Vieira: And then on top it was like just a comment saying, sorry, that was it.
+
+250
+00:12:29,610 --> 00:12:30,660
+Sara Vieira: It was broken.
+
+251
+00:12:31,610 --> 00:12:33,140
+Sara Vieira: We broke him.
+
+252
+00:12:33,440 --> 00:12:34,986
+chantastic: Isn't it kind of amazing though, how,
+
+253
+00:12:34,986 --> 00:12:39,504
+chantastic: like how far things have come in like just 6- I mean, no, that was what, 2014?
+
+254
+00:12:39,504 --> 00:12:42,008
+chantastic: That was Only like 4, 4 and a half years ago.
+
+255
+00:12:42,008 --> 00:12:42,509
+Michael Jackson: 4 years ago.
+
+256
+00:12:42,890 --> 00:12:48,150
+Sara Vieira: Yeah, I started- yeah, yeah, I, I started Angular in about 2016.
+
+257
+00:12:48,190 --> 00:12:49,610
+chantastic: Oh man, it's so crazy.
+
+258
+00:12:49,610 --> 00:12:54,340
+Sara Vieira: Yeah, yeah, I have my LinkedIn open, otherwise I don't remember this kind of stuff.
+
+259
+00:12:55,050 --> 00:12:58,673
+Michael Jackson: You know, you know, it's interesting, uh, uh,
+
+260
+00:12:58,673 --> 00:13:01,860
+Michael Jackson: I saw a tweet earlier today from the React account,
+
+261
+00:13:02,140 --> 00:13:03,612
+Michael Jackson: uh, from the React Twitter account,
+
+262
+00:13:03,612 --> 00:13:06,441
+Michael Jackson: and they said their Twitter is 5 years old today.
+
+263
+00:13:06,441 --> 00:13:06,900
+chantastic: Crazy.
+
+264
+00:13:07,440 --> 00:13:10,402
+Michael Jackson: Today is the 5-year anniversary of when Twitter was- or sorry,
+
+265
+00:13:10,402 --> 00:13:13,050
+Michael Jackson: when React was introduced to the world.
+
+266
+00:13:13,080 --> 00:13:17,576
+Michael Jackson: And, uh, and I saw a tweet from my friend Ryan Florence who said, he said, you know,
+
+267
+00:13:17,576 --> 00:13:21,030
+Michael Jackson: I was about to- I was so bummed out on development
+
+268
+00:13:21,210 --> 00:13:25,011
+Michael Jackson: around 2015 that I was literally about to- or sorry,
+
+269
+00:13:25,011 --> 00:13:27,120
+Michael Jackson: no, it was earlier than that, 2013.
+
+270
+00:13:27,870 --> 00:13:30,330
+Michael Jackson: He said, I was so bummed out at that time that I was gonna quit.
+
+271
+00:13:30,510 --> 00:13:32,703
+Michael Jackson: I was gonna quit development and I was gonna do something else.
+
+272
+00:13:32,740 --> 00:13:34,248
+Michael Jackson: And I, I echoed that sentiment.
+
+273
+00:13:34,248 --> 00:13:37,476
+Michael Jackson: I was like, Ryan, Because Ryan and I uh uh have have done
+
+274
+00:13:37,476 --> 00:13:39,520
+Michael Jackson: a lot of uh have done a lot of work together with React.
+
+275
+00:13:39,570 --> 00:13:42,570
+Michael Jackson: And I said, you know, I I felt the exact same way.
+
+276
+00:13:42,800 --> 00:13:47,470
+Michael Jackson: I I seriously felt in 2013, 2014-ish,
+
+277
+00:13:47,500 --> 00:13:52,959
+Michael Jackson: I I had recently tried uh uh uh doing a project with with another framework.
+
+278
+00:13:52,959 --> 00:13:53,820
+Michael Jackson: It wasn't Angular.
+
+279
+00:13:54,330 --> 00:13:57,670
+Michael Jackson: And I want to avoid mentioning it here so to avoid starting a flame war.
+
+280
+00:13:57,680 --> 00:14:01,610
+Michael Jackson: But but uh it was but I was on I was event no, hey, shh.
+
+281
+00:14:02,970 --> 00:14:04,605
+Sara Vieira: No other frameworks. It was either-
+
+282
+00:14:04,605 --> 00:14:06,740
+chantastic: what else was it, Michael? Come on.
+
+283
+00:14:07,130 --> 00:14:11,105
+Michael Jackson: No, I just- I was, I was, I was unsuccessful.
+
+284
+00:14:11,105 --> 00:14:12,660
+chantastic: TanJS? Was it TanJS?
+
+285
+00:14:14,170 --> 00:14:15,940
+chantastic: Come on, we know it's Ember.
+
+286
+00:14:16,890 --> 00:14:18,340
+Sara Vieira: Just admit it.
+
+287
+00:14:21,500 --> 00:14:22,677
+Michael Jackson: Yeah, yeah, it was.
+
+288
+00:14:22,677 --> 00:14:27,261
+Michael Jackson: Yeah, and, and it was Ember, and I was, I was, I, I just couldn't do it.
+
+289
+00:14:27,670 --> 00:14:32,400
+Michael Jackson: I could not, I could not finish the app.
+
+290
+00:14:32,570 --> 00:14:36,007
+Michael Jackson: And, and for me at the time, I had actually put- I,
+
+291
+00:14:36,007 --> 00:14:40,040
+Michael Jackson: I put, I put a- I put like 18 months into this project.
+
+292
+00:14:40,520 --> 00:14:45,600
+Michael Jackson: I invested like a whole year's worth of my salary, uh,
+
+293
+00:14:45,710 --> 00:14:48,647
+Michael Jackson: you know, that I had saved up to like work on this startup.
+
+294
+00:14:48,670 --> 00:14:54,857
+Michael Jackson: I, I was, I was trying as hard as I could to make this app and to ship it,
+
+295
+00:14:54,890 --> 00:14:56,870
+Michael Jackson: and I just couldn't get the level of,
+
+296
+00:14:57,560 --> 00:15:00,185
+Michael Jackson: of polish on the functionality, on the features that we wanted to.
+
+297
+00:15:00,185 --> 00:15:03,008
+Michael Jackson: And we, we had scaled way back on the features and everything.
+
+298
+00:15:03,008 --> 00:15:04,351
+Michael Jackson: It wasn't a problem of feature creep,
+
+299
+00:15:04,351 --> 00:15:09,470
+Michael Jackson: it was just a problem of I, I, I, I, I can't finish this thing.
+
+300
+00:15:09,780 --> 00:15:14,944
+Michael Jackson: And, uh, and, and, and, and I, and I was like, it, it, and I hit the- I,
+
+301
+00:15:14,990 --> 00:15:19,670
+Michael Jackson: I got to this kind of deep dark place where I was like maybe,
+
+302
+00:15:19,850 --> 00:15:21,110
+Michael Jackson: maybe I'm just not that smart.
+
+303
+00:15:21,300 --> 00:15:23,990
+Michael Jackson: Like, maybe, maybe I'm just not a good developer.
+
+304
+00:15:24,260 --> 00:15:25,510
+Michael Jackson: Maybe I'm not a developer.
+
+305
+00:15:25,510 --> 00:15:30,470
+Michael Jackson: Maybe I'm a salesperson who got tricked into writing code, you know?
+
+306
+00:15:30,470 --> 00:15:32,690
+Michael Jackson: Like, maybe I should be working in HR or like
+
+307
+00:15:32,860 --> 00:15:35,910
+Michael Jackson: marketing or some other thing, not writing code.
+
+308
+00:15:36,440 --> 00:15:39,110
+Michael Jackson: And, uh, and then React came out and I was like, oh,
+
+309
+00:15:39,260 --> 00:15:41,430
+Michael Jackson: I was just, I was just not using the right tools.
+
+310
+00:15:41,699 --> 00:15:43,756
+chantastic: Well, I mean, the right tools I think didn't exist,
+
+311
+00:15:43,756 --> 00:15:47,910
+chantastic: at least for the way that we think about the web, I think.
+
+312
+00:15:47,910 --> 00:15:50,347
+chantastic: And we had a similar thing where we, you know,
+
+313
+00:15:50,347 --> 00:15:53,948
+chantastic: we had all these Rails apps and we had- the company that I
+
+314
+00:15:53,948 --> 00:15:58,032
+chantastic: joined had just put out a kind of single-page application,
+
+315
+00:15:58,032 --> 00:16:02,569
+chantastic: like the first one, and it just, it just became unmaintainable.
+
+316
+00:16:02,569 --> 00:16:04,688
+chantastic: Like, no one had any idea what it was doing.
+
+317
+00:16:04,688 --> 00:16:07,120
+chantastic: Like, all of those, like, I mean, those same, like,
+
+318
+00:16:07,650 --> 00:16:10,629
+chantastic: setTimeouts for like 13 milliseconds, like, why? Nobody knows.
+
+319
+00:16:10,629 --> 00:16:11,720
+chantastic: It just works now.
+
+320
+00:16:11,970 --> 00:16:15,130
+chantastic: And we had kind of come to that same thing. We're like, you know what, screw it.
+
+321
+00:16:15,140 --> 00:16:17,250
+chantastic: Like, we're just gonna build Rails apps again
+
+322
+00:16:17,350 --> 00:16:19,380
+chantastic: because like that was the last time these things
+
+323
+00:16:19,380 --> 00:16:22,540
+chantastic: worked is like when we had a fresh request response,
+
+324
+00:16:22,560 --> 00:16:24,340
+chantastic: like anytime anybody did anything.
+
+325
+00:16:24,590 --> 00:16:27,860
+chantastic: And I love, like, I love that React kind of modeled that,
+
+326
+00:16:27,860 --> 00:16:30,204
+chantastic: like the mental model for React kind of coming
+
+327
+00:16:30,204 --> 00:16:31,797
+chantastic: into it from the other things was just like,
+
+328
+00:16:31,797 --> 00:16:35,220
+chantastic: hey, this is almost like what you're used to.
+
+329
+00:16:35,220 --> 00:16:37,700
+chantastic: Like you do something and the whole thing,
+
+330
+00:16:37,980 --> 00:16:41,060
+chantastic: like just think that the whole thing re-rendered as if you got like a new page.
+
+331
+00:16:41,570 --> 00:16:44,200
+chantastic: And, um, yeah, like, that was transformative for me.
+
+332
+00:16:44,360 --> 00:16:46,960
+Sara Vieira: I think it was also the thing of, um, it made,
+
+333
+00:16:47,210 --> 00:16:50,461
+Sara Vieira: it made sense the way you structured things and the way you made things.
+
+334
+00:16:50,461 --> 00:16:51,543
+Sara Vieira: It just made sense.
+
+335
+00:16:51,543 --> 00:16:51,880
+chantastic: Yeah.
+
+336
+00:16:52,440 --> 00:16:56,464
+Sara Vieira: Like, I think in the problem with Angular 1 or whatever
+
+337
+00:16:56,464 --> 00:16:59,600
+Sara Vieira: it is that you were using is that you neither- you,
+
+338
+00:16:59,600 --> 00:17:03,989
+Sara Vieira: you had to learn JavaScript and then you had to learn Angular. Yeah.
+
+339
+00:17:03,989 --> 00:17:06,853
+Sara Vieira: And then you had to piece those two things together and then you were like,
+
+340
+00:17:06,853 --> 00:17:08,891
+Sara Vieira: okay, okay, okay, I got this, I got this.
+
+341
+00:17:08,910 --> 00:17:11,849
+Sara Vieira: But then you didn't And it was pain again.
+
+342
+00:17:12,039 --> 00:17:14,079
+Sara Vieira: And when React came, it was like, oh,
+
+343
+00:17:14,079 --> 00:17:16,599
+Sara Vieira: so I want to make a header, so I make a header component.
+
+344
+00:17:16,709 --> 00:17:18,291
+Sara Vieira: Wait, that, that makes sense.
+
+345
+00:17:18,379 --> 00:17:18,559
+chantastic: Yeah,
+
+346
+00:17:19,349 --> 00:17:21,079
+Sara Vieira: it's- everything is on this file.
+
+347
+00:17:21,739 --> 00:17:25,239
+Sara Vieira: Oh, okay, why did no one think about this earlier?
+
+348
+00:17:25,699 --> 00:17:26,788
+Sara Vieira: It's the thing about React.
+
+349
+00:17:26,799 --> 00:17:29,719
+Sara Vieira: It sounds like such a simple concept, but it's so powerful.
+
+350
+00:17:30,099 --> 00:17:33,559
+Sara Vieira: The component idea is so powerful because it makes sense.
+
+351
+00:17:34,269 --> 00:17:37,403
+Michael Jackson: And, and I wanna, I wanna riff on something that you said, Michael,
+
+352
+00:17:37,403 --> 00:17:41,590
+Michael Jackson: with the you know, the Rails kind of request-response cycle.
+
+353
+00:17:42,130 --> 00:17:47,060
+Michael Jackson: Um, because I think in those components, uh, that Sara's talking about, the, uh,
+
+354
+00:17:47,340 --> 00:17:50,782
+Michael Jackson: you have kind of a miniature request-response cycle going on all the
+
+355
+00:17:50,782 --> 00:17:53,340
+Michael Jackson: time with the setState and render. setState is like your request,
+
+356
+00:17:54,100 --> 00:17:56,030
+Michael Jackson: and then the response is like, well, what do I render now?
+
+357
+00:17:56,760 --> 00:18:00,510
+Michael Jackson: What do I render in response to the, to the, to the setState that just happened?
+
+358
+00:18:00,510 --> 00:18:01,870
+Michael Jackson: So that's awesome. So it's cool.
+
+359
+00:18:01,870 --> 00:18:04,783
+Michael Jackson: So, so you feel like React has, has been a uh,
+
+360
+00:18:04,783 --> 00:18:06,990
+Michael Jackson: obviously a huge departure from what you had before.
+
+361
+00:18:07,570 --> 00:18:12,350
+Michael Jackson: And, uh, and you don't have so many like what's going on timeouts and,
+
+362
+00:18:12,900 --> 00:18:14,830
+Michael Jackson: and setTimeouts and things in your code now.
+
+363
+00:18:15,210 --> 00:18:18,236
+Sara Vieira: I don't remember, I take it, the last time I've used the setTimeout.
+
+364
+00:18:18,236 --> 00:18:20,590
+Sara Vieira: And if I did, I probably deleted it afterwards
+
+365
+00:18:21,510 --> 00:18:24,561
+Sara Vieira: because like it was the, like the Apollo thing. So Apollo's being a bitch.
+
+366
+00:18:24,561 --> 00:18:26,390
+Sara Vieira: No, I'm dumb, not Apollo. Apollo's okay.
+
+367
+00:18:27,060 --> 00:18:30,276
+Sara Vieira: Um, I don't remember the last time I used the setTimeout,
+
+368
+00:18:30,276 --> 00:18:34,226
+Sara Vieira: also because We don't deal with digests and weird stuff that
+
+369
+00:18:34,250 --> 00:18:37,050
+Sara Vieira: doesn't actually belong in the DOM or in the virtual DOM.
+
+370
+00:18:37,440 --> 00:18:39,130
+Sara Vieira: I think that was the main issue.
+
+371
+00:18:40,390 --> 00:18:42,798
+Sara Vieira: There's no weird cycles. That's it.
+
+372
+00:18:42,798 --> 00:18:46,352
+Michael Jackson: Yeah. So I never actually, uh, I never actually used Angular. So I can't-
+
+373
+00:18:46,352 --> 00:18:47,530
+Sara Vieira: I've only used Angular 1.
+
+374
+00:18:47,720 --> 00:18:49,060
+Sara Vieira: I've never used Angular after that.
+
+375
+00:18:49,360 --> 00:18:51,289
+Sara Vieira: So I'm only talking about Angular 1.
+
+376
+00:18:51,289 --> 00:18:52,990
+Sara Vieira: I don't want to get punched in the face.
+
+377
+00:18:53,680 --> 00:18:55,610
+Sara Vieira: It doesn't sound very nice.
+
+378
+00:18:56,560 --> 00:19:00,931
+chantastic: So what was the first thing that you made and how was like with, uh, with React or,
+
+379
+00:19:00,931 --> 00:19:06,420
+chantastic: um, GraphQL and, and, and what was it that felt like revelatory to you?
+
+380
+00:19:06,620 --> 00:19:10,508
+Sara Vieira: I think the main thing that- so I think I actually started on the server,
+
+381
+00:19:10,508 --> 00:19:13,710
+Sara Vieira: okay, and made a small server in GraphQL, okay.
+
+382
+00:19:14,050 --> 00:19:16,963
+Sara Vieira: And I was like, okay, so this, this looks cool,
+
+383
+00:19:16,963 --> 00:19:18,500
+Sara Vieira: but what does this do on the front end?
+
+384
+00:19:19,090 --> 00:19:21,244
+Sara Vieira: Then I remember that I used GraphQL on the front end.
+
+385
+00:19:21,244 --> 00:19:23,123
+Sara Vieira: It was something like extremely simple.
+
+386
+00:19:23,123 --> 00:19:25,884
+Sara Vieira: I think I started actually like, um, with, uh,
+
+387
+00:19:25,884 --> 00:19:29,410
+Sara Vieira: creating something on GraphiQL and just using it on the front end.
+
+388
+00:19:30,070 --> 00:19:34,610
+Sara Vieira: And I think like the most amazing thing was there was no loadings.
+
+389
+00:19:35,320 --> 00:19:40,650
+Sara Vieira: It was just the, the, the idea of having a set state of loading became dead to me.
+
+390
+00:19:41,060 --> 00:19:45,870
+Sara Vieira: And, and now I look at stuff like getInitialProps and I'm like, I don't need this.
+
+391
+00:19:46,060 --> 00:19:48,119
+Sara Vieira: I don't have a loading. It's amazing.
+
+392
+00:19:48,119 --> 00:19:52,410
+Michael Jackson: That's very interesting, Sara, because that, as far as I can tell,
+
+393
+00:19:52,960 --> 00:19:56,901
+Michael Jackson: is like one of the main goals of the async React work.
+
+394
+00:19:56,901 --> 00:19:59,370
+Michael Jackson: I don't know if you've looked into or had time to sort of,
+
+395
+00:19:59,630 --> 00:20:01,800
+Michael Jackson: you know, listen to any of the stuff that the,
+
+396
+00:20:01,930 --> 00:20:03,080
+Michael Jackson: you know, that Dan has been saying,
+
+397
+00:20:03,080 --> 00:20:04,827
+Michael Jackson: or any of the other members of the React core team.
+
+398
+00:20:04,827 --> 00:20:06,123
+Michael Jackson: He gave a talk about it at, uh,
+
+399
+00:20:06,123 --> 00:20:08,208
+Michael Jackson: at the React Iceland thing, you know, a couple months ago.
+
+400
+00:20:08,208 --> 00:20:13,380
+Sara Vieira: We actually, uh, uh, we had our standup at 10 and we pushed it to 10:30 to watch.
+
+401
+00:20:15,730 --> 00:20:19,570
+Michael Jackson: Yeah, totally. Uh, it's, it's the new like Steve Jobs keynote, right?
+
+402
+00:20:19,570 --> 00:20:20,771
+Michael Jackson: When it- yeah, exactly.
+
+403
+00:20:20,771 --> 00:20:21,889
+Michael Jackson: The React team announces-
+
+404
+00:20:21,889 --> 00:20:22,293
+chantastic: so true.
+
+405
+00:20:22,293 --> 00:20:22,552
+Michael Jackson: When
+
+406
+00:20:22,552 --> 00:20:23,640
+Sara Vieira: Dan goes give a talk
+
+407
+00:20:24,560 --> 00:20:26,468
+Michael Jackson: But one of the one of the interesting things
+
+408
+00:20:26,468 --> 00:20:29,162
+Michael Jackson: uh you know that he that he talked about,
+
+409
+00:20:29,162 --> 00:20:31,366
+Michael Jackson: or at least he might not have actually talked about it,
+
+410
+00:20:31,366 --> 00:20:33,253
+Michael Jackson: or maybe this is just what I took away from it,
+
+411
+00:20:33,253 --> 00:20:35,945
+Michael Jackson: is that you know there's this pattern that happens a lot
+
+412
+00:20:36,130 --> 00:20:40,768
+Michael Jackson: in React code when you have requests mixed into the cycle,
+
+413
+00:20:40,768 --> 00:20:46,070
+Michael Jackson: when you have data loading or I/O going on uh in the in in your React components,
+
+414
+00:20:46,070 --> 00:20:49,430
+Michael Jackson: is that you've got like this loading flag, this loading state.
+
+415
+00:20:49,600 --> 00:20:53,110
+Michael Jackson: And and you're showing a spinner and now you're not, you have the data.
+
+416
+00:20:53,460 --> 00:20:56,690
+Michael Jackson: And I think that's part of kind of what they're trying to address with,
+
+417
+00:20:57,360 --> 00:21:01,010
+Michael Jackson: you know, the async sort of fetchers in your render methods.
+
+418
+00:21:01,560 --> 00:21:05,490
+Michael Jackson: Um and and now I'm hearing you saying that, hey,
+
+419
+00:21:05,490 --> 00:21:09,226
+Michael Jackson: you know, when I was building this GraphiQL app, uh or,
+
+420
+00:21:09,226 --> 00:21:11,950
+Michael Jackson: you know, I was using— uh when I was using GraphQL,
+
+421
+00:21:12,350 --> 00:21:14,837
+Michael Jackson: uh that all of that stuff was just dead to me.
+
+422
+00:21:14,837 --> 00:21:18,631
+Michael Jackson: I didn't I didn't have any of that, you know, loading state anymore.
+
+423
+00:21:18,631 --> 00:21:22,340
+Sara Vieira: It just, I think it's one of those most common issues that we have.
+
+424
+00:21:22,410 --> 00:21:25,479
+Sara Vieira: I remember that, uh, when I started using, uh, React,
+
+425
+00:21:25,479 --> 00:21:31,050
+Sara Vieira: we used it with Redux and we had so many actions that was just like set loading.
+
+426
+00:21:32,080 --> 00:21:34,810
+Sara Vieira: And also like the loading isn't always in the same place,
+
+427
+00:21:35,130 --> 00:21:37,340
+Sara Vieira: which actually becomes a problem because then you have to
+
+428
+00:21:37,340 --> 00:21:40,960
+Sara Vieira: create several loading actions that are slightly different
+
+429
+00:21:41,020 --> 00:21:44,330
+Sara Vieira: because they set loading in slightly different places, kinda.
+
+430
+00:21:44,650 --> 00:21:46,980
+Sara Vieira: And are slightly different loadings.
+
+431
+00:21:47,590 --> 00:21:51,700
+Sara Vieira: And this is something that I think with async and with GraphQL,
+
+432
+00:21:51,850 --> 00:21:53,693
+Sara Vieira: it's pretty much dead.
+
+433
+00:21:53,700 --> 00:21:56,860
+Sara Vieira: I have- for this thing that I'm building right now,
+
+434
+00:21:56,860 --> 00:21:59,700
+Sara Vieira: I have one query component that has a loading
+
+435
+00:21:59,700 --> 00:22:01,452
+Sara Vieira: and just returns the children as a function.
+
+436
+00:22:01,452 --> 00:22:04,791
+Sara Vieira: So basically what the query component from React Apollo does,
+
+437
+00:22:04,791 --> 00:22:07,752
+Sara Vieira: but it's just wrapped so that the loading is always the same.
+
+438
+00:22:07,752 --> 00:22:09,994
+Sara Vieira: I did one loading and that was it.
+
+439
+00:22:09,994 --> 00:22:13,659
+Sara Vieira: And the, the fact that a single page app
+
+440
+00:22:13,659 --> 00:22:16,650
+Sara Vieira: that has several pages with different stuff,
+
+441
+00:22:17,030 --> 00:22:22,830
+Sara Vieira: with mutations and queries and everything, only has one loading is kind of amazing.
+
+442
+00:22:22,900 --> 00:22:25,481
+Michael Jackson: So you have one- you have one component that's doing
+
+443
+00:22:25,481 --> 00:22:27,550
+Michael Jackson: all of the fetching of the data and everything?
+
+444
+00:22:27,840 --> 00:22:31,710
+Sara Vieira: So I have like- I, uh, so there's the query component from React Apollo.
+
+445
+00:22:32,020 --> 00:22:34,520
+Sara Vieira: I just have my own query component basically.
+
+446
+00:22:34,570 --> 00:22:34,830
+Michael Jackson: Yep.
+
+447
+00:22:35,070 --> 00:22:39,070
+Sara Vieira: And it just does like, if loading, return the loading, if error, return the error.
+
+448
+00:22:39,390 --> 00:22:42,970
+Sara Vieira: If none of these things happen, render the children with the data.
+
+449
+00:22:42,970 --> 00:22:45,312
+Sara Vieira: So all I- all I get is the data, basically.
+
+450
+00:22:45,312 --> 00:22:46,792
+Sara Vieira: So every time I call that component instead
+
+451
+00:22:46,792 --> 00:22:48,840
+Sara Vieira: of the React Apollo one, I just get the data.
+
+452
+00:22:49,200 --> 00:22:50,540
+Sara Vieira: It's so- yeah, it's so good.
+
+453
+00:22:50,570 --> 00:22:50,930
+Michael Jackson: Got it.
+
+454
+00:22:51,720 --> 00:22:54,010
+Sara Vieira: It also works for local stuff, so it's so good.
+
+455
+00:22:54,210 --> 00:22:58,099
+Michael Jackson: So, uh, yeah, around- just, just kind of FYI,
+
+456
+00:22:58,099 --> 00:23:00,666
+Michael Jackson: Sara, around here we call children as a function.
+
+457
+00:23:00,666 --> 00:23:02,050
+Michael Jackson: We call them render props.
+
+458
+00:23:02,760 --> 00:23:03,410
+Sara Vieira: Sorry.
+
+459
+00:23:04,020 --> 00:23:05,090
+Michael Jackson: No, I'm just teasing.
+
+460
+00:23:05,640 --> 00:23:09,404
+Sara Vieira: I don't- the thing is, I don't like the term render props mainly because-
+
+461
+00:23:09,404 --> 00:23:11,070
+Michael Jackson: oh, oh, oh, hold on, hold on, hold on.
+
+462
+00:23:11,460 --> 00:23:13,997
+Michael Jackson: No, I want to hear- I want to hear you, what you have to say about this,
+
+463
+00:23:14,050 --> 00:23:17,231
+Michael Jackson: because I've heard- I've heard some, some grievances from a bunch of people.
+
+464
+00:23:17,231 --> 00:23:20,120
+Michael Jackson: There was a guy at Twitter- on Twitter just the other day who was like,
+
+465
+00:23:20,220 --> 00:23:21,790
+Michael Jackson: yeah, the term render prop sucks.
+
+466
+00:23:22,230 --> 00:23:23,483
+Michael Jackson: So here, I hear- here I am.
+
+467
+00:23:23,483 --> 00:23:25,765
+Michael Jackson: Hold on, I have to get ready. Okay, I'm just-
+
+468
+00:23:25,765 --> 00:23:27,697
+Sara Vieira: I get very confused by render props because people
+
+469
+00:23:27,697 --> 00:23:30,920
+Sara Vieira: say render props and then it's a render prop,
+
+470
+00:23:31,590 --> 00:23:35,710
+Sara Vieira: and sometimes people say render props and its children returned as a function,
+
+471
+00:23:36,230 --> 00:23:38,400
+Sara Vieira: and I always have to click links.
+
+472
+00:23:39,190 --> 00:23:41,608
+Sara Vieira: To know what they're talking about. And it's just like,
+
+473
+00:23:41,608 --> 00:23:42,970
+chantastic: you know, you know, I would like to-
+
+474
+00:23:42,970 --> 00:23:44,084
+Sara Vieira: names.
+
+475
+00:23:44,084 --> 00:23:46,100
+chantastic: I would like to hear your defense on this, Michael.
+
+476
+00:23:46,170 --> 00:23:50,290
+Michael Jackson: Well, what I want to understand is, is her confusion- is, is it that,
+
+477
+00:23:50,940 --> 00:23:56,686
+Michael Jackson: is it that you think- is it- are you wondering if the prop is named render?
+
+478
+00:23:56,730 --> 00:23:58,690
+Sara Vieira: No, there's a lot of people that use render props,
+
+479
+00:23:58,690 --> 00:24:01,047
+Sara Vieira: and basically what they do with render props is create
+
+480
+00:24:01,047 --> 00:24:03,510
+Sara Vieira: a prop named render that renders the component,
+
+481
+00:24:03,550 --> 00:24:06,150
+Sara Vieira: and then they just call props.render as a function.
+
+482
+00:24:06,440 --> 00:24:08,299
+chantastic: Yeah, it's like a like an inversion of control.
+
+483
+00:24:08,299 --> 00:24:11,470
+chantastic: They're just saying like, hey, delegate render to whatever I give you, right?
+
+484
+00:24:11,500 --> 00:24:12,411
+Sara Vieira: Yeah, exactly. Yeah.
+
+485
+00:24:13,220 --> 00:24:18,790
+Sara Vieira: And I usually use it as calling children with the function.
+
+486
+00:24:19,100 --> 00:24:21,489
+Sara Vieira: So yeah, I just, I don't know anymore, Michael.
+
+487
+00:24:21,489 --> 00:24:23,780
+Michael Jackson: Yeah, no, no, no, no, no.
+
+488
+00:24:23,780 --> 00:24:27,480
+Michael Jackson: I, I mean, that's a totally legit, that's a totally legit concern.
+
+489
+00:24:27,480 --> 00:24:32,620
+Michael Jackson: I think the, uh, I think the name render props is, uh,
+
+490
+00:24:32,620 --> 00:24:36,258
+Michael Jackson: people think it's a prop named render, but it's not.
+
+491
+00:24:36,258 --> 00:24:39,420
+Michael Jackson: It's a- you can name the prop whatever you want, right?
+
+492
+00:24:39,440 --> 00:24:42,330
+Michael Jackson: It's just a prop that you use to render stuff,
+
+493
+00:24:43,070 --> 00:24:46,431
+Michael Jackson: but it's not a prop named render necessarily, right?
+
+494
+00:24:46,431 --> 00:24:49,790
+Michael Jackson: So the prop could be named children, but, uh,
+
+495
+00:24:50,130 --> 00:24:52,060
+Michael Jackson: I just couldn't- I just couldn't deal with like-
+
+496
+00:24:53,090 --> 00:24:54,580
+Michael Jackson: because there was like children as a function,
+
+497
+00:24:54,580 --> 00:24:57,340
+Michael Jackson: then a function as children, function as child component.
+
+498
+00:24:57,600 --> 00:25:01,030
+Michael Jackson: I was recently at a training, uh, one where at,
+
+499
+00:25:01,080 --> 00:25:03,190
+Michael Jackson: uh, uh, I- because I run these React workshops,
+
+500
+00:25:03,190 --> 00:25:07,290
+Michael Jackson: and there was this guy who was like, we call it function as child element.
+
+501
+00:25:07,360 --> 00:25:09,543
+Michael Jackson: Oh wow, wow, face.
+
+502
+00:25:09,543 --> 00:25:09,776
+Sara Vieira: No,
+
+503
+00:25:09,776 --> 00:25:10,139
+chantastic: these
+
+504
+00:25:10,139 --> 00:25:12,029
+Sara Vieira: are more than one element.
+
+505
+00:25:12,110 --> 00:25:14,330
+Michael Jackson: Yeah, I mean, they made it into an actual word,
+
+506
+00:25:15,150 --> 00:25:15,616
+chantastic: face.
+
+507
+00:25:15,616 --> 00:25:18,690
+Sara Vieira: But like, what if you have 3 elements?
+
+508
+00:25:18,690 --> 00:25:21,770
+Sara Vieira: Is it function as a rendered elements?
+
+509
+00:25:22,280 --> 00:25:23,411
+Michael Jackson: Well, the- well, the- the way
+
+510
+00:25:23,411 --> 00:25:26,510
+Sara Vieira: function Function as a fragment.
+
+511
+00:25:27,370 --> 00:25:28,910
+Michael Jackson: The one that, the one that I, uh,
+
+512
+00:25:28,980 --> 00:25:32,810
+Michael Jackson: the one that I was not a fan of was the function as child component,
+
+513
+00:25:33,420 --> 00:25:37,630
+Michael Jackson: because if you abbreviate that, it's just F-A-C-C or like fuck.
+
+514
+00:25:42,020 --> 00:25:47,480
+Michael Jackson: And, and it's like, it's like our code is like already hard enough
+
+515
+00:25:47,520 --> 00:25:51,323
+Michael Jackson: to like reason about without people throwing that one around, right?
+
+516
+00:25:51,323 --> 00:25:53,720
+chantastic: You know what, I think that's it though. That's it for me.
+
+517
+00:25:53,720 --> 00:25:56,929
+chantastic: That's what I'm gonna call it from now on. Fuck.
+
+518
+00:25:56,929 --> 00:25:59,474
+chantastic: I mean, that's, that's the sound I make when I'm coding anyway.
+
+519
+00:25:59,474 --> 00:26:01,826
+Michael Jackson: Why don't you use a fuck in there and you'll,
+
+520
+00:26:01,826 --> 00:26:03,660
+Michael Jackson: uh, you'll fix that component right up.
+
+521
+00:26:04,650 --> 00:26:06,103
+Sara Vieira: This is my fuck component.
+
+522
+00:26:06,103 --> 00:26:07,620
+Michael Jackson: What do you want me to use?
+
+523
+00:26:07,850 --> 00:26:10,260
+chantastic: You sit down to pair with someone and you're like, what do you- fuck.
+
+524
+00:26:10,410 --> 00:26:12,029
+chantastic: Oh no, no, that's just what I recommend.
+
+525
+00:26:12,029 --> 00:26:13,540
+chantastic: I recommend you use a fuck.
+
+526
+00:26:13,540 --> 00:26:17,380
+Michael Jackson: What do you want me to do to my code? What are you talking about? That's terrible.
+
+527
+00:26:17,800 --> 00:26:18,372
+Michael Jackson: Don't say that.
+
+528
+00:26:18,372 --> 00:26:19,500
+Sara Vieira: Fuck up that code.
+
+529
+00:26:19,620 --> 00:26:24,150
+Michael Jackson: It's terrible. That, that's just- I was just trying to save us all from that.
+
+530
+00:26:24,290 --> 00:26:28,962
+Michael Jackson: Okay, so render props, RP, there's no weird weird sort of thing.
+
+531
+00:26:28,962 --> 00:26:31,560
+Sara Vieira: Okay, so I have this query component that has render props.
+
+532
+00:26:31,560 --> 00:26:32,637
+Sara Vieira: Got it, got it.
+
+533
+00:26:32,637 --> 00:26:35,150
+Michael Jackson: No, that's a valid- that is a valid critique of render props.
+
+534
+00:26:35,200 --> 00:26:37,592
+Michael Jackson: We shall- we will take that into- I will,
+
+535
+00:26:37,592 --> 00:26:40,960
+Michael Jackson: I will consult you the next time before I decide on a name for something.
+
+536
+00:26:41,030 --> 00:26:42,984
+chantastic: You know what though, it's like, it's, it's like all things,
+
+537
+00:26:43,020 --> 00:26:45,680
+chantastic: like the stickiest names are rarely the most accurate.
+
+538
+00:26:45,870 --> 00:26:50,244
+chantastic: Like, what was it, the stateless, stateless functional components?
+
+539
+00:26:50,244 --> 00:26:53,178
+chantastic: I think they're still called functional components, which like drives me crazy.
+
+540
+00:26:53,178 --> 00:26:56,210
+chantastic: Like the whole functional Like, I can't read that and not think,
+
+541
+00:26:56,680 --> 00:26:59,250
+chantastic: like, this thing works, it's functional.
+
+542
+00:26:59,490 --> 00:27:03,430
+Michael Jackson: I think probably, probably one of the best names I've ever seen is Create React App.
+
+543
+00:27:05,310 --> 00:27:06,370
+Michael Jackson: It's like, uh,
+
+544
+00:27:06,370 --> 00:27:08,370
+Sara Vieira: exactly what it tells you.
+
+545
+00:27:08,770 --> 00:27:11,090
+Michael Jackson: I mean, and it's totally Googleable, right?
+
+546
+00:27:11,090 --> 00:27:13,450
+Michael Jackson: You can just Google, how do I create a React app?
+
+547
+00:27:13,630 --> 00:27:16,050
+Michael Jackson: They guarantee you that's the first thing you're gonna find.
+
+548
+00:27:16,360 --> 00:27:19,970
+chantastic: Or like Kent Dodds' new testing thing, uh, React Testing Library.
+
+549
+00:27:20,670 --> 00:27:22,650
+Michael Jackson: Yeah, this is just-
+
+550
+00:27:22,650 --> 00:27:24,230
+Sara Vieira: we gotta go simple on things.
+
+551
+00:27:24,230 --> 00:27:26,850
+Sara Vieira: We try to like, like screw them up.
+
+552
+00:27:27,210 --> 00:27:31,650
+Michael Jackson: Like, who puts the word library in their npm package name?
+
+553
+00:27:31,780 --> 00:27:36,610
+Michael Jackson: Like, like, that's like me saying like, this is the React Router package.
+
+554
+00:27:36,920 --> 00:27:39,976
+Michael Jackson: Like, React- like, it's obviously a package, it's on npm.
+
+555
+00:27:39,976 --> 00:27:42,250
+Michael Jackson: Like, why are you- anyways,
+
+556
+00:27:42,520 --> 00:27:43,395
+Sara Vieira: inception.
+
+557
+00:27:43,395 --> 00:27:44,850
+Michael Jackson: Yeah, it was genius though.
+
+558
+00:27:44,850 --> 00:27:50,105
+Michael Jackson: It was genius because now you Google for I need a library for testing React.
+
+559
+00:27:50,105 --> 00:27:52,433
+Michael Jackson: Oh, there it is right there. Boom, there's
+
+560
+00:27:52,433 --> 00:27:52,660
+chantastic: the one.
+
+561
+00:27:53,270 --> 00:27:54,820
+Michael Jackson: Got Google juice for days.
+
+562
+00:27:55,360 --> 00:27:58,660
+Sara Vieira: Yeah, there we go. So we got Testing React Apps and then one from
+
+563
+00:27:58,810 --> 00:28:01,860
+Sara Vieira: FreeCodeCamp and then Kent C. Dodds React Testing Library.
+
+564
+00:28:03,200 --> 00:28:07,077
+Michael Jackson: So you've done- you've actually done, uh, quite a bit with testing yourself, Sara.
+
+565
+00:28:07,077 --> 00:28:10,791
+Michael Jackson: You did a couple of, uh, testing, uh, testing workshops in React.
+
+566
+00:28:10,791 --> 00:28:12,140
+Michael Jackson: Is that something that you've been, uh,
+
+567
+00:28:12,140 --> 00:28:15,270
+Michael Jackson: that you've kind of specialized in or that you've really,
+
+568
+00:28:15,270 --> 00:28:16,830
+Michael Jackson: uh, kind of been passionate about?
+
+569
+00:28:17,880 --> 00:28:20,852
+Sara Vieira: So yeah, uh, the thing is I didn't really do
+
+570
+00:28:20,852 --> 00:28:22,930
+Sara Vieira: a lot of tests back when I was doing Angular,
+
+571
+00:28:23,240 --> 00:28:27,360
+Sara Vieira: and then I think the somehow the same thing happened in uh React,
+
+572
+00:28:27,360 --> 00:28:30,770
+Sara Vieira: and I was like, oh, okay, so this, this makes sense.
+
+573
+00:28:31,050 --> 00:28:34,850
+Sara Vieira: I can just like get the elements and there's no weird stuff.
+
+574
+00:28:34,990 --> 00:28:37,210
+Sara Vieira: So I've been- also because I,
+
+575
+00:28:37,280 --> 00:28:41,515
+Sara Vieira: I've never been one of those people that does TDD or anything.
+
+576
+00:28:41,515 --> 00:28:45,390
+Sara Vieira: I'm always the person who was like, oh shit, I forgot to do tests.
+
+577
+00:28:46,150 --> 00:28:49,870
+Michael Jackson: That's every- that's 99% of developers. That's all of us.
+
+578
+00:28:50,340 --> 00:28:54,311
+Sara Vieira: I know, but people lie about it, and I, I ain't taking that bullshit, okay?
+
+579
+00:28:54,311 --> 00:28:55,450
+Sara Vieira: I, I'm that person.
+
+580
+00:28:55,470 --> 00:28:57,304
+Sara Vieira: It's fine if you're that person, okay?
+
+581
+00:28:57,390 --> 00:28:58,487
+Sara Vieira: It's like Google Analytics.
+
+582
+00:28:58,510 --> 00:29:01,390
+Sara Vieira: You're like, oh, look at this, I released this, and then 10 minutes later,
+
+583
+00:29:01,510 --> 00:29:03,510
+Sara Vieira: like, shit, I forgot to put Google Analytics on that.
+
+584
+00:29:03,540 --> 00:29:05,030
+Sara Vieira: You're like, how many people are using it?
+
+585
+00:29:05,800 --> 00:29:08,036
+Michael Jackson: You missed- you missed all of those people
+
+586
+00:29:08,036 --> 00:29:09,860
+Michael Jackson: who clicked through on the announcement post?
+
+587
+00:29:10,410 --> 00:29:12,020
+Sara Vieira: I have no idea.
+
+588
+00:29:12,770 --> 00:29:13,940
+Sara Vieira: 10,000?
+
+589
+00:29:14,170 --> 00:29:15,430
+Sara Vieira: One in between?
+
+590
+00:29:15,850 --> 00:29:20,970
+chantastic: So what, so what inspired you then to, uh, start, uh, teaching people how to test?
+
+591
+00:29:21,160 --> 00:29:23,299
+Sara Vieira: Because the thing is, testing wasn't fun.
+
+592
+00:29:23,299 --> 00:29:24,630
+Sara Vieira: And like, I think that with React,
+
+593
+00:29:24,630 --> 00:29:27,860
+Sara Vieira: it's not that- it's not like- testing is never fun, okay?
+
+594
+00:29:28,090 --> 00:29:30,300
+Sara Vieira: Yeah, just don't, don't, don't come to me with that.
+
+595
+00:29:31,050 --> 00:29:32,860
+Sara Vieira: There's no like actual result of that.
+
+596
+00:29:33,050 --> 00:29:36,740
+Sara Vieira: I mean, Jest kind of helps with the green stuff and you're like, yay, green!
+
+597
+00:29:37,280 --> 00:29:42,570
+Sara Vieira: But yeah. Um, so I wanted to be like, okay, I know you don't like this. No one does.
+
+598
+00:29:42,640 --> 00:29:44,080
+Sara Vieira: It's fine. Okay.
+
+599
+00:29:44,660 --> 00:29:48,790
+Sara Vieira: But I wanna teach you some ways that you can do this where you're not gonna cry.
+
+600
+00:29:48,910 --> 00:29:50,959
+chantastic: So what are your, uh, what are your high levels then?
+
+601
+00:29:50,959 --> 00:29:53,400
+chantastic: What are, what, what, what can people take away from, uh,
+
+602
+00:29:54,350 --> 00:29:56,177
+chantastic: you know, if people aren't testing their code right now,
+
+603
+00:29:56,177 --> 00:30:00,800
+chantastic: what are like 3 things they should be, uh, should know to make it more fun?
+
+604
+00:30:01,290 --> 00:30:01,990
+chantastic: Not crying.
+
+605
+00:30:02,750 --> 00:30:04,730
+Sara Vieira: Not crying. Not crying is important.
+
+606
+00:30:04,840 --> 00:30:11,250
+Sara Vieira: Okay, so I think the first thing is I find it- I find it very, very much easier.
+
+607
+00:30:11,260 --> 00:30:13,463
+Sara Vieira: Much, much fun. Yes. Yeah. Whoa.
+
+608
+00:30:13,463 --> 00:30:15,450
+Michael Jackson: No, I know. I know.
+
+609
+00:30:16,110 --> 00:30:17,992
+Sara Vieira: English is hard. Okay, so I find it-
+
+610
+00:30:17,992 --> 00:30:19,290
+chantastic: it is. It's a dumb language.
+
+611
+00:30:19,440 --> 00:30:23,383
+Sara Vieira: There are a lot of words that mean the same thing but then really don't. Yeah. Yeah.
+
+612
+00:30:23,383 --> 00:30:28,090
+Sara Vieira: So, uh, one thing that I've taken away from like doing React for a couple of times,
+
+613
+00:30:28,090 --> 00:30:30,450
+Sara Vieira: not as much as Michael or Ryan or anything,
+
+614
+00:30:30,600 --> 00:30:33,363
+Sara Vieira: but for a couple of times is that I find it a lot easier to
+
+615
+00:30:33,363 --> 00:30:36,700
+Sara Vieira: manage components if they're just like stateless components.
+
+616
+00:30:37,550 --> 00:30:40,440
+Sara Vieira: They're much, much easier to, to manage.
+
+617
+00:30:40,450 --> 00:30:42,250
+Sara Vieira: So one of the things that I usually say is it's like,
+
+618
+00:30:42,250 --> 00:30:44,500
+Sara Vieira: try to go with stateless components when you can.
+
+619
+00:30:44,500 --> 00:30:46,540
+Sara Vieira: It's not that I think that state is bad.
+
+620
+00:30:46,930 --> 00:30:48,040
+Sara Vieira: State is not bad at all.
+
+621
+00:30:48,040 --> 00:30:50,700
+Sara Vieira: I made entire apps using just setState.
+
+622
+00:30:51,410 --> 00:30:54,300
+Sara Vieira: I don't get the hate on setState, dude. It's good. Chill.
+
+623
+00:30:54,510 --> 00:30:56,060
+Sara Vieira: Like, it's, it's not, it's not a bad thing.
+
+624
+00:30:56,270 --> 00:30:57,100
+chantastic: So it's great.
+
+625
+00:30:57,770 --> 00:30:59,890
+Sara Vieira: That's that's great. I love it. I love it.
+
+626
+00:30:59,890 --> 00:31:04,107
+Sara Vieira: But like, to test, it's much easier to test like these functional components.
+
+627
+00:31:04,107 --> 00:31:05,620
+Sara Vieira: Sorry, sorry, Michael.
+
+628
+00:31:06,350 --> 00:31:07,778
+Michael Jackson: No, no, it's fine.
+
+629
+00:31:07,778 --> 00:31:11,226
+Sara Vieira: These stateless components that- I'm trying, man.
+
+630
+00:31:11,226 --> 00:31:12,914
+Sara Vieira: You gotta, you gotta give me a coin for trying.
+
+631
+00:31:12,914 --> 00:31:16,040
+Sara Vieira: I just get props and render something, and you can just change the props.
+
+632
+00:31:16,270 --> 00:31:21,360
+Sara Vieira: The best thing that I try to teach people is like, what if you send it like nothing?
+
+633
+00:31:21,590 --> 00:31:23,630
+Sara Vieira: What happens? They're like, oh, it breaks. Yeah,
+
+634
+00:31:23,790 --> 00:31:24,430
+chantastic: it's beautiful.
+
+635
+00:31:24,610 --> 00:31:27,370
+Sara Vieira: It's beautiful. Look at, look at your page that has nothing.
+
+636
+00:31:27,460 --> 00:31:30,801
+Sara Vieira: It's like, just, it's one of those jokes where I once heard a joke.
+
+637
+00:31:30,801 --> 00:31:34,012
+Sara Vieira: It's like a QA tester goes into a bar and orders 3 drinks,
+
+638
+00:31:34,012 --> 00:31:36,910
+Sara Vieira: minus 90,999 drinks, and 9 drinks.
+
+639
+00:31:37,650 --> 00:31:42,104
+Sara Vieira: And yeah, that's the- I think testing all of
+
+640
+00:31:42,104 --> 00:31:44,590
+Sara Vieira: the props that you get in all different ways,
+
+641
+00:31:45,150 --> 00:31:47,910
+Sara Vieira: and just the rest of it, you can usually just test
+
+642
+00:31:47,920 --> 00:31:51,220
+Sara Vieira: like you have pure functions in your React app.
+
+643
+00:31:51,270 --> 00:31:53,080
+Sara Vieira: Like, you can't just do everything with React.
+
+644
+00:31:53,470 --> 00:31:56,166
+Sara Vieira: You need to like install packages and have functions
+
+645
+00:31:56,166 --> 00:31:58,331
+Sara Vieira: that just like- even if it just trims something,
+
+646
+00:31:58,340 --> 00:32:03,880
+Sara Vieira: sure, yeah, just as those functions separately don't need any React stuff.
+
+647
+00:32:04,260 --> 00:32:07,940
+Sara Vieira: And then just do some prop testing and check out-
+
+648
+00:32:08,440 --> 00:32:10,640
+Sara Vieira: check out if the elements that you think exist exist.
+
+649
+00:32:11,200 --> 00:32:13,246
+Sara Vieira: And check out that if you don't pass some conditions,
+
+650
+00:32:13,246 --> 00:32:15,060
+Sara Vieira: that it actually doesn't break.
+
+651
+00:32:15,060 --> 00:32:17,939
+Sara Vieira: Because I've realized so many apps that So many stuff that I've done,
+
+652
+00:32:17,939 --> 00:32:19,821
+Sara Vieira: I was like, oh, what if I pass it an empty array?
+
+653
+00:32:19,821 --> 00:32:20,850
+Sara Vieira: Oh shit, my app's gone.
+
+654
+00:32:21,760 --> 00:32:22,160
+chantastic: Yeah.
+
+655
+00:32:22,400 --> 00:32:25,290
+Sara Vieira: Oh, oh, I gotta fix this.
+
+656
+00:32:25,840 --> 00:32:29,210
+Sara Vieira: It's the, it's the dreaded, you gotta search for length first
+
+657
+00:32:29,920 --> 00:32:32,730
+Sara Vieira: before you map and always search for length, by the way.
+
+658
+00:32:33,220 --> 00:32:35,520
+Sara Vieira: And I think that's the main takeaway that I can,
+
+659
+00:32:35,670 --> 00:32:42,160
+Sara Vieira: I can give is try and like make everything not like, try and make stuff stateless.
+
+660
+00:32:43,380 --> 00:32:45,630
+Sara Vieira: Just like make one component that is stateful
+
+661
+00:32:45,640 --> 00:32:47,290
+Sara Vieira: and then it just passes stuff to the other
+
+662
+00:32:47,310 --> 00:32:49,902
+Sara Vieira: components that are all stateless because
+
+663
+00:32:49,902 --> 00:32:51,457
+Sara Vieira: it'll be much easier to test the other ones.
+
+664
+00:32:51,457 --> 00:32:53,410
+Sara Vieira: And then you just have one giant one to test.
+
+665
+00:32:53,950 --> 00:32:57,600
+Sara Vieira: So there's just one, it looks easier. Does that make any sense?
+
+666
+00:32:57,830 --> 00:32:58,935
+chantastic: I totally agree.
+
+667
+00:32:58,935 --> 00:33:01,840
+chantastic: I think that one of the biggest problems is people don't- like,
+
+668
+00:33:02,230 --> 00:33:06,480
+chantastic: they don't have enough tolerance for having like a gigantic smart
+
+669
+00:33:06,670 --> 00:33:10,650
+chantastic: component at the top of their app with like a bunch of tiny little,
+
+670
+00:33:11,260 --> 00:33:15,067
+chantastic: uh, you know, I don't know, dumb or stateless or whatever you want to call them,
+
+671
+00:33:15,067 --> 00:33:16,760
+chantastic: the ones that are just functions.
+
+672
+00:33:17,280 --> 00:33:20,970
+chantastic: Um, and you know, everyone wants to like break up that state into
+
+673
+00:33:20,970 --> 00:33:23,033
+chantastic: like a bunch of different places, but I totally agree with you.
+
+674
+00:33:23,033 --> 00:33:27,313
+chantastic: Like there's something so liberating about having like just one smart
+
+675
+00:33:27,313 --> 00:33:31,760
+chantastic: component and just a bunch of things that are just functions basically.
+
+676
+00:33:31,910 --> 00:33:34,150
+Sara Vieira: So in this app that I'm building, I have like what, like,
+
+677
+00:33:34,400 --> 00:33:37,100
+Sara Vieira: uh, yeah, if I search for Components, maybe nothing happens.
+
+678
+00:33:37,730 --> 00:33:41,500
+Sara Vieira: I have like 3 components that actually are components,
+
+679
+00:33:41,880 --> 00:33:43,900
+Sara Vieira: like extends from component from React.
+
+680
+00:33:44,290 --> 00:33:48,260
+Sara Vieira: The rest is just all like func stateless. Got it. Nailed it.
+
+681
+00:33:48,920 --> 00:33:51,230
+Sara Vieira: Stateless, stateless components. That's it.
+
+682
+00:33:51,760 --> 00:33:55,874
+Michael Jackson: So in, in fact, this is, this is actually how I actually recommend
+
+683
+00:33:55,874 --> 00:33:59,016
+Michael Jackson: building a lot of apps to people for the very first time,
+
+684
+00:33:59,016 --> 00:34:02,660
+Michael Jackson: because I, I think that when you're, when you're starting to build an app,
+
+685
+00:34:02,750 --> 00:34:06,140
+Michael Jackson: it's not obvious like what state you're even gonna need.
+
+686
+00:34:06,390 --> 00:34:08,290
+Michael Jackson: Or where that state even needs to live.
+
+687
+00:34:08,320 --> 00:34:11,400
+Michael Jackson: And so lots of times what I do when I'm starting on an app
+
+688
+00:34:11,510 --> 00:34:15,630
+Michael Jackson: from scratch is I will just build out the views as just these,
+
+689
+00:34:15,770 --> 00:34:19,470
+Michael Jackson: these stateless functional components, or just functional components, or whatever.
+
+690
+00:34:19,740 --> 00:34:21,600
+Sara Vieira: No, both are stateless and functional.
+
+691
+00:34:21,770 --> 00:34:23,990
+Michael Jackson: Yes, we need- Michael, you need to name this one.
+
+692
+00:34:24,550 --> 00:34:27,430
+chantastic: Um, well, okay, so you're the one who got me thinking about that,
+
+693
+00:34:27,470 --> 00:34:28,670
+chantastic: is because you were like,
+
+694
+00:34:28,700 --> 00:34:31,710
+chantastic: well, yeah, they're stateless, but really they're lifecyclelessness.
+
+695
+00:34:33,820 --> 00:34:34,485
+Sara Vieira: Components.
+
+696
+00:34:34,485 --> 00:34:37,110
+chantastic: Yeah, that's the- that's the really- that's the big thing right there.
+
+697
+00:34:37,370 --> 00:34:38,410
+Michael Jackson: Ain't got no lifecycle.
+
+698
+00:34:38,470 --> 00:34:40,080
+chantastic: You ain't got no lifecycles.
+
+699
+00:34:40,089 --> 00:34:40,630
+Michael Jackson: Yeah,
+
+700
+00:34:40,750 --> 00:34:42,470
+Sara Vieira: nobody got time for lifecycle.
+
+701
+00:34:43,180 --> 00:34:47,350
+Michael Jackson: One of the more interesting things that I've seen in this space is, um,
+
+702
+00:34:48,150 --> 00:34:50,550
+Michael Jackson: have you- have you all seen, uh,
+
+703
+00:34:50,760 --> 00:34:54,350
+Michael Jackson: Ryan actually did something called React Component Component?
+
+704
+00:34:54,460 --> 00:34:55,325
+Sara Vieira: I don't think that's-
+
+705
+00:34:55,980 --> 00:34:58,940
+chantastic: if I remember correctly I I think I-
+
+706
+00:34:59,940 --> 00:35:00,940
+Michael Jackson: Look it up. It was a-
+
+707
+00:35:00,979 --> 00:35:05,460
+chantastic: It basically delegates all of the the internal methods as props, right?
+
+708
+00:35:06,790 --> 00:35:08,684
+Michael Jackson: Yeah. Yep. Yep. You nailed it. Yep.
+
+709
+00:35:08,684 --> 00:35:13,313
+Michael Jackson: So all of the lifecycle- So it's like a component that has props called,
+
+710
+00:35:13,313 --> 00:35:15,080
+Michael Jackson: and one of the props is called didUpdate,
+
+711
+00:35:15,210 --> 00:35:17,700
+Michael Jackson: and one of the props is called, you know, didMount,
+
+712
+00:35:18,500 --> 00:35:20,290
+Michael Jackson: and one of the props is called willMount, right?
+
+713
+00:35:20,290 --> 00:35:23,042
+Michael Jackson: And and to these props, you just pass functions.
+
+714
+00:35:23,042 --> 00:35:28,236
+Michael Jackson: So So you could literally um avoid
+
+715
+00:35:28,236 --> 00:35:30,550
+Michael Jackson: ever extending React.createClass,
+
+716
+00:35:30,720 --> 00:35:36,278
+Michael Jackson: and you just you just create uh components uh all the way down.
+
+717
+00:35:36,278 --> 00:35:38,320
+Michael Jackson: So whether so if you need the lifecycles,
+
+718
+00:35:38,950 --> 00:35:41,160
+Michael Jackson: you just pass them as a prop to your component,
+
+719
+00:35:41,810 --> 00:35:43,460
+Michael Jackson: and then you've then you've got a lifecycle.
+
+720
+00:35:43,460 --> 00:35:45,549
+Michael Jackson: And if you don't, then you don't, and not a big deal.
+
+721
+00:35:46,510 --> 00:35:48,981
+Michael Jackson: Um which is a which is a really cool uh
+
+722
+00:35:48,981 --> 00:35:52,370
+Michael Jackson: abstraction because now if you're developing now,
+
+723
+00:35:52,370 --> 00:35:57,090
+Michael Jackson: you have to decide as a developer, uh, which one do I need?
+
+724
+00:35:57,170 --> 00:35:58,896
+Michael Jackson: Well, do I need state and the lifecycles?
+
+725
+00:35:58,896 --> 00:36:01,260
+Michael Jackson: Okay, then yeah, I have to extend React.Component.
+
+726
+00:36:01,264 --> 00:36:03,770
+Michael Jackson: Otherwise, if I don't need state and the lifecycles,
+
+727
+00:36:04,200 --> 00:36:06,130
+Michael Jackson: uh, I can just use a pure function, right?
+
+728
+00:36:06,470 --> 00:36:10,330
+Michael Jackson: And and what this what this abstraction does, what React.Component.Component does,
+
+729
+00:36:10,960 --> 00:36:13,901
+Michael Jackson: is it makes it so that you can just— like,
+
+730
+00:36:13,920 --> 00:36:15,850
+Michael Jackson: you never have to make that decision ever again.
+
+731
+00:36:16,090 --> 00:36:18,234
+Michael Jackson: If you just render one of those things.
+
+732
+00:36:18,234 --> 00:36:21,780
+Michael Jackson: And then if you need the lifecycle, then you just pass some extra props.
+
+733
+00:36:21,780 --> 00:36:24,400
+Michael Jackson: And if you don't need the lifecycle, then you don't.
+
+734
+00:36:24,580 --> 00:36:27,173
+chantastic: Yeah, I really like that. I have, I have like a similar one called- I think
+
+735
+00:36:27,173 --> 00:36:29,348
+chantastic: I called it like an inline component or something,
+
+736
+00:36:29,348 --> 00:36:31,320
+chantastic: experimenting in the same like space.
+
+737
+00:36:31,390 --> 00:36:33,240
+chantastic: But it is, it is really nice.
+
+738
+00:36:33,360 --> 00:36:36,347
+chantastic: It, it is a bummer in terms of, uh,
+
+739
+00:36:36,347 --> 00:36:39,973
+chantastic: like I never ended up using it because of the, the documentation issue, right?
+
+740
+00:36:39,973 --> 00:36:43,800
+chantastic: Like it's so hard working on a team and they're like, what the heck is this thing?
+
+741
+00:36:44,000 --> 00:36:47,040
+chantastic: And like, all of- like, like, nothing's Googleable in it.
+
+742
+00:36:47,190 --> 00:36:48,802
+Michael Jackson: I, I mean, I can imagine it would be hard to
+
+743
+00:36:48,840 --> 00:36:51,600
+Michael Jackson: scale that approach on a team, but I think as,
+
+744
+00:36:51,820 --> 00:36:55,580
+Michael Jackson: as, uh, you know, as, as like a somebody who
+
+745
+00:36:55,620 --> 00:36:57,352
+Michael Jackson: writes library code a lot, I think it's-
+
+746
+00:36:57,352 --> 00:36:58,000
+chantastic: oh, totally.
+
+747
+00:36:58,300 --> 00:36:59,293
+Michael Jackson: I think it's interesting, you know.
+
+748
+00:36:59,293 --> 00:37:03,320
+Michael Jackson: I think it's interesting that like you essentially take that decision of, oh,
+
+749
+00:37:03,320 --> 00:37:07,520
+Michael Jackson: should this be a class or should this be a function, and that decision is gone.
+
+750
+00:37:07,720 --> 00:37:08,952
+Michael Jackson: It's- yeah, it's neither.
+
+751
+00:37:08,952 --> 00:37:10,040
+Michael Jackson: It's just a component.
+
+752
+00:37:10,230 --> 00:37:10,440
+chantastic: Yeah.
+
+753
+00:37:10,570 --> 00:37:12,643
+Sara Vieira: Also, I feel like one of the things that I
+
+754
+00:37:12,643 --> 00:37:16,630
+Sara Vieira: end up doing very much because I'm slightly
+
+755
+00:37:16,790 --> 00:37:19,524
+Sara Vieira: lazy is that every time I have to turn- it's like,
+
+756
+00:37:20,110 --> 00:37:22,020
+Sara Vieira: oh, I'm like, oh crap, I need state.
+
+757
+00:37:22,110 --> 00:37:25,818
+Sara Vieira: Every time I have to turn like a component into a stateful component-
+
+758
+00:37:25,818 --> 00:37:26,917
+chantastic: oh gosh, the worst.
+
+759
+00:37:26,917 --> 00:37:29,413
+Sara Vieira: No, I'm just like, can I make some weird-ass
+
+760
+00:37:29,413 --> 00:37:31,143
+Sara Vieira: hack which I don't have to do this work?
+
+761
+00:37:31,143 --> 00:37:33,359
+Sara Vieira: And it's like 2 lines of work, that's it.
+
+762
+00:37:33,870 --> 00:37:37,947
+Sara Vieira: But it's like, it's so frustrating to you as like you feel like you failed.
+
+763
+00:37:37,947 --> 00:37:38,410
+chantastic: Yes.
+
+764
+00:37:38,620 --> 00:37:38,930
+Michael Jackson: Yeah,
+
+765
+00:37:38,930 --> 00:37:40,611
+chantastic: like, I should have known, I should have known.
+
+766
+00:37:40,611 --> 00:37:41,810
+Sara Vieira: Yeah, goddamn it.
+
+767
+00:37:42,600 --> 00:37:44,449
+Michael Jackson: It breaks up your flow a little bit, right?
+
+768
+00:37:44,449 --> 00:37:47,530
+Michael Jackson: You're like, oh, now I gotta go back and refactor this thing.
+
+769
+00:37:47,750 --> 00:37:51,272
+Sara Vieira: So I actually think I'm gonna pop in this, uh, React component component.
+
+770
+00:37:51,272 --> 00:37:52,450
+Sara Vieira: It sounds like a really good idea.
+
+771
+00:37:53,000 --> 00:37:54,210
+Sara Vieira: I'll just add it as the README.
+
+772
+00:37:54,210 --> 00:37:56,610
+Sara Vieira: It's like, what is this weird thing? And then a link.
+
+773
+00:37:57,600 --> 00:38:00,256
+Michael Jackson: Yeah, yeah, it's, it's pretty, it's pretty interesting actually.
+
+774
+00:38:00,256 --> 00:38:07,194
+Michael Jackson: I think there might be like some, uh there might be some issues to sort out.
+
+775
+00:38:07,194 --> 00:38:11,341
+Michael Jackson: So the main one I think would be in this abstraction,
+
+776
+00:38:11,341 --> 00:38:15,427
+Michael Jackson: how do you decide- so like,
+
+777
+00:38:15,440 --> 00:38:17,584
+Michael Jackson: you know, normally you can, if you want to be pure,
+
+778
+00:38:17,584 --> 00:38:19,010
+Michael Jackson: then you can extend PureComponent,
+
+779
+00:38:19,480 --> 00:38:23,572
+Michael Jackson: which a lot of people like to do because then they say if I extend PureComponent,
+
+780
+00:38:23,572 --> 00:38:26,770
+Michael Jackson: then I don't get re-rendered unnecessarily, yada yada yada.
+
+781
+00:38:27,640 --> 00:38:31,157
+Michael Jackson: And that's important sometimes, and I don't see a really clear,
+
+782
+00:38:31,157 --> 00:38:34,510
+Michael Jackson: easy way to do that with the React.Component component
+
+783
+00:38:34,510 --> 00:38:39,343
+Michael Jackson: because it makes heavy use of functional props, right?
+
+784
+00:38:39,343 --> 00:38:42,113
+Michael Jackson: Like every single prop essentially is a function. Yeah.
+
+785
+00:38:42,113 --> 00:38:44,150
+Michael Jackson: And you're generating those on every single render.
+
+786
+00:38:44,150 --> 00:38:48,027
+Michael Jackson: So you have to find either some way to like memoize those functions,
+
+787
+00:38:48,027 --> 00:38:49,090
+Michael Jackson: which you could totally do.
+
+788
+00:38:49,840 --> 00:38:54,610
+Michael Jackson: Um, but, uh, but, but, but anyway, yeah, you lose the,
+
+789
+00:38:54,940 --> 00:38:57,730
+Michael Jackson: you lose the ability to be like a pure component,
+
+790
+00:38:58,070 --> 00:39:02,040
+Michael Jackson: which you know, in the long run may not be necessary.
+
+791
+00:39:02,050 --> 00:39:05,160
+Michael Jackson: But anyway, it's, it's an interesting experiment for now, for sure.
+
+792
+00:39:05,750 --> 00:39:08,880
+Sara Vieira: Yeah. I also think it's not something that you can just put on the top of your app.
+
+793
+00:39:09,110 --> 00:39:10,800
+Sara Vieira: I mean, you can, you can do whatever you want.
+
+794
+00:39:10,940 --> 00:39:12,566
+Sara Vieira: Like, really, it's React, you can do whatever you want.
+
+795
+00:39:13,030 --> 00:39:15,114
+Sara Vieira: But I don't think it's something that you should put on
+
+796
+00:39:15,114 --> 00:39:18,350
+Sara Vieira: the top of your app with like 5 states, different stuff.
+
+797
+00:39:18,390 --> 00:39:22,131
+Sara Vieira: It's like something where you're like, oh my God, I just need to set this one state.
+
+798
+00:39:22,131 --> 00:39:23,970
+Sara Vieira: I'm gonna have to change the entire components.
+
+799
+00:39:24,010 --> 00:39:26,020
+Sara Vieira: Oh, React component component.
+
+800
+00:39:26,180 --> 00:39:27,590
+Michael Jackson: Yeah, yeah, that's cool.
+
+801
+00:39:27,900 --> 00:39:29,501
+chantastic: So I have, I have a question.
+
+802
+00:39:29,501 --> 00:39:32,630
+chantastic: I'd be- it's a topic change, but I'd be remiss not to bring it up.
+
+803
+00:39:32,780 --> 00:39:36,367
+chantastic: Um, I think the first tweet I ever saw of yours,
+
+804
+00:39:36,367 --> 00:39:40,550
+chantastic: Sara, was the, um, the, the destructured pony.
+
+805
+00:39:40,980 --> 00:39:43,456
+Sara Vieira: Uh, yeah, I still have a couple of those stickers.
+
+806
+00:39:43,456 --> 00:39:44,930
+Sara Vieira: I ordered like 200 of those.
+
+807
+00:39:45,100 --> 00:39:47,650
+chantastic: Oh my gosh, I, I need to find a way to get one,
+
+808
+00:39:47,810 --> 00:39:50,030
+chantastic: get one from you because I love that so much.
+
+809
+00:39:50,180 --> 00:39:51,190
+chantastic: How did that come about?
+
+810
+00:39:51,490 --> 00:39:53,810
+Sara Vieira: So I went to this conference called JS Heroes.
+
+811
+00:39:54,010 --> 00:39:56,570
+Sara Vieira: If you want to come to Europe, dude, you gotta go to JS Heroes.
+
+812
+00:39:56,830 --> 00:39:58,580
+Sara Vieira: That thing is amazing.
+
+813
+00:39:59,480 --> 00:40:00,770
+Sara Vieira: Romania is great.
+
+814
+00:40:00,920 --> 00:40:04,290
+Sara Vieira: It's like Portugal, but with a different language. It's great. I love it.
+
+815
+00:40:04,600 --> 00:40:07,970
+Sara Vieira: It's like home away from home where you can rent cars by the minute. It's great.
+
+816
+00:40:08,610 --> 00:40:12,160
+Sara Vieira: Um, so I went to this conference in JS Heroes and they tweeted like,
+
+817
+00:40:12,160 --> 00:40:13,457
+Sara Vieira: we're looking for stickers.
+
+818
+00:40:13,457 --> 00:40:17,770
+Sara Vieira: And I sent them- I don't really remember what I sent them,
+
+819
+00:40:18,160 --> 00:40:21,883
+Sara Vieira: but it was something like super- I was like, oh, I'm gonna make some stickers.
+
+820
+00:40:21,883 --> 00:40:24,970
+Sara Vieira: And I sent him like this weird unicorn sticker. It was just a unicorn.
+
+821
+00:40:25,680 --> 00:40:28,353
+Sara Vieira: And, and, and someone told something about deconstruction.
+
+822
+00:40:28,353 --> 00:40:31,919
+Sara Vieira: I was like, I know what I can do. I know what I can do. That was pretty much it.
+
+823
+00:40:31,919 --> 00:40:33,733
+Sara Vieira: Like, I have no design. I don't know what I'm doing.
+
+824
+00:40:35,440 --> 00:40:36,466
+chantastic: It looks amazing.
+
+825
+00:40:36,466 --> 00:40:38,490
+chantastic: It's, it's really the most, uh,
+
+826
+00:40:38,640 --> 00:40:42,170
+chantastic: like beautiful example of destructuring assignment I've ever seen.
+
+827
+00:40:42,680 --> 00:40:44,810
+chantastic: Like, I want docs to look like that.
+
+828
+00:40:44,810 --> 00:40:47,130
+chantastic: Like, they start with just a graphic that looks like that,
+
+829
+00:40:47,150 --> 00:40:49,940
+chantastic: that explains it better than, you know, a thousand lines could.
+
+830
+00:40:50,680 --> 00:40:54,900
+Sara Vieira: I really want to get more stuff that is not, uh, as- oh, Michael. Okay, cool.
+
+831
+00:40:55,090 --> 00:40:57,709
+Sara Vieira: I also want to find more stuff that is not easily
+
+832
+00:40:57,709 --> 00:41:00,920
+Sara Vieira: explainable and try to explain it like this,
+
+833
+00:41:01,460 --> 00:41:04,410
+Sara Vieira: because I think it's an amazing way to actually learn.
+
+834
+00:41:05,140 --> 00:41:06,140
+chantastic: Oh, I totally agree.
+
+835
+00:41:06,140 --> 00:41:09,963
+chantastic: I, I, um, I did kind of an experimental talk at a meetup one time,
+
+836
+00:41:09,963 --> 00:41:13,260
+chantastic: and it was just exploring, uh, React patterns,
+
+837
+00:41:13,410 --> 00:41:15,604
+chantastic: like, through a shape-first kind of concept,
+
+838
+00:41:15,604 --> 00:41:18,460
+chantastic: you know, like if I was trying to explain it to, like, a 5-year-old,
+
+839
+00:41:18,620 --> 00:41:23,503
+chantastic: and Um, it was, it was a lot of fun and it helped me understand it better.
+
+840
+00:41:23,503 --> 00:41:25,920
+chantastic: But like a lot of people were like, oh, I never understood that thing.
+
+841
+00:41:25,920 --> 00:41:28,170
+chantastic: But now that I can like think of it as like a, you know,
+
+842
+00:41:28,510 --> 00:41:32,810
+chantastic: a basketball hoop and a, and a basketball, like I totally get it now.
+
+843
+00:41:33,280 --> 00:41:35,993
+Sara Vieira: Yeah. It makes, I think it, but yeah, but that depends on the people.
+
+844
+00:41:35,993 --> 00:41:38,241
+Sara Vieira: Some people understand better by reading. Totally.
+
+845
+00:41:38,241 --> 00:41:40,067
+Sara Vieira: If I see something, I understand.
+
+846
+00:41:40,067 --> 00:41:45,250
+Sara Vieira: Like the dumbest example that I can ever tell you is when I was like 10 and I was,
+
+847
+00:41:45,250 --> 00:41:49,990
+Sara Vieira: I've been really into football or soccer or I don't know, the one with your feet.
+
+848
+00:41:50,540 --> 00:41:53,470
+Sara Vieira: And I've always been into that for like since I was a little kid,
+
+849
+00:41:53,750 --> 00:41:55,630
+Sara Vieira: but I never really understood offsides.
+
+850
+00:41:55,700 --> 00:41:57,103
+Sara Vieira: Like, it didn't make sense to me.
+
+851
+00:41:57,103 --> 00:42:00,090
+Sara Vieira: Yeah, still a goalkeeper, and I was like, this doesn't make any sense.
+
+852
+00:42:00,170 --> 00:42:04,350
+Sara Vieira: And then I saw one image, one image, it was like the defense,
+
+853
+00:42:04,350 --> 00:42:07,407
+Sara Vieira: and then the guy was in front but the goalkeeper was still back.
+
+854
+00:42:07,407 --> 00:42:11,070
+Sara Vieira: And I was like, oh, why can no one just show me this before?
+
+855
+00:42:11,220 --> 00:42:12,190
+chantastic: Yeah, yeah.
+
+856
+00:42:12,530 --> 00:42:16,670
+Sara Vieira: And all of a sudden I understood all about offsides. That was about it.
+
+857
+00:42:16,970 --> 00:42:21,423
+Michael Jackson: Yeah, I, I love- no, I love the, uh, I love exploring the differences between,
+
+858
+00:42:21,423 --> 00:42:26,553
+Michael Jackson: like, as a- because as a teacher, like, visual learning versus, I guess,
+
+859
+00:42:26,553 --> 00:42:33,250
+Michael Jackson: just hearing something, or, um, you know, uh, learning something by, like, doing,
+
+860
+00:42:33,250 --> 00:42:36,601
+Michael Jackson: you know, learning something by, like, getting your hands on and, and doing it.
+
+861
+00:42:36,660 --> 00:42:39,580
+Michael Jackson: Sometimes I'll be up in front and I'll be teaching something about, like,
+
+862
+00:42:40,300 --> 00:42:43,880
+Michael Jackson: Like higher-order components is always the one that throws people for a huge loop.
+
+863
+00:42:43,890 --> 00:42:46,890
+Michael Jackson: They're like, wait a minute, higher-order component?
+
+864
+00:42:46,890 --> 00:42:48,289
+Michael Jackson: And I'm like- and then I'll just,
+
+865
+00:42:48,340 --> 00:42:52,350
+Michael Jackson: I'll just throw up this picture of like something wrapping something else.
+
+866
+00:42:52,350 --> 00:42:56,652
+Michael Jackson: Like, see this, this wrapper, this is the, this is the higher-order component.
+
+867
+00:42:56,652 --> 00:42:57,870
+Michael Jackson: This is your real component.
+
+868
+00:42:57,900 --> 00:43:01,270
+Michael Jackson: And then it's like, oh, okay, yeah, I get that, right?
+
+869
+00:43:01,460 --> 00:43:04,031
+Michael Jackson: Um, for the, for, for a lot of visual learners,
+
+870
+00:43:04,031 --> 00:43:05,690
+Michael Jackson: that helps to kind of see it like that.
+
+871
+00:43:06,200 --> 00:43:08,230
+Michael Jackson: But, uh, but yeah, it's- that's kind of the,
+
+872
+00:43:08,430 --> 00:43:10,780
+Michael Jackson: the tricky thing as a teacher, which we've all done,
+
+873
+00:43:11,060 --> 00:43:14,983
+Michael Jackson: uh, is, uh, is, is like trying to,
+
+874
+00:43:14,983 --> 00:43:17,530
+Michael Jackson: trying to figure out like how to communicate with people, right?
+
+875
+00:43:17,530 --> 00:43:19,900
+Michael Jackson: And trying to, trying to speak to the way that they learn.
+
+876
+00:43:20,740 --> 00:43:22,900
+Sara Vieira: I think also one of the coolest things that you can
+
+877
+00:43:22,900 --> 00:43:26,157
+Sara Vieira: try and do is try to teach stuff that is very, uh,
+
+878
+00:43:26,157 --> 00:43:30,953
+Sara Vieira: technical to someone who's not technical at all and make them try and
+
+879
+00:43:30,953 --> 00:43:35,543
+Sara Vieira: understand So I have this t-shirt like a week ago and this says like,
+
+880
+00:43:35,543 --> 00:43:38,810
+Sara Vieira: um, I got a ask me about GraphQL t-shirt and I have
+
+881
+00:43:38,810 --> 00:43:41,570
+Sara Vieira: this friend who was like, what, what is GraphQL? And I'm like, oh God, no.
+
+882
+00:43:44,080 --> 00:43:45,474
+Sara Vieira: And she was like, no, I want you to tell me.
+
+883
+00:43:45,474 --> 00:43:47,280
+Sara Vieira: And I was like, but yeah, I know, but I don't wanna.
+
+884
+00:43:47,520 --> 00:43:50,290
+Sara Vieira: And she was like, okay, just explain to me what GraphQL is.
+
+885
+00:43:50,330 --> 00:43:53,703
+Sara Vieira: So I got a napkin and I got my phone and I was like, so this,
+
+886
+00:43:53,703 --> 00:43:56,570
+Sara Vieira: my phone is the front end and the napkin is the back end.
+
+887
+00:43:56,880 --> 00:43:59,000
+Sara Vieira: And when you're like, opening a website,
+
+888
+00:43:59,000 --> 00:44:02,566
+Sara Vieira: imagine how you're opening YouTube and you just want the name of the video.
+
+889
+00:44:02,610 --> 00:44:04,417
+Sara Vieira: It just sends you all of the napkin in your face
+
+890
+00:44:04,417 --> 00:44:06,310
+Sara Vieira: and you're just like, what the fuck is this?
+
+891
+00:44:06,710 --> 00:44:10,350
+Sara Vieira: What GraphQL does is basically like it breaks your napkin into
+
+892
+00:44:10,370 --> 00:44:13,937
+Sara Vieira: pieces and just gives you like the part of the napkin that you want.
+
+893
+00:44:13,937 --> 00:44:16,660
+Sara Vieira: And she was like, so that makes websites faster.
+
+894
+00:44:16,690 --> 00:44:17,730
+Sara Vieira: And I was like, yes.
+
+895
+00:44:18,060 --> 00:44:18,853
+chantastic: Oh yeah.
+
+896
+00:44:18,853 --> 00:44:22,210
+Michael Jackson: She can immediately derive that piece just from that example, right?
+
+897
+00:44:22,710 --> 00:44:25,890
+Sara Vieira: She has no idea what it is, but in her head it makes websites faster.
+
+898
+00:44:26,360 --> 00:44:26,587
+Michael Jackson: Yeah,
+
+899
+00:44:26,587 --> 00:44:28,430
+Sara Vieira: you get less stuff, so that's good.
+
+900
+00:44:28,720 --> 00:44:31,303
+Michael Jackson: And then we have, we have like all these technical terms for that, right?
+
+901
+00:44:31,303 --> 00:44:34,823
+Michael Jackson: Like over- overfetching and all this stuff. And it's like, oh
+
+902
+00:44:34,823 --> 00:44:36,190
+Sara Vieira: yeah, yeah, no, I didn't get into that.
+
+903
+00:44:36,760 --> 00:44:38,911
+Michael Jackson: Yeah, yeah, yeah, yeah, yeah, yeah.
+
+904
+00:44:38,911 --> 00:44:40,381
+chantastic: That's called overfetching.
+
+905
+00:44:40,381 --> 00:44:41,810
+chantastic: She's like, okay, yeah, no, now we're done.
+
+906
+00:44:41,810 --> 00:44:42,750
+Michael Jackson: Yeah, I don't care.
+
+907
+00:44:42,910 --> 00:44:43,930
+Sara Vieira: Get up.
+
+908
+00:44:45,680 --> 00:44:49,020
+Sara Vieira: If you do this, no, no, no, do this.
+
+909
+00:44:50,160 --> 00:44:51,530
+Sara Vieira: You don't need this.
+
+910
+00:44:52,240 --> 00:44:54,839
+Sara Vieira: You don't need all comments in this post, okay?
+
+911
+00:44:54,839 --> 00:44:57,240
+Sara Vieira: You just need name of post. Good, cool.
+
+912
+00:44:57,840 --> 00:45:00,350
+chantastic: I agree. Those are, those are my favorite like types of resources,
+
+913
+00:45:00,350 --> 00:45:02,880
+chantastic: the ones that are just- they're just like good,
+
+914
+00:45:03,130 --> 00:45:06,560
+chantastic: bad, and then, you know, maybe they have a paragraph on why.
+
+915
+00:45:06,905 --> 00:45:08,810
+chantastic: And then you're like, okay, cool, like I can live with that.
+
+916
+00:45:08,810 --> 00:45:10,620
+chantastic: Like that, that seems reasoned enough.
+
+917
+00:45:11,120 --> 00:45:14,520
+Sara Vieira: I think also the main issue that's going on is that
+
+918
+00:45:14,520 --> 00:45:17,125
+Sara Vieira: like if I say something is bad, I mean it's bad for me.
+
+919
+00:45:17,125 --> 00:45:18,236
+Sara Vieira: It doesn't mean that it's actually bad.
+
+920
+00:45:18,236 --> 00:45:19,284
+Sara Vieira: I don't know if it's bad.
+
+921
+00:45:19,560 --> 00:45:20,610
+Sara Vieira: It didn't work for me.
+
+922
+00:45:21,020 --> 00:45:21,290
+chantastic: Yeah.
+
+923
+00:45:21,340 --> 00:45:23,162
+Sara Vieira: And, um, that's why, like,
+
+924
+00:45:23,162 --> 00:45:25,640
+Sara Vieira: I think I have so many problems with saying like, this is bad,
+
+925
+00:45:25,800 --> 00:45:30,770
+Sara Vieira: because like, for some people it may work way better, but to me I'm just like, why?
+
+926
+00:45:31,160 --> 00:45:34,108
+chantastic: Yeah, you see that a lot with, with like binding,
+
+927
+00:45:34,160 --> 00:45:37,520
+chantastic: uh, like binding, uh, event handlers and whatnot.
+
+928
+00:45:37,550 --> 00:45:40,490
+chantastic: Like, everyone's like, oh, this is bad and this is good. Like, well,
+
+929
+00:45:41,249 --> 00:45:42,230
+Sara Vieira: I mean, no one cares.
+
+930
+00:45:42,400 --> 00:45:42,900
+chantastic: Maybe
+
+931
+00:45:43,120 --> 00:45:44,290
+Sara Vieira: it's like, do your thing, man.
+
+932
+00:45:44,720 --> 00:45:45,020
+chantastic: Yeah,
+
+933
+00:45:45,090 --> 00:45:47,807
+Sara Vieira: do your thing. Just do always the same thing. That's it.
+
+934
+00:45:47,807 --> 00:45:50,220
+Sara Vieira: Like, on one app, try to do always the same thing.
+
+935
+00:45:50,380 --> 00:45:52,860
+Sara Vieira: If you change your mind between the app, refactor the rest,
+
+936
+00:45:53,300 --> 00:45:56,500
+Sara Vieira: because 3 months later you're gonna be in this like, who made this?
+
+937
+00:45:56,580 --> 00:45:58,860
+Sara Vieira: And you're gonna- you're gonna get blamed. It's gonna be you.
+
+938
+00:45:59,190 --> 00:45:59,403
+Michael Jackson: Yeah,
+
+939
+00:45:59,403 --> 00:46:02,262
+Sara Vieira: it's gonna be bad. That has happened to me. And it's-
+
+940
+00:46:02,262 --> 00:46:05,020
+Michael Jackson: there's a lot to be said for consistency, for sure.
+
+941
+00:46:05,490 --> 00:46:06,900
+Sara Vieira: Yeah, yeah.
+
+942
+00:46:06,900 --> 00:46:09,928
+Sara Vieira: So I don't think it's any problem changing your mind.
+
+943
+00:46:09,928 --> 00:46:11,470
+Sara Vieira: And I think it's a problem when you're like
+
+944
+00:46:11,870 --> 00:46:13,426
+Sara Vieira: halfway through a thing and then you change
+
+945
+00:46:13,426 --> 00:46:15,080
+Sara Vieira: your mind and then everything else just looks
+
+946
+00:46:15,080 --> 00:46:16,930
+Sara Vieira: one way and then the rest looks another way.
+
+947
+00:46:16,930 --> 00:46:23,610
+Sara Vieira: And in 3 months you're just like, oh, I guess I'm just gonna delete this.
+
+948
+00:46:24,480 --> 00:46:26,160
+Sara Vieira: It's gonna burn it.
+
+949
+00:46:27,440 --> 00:46:28,820
+chantastic: I hope no one sees this.
+
+950
+00:46:28,960 --> 00:46:30,650
+Sara Vieira: And then there's a pull request to fix your stuff.
+
+951
+00:46:30,660 --> 00:46:31,890
+Sara Vieira: You're like, oh my God, they saw that.
+
+952
+00:46:32,240 --> 00:46:36,162
+Michael Jackson: And then you realize like 6 months later, oh wait, that, that was, that was me.
+
+953
+00:46:36,162 --> 00:46:37,290
+Michael Jackson: That was me 6 months ago.
+
+954
+00:46:37,620 --> 00:46:38,630
+Michael Jackson: That's who made this.
+
+955
+00:46:39,160 --> 00:46:39,410
+Sara Vieira: Yep.
+
+956
+00:46:40,100 --> 00:46:40,770
+Michael Jackson: Yours truly.
+
+957
+00:46:40,770 --> 00:46:42,215
+Sara Vieira: Did it ever happen to anyone?
+
+958
+00:46:42,215 --> 00:46:46,090
+Sara Vieira: It was like working on a project and was looking at something.
+
+959
+00:46:46,278 --> 00:46:51,174
+Sara Vieira: It was like something like- it may not have been bad, but it just looked horrible.
+
+960
+00:46:51,210 --> 00:46:52,370
+Sara Vieira: It was like a huge hack.
+
+961
+00:46:52,490 --> 00:46:56,610
+Sara Vieira: In this case, it was CSS, so it was just- it was just a bad thing of CSS.
+
+962
+00:46:56,610 --> 00:46:59,720
+Sara Vieira: I think it had like importance and something like really weird upon it,
+
+963
+00:46:59,804 --> 00:47:04,690
+Sara Vieira: and I was like, who the fuck in their right mind made this?
+
+964
+00:47:05,000 --> 00:47:08,520
+Sara Vieira: I'm gonna shame this human being to death.
+
+965
+00:47:08,750 --> 00:47:11,000
+Sara Vieira: And then I git-blamed it and it was me.
+
+966
+00:47:11,260 --> 00:47:15,010
+Sara Vieira: And I was like, oh, I'm gonna go home now.
+
+967
+00:47:15,160 --> 00:47:16,146
+Michael Jackson: Never mind.
+
+968
+00:47:16,146 --> 00:47:17,754
+chantastic: I should probably quit.
+
+969
+00:47:17,790 --> 00:47:19,187
+Sara Vieira: I should, I should, I should quit.
+
+970
+00:47:19,187 --> 00:47:20,620
+Sara Vieira: Why did I do this?
+
+971
+00:47:21,450 --> 00:47:22,750
+Sara Vieira: What is wrong with me?
+
+972
+00:47:23,960 --> 00:47:25,650
+chantastic: Well, this is good. This feels like therapy.
+
+973
+00:47:26,100 --> 00:47:27,208
+Michael Jackson: We should probably wrap it up.
+
+974
+00:47:27,208 --> 00:47:30,550
+Michael Jackson: We've been talking for almost an hour now and people are
+
+975
+00:47:30,550 --> 00:47:33,760
+Michael Jackson: gonna start turning our podcast off if we don't wrap it up.
+
+976
+00:47:35,070 --> 00:47:39,080
+Michael Jackson: Um, so Sara, tell us a little bit about
+
+977
+00:47:39,390 --> 00:47:43,250
+Michael Jackson: what people can do to support you. What are you doing?
+
+978
+00:47:44,230 --> 00:47:47,303
+Michael Jackson: Any, any cool- do you have any like workshops coming up or any open source
+
+979
+00:47:47,320 --> 00:47:51,510
+Michael Jackson: projects that you're working on that you want to kind of draw some attention to?
+
+980
+00:47:52,230 --> 00:47:57,596
+Sara Vieira: I'm do- I'm doing workshops in, um, in Odessa and Ukraine Uh,
+
+981
+00:47:57,596 --> 00:48:02,540
+Sara Vieira: one of them is about styled components and CSS in React and stuff like that.
+
+982
+00:48:02,681 --> 00:48:04,490
+Sara Vieira: That's with a friend.
+
+983
+00:48:05,250 --> 00:48:07,580
+Sara Vieira: And uh, I'm also doing one on— uh,
+
+984
+00:48:07,580 --> 00:48:13,880
+Sara Vieira: I'm doing two in GraphQL in France, in Toulouse, and one in Kiev.
+
+985
+00:48:14,470 --> 00:48:20,010
+Sara Vieira: So I'm trying to start doing some also GraphQL, like starting with GraphQL,
+
+986
+00:48:20,620 --> 00:48:24,353
+Sara Vieira: uh, stuff, mainly because, uh, like a week ago I did this,
+
+987
+00:48:24,353 --> 00:48:28,463
+Sara Vieira: um, I had this meetup here in Porto and I didn't know what I was gonna
+
+988
+00:48:28,463 --> 00:48:31,373
+Sara Vieira: talk about and I didn't want to make any slides because I'm lazy.
+
+989
+00:48:31,373 --> 00:48:32,630
+Sara Vieira: So I was like, you know what I'm gonna do?
+
+990
+00:48:32,630 --> 00:48:34,130
+Sara Vieira: I'm gonna live code for 30 minutes.
+
+991
+00:48:34,260 --> 00:48:34,513
+Michael Jackson: Nice.
+
+992
+00:48:34,513 --> 00:48:36,048
+Sara Vieira: And it's gonna be great. Yep.
+
+993
+00:48:36,090 --> 00:48:38,290
+Sara Vieira: And it actually didn't go as bad as I thought,
+
+994
+00:48:38,440 --> 00:48:40,570
+Sara Vieira: so that was good because I didn't have to do any CSS.
+
+995
+00:48:41,080 --> 00:48:43,640
+Sara Vieira: Um, and so the idea was that I created a
+
+996
+00:48:43,640 --> 00:48:46,314
+Sara Vieira: GraphQL server using Prisma and then I created
+
+997
+00:48:46,314 --> 00:48:51,510
+Sara Vieira: the front end of it using React Apollo and Apollo, and it took less than 30 minutes.
+
+998
+00:48:51,930 --> 00:48:54,650
+Sara Vieira: So what I actually want to show people is like, it's not that hard.
+
+999
+00:48:55,140 --> 00:48:57,550
+Sara Vieira: Because it gets to this thing where it's like only
+
+1000
+00:48:57,550 --> 00:49:00,200
+Sara Vieira: like the cool kids do it because it's so hard.
+
+1001
+00:49:00,740 --> 00:49:02,410
+Sara Vieira: It's actually way easier.
+
+1002
+00:49:02,970 --> 00:49:04,570
+Sara Vieira: It's so much easier.
+
+1003
+00:49:04,570 --> 00:49:09,727
+Sara Vieira: So just it just trying to get into heads of people that it's like,
+
+1004
+00:49:09,730 --> 00:49:10,830
+Sara Vieira: it's not actually hard.
+
+1005
+00:49:10,830 --> 00:49:12,847
+Sara Vieira: Like anyone can do this.
+
+1006
+00:49:12,847 --> 00:49:15,041
+Sara Vieira: You just need someone to tell you that it's not hard
+
+1007
+00:49:15,041 --> 00:49:17,710
+Sara Vieira: and teach you some basis of this kind of stuff.
+
+1008
+00:49:18,530 --> 00:49:21,770
+Sara Vieira: So those are the 3 workshops that I have coming up.
+
+1009
+00:49:22,530 --> 00:49:26,380
+Sara Vieira: I think like one of them in Odessa is like $20 or something like that,
+
+1010
+00:49:26,500 --> 00:49:28,460
+Sara Vieira: and the other 2 are completely free.
+
+1011
+00:49:29,310 --> 00:49:34,260
+Sara Vieira: So if you're from, from Kiev or France in general,
+
+1012
+00:49:34,260 --> 00:49:35,790
+Sara Vieira: because you got good public transportation,
+
+1013
+00:49:35,790 --> 00:49:38,960
+Sara Vieira: so that's fine, and want to join, that would be great.
+
+1014
+00:49:39,740 --> 00:49:42,940
+Sara Vieira: Uh, I've also started this thing about, uh, tech talks.
+
+1015
+00:49:43,540 --> 00:49:45,510
+Sara Vieira: It's called awesometechtalks.party.
+
+1016
+00:49:46,340 --> 00:49:49,370
+Michael Jackson: Yeah, that was awesome, that website that you made. That was really cool.
+
+1017
+00:49:50,430 --> 00:49:53,690
+Sara Vieira: I've been trying to like server-side render it for 2 days, Michael.
+
+1018
+00:49:53,760 --> 00:49:55,430
+Sara Vieira: That's what the comments are about.
+
+1019
+00:49:55,980 --> 00:49:59,661
+Sara Vieira: It's been pain because it has like React Router, Apollo,
+
+1020
+00:49:59,661 --> 00:50:03,321
+Sara Vieira: and styled-components, and all of that has to render server-side.
+
+1021
+00:50:03,321 --> 00:50:05,470
+Michael Jackson: Oh yeah, it's
+
+1022
+00:50:05,470 --> 00:50:07,620
+Sara Vieira: working now. So yeah, that's the thing.
+
+1023
+00:50:07,620 --> 00:50:08,445
+Michael Jackson: You're getting there.
+
+1024
+00:50:08,445 --> 00:50:11,704
+Sara Vieira: Um, yeah. Actually, React Router wasn't a problem.
+
+1025
+00:50:11,704 --> 00:50:13,510
+Sara Vieira: It was mostly the other two, so you're off the hook.
+
+1026
+00:50:13,880 --> 00:50:16,299
+Sara Vieira: Oh, you're good, you're good, you're good.
+
+1027
+00:50:16,299 --> 00:50:20,430
+Sara Vieira: That was like just pop in one place, pop in the other place. Nice.
+
+1028
+00:50:20,820 --> 00:50:21,880
+Michael Jackson: Static router.
+
+1029
+00:50:22,980 --> 00:50:24,510
+chantastic: At least Michael Jackson loves me.
+
+1030
+00:50:25,250 --> 00:50:25,462
+Michael Jackson: Hey,
+
+1031
+00:50:25,462 --> 00:50:26,590
+Sara Vieira: exactly.
+
+1032
+00:50:27,140 --> 00:50:28,452
+Michael Jackson: I was thinking about you.
+
+1033
+00:50:28,452 --> 00:50:30,590
+Michael Jackson: I was thinking about you when we, when we designed that.
+
+1034
+00:50:30,900 --> 00:50:32,523
+Sara Vieira: No, but that was actually like a very good
+
+1035
+00:50:32,523 --> 00:50:34,843
+Sara Vieira: implementation for just server rendering stuff.
+
+1036
+00:50:34,900 --> 00:50:37,980
+Sara Vieira: Like, there's like no weird functions.
+
+1037
+00:50:38,210 --> 00:50:42,540
+Sara Vieira: For example, like this thing, uh, so styled-components has an injectGlobal thing,
+
+1038
+00:50:42,770 --> 00:50:46,204
+Sara Vieira: and I had it on the client.js, and apparently I,
+
+1039
+00:50:46,204 --> 00:50:49,980
+Sara Vieira: I can't put it on the client.js because it doesn't work,
+
+1040
+00:50:50,610 --> 00:50:53,353
+Sara Vieira: because it doesn't get it from like the sheet that collects styles.
+
+1041
+00:50:53,353 --> 00:50:55,730
+Sara Vieira: And so I had to like just copy and paste it everywhere to
+
+1042
+00:50:55,730 --> 00:50:57,581
+Sara Vieira: try to figure out what I could use it that would render it.
+
+1043
+00:50:57,581 --> 00:51:01,159
+Sara Vieira: And it was like, yes, styled-components, got it.
+
+1044
+00:51:01,159 --> 00:51:03,279
+Michael Jackson: Yes, sometimes Sometimes when you're doing
+
+1045
+00:51:03,279 --> 00:51:04,610
+Michael Jackson: that server-side rendering stuff, it's like,
+
+1046
+00:51:04,640 --> 00:51:08,780
+Michael Jackson: wait, should this code run on the client or does this code run on the server?
+
+1047
+00:51:09,440 --> 00:51:12,754
+Sara Vieira: And then sometimes things that run on the client, get window is not defined.
+
+1048
+00:51:12,754 --> 00:51:13,530
+Sara Vieira: And you're like, what?
+
+1049
+00:51:14,400 --> 00:51:14,978
+Michael Jackson: Oh, really?
+
+1050
+00:51:14,978 --> 00:51:17,760
+Sara Vieira: But it is. Oh, I mounted the component.
+
+1051
+00:51:18,240 --> 00:51:20,410
+Sara Vieira: Uh, mm.
+
+1052
+00:51:20,940 --> 00:51:23,277
+Sara Vieira: Also, this had like lazy load and that doesn't work anymore.
+
+1053
+00:51:23,277 --> 00:51:24,810
+Sara Vieira: So I'm adding actual pagination.
+
+1054
+00:51:25,160 --> 00:51:28,920
+Sara Vieira: So there's a lot of talks that actually need to be like revised.
+
+1055
+00:51:29,560 --> 00:51:32,130
+Sara Vieira: To make sure that they're actually like cool and stuff.
+
+1056
+00:51:32,840 --> 00:51:36,850
+Sara Vieira: And, uh, that would be amazing if someone, uh, also wants to help with that.
+
+1057
+00:51:36,960 --> 00:51:40,810
+Sara Vieira: I can give them like GraphCMS access and they can just like
+
+1058
+00:51:41,300 --> 00:51:43,730
+Sara Vieira: add the description and stuff and just publish the talks.
+
+1059
+00:51:44,200 --> 00:51:48,850
+Sara Vieira: Because I've been trying to do the SSR thing because of mainly SEO and performance.
+
+1060
+00:51:49,220 --> 00:51:54,375
+Sara Vieira: And also I have like a couple of conferences I'm going to the Netherlands.
+
+1061
+00:51:54,375 --> 00:52:00,310
+Sara Vieira: I love the Netherlands. Oh, nice. I know, right? Nice. So good. So peaceful. Okay.
+
+1062
+00:52:00,840 --> 00:52:01,990
+Sara Vieira: So that would be amazing.
+
+1063
+00:52:02,590 --> 00:52:05,854
+Sara Vieira: And yeah, that's- I want to get this website into a really
+
+1064
+00:52:05,854 --> 00:52:10,234
+Sara Vieira: good state and uh then just trying to expand it to speakers.
+
+1065
+00:52:10,234 --> 00:52:12,690
+Sara Vieira: And like, there is a thing that I made with Karl.
+
+1066
+00:52:13,050 --> 00:52:14,910
+Sara Vieira: I don't know how to say his last name, so I'm not gonna butcher it.
+
+1067
+00:52:15,540 --> 00:52:19,190
+Sara Vieira: That was this huge list of really good speakers as well.
+
+1068
+00:52:19,580 --> 00:52:21,957
+Sara Vieira: And just try and merge all of that thing into
+
+1069
+00:52:22,020 --> 00:52:23,890
+Sara Vieira: there and just use different data from the same
+
+1070
+00:52:24,710 --> 00:52:28,660
+Sara Vieira: GraphQL server so that when you search for one thing or the other,
+
+1071
+00:52:28,760 --> 00:52:30,210
+Sara Vieira: you can easily find it.
+
+1072
+00:52:30,600 --> 00:52:31,610
+Sara Vieira: It's the naming thing.
+
+1073
+00:52:31,610 --> 00:52:34,132
+Sara Vieira: You're like, Awesome Tech Talks. There you go.
+
+1074
+00:52:34,132 --> 00:52:35,560
+Sara Vieira: AwesomeTalks.party.
+
+1075
+00:52:35,780 --> 00:52:36,540
+Michael Jackson: Yeah, exactly.
+
+1076
+00:52:36,580 --> 00:52:37,625
+Sara Vieira: The naming. The name.
+
+1077
+00:52:37,625 --> 00:52:39,770
+Michael Jackson: So you got, you got a couple of upcoming workshops.
+
+1078
+00:52:39,770 --> 00:52:42,930
+Michael Jackson: You got the AwesomeTalks, uh, .party.
+
+1079
+00:52:43,080 --> 00:52:44,420
+Michael Jackson: AwesomeTechTalks.party.
+
+1080
+00:52:44,800 --> 00:52:46,836
+Sara Vieira: That's just AwesomeTalks.party. AwesomeTalks.party.
+
+1081
+00:52:46,836 --> 00:52:47,690
+Sara Vieira: I didn't quite think about the name.
+
+1082
+00:52:48,080 --> 00:52:50,830
+Michael Jackson: No, that's fine. Then you can put talks about stuff other than tech.
+
+1083
+00:52:51,110 --> 00:52:51,760
+Michael Jackson: It'll be awesome.
+
+1084
+00:52:51,810 --> 00:52:55,491
+Sara Vieira: There is also a lot of like personal talks and stuff from TED and and
+
+1085
+00:52:55,520 --> 00:52:57,970
+Sara Vieira: and stuff that is actually just inspiring, has nothing to do with tech.
+
+1086
+00:52:58,370 --> 00:52:58,820
+Michael Jackson: Beautiful.
+
+1087
+00:52:58,900 --> 00:52:59,970
+Sara Vieira: Which is, yeah, it's good.
+
+1088
+00:53:00,520 --> 00:53:03,950
+Michael Jackson: So we will have links to all of that in the show notes.
+
+1089
+00:53:04,220 --> 00:53:07,340
+Michael Jackson: Um, last question, very last question, Sara.
+
+1090
+00:53:07,920 --> 00:53:13,050
+Michael Jackson: Is there anybody who you want to give a shout out to or anybody who you
+
+1091
+00:53:13,120 --> 00:53:18,090
+Michael Jackson: think is doing awesome stuff in React that is not getting enough attention?
+
+1092
+00:53:18,480 --> 00:53:22,900
+Sara Vieira: Look, I want to thank- I want to thank Jared Palmer from the bottom of my heart.
+
+1093
+00:53:23,150 --> 00:53:23,602
+Michael Jackson: Yeah,
+
+1094
+00:53:23,690 --> 00:53:26,740
+Sara Vieira: because I created an issue on After.js and he walked
+
+1095
+00:53:26,740 --> 00:53:28,900
+Sara Vieira: me through doing the entire server-side rendering.
+
+1096
+00:53:29,170 --> 00:53:30,230
+Michael Jackson: Oh wow,
+
+1097
+00:53:30,510 --> 00:53:31,140
+Sara Vieira: I know.
+
+1098
+00:53:31,650 --> 00:53:32,900
+Michael Jackson: And what a guy.
+
+1099
+00:53:33,110 --> 00:53:34,800
+Michael Jackson: We've had him on the podcast before.
+
+1100
+00:53:34,800 --> 00:53:36,020
+Michael Jackson: He is- he is a great guy.
+
+1101
+00:53:36,590 --> 00:53:38,580
+Sara Vieira: He's a great guy. Like, Formik is amazing.
+
+1102
+00:53:38,590 --> 00:53:40,506
+Sara Vieira: I actually didn't have any questions about Formik.
+
+1103
+00:53:40,506 --> 00:53:41,710
+Sara Vieira: I just popped it in and it worked.
+
+1104
+00:53:41,960 --> 00:53:42,289
+Michael Jackson: Nice.
+
+1105
+00:53:42,289 --> 00:53:44,365
+Sara Vieira: And like, I was trying to use After.js and I was like, oh,
+
+1106
+00:53:44,365 --> 00:53:46,596
+Sara Vieira: but you don't need this, you can just use this and you have to change this.
+
+1107
+00:53:46,596 --> 00:53:48,440
+Sara Vieira: And he sent me like huge bits of code,
+
+1108
+00:53:48,440 --> 00:53:50,853
+Sara Vieira: like you have to do this in order to make it work.
+
+1109
+00:53:50,920 --> 00:53:51,520
+Michael Jackson: Oh wow,
+
+1110
+00:53:51,520 --> 00:53:53,080
+Sara Vieira: like looking at my own code.
+
+1111
+00:53:53,490 --> 00:53:57,869
+Sara Vieira: So I just- I really want to thank him because he saved my sanity in general.
+
+1112
+00:53:57,900 --> 00:53:59,330
+Sara Vieira: Like, that is amazing.
+
+1113
+00:53:59,370 --> 00:54:02,107
+Sara Vieira: I- because I would be hitting my head against the wall for so many reasons.
+
+1114
+00:54:02,107 --> 00:54:05,720
+Sara Vieira: I'm kind of a noob in like creating my own server-side stuff.
+
+1115
+00:54:06,430 --> 00:54:08,920
+Sara Vieira: So please have Jared Palmer here.
+
+1116
+00:54:08,920 --> 00:54:10,018
+Sara Vieira: Formik is amazing.
+
+1117
+00:54:10,018 --> 00:54:11,240
+Sara Vieira: Razzle is amazing.
+
+1118
+00:54:11,400 --> 00:54:13,800
+Sara Vieira: After.js is pretty cool as well.
+
+1119
+00:54:14,170 --> 00:54:16,100
+Sara Vieira: And he's just a super nice guy.
+
+1120
+00:54:16,560 --> 00:54:18,740
+Sara Vieira: That was one of the nicest things. That was so nice.
+
+1121
+00:54:19,140 --> 00:54:20,790
+Michael Jackson: Yeah, we actually- we had him on the show.
+
+1122
+00:54:20,790 --> 00:54:22,800
+Michael Jackson: He was like our very- he was our second.
+
+1123
+00:54:23,420 --> 00:54:24,910
+Michael Jackson: I think he was in episode 2.
+
+1124
+00:54:25,060 --> 00:54:26,150
+Michael Jackson: He was our second guest.
+
+1125
+00:54:26,740 --> 00:54:27,770
+Sara Vieira: How long ago was that?
+
+1126
+00:54:28,050 --> 00:54:29,450
+Michael Jackson: Uh, just a couple months ago.
+
+1127
+00:54:29,460 --> 00:54:32,350
+Michael Jackson: You haven't been listening to the React Podcast apparently, Sara.
+
+1128
+00:54:33,060 --> 00:54:33,470
+Sara Vieira: Sorry.
+
+1129
+00:54:33,790 --> 00:54:34,910
+Michael Jackson: This is something-
+
+1130
+00:54:36,980 --> 00:54:38,371
+Sara Vieira: hang your head and shame.
+
+1131
+00:54:38,371 --> 00:54:40,570
+Michael Jackson: Like, put your- no, no, you're good, you're good.
+
+1132
+00:54:41,140 --> 00:54:42,010
+Sara Vieira: Hey, thank you.
+
+1133
+00:54:42,310 --> 00:54:45,312
+Michael Jackson: Thank you so much for, uh, for hanging with us today,
+
+1134
+00:54:45,312 --> 00:54:47,850
+Michael Jackson: Sara, and for talking some React with us.
+
+1135
+00:54:48,030 --> 00:54:52,815
+Michael Jackson: Uh, really enjoyed, uh, your perspective on, uh, just everything.
+
+1136
+00:54:52,815 --> 00:54:56,650
+Michael Jackson: Just, you know, getting started with code, moving to React from other frameworks,
+
+1137
+00:54:57,090 --> 00:55:00,882
+Michael Jackson: um, you know, testing, and, and just the kind of the pragmatic approach.
+
+1138
+00:55:00,882 --> 00:55:05,730
+Michael Jackson: So, uh, thank you again so much for being with us today, and, uh,
+
+1139
+00:55:05,730 --> 00:55:09,470
+Michael Jackson: we We will have links to all the stuff that you mentioned in the show notes.
+
+1140
+00:55:09,470 --> 00:55:13,520
+Michael Jackson: And we will see you all next week on the React Podcast.

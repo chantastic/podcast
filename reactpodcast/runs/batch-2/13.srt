@@ -1,0 +1,3655 @@
+1
+00:00:06,180 --> 00:00:11,110
+Michael Jackson: This episode of the React Podcast is brought to you by ReactTraining.com.
+
+2
+00:00:11,110 --> 00:00:13,575
+Michael Jackson: In-person, hands-on training for development
+
+3
+00:00:13,575 --> 00:00:16,630
+Michael Jackson: teams from React community leaders and experts.
+
+4
+00:00:16,630 --> 00:00:20,190
+Michael Jackson: Visit ReactTraining.com to learn more.
+
+5
+00:00:25,060 --> 00:00:29,921
+Michael Jackson: Hello, everybody, and welcome back to another exciting episode of the React Podcast.
+
+6
+00:00:29,940 --> 00:00:31,538
+Michael Jackson: I am your host, Michael Jackson.
+
+7
+00:00:31,538 --> 00:00:35,290
+Michael Jackson: I have my my co-host with me here, Mr. Michael Chan. Hello.
+
+8
+00:00:35,600 --> 00:00:39,435
+Michael Jackson: And we have a very special guest with us today, Mr. Kurt Kemple.
+
+9
+00:00:39,435 --> 00:00:40,650
+Michael Jackson: Welcome to the show, Kurt.
+
+10
+00:00:40,760 --> 00:00:41,450
+Kurt Kemple: Hello, hello.
+
+11
+00:00:41,820 --> 00:00:46,607
+Michael Jackson: Kurt is joining us from Virginia Beach, from his new digs.
+
+12
+00:00:46,607 --> 00:00:48,090
+Michael Jackson: He just just bought a home.
+
+13
+00:00:48,090 --> 00:00:49,770
+Michael Jackson: What was it, like last week, Kurt?
+
+14
+00:00:50,470 --> 00:00:52,620
+Kurt Kemple: Yeah, yeah, signed at the end of last week.
+
+15
+00:00:53,080 --> 00:00:54,310
+Michael Jackson: Dude, congratulations.
+
+16
+00:00:54,310 --> 00:00:55,610
+Michael Jackson: That's huge.
+
+17
+00:00:56,030 --> 00:00:57,232
+Kurt Kemple: Yeah, it is. It's huge.
+
+18
+00:00:57,232 --> 00:00:58,234
+Kurt Kemple: Thank you so much.
+
+19
+00:00:58,234 --> 00:01:03,186
+Kurt Kemple: Uh, it was definitely a rough 5 months and and even rougher after the signing,
+
+20
+00:01:03,230 --> 00:01:05,670
+Kurt Kemple: but Powering through and love it.
+
+21
+00:01:05,670 --> 00:01:07,430
+Michael Jackson: Oh my gosh, dude.
+
+22
+00:01:07,580 --> 00:01:11,370
+Michael Jackson: So I bought a house like uh just just last year, actually.
+
+23
+00:01:12,060 --> 00:01:15,907
+Michael Jackson: And uh the whole thing the whole thing was so stressful for me.
+
+24
+00:01:15,907 --> 00:01:19,270
+Michael Jackson: I felt like curling up into a ball sometimes and just like crying.
+
+25
+00:01:19,270 --> 00:01:24,230
+Michael Jackson: In fact, my wife, who is like much more like, I would say,
+
+26
+00:01:24,940 --> 00:01:30,470
+Michael Jackson: stable than I am, just like just like mentally, she's like a rock.
+
+27
+00:01:30,590 --> 00:01:32,430
+Michael Jackson: And she was like, you know what? I got this.
+
+28
+00:01:32,430 --> 00:01:33,443
+Michael Jackson: I'm gonna handle this.
+
+29
+00:01:33,480 --> 00:01:36,236
+Michael Jackson: So she did she did the whole thing for me. Basically.
+
+30
+00:01:36,236 --> 00:01:37,628
+Michael Jackson: And I was like, thank you so much.
+
+31
+00:01:37,628 --> 00:01:38,959
+Michael Jackson: Thank you, dude.
+
+32
+00:01:38,959 --> 00:01:41,800
+chantastic: It is stressful. It's amazing, the whole like loan process.
+
+33
+00:01:41,800 --> 00:01:45,131
+chantastic: I, um, we refinanced our house one year,
+
+34
+00:01:45,131 --> 00:01:47,130
+chantastic: and there was some other stuff going on in my life too.
+
+35
+00:01:47,130 --> 00:01:51,450
+chantastic: But, um, when I, uh, when we refinanced, I got shingles.
+
+36
+00:01:51,450 --> 00:01:55,503
+chantastic: Like, we finished the refinancing process, and it's like, I don't know,
+
+37
+00:01:55,503 --> 00:02:00,130
+chantastic: supposedly it's like, uh, what is it, chickenpox, but like their revenge.
+
+38
+00:02:00,130 --> 00:02:01,926
+chantastic: And you can get it by getting too stressed out,
+
+39
+00:02:01,926 --> 00:02:04,250
+chantastic: and it comes back out, out in your system.
+
+40
+00:02:04,250 --> 00:02:06,185
+chantastic: It was, it was the most pain I've ever been in,
+
+41
+00:02:06,185 --> 00:02:10,660
+chantastic: all related distress of freaking refinancing a house. It was stupid.
+
+42
+00:02:11,700 --> 00:02:15,470
+Kurt Kemple: Yeah, that's horrible. Yeah, but that about sums it up, right? That's
+
+43
+00:02:15,700 --> 00:02:16,318
+chantastic: totally-
+
+44
+00:02:16,400 --> 00:02:20,094
+Michael Jackson: well, well, congratulations on making it through the gauntlet, man. That's huge.
+
+45
+00:02:20,094 --> 00:02:21,187
+Michael Jackson: Yeah, I saw it.
+
+46
+00:02:21,230 --> 00:02:25,790
+Michael Jackson: I saw a tweet from you where you were like, uh, it was something like,
+
+47
+00:02:26,200 --> 00:02:29,231
+Michael Jackson: 5 years ago I could have never imagined that
+
+48
+00:02:29,231 --> 00:02:31,710
+Michael Jackson: like any of this would have actually happened.
+
+49
+00:02:32,270 --> 00:02:35,080
+Michael Jackson: Um, so yeah, you still feel like, uh,
+
+50
+00:02:35,540 --> 00:02:38,218
+Michael Jackson: still feel like grateful to be kind of where you are and everything.
+
+51
+00:02:38,218 --> 00:02:39,480
+Michael Jackson: I thought that was, that was really cool.
+
+52
+00:02:40,120 --> 00:02:41,227
+Kurt Kemple: Oh, absolutely.
+
+53
+00:02:41,227 --> 00:02:45,184
+Kurt Kemple: Uh, you know, I grew up really, uh, really poor, um,
+
+54
+00:02:45,184 --> 00:02:48,400
+Kurt Kemple: you know, struggled through most of my young adult life,
+
+55
+00:02:48,420 --> 00:02:52,029
+Kurt Kemple: uh, struggled with, uh, drug addiction, a lot of other problems.
+
+56
+00:02:52,029 --> 00:02:57,260
+Kurt Kemple: And just like at that point, depression, uh, I didn't see like a future for myself.
+
+57
+00:02:57,260 --> 00:02:58,840
+Kurt Kemple: It was more of like a day-to-day.
+
+58
+00:02:59,010 --> 00:03:02,995
+Kurt Kemple: Uh, never really thought about a family or or owning a home or, you know,
+
+59
+00:03:02,995 --> 00:03:07,140
+Kurt Kemple: any of those type of uh things that I guess you would call adulting.
+
+60
+00:03:07,770 --> 00:03:10,316
+Kurt Kemple: Uh you know, but uh yeah, and you know, here I am,
+
+61
+00:03:10,316 --> 00:03:13,940
+Kurt Kemple: the the exact polar opposite of of where I used to be.
+
+62
+00:03:14,070 --> 00:03:16,860
+Kurt Kemple: Uh and this was just like a monumental success of mine.
+
+63
+00:03:16,860 --> 00:03:18,748
+Kurt Kemple: It was one of the goals that I set for myself
+
+64
+00:03:18,748 --> 00:03:21,518
+Kurt Kemple: once I I flipped around was uh you know,
+
+65
+00:03:21,518 --> 00:03:25,070
+Kurt Kemple: start a family and be able to provide uh for that family.
+
+66
+00:03:25,130 --> 00:03:28,900
+Kurt Kemple: So yeah, it's it's very uh interesting and surreal.
+
+67
+00:03:29,050 --> 00:03:30,740
+Kurt Kemple: Still doesn't feel real at times.
+
+68
+00:03:31,550 --> 00:03:34,016
+chantastic: Man, that's amazing. Could could you tell us a little bit more about that?
+
+69
+00:03:34,016 --> 00:03:38,774
+chantastic: Like what is- so so I imagine that um that kind of all of your you
+
+70
+00:03:38,774 --> 00:03:42,900
+chantastic: know programming experience has has changed some of that for you,
+
+71
+00:03:42,900 --> 00:03:46,322
+chantastic: but could could you elaborate on kind of your journey over
+
+72
+00:03:46,322 --> 00:03:49,500
+chantastic: the last handful of years and how that transition happened?
+
+73
+00:03:50,540 --> 00:03:52,397
+Kurt Kemple: Yeah, so I mean, it's really, you know,
+
+74
+00:03:52,397 --> 00:03:56,540
+Kurt Kemple: the transition happened about like 7 to 8 years ago, really.
+
+75
+00:03:56,540 --> 00:04:01,621
+Kurt Kemple: Um so yeah, I got into a lot of trouble when I was about 22 years old.
+
+76
+00:04:01,621 --> 00:04:02,760
+Kurt Kemple: I wrote a blog post about this.
+
+77
+00:04:02,810 --> 00:04:03,960
+Kurt Kemple: This as well on Medium.
+
+78
+00:04:04,510 --> 00:04:07,529
+Kurt Kemple: Um, but yeah, so I actually uh was incarcerated,
+
+79
+00:04:07,529 --> 00:04:10,200
+Kurt Kemple: and I was incarcerated for about 6 years,
+
+80
+00:04:10,500 --> 00:04:14,135
+Kurt Kemple: uh and then uh I was released in 2010, January.
+
+81
+00:04:14,135 --> 00:04:17,320
+Kurt Kemple: I'll never forget, I got introduced to programming in prison,
+
+82
+00:04:17,430 --> 00:04:21,720
+Kurt Kemple: uh and uh it changed and saved my life pretty much.
+
+83
+00:04:21,880 --> 00:04:26,120
+Kurt Kemple: Uh not to take away from the hard work or the help uh that I received,
+
+84
+00:04:26,230 --> 00:04:27,920
+Kurt Kemple: uh definitely received quite a bit of help,
+
+85
+00:04:28,520 --> 00:04:31,730
+Kurt Kemple: but really I I feel like uh without uh programming,
+
+86
+00:04:31,730 --> 00:04:36,380
+Kurt Kemple: I wouldn't have been able to turn my life around as quickly or as successfully.
+
+87
+00:04:37,320 --> 00:04:43,510
+Michael Jackson: Thank you for sharing, Kurt. So you, uh, last time I last time I met you in person,
+
+88
+00:04:43,510 --> 00:04:48,450
+Michael Jackson: we were hanging out, we were having pizza in uh New York City.
+
+89
+00:04:48,590 --> 00:04:50,818
+Michael Jackson: You we were we were at Eataly and you were
+
+90
+00:04:50,818 --> 00:04:53,713
+Michael Jackson: working at Major League Soccer uh at the time.
+
+91
+00:04:53,713 --> 00:04:58,982
+Michael Jackson: You were uh you were doing a lot of GraphQL work there, as if I recall.
+
+92
+00:04:58,982 --> 00:05:03,910
+Michael Jackson: In fact, You uh you head up the NYC GraphQL meetup, is that right?
+
+93
+00:05:04,670 --> 00:05:08,777
+Kurt Kemple: Yeah, so I mean I I've just recently handed that off to uh some other awesome
+
+94
+00:05:08,777 --> 00:05:12,230
+Kurt Kemple: folks because you know I'll be in Virginia Beach majority of the time now.
+
+95
+00:05:12,270 --> 00:05:15,203
+Kurt Kemple: But yeah, yeah, so I started up the GraphQL meetup uh
+
+96
+00:05:15,203 --> 00:05:18,083
+Kurt Kemple: because we adopted GraphQL at Major League Soccer.
+
+97
+00:05:18,083 --> 00:05:22,384
+Kurt Kemple: And uh it was you know it still is in in a lot of ways kind of like the Wild West.
+
+98
+00:05:22,384 --> 00:05:24,990
+Kurt Kemple: And so there wasn't a ton of information floating around.
+
+99
+00:05:24,990 --> 00:05:28,937
+Kurt Kemple: And um I really don't like to work like in isolation or in a bubble.
+
+100
+00:05:28,937 --> 00:05:30,903
+Kurt Kemple: And I always want to check what I'm doing against
+
+101
+00:05:30,903 --> 00:05:32,890
+Kurt Kemple: what other people in the industry are doing.
+
+102
+00:05:32,890 --> 00:05:37,804
+Kurt Kemple: So I actually started the meetup to try and and convince and get people out uh in in
+
+103
+00:05:37,804 --> 00:05:42,210
+Kurt Kemple: the New York area talking about GraphQL and how they're using it or plan to use it.
+
+104
+00:05:43,100 --> 00:05:43,779
+Michael Jackson: That's perfect.
+
+105
+00:05:43,779 --> 00:05:48,244
+Michael Jackson: So you you use the meetup as kind of like a sounding board, let's share some ideas.
+
+106
+00:05:48,244 --> 00:05:51,168
+Michael Jackson: Uh who who else did you find in the local community
+
+107
+00:05:51,168 --> 00:05:54,109
+Michael Jackson: that was uh that was using it in uh in New York City?
+
+108
+00:05:54,109 --> 00:05:55,570
+Michael Jackson: I'm sure Jared Palmer was there.
+
+109
+00:05:56,260 --> 00:05:57,610
+Kurt Kemple: Oh yeah, yeah, absolutely, yeah.
+
+110
+00:05:57,610 --> 00:06:03,470
+Kurt Kemple: So Jared Palmer, uh New York Times, uh Artsy, uh just, I mean, the list goes on.
+
+111
+00:06:03,520 --> 00:06:06,790
+Kurt Kemple: There's a ton of companies uh utilizing GraphQL
+
+112
+00:06:06,790 --> 00:06:10,171
+Kurt Kemple: or like on the verge uh of utilizing GraphQL.
+
+113
+00:06:10,171 --> 00:06:12,150
+Kurt Kemple: Uh Priceline is another huge one.
+
+114
+00:06:12,150 --> 00:06:15,002
+Kurt Kemple: They're really involved uh in the meetup there.
+
+115
+00:06:15,080 --> 00:06:17,007
+Kurt Kemple: Uh of course, Major League Soccer.
+
+116
+00:06:17,070 --> 00:06:19,878
+Kurt Kemple: Uh yeah, but they're, you know, uh the list goes on.
+
+117
+00:06:19,878 --> 00:06:23,390
+Kurt Kemple: It's honestly hard to name them because there's so many. Mhm.
+
+118
+00:06:23,860 --> 00:06:27,492
+Michael Jackson: And so, were you building out like an API or
+
+119
+00:06:27,492 --> 00:06:30,426
+Michael Jackson: something at uh at MLS in in this GraphQL?
+
+120
+00:06:30,426 --> 00:06:32,830
+Michael Jackson: Is is that what uh is that what you were using it for?
+
+121
+00:06:33,590 --> 00:06:37,173
+Kurt Kemple: Yeah, yeah. So I was actually hired as the tech lead of the UI team.
+
+122
+00:06:37,173 --> 00:06:40,944
+Kurt Kemple: And uh Major League Soccer started internalizing their tech.
+
+123
+00:06:40,944 --> 00:06:44,550
+Kurt Kemple: Everything was pretty much uh outsourced prior to my hire.
+
+124
+00:06:44,720 --> 00:06:45,180
+Michael Jackson: Got it.
+
+125
+00:06:45,290 --> 00:06:47,730
+Kurt Kemple: And we also hired um in-house designers.
+
+126
+00:06:47,730 --> 00:06:49,825
+Kurt Kemple: And as part of that, they wanted to essentially
+
+127
+00:06:49,825 --> 00:06:52,510
+Kurt Kemple: build a design system, revamp the UI.
+
+128
+00:06:52,510 --> 00:06:57,673
+Kurt Kemple: And when I got the first project uh for our new scores and schedule page,
+
+129
+00:06:57,673 --> 00:07:00,890
+Kurt Kemple: uh I noticed like there was a lot of cohesion,
+
+130
+00:07:00,920 --> 00:07:04,250
+Kurt Kemple: uh uh as in like the the data on the front end was
+
+131
+00:07:04,250 --> 00:07:06,530
+Kurt Kemple: displayed like it all came from the same place,
+
+132
+00:07:06,530 --> 00:07:09,410
+Kurt Kemple: but it was actually coming from like 4 or 5 different APIs.
+
+133
+00:07:09,570 --> 00:07:10,050
+Michael Jackson: Got it.
+
+134
+00:07:10,350 --> 00:07:11,396
+Kurt Kemple: Uh and I was like, okay,
+
+135
+00:07:11,396 --> 00:07:16,050
+Kurt Kemple: so this seems like the right time for uh GraphQL, let's take a look.
+
+136
+00:07:16,590 --> 00:07:18,530
+Kurt Kemple: Uh spun up a you know a little spike,
+
+137
+00:07:18,680 --> 00:07:22,810
+Kurt Kemple: put it in front of one of our existing REST APIs, uh and everybody loved it.
+
+138
+00:07:22,830 --> 00:07:24,572
+Kurt Kemple: So once I got the buy-in, yeah,
+
+139
+00:07:24,572 --> 00:07:30,170
+Kurt Kemple: then we we built a API gateway uh that all of our like downstream,
+
+140
+00:07:30,170 --> 00:07:33,170
+Kurt Kemple: or now all of their downstream uh UIs use.
+
+141
+00:07:34,700 --> 00:07:37,654
+Michael Jackson: Sounds like the perfect uh use case for GraphQL.
+
+142
+00:07:37,654 --> 00:07:39,612
+Michael Jackson: I see a lot of people doing that type of thing,
+
+143
+00:07:39,612 --> 00:07:42,297
+Michael Jackson: sort of piecing together multiple different APIs,
+
+144
+00:07:42,297 --> 00:07:46,630
+Michael Jackson: multiple different endpoints uh into one GraphQL uh server.
+
+145
+00:07:47,900 --> 00:07:49,026
+Kurt Kemple: Yeah, exactly.
+
+146
+00:07:49,026 --> 00:07:50,647
+Kurt Kemple: Uh it it's a great use case.
+
+147
+00:07:50,647 --> 00:07:53,510
+Kurt Kemple: The way I like to think of it is that um instead
+
+148
+00:07:53,510 --> 00:07:55,892
+Kurt Kemple: instead of having to adhere to like the schemas,
+
+149
+00:07:55,892 --> 00:07:58,078
+Kurt Kemple: like oftentimes when you build a REST API,
+
+150
+00:07:58,078 --> 00:08:02,494
+Kurt Kemple: in ways you're still very adhered to the underlying schema of your data,
+
+151
+00:08:02,494 --> 00:08:04,804
+Kurt Kemple: uh even how you structure those relationships.
+
+152
+00:08:04,804 --> 00:08:08,051
+Kurt Kemple: And with With GraphQL, because you get to define literally
+
+153
+00:08:08,060 --> 00:08:10,981
+Kurt Kemple: any any schema structure that you want, uh yeah,
+
+154
+00:08:10,981 --> 00:08:15,363
+Kurt Kemple: it's a really pleasing experience because it allows uh you to cleanly
+
+155
+00:08:15,363 --> 00:08:20,130
+Kurt Kemple: break away from the backend and say this is the frontend's concern,
+
+156
+00:08:20,300 --> 00:08:24,130
+Kurt Kemple: uh and here's the schema that we need to in order to move quickly.
+
+157
+00:08:24,830 --> 00:08:27,090
+chantastic: So in terms of pitching this to your company,
+
+158
+00:08:27,400 --> 00:08:32,010
+chantastic: um what did you find the most valuable uh kind of like aspects in terms of—
+
+159
+00:08:32,010 --> 00:08:36,067
+chantastic: like it sounds like obviously just hitting hitting one endpoint for all of that data
+
+160
+00:08:36,067 --> 00:08:39,937
+chantastic: and having that kind of make decisions about where to fetch the data from was huge.
+
+161
+00:08:39,937 --> 00:08:43,446
+chantastic: Um, but for someone who is looking to uh kind of
+
+162
+00:08:43,470 --> 00:08:47,936
+chantastic: get their company transitioned to uh GraphQL, um,
+
+163
+00:08:47,936 --> 00:08:51,670
+chantastic: what would you recommend to that person uh trying to implement it or
+
+164
+00:08:51,670 --> 00:08:54,670
+chantastic: get it started or kind of get it into their app for the first time?
+
+165
+00:08:55,700 --> 00:08:57,894
+Kurt Kemple: Yeah, sure. Uh, that's a great question.
+
+166
+00:08:57,894 --> 00:08:59,338
+Kurt Kemple: Uh, and it's I'm glad you asked.
+
+167
+00:08:59,338 --> 00:09:01,567
+Kurt Kemple: Uh, please stop me if I derail too long.
+
+168
+00:09:01,567 --> 00:09:05,080
+Kurt Kemple: But this is a really uh good topic that I love to talk about.
+
+169
+00:09:05,080 --> 00:09:06,806
+Kurt Kemple: And it doesn't just apply to GraphQL.
+
+170
+00:09:06,806 --> 00:09:08,970
+Kurt Kemple: But it's just like how to get buy-in in general.
+
+171
+00:09:09,620 --> 00:09:12,010
+Kurt Kemple: So, as the tech lead, this was my sole job,
+
+172
+00:09:12,070 --> 00:09:18,651
+Kurt Kemple: was to evaluate uh existing and upcoming UIs uh or clients and
+
+173
+00:09:18,651 --> 00:09:22,320
+Kurt Kemple: and kind of envision what a revamped uh tech stack looks like,
+
+174
+00:09:22,670 --> 00:09:25,250
+Kurt Kemple: get the buy-in for that, and then build a team around it.
+
+175
+00:09:25,270 --> 00:09:28,652
+Kurt Kemple: So, I did that with the first project, which was Scores and Schedule.
+
+176
+00:09:28,652 --> 00:09:31,170
+Kurt Kemple: I did it with uh Amazon Fire TV app.
+
+177
+00:09:31,700 --> 00:09:35,490
+Kurt Kemple: Uh I did it with that GraphQL API, and then again with the React Native app.
+
+178
+00:09:35,880 --> 00:09:38,775
+Kurt Kemple: For mobile. So I had to do this multiple times.
+
+179
+00:09:38,775 --> 00:09:42,985
+Kurt Kemple: So I started reading, like at first I was having a lot of difficulty.
+
+180
+00:09:42,985 --> 00:09:46,450
+Kurt Kemple: I was at a company that's used to dealing with contractors
+
+181
+00:09:47,080 --> 00:09:50,312
+Kurt Kemple: and like set deadlines and not really internal teams,
+
+182
+00:09:50,312 --> 00:09:54,050
+Kurt Kemple: like spiking, prototyping, building, presenting, and getting buy-in.
+
+183
+00:09:54,440 --> 00:09:56,303
+Kurt Kemple: So it was a very interesting dynamic.
+
+184
+00:09:56,320 --> 00:09:59,890
+Kurt Kemple: So I wanted to make sure that I was very careful about how I approached this.
+
+185
+00:10:00,680 --> 00:10:06,210
+Kurt Kemple: And so the the few things that I recommend is, first off, know your stakeholders.
+
+186
+00:10:06,530 --> 00:10:10,240
+Kurt Kemple: So, there's gonna be multiple different groups or people involved,
+
+187
+00:10:10,550 --> 00:10:12,800
+Kurt Kemple: and you have to know what each one of them,
+
+188
+00:10:12,940 --> 00:10:15,364
+Kurt Kemple: like what their investments are in in the project.
+
+189
+00:10:15,400 --> 00:10:17,176
+Kurt Kemple: Like what is the benefit that they'll get?
+
+190
+00:10:17,176 --> 00:10:21,550
+Kurt Kemple: Because what design cares about, uh you know, product might not care about,
+
+191
+00:10:21,550 --> 00:10:25,040
+Kurt Kemple: and what product cares about, engineers might not care about.
+
+192
+00:10:25,190 --> 00:10:29,360
+Kurt Kemple: So, the first thing is like knowing who's invested and why,
+
+193
+00:10:29,670 --> 00:10:33,133
+Kurt Kemple: uh so that you can figure out what it is about your solution that tailors to them,
+
+194
+00:10:33,133 --> 00:10:37,440
+Kurt Kemple: or just make sure that like your solution actually does tailor to everyone involved.
+
+195
+00:10:37,790 --> 00:10:41,850
+Kurt Kemple: Uh, you know, and so then when it comes to actually getting the buy-in,
+
+196
+00:10:42,010 --> 00:10:44,486
+Kurt Kemple: I'm a firm believer in like building the outcome.
+
+197
+00:10:44,486 --> 00:10:48,301
+Kurt Kemple: Like let let people, like words are very hard uh at
+
+198
+00:10:48,301 --> 00:10:51,050
+Kurt Kemple: times for people to like grasp or get excited about,
+
+199
+00:10:51,740 --> 00:10:54,410
+Kurt Kemple: but I feel like when you hand them something tangible,
+
+200
+00:10:54,700 --> 00:10:58,034
+Kurt Kemple: uh it becomes a lot easier to show like what the benefits are,
+
+201
+00:10:58,034 --> 00:11:00,170
+Kurt Kemple: 'cause they get to play with it, they get to experience it.
+
+202
+00:11:00,590 --> 00:11:03,170
+Kurt Kemple: So for GraphQL, uh for the front end,
+
+203
+00:11:03,170 --> 00:11:07,302
+Kurt Kemple: I was able to just show how easy it was to query for data. And pull that in.
+
+204
+00:11:07,302 --> 00:11:09,580
+Kurt Kemple: I did that building like a little React example,
+
+205
+00:11:09,580 --> 00:11:12,300
+Kurt Kemple: talking to one of our our APIs through GraphQL.
+
+206
+00:11:12,980 --> 00:11:14,932
+Kurt Kemple: Uh and then for the backend engineers,
+
+207
+00:11:14,932 --> 00:11:19,550
+Kurt Kemple: I showed them how uh easy it was to co-locate data as far as like resolvers.
+
+208
+00:11:19,550 --> 00:11:23,140
+Kurt Kemple: Once I got them understanding resolvers, it was pretty easy to get the buy-in.
+
+209
+00:11:23,780 --> 00:11:27,340
+Kurt Kemple: Uh and then uh for products, I spun up uh GraphiQL.
+
+210
+00:11:28,210 --> 00:11:32,285
+Kurt Kemple: So our product team loved to have like these uh API browsers,
+
+211
+00:11:32,285 --> 00:11:34,700
+Kurt Kemple: which were entire apps that people would build,
+
+212
+00:11:34,850 --> 00:11:37,720
+Kurt Kemple: developers would build, like a 2-person team over 2
+
+213
+00:11:37,790 --> 00:11:40,760
+Kurt Kemple: months building this browser so you can explore an API.
+
+214
+00:11:41,290 --> 00:11:43,669
+Kurt Kemple: Uh and with GraphiQL, you get that for free, right?
+
+215
+00:11:43,669 --> 00:11:47,532
+Kurt Kemple: So so it was just targeting the specifics that they would want.
+
+216
+00:11:47,532 --> 00:11:50,827
+Kurt Kemple: And so then the question becomes not like, well, what is this?
+
+217
+00:11:50,827 --> 00:11:52,120
+Kurt Kemple: Or what problem is that?
+
+218
+00:11:52,430 --> 00:11:55,480
+Kurt Kemple: Generally, it's like, oh, like how quick can we start using this?
+
+219
+00:11:55,940 --> 00:12:00,360
+Kurt Kemple: So I I've found great success with just trying to build like a micro example.
+
+220
+00:12:00,760 --> 00:12:05,412
+Michael Jackson: Now you've you've actually written uh I think that's so important,
+
+221
+00:12:05,412 --> 00:12:08,473
+Michael Jackson: by the way, to to understand as an as an engineer,
+
+222
+00:12:08,473 --> 00:12:10,706
+Michael Jackson: which probably the majority of people listening
+
+223
+00:12:10,706 --> 00:12:12,710
+Michael Jackson: to this podcast are are in engineering,
+
+224
+00:12:13,010 --> 00:12:16,650
+Michael Jackson: uh how to get how to really get buy-in and how to understand your
+
+225
+00:12:16,650 --> 00:12:20,430
+Michael Jackson: stakeholders and and and speak to their needs and get them excited,
+
+226
+00:12:20,440 --> 00:12:23,436
+Michael Jackson: get them on board uh whenever you're undertaking a project like this.
+
+227
+00:12:23,436 --> 00:12:27,514
+Michael Jackson: So many times, uh you know, the engineering just engineering decides,
+
+228
+00:12:27,514 --> 00:12:29,440
+Michael Jackson: well, we need a rewrite or we need a whatever.
+
+229
+00:12:30,110 --> 00:12:33,304
+Michael Jackson: And they don't really explain it that well to the rest of the company.
+
+230
+00:12:33,304 --> 00:12:36,173
+Michael Jackson: And so then the rest of the- there creates a lot of friction there, right?
+
+231
+00:12:36,173 --> 00:12:38,173
+Michael Jackson: Because, uh, and it creates a lack of trust.
+
+232
+00:12:38,173 --> 00:12:41,930
+Michael Jackson: Well, why is engineering taking so long, uh, doing this thing?
+
+233
+00:12:42,300 --> 00:12:45,491
+chantastic: Yeah, I'm always, I'm always interested, and, and that's why I asked.
+
+234
+00:12:45,491 --> 00:12:48,850
+chantastic: I'm always fascinated, uh, you know, when you hear those success stories,
+
+235
+00:12:48,990 --> 00:12:50,960
+chantastic: um, you know, part of it is obviously the tech.
+
+236
+00:12:50,990 --> 00:12:56,800
+chantastic: Like, if, if the tech's right, that makes it easier, um, but But so much of it is,
+
+237
+00:12:56,830 --> 00:13:01,620
+chantastic: as you said, um being an advocate for change in general.
+
+238
+00:13:01,990 --> 00:13:05,200
+chantastic: Um that you understand the problems of the other people
+
+239
+00:13:05,200 --> 00:13:08,500
+chantastic: on your team and the the the needs of the stakeholders.
+
+240
+00:13:08,730 --> 00:13:13,731
+chantastic: Um and it's just really interesting to hear you uh uh kind of echo that as as we've
+
+241
+00:13:13,731 --> 00:13:15,380
+chantastic: heard from a lot of people who are successful
+
+242
+00:13:15,510 --> 00:13:17,780
+chantastic: in making change or pulling for change.
+
+243
+00:13:18,260 --> 00:13:20,829
+chantastic: Um that you really have to be familiar with the needs
+
+244
+00:13:20,829 --> 00:13:24,120
+chantastic: and and communicate in terms of what other people need.
+
+245
+00:13:25,540 --> 00:13:27,613
+Kurt Kemple: Yeah, absolutely. I always like to say, you know,
+
+246
+00:13:27,613 --> 00:13:30,360
+Kurt Kemple: you just have to learn how to speak everyone's language.
+
+247
+00:13:30,720 --> 00:13:33,140
+Kurt Kemple: Uh, you know, and I I believe cross-functional
+
+248
+00:13:33,140 --> 00:13:35,244
+Kurt Kemple: teams are a really important part of that.
+
+249
+00:13:35,244 --> 00:13:38,812
+Kurt Kemple: I try and spend a lot of time working closely with product, with designers,
+
+250
+00:13:38,812 --> 00:13:42,600
+Kurt Kemple: with QA, with with any department that touches engineering essentially.
+
+251
+00:13:43,350 --> 00:13:46,523
+Kurt Kemple: Um, you know, because uh you can't understand their
+
+252
+00:13:46,560 --> 00:13:48,640
+Kurt Kemple: problems if you don't understand their workflows,
+
+253
+00:13:48,640 --> 00:13:51,120
+Kurt Kemple: and you can't understand their workflows if you're not like
+
+254
+00:13:51,120 --> 00:13:53,804
+Kurt Kemple: spending time with them literally while they're working.
+
+255
+00:13:53,804 --> 00:13:56,820
+Kurt Kemple: You know, because a lot of times that stuff is undocumented.
+
+256
+00:13:57,360 --> 00:13:59,028
+Kurt Kemple: Uh, and so, you know, uh,
+
+257
+00:13:59,028 --> 00:14:02,750
+Kurt Kemple: if if you're not familiar with what's going on around your department,
+
+258
+00:14:02,750 --> 00:14:05,220
+Kurt Kemple: I, you know, it's hard to make your department successful.
+
+259
+00:14:06,330 --> 00:14:06,780
+chantastic: Totally.
+
+260
+00:14:07,770 --> 00:14:11,553
+Michael Jackson: So, uh, so you've actually written uh quite
+
+261
+00:14:11,553 --> 00:14:14,196
+Michael Jackson: a bit about your experience with GraphQL.
+
+262
+00:14:14,196 --> 00:14:17,220
+Michael Jackson: You had a a post on the Apollo blog.
+
+263
+00:14:17,530 --> 00:14:21,195
+Michael Jackson: Um, let's see, this is uh about a year ago, actually.
+
+264
+00:14:21,195 --> 00:14:23,250
+Michael Jackson: You had a post on the Apollo blog,
+
+265
+00:14:23,470 --> 00:14:26,800
+Michael Jackson: 5 Things They Don't Want You to Know about React Apollo.
+
+266
+00:14:26,870 --> 00:14:30,056
+Michael Jackson: You were talking about pagination, you're talking about, uh,
+
+267
+00:14:30,056 --> 00:14:34,240
+Michael Jackson: you know, conditional data fetching, batching of requests.
+
+268
+00:14:34,570 --> 00:14:38,386
+Michael Jackson: So you you learned quite a bit about, um, you know, about, I guess,
+
+269
+00:14:38,386 --> 00:14:42,625
+Michael Jackson: the specifics of Apollo's implementation of GraphQL, uh, along the way.
+
+270
+00:14:42,625 --> 00:14:47,260
+Michael Jackson: If if I recall, when we were having dinner together in New York,
+
+271
+00:14:47,270 --> 00:14:51,810
+Michael Jackson: you were talking about kind of an interesting, not really, uh,
+
+272
+00:14:52,400 --> 00:14:54,090
+Michael Jackson: I guess I guess you could call it a bug,
+
+273
+00:14:54,090 --> 00:14:57,890
+Michael Jackson: but it was kind of something that you ran into on a pretty high-traffic day,
+
+274
+00:14:58,480 --> 00:15:00,345
+Michael Jackson: uh one day at Major League Soccer.
+
+275
+00:15:00,370 --> 00:15:02,290
+Michael Jackson: Could you tell us uh tell us that story?
+
+276
+00:15:03,070 --> 00:15:07,354
+Kurt Kemple: Yeah, sure. Yeah, so uh this is actually a little more um on the backend,
+
+277
+00:15:07,354 --> 00:15:09,877
+Kurt Kemple: but still an interesting story nonetheless.
+
+278
+00:15:09,877 --> 00:15:13,387
+Kurt Kemple: Um but yeah, after building out that uh API gateway,
+
+279
+00:15:13,387 --> 00:15:16,359
+Kurt Kemple: um I I just learned a lot of neat little patterns.
+
+280
+00:15:16,359 --> 00:15:18,698
+Kurt Kemple: And and like it just really clicked for me,
+
+281
+00:15:18,698 --> 00:15:23,010
+Kurt Kemple: the expressiveness uh of like uh Apollo or other
+
+282
+00:15:23,090 --> 00:15:26,110
+Kurt Kemple: other really GraphQL clients and how they let you
+
+283
+00:15:26,320 --> 00:15:31,330
+Kurt Kemple: uh treat the data management almost essentially as like part of the UI in a way,
+
+284
+00:15:31,330 --> 00:15:35,010
+Kurt Kemple: which is weird and and some people dislike, but I kind of like.
+
+285
+00:15:35,150 --> 00:15:38,543
+Kurt Kemple: Um but not to digress too much, but yeah, so to jump on this,
+
+286
+00:15:38,543 --> 00:15:43,690
+Kurt Kemple: uh um you know, any any technology is new and uh you know,
+
+287
+00:15:43,690 --> 00:15:46,559
+Kurt Kemple: that is new and that you don't have a lot of experience and you
+
+288
+00:15:46,559 --> 00:15:51,030
+Kurt Kemple: have to uh know that uh there could be potential issues, right?
+
+289
+00:15:51,030 --> 00:15:53,640
+Kurt Kemple: And so, like, number one, having an environment where
+
+290
+00:15:54,030 --> 00:15:58,909
+Kurt Kemple: failure is okay and like not looked down on is important.
+
+291
+00:15:58,930 --> 00:16:03,678
+Kurt Kemple: Uh, and then the second thing is just uh being able to quickly work through issues.
+
+292
+00:16:03,678 --> 00:16:05,720
+Kurt Kemple: So I don't know if you're familiar with Eran Hammer.
+
+293
+00:16:06,280 --> 00:16:09,013
+Kurt Kemple: Um, yeah, absolutely. Yeah. Okay. Yeah, yeah.
+
+294
+00:16:09,013 --> 00:16:14,400
+Kurt Kemple: So yeah, you know, um, responsible for getting Walmart uh onto Node.
+
+295
+00:16:15,200 --> 00:16:18,535
+Kurt Kemple: And as an early adopter, you know, he said something that resonated with me.
+
+296
+00:16:18,535 --> 00:16:21,674
+Kurt Kemple: You know, you know, if you want to like move faster and stuff, you can do that.
+
+297
+00:16:21,674 --> 00:16:24,440
+Kurt Kemple: And this is like paraphrasing, it's not an exact quote.
+
+298
+00:16:24,440 --> 00:16:26,737
+Kurt Kemple: Um, but like to do that, you have to be on the bleeding edge.
+
+299
+00:16:26,737 --> 00:16:27,794
+Kurt Kemple: But if you're on the bleeding edge,
+
+300
+00:16:27,794 --> 00:16:30,744
+Kurt Kemple: you have to understand that like you may hit issues, uh,
+
+301
+00:16:30,744 --> 00:16:33,356
+Kurt Kemple: and you have to either like work through them or like be
+
+302
+00:16:33,356 --> 00:16:36,080
+Kurt Kemple: willing to support the people who can work through them.
+
+303
+00:16:36,220 --> 00:16:38,720
+Kurt Kemple: Uh, and yeah, I successfully hit one of those issues.
+
+304
+00:16:38,970 --> 00:16:43,898
+Kurt Kemple: Uh, so Major League Soccer has uh uh this big event,
+
+305
+00:16:43,898 --> 00:16:47,080
+Kurt Kemple: what they call a tentpole event, uh which is decision day.
+
+306
+00:16:47,080 --> 00:16:51,920
+Kurt Kemple: And on decision day, it's actually two days, oddly enough, not uh not just one.
+
+307
+00:16:51,920 --> 00:16:55,936
+Kurt Kemple: But on the first Sunday, half the teams play each other at one time,
+
+308
+00:16:55,936 --> 00:17:00,210
+Kurt Kemple: and then half the teams in the league, other half, play each other like right after.
+
+309
+00:17:00,240 --> 00:17:02,960
+Kurt Kemple: So say like 3 to 5, and then 5 to 7 PM.
+
+310
+00:17:03,430 --> 00:17:05,640
+Kurt Kemple: Uh so this is our second largest traffic day.
+
+311
+00:17:05,640 --> 00:17:08,673
+Kurt Kemple: The following Sunday is the full decision
+
+312
+00:17:08,673 --> 00:17:10,720
+Kurt Kemple: day where all teams play each other at once.
+
+313
+00:17:11,180 --> 00:17:14,420
+Kurt Kemple: So, this is the most stressful time on the systems at Major League Soccer,
+
+314
+00:17:14,820 --> 00:17:17,500
+Kurt Kemple: uh because literally all teams are there,
+
+315
+00:17:17,810 --> 00:17:21,620
+Kurt Kemple: all the fans are in, like everybody is hitting the system at the same time.
+
+316
+00:17:22,590 --> 00:17:25,300
+Kurt Kemple: All the uh uh stats events are coming through,
+
+317
+00:17:25,810 --> 00:17:27,731
+Kurt Kemple: uh you know, so it's just a lot, a lot of traffic.
+
+318
+00:17:27,731 --> 00:17:32,550
+Kurt Kemple: So, on the first Sunday, uh and we'd done some load testing against GraphQL,
+
+319
+00:17:32,810 --> 00:17:37,060
+Kurt Kemple: uh quite quite a decent amount, but you know, this is like heavy traffic.
+
+320
+00:17:38,060 --> 00:17:41,330
+Kurt Kemple: Uh, so yeah, so long story short, the first Sunday,
+
+321
+00:17:41,350 --> 00:17:43,854
+Kurt Kemple: uh, everything seems fine, and then out of nowhere,
+
+322
+00:17:43,854 --> 00:17:47,737
+Kurt Kemple: the CPUs for our servers that are running GraphQL just
+
+323
+00:17:47,750 --> 00:17:51,360
+Kurt Kemple: start spiking and dropping, spiking and dropping.
+
+324
+00:17:51,380 --> 00:17:55,630
+Kurt Kemple: And then eventually they, they just start spiking so much, uh,
+
+325
+00:17:55,630 --> 00:17:58,476
+Kurt Kemple: once traffic got enough, that they couldn't recover, right?
+
+326
+00:17:58,476 --> 00:18:01,640
+Kurt Kemple: So one would go up and spike and then crash.
+
+327
+00:18:01,880 --> 00:18:05,390
+Kurt Kemple: So we're just like in complete, uh, disaster mode at this point.
+
+328
+00:18:05,520 --> 00:18:08,434
+Kurt Kemple: You know, PagerDuty goes off, uh, you know, uh,
+
+329
+00:18:08,434 --> 00:18:13,710
+Kurt Kemple: the new uh scores and schedule page that uh is being powered by this is unavailable.
+
+330
+00:18:14,270 --> 00:18:17,550
+Kurt Kemple: So it was, needless to say, not a good day.
+
+331
+00:18:17,790 --> 00:18:20,352
+Kurt Kemple: Uh, so what happened was, uh,
+
+332
+00:18:20,352 --> 00:18:23,470
+Kurt Kemple: it was actually a misunderstanding about a tool called DataLoader,
+
+333
+00:18:23,750 --> 00:18:27,390
+Kurt Kemple: uh, which is pretty widely used with GraphQL.
+
+334
+00:18:27,780 --> 00:18:29,647
+Kurt Kemple: Uh, and so it's like I said, you know,
+
+335
+00:18:29,647 --> 00:18:32,270
+Kurt Kemple: it's not quite a bug, it was more of a misunderstanding.
+
+336
+00:18:32,850 --> 00:18:37,900
+Kurt Kemple: So, what DataLoader does under the hood is it actually uh like caches the
+
+337
+00:18:37,900 --> 00:18:42,564
+Kurt Kemple: promises that you use that represent like fetching certain data, right?
+
+338
+00:18:42,564 --> 00:18:45,400
+Kurt Kemple: So, like you choose what actually happens under the hood,
+
+339
+00:18:45,510 --> 00:18:47,439
+Kurt Kemple: but for our case, it was fetching data.
+
+340
+00:18:47,439 --> 00:18:51,560
+Kurt Kemple: So, let's say, uh you know, 10 requests come in for the same match.
+
+341
+00:18:52,010 --> 00:18:53,514
+Kurt Kemple: Because they go through DataLoader,
+
+342
+00:18:53,514 --> 00:18:57,320
+Kurt Kemple: it's just one promise is created while it fetches the data for that match,
+
+343
+00:18:57,320 --> 00:18:58,410
+Kurt Kemple: and then when it resolves,
+
+344
+00:18:59,090 --> 00:19:03,601
+Kurt Kemple: all of those uh you know uh callbacks would be fired, right?
+
+345
+00:19:03,601 --> 00:19:07,770
+Kurt Kemple: So if there's 10 requests, 10 callbacks are fired, and they all process the data.
+
+346
+00:19:08,080 --> 00:19:11,352
+Kurt Kemple: So what I didn't realize is that that is what was happening.
+
+347
+00:19:11,352 --> 00:19:14,540
+Kurt Kemple: It was caching the promise and not the data response.
+
+348
+00:19:14,740 --> 00:19:16,583
+Kurt Kemple: I thought it was like a quick cache where it
+
+349
+00:19:16,583 --> 00:19:18,904
+Kurt Kemple: just cached the data response and returned that,
+
+350
+00:19:18,904 --> 00:19:20,250
+Kurt Kemple: so it wouldn't have to hit the system.
+
+351
+00:19:21,060 --> 00:19:25,610
+Kurt Kemple: So what happened was, because we had such a high traffic volume,
+
+352
+00:19:25,760 --> 00:19:28,348
+Kurt Kemple: a promise would come in and there'd be like you know
+
+353
+00:19:28,348 --> 00:19:32,150
+Kurt Kemple: 100 or 1,000 or more requests waiting on it to resolve.
+
+354
+00:19:32,620 --> 00:19:35,830
+Kurt Kemple: And then it would resolve and then have to call all those callbacks.
+
+355
+00:19:36,320 --> 00:19:40,070
+Kurt Kemple: Uh and because that part was serial, so it would just take forever.
+
+356
+00:19:40,450 --> 00:19:42,870
+Kurt Kemple: Uh and so we would hit those CPU spikes.
+
+357
+00:19:43,250 --> 00:19:45,634
+Kurt Kemple: Uh so we ended up having to like implement our own
+
+358
+00:19:45,634 --> 00:19:49,243
+Kurt Kemple: internal caching that happened behind DataLoader.
+
+359
+00:19:49,243 --> 00:19:53,762
+Kurt Kemple: So then it went like DataLoader to the cache and then to the remote request.
+
+360
+00:19:53,762 --> 00:19:56,830
+Kurt Kemple: Uh but I had to bring down uh the entire API,
+
+361
+00:19:56,830 --> 00:19:59,500
+Kurt Kemple: put up our old system that we still had running
+
+362
+00:20:00,140 --> 00:20:02,169
+Kurt Kemple: uh just in case of emergencies like this.
+
+363
+00:20:02,169 --> 00:20:04,940
+Kurt Kemple: And then I had one week to figure that out,
+
+364
+00:20:04,940 --> 00:20:09,580
+Kurt Kemple: get a caching layer implemented and documented before the actual decision day.
+
+365
+00:20:10,130 --> 00:20:13,420
+Kurt Kemple: Uh so that was a very, very stressful week, very long hours.
+
+366
+00:20:13,970 --> 00:20:18,800
+Michael Jackson: So, so how did you- how did you figure that out, man?
+
+367
+00:20:18,800 --> 00:20:22,780
+Michael Jackson: I mean, how did you- how did you figure out that that was the problem? Did you, uh-
+
+368
+00:20:23,330 --> 00:20:26,169
+Kurt Kemple: Yeah, so the, the first thing we did was at
+
+369
+00:20:26,220 --> 00:20:28,372
+Kurt Kemple: first we couldn't even tell that the CPU,
+
+370
+00:20:28,372 --> 00:20:31,480
+Kurt Kemple: uh, was spiking because it's GraphQL Uh,
+
+371
+00:20:31,480 --> 00:20:36,400
+Kurt Kemple: and so, I mean, you can use Engine, uh, if you want to, like Apollo Engine,
+
+372
+00:20:36,400 --> 00:20:39,900
+Kurt Kemple: if you want to uh get tracing data about your resolvers.
+
+373
+00:20:39,900 --> 00:20:42,256
+Kurt Kemple: But there was nothing really like New Relic that we
+
+374
+00:20:42,256 --> 00:20:44,268
+Kurt Kemple: were using that could just tell us about the server.
+
+375
+00:20:44,268 --> 00:20:47,600
+Kurt Kemple: So all we knew was like our our our like lower level data,
+
+376
+00:20:47,600 --> 00:20:50,432
+Kurt Kemple: like in AWS or Sysdig, or, you know,
+
+377
+00:20:50,432 --> 00:20:52,400
+Kurt Kemple: uh, it's basically saying, hey, these servers,
+
+378
+00:20:52,400 --> 00:20:55,040
+Kurt Kemple: these CPUs running these containers are messing up.
+
+379
+00:20:55,210 --> 00:20:55,520
+Michael Jackson: Yeah.
+
+380
+00:20:55,690 --> 00:20:56,966
+Kurt Kemple: Uh, so that was it, right?
+
+381
+00:20:56,966 --> 00:20:59,300
+Kurt Kemple: So that's why we had to, we had no idea at first.
+
+382
+00:20:59,300 --> 00:21:02,020
+Kurt Kemple: That's why we we took down the API and put up the old system.
+
+383
+00:21:02,187 --> 00:21:03,700
+Kurt Kemple: Problem uh back in place.
+
+384
+00:21:04,250 --> 00:21:06,900
+Kurt Kemple: And then step 1 was actually use NODESOURCE.
+
+385
+00:21:07,380 --> 00:21:10,100
+Kurt Kemple: Uh I got the I'd been trying to get Major League Soccer
+
+386
+00:21:10,100 --> 00:21:13,970
+Kurt Kemple: to uh uh get a license with NODESOURCE for quite a while,
+
+387
+00:21:13,970 --> 00:21:18,980
+Kurt Kemple: and then this was finally like, I I need this to see what's happening to uh the CPU.
+
+388
+00:21:19,290 --> 00:21:22,016
+Kurt Kemple: And so once I had NODESOURCE in, it was very easy.
+
+389
+00:21:22,016 --> 00:21:27,127
+Kurt Kemple: I spun it back up, hit it with load tests, way up the traffic in the load test.
+
+390
+00:21:27,127 --> 00:21:33,120
+Kurt Kemple: So I was spinning up large servers in AWS and then just like bombing uh the API.
+
+391
+00:21:33,990 --> 00:21:37,040
+Kurt Kemple: And so, once I was doing that, I was able to recreate those spikes,
+
+392
+00:21:37,040 --> 00:21:38,547
+Kurt Kemple: but now I had NODESOURCE,
+
+393
+00:21:38,547 --> 00:21:42,780
+Kurt Kemple: so I could do like complete introspection with DTrace, right?
+
+394
+00:21:42,810 --> 00:21:46,960
+Kurt Kemple: So, I just click on it and then it would, you know, spin it out for me and show me,
+
+395
+00:21:46,960 --> 00:21:50,216
+Kurt Kemple: uh you know, through which methods the holdups were in.
+
+396
+00:21:50,290 --> 00:21:53,360
+Kurt Kemple: And so, then I would see that it was always after DataLoader,
+
+397
+00:21:54,010 --> 00:21:56,200
+Kurt Kemple: um that's where we would get the crazy spikes.
+
+398
+00:21:56,910 --> 00:22:00,002
+Kurt Kemple: So then that made me just dig into DataLoader source and I'm like,
+
+399
+00:22:00,002 --> 00:22:04,840
+Kurt Kemple: wait a minute, this is like not caching anything at all except the promises.
+
+400
+00:22:05,070 --> 00:22:08,587
+Kurt Kemple: So that means like as soon as it resolves, it just sends another promise.
+
+401
+00:22:08,587 --> 00:22:11,310
+Kurt Kemple: That's another thing. It was throttling our backends as well.
+
+402
+00:22:11,870 --> 00:22:13,720
+Kurt Kemple: Um, like the REST APIs.
+
+403
+00:22:13,870 --> 00:22:17,880
+Kurt Kemple: So all that stuff uh combined together was just like catastrophic.
+
+404
+00:22:18,270 --> 00:22:22,060
+Michael Jackson: It's it's more like a- DataLoader is more like a mutex.
+
+405
+00:22:22,690 --> 00:22:25,056
+Michael Jackson: Yeah, instead of an actual cache, right?
+
+406
+00:22:25,056 --> 00:22:27,900
+Michael Jackson: It's just like all requests that are coming to me,
+
+407
+00:22:28,450 --> 00:22:30,540
+Michael Jackson: uh, I'm only gonna let one through at a time,
+
+408
+00:22:31,060 --> 00:22:34,060
+Michael Jackson: and then I'm gonna resolve them, but I'm not actually gonna keep the data around.
+
+409
+00:22:34,590 --> 00:22:36,332
+Kurt Kemple: Exactly, exactly.
+
+410
+00:22:36,332 --> 00:22:40,210
+Kurt Kemple: And so that was, that was, uh, because it was always explained to me as a cache.
+
+411
+00:22:40,210 --> 00:22:42,717
+Kurt Kemple: And so again, another reason, you know,
+
+412
+00:22:42,717 --> 00:22:46,005
+Kurt Kemple: for prompting me to start GraphQL NYC, uh, you know,
+
+413
+00:22:46,005 --> 00:22:48,780
+Kurt Kemple: misinformation, not a ton of information around,
+
+414
+00:22:48,780 --> 00:22:50,553
+Kurt Kemple: uh, the README didn't really explain it.
+
+415
+00:22:50,553 --> 00:22:55,476
+Kurt Kemple: It actually kind of of display- like, the language speaks like it's a cache.
+
+416
+00:22:55,476 --> 00:22:57,853
+Kurt Kemple: Um, you know, there is like a short video,
+
+417
+00:22:57,860 --> 00:23:00,781
+Kurt Kemple: so that's what I get for not reading the manual.
+
+418
+00:23:00,850 --> 00:23:01,499
+Michael Jackson: Um, but
+
+419
+00:23:01,499 --> 00:23:01,590
+Kurt Kemple: yeah,
+
+420
+00:23:02,340 --> 00:23:05,151
+Michael Jackson: well, I've looked through the DataLoader source because
+
+421
+00:23:05,151 --> 00:23:07,870
+Michael Jackson: I think I initially thought it was a cache as well.
+
+422
+00:23:08,110 --> 00:23:10,283
+Michael Jackson: Um, and I was like, oh, that's interesting,
+
+423
+00:23:10,283 --> 00:23:12,481
+Michael Jackson: like, that sounds like a lot of work, you know.
+
+424
+00:23:12,481 --> 00:23:15,271
+Michael Jackson: And I looked through the DataLoader source, and I, and I obviously didn't,
+
+425
+00:23:15,500 --> 00:23:18,590
+Michael Jackson: didn't read it as, uh, as closely as you did,
+
+426
+00:23:18,760 --> 00:23:23,690
+Michael Jackson: but it It's just a single file, if I remember.
+
+427
+00:23:23,840 --> 00:23:26,073
+Michael Jackson: It's just like one- yeah, it's just like one file.
+
+428
+00:23:26,073 --> 00:23:30,270
+Michael Jackson: And I was like, oh, that's- these guys must be really smart,
+
+429
+00:23:30,320 --> 00:23:33,130
+Michael Jackson: or, or this doesn't really do that much.
+
+430
+00:23:33,680 --> 00:23:36,139
+Kurt Kemple: Yeah. Um, yeah, I thought it was, uh,
+
+431
+00:23:36,139 --> 00:23:40,397
+Kurt Kemple: because I did a first pass and I really just thought it was an in-memory WeakMap,
+
+432
+00:23:40,440 --> 00:23:43,860
+Kurt Kemple: which, which is what it is, but it's actually just storing the promise,
+
+433
+00:23:44,080 --> 00:23:45,910
+Kurt Kemple: not the result of the promise.
+
+434
+00:23:46,760 --> 00:23:47,430
+Michael Jackson: Yeah,
+
+435
+00:23:47,870 --> 00:23:48,230
+Kurt Kemple: yeah,
+
+436
+00:23:48,420 --> 00:23:49,470
+Michael Jackson: well, I was just gonna say, I,
+
+437
+00:23:49,550 --> 00:23:51,737
+Michael Jackson: I think I could probably use some of
+
+438
+00:23:51,737 --> 00:23:56,630
+Michael Jackson: that NodeSource magic on, on unpkg.
+
+439
+00:23:57,450 --> 00:24:00,376
+Kurt Kemple: Yeah, so yeah, quick, quick plug for NodeSource.
+
+440
+00:24:00,376 --> 00:24:01,509
+Kurt Kemple: Uh, it's, it's amazing.
+
+441
+00:24:01,509 --> 00:24:03,523
+Kurt Kemple: It's, it's really fantastic tool.
+
+442
+00:24:03,523 --> 00:24:06,640
+Kurt Kemple: Uh, that immediate introspection is great.
+
+443
+00:24:06,710 --> 00:24:09,830
+Kurt Kemple: Uh, you can set, um, like limits, uh,
+
+444
+00:24:09,830 --> 00:24:15,366
+Kurt Kemple: so like CPU over 60% or memory over 60% or, you know, different things.
+
+445
+00:24:15,366 --> 00:24:18,323
+Kurt Kemple: Uh, yeah, and then it will just record the dump for you.
+
+446
+00:24:18,323 --> 00:24:23,116
+Kurt Kemple: Like just dumps, you know, um, all the information from Node and stores it for you.
+
+447
+00:24:23,116 --> 00:24:24,816
+Kurt Kemple: So you can go back and look at it anytime,
+
+448
+00:24:24,816 --> 00:24:26,980
+Kurt Kemple: or you can just click one and open it in real
+
+449
+00:24:26,980 --> 00:24:29,140
+Kurt Kemple: time and just get complete introspection,
+
+450
+00:24:29,340 --> 00:24:32,327
+Kurt Kemple: you know, from all the way from Node core through userland code.
+
+451
+00:24:32,327 --> 00:24:33,140
+Kurt Kemple: So it's pretty nice.
+
+452
+00:24:33,530 --> 00:24:34,580
+Michael Jackson: That sounds lovely.
+
+453
+00:24:34,730 --> 00:24:40,800
+Michael Jackson: I, I, I right now, I have, I have these, um, you know, I have, I, so I'm moving,
+
+454
+00:24:40,800 --> 00:24:43,540
+Michael Jackson: I'm currently working on moving unpkg over from, uh,
+
+455
+00:24:43,790 --> 00:24:48,476
+Michael Jackson: from Heroku over to Google Cloud just so I can like get some more details.
+
+456
+00:24:48,476 --> 00:24:51,550
+Michael Jackson: And and they have this thing called called Stackdriver,
+
+457
+00:24:52,450 --> 00:24:56,580
+Michael Jackson: um which is which is up to now up to this point is,
+
+458
+00:24:56,600 --> 00:24:58,520
+Michael Jackson: you know, I've only used it just a little bit,
+
+459
+00:24:58,520 --> 00:25:00,500
+Michael Jackson: but it's been pretty cool because it's it's,
+
+460
+00:25:00,770 --> 00:25:02,757
+Michael Jackson: you know, instead of just having a raw log file,
+
+461
+00:25:02,757 --> 00:25:04,660
+Michael Jackson: it's actually like parsing the logs and letting me
+
+462
+00:25:04,660 --> 00:25:06,900
+Michael Jackson: search the logs and everything, which is really nice.
+
+463
+00:25:07,380 --> 00:25:12,420
+Michael Jackson: Um but uh but I think the next step for me really is, you know,
+
+464
+00:25:12,650 --> 00:25:18,091
+Michael Jackson: getting in and and and watching that that, you know, like what you're talking about,
+
+465
+00:25:18,110 --> 00:25:20,740
+Michael Jackson: like watching a request come in, seeing the whole stack,
+
+466
+00:25:20,790 --> 00:25:22,860
+Michael Jackson: all the all the different functions that are called,
+
+467
+00:25:22,860 --> 00:25:25,340
+Michael Jackson: seeing where I'm where I'm taking my time.
+
+468
+00:25:25,740 --> 00:25:27,380
+Michael Jackson: Um because there are a couple of errors that
+
+469
+00:25:27,410 --> 00:25:29,060
+Michael Jackson: I'm I'm kind of looking at and I'm like,
+
+470
+00:25:29,060 --> 00:25:31,743
+Michael Jackson: I'm not exactly sure where that comes from.
+
+471
+00:25:31,743 --> 00:25:34,000
+Michael Jackson: And and at the at when you're at scale,
+
+472
+00:25:34,000 --> 00:25:38,285
+Michael Jackson: it's it's hard to it's hard to know unless you get good tools.
+
+473
+00:25:38,285 --> 00:25:39,686
+Michael Jackson: So I think I'm gonna talk to those guys.
+
+474
+00:25:39,686 --> 00:25:41,420
+Michael Jackson: That's a that's a Good, good plug.
+
+475
+00:25:42,240 --> 00:25:44,617
+Kurt Kemple: Yeah, exactly. Yeah, I would definitely recommend it.
+
+476
+00:25:44,617 --> 00:25:46,297
+Kurt Kemple: And you know, you hit the nail on the head.
+
+477
+00:25:46,297 --> 00:25:49,400
+Kurt Kemple: Without like the proper tooling in place at scale,
+
+478
+00:25:49,400 --> 00:25:52,250
+Kurt Kemple: it's about impossible to figure out what's going on.
+
+479
+00:25:52,580 --> 00:25:55,890
+Michael Jackson: Yeah. Well, we've talked a ton up to this point
+
+480
+00:25:55,920 --> 00:25:58,319
+Michael Jackson: about your experience at Major League Soccer,
+
+481
+00:25:58,319 --> 00:26:01,290
+Michael Jackson: about uh all of your experience with GraphQL and stuff.
+
+482
+00:26:01,840 --> 00:26:05,290
+Michael Jackson: But you recently just made a switch.
+
+483
+00:26:06,540 --> 00:26:08,862
+Michael Jackson: Yeah, you, you made a big switch, which, uh,
+
+484
+00:26:08,862 --> 00:26:11,160
+Michael Jackson: which I think is really exciting, which I definitely want to talk about.
+
+485
+00:26:11,160 --> 00:26:16,050
+Michael Jackson: You joined, uh, Gatsby Inc., which I think, uh,
+
+486
+00:26:16,050 --> 00:26:17,870
+Michael Jackson: was announced just a couple weeks ago that,
+
+487
+00:26:17,930 --> 00:26:20,704
+Michael Jackson: that y'all raised like- I think it was- I
+
+488
+00:26:20,704 --> 00:26:23,097
+Michael Jackson: think the round was like $3 million, 3 plus.
+
+489
+00:26:23,170 --> 00:26:25,290
+Kurt Kemple: Yeah, yeah, it was over 3. Yeah,
+
+490
+00:26:25,600 --> 00:26:26,859
+Michael Jackson: yeah, which is awesome.
+
+491
+00:26:26,859 --> 00:26:29,850
+Michael Jackson: So that gives you quite a bit of runway to make, uh- obviously Gatsby,
+
+492
+00:26:29,850 --> 00:26:32,487
+Michael Jackson: if, if, uh, in case listeners haven't heard of it before,
+
+493
+00:26:32,487 --> 00:26:34,358
+Michael Jackson: they've probably been been living under a rock,
+
+494
+00:26:34,358 --> 00:26:38,828
+Michael Jackson: Gatsby is the uh static site generator for React.
+
+495
+00:26:38,828 --> 00:26:43,486
+Michael Jackson: It's uh it's been used on quite a few uh high-profile React projects.
+
+496
+00:26:43,500 --> 00:26:47,020
+Michael Jackson: Uh the the one that I'm most familiar with is, I I think,
+
+497
+00:26:47,060 --> 00:26:50,990
+Michael Jackson: the new reactjs.org project that launched uh
+
+498
+00:26:51,120 --> 00:26:52,990
+Michael Jackson: about a year ago now was done with Gatsby.
+
+499
+00:26:53,710 --> 00:26:56,560
+Michael Jackson: Um but I'm sure it's been used on on much bigger sites
+
+500
+00:26:56,560 --> 00:26:58,690
+Michael Jackson: than that that I'm that I'm probably not familiar with.
+
+501
+00:26:58,690 --> 00:27:02,991
+Michael Jackson: Anyway, Uh, Kurt has joined- is part of the founding team, part of the,
+
+502
+00:27:02,991 --> 00:27:05,887
+Michael Jackson: uh, part of the- I think there's 6 people there at Gatsby right now.
+
+503
+00:27:06,880 --> 00:27:09,690
+Kurt Kemple: So I think, uh, technically right now we are 8.
+
+504
+00:27:10,000 --> 00:27:11,130
+Kurt Kemple: Okay, it might be 7.
+
+505
+00:27:11,600 --> 00:27:13,610
+Kurt Kemple: And you had- we're like on the border of 8.
+
+506
+00:27:14,080 --> 00:27:18,360
+Michael Jackson: You had a kickoff meeting in, uh, in Europe somewhere, right?
+
+507
+00:27:18,360 --> 00:27:19,530
+Michael Jackson: You were in Berlin.
+
+508
+00:27:20,300 --> 00:27:22,730
+Michael Jackson: Yeah, you all went to Berlin and partied for a week.
+
+509
+00:27:23,360 --> 00:27:26,170
+Kurt Kemple: Yeah, yeah, if by party you mean, uh,
+
+510
+00:27:26,440 --> 00:27:30,950
+Kurt Kemple: code furiously and prepare for a release and then basically pass out.
+
+511
+00:27:31,100 --> 00:27:32,310
+Kurt Kemple: Shortly after.
+
+512
+00:27:32,500 --> 00:27:34,230
+Kurt Kemple: That's exactly how it went.
+
+513
+00:27:34,370 --> 00:27:35,557
+Michael Jackson: Well, that's awesome.
+
+514
+00:27:35,557 --> 00:27:39,870
+Michael Jackson: Tell us a little bit about, uh, first of all, a little bit about your, uh, you know,
+
+515
+00:27:39,870 --> 00:27:42,670
+Michael Jackson: your experience at the at the at the launch,
+
+516
+00:27:42,670 --> 00:27:45,550
+Michael Jackson: and then uh and then a little bit about uh Gatsby itself.
+
+517
+00:27:45,550 --> 00:27:48,649
+Michael Jackson: So, so uh what was that what was that kind of like?
+
+518
+00:27:48,680 --> 00:27:53,070
+Michael Jackson: You you guys were just kind of uh just kind of syncing up, you just raised a round,
+
+519
+00:27:53,070 --> 00:27:56,900
+Michael Jackson: you're getting ready to kind of push forward and and make a big push on Gatsby.
+
+520
+00:27:57,530 --> 00:28:00,071
+Michael Jackson: Um, you know, Kyle was there, I'm sure.
+
+521
+00:28:00,071 --> 00:28:01,751
+Michael Jackson: He's the the the the CEO.
+
+522
+00:28:01,751 --> 00:28:06,380
+Michael Jackson: Kyle, by the way, is a a friend of mine from uh from my BYU days.
+
+523
+00:28:06,380 --> 00:28:08,480
+Michael Jackson: He and I have have the same alma mater.
+
+524
+00:28:09,110 --> 00:28:09,440
+Kurt Kemple: Yeah.
+
+525
+00:28:09,450 --> 00:28:13,980
+Michael Jackson: And uh and so so you guys were all there, your programming, your your coding.
+
+526
+00:28:13,980 --> 00:28:14,890
+Michael Jackson: What was that like?
+
+527
+00:28:15,490 --> 00:28:16,608
+Kurt Kemple: Oh, it was great.
+
+528
+00:28:16,608 --> 00:28:22,460
+Kurt Kemple: So uh Gatsby is a remote company, uh but we we do a gathering uh once a quarter.
+
+529
+00:28:23,090 --> 00:28:26,676
+Kurt Kemple: And so we try and like target uh you know larger things
+
+530
+00:28:26,676 --> 00:28:29,059
+Kurt Kemple: that we need to focus on and save for that time.
+
+531
+00:28:30,050 --> 00:28:33,210
+Kurt Kemple: Uh and so yeah, of course, company launch is a perfect fit for that.
+
+532
+00:28:33,330 --> 00:28:35,980
+Kurt Kemple: Um yeah, and so because we're also remote,
+
+533
+00:28:35,980 --> 00:28:38,580
+Kurt Kemple: uh we have people in Europe and the United States,
+
+534
+00:28:38,750 --> 00:28:40,447
+Kurt Kemple: so jumping back and forth is nice.
+
+535
+00:28:40,447 --> 00:28:43,920
+Kurt Kemple: So like the last one was in San Francisco, then this one was in Berlin,
+
+536
+00:28:43,920 --> 00:28:47,740
+Kurt Kemple: so next one will most likely be in the US or somewhere on um.
+
+537
+00:28:48,540 --> 00:28:52,910
+Kurt Kemple: Uh, you know, uh, like South or North America, somewhere in that area.
+
+538
+00:28:53,341 --> 00:28:53,829
+Michael Jackson: That's awesome.
+
+539
+00:28:53,829 --> 00:28:56,577
+Kurt Kemple: Yeah, but sorry. Yeah, yeah, it is. It's awesome. I love it.
+
+540
+00:28:56,577 --> 00:28:59,011
+Kurt Kemple: I love being remote, which is what enabled me to
+
+541
+00:28:59,011 --> 00:29:02,230
+Kurt Kemple: purchase a home and move, uh, to Virginia Beach.
+
+542
+00:29:02,250 --> 00:29:05,630
+Kurt Kemple: I mean, that was kind of already in the works for like some other reasons,
+
+543
+00:29:05,630 --> 00:29:08,171
+Kurt Kemple: which is the main driver for me leaving MLS.
+
+544
+00:29:08,171 --> 00:29:10,350
+Kurt Kemple: They currently don't support full remote.
+
+545
+00:29:11,510 --> 00:29:14,977
+Kurt Kemple: Uh, yeah, so that's what really like put me on the market,
+
+546
+00:29:14,977 --> 00:29:20,083
+Kurt Kemple: and then I was on the market and Kyle reached out to me and Sam,
+
+547
+00:29:20,083 --> 00:29:21,300
+Kurt Kemple: who's the other co-founder.
+
+548
+00:29:21,880 --> 00:29:24,555
+Kurt Kemple: And they were like, hey, we just saw that you're on the market,
+
+549
+00:29:24,555 --> 00:29:28,460
+Kurt Kemple: which is really odd because we were just talking about you and we're saying
+
+550
+00:29:28,460 --> 00:29:32,180
+Kurt Kemple: how awesome it would be if you could join Gatsby, but you're at MLS.
+
+551
+00:29:32,410 --> 00:29:33,540
+Michael Jackson: Oh, no way.
+
+552
+00:29:34,010 --> 00:29:39,138
+Kurt Kemple: Yeah, yeah. And so, a little uh backstory to that is uh I was actually investigating
+
+553
+00:29:39,138 --> 00:29:43,426
+Kurt Kemple: Gatsby at Major League Soccer for the mlssoccer.com property,
+
+554
+00:29:43,426 --> 00:29:45,830
+Kurt Kemple: which is like the main content site for MLS.
+
+555
+00:29:47,260 --> 00:29:49,082
+Kurt Kemple: So, you know, so there were some problems
+
+556
+00:29:49,082 --> 00:29:50,448
+Kurt Kemple: to figure out to solve there because that's
+
+557
+00:29:50,448 --> 00:29:53,350
+Kurt Kemple: like a million-plus-page site when you roll
+
+558
+00:29:53,350 --> 00:29:56,870
+Kurt Kemple: back like all of the content back to 1996.
+
+559
+00:29:57,040 --> 00:29:59,721
+Kurt Kemple: So, uh, yeah, so there were like some problems there.
+
+560
+00:29:59,721 --> 00:30:03,110
+Kurt Kemple: So, you know, dealing with Gatsby and a site at that size.
+
+561
+00:30:03,420 --> 00:30:06,080
+Kurt Kemple: So I was talking already very closely with
+
+562
+00:30:06,100 --> 00:30:08,690
+Kurt Kemple: Kyle about like how we could make that happen.
+
+563
+00:30:09,390 --> 00:30:12,390
+Kurt Kemple: And so that's how that's how we actually met and that's how all that started.
+
+564
+00:30:12,780 --> 00:30:17,203
+Kurt Kemple: Um, yeah, so to jump back in, yeah, so the week in Berlin was amazing.
+
+565
+00:30:17,203 --> 00:30:21,267
+Kurt Kemple: We got to meet. Uh, so, uh, Contentful, I don't know if you're familiar with them,
+
+566
+00:30:21,267 --> 00:30:23,090
+Kurt Kemple: but, uh, headless CMS company.
+
+567
+00:30:23,800 --> 00:30:28,202
+Kurt Kemple: Um, and, uh, it's very common to pair Gatsby with Contentful.
+
+568
+00:30:28,202 --> 00:30:29,810
+Kurt Kemple: They, they work really well together.
+
+569
+00:30:30,350 --> 00:30:31,637
+Kurt Kemple: Uh, and so we see a lot of that.
+
+570
+00:30:31,637 --> 00:30:35,250
+Kurt Kemple: So anyway, they're, they're located in Berlin, so we got to meet up with them.
+
+571
+00:30:35,250 --> 00:30:37,657
+Kurt Kemple: Uh, we got to meet up with the Prisma team, uh,
+
+572
+00:30:37,657 --> 00:30:39,267
+Kurt Kemple: who I don't know if you're familiar with them,
+
+573
+00:30:39,267 --> 00:30:43,500
+Kurt Kemple: but they do a really nice work, uh, in the GraphQL tooling community as well.
+
+574
+00:30:44,050 --> 00:30:47,620
+Michael Jackson: Yeah, I'm gonna get, I'm gonna get, uh, oh gosh, what's the founder's name?
+
+575
+00:30:48,910 --> 00:30:52,198
+Michael Jackson: Uh, but anyway, I'm gonna get Prisma on the show before too long.
+
+576
+00:30:52,260 --> 00:30:53,310
+Michael Jackson: I've been talking to them.
+
+577
+00:30:54,270 --> 00:30:55,470
+Kurt Kemple: Yeah. Yeah, absolutely.
+
+578
+00:30:55,470 --> 00:31:00,767
+Kurt Kemple: Should they, uh, really stand up smart people. Uh, I love them. Yeah. Uh, yeah.
+
+579
+00:31:00,767 --> 00:31:03,513
+Kurt Kemple: So yeah, so we met with them and then we just got a WeWork,
+
+580
+00:31:03,570 --> 00:31:05,980
+Kurt Kemple: you know, and it was just the 8 of us,
+
+581
+00:31:05,980 --> 00:31:12,770
+Kurt Kemple: uh, in a room, uh, spending, you know, some time, uh, working on, uh, the www site.
+
+582
+00:31:13,010 --> 00:31:14,460
+Kurt Kemple: Gatsbyjs.com.
+
+583
+00:31:15,490 --> 00:31:16,928
+Kurt Kemple: And then doing some other stuff.
+
+584
+00:31:16,928 --> 00:31:19,172
+Kurt Kemple: So like every 3 months, we like to retro the last
+
+585
+00:31:19,172 --> 00:31:22,020
+Kurt Kemple: 3 months and then goal plan for the next 3 months.
+
+586
+00:31:22,020 --> 00:31:24,135
+Kurt Kemple: So, you know, just kind of like taking care of all that
+
+587
+00:31:24,135 --> 00:31:27,260
+Kurt Kemple: stuff that keeps us on track and a healthy remote team.
+
+588
+00:31:28,130 --> 00:31:29,735
+chantastic: So as someone from the outside,
+
+589
+00:31:29,735 --> 00:31:33,076
+chantastic: uh someone who uses Gatsby um and is excited
+
+590
+00:31:33,076 --> 00:31:35,870
+chantastic: to see kind of all this development around it,
+
+591
+00:31:36,120 --> 00:31:40,324
+chantastic: um what are some of the things that um that are on the
+
+592
+00:31:40,324 --> 00:31:44,870
+chantastic: horizon for you that you um see as um things that need to be,
+
+593
+00:31:45,130 --> 00:31:49,740
+chantastic: I guess, fixed, uh created for the first time, uh new features?
+
+594
+00:31:49,760 --> 00:31:51,450
+chantastic: What are some things that you're excited about
+
+595
+00:31:51,620 --> 00:31:54,580
+chantastic: uh for Gatsby and the Gatsby community at large?
+
+596
+00:31:55,333 --> 00:31:57,180
+Kurt Kemple: Oh, that's awesome. Yeah, that's a great question.
+
+597
+00:31:57,180 --> 00:32:01,608
+Kurt Kemple: So the the one thing that I'm most excited about is just the amount of
+
+598
+00:32:01,608 --> 00:32:05,250
+Kurt Kemple: help that we'll now be able to get on the open source project itself.
+
+599
+00:32:05,800 --> 00:32:10,502
+Kurt Kemple: A large uh amount of uh money and time is going into
+
+600
+00:32:10,502 --> 00:32:14,070
+Kurt Kemple: improving the open source project, uh which is awesome.
+
+601
+00:32:14,230 --> 00:32:18,580
+Kurt Kemple: Uh and so, uh yeah, like so is as part of that, there's a few things.
+
+602
+00:32:18,580 --> 00:32:21,490
+Kurt Kemple: We want to get uh way better tooling support.
+
+603
+00:32:22,160 --> 00:32:24,993
+Kurt Kemple: Uh and what I mean by that is uh much like Create React App,
+
+604
+00:32:25,000 --> 00:32:28,563
+Kurt Kemple: like having ESLint uh only you know for like error checking,
+
+605
+00:32:28,563 --> 00:32:29,790
+Kurt Kemple: not really stylistic stuff,
+
+606
+00:32:29,790 --> 00:32:34,854
+Kurt Kemple: but ESLint uh integration, also uh linting your GraphQL schema so that
+
+607
+00:32:34,854 --> 00:32:37,720
+Kurt Kemple: if you try to query for things that don't exist, you can get warnings.
+
+608
+00:32:37,970 --> 00:32:43,580
+Kurt Kemple: Uh but then also exposing that tooling, that schema, ESLint config, Babel config,
+
+609
+00:32:43,730 --> 00:32:48,060
+Kurt Kemple: making it super easy to tie in things like Storybook uh or use like
+
+610
+00:32:48,060 --> 00:32:52,260
+Kurt Kemple: your own ESLint um uh configuration like inline in your editor.
+
+611
+00:32:52,260 --> 00:32:55,528
+Kurt Kemple: So you're getting inline uh warnings instead of having to wait for the
+
+612
+00:32:55,540 --> 00:32:59,700
+Kurt Kemple: terminal or or view it in the webpage like with uh Create React App.
+
+613
+00:32:59,700 --> 00:33:02,680
+Kurt Kemple: So that that's one big thing for me. It's just like improve.
+
+614
+00:33:02,730 --> 00:33:05,409
+Kurt Kemple: Improving the already great developer experience,
+
+615
+00:33:05,409 --> 00:33:09,080
+Kurt Kemple: but trying to really like push it to the very top. Um, yeah.
+
+616
+00:33:09,310 --> 00:33:12,484
+Kurt Kemple: And I think like a big part of that is exposing all the configuration.
+
+617
+00:33:12,484 --> 00:33:17,560
+Kurt Kemple: Right now, it's hard to uh run other things inside of Gatsby.
+
+618
+00:33:17,790 --> 00:33:19,080
+Kurt Kemple: It can get kind of tricky.
+
+619
+00:33:19,750 --> 00:33:22,256
+Kurt Kemple: You know, like setting up good Jest configuration with
+
+620
+00:33:22,256 --> 00:33:25,960
+Kurt Kemple: Gatsby is like a pain because they like fight over Babelrc. So.
+
+621
+00:33:26,190 --> 00:33:29,680
+chantastic: That's really interesting. I I feel like you see this conversation come up a lot,
+
+622
+00:33:29,680 --> 00:33:33,966
+chantastic: the idea of a a project project going from kind of opinionated,
+
+623
+00:33:33,966 --> 00:33:39,055
+chantastic: uh like air quotes, like zero config, um and then kind of developing.
+
+624
+00:33:39,055 --> 00:33:43,364
+chantastic: And we saw this a little bit with, um uh was it Sixty Five kind of turning
+
+625
+00:33:43,364 --> 00:33:47,680
+chantastic: into Babel and kind of its transition from Babel 5 to Babel 6 and Babel 7,
+
+626
+00:33:47,680 --> 00:33:50,737
+chantastic: and it kind of opening up and exposing a lot more
+
+627
+00:33:50,737 --> 00:33:54,695
+chantastic: of its um its internals to to to to the developer.
+
+628
+00:33:54,695 --> 00:33:58,088
+chantastic: Um do you feel like that's a like a pretty good way
+
+629
+00:33:58,088 --> 00:34:02,809
+chantastic: to get a strong start with your open source project?
+
+630
+00:34:02,809 --> 00:34:05,240
+chantastic: So if someone has kind of a pet open source project and they
+
+631
+00:34:05,310 --> 00:34:08,414
+chantastic: kind of want to hit like a Gatsby or Babel level of success,
+
+632
+00:34:08,414 --> 00:34:10,079
+chantastic: like would you recommend the same path to them?
+
+633
+00:34:11,310 --> 00:34:16,027
+Kurt Kemple: So yeah, I mean, it's a really tough uh thing to answer.
+
+634
+00:34:16,027 --> 00:34:20,233
+Kurt Kemple: And I think it it mostly depends, like I guess no difference from a business,
+
+635
+00:34:20,233 --> 00:34:23,360
+Kurt Kemple: but like who's the target audience of your tool?
+
+636
+00:34:23,360 --> 00:34:26,290
+Kurt Kemple: So in the case of Gatsby, uh or something like Babel,
+
+637
+00:34:26,610 --> 00:34:28,575
+Kurt Kemple: it's interesting because they range from very
+
+638
+00:34:28,575 --> 00:34:32,543
+Kurt Kemple: experienced users to very uh inexperienced users, right?
+
+639
+00:34:32,543 --> 00:34:35,579
+Kurt Kemple: Like as someone who's just starting with development,
+
+640
+00:34:35,590 --> 00:34:38,376
+Kurt Kemple: um I could start out trying to use Gatsby to
+
+641
+00:34:38,376 --> 00:34:40,855
+Kurt Kemple: build sites because it's pretty quick and easy.
+
+642
+00:34:40,855 --> 00:34:43,482
+Kurt Kemple: And so for those people, you want zero config.
+
+643
+00:34:43,482 --> 00:34:46,011
+Kurt Kemple: They don't you know they don't want to have to learn the
+
+644
+00:34:46,011 --> 00:34:48,690
+Kurt Kemple: ins and outs of webpack before they can use your tool.
+
+645
+00:34:49,000 --> 00:34:52,750
+Kurt Kemple: So I like to think of what it like what I've been calling sensible defaults.
+
+646
+00:34:53,380 --> 00:34:55,638
+Kurt Kemple: So basically, it's zero config if you want it,
+
+647
+00:34:55,638 --> 00:34:58,333
+Kurt Kemple: but it's just sensible defaults that are overridable.
+
+648
+00:34:58,333 --> 00:35:01,970
+Kurt Kemple: So like what we're going to do is if you have a local .eslintrc,
+
+649
+00:35:02,070 --> 00:35:03,790
+Kurt Kemple: we'll just disable ours, right?
+
+650
+00:35:03,790 --> 00:35:07,690
+Kurt Kemple: You're saying, hey, I'm in charge of the ESLint for this project.
+
+651
+00:35:07,710 --> 00:35:10,294
+Kurt Kemple: You know, I know what I want and what I don't want set,
+
+652
+00:35:10,294 --> 00:35:11,387
+Kurt Kemple: so we're not going to interfere.
+
+653
+00:35:11,460 --> 00:35:13,110
+Kurt Kemple: We'll just get out of your way, get out of your hair.
+
+654
+00:35:13,740 --> 00:35:16,013
+Kurt Kemple: Uh, the second way for more advanced users
+
+655
+00:35:16,013 --> 00:35:18,518
+Kurt Kemple: is because Gatsby has a plugin architecture,
+
+656
+00:35:18,518 --> 00:35:20,230
+Kurt Kemple: you can tie into the webpack config.
+
+657
+00:35:21,660 --> 00:35:27,600
+Kurt Kemple: And so, you know, so advanced users can alter it uh instead of disabling it.
+
+658
+00:35:27,650 --> 00:35:32,844
+Kurt Kemple: And then beginner users, people who are just running, you know, uh gatsby init,
+
+659
+00:35:32,844 --> 00:35:38,300
+Kurt Kemple: right, or creating a new project, you know, they have no development experience.
+
+660
+00:35:38,300 --> 00:35:39,387
+Kurt Kemple: Uh we we see that a lot.
+
+661
+00:35:39,550 --> 00:35:43,510
+Kurt Kemple: We see a lot of people using Gatsby who have never, who don't know what Node is.
+
+662
+00:35:44,170 --> 00:35:48,070
+Kurt Kemple: Uh and so, yeah, so so in that sense, yeah, I think it's there.
+
+663
+00:35:48,070 --> 00:35:49,526
+Kurt Kemple: I think it's a combination of two things. Things.
+
+664
+00:35:49,940 --> 00:35:52,990
+Kurt Kemple: Making sure your defaults are sensible but overridable.
+
+665
+00:35:53,110 --> 00:35:57,510
+Kurt Kemple: And then two, uh if you want to— like if you have a project of that size,
+
+666
+00:35:57,510 --> 00:36:00,670
+Kurt Kemple: notice how Babel and Gatsby both have a plugin architecture.
+
+667
+00:36:00,900 --> 00:36:03,310
+Kurt Kemple: And as much as I hate that, it's like without that,
+
+668
+00:36:03,710 --> 00:36:05,790
+Kurt Kemple: you end up in this world where you're just kind of like
+
+669
+00:36:06,950 --> 00:36:09,630
+Kurt Kemple: adding all these one-offs to solve people's problems.
+
+670
+00:36:09,760 --> 00:36:10,148
+chantastic: Yes.
+
+671
+00:36:10,148 --> 00:36:12,687
+Kurt Kemple: Uh or or you're over-configuring.
+
+672
+00:36:12,687 --> 00:36:15,510
+Kurt Kemple: Like like you have this really complicated config.
+
+673
+00:36:15,510 --> 00:36:18,096
+Kurt Kemple: Like back in the world of like jQuery plugins that would
+
+674
+00:36:18,096 --> 00:36:21,460
+Kurt Kemple: have like like a literal page of options, you know.
+
+675
+00:36:23,930 --> 00:36:24,940
+Kurt Kemple: Yeah, but it's tough.
+
+676
+00:36:25,080 --> 00:36:27,740
+Kurt Kemple: But I definitely say, yeah, you have to make things overridable,
+
+677
+00:36:27,740 --> 00:36:29,057
+Kurt Kemple: especially if you're in the tooling world,
+
+678
+00:36:29,057 --> 00:36:31,134
+Kurt Kemple: because everybody's tooling and,
+
+679
+00:36:31,134 --> 00:36:35,540
+Kurt Kemple: and infrastructure and processes and workflows are different.
+
+680
+00:36:36,760 --> 00:36:41,637
+Kurt Kemple: Yeah, show me two teams, yeah, that have the same workflow, I'll lose it.
+
+681
+00:36:41,637 --> 00:36:45,810
+Michael Jackson: Yeah, there was a, there was a tool for
+
+682
+00:36:47,120 --> 00:36:51,356
+Michael Jackson: create-react-app that was like, uh,
+
+683
+00:36:51,356 --> 00:36:55,410
+Michael Jackson: that would basically just like open it up and expose its webpack config.
+
+684
+00:36:55,410 --> 00:36:57,450
+Michael Jackson: Do either of you know what that's called? It was something like-
+
+685
+00:36:57,520 --> 00:36:58,252
+chantastic: it's like,
+
+686
+00:36:58,252 --> 00:37:01,437
+Kurt Kemple: yeah, isn't that React Custom Scripts?
+
+687
+00:37:01,437 --> 00:37:05,275
+Kurt Kemple: So there's React Scripts and then like React Custom Scripts or something.
+
+688
+00:37:05,275 --> 00:37:08,976
+Michael Jackson: Oh, is there? Yeah, that's not the one I was thinking of, but, but yeah,
+
+689
+00:37:08,976 --> 00:37:11,261
+Michael Jackson: it's this, but it's the same kind of idea, right?
+
+690
+00:37:11,261 --> 00:37:17,869
+Michael Jackson: It was like a, uh But yeah, it was, it was, uh, I, I think the, the, you know, the,
+
+691
+00:37:17,880 --> 00:37:22,590
+Michael Jackson: the goal of zero config is an admirable goal,
+
+692
+00:37:23,270 --> 00:37:27,415
+Michael Jackson: but it's so, so hard to actually get there.
+
+693
+00:37:27,415 --> 00:37:30,207
+Michael Jackson: It's, uh, like, especially like you said,
+
+694
+00:37:30,207 --> 00:37:32,447
+Michael Jackson: especially when you're building tooling, you know,
+
+695
+00:37:32,447 --> 00:37:35,339
+Michael Jackson: it's- everybody's got slightly different needs and
+
+696
+00:37:35,339 --> 00:37:37,521
+Michael Jackson: they need to plug in and tweak this little piece.
+
+697
+00:37:37,521 --> 00:37:41,140
+Michael Jackson: So, but at the same time, a plugin architecture Like a
+
+698
+00:37:41,160 --> 00:37:44,610
+Michael Jackson: good plugin architecture is also very tricky to build.
+
+699
+00:37:45,050 --> 00:37:50,437
+Michael Jackson: Like I haven't actually seen uh many
+
+700
+00:37:50,437 --> 00:37:52,130
+Michael Jackson: examples that I really, really like.
+
+701
+00:37:52,190 --> 00:37:56,770
+Michael Jackson: We we were saved from doing that in React Router when we decided that, you know,
+
+702
+00:37:57,030 --> 00:37:59,983
+Michael Jackson: because we were starting to like develop a plugin
+
+703
+00:37:59,983 --> 00:38:02,049
+Michael Jackson: architecture for React Router and we were like,
+
+704
+00:38:02,049 --> 00:38:05,730
+Michael Jackson: wait a minute, React React already lets us,
+
+705
+00:38:05,890 --> 00:38:07,590
+Michael Jackson: because these are just components, right?
+
+706
+00:38:07,590 --> 00:38:11,040
+Michael Jackson: So so what if our whole router was just components?
+
+707
+00:38:11,500 --> 00:38:11,750
+Kurt Kemple: Yeah.
+
+708
+00:38:11,970 --> 00:38:16,151
+Michael Jackson: And then, uh, and then anybody who wants to quote-unquote plug in to
+
+709
+00:38:16,151 --> 00:38:20,729
+Michael Jackson: the router can just wrap our components with their own components,
+
+710
+00:38:20,729 --> 00:38:23,971
+Michael Jackson: and then, and then they can do whatever custom stuff they want, right?
+
+711
+00:38:23,971 --> 00:38:26,003
+Michael Jackson: So if they're doing code splitting or whatever.
+
+712
+00:38:26,003 --> 00:38:28,307
+Michael Jackson: And so that was, I think, the thing that saved us, is we,
+
+713
+00:38:28,307 --> 00:38:31,409
+Michael Jackson: instead of building a plugin architecture, we were a React library,
+
+714
+00:38:31,409 --> 00:38:34,869
+Michael Jackson: so we just built React components and said components
+
+715
+00:38:34,869 --> 00:38:37,342
+Michael Jackson: are your That's your- that's our plugin architecture.
+
+716
+00:38:37,342 --> 00:38:40,581
+Michael Jackson: That's our- that's the- that's the common language that we all speak, right?
+
+717
+00:38:40,581 --> 00:38:42,700
+chantastic: Components are my plugin architecture.
+
+718
+00:38:43,340 --> 00:38:44,950
+Michael Jackson: Yeah, yeah, yeah.
+
+719
+00:38:44,980 --> 00:38:46,766
+Michael Jackson: But, uh, but obviously when you're, you know,
+
+720
+00:38:46,766 --> 00:38:48,500
+Michael Jackson: you're- you're building a tool basically that
+
+721
+00:38:48,500 --> 00:38:51,556
+Michael Jackson: runs on- on Node like a webpack or Gatsby,
+
+722
+00:38:51,556 --> 00:38:55,810
+Michael Jackson: what you're doing, uh, you- you can't just- can't just do that.
+
+723
+00:38:55,885 --> 00:38:58,572
+Michael Jackson: I would- I mean, I assume there's a lot more constraints
+
+724
+00:38:58,572 --> 00:39:00,590
+Michael Jackson: that you guys are working with that we didn't have. So
+
+725
+00:39:00,820 --> 00:39:02,717
+Kurt Kemple: yeah, there's quite a few constraints,
+
+726
+00:39:02,717 --> 00:39:06,310
+Kurt Kemple: and the weirdest part is it's actually honestly a 3-part process.
+
+727
+00:39:07,340 --> 00:39:09,977
+Kurt Kemple: So you have like the the Node part,
+
+728
+00:39:09,977 --> 00:39:12,590
+Kurt Kemple: which is the initial part that's gonna pull in the data,
+
+729
+00:39:12,590 --> 00:39:15,510
+Kurt Kemple: do the data transforms and all that, and you can tie into that.
+
+730
+00:39:16,020 --> 00:39:18,421
+Kurt Kemple: Then you have the server-side rendering part,
+
+731
+00:39:18,421 --> 00:39:21,977
+Kurt Kemple: which is what actually renders the HTML or you know
+
+732
+00:39:21,977 --> 00:39:25,910
+Kurt Kemple: React to HTML uh in a in a Node process, right?
+
+733
+00:39:25,930 --> 00:39:27,270
+Kurt Kemple: So that's the server-side rendering.
+
+734
+00:39:27,420 --> 00:39:31,620
+Kurt Kemple: But then you also have the browser hook-in, because you know once the client loads,
+
+735
+00:39:31,620 --> 00:39:35,050
+Kurt Kemple: it's just a React app and you might also want to control things like
+
+736
+00:39:35,050 --> 00:39:38,163
+Kurt Kemple: injecting scripts you need into the head or things like that, right?
+
+737
+00:39:38,163 --> 00:39:42,087
+Kurt Kemple: Like, um, uh, or the body or wherever you you decide to put them.
+
+738
+00:39:42,087 --> 00:39:43,923
+Kurt Kemple: But yeah, point being that, uh, yes,
+
+739
+00:39:43,923 --> 00:39:46,950
+Kurt Kemple: there's a lot of different places where you need to tie in.
+
+740
+00:39:47,110 --> 00:39:50,050
+Kurt Kemple: Um, and so yeah, yeah, it gets it gets tough.
+
+741
+00:39:50,050 --> 00:39:51,191
+Kurt Kemple: And I agree with you there.
+
+742
+00:39:51,191 --> 00:39:55,830
+Kurt Kemple: I haven't yet to really see a plugin system, um, that,
+
+743
+00:39:56,230 --> 00:40:01,270
+Kurt Kemple: you know, one one that I really don't dislike is hapi, hapi.js.
+
+744
+00:40:01,990 --> 00:40:04,634
+Kurt Kemple: They have a decent, uh, plugin architecture. I really like it.
+
+745
+00:40:04,634 --> 00:40:07,050
+Kurt Kemple: And, uh, Gatsby is nice too, but, you know,
+
+746
+00:40:07,080 --> 00:40:08,470
+Kurt Kemple: honestly, it could use some improvements,
+
+747
+00:40:08,500 --> 00:40:12,450
+Kurt Kemple: which is getting a few of in V2, which is coming soon, by the way.
+
+748
+00:40:12,580 --> 00:40:14,260
+Kurt Kemple: Gatsby V2 coming very soon.
+
+749
+00:40:14,340 --> 00:40:18,200
+chantastic: What are some of the things that we can expect, uh, in Gatsby V2?
+
+750
+00:40:19,410 --> 00:40:21,183
+Kurt Kemple: Yeah, uh, also a great question.
+
+751
+00:40:21,183 --> 00:40:23,210
+Kurt Kemple: Mike, did you have something quick before I answer that?
+
+752
+00:40:23,550 --> 00:40:26,730
+Michael Jackson: Yeah, no, I was just- I was just gonna say, uh, one of the things,
+
+753
+00:40:26,730 --> 00:40:30,689
+Michael Jackson: just a little bit more on the on the topic that we were talking about.
+
+754
+00:40:30,689 --> 00:40:35,398
+Michael Jackson: I was just gonna say, um, I think, like,
+
+755
+00:40:35,398 --> 00:40:41,360
+Michael Jackson: I wonder what it would look like to build a static site generator,
+
+756
+00:40:42,270 --> 00:40:48,130
+Michael Jackson: um, including all of the configuration and everything just as React components.
+
+757
+00:40:48,560 --> 00:40:49,210
+Michael Jackson: Like, it's-
+
+758
+00:40:49,410 --> 00:40:49,876
+Kurt Kemple: oh, I see.
+
+759
+00:40:49,876 --> 00:40:51,940
+Michael Jackson: Yeah. And well, it's, and it's kind of a weird thought, but,
+
+760
+00:40:52,000 --> 00:40:56,440
+Michael Jackson: but like, I was experimenting the other day with building, um,
+
+761
+00:40:57,880 --> 00:41:01,342
+Michael Jackson: So, so like currently when you're configuring servers for the cloud,
+
+762
+00:41:01,342 --> 00:41:03,813
+Michael Jackson: like the current standard is Kubernetes, right?
+
+763
+00:41:03,813 --> 00:41:05,430
+Michael Jackson: When it's all just YAML files.
+
+764
+00:41:05,430 --> 00:41:11,116
+Michael Jackson: And honestly, you look at a YAML file and it's, uh, you know,
+
+765
+00:41:11,116 --> 00:41:15,480
+Michael Jackson: it it you could you could do the same thing in JSX, right?
+
+766
+00:41:15,480 --> 00:41:17,960
+Michael Jackson: I mean, YAML is is the new XML.
+
+767
+00:41:18,150 --> 00:41:22,000
+Michael Jackson: JSX is basically just like an XML syntax on top of JavaScript.
+
+768
+00:41:22,670 --> 00:41:25,277
+Michael Jackson: And and in that case, you're not you're not building
+
+769
+00:41:25,277 --> 00:41:27,740
+Michael Jackson: these components and running them in the browser.
+
+770
+00:41:28,310 --> 00:41:33,047
+Michael Jackson: You're um you're really just interpreting the components as if they were XML,
+
+771
+00:41:33,047 --> 00:41:35,695
+Michael Jackson: as if they were XML configuration, you know.
+
+772
+00:41:35,695 --> 00:41:39,183
+Michael Jackson: It's I don't know, it's just kind of a it's just kind of a thought that I had.
+
+773
+00:41:39,183 --> 00:41:43,200
+Michael Jackson: Like, what if what if everything was just JSX?
+
+774
+00:41:44,150 --> 00:41:45,373
+Kurt Kemple: Well, you could do that, right?
+
+775
+00:41:45,380 --> 00:41:47,133
+Kurt Kemple: Because it's just the DSL, right?
+
+776
+00:41:47,133 --> 00:41:49,259
+Kurt Kemple: Like just like YAML is, you know. Yeah.
+
+777
+00:41:49,259 --> 00:41:51,018
+Kurt Kemple: You're just describing something. And
+
+778
+00:41:51,018 --> 00:41:53,400
+Michael Jackson: then And then plugging into your system
+
+779
+00:41:54,180 --> 00:41:58,200
+Michael Jackson: is as easy as uh create a component.
+
+780
+00:41:58,890 --> 00:41:59,090
+Kurt Kemple: Yeah.
+
+781
+00:41:59,660 --> 00:42:00,130
+Michael Jackson: Right?
+
+782
+00:42:00,130 --> 00:42:05,990
+Michael Jackson: Which which I think is, again, like that's the that's the uh that's the that's
+
+783
+00:42:05,990 --> 00:42:10,330
+Michael Jackson: the quote unquote plugin architecture that we decided on for React Router.
+
+784
+00:42:10,330 --> 00:42:12,755
+Michael Jackson: And it's worked pretty well for us so far because we don't
+
+785
+00:42:12,755 --> 00:42:19,540
+Michael Jackson: we we found ourselves like um like scenario solving right?
+
+786
+00:42:19,560 --> 00:42:22,680
+Michael Jackson: For every single use case, somebody would come to us and say,
+
+787
+00:42:22,680 --> 00:42:25,680
+Michael Jackson: I need to do X. Oh, okay, well, let's give you a little bit of API.
+
+788
+00:42:25,680 --> 00:42:29,280
+Michael Jackson: I need to do Y. Okay, well, let's give you another little piece of API.
+
+789
+00:42:29,590 --> 00:42:36,176
+Michael Jackson: But, uh, but if, if, if the component model really is complete, which, uh,
+
+790
+00:42:36,176 --> 00:42:38,893
+Michael Jackson: which so far I have found that to be the case
+
+791
+00:42:38,893 --> 00:42:41,240
+Michael Jackson: in my like 3+ years of working with React,
+
+792
+00:42:41,300 --> 00:42:42,880
+Michael Jackson: if the component model really is complete,
+
+793
+00:42:43,340 --> 00:42:46,640
+Michael Jackson: maybe we could model other kinds of problems with that same,
+
+794
+00:42:47,260 --> 00:42:49,260
+Michael Jackson: with that same, with those same building blocks, you know.
+
+795
+00:42:49,284 --> 00:42:52,860
+chantastic: Well, it does definitely seem interesting for a project like Gatsby where,
+
+796
+00:42:52,890 --> 00:42:57,338
+chantastic: um, like it it would match- there's a lot of cohesion with the, uh,
+
+797
+00:42:57,338 --> 00:43:04,273
+chantastic: kind of JSX as kind of the, the main building block of a Gatsby site, or sorry,
+
+798
+00:43:04,273 --> 00:43:07,665
+chantastic: like React components is the main, uh, building block of a Gatsby site.
+
+799
+00:43:07,665 --> 00:43:12,220
+chantastic: So to be able to kind of have that, uh, be able to use similar tactics, uh,
+
+800
+00:43:12,220 --> 00:43:15,220
+chantastic: when configuring your app, um, that does sound like kind of an interesting idea.
+
+801
+00:43:16,190 --> 00:43:16,594
+Michael Jackson: Yeah.
+
+802
+00:43:16,594 --> 00:43:18,602
+Kurt Kemple: It absolutely does sound interesting.
+
+803
+00:43:18,602 --> 00:43:21,318
+Kurt Kemple: It doesn't even sound too much different than Proton,
+
+804
+00:43:21,318 --> 00:43:27,180
+Kurt Kemple: which is the uh um React component-based Electron runner.
+
+805
+00:43:27,180 --> 00:43:29,540
+Michael Jackson: Yeah, I saw that thing. Yeah, I saw that thing.
+
+806
+00:43:30,140 --> 00:43:34,130
+Kurt Kemple: Yeah, so, you know, that like there definitely is a world um where,
+
+807
+00:43:34,130 --> 00:43:36,643
+Kurt Kemple: you know, I think that that makes a lot of sense.
+
+808
+00:43:36,643 --> 00:43:40,075
+Kurt Kemple: Uh the more things that move to components, I also think is better.
+
+809
+00:43:40,075 --> 00:43:41,854
+Kurt Kemple: You'll get no argument from me if you watch
+
+810
+00:43:41,854 --> 00:43:44,426
+Kurt Kemple: my React Europe talk on universal components.
+
+811
+00:43:44,426 --> 00:43:48,453
+Kurt Kemple: I go into a lot about how It improved communication.
+
+812
+00:43:48,453 --> 00:43:52,689
+Kurt Kemple: Um, just getting design thinking in components and product thinking in components
+
+813
+00:43:52,689 --> 00:43:58,120
+Kurt Kemple: and QA thinking in components improved our our workflows and processes greatly.
+
+814
+00:43:58,330 --> 00:44:00,040
+Kurt Kemple: Got us all speaking the same language.
+
+815
+00:44:02,040 --> 00:44:06,496
+Michael Jackson: Awesome. Well, hey, Kurt, it has been— uh, we should probably wrap this up,
+
+816
+00:44:06,496 --> 00:44:09,640
+Michael Jackson: but it has been an absolute pleasure having you on the podcast today.
+
+817
+00:44:09,760 --> 00:44:14,400
+Michael Jackson: Uh, for those of you who don't who do not know, Kurt Kurt, uh, he,
+
+818
+00:44:14,400 --> 00:44:17,520
+Michael Jackson: uh, well, we talked a little bit about the move right now, but Kurt,
+
+819
+00:44:17,700 --> 00:44:22,511
+Michael Jackson: uh, has has joined us at a, probably at a time where I would have
+
+820
+00:44:22,511 --> 00:44:25,302
+Michael Jackson: opted to not be on the podcast because he's moving right now.
+
+821
+00:44:25,302 --> 00:44:27,230
+Michael Jackson: And so he's slept on an air mattress last night
+
+822
+00:44:27,230 --> 00:44:29,070
+Michael Jackson: and his house is kind of all in disarray,
+
+823
+00:44:29,070 --> 00:44:30,573
+Michael Jackson: but he joined us on the podcast.
+
+824
+00:44:30,573 --> 00:44:35,060
+Michael Jackson: So my most sincere thanks to Kurt, uh, for joining us today.
+
+825
+00:44:35,520 --> 00:44:37,900
+Michael Jackson: Um, I just got one last question for you, Kurt,
+
+826
+00:44:37,930 --> 00:44:41,740
+Michael Jackson: and this is the same last question that I put to everybody that we have on the show.
+
+827
+00:44:42,510 --> 00:44:48,820
+Michael Jackson: And that is, uh, what are you excited about right now in the React space?
+
+828
+00:44:48,820 --> 00:44:50,980
+Michael Jackson: Or maybe a different way to say it is,
+
+829
+00:44:50,980 --> 00:44:54,170
+Michael Jackson: who is doing awesome stuff and maybe you
+
+830
+00:44:54,170 --> 00:44:56,140
+Michael Jackson: don't think they're getting enough attention?
+
+831
+00:44:56,250 --> 00:44:57,552
+Michael Jackson: You you mentioned Proton.
+
+832
+00:44:57,552 --> 00:45:00,136
+Michael Jackson: I'm I'm super stoked about uh Proton, by the way.
+
+833
+00:45:00,136 --> 00:45:01,340
+Michael Jackson: I want to get them on the show.
+
+834
+00:45:01,450 --> 00:45:05,500
+Michael Jackson: Any other ideas for uh people who are doing awesome stuff who aren't getting
+
+835
+00:45:05,780 --> 00:45:08,470
+Michael Jackson: getting who aren't getting talked about as much as you think they should
+
+836
+00:45:09,400 --> 00:45:10,317
+Kurt Kemple: Yeah, absolutely.
+
+837
+00:45:10,317 --> 00:45:14,790
+Kurt Kemple: I think that there's uh two projects that I'm watching super closely right now.
+
+838
+00:45:15,070 --> 00:45:19,430
+Kurt Kemple: Uh the first one is by uh Vincent Riemer and it's React Native DOM.
+
+839
+00:45:20,380 --> 00:45:24,710
+Kurt Kemple: Uh and so this is a really interesting um project that uh is—
+
+840
+00:45:25,840 --> 00:45:30,070
+Kurt Kemple: I I don't want to say competitor, but in the same space as React Native Web.
+
+841
+00:45:30,620 --> 00:45:35,310
+Kurt Kemple: Uh and essentially it's uh a way to use React Native APIs
+
+842
+00:45:35,310 --> 00:45:38,560
+Kurt Kemple: and this time now even the underlying React Native code.
+
+843
+00:45:39,160 --> 00:45:42,720
+Kurt Kemple: And libraries and uh applying that to the web and running it.
+
+844
+00:45:43,190 --> 00:45:47,280
+Kurt Kemple: So it's it's very interesting that it adopts the two-thread model uh and does
+
+845
+00:45:48,120 --> 00:45:50,800
+Kurt Kemple: basically all of the processing in web workers
+
+846
+00:45:51,360 --> 00:45:53,920
+Kurt Kemple: uh and just uses the UI for rendering.
+
+847
+00:45:53,990 --> 00:45:58,759
+Kurt Kemple: Uh and they've been uh he's been able to recreate a ton of the APIs so far.
+
+848
+00:45:58,759 --> 00:46:02,400
+Kurt Kemple: He's been working on this for about a year, but just announced it at React Europe.
+
+849
+00:46:02,620 --> 00:46:05,443
+Kurt Kemple: Uh and I think it's one to watch closely for anybody
+
+850
+00:46:05,443 --> 00:46:08,640
+Kurt Kemple: who's interested in uh multiple platform targeting,
+
+851
+00:46:08,640 --> 00:46:11,394
+Kurt Kemple: universal components, components, uh anything like that.
+
+852
+00:46:11,394 --> 00:46:14,100
+Kurt Kemple: It's definitely uh something to keep an eye on.
+
+853
+00:46:14,970 --> 00:46:19,193
+Kurt Kemple: Uh and the second one is actually by uh Devin Abbott,
+
+854
+00:46:19,193 --> 00:46:21,460
+Kurt Kemple: who is working at Airbnb currently.
+
+855
+00:46:21,900 --> 00:46:23,860
+Kurt Kemple: Uh and it's a project called Lona.
+
+856
+00:46:24,140 --> 00:46:29,360
+Kurt Kemple: Uh and so uh Lona is really a tool for like defining your design system.
+
+857
+00:46:29,360 --> 00:46:30,740
+Kurt Kemple: So it's like a a GUI.
+
+858
+00:46:31,270 --> 00:46:34,480
+Kurt Kemple: Uh I guess you could kind of compare it to like Sketch
+
+859
+00:46:34,480 --> 00:46:38,332
+Kurt Kemple: or uh maybe like xBuilder or something like combined.
+
+860
+00:46:38,332 --> 00:46:42,380
+Kurt Kemple: Uh but essentially you design your components
+
+861
+00:46:42,430 --> 00:46:45,250
+Kurt Kemple: in the design tool and it exports the code,
+
+862
+00:46:45,390 --> 00:46:47,877
+Kurt Kemple: like React code or something like that.
+
+863
+00:46:47,877 --> 00:46:48,970
+Kurt Kemple: Uh, from what I've seen,
+
+864
+00:46:48,970 --> 00:46:54,510
+Kurt Kemple: this one uh uh is by far um what I feel to be the most promising.
+
+865
+00:46:54,510 --> 00:46:57,142
+Kurt Kemple: And having worked with universal components,
+
+866
+00:46:57,142 --> 00:47:02,238
+Kurt Kemple: one of the biggest pain points was getting the components back to the designers,
+
+867
+00:47:02,238 --> 00:47:05,970
+Kurt Kemple: like getting the components we're using into Sketch is a huge pain point.
+
+868
+00:47:06,620 --> 00:47:09,110
+Kurt Kemple: And when you think about it, that's not unidirectional, right?
+
+869
+00:47:09,110 --> 00:47:10,710
+Kurt Kemple: That's like a two-way data flow.
+
+870
+00:47:11,960 --> 00:47:16,644
+Kurt Kemple: But using Lona creates a unidirectional like component flow, right?
+
+871
+00:47:16,644 --> 00:47:18,167
+Kurt Kemple: Like design designs them,
+
+872
+00:47:18,167 --> 00:47:21,510
+Kurt Kemple: but what they're actually designing is the actual component output.
+
+873
+00:47:22,220 --> 00:47:25,050
+Kurt Kemple: So it's very interesting and promising.
+
+874
+00:47:25,050 --> 00:47:26,537
+Kurt Kemple: And it's on GitHub.
+
+875
+00:47:26,537 --> 00:47:30,725
+Kurt Kemple: It's under Airbnb/Lona, L-O-N-A.
+
+876
+00:47:30,725 --> 00:47:32,868
+Kurt Kemple: But yeah, I would definitely check it out.
+
+877
+00:47:32,868 --> 00:47:34,114
+Kurt Kemple: It's very cool.
+
+878
+00:47:34,114 --> 00:47:37,880
+Kurt Kemple: Those are really the two things that are most interesting to me right now.
+
+879
+00:47:38,210 --> 00:47:40,373
+Michael Jackson: Dude, those are both excellent recommendations.
+
+880
+00:47:40,373 --> 00:47:46,280
+Michael Jackson: You know, um, that Lona project, I hadn't actually heard about that, um,
+
+881
+00:47:46,440 --> 00:47:49,088
+Michael Jackson: which is why I ask smart people like you to come on the
+
+882
+00:47:49,088 --> 00:47:51,480
+Michael Jackson: podcast and tell me about stuff that you're interested in.
+
+883
+00:47:51,680 --> 00:47:58,420
+Michael Jackson: Um, but that, that project is what I thought React Sketch App was.
+
+884
+00:47:58,860 --> 00:48:01,538
+Michael Jackson: There was a, there was a project from like a couple years back,
+
+885
+00:48:01,538 --> 00:48:06,014
+Michael Jackson: again out of Airbnb, called I think it was called React Sketch or Sketch React.
+
+886
+00:48:06,170 --> 00:48:08,000
+Kurt Kemple: Yeah, React Sketch App. Yeah, that's the one.
+
+887
+00:48:08,350 --> 00:48:12,106
+Michael Jackson: And I thought I thought that that is what- I thought that
+
+888
+00:48:12,106 --> 00:48:15,160
+Michael Jackson: it was you draw stuff in Sketch and you generate the code,
+
+889
+00:48:15,660 --> 00:48:18,451
+Michael Jackson: um but the the actually it was like the inverse.
+
+890
+00:48:18,451 --> 00:48:21,570
+Michael Jackson: You write the code and then it and then it creates the Sketch files.
+
+891
+00:48:21,670 --> 00:48:28,293
+Michael Jackson: So this thing, this Lona thing, I think is um is what I was what I was what I kind
+
+892
+00:48:28,293 --> 00:48:34,067
+Michael Jackson: of thought that was and what I think is What I think is probably the right uh flow.
+
+893
+00:48:34,067 --> 00:48:37,899
+Michael Jackson: Or at least the the flow that to me sounds sounds kind of interesting.
+
+894
+00:48:37,899 --> 00:48:40,060
+Michael Jackson: So um so thank you for bringing that one up.
+
+895
+00:48:40,550 --> 00:48:44,456
+Kurt Kemple: Oh, yeah. No problem. Yeah, it's something that uh not only am I watching closely,
+
+896
+00:48:44,500 --> 00:48:46,558
+Kurt Kemple: but um as soon as I get moved and settled,
+
+897
+00:48:46,558 --> 00:48:48,799
+Kurt Kemple: I plan to start diving in and contributing to.
+
+898
+00:48:48,810 --> 00:48:52,866
+Kurt Kemple: Uh from all my experience with working on universal components,
+
+899
+00:48:52,866 --> 00:48:56,597
+Kurt Kemple: uh I I see that as the only possible future that
+
+900
+00:48:56,597 --> 00:48:59,649
+Kurt Kemple: can improve process and workflow around that.
+
+901
+00:48:59,649 --> 00:49:02,260
+Kurt Kemple: And I mean, it's just having one source of truth
+
+902
+00:49:02,260 --> 00:49:04,740
+Kurt Kemple: created by the people who should be creating it.
+
+903
+00:49:05,390 --> 00:49:09,410
+Kurt Kemple: Uh, and then engineers uh just get to pick it like a UI library, right?
+
+904
+00:49:09,410 --> 00:49:12,920
+Kurt Kemple: It's like bringing React Bootstrap or something in uh to your project.
+
+905
+00:49:13,390 --> 00:49:14,660
+Kurt Kemple: So it's pretty nice.
+
+906
+00:49:16,090 --> 00:49:16,660
+Michael Jackson: Awesome.
+
+907
+00:49:16,810 --> 00:49:20,580
+Michael Jackson: Well, hey, Kurt Kemple, it is an absolute pleasure to have you on the podcast, sir.
+
+908
+00:49:20,730 --> 00:49:25,575
+Michael Jackson: And uh congratulations on all the the uh all the big you know,
+
+909
+00:49:25,575 --> 00:49:29,540
+Michael Jackson: you you new job, new house, lots of big things happening for you lately.
+
+910
+00:49:29,540 --> 00:49:32,400
+Michael Jackson: So huge congratulations for uh for all the strides you're making.
+
+911
+00:49:32,400 --> 00:49:34,520
+Michael Jackson: And uh again, thank you for joining us.
+
+912
+00:49:34,830 --> 00:49:38,200
+Michael Jackson: We will see you again next week on another
+
+913
+00:49:38,200 --> 00:49:40,744
+Michael Jackson: episode of the React Podcast, so don't miss it.
+
+914
+00:49:40,744 --> 00:49:43,000
+Michael Jackson: And uh goodbye for now.

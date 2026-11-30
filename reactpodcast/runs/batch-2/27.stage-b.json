@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "543aae8613ca1d35d334369a609920f22e2c45083006ff87126fb0d74b540336",
+ "cacheKey": "4106e4fbc651a1c2dd9655db5ff9dbac6cf683ce39a71b32fd0c95a9c7316b30",
  "seeds": [
   "Michael Jackson",
   "Sebastian Markbåge",
@@ -46,18 +46,18 @@
  "evidence": "Title: 27: React Today and Tomorrow with the React Core Team\n\nEpisode notes:\nThe React core team sits down with Michael Jackson to discuss React today and tomorrow. They talk Concurrent Mode, Suspense, Hooks, the new profiler tab, scheduling in the browser, React Fire, React Fusion, becoming more framework-y, appearing less JavaScript-y, and why you shouldn’t worry about the second argument of useEffect.\nFeaturing\nSebastian Markbåge — Twitter , GitHub , Medium\nSophie Alpert — Twitter , GitHub , Website\nDan Abramov — Twitter , GitHub , Medium\nAndrew Clark — Twitter , GitHub\nBrian Vaughn — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nLinks\nReact v16.6.0: lazy, memo and contextType\nReact Hooks\nReact Dev Tools\nReact Fire\nPrepack\n\nDescription:\nThe React core team sits down with Michael Jackson to discuss React today and tomorrow. They talk Concurrent Mode, Suspense, Hooks, the new profiler tab, scheduling in the browser, React Fire, React Fusion, becoming more framework-y, appearing less JavaScript-y, and why you shouldn’t worry about the second argument of useEffect.",
  "estimate": {
   "chunks": 4,
-  "inputTokens": 24625,
-  "outputTokens": 2831,
-  "usd": 0.1551,
-  "basis": "observed (22 runs)"
+  "inputTokens": 24594,
+  "outputTokens": 2793,
+  "usd": 0.1542,
+  "basis": "observed (23 runs)"
  },
  "usage": {
-  "input": 33434,
-  "output": 1967,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1731,
- "runMs": 38127,
+ "costUsd": 0,
+ "runMs": 2823,
  "calls": [
   {
    "chunk": 0,
@@ -288,18 +288,24 @@
    "segment": 142,
    "ms": 2818736,
    "time": "00:46:58",
-   "speaker": "Michael Jackson",
+   "speaker": "Speaker A",
    "words": "userById and inMount",
    "note": "Likely 'in componentDidMount' or 'in didMount'; unclear from text.",
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T18:45:50.443Z",
+ "createdAt": "2026-11-30T20:51:25.669Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
   "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "bd4c34f6b3ce46ef319d8ece408ff2dc83e3f8eff7d7d79069aad599440f4952",
+  "from": "proposals",
+  "originalCostUsd": 0.1731,
+  "originalCreatedAt": "2026-11-30T18:45:48.120Z"
  }
 }

@@ -1,0 +1,2577 @@
+WEBVTT
+
+1
+00:00:06.740 --> 00:00:11.670
+<v Michael Jackson>This episode of the React Podcast is brought to you by ReactTraining.com.
+
+2
+00:00:11.670 --> 00:00:14.080
+<v Michael Jackson>In-person, hands-on training for development
+
+3
+00:00:14.080 --> 00:00:17.230
+<v Michael Jackson>teams from React community leaders and experts.
+
+4
+00:00:17.380 --> 00:00:20.670
+<v Michael Jackson>Visit ReactTraining.com to learn more.
+
+5
+00:00:25.060 --> 00:00:29.149
+<v Michael Jackson>Hello, everybody, and welcome back to another exciting episode of the React Podcast.
+
+6
+00:00:29.149 --> 00:00:32.810
+<v Michael Jackson>I'm your host, Michael Jackson, here with my co-hosts, Mr. Michael Chan.
+
+7
+00:00:33.240 --> 00:00:34.090
+<v chantastic>Hello, everyone.
+
+8
+00:00:35.550 --> 00:00:39.671
+<v Michael Jackson>I was, I was waiting for the "oh" there because you said like, "Hello, everybody."
+
+9
+00:00:39.671 --> 00:00:43.240
+<v Michael Jackson>I was, I was, I was like, "Oh, what's he gonna say? This is exciting."
+
+10
+00:00:44.960 --> 00:00:49.290
+<v Michael Jackson>And we are here with a very special guest, Ms. Shirley Wu.
+
+11
+00:00:49.840 --> 00:00:51.130
+<v Shirley Wu>Hello, I'm Shirley.
+
+12
+00:00:51.140 --> 00:00:52.890
+<v Shirley Wu>Thank you so much for having me.
+
+13
+00:00:53.540 --> 00:00:55.720
+<v Michael Jackson>Awesome. Welcome to the React Podcast, Shirley.
+
+14
+00:00:56.180 --> 00:00:58.750
+<v Michael Jackson>Uh, in case you are not familiar with Shirley's work,
+
+15
+00:00:58.790 --> 00:01:02.902
+<v Michael Jackson>Shirley is an independent uh software developer.
+
+16
+00:01:02.902 --> 00:01:04.730
+<v Michael Jackson>She's uh very talented.
+
+17
+00:01:04.730 --> 00:01:09.679
+<v Michael Jackson>She's got a passion, a real passion for doing data viz stuff.
+
+18
+00:01:09.679 --> 00:01:13.430
+<v Michael Jackson>So you may have seen her uh at a conference uh somewhere.
+
+19
+00:01:13.430 --> 00:01:15.680
+<v Michael Jackson>She was at React Rally last year.
+
+20
+00:01:16.030 --> 00:01:21.754
+<v Michael Jackson>Um she was also at— um there was a conference earlier this year, right, Shirley?
+
+21
+00:01:21.754 --> 00:01:24.450
+<v Michael Jackson>You were in in in January, you spoke.
+
+22
+00:01:25.470 --> 00:01:31.369
+<v Shirley Wu>Um I was, so in January I was at JSConf Asia in Singapore. That's right.
+
+23
+00:01:31.700 --> 00:01:32.108
+<v Michael Jackson>That's right.
+
+24
+00:01:32.108 --> 00:01:35.083
+<v Shirley Wu>And they put us up in the Shangri-La and I-
+
+25
+00:01:35.083 --> 00:01:35.820
+<v chantastic>No way.
+
+26
+00:01:36.050 --> 00:01:40.300
+<v Shirley Wu>Yeah. I don't know what to do with life anymore.
+
+27
+00:01:41.460 --> 00:01:44.140
+<v Michael Jackson>You're like, everything else is just so blah.
+
+28
+00:01:44.610 --> 00:01:50.860
+<v Shirley Wu>I'm just like, now I, I, yeah, now I don't know what to do with normal hotels.
+
+29
+00:01:51.090 --> 00:01:53.640
+<v chantastic>Yeah. That's a real problem.
+
+30
+00:01:53.970 --> 00:01:55.511
+<v Michael Jackson>Yeah, it's the worst.
+
+31
+00:01:55.511 --> 00:01:58.636
+<v Michael Jackson>You don't wanna- it's like once you like fly first class or something,
+
+32
+00:01:58.636 --> 00:02:03.006
+<v Michael Jackson>you're like, what is this seat in the common people's area?
+
+33
+00:02:03.006 --> 00:02:04.400
+<v Michael Jackson>Forget these people.
+
+34
+00:02:05.390 --> 00:02:07.830
+<v Shirley Wu>Yeah, in some ways it's absolutely horrible.
+
+35
+00:02:08.310 --> 00:02:08.536
+<v Michael Jackson>I
+
+36
+00:02:08.536 --> 00:02:10.503
+<v Shirley Wu>mean, I'm grateful. I'm really grateful.
+
+37
+00:02:10.503 --> 00:02:14.950
+<v Shirley Wu>And they had a really great breakfast buffet with like 8 different sections of food.
+
+38
+00:02:15.310 --> 00:02:16.471
+<v Michael Jackson>Oh, that sounds amazing.
+
+39
+00:02:16.471 --> 00:02:17.408
+<v chantastic>What was the best thing?
+
+40
+00:02:17.408 --> 00:02:20.790
+<v chantastic>What was the- what was the thing you were like, I- this ruins breakfast for me?
+
+41
+00:02:21.800 --> 00:02:24.653
+<v Shirley Wu>Oh, I mean, there wasn't any like specific dish.
+
+42
+00:02:24.653 --> 00:02:28.218
+<v Shirley Wu>It was just the abundance of choice that I don't think
+
+43
+00:02:28.218 --> 00:02:32.240
+<v Shirley Wu>I've had this abundance of choice for breakfast ever.
+
+44
+00:02:33.110 --> 00:02:36.155
+<v Michael Jackson>Well, the, uh, the React Rally people, I hope they're,
+
+45
+00:02:36.155 --> 00:02:37.960
+<v Michael Jackson>I hope they're paying attention here because they're,
+
+46
+00:02:37.990 --> 00:02:40.720
+<v Michael Jackson>they're gonna have to like figure this out this year, right?
+
+47
+00:02:40.770 --> 00:02:42.250
+<v Shirley Wu>Shangri-La. Yeah.
+
+48
+00:02:42.351 --> 00:02:42.850
+<v Michael Jackson>Yeah.
+
+49
+00:02:43.430 --> 00:02:46.587
+<v chantastic>I don't know if there's any Shangri-La in, uh, in Utah.
+
+50
+00:02:46.587 --> 00:02:49.490
+<v chantastic>I don't, I don't know if there's a Shangri-La of Utah.
+
+51
+00:02:49.840 --> 00:02:53.050
+<v Michael Jackson>Clearly they have to build one or move the conference.
+
+52
+00:02:55.520 --> 00:02:56.480
+<v Shirley Wu>Let's move the conference.
+
+53
+00:02:56.960 --> 00:03:01.420
+<v Michael Jackson>Yeah. So, um, so Shirley has done a ton with Dataviz.
+
+54
+00:03:01.420 --> 00:03:06.410
+<v Michael Jackson>You might have seen some of the projects that she has worked on, um, in the past.
+
+55
+00:03:06.530 --> 00:03:13.410
+<v Michael Jackson>Um, one of them that I thought was really cool is Data Sketches. datas sketch.es,
+
+56
+00:03:13.430 --> 00:03:18.577
+<v Michael Jackson>uh, is a website that, uh, that Shirley uses to post a lot of her work online.
+
+57
+00:03:18.577 --> 00:03:24.339
+<v Michael Jackson>And that's just Kind of for for just for fun, I guess, right, Shirley?
+
+58
+00:03:24.339 --> 00:03:26.811
+<v Shirley Wu>Yeah. So first of all, thank you so much.
+
+59
+00:03:26.811 --> 00:03:30.820
+<v Shirley Wu>Um second, so it's actually a collaboration between my friend Nadieh Bremer and I,
+
+60
+00:03:30.884 --> 00:03:37.327
+<v Shirley Wu>um where we basically wanted to have a project
+
+61
+00:03:37.327 --> 00:03:40.296
+<v Shirley Wu>where we can kind of take different topics,
+
+62
+00:03:40.296 --> 00:03:44.920
+<v Shirley Wu>find different datasets, um design a visualization and code it.
+
+63
+00:03:45.300 --> 00:03:49.173
+<v Shirley Wu>And the motivations behind that are like, we just want to have fun.
+
+64
+00:03:49.173 --> 00:03:54.599
+<v Shirley Wu>So a lot of these are side projects and um but also we want to use that as an
+
+65
+00:03:54.599 --> 00:03:59.150
+<v Shirley Wu>opportunity to learn and expand our like design and technical,
+
+66
+00:03:59.660 --> 00:04:00.750
+<v Shirley Wu>um I guess, repertoire.
+
+67
+00:04:01.460 --> 00:04:05.239
+<v Shirley Wu>And so uh there's maybe between the two of us,
+
+68
+00:04:05.239 --> 00:04:07.350
+<v Shirley Wu>20-something projects on there right now.
+
+69
+00:04:07.350 --> 00:04:12.030
+<v Shirley Wu>And we're almost done with the project because it was supposed to be 12
+
+70
+00:04:13.460 --> 00:04:15.480
+<v Michael Jackson>So after 12, you're just gonna wrap it up then?
+
+71
+00:04:16.510 --> 00:04:21.690
+<v Shirley Wu>Yeah. So, um, the initial theme was that it was
+
+72
+00:04:21.690 --> 00:04:24.353
+<v Shirley Wu>going to be 12 months of data visualizations.
+
+73
+00:04:24.353 --> 00:04:27.193
+<v Shirley Wu>And, um, I think a lot of people have noticed
+
+74
+00:04:27.230 --> 00:04:29.408
+<v Shirley Wu>that it's been more than 12 months and,
+
+75
+00:04:29.408 --> 00:04:33.800
+<v Shirley Wu>um, we haven't quite- I haven't quite finished everything, but we're almost there.
+
+76
+00:04:34.120 --> 00:04:38.440
+<v chantastic>I really love this idea of kind of partnering with someone and, um,
+
+77
+00:04:38.440 --> 00:04:42.280
+<v chantastic>having a theme and sticking to it and kind of finishing it out.
+
+78
+00:04:42.430 --> 00:04:45.073
+<v chantastic>How have you found that process?
+
+79
+00:04:45.130 --> 00:04:49.674
+<v chantastic>And do you recommend kind of having a partner in crime for for
+
+80
+00:04:49.674 --> 00:04:52.340
+<v chantastic>doing these types of things and finding that productivity?
+
+81
+00:04:52.810 --> 00:04:56.196
+<v Shirley Wu>I most definitely recommend a partner in crime.
+
+82
+00:04:56.196 --> 00:05:00.533
+<v Shirley Wu>I think it's been a really great experience, but with an asterisk,
+
+83
+00:05:00.560 --> 00:05:04.554
+<v Shirley Wu>and the asterisk being it has to be someone that you really,
+
+84
+00:05:04.554 --> 00:05:06.327
+<v Shirley Wu>really respect, that you really trust,
+
+85
+00:05:06.410 --> 00:05:10.746
+<v Shirley Wu>that um you can keep both— um you can keep each other on track.
+
+86
+00:05:10.746 --> 00:05:15.964
+<v Shirley Wu>So um I've had um attempts before on um projects
+
+87
+00:05:15.964 --> 00:05:19.342
+<v Shirley Wu>on the like just kind of fun projects where things
+
+88
+00:05:19.342 --> 00:05:24.316
+<v Shirley Wu>have fallen off the- I guess the band is is the metaphor,
+
+89
+00:05:24.316 --> 00:05:26.437
+<v Shirley Wu>things have fallen off the bandwagon.
+
+90
+00:05:26.437 --> 00:05:29.750
+<v Shirley Wu>Um um no, that's not the metaphor, right?
+
+91
+00:05:29.970 --> 00:05:32.483
+<v Shirley Wu>So I've had projects,
+
+92
+00:05:32.483 --> 00:05:37.577
+<v Shirley Wu>side projects before with friends where um one or either of us
+
+93
+00:05:37.577 --> 00:05:42.823
+<v Shirley Wu>have eventually kind of just like drifted off and then the project has kind of died.
+
+94
+00:05:42.823 --> 00:05:46.543
+<v Shirley Wu>And, um, I think the collaboration with Nadieh is really,
+
+95
+00:05:46.543 --> 00:05:50.440
+<v Shirley Wu>really great because, um, she's super responsible.
+
+96
+00:05:52.100 --> 00:05:53.430
+<v Shirley Wu>So she keeps me on track.
+
+97
+00:05:53.560 --> 00:05:56.693
+<v Shirley Wu>So if, if you're not as responsible like me,
+
+98
+00:05:56.693 --> 00:05:59.240
+<v Shirley Wu>find someone that's really responsible that you trust.
+
+99
+00:05:59.740 --> 00:06:02.520
+<v Michael Jackson>Key takeaway right there from the React Podcast.
+
+100
+00:06:02.570 --> 00:06:03.640
+<v Michael Jackson>You heard it first.
+
+101
+00:06:03.800 --> 00:06:08.743
+<v Michael Jackson>If you are not responsible, if you are like a crazy, you know, creative type,
+
+102
+00:06:08.743 --> 00:06:13.000
+<v Michael Jackson>you can't, you know, focus for on anything for more than like 5 minutes.
+
+103
+00:06:13.640 --> 00:06:16.950
+<v Michael Jackson>Find find somebody, find somebody who's gonna kick your butt into shape
+
+104
+00:06:16.950 --> 00:06:20.864
+<v Michael Jackson>and make you finish the stuff that you uh you know what I'm saying?
+
+105
+00:06:21.900 --> 00:06:23.557
+<v Michael Jackson>For me, that's that's Michael Chan here.
+
+106
+00:06:23.557 --> 00:06:25.170
+<v Michael Jackson>He kicks my butt and keeps me in shape.
+
+107
+00:06:25.910 --> 00:06:26.573
+<v Shirley Wu>Aw.
+
+108
+00:06:26.573 --> 00:06:30.359
+<v chantastic>I wish that was true, but you're you're very you're very motivated, Michael.
+
+109
+00:06:30.359 --> 00:06:31.400
+<v Michael Jackson>Thank you, appreciate that.
+
+110
+00:06:32.260 --> 00:06:35.850
+<v Michael Jackson>Uh so so um so Shirley, you and I first met,
+
+111
+00:06:35.850 --> 00:06:38.159
+<v Michael Jackson>and I believe it was the first time you met Chan as well,
+
+112
+00:06:38.220 --> 00:06:41.014
+<v Michael Jackson>was uh last year's React Rally 2017,
+
+113
+00:06:41.014 --> 00:06:45.820
+<v Michael Jackson>where you gave a awesome talk about using D3 in React,
+
+114
+00:06:46.420 --> 00:06:52.868
+<v Michael Jackson>um and you're planning on returning this year to do a follow-up.
+
+115
+00:06:52.868 --> 00:06:56.804
+<v Michael Jackson>Um you you you said that uh when we were talking offline,
+
+116
+00:06:56.804 --> 00:06:59.840
+<v Michael Jackson>you said that there were a couple of things that— uh well, first of all,
+
+117
+00:06:59.865 --> 00:07:05.716
+<v Michael Jackson>maybe let's talk about what your talk was about last year and then uh and then uh
+
+118
+00:07:05.716 --> 00:07:10.060
+<v Michael Jackson>you know some of the follow-up that that that you that you had uh in response to it.
+
+119
+00:07:10.060 --> 00:07:15.502
+<v Michael Jackson>So Using D3 is, you know, using D3 on its own, it's,
+
+120
+00:07:15.502 --> 00:07:19.220
+<v Michael Jackson>um, you know, it's a very imperative API, right?
+
+121
+00:07:19.220 --> 00:07:21.590
+<v Michael Jackson>You go in and you wrap these nodes and go draw
+
+122
+00:07:21.590 --> 00:07:24.050
+<v Michael Jackson>this line or go and animate this thing, etc.
+
+123
+00:07:24.750 --> 00:07:29.783
+<v Michael Jackson>And, uh, you showed us a lot of, uh, pretty cool examples last year of,
+
+124
+00:07:29.783 --> 00:07:33.893
+<v Michael Jackson>you know, using D3 in a React project that showed,
+
+125
+00:07:33.893 --> 00:07:38.780
+<v Michael Jackson>I think, how the React model, how the component model Uh,
+
+126
+00:07:38.780 --> 00:07:42.820
+<v Michael Jackson>really helps to kind of conceal some of that imperative code.
+
+127
+00:07:42.820 --> 00:07:45.727
+<v Michael Jackson>So now instead of, you know, just imperative methods,
+
+128
+00:07:45.727 --> 00:07:47.433
+<v Michael Jackson>you're, you're actually concealing them.
+
+129
+00:07:47.433 --> 00:07:51.700
+<v Michael Jackson>You're, you're concealing this work rather inside, uh, React components.
+
+130
+00:07:51.700 --> 00:07:55.980
+<v Michael Jackson>So you can use components to stitch together, uh, you know, a D3 app,
+
+131
+00:07:56.150 --> 00:07:59.650
+<v Michael Jackson>except that the, so D3 is kind of underlying in these, these components.
+
+132
+00:08:00.060 --> 00:08:02.380
+<v Michael Jackson>Um, is that more or less?
+
+133
+00:08:03.610 --> 00:08:06.963
+<v Shirley Wu>Um, you actually, you actually hit upon some
+
+134
+00:08:06.963 --> 00:08:10.997
+<v Shirley Wu>points that I wanted to cover also in this year.
+
+135
+00:08:10.997 --> 00:08:12.450
+<v Shirley Wu>So that's really, really great.
+
+136
+00:08:12.450 --> 00:08:16.152
+<v Shirley Wu>Um, but yeah, so, um, first of all, I had a really,
+
+137
+00:08:16.152 --> 00:08:18.559
+<v Shirley Wu>really great time at React Rally last year,
+
+138
+00:08:18.559 --> 00:08:22.823
+<v Shirley Wu>and it actually was my first React conference,
+
+139
+00:08:22.823 --> 00:08:24.590
+<v Shirley Wu>so I didn't quite know what to expect.
+
+140
+00:08:24.590 --> 00:08:28.130
+<v Shirley Wu>Um, and it turned out to be really welcoming and really fun and warm.
+
+141
+00:08:28.900 --> 00:08:32.335
+<v Shirley Wu>And the talk I gave there is kind of just like
+
+142
+00:08:32.335 --> 00:08:35.781
+<v Shirley Wu>my experiences using React and D3 together over
+
+143
+00:08:35.781 --> 00:08:38.305
+<v Shirley Wu>the years and best practice that I've like kind
+
+144
+00:08:38.305 --> 00:08:40.517
+<v Shirley Wu>of tips and tricks that I've learned for myself,
+
+145
+00:08:40.517 --> 00:08:44.923
+<v Shirley Wu>but the kind of core things um from there was
+
+146
+00:08:44.923 --> 00:08:49.420
+<v Shirley Wu>when someone should use React and D3 together.
+
+147
+00:08:49.850 --> 00:08:54.189
+<v Shirley Wu>Um and the thing that I wanted to get across is that D3 is this
+
+148
+00:08:54.220 --> 00:08:56.940
+<v Shirley Wu>library that's really great for visualizations on the web.
+
+149
+00:08:57.430 --> 00:08:59.689
+<v Shirley Wu>Um and it's really great.
+
+150
+00:08:59.689 --> 00:09:04.620
+<v Shirley Wu>It has a, like you said, it has a way of rendering to the DOM
+
+151
+00:09:04.620 --> 00:09:08.860
+<v Shirley Wu>and that helps you with data updates um and updating the DOM.
+
+152
+00:09:09.520 --> 00:09:13.854
+<v Shirley Wu>But it also has a lot of- a lot of
+
+153
+00:09:13.854 --> 00:09:16.701
+<v Shirley Wu>the library is also dedicated to
+
+154
+00:09:16.701 --> 00:09:21.790
+<v Shirley Wu>calculating the data and translating that data into the screen space,
+
+155
+00:09:22.160 --> 00:09:26.710
+<v Shirley Wu>into kind of what we need to draw these shapes on the screen.
+
+156
+00:09:27.290 --> 00:09:32.560
+<v Shirley Wu>And so then um the thing that I wanted to get across last year was, well,
+
+157
+00:09:32.860 --> 00:09:38.139
+<v Shirley Wu>um then when is the appropriate times to use D3 and React together?
+
+158
+00:09:38.139 --> 00:09:41.529
+<v Shirley Wu>And the the times I've really found is Um,
+
+159
+00:09:41.529 --> 00:09:46.463
+<v Shirley Wu>when we want to make a highly interactive visualization,
+
+160
+00:09:46.463 --> 00:09:49.576
+<v Shirley Wu>an application that's um an application around
+
+161
+00:09:49.576 --> 00:09:51.540
+<v Shirley Wu>a visualization that's highly interactive.
+
+162
+00:09:51.880 --> 00:09:55.330
+<v Shirley Wu>Um, and so that was kind of the core of my talk last year.
+
+163
+00:09:56.570 --> 00:10:00.630
+<v Michael Jackson>And you know, D3 actually already has a lot of that,
+
+164
+00:10:01.160 --> 00:10:05.637
+<v Michael Jackson>a lot of sort of interaction stuff already built in, right?
+
+165
+00:10:05.637 --> 00:10:09.130
+<v Michael Jackson>I mean, uh, they they they they do stuff, you know,
+
+166
+00:10:09.130 --> 00:10:11.500
+<v Michael Jackson>they there there is, uh rather I should say.
+
+167
+00:10:11.850 --> 00:10:16.046
+<v Michael Jackson>D3 library code that has to do with, uh,
+
+168
+00:10:16.046 --> 00:10:19.608
+<v Michael Jackson>user interactions and animating things, right?
+
+169
+00:10:19.608 --> 00:10:25.125
+<v Michael Jackson>So it's, it's not like you would wanna even do maybe everything, uh, in React.
+
+170
+00:10:25.200 --> 00:10:27.340
+<v Michael Jackson>There's a lot of stuff that you still wanna just be doing in
+
+171
+00:10:27.340 --> 00:10:30.540
+<v Michael Jackson>D3 to avoid duplicating a lot of what they've already done.
+
+172
+00:10:31.050 --> 00:10:31.787
+<v Shirley Wu>You're absolutely right.
+
+173
+00:10:31.787 --> 00:10:34.748
+<v Shirley Wu>There's a lot of interactions that's built into the D3 library,
+
+174
+00:10:34.748 --> 00:10:38.680
+<v Shirley Wu>but it's interactions that are very specific to building out visualizations.
+
+175
+00:10:38.680 --> 00:10:41.631
+<v Shirley Wu>So interactions such as, um,
+
+176
+00:10:41.631 --> 00:10:46.698
+<v Shirley Wu>being able to uh brush over a um a
+
+177
+00:10:46.698 --> 00:10:49.130
+<v Shirley Wu>particular area of data points and
+
+178
+00:10:49.130 --> 00:10:51.960
+<v Shirley Wu>being able to filter by that or being able to interact with that,
+
+179
+00:10:52.330 --> 00:10:54.720
+<v Shirley Wu>um being able to drag and pan.
+
+180
+00:10:54.720 --> 00:10:59.880
+<v Shirley Wu>So things that are quite common in building out visualizations for the web,
+
+181
+00:10:59.920 --> 00:11:03.160
+<v Shirley Wu>but perhaps not as much for building out websites.
+
+182
+00:11:03.490 --> 00:11:07.508
+<v Shirley Wu>Um and inter- and and like you mentioned,
+
+183
+00:11:07.530 --> 00:11:10.920
+<v Shirley Wu>there are also parts that are to do more with animations.
+
+184
+00:11:11.400 --> 00:11:15.774
+<v Shirley Wu>Um but the I guess the interactions I meant was more kind of the
+
+185
+00:11:15.774 --> 00:11:19.860
+<v Shirley Wu>interaction between um the visualization
+
+186
+00:11:20.090 --> 00:11:23.220
+<v Shirley Wu>and kind of the the surrounding,
+
+187
+00:11:23.600 --> 00:11:27.210
+<v Shirley Wu>the important surrounding components um that help,
+
+188
+00:11:28.410 --> 00:11:31.575
+<v Shirley Wu>I I guess, kind of help frame the visualization.
+
+189
+00:11:31.575 --> 00:11:36.270
+<v Shirley Wu>So maybe if you need to have um filters for the visualization,
+
+190
+00:11:36.270 --> 00:11:37.734
+<v Shirley Wu>maybe you need dropdowns,
+
+191
+00:11:37.734 --> 00:11:41.873
+<v Shirley Wu>maybe you need um like these kinds of non-visualization
+
+192
+00:11:41.873 --> 00:11:47.789
+<v Shirley Wu>elements that help you um filter down or aggregate
+
+193
+00:11:47.810 --> 00:11:51.190
+<v Shirley Wu>or basically interact with the data that maybe aren't
+
+194
+00:11:51.370 --> 00:11:53.960
+<v Shirley Wu>interactions directly with the visualization itself.
+
+195
+00:11:54.350 --> 00:11:55.987
+<v Michael Jackson>Yeah, they're not part of the visualization,
+
+196
+00:11:55.987 --> 00:12:01.470
+<v Michael Jackson>they're just sort of like controls or filters to tweak the visualization.
+
+197
+00:12:01.950 --> 00:12:03.434
+<v Shirley Wu>Yes, um absolutely.
+
+198
+00:12:03.434 --> 00:12:06.701
+<v Shirley Wu>And React, um I found that React is really,
+
+199
+00:12:06.701 --> 00:12:12.457
+<v Shirley Wu>really great at kind of helping me structure um the architecture
+
+200
+00:12:12.457 --> 00:12:16.154
+<v Shirley Wu>of the application such that thinking about those data updates,
+
+201
+00:12:16.154 --> 00:12:21.093
+<v Shirley Wu>thinking about how tweaking this filter should affect the visualization,
+
+202
+00:12:21.100 --> 00:12:24.450
+<v Shirley Wu>it makes that thought process a lot more intuitive.
+
+203
+00:12:24.450 --> 00:12:28.250
+<v Shirley Wu>And that's what I really love about React and using React with D3.
+
+204
+00:12:28.780 --> 00:12:34.570
+<v Michael Jackson>So is that is that kind of the uh the uh kind of gist of your talk for this year?
+
+205
+00:12:34.570 --> 00:12:37.970
+<v Michael Jackson>Were you hoping to kind of follow more up on that uh on that thought?
+
+206
+00:12:38.760 --> 00:12:40.530
+<v Shirley Wu>Not at all, actually.
+
+207
+00:12:41.240 --> 00:12:44.650
+<v Shirley Wu>So that's that's kind of what I um talked about last year.
+
+208
+00:12:44.750 --> 00:12:48.447
+<v Shirley Wu>And actually a lot of feedback afterwards was still,
+
+209
+00:12:48.447 --> 00:12:53.670
+<v Shirley Wu>um, it was, um, people saying, oh,
+
+210
+00:12:53.670 --> 00:12:57.416
+<v Shirley Wu>that was really cool to be able to see the possibilities
+
+211
+00:12:57.416 --> 00:12:59.905
+<v Shirley Wu>of what you can do with data visualization,
+
+212
+00:12:59.905 --> 00:13:03.300
+<v Shirley Wu>but D3 itself kind of intimidates me a little bit.
+
+213
+00:13:03.336 --> 00:13:06.090
+<v Shirley Wu>And they'll say like, you know, and these are like,
+
+214
+00:13:06.980 --> 00:13:11.920
+<v Shirley Wu>these are really smart, experienced developers.
+
+215
+00:13:12.420 --> 00:13:14.030
+<v chantastic>I'm pretty sure I was one of those people.
+
+216
+00:13:14.290 --> 00:13:17.490
+<v Shirley Wu>Yeah, and you are one of those like smart,
+
+217
+00:13:17.490 --> 00:13:22.290
+<v Shirley Wu>experienced web developers and JavaScript developers that are like,
+
+218
+00:13:23.080 --> 00:13:24.850
+<v Shirley Wu>like I tried D3 a little bit,
+
+219
+00:13:24.850 --> 00:13:27.017
+<v Shirley Wu>but like you know, there was a bit of a learning curve and I
+
+220
+00:13:27.017 --> 00:13:29.275
+<v Shirley Wu>didn't know how to go forward and I just couldn't pick it up,
+
+221
+00:13:29.880 --> 00:13:34.730
+<v Shirley Wu>which really surprised me because I'm more used to, I I do,
+
+222
+00:13:34.730 --> 00:13:37.578
+<v Shirley Wu>I teach some classes and I teach some workshops and I'm I'm used to
+
+223
+00:13:37.610 --> 00:13:41.359
+<v Shirley Wu>teaching non-developers and I'm used to teaching like um data
+
+224
+00:13:41.359 --> 00:13:44.175
+<v Shirley Wu>scientists or designers that want to get into data visualization.
+
+225
+00:13:44.175 --> 00:13:48.699
+<v Shirley Wu>So I kind of just naturally assumed people that are doing um that
+
+226
+00:13:48.720 --> 00:13:52.910
+<v Shirley Wu>you know coders will be like will be able to get D3 right away.
+
+227
+00:13:53.690 --> 00:13:57.815
+<v Shirley Wu>And so that's that's kind of the the um that's kind of the
+
+228
+00:13:57.815 --> 00:14:00.990
+<v Shirley Wu>takeaway I have from React Rally that really surprised me.
+
+229
+00:14:01.180 --> 00:14:03.848
+<v Shirley Wu>And so I've been really thinking about that since,
+
+230
+00:14:03.848 --> 00:14:07.998
+<v Shirley Wu>like what makes D3 um what are struggles
+
+231
+00:14:07.998 --> 00:14:11.382
+<v Shirley Wu>with D3 that web developers have and why
+
+232
+00:14:11.382 --> 00:14:15.257
+<v Shirley Wu>do I find React to make like why why does
+
+233
+00:14:15.257 --> 00:14:19.710
+<v Shirley Wu>React um ease that struggle from like,
+
+234
+00:14:20.040 --> 00:14:23.090
+<v Shirley Wu>yeah, like how does React help ease that struggle?
+
+235
+00:14:23.660 --> 00:14:28.430
+<v Shirley Wu>And kind of the thing, the kind of conclusion I arrived at is,
+
+236
+00:14:28.502 --> 00:14:33.662
+<v Shirley Wu>well, if we kind of think about what people struggle with with D3,
+
+237
+00:14:33.662 --> 00:14:40.297
+<v Shirley Wu>it's the, um oftentimes it's the data binding and the enter, update, exit pattern.
+
+238
+00:14:40.370 --> 00:14:45.784
+<v Shirley Wu>Um and that one, That's how um in in D3,
+
+239
+00:14:45.784 --> 00:14:51.731
+<v Shirley Wu>that's how we think about um if we have you know this data that's
+
+240
+00:14:51.731 --> 00:14:54.790
+<v Shirley Wu>drawn on the screen and then we get say a new set of
+
+241
+00:14:54.790 --> 00:14:58.750
+<v Shirley Wu>data that needs to um update what's drawn on the screen,
+
+242
+00:14:59.050 --> 00:15:03.390
+<v Shirley Wu>um we think about, well, what are the data elements that need to be created?
+
+243
+00:15:03.710 --> 00:15:06.086
+<v Shirley Wu>What are the data elements that need to be removed?
+
+244
+00:15:06.140 --> 00:15:09.865
+<v Shirley Wu>And what are the data elements that remain on the screen that need to be updated?
+
+245
+00:15:09.865 --> 00:15:13.050
+<v Shirley Wu>So that's the enter update exit pattern.
+
+246
+00:15:13.300 --> 00:15:16.517
+<v Shirley Wu>Um and that's how kind of D3 is like that
+
+247
+00:15:16.517 --> 00:15:19.250
+<v Shirley Wu>whole core part of D3 is structured around.
+
+248
+00:15:20.380 --> 00:15:24.840
+<v Shirley Wu>Um and that's the kind of part that's a little bit unintuitive for a lot of people.
+
+249
+00:15:25.020 --> 00:15:28.770
+<v Shirley Wu>But if you think about it, um that's actually exactly what React
+
+250
+00:15:28.920 --> 00:15:32.210
+<v Shirley Wu>does under the hood for us when we write that render code.
+
+251
+00:15:32.760 --> 00:15:38.076
+<v Shirley Wu>Um and it actually was um it was really cool because
+
+252
+00:15:38.076 --> 00:15:41.320
+<v Shirley Wu>back in 2014 when I was first starting to learn
+
+253
+00:15:41.320 --> 00:15:44.520
+<v Shirley Wu>React and I kind of read into how the virtual
+
+254
+00:15:44.520 --> 00:15:47.280
+<v Shirley Wu>DOM worked and how that DOM tree diffing worked.
+
+255
+00:15:47.280 --> 00:15:51.670
+<v Shirley Wu>And it actually works pretty much,
+
+256
+00:15:52.200 --> 00:15:54.299
+<v Shirley Wu>um in terms of theoretically,
+
+257
+00:15:54.299 --> 00:15:57.896
+<v Shirley Wu>it works exactly the same as enter, update, exit pattern.
+
+258
+00:15:57.896 --> 00:16:02.410
+<v Shirley Wu>And so with re like whereas with D3,
+
+259
+00:16:02.990 --> 00:16:08.900
+<v Shirley Wu>we have to take care of updating the DOM ourselves and thus it's more error-prone.
+
+260
+00:16:09.010 --> 00:16:12.500
+<v Shirley Wu>With React, it takes care of it under the hood for us.
+
+261
+00:16:12.550 --> 00:16:14.290
+<v Shirley Wu>So we don't have to.
+
+262
+00:16:14.410 --> 00:16:17.249
+<v Shirley Wu>Um, and that's the really key point.
+
+263
+00:16:17.249 --> 00:16:23.830
+<v Shirley Wu>So, um, one of the things I mentioned in the um talk last year is like, well,
+
+264
+00:16:24.100 --> 00:16:28.560
+<v Shirley Wu>one of the approaches we can have is having React do the rendering,
+
+265
+00:16:28.570 --> 00:16:32.420
+<v Shirley Wu>all of the rendering, and have D3 do the calculations.
+
+266
+00:16:32.900 --> 00:16:39.463
+<v Shirley Wu>Um, the kind of the part of the D3 library that it's very uniquely good at,
+
+267
+00:16:39.463 --> 00:16:43.932
+<v Shirley Wu>which is like things like um calculating the layout of, you know,
+
+268
+00:16:43.932 --> 00:16:48.080
+<v Shirley Wu>a tree or a network diagram or a bar chart or-
+
+269
+00:16:48.310 --> 00:16:52.109
+<v Shirley Wu>and so having D3 take care of that part and
+
+270
+00:16:52.109 --> 00:16:55.530
+<v Shirley Wu>then having React render the actual like SVG
+
+271
+00:16:55.530 --> 00:16:59.430
+<v Shirley Wu>paths and SVG circles or rectangles, etc.
+
+272
+00:17:01.070 --> 00:17:07.720
+<v Shirley Wu>And so this time around, what I want to show with the React Rally talk for this
+
+273
+00:17:07.720 --> 00:17:12.960
+<v Shirley Wu>year is like how easy it is to get into data visualization as a React developer.
+
+274
+00:17:13.259 --> 00:17:16.323
+<v Michael Jackson>Because React already has the enter, exit,
+
+275
+00:17:16.323 --> 00:17:20.088
+<v Michael Jackson>update, exit cycles already there for you, right?
+
+276
+00:17:20.088 --> 00:17:21.799
+<v Michael Jackson>So those are already figured out. Yeah.
+
+277
+00:17:22.379 --> 00:17:23.569
+<v Shirley Wu>Yes, precisely.
+
+278
+00:17:23.589 --> 00:17:26.028
+<v chantastic>So this is something that's really interesting for me because,
+
+279
+00:17:26.049 --> 00:17:29.379
+<v chantastic>um, I was actually, uh, when we were sitting there for your talk,
+
+280
+00:17:29.799 --> 00:17:31.389
+<v chantastic>uh, I was actually sitting next to,
+
+281
+00:17:31.399 --> 00:17:34.232
+<v chantastic>to Ryan Florence and both of us had our jaws on the floor.
+
+282
+00:17:34.232 --> 00:17:36.699
+<v chantastic>We're like, this is amazing.
+
+283
+00:17:37.219 --> 00:17:38.389
+<v chantastic>Um, your visualizations,
+
+284
+00:17:38.489 --> 00:17:43.182
+<v chantastic>visualizations were incredible and the examples were all Um, amazing.
+
+285
+00:17:43.182 --> 00:17:47.494
+<v chantastic>And one of the, one of the, and we'll, we'll link to some of those examples,
+
+286
+00:17:47.494 --> 00:17:50.830
+<v chantastic>um, in the notes, but, um, one of the things that,
+
+287
+00:17:50.940 --> 00:17:53.930
+<v chantastic>that both Ryan and I kind of said immediately is,
+
+288
+00:17:53.930 --> 00:17:57.180
+<v chantastic>is that even if we knew how to code it, um,
+
+289
+00:17:58.430 --> 00:18:01.216
+<v chantastic>like thinking that up, dreaming that up.
+
+290
+00:18:01.216 --> 00:18:03.873
+<v chantastic>So like one of them was kind of like flowers for kind of,
+
+291
+00:18:03.900 --> 00:18:06.352
+<v chantastic>um, a rating system, if I remember correctly.
+
+292
+00:18:06.430 --> 00:18:08.038
+<v Shirley Wu>Yeah, it was for, for movies.
+
+293
+00:18:08.038 --> 00:18:09.297
+<v chantastic>Yeah. Yeah. For movies.
+
+294
+00:18:09.340 --> 00:18:13.927
+<v chantastic>And, um, and then another one was this just insane thing that converted everything,
+
+295
+00:18:13.927 --> 00:18:17.100
+<v chantastic>every line of- insane in a good way.
+
+296
+00:18:17.130 --> 00:18:19.060
+<v chantastic>Not not not in a crazy way.
+
+297
+00:18:20.010 --> 00:18:21.140
+<v chantastic>Insane.
+
+298
+00:18:21.450 --> 00:18:24.980
+<v chantastic>Insane as in like an undertaking that I would never even think about.
+
+299
+00:18:25.380 --> 00:18:29.140
+<v chantastic>Um is taking all of the lines from uh Hamilton
+
+300
+00:18:29.370 --> 00:18:31.075
+<v chantastic>and representing them in different ways
+
+301
+00:18:31.075 --> 00:18:35.419
+<v chantastic>and tying them together by um the person singing and the relationships and whatnot.
+
+302
+00:18:36.050 --> 00:18:41.030
+<v chantastic>Um So one of my questions is, is how do you, uh,
+
+303
+00:18:41.940 --> 00:18:45.304
+<v chantastic>like, where do you start in, in thinking about this?
+
+304
+00:18:45.304 --> 00:18:47.221
+<v chantastic>Not so much from a technical standpoint,
+
+305
+00:18:47.240 --> 00:18:50.197
+<v chantastic>but from that, um, from that creative standpoint,
+
+306
+00:18:50.197 --> 00:18:52.746
+<v chantastic>like, where's the- what's the first step for you when you think,
+
+307
+00:18:52.746 --> 00:18:56.430
+<v chantastic>you know what, I'd like to visualize X, um,
+
+308
+00:18:57.060 --> 00:18:59.822
+<v chantastic>kind of from that, that point, like, how do you explore?
+
+309
+00:18:59.822 --> 00:19:04.430
+<v chantastic>How do you, um, like, where do you steal ideas from, et cetera, et cetera?
+
+310
+00:19:04.740 --> 00:19:06.514
+<v Shirley Wu>That's a really, really great point.
+
+311
+00:19:06.514 --> 00:19:09.596
+<v Shirley Wu>Um, so Um, one of the things that kind of,
+
+312
+00:19:09.596 --> 00:19:14.719
+<v Shirley Wu>and and um one of the things I mentioned offline is I've
+
+313
+00:19:14.719 --> 00:19:17.794
+<v Shirley Wu>been developing two workshops for Frontend Masters.
+
+314
+00:19:17.794 --> 00:19:22.277
+<v Shirley Wu>One that's um a workshop for data visualization for React developers.
+
+315
+00:19:22.277 --> 00:19:25.512
+<v Shirley Wu>So kind of like a deep dive into how can you build
+
+316
+00:19:25.550 --> 00:19:31.612
+<v Shirley Wu>full on um like full on interactive um visualizations
+
+317
+00:19:31.612 --> 00:19:35.263
+<v Shirley Wu>with just React um doing the rendering and we
+
+318
+00:19:35.263 --> 00:19:37.418
+<v Shirley Wu>don't have to get into the nitty-gritty of D3.
+
+319
+00:19:37.418 --> 00:19:39.819
+<v Shirley Wu>But the other one that I'm equally excited about
+
+320
+00:19:39.819 --> 00:19:43.704
+<v Shirley Wu>is called Building Custom Data Visualizations.
+
+321
+00:19:43.704 --> 00:19:48.910
+<v Shirley Wu>And it and my hope is to be able to break down that process and try and—
+
+322
+00:19:49.068 --> 00:19:52.886
+<v Shirley Wu>um I mean obviously I can't teach a creative process,
+
+323
+00:19:52.886 --> 00:19:58.430
+<v Shirley Wu>but kind of really being thoughtful about um how we approach it all.
+
+324
+00:19:58.430 --> 00:20:01.400
+<v Shirley Wu>And um I've been doing a lot of research for it recently,
+
+325
+00:20:01.780 --> 00:20:07.773
+<v Shirley Wu>and I think the breakdown is First of all, we need to go out and get the data.
+
+326
+00:20:07.773 --> 00:20:11.920
+<v Shirley Wu>So first of all, um, it always for me starts with a curiosity,
+
+327
+00:20:12.430 --> 00:20:15.720
+<v Shirley Wu>um, a curiosity about the world that I want answers to.
+
+328
+00:20:15.720 --> 00:20:17.137
+<v Shirley Wu>So for the Hamilton one,
+
+329
+00:20:17.137 --> 00:20:20.586
+<v Shirley Wu>that was a- I was really obsessed with the musical, and then,
+
+330
+00:20:20.586 --> 00:20:24.067
+<v Shirley Wu>and my, um, and then we started to notice that
+
+331
+00:20:24.067 --> 00:20:28.258
+<v Shirley Wu>there was a lot of kind of literary themes.
+
+332
+00:20:28.258 --> 00:20:32.607
+<v Shirley Wu>There was, there was a lot of, um, phrases that were repeated,
+
+333
+00:20:32.607 --> 00:20:36.751
+<v Shirley Wu>and that meant something, I mean, important to the overall musical.
+
+334
+00:20:36.751 --> 00:20:40.140
+<v Shirley Wu>And I I wanted to I wanted to understand them better.
+
+335
+00:20:40.140 --> 00:20:41.520
+<v Shirley Wu>So that was the curiosity.
+
+336
+00:20:41.520 --> 00:20:43.580
+<v Shirley Wu>And then because I had the curiosity,
+
+337
+00:20:43.580 --> 00:20:46.767
+<v Shirley Wu>I had these questions um that I wanted to answer.
+
+338
+00:20:46.767 --> 00:20:48.996
+<v Shirley Wu>And so I went out and got the data for it.
+
+339
+00:20:48.996 --> 00:20:50.410
+<v Shirley Wu>And in that particular case,
+
+340
+00:20:50.410 --> 00:20:53.180
+<v Shirley Wu>it meant a lot of manual entry and creating the data myself.
+
+341
+00:20:53.690 --> 00:20:58.300
+<v Shirley Wu>But once I have the data, then it's kind of um exploring that data.
+
+342
+00:20:59.060 --> 00:21:03.572
+<v Shirley Wu>And so when I explore that data, it has to do with um you know taking
+
+343
+00:21:03.572 --> 00:21:10.316
+<v Shirley Wu>that question and kind of trying out a lot of different simple um charts,
+
+344
+00:21:10.316 --> 00:21:14.433
+<v Shirley Wu>different visualizations, um to kind of see if there's any trends,
+
+345
+00:21:14.433 --> 00:21:16.580
+<v Shirley Wu>any interesting insights, any patterns.
+
+346
+00:21:17.130 --> 00:21:22.660
+<v Shirley Wu>Once I find an interesting pattern that I think I can build a whole story around,
+
+347
+00:21:23.000 --> 00:21:25.160
+<v Shirley Wu>um that's when I kind of start thinking about,
+
+348
+00:21:25.160 --> 00:21:28.980
+<v Shirley Wu>well, what's the best way to represent this data?
+
+349
+00:21:29.370 --> 00:21:33.627
+<v Shirley Wu>Um and that's when kind of um there's a lot of kind of like data visualization,
+
+350
+00:21:33.627 --> 00:21:39.330
+<v Shirley Wu>like information design theory and um like you know communication theory that
+
+351
+00:21:39.370 --> 00:21:44.297
+<v Shirley Wu>um or communication principles and all of that that kind of comes into this.
+
+352
+00:21:44.297 --> 00:21:45.360
+<v Shirley Wu>That's really interesting.
+
+353
+00:21:45.690 --> 00:21:49.847
+<v Shirley Wu>Um and so kind of thinking about, yeah, and that's that's the design part.
+
+354
+00:21:49.847 --> 00:21:52.170
+<v Shirley Wu>And then finally going from that design part,
+
+355
+00:21:52.210 --> 00:21:55.662
+<v Shirley Wu>and my favorite part um is going from that design
+
+356
+00:21:55.662 --> 00:22:00.979
+<v Shirley Wu>part and thinking about how to um how to code that,
+
+357
+00:22:00.979 --> 00:22:03.830
+<v Shirley Wu>how to break down each of those parts to code it.
+
+358
+00:22:04.240 --> 00:22:09.270
+<v Shirley Wu>Um and so that coding part is kind of like the puzzle that I really love doing.
+
+359
+00:22:09.750 --> 00:22:13.360
+<v Shirley Wu>And I think the create the what what you said about creating
+
+360
+00:22:13.520 --> 00:22:19.388
+<v Shirley Wu>things that um um I think people don't usually see,
+
+361
+00:22:19.388 --> 00:22:23.187
+<v Shirley Wu>I think it has a lot to do with um starting
+
+362
+00:22:23.187 --> 00:22:26.552
+<v Shirley Wu>from starting and concentrating on the data
+
+363
+00:22:26.552 --> 00:22:29.853
+<v Shirley Wu>rather than starting and concentrating on a
+
+364
+00:22:29.853 --> 00:22:32.400
+<v Shirley Wu>chart or a visualization like an end form.
+
+365
+00:22:33.110 --> 00:22:36.980
+<v chantastic>That's that's really fascinating cuz I think a lot of times we think
+
+366
+00:22:37.160 --> 00:22:40.830
+<v chantastic>think about them the opposite way, or at least in my experience,
+
+367
+00:22:40.990 --> 00:22:44.980
+<v chantastic>maybe I'll get a, uh, you know, a card in Trello that's like,
+
+368
+00:22:45.000 --> 00:22:48.808
+<v chantastic>hey, put a bar chart here that shows this kind of stuff.
+
+369
+00:22:48.808 --> 00:22:52.455
+<v chantastic>Um, but you're saying that oftentimes we don't know what the best
+
+370
+00:22:52.490 --> 00:22:57.910
+<v chantastic>visualization is until we are- we know more about the data that we have.
+
+371
+00:22:58.810 --> 00:23:02.300
+<v Shirley Wu>Yeah. Um, and, um, that's it. Yeah.
+
+372
+00:23:02.400 --> 00:23:07.262
+<v Shirley Wu>Uh, so a lot of what I want to get across with these workshops and these talks is,
+
+373
+00:23:07.262 --> 00:23:10.908
+<v Shirley Wu>um, kind of taking a step back and asking ourselves,
+
+374
+00:23:10.910 --> 00:23:14.449
+<v Shirley Wu>even if we get that card in Trello that's like build a bar chart,
+
+375
+00:23:14.449 --> 00:23:16.256
+<v Shirley Wu>well, like what is that bar chart for?
+
+376
+00:23:16.256 --> 00:23:17.529
+<v Shirley Wu>What is that data for?
+
+377
+00:23:17.529 --> 00:23:19.491
+<v Shirley Wu>Like what are we trying to communicate?
+
+378
+00:23:19.491 --> 00:23:20.593
+<v Shirley Wu>Who's our end audience?
+
+379
+00:23:20.593 --> 00:23:24.108
+<v Shirley Wu>And there's a lot of, um, it's interesting because there's a lot of
+
+380
+00:23:24.108 --> 00:23:27.840
+<v Shirley Wu>conversation going on in the data visualization communities that's,
+
+381
+00:23:28.150 --> 00:23:31.209
+<v Shirley Wu>um, data visualization isn't as much an
+
+382
+00:23:31.209 --> 00:23:34.080
+<v Shirley Wu>engineering problem as it is a design problem.
+
+383
+00:23:34.470 --> 00:23:36.217
+<v Shirley Wu>And I think for us as engineers,
+
+384
+00:23:36.217 --> 00:23:40.143
+<v Shirley Wu>that's actually the really easy part because it's just a puzzle to solve.
+
+385
+00:23:40.143 --> 00:23:44.472
+<v Michael Jackson>I totally agree. I've I've actually been thinking for a very, very,
+
+386
+00:23:44.472 --> 00:23:50.620
+<v Michael Jackson>very long time about some uh about some visualizations that I would like to do.
+
+387
+00:23:50.860 --> 00:23:53.920
+<v Michael Jackson>Um, there, you know, I should probably just I should
+
+388
+00:23:53.920 --> 00:23:57.420
+<v Michael Jackson>probably just do some really basic like lines or bars,
+
+389
+00:23:57.890 --> 00:24:02.300
+<v Michael Jackson>but um for for for statistics on unpkg.com.
+
+390
+00:24:03.160 --> 00:24:08.124
+<v Michael Jackson>So it's this CDN uh website that I that I run that gets,
+
+391
+00:24:08.140 --> 00:24:10.280
+<v Michael Jackson>uh you know, gets a lot of traffic coming through there.
+
+392
+00:24:10.280 --> 00:24:14.280
+<v Michael Jackson>And so I I'm thinking about, okay, so what are the kinds of of, um, you know,
+
+393
+00:24:14.280 --> 00:24:17.813
+<v Michael Jackson>what are the- first of all, what's interesting about this data, right?
+
+394
+00:24:17.813 --> 00:24:20.000
+<v Michael Jackson>Like, what are the- because, because there's a mountain of data,
+
+395
+00:24:20.000 --> 00:24:22.608
+<v Michael Jackson>so what's- what are the interesting pieces of it?
+
+396
+00:24:22.720 --> 00:24:26.183
+<v Michael Jackson>And then what's the best, uh, the best way to display it?
+
+397
+00:24:26.183 --> 00:24:28.920
+<v Michael Jackson>Like I said, I should probably just use some really basic lines or,
+
+398
+00:24:29.050 --> 00:24:30.262
+<v Michael Jackson>or bars or something, but I,
+
+399
+00:24:30.262 --> 00:24:33.320
+<v Michael Jackson>I keep wanting to do something more,
+
+400
+00:24:33.500 --> 00:24:36.680
+<v Michael Jackson>something more interesting, I guess, something prettier.
+
+401
+00:24:38.510 --> 00:24:42.535
+<v Shirley Wu>So, um, well, first of all, thank you so much for unpkg because,
+
+402
+00:24:42.570 --> 00:24:44.218
+<v Shirley Wu>um, I use it all all the time.
+
+403
+00:24:44.218 --> 00:24:45.290
+<v Shirley Wu>It's so great.
+
+404
+00:24:45.290 --> 00:24:46.430
+<v Michael Jackson>Oh, cool. I had no idea.
+
+405
+00:24:47.000 --> 00:24:51.240
+<v Shirley Wu>Yeah. Um, I use it a lot for my explorations when I just,
+
+406
+00:24:51.240 --> 00:24:54.350
+<v Shirley Wu>um, I, when I, you know, it's just, um,
+
+407
+00:24:54.790 --> 00:24:57.221
+<v Shirley Wu>yeah, it's just explor- quick explorations
+
+408
+00:24:57.240 --> 00:24:59.323
+<v Shirley Wu>where I don't want to do a whole build system. So,
+
+409
+00:24:59.323 --> 00:24:59.900
+<v Michael Jackson>sure.
+
+410
+00:24:59.930 --> 00:25:01.477
+<v Shirley Wu>Um, thank you so much for that. Cool.
+
+411
+00:25:01.477 --> 00:25:02.218
+<v Michael Jackson>Yeah, you're welcome.
+
+412
+00:25:02.218 --> 00:25:06.257
+<v Shirley Wu>But second of all, um, when you have a lot of data,
+
+413
+00:25:06.340 --> 00:25:09.530
+<v Shirley Wu>um, and you don't quite know where to start, um,
+
+414
+00:25:10.330 --> 00:25:16.360
+<v Shirley Wu>it's always always really great to kind of just- first of all,
+
+415
+00:25:16.700 --> 00:25:22.370
+<v Shirley Wu>it helps me a lot when I list out the uh the metadata, the attributes of the data.
+
+416
+00:25:22.370 --> 00:25:24.892
+<v Shirley Wu>So like for unpkg, I would imagine you have a
+
+417
+00:25:24.892 --> 00:25:29.497
+<v Shirley Wu>lot of information about um you know traffic,
+
+418
+00:25:29.497 --> 00:25:33.314
+<v Shirley Wu>about um when people are visiting,
+
+419
+00:25:33.314 --> 00:25:38.311
+<v Shirley Wu>um maybe you have some information about where they're visiting from,
+
+420
+00:25:38.311 --> 00:25:41.228
+<v Shirley Wu>which or like where where they're coming from
+
+421
+00:25:41.270 --> 00:25:43.840
+<v Shirley Wu>and what packages they're requesting, et cetera.
+
+422
+00:25:43.840 --> 00:25:45.280
+<v Shirley Wu>So kind of like, first of all,
+
+423
+00:25:45.280 --> 00:25:48.657
+<v Shirley Wu>writing out all of the facets of the data that you have.
+
+424
+00:25:48.657 --> 00:25:51.040
+<v Shirley Wu>And and once you have see that in front of you,
+
+425
+00:25:51.440 --> 00:25:55.200
+<v Shirley Wu>um it it it starts to spark some questions and then
+
+426
+00:25:55.430 --> 00:25:57.933
+<v Shirley Wu>and then you kind of can and can ask yourself,
+
+427
+00:25:57.933 --> 00:26:00.538
+<v Shirley Wu>well, what's the thing that I want to know the most about?
+
+428
+00:26:00.538 --> 00:26:02.240
+<v Shirley Wu>Like what's the most helpful for me?
+
+429
+00:26:02.670 --> 00:26:07.980
+<v Shirley Wu>And maybe for you that's like um knowing when people come like are
+
+430
+00:26:08.030 --> 00:26:13.980
+<v Shirley Wu>are requesting the most so that you can, I don't know, um, like do-
+
+431
+00:26:14.790 --> 00:26:16.822
+<v Michael Jackson>yeah, some sort of scaling or something. Yeah.
+
+432
+00:26:16.822 --> 00:26:20.553
+<v Shirley Wu>Yeah. Scaling better or, um, and so if that's your question,
+
+433
+00:26:20.553 --> 00:26:24.679
+<v Shirley Wu>then, um, there's actually, um, uh,
+
+434
+00:26:24.679 --> 00:26:27.117
+<v Shirley Wu>there's actually tools online that will help
+
+435
+00:26:27.210 --> 00:26:30.380
+<v Shirley Wu>you kind of put together really simple charts,
+
+436
+00:26:30.380 --> 00:26:33.500
+<v Shirley Wu>um, simple like line charts and bar charts and all of that, um,
+
+437
+00:26:33.500 --> 00:26:37.480
+<v Shirley Wu>to plug your data into so that you can see if there's any trends.
+
+438
+00:26:37.610 --> 00:26:43.410
+<v Shirley Wu>Um, and And um and then so uh and and then there's
+
+439
+00:26:43.420 --> 00:26:46.322
+<v Shirley Wu>like all these uh about when to use what charts,
+
+440
+00:26:46.322 --> 00:26:48.599
+<v Shirley Wu>like line charts are for time series data,
+
+441
+00:26:48.660 --> 00:26:52.592
+<v Shirley Wu>bar charts are for, you know, if you have a categorical something
+
+442
+00:26:52.592 --> 00:26:55.930
+<v Shirley Wu>that um you want to see the quantitative values for, etc.
+
+443
+00:26:56.360 --> 00:26:58.940
+<v Shirley Wu>Um and so kind of mapping those.
+
+444
+00:26:58.940 --> 00:27:01.867
+<v Shirley Wu>And then maybe that's where that's all you need
+
+445
+00:27:01.867 --> 00:27:03.530
+<v Shirley Wu>and that's where you stop because you're like,
+
+446
+00:27:03.640 --> 00:27:05.400
+<v Shirley Wu>um oh, these answer my questions.
+
+447
+00:27:05.410 --> 00:27:09.080
+<v Shirley Wu>If you want to get a step further and
+
+448
+00:27:09.740 --> 00:27:12.525
+<v Shirley Wu>kind of present that to an audience,
+
+449
+00:27:12.525 --> 00:27:14.720
+<v Shirley Wu>that's when you can start thinking about like,
+
+450
+00:27:14.780 --> 00:27:18.460
+<v Shirley Wu>well, um, all of these charts that I've plugged my data into,
+
+451
+00:27:18.460 --> 00:27:20.436
+<v Shirley Wu>what are the things that I'm getting out of it?
+
+452
+00:27:20.436 --> 00:27:26.780
+<v Shirley Wu>And what are- how can I map my data to visual encodings that
+
+453
+00:27:26.780 --> 00:27:31.010
+<v Shirley Wu>will help tell my audience what I want to communicate to them?
+
+454
+00:27:31.490 --> 00:27:34.382
+<v Michael Jackson>You know, it was funny, uh, Uh, recently,
+
+455
+00:27:34.382 --> 00:27:37.310
+<v Michael Jackson>I don't know if you noticed this, but the uh,
+
+456
+00:27:37.890 --> 00:27:41.720
+<v Michael Jackson>the Vue JavaScript library surpassed
+
+457
+00:27:41.950 --> 00:27:45.850
+<v Michael Jackson>React in GitHub star count,
+
+458
+00:27:46.030 --> 00:27:47.400
+<v Michael Jackson>which is a very important metric.
+
+459
+00:27:48.270 --> 00:27:49.920
+<v Shirley Wu>Oh my God, I didn't know this.
+
+460
+00:27:49.920 --> 00:27:53.160
+<v Michael Jackson>Yeah, it happened like 2 weeks ago or something.
+
+461
+00:27:54.030 --> 00:27:55.477
+<v Michael Jackson>Dan Abramov was tweeting about it.
+
+462
+00:27:55.477 --> 00:27:58.171
+<v Michael Jackson>He's like, look at this, Vue is more popular than React,
+
+463
+00:27:58.171 --> 00:27:59.580
+<v Michael Jackson>at least in terms of GitHub stars.
+
+464
+00:27:59.890 --> 00:28:05.020
+<v chantastic>I think they both crossed over 100,000 like in the same hour, which was crazy.
+
+465
+00:28:05.410 --> 00:28:06.838
+<v chantastic>But Vue did it first.
+
+466
+00:28:06.838 --> 00:28:09.521
+<v chantastic>Yeah, it was, it was, I mean, definitely in the same day,
+
+467
+00:28:09.521 --> 00:28:13.180
+<v chantastic>but it was really, it was really crazy how close they crossed over 100,000.
+
+468
+00:28:13.600 --> 00:28:15.660
+<v Michael Jackson>Yeah, it was a lot of drama. It was a lot of drama.
+
+469
+00:28:15.660 --> 00:28:16.724
+<v Michael Jackson>There was a, it
+
+470
+00:28:16.724 --> 00:28:17.209
+<v Shirley Wu>was a lot of
+
+471
+00:28:17.209 --> 00:28:21.740
+<v Michael Jackson>drama. I think the React team actually sent the Vue team a cake.
+
+472
+00:28:21.970 --> 00:28:25.932
+<v Michael Jackson>I think I saw a picture of a cake with like a V on it. I was like, okay, all right.
+
+473
+00:28:26.530 --> 00:28:26.980
+<v Michael Jackson>Um, oh,
+
+474
+00:28:27.010 --> 00:28:27.338
+<v Shirley Wu>that's so
+
+475
+00:28:27.338 --> 00:28:29.170
+<v Michael Jackson>cute. Yeah, no, it was totally cute. It was totally cute.
+
+476
+00:28:29.830 --> 00:28:34.794
+<v Michael Jackson>Um, and, uh, but what was funny with regard- as it relates to this discussion is,
+
+477
+00:28:34.794 --> 00:28:41.270
+<v Michael Jackson>uh, I had, I had a few people from the React team asking me about like stats,
+
+478
+00:28:41.480 --> 00:28:44.042
+<v Michael Jackson>you know, like it was just funny because they were like, well,
+
+479
+00:28:44.042 --> 00:28:48.190
+<v Michael Jackson>how many times is React downloaded from unpkg versus, versus Vue?
+
+480
+00:28:48.190 --> 00:28:51.110
+<v Michael Jackson>And like, where are the downloads coming from?
+
+481
+00:28:51.820 --> 00:28:54.323
+<v Michael Jackson>And I- oh my God, that's a mess.
+
+482
+00:28:54.323 --> 00:28:58.090
+<v Michael Jackson>I'm such a disorganized like mess that I was like I don't even know.
+
+483
+00:29:00.200 --> 00:29:04.500
+<v Michael Jackson>So I I need to get my act together with uh with unpkg stats
+
+484
+00:29:04.500 --> 00:29:06.838
+<v Michael Jackson>and like figure out how to present all this information.
+
+485
+00:29:06.838 --> 00:29:07.810
+<v Michael Jackson>So there might there might be—
+
+486
+00:29:08.210 --> 00:29:12.370
+<v Michael Jackson>all of this just to say there may be uh an interesting collaboration in the future.
+
+487
+00:29:12.880 --> 00:29:18.858
+<v chantastic>Yeah, it sounds like you need to uh you need to have um Shirley consult with you.
+
+488
+00:29:18.858 --> 00:29:21.730
+<v chantastic>So that actually is an interesting segue.
+
+489
+00:29:22.180 --> 00:29:25.886
+<v chantastic>Um so Shirley, you you teach these classes on Frontend Masters,
+
+490
+00:29:25.910 --> 00:29:29.602
+<v chantastic>um and then also you have these projects like data sketches,
+
+491
+00:29:29.602 --> 00:29:30.750
+<v chantastic>you're doing the talks,
+
+492
+00:29:30.750 --> 00:29:35.020
+<v chantastic>you have these projects that you have demonstrated in your talks.
+
+493
+00:29:35.440 --> 00:29:36.300
+<v chantastic>How are you employed?
+
+494
+00:29:36.770 --> 00:29:39.294
+<v Shirley Wu>Oh yeah, so I'm I'm independent.
+
+495
+00:29:39.294 --> 00:29:41.586
+<v Shirley Wu>I'm currently independent and I'm I'm I'm
+
+496
+00:29:41.586 --> 00:29:46.475
+<v Shirley Wu>self-employed and I work with— um actually,
+
+497
+00:29:46.475 --> 00:29:50.270
+<v Shirley Wu>I work with a lot of different companies across a lot of different industries,
+
+498
+00:29:50.390 --> 00:29:56.489
+<v Shirley Wu>which is— I sometimes I wake up and I'm like, wow, I'm fucking lucky.
+
+499
+00:29:56.510 --> 00:30:01.753
+<v Shirley Wu>Um because when I first quit my full-time
+
+500
+00:30:01.753 --> 00:30:05.320
+<v Shirley Wu>job to do um to be to go independent,
+
+501
+00:30:05.850 --> 00:30:10.840
+<v Shirley Wu>um my one of my goals was that I wanted to um try
+
+502
+00:30:10.840 --> 00:30:13.087
+<v Shirley Wu>out projects from a lot of different industries
+
+503
+00:30:13.087 --> 00:30:16.057
+<v Shirley Wu>with a lot of different problems and to see
+
+504
+00:30:16.057 --> 00:30:19.870
+<v Shirley Wu>kind of like what meshes with me the best.
+
+505
+00:30:20.440 --> 00:30:24.676
+<v Shirley Wu>So um yeah, so I get to work with like
+
+506
+00:30:24.676 --> 00:30:28.040
+<v Shirley Wu>a lot of journalism media companies,
+
+507
+00:30:28.060 --> 00:30:31.800
+<v Shirley Wu>cuz they they they oftentimes want to want to do data storytelling.
+
+508
+00:30:32.010 --> 00:30:35.050
+<v Shirley Wu>I have a really cool project right now um that I'm working
+
+509
+00:30:35.050 --> 00:30:38.624
+<v Shirley Wu>on with Nadieh actually for a uh satellite imaging company
+
+510
+00:30:38.624 --> 00:30:41.593
+<v Shirley Wu>and kind of telling the story about how they have the
+
+511
+00:30:41.630 --> 00:30:45.240
+<v Shirley Wu>biggest collection of yeah satellite images in the world.
+
+512
+00:30:45.640 --> 00:30:50.840
+<v Shirley Wu>Um that's such a super interesting— uh yeah, super interesting dataset.
+
+513
+00:30:50.990 --> 00:30:53.093
+<v Shirley Wu>Yeah, they're so cool.
+
+514
+00:30:53.093 --> 00:30:57.140
+<v Shirley Wu>Um and then I'm finishing up something for SFMOMA.
+
+515
+00:30:57.210 --> 00:30:58.650
+<v Shirley Wu>And that one's more data art.
+
+516
+00:30:58.690 --> 00:31:01.300
+<v Shirley Wu>Um, so that's how I feed myself.
+
+517
+00:31:01.460 --> 00:31:04.392
+<v chantastic>Wow. So, so there's probably a lot of opportunity now,
+
+518
+00:31:04.392 --> 00:31:07.220
+<v chantastic>especially now that news organizations and,
+
+519
+00:31:07.330 --> 00:31:12.448
+<v chantastic>um, magazines, online magazines, et cetera, are doing more visual storytelling.
+
+520
+00:31:12.448 --> 00:31:15.300
+<v chantastic>Do you feel like this is, there's like a lot of opportunity out there right now?
+
+521
+00:31:16.090 --> 00:31:17.340
+<v Shirley Wu>Yes and no.
+
+522
+00:31:17.370 --> 00:31:22.900
+<v Shirley Wu>Um, yes, in the sense that there's definitely a lot more, um,
+
+523
+00:31:23.020 --> 00:31:28.740
+<v Shirley Wu>emphasis an importance placed on data and what we can get out of data and
+
+524
+00:31:28.740 --> 00:31:34.010
+<v Shirley Wu>being able to tell those stories in a more visual, um, intuitive way.
+
+525
+00:31:34.010 --> 00:31:36.450
+<v Shirley Wu>So in that sense, I think there's a lot more opportunity.
+
+526
+00:31:36.920 --> 00:31:40.713
+<v Shirley Wu>Um, no, in the sense that it's not as many opportunities for freelancers.
+
+527
+00:31:40.713 --> 00:31:46.010
+<v Shirley Wu>Oftentimes, yeah, oftentimes, um, these news organizations or even these
+
+528
+00:31:46.190 --> 00:31:51.232
+<v Shirley Wu>tech companies that also have a lot of data internally would prefer to,
+
+529
+00:31:51.232 --> 00:31:58.030
+<v Shirley Wu>you know, keep that work internal and hire full-time employees.
+
+530
+00:31:58.450 --> 00:32:03.470
+<v Shirley Wu>So there's a little bit of tension there, but I'm happy with with the people that
+
+531
+00:32:03.480 --> 00:32:05.550
+<v Shirley Wu>find me and and give me the interesting
+
+532
+00:32:05.550 --> 00:32:07.840
+<v Shirley Wu>opportunities and projects that they give me.
+
+533
+00:32:08.470 --> 00:32:09.490
+<v Shirley Wu>Thank you so much for asking.
+
+534
+00:32:09.570 --> 00:32:10.380
+<v chantastic>Yeah, of course.
+
+535
+00:32:10.690 --> 00:32:14.036
+<v Michael Jackson>Well, uh we should probably just about wrap it up,
+
+536
+00:32:14.036 --> 00:32:20.810
+<v Michael Jackson>but I like to always finish every podcast episode with uh this question,
+
+537
+00:32:20.890 --> 00:32:24.680
+<v Michael Jackson>and that is whose work you, Shirley Wu,
+
+538
+00:32:24.680 --> 00:32:28.570
+<v Michael Jackson>are currently excited about or what projects you're currently stoked on.
+
+539
+00:32:29.210 --> 00:32:32.410
+<v Michael Jackson>And uh and maybe you know help us know a little bit about
+
+540
+00:32:32.830 --> 00:32:34.785
+<v Michael Jackson>you know who you're following and what you're interested in,
+
+541
+00:32:34.785 --> 00:32:38.296
+<v Michael Jackson>or if you just want to give a shout out to somebody for you know maybe they
+
+542
+00:32:38.296 --> 00:32:42.590
+<v Michael Jackson>helped out on one of your recent uh efforts or something, that would be awesome.
+
+543
+00:32:43.090 --> 00:32:46.480
+<v Michael Jackson>Um, or or if you want to recommend somebody that we should have here on the show,
+
+544
+00:32:46.860 --> 00:32:48.030
+<v Michael Jackson>uh basically anything like that.
+
+545
+00:32:49.360 --> 00:32:50.431
+<v Shirley Wu>Yeah, of course.
+
+546
+00:32:50.431 --> 00:32:53.343
+<v Shirley Wu>Um, so uh there's so many people and so many projects.
+
+547
+00:32:53.343 --> 00:32:59.320
+<v Shirley Wu>And um so I'll start with the most relevant and go um increasingly least relevant.
+
+548
+00:32:59.320 --> 00:33:04.966
+<v Shirley Wu>Um, so the most relevant is obviously um in the realm of React and with D3.
+
+549
+00:33:04.966 --> 00:33:08.310
+<v Shirley Wu>And so I mentioned earlier offline about Elijah Meeks.
+
+550
+00:33:08.310 --> 00:33:15.290
+<v Shirley Wu>Um and And um the uh library he put out last year called Semiotic.
+
+551
+00:33:15.410 --> 00:33:20.524
+<v Shirley Wu>And that one is— um I talk a lot about using just raw React and raw
+
+552
+00:33:20.524 --> 00:33:26.180
+<v Shirley Wu>D3 together and building out custom visualizations um uh myself.
+
+553
+00:33:26.250 --> 00:33:32.296
+<v Shirley Wu>But um the thing that uh I really, really like about Semiotic— and disclaimer,
+
+554
+00:33:32.296 --> 00:33:33.468
+<v Shirley Wu>I still haven't really used it,
+
+555
+00:33:33.468 --> 00:33:36.610
+<v Shirley Wu>but I've I've kind of read up on the philosophy behind it—
+
+556
+00:33:36.690 --> 00:33:41.370
+<v Shirley Wu>um is is kind of a an approach that makes
+
+557
+00:33:41.440 --> 00:33:44.570
+<v Shirley Wu>uh rapid prototyping a lot easier in
+
+558
+00:33:44.990 --> 00:33:51.223
+<v Shirley Wu>um more enterprise companies where um they're trying to solve uh questions like—
+
+559
+00:33:51.223 --> 00:33:54.381
+<v Shirley Wu>um so Elijah works at Netflix, so they're trying to kind of solve
+
+560
+00:33:54.390 --> 00:33:58.530
+<v Shirley Wu>questions about you know where are their um customers coming from,
+
+561
+00:33:58.530 --> 00:34:00.890
+<v Shirley Wu>what kind of things are they watching, etc.
+
+562
+00:34:01.310 --> 00:34:08.250
+<v Shirley Wu>And then um being able to create kind of dashboardy explorations of the data,
+
+563
+00:34:08.490 --> 00:34:11.714
+<v Shirley Wu>but being able to rapidly prototype the visualizations to kind
+
+564
+00:34:11.714 --> 00:34:17.700
+<v Shirley Wu>of arrive at a um at a dashboard that works for their consumers.
+
+565
+00:34:17.850 --> 00:34:20.377
+<v Shirley Wu>Um and so that one is a little bit,
+
+566
+00:34:20.377 --> 00:34:24.033
+<v Shirley Wu>it's it's kind of a little bit on the opposite spectrum of what I do.
+
+567
+00:34:24.033 --> 00:34:26.624
+<v Shirley Wu>I do a lot more of the kind of data storytelling,
+
+568
+00:34:26.624 --> 00:34:29.490
+<v Shirley Wu>whereas they do a lot more of like interfacing
+
+569
+00:34:29.490 --> 00:34:31.674
+<v Shirley Wu>with a client that has has specific questions,
+
+570
+00:34:31.674 --> 00:34:35.559
+<v Shirley Wu>exploratory questions, um and they want to explore it themselves.
+
+571
+00:34:35.610 --> 00:34:37.870
+<v Shirley Wu>And so how do you build out visualizations for that?
+
+572
+00:34:38.180 --> 00:34:45.048
+<v Shirley Wu>Um so um Elijah and um and his teammate Susie Liu over at Netflix,
+
+573
+00:34:45.048 --> 00:34:47.870
+<v Shirley Wu>um I really love the work that they're doing.
+
+574
+00:34:48.340 --> 00:34:53.230
+<v Shirley Wu>Um and so that's the that's the kind of visualizations for product.
+
+575
+00:34:53.700 --> 00:34:59.247
+<v Shirley Wu>Um and then on the more kind
+
+576
+00:34:59.247 --> 00:35:01.063
+<v Shirley Wu>of data storytelling side,
+
+577
+00:35:01.063 --> 00:35:05.182
+<v Shirley Wu>I actually was talking to my friend RJ Andrews earlier.
+
+578
+00:35:05.182 --> 00:35:07.934
+<v Shirley Wu>He's @infowetrust on Twitter,
+
+579
+00:35:07.934 --> 00:35:11.600
+<v Shirley Wu>and he's been writing this book that kind of takes a step
+
+580
+00:35:11.620 --> 00:35:16.350
+<v Shirley Wu>back and takes a look at what does data visualizations mean,
+
+581
+00:35:16.350 --> 00:35:18.350
+<v Shirley Wu>what does storytelling mean,
+
+582
+00:35:19.380 --> 00:35:24.163
+<v Shirley Wu>what are we trying to do with visualizations and What
+
+583
+00:35:24.163 --> 00:35:28.009
+<v Shirley Wu>we're trying to do is inform people about certain
+
+584
+00:35:28.009 --> 00:35:31.033
+<v Shirley Wu>datasets and elevate their understanding about
+
+585
+00:35:31.033 --> 00:35:33.980
+<v Shirley Wu>certain data and and essentially about the world.
+
+586
+00:35:34.130 --> 00:35:38.268
+<v Shirley Wu>So he's been working on this book that I kind of got to talk to him about earlier,
+
+587
+00:35:38.268 --> 00:35:39.415
+<v Shirley Wu>and I'm really excited about that.
+
+588
+00:35:39.850 --> 00:35:41.940
+<v Michael Jackson>I I love the uh I love the handle.
+
+589
+00:35:41.940 --> 00:35:44.060
+<v Michael Jackson>He also runs infowetrust.com.
+
+590
+00:35:44.630 --> 00:35:47.819
+<v Michael Jackson>I think that's I think that's such a— I mean, it says it all.
+
+591
+00:35:47.819 --> 00:35:49.310
+<v Michael Jackson>It's so important to know like.
+
+592
+00:35:49.640 --> 00:35:53.030
+<v Michael Jackson>I mean, there's so much stuff that gets published
+
+593
+00:35:53.060 --> 00:35:56.110
+<v Michael Jackson>and uh it's just hard to know what to trust.
+
+594
+00:35:56.430 --> 00:35:57.861
+<v Michael Jackson>And it's it's good to know.
+
+595
+00:35:57.861 --> 00:36:00.496
+<v Michael Jackson>I think it's good to educate people about, you know,
+
+596
+00:36:00.496 --> 00:36:03.339
+<v Michael Jackson>actually digging into the data for themselves and understanding the
+
+597
+00:36:03.339 --> 00:36:07.230
+<v Michael Jackson>data for themselves and drawing conclusions for themselves instead of—
+
+598
+00:36:07.620 --> 00:36:10.443
+<v Michael Jackson>uh wasn't it wasn't it Kanye West who said we're we live
+
+599
+00:36:10.443 --> 00:36:13.508
+<v Michael Jackson>in like this soundbite culture where it's just like,
+
+600
+00:36:13.508 --> 00:36:15.800
+<v Michael Jackson>you know, you see a little bleep here and a little bleep
+
+601
+00:36:15.860 --> 00:36:17.750
+<v Michael Jackson>there and you think you understand what it's about.
+
+602
+00:36:17.860 --> 00:36:21.250
+<v Michael Jackson>But, but, uh, digging into the data and actually finding out,
+
+603
+00:36:21.460 --> 00:36:23.570
+<v Michael Jackson>uh, is really important. So that's a really-
+
+604
+00:36:23.840 --> 00:36:25.382
+<v Shirley Wu>yeah, the whole context.
+
+605
+00:36:25.382 --> 00:36:26.317
+<v Michael Jackson>Yeah, exactly.
+
+606
+00:36:26.317 --> 00:36:28.730
+<v Shirley Wu>Yeah, yeah, absolutely.
+
+607
+00:36:28.730 --> 00:36:30.610
+<v Shirley Wu>That's a really great summary of it.
+
+608
+00:36:30.700 --> 00:36:37.343
+<v Shirley Wu>Um, and then the kind of least, I guess, relevant to our conversation, but, um,
+
+609
+00:36:37.380 --> 00:36:43.194
+<v Shirley Wu>I absolutely love still, um, I've been getting more and more into generative art.
+
+610
+00:36:43.194 --> 00:36:47.736
+<v Shirley Wu>I'm not, not as, uh, I'm, I'm, I'm still not not uh working on it,
+
+611
+00:36:47.736 --> 00:36:50.152
+<v Shirley Wu>but I love following people that do.
+
+612
+00:36:50.152 --> 00:36:53.040
+<v Shirley Wu>And so within there, I really love the work of—
+
+613
+00:36:53.060 --> 00:36:57.826
+<v Shirley Wu>uh he's Matt DesL on Twitter, Matt D-E-S-L.
+
+614
+00:36:57.826 --> 00:37:04.400
+<v Shirley Wu>Um and he puts out beautiful, like um mostly WebGL, but like with other things too,
+
+615
+00:37:04.690 --> 00:37:10.520
+<v Shirley Wu>um uh uh work in generative art and um kind of a lot
+
+616
+00:37:10.520 --> 00:37:14.630
+<v Shirley Wu>of his peers that uh That's really inspiring to me,
+
+617
+00:37:15.140 --> 00:37:18.470
+<v Shirley Wu>kind of the opposite end of just pure aesthetic art.
+
+618
+00:37:18.960 --> 00:37:20.570
+<v Shirley Wu>Um, so I enjoy that very much.
+
+619
+00:37:20.630 --> 00:37:27.183
+<v Shirley Wu>And um, oh, also, um, I uh just got back from 3 months in Tokyo, um,
+
+620
+00:37:27.183 --> 00:37:30.665
+<v Shirley Wu>and that was kind of also um getting to know
+
+621
+00:37:30.665 --> 00:37:33.110
+<v Shirley Wu>a bit more about their tech and art scene.
+
+622
+00:37:33.110 --> 00:37:38.533
+<v Shirley Wu>About um, they do, they they're they actually did so much projection mapping and
+
+623
+00:37:38.533 --> 00:37:42.350
+<v Shirley Wu>kind of like interactive immersive experiences that they're like over that now.
+
+624
+00:37:43.060 --> 00:37:45.390
+<v Michael Jackson>They're like, yeah, that was like last decade.
+
+625
+00:37:45.510 --> 00:37:47.070
+<v Michael Jackson>Like we've moved on.
+
+626
+00:37:47.210 --> 00:37:48.310
+<v Shirley Wu>Yeah. They're like, whatever.
+
+627
+00:37:48.310 --> 00:37:49.387
+<v Shirley Wu>Like everybody can do that.
+
+628
+00:37:49.387 --> 00:37:51.065
+<v Shirley Wu>And I'm like, no, you don't understand.
+
+629
+00:37:51.065 --> 00:37:53.390
+<v Michael Jackson>In the US, people think I'm really special.
+
+630
+00:37:55.140 --> 00:37:58.328
+<v Shirley Wu>Um, so, um, what they're doing over there,
+
+631
+00:37:58.328 --> 00:38:02.896
+<v Shirley Wu>over in Japan, um, I think the most famous one is, um,
+
+632
+00:38:02.896 --> 00:38:05.550
+<v Shirley Wu>teamLab, and they do kind of these interactive,
+
+633
+00:38:05.780 --> 00:38:10.110
+<v Shirley Wu>immersive, uh, projection mapping museum experiences.
+
+634
+00:38:11.060 --> 00:38:17.700
+<v Shirley Wu>That I feel like I haven't really seen um in other art museums around the world. So,
+
+635
+00:38:18.170 --> 00:38:23.270
+<v Michael Jackson>a lot of a lot of uh intersection between uh technology and art, I think,
+
+636
+00:38:23.360 --> 00:38:26.980
+<v Michael Jackson>with what you're doing in your your work, which is really, really cool.
+
+637
+00:38:27.620 --> 00:38:28.432
+<v chantastic>Yeah. Yeah.
+
+638
+00:38:28.432 --> 00:38:29.360
+<v Shirley Wu>Thank you so much.
+
+639
+00:38:29.820 --> 00:38:34.820
+<v Michael Jackson>Well, thank you so much, Shirley, for uh joining us on the React Podcast.
+
+640
+00:38:35.210 --> 00:38:41.859
+<v Michael Jackson>And um Let's see, we will be back uh again next week with another guest.
+
+641
+00:38:41.859 --> 00:38:44.630
+<v Michael Jackson>I'm not gonna tell you right now because I want to keep you all coming back,
+
+642
+00:38:44.630 --> 00:38:46.790
+<v Michael Jackson>keep you all interested in the podcast.
+
+643
+00:38:46.940 --> 00:38:49.470
+<v Michael Jackson>But thank you so much, Shirley, and we will—
+
+644
+00:38:49.470 --> 00:38:53.110
+<v Michael Jackson>uh hopefully it won't be too long before we get to talk to you again.

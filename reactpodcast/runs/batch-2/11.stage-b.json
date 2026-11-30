@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "74602eba33bf733ecefd1dd0e192feb4fda3c9b8d47e46476fc1cc595b396ce6",
+ "cacheKey": "94e19ad53eeb133e985c0addfcee4a58e7ad913b0aa5d54e95c3f84c71ecf340",
  "seeds": [
   "Michael Jackson",
   "chantastic",
@@ -40,17 +40,17 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 15400,
-  "outputTokens": 1849,
-  "usd": 0.0986,
-  "basis": "observed (16 runs)"
+  "outputTokens": 1749,
+  "usd": 0.0966,
+  "basis": "observed (23 runs)"
  },
  "usage": {
-  "input": 20310,
-  "output": 1598,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1132,
- "runMs": 30007,
+ "costUsd": 0,
+ "runMs": 3260,
  "calls": [
   {
    "chunk": 0,
@@ -221,12 +221,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T18:39:37.135Z",
+ "createdAt": "2026-11-30T20:47:59.938Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
   "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "033135f8f123608fab078c212780e3c990a1d5daea74fcf8d389aaf6f0aca9dc",
+  "from": "proposals",
+  "originalCostUsd": 0.1132,
+  "originalCreatedAt": "2026-11-30T18:39:35.230Z"
  }
 }

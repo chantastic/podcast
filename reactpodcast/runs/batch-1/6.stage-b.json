@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "5b00eaa2233601be68f0c8c07eab67d2cf00badf10cf5f536214447e9ca3b658",
+ "cacheKey": "ae2fd3a88f6d5b3b949d479b569bfdff4cd2458a2ad8113a372bab6e11f7c1ad",
  "seeds": [
   "Michael Jackson",
   "Andrew Clark",
@@ -39,9 +39,9 @@
  "estimate": {
   "chunks": 4,
   "inputTokens": 19840,
-  "outputTokens": 2383,
-  "usd": 0.127,
-  "basis": "observed (16 runs)"
+  "outputTokens": 2253,
+  "usd": 0.1244,
+  "basis": "observed (23 runs)"
  },
  "usage": {
   "input": 0,
@@ -49,7 +49,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3117,
+ "runMs": 3749,
  "calls": [
   {
    "chunk": 0,
@@ -595,7 +595,7 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T18:28:42.292Z",
+ "createdAt": "2026-11-30T20:45:10.115Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,

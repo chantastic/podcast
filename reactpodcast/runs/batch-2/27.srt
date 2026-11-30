@@ -1,6 +1,6 @@
 1
 00:00:07,780 --> 00:00:09,230
-Michael Jackson: The sounds of React.
+Speaker A: The sounds of React.
 
 2
 00:00:10,870 --> 00:00:12,470
@@ -216,7 +216,7 @@ Speaker C: How was that? Was that close?
 
 55
 00:03:30,920 --> 00:03:32,590
-Michael Jackson: Yeah, that was fun.
+Speaker A: Yeah, that was fun.
 
 56
 00:03:33,360 --> 00:03:34,670
@@ -232,7 +232,7 @@ Speaker C: He's been working on Hooks.
 
 59
 00:03:38,630 --> 00:03:41,530
-Michael Jackson: Maybe not on anything at all.
+Speaker A: Maybe not on anything at all.
 
 60
 00:03:41,530 --> 00:03:42,414
@@ -240,23 +240,23 @@ Speaker C: Not on anything?
 
 61
 00:03:42,414 --> 00:03:44,320
-Michael Jackson: Yeah, I I I was actually just struggling.
+Speaker A: Yeah, I I I was actually just struggling.
 
 62
 00:03:44,340 --> 00:03:47,154
-Michael Jackson: I was like Okay, when you get to me, what do you say?
+Speaker A: I was like Okay, when you get to me, what do you say?
 
 63
 00:03:47,154 --> 00:03:49,084
-Michael Jackson: Because like, I'm not sure what I've been working on.
+Speaker A: Because like, I'm not sure what I've been working on.
 
 64
 00:03:49,084 --> 00:03:50,860
-Michael Jackson: I guess I've been writing docs.
+Speaker A: I guess I've been writing docs.
 
 65
 00:03:51,450 --> 00:03:52,690
-Michael Jackson: Well, there's like-
+Speaker A: Well, there's like-
 
 66
 00:03:52,850 --> 00:03:53,346
@@ -276,11 +276,11 @@ Speaker C: Docs are huge.
 
 70
 00:03:58,510 --> 00:04:02,899
-Michael Jackson: Uh, I wanted to correct you though, because it's not the entire React team here.
+Speaker A: Uh, I wanted to correct you though, because it's not the entire React team here.
 
 71
 00:04:02,899 --> 00:04:04,700
-Michael Jackson: So Dominic is in London.
+Speaker A: So Dominic is in London.
 
 72
 00:04:04,930 --> 00:04:06,220
@@ -552,23 +552,23 @@ Speaker D: Yeah.
 
 139
 00:07:29,330 --> 00:07:32,820
-Michael Jackson: Yeah. I think it's good to clarify that, like,
+Speaker A: Yeah. I think it's good to clarify that, like,
 
 140
 00:07:32,820 --> 00:07:36,660
-Michael Jackson: some people commented that maybe it's because we don't care about server rendering,
+Speaker A: some people commented that maybe it's because we don't care about server rendering,
 
 141
 00:07:37,250 --> 00:07:41,540
-Michael Jackson: but it's just because it can't fit into the current server render architecture,
+Speaker A: but it's just because it can't fit into the current server render architecture,
 
 142
 00:07:41,870 --> 00:07:45,957
-Michael Jackson: and revamping that architecture is actually like a large piece
+Speaker A: and revamping that architecture is actually like a large piece
 
 143
 00:07:45,957 --> 00:07:49,190
-Michael Jackson: of work that we're going to be doing in the next months.
+Speaker A: of work that we're going to be doing in the next months.
 
 144
 00:07:49,450 --> 00:07:52,550
@@ -804,7 +804,7 @@ Speaker D: it was even crazier because we had the cherry picking system.
 
 202
 00:10:44,051 --> 00:10:45,765
-Michael Jackson: Yeah, it was like 3 hours.
+Speaker A: Yeah, it was like 3 hours.
 
 203
 00:10:45,765 --> 00:10:46,711
@@ -812,7 +812,7 @@ Speaker D: Yeah, so we used to-
 
 204
 00:10:46,711 --> 00:10:48,050
-Michael Jackson: if you didn't want to mess it up.
+Speaker A: if you didn't want to mess it up.
 
 205
 00:10:48,480 --> 00:10:51,186
@@ -1812,43 +1812,43 @@ Speaker D: the frameworks will uh give a a good experience just kind of by defau
 
 454
 00:24:18,170 --> 00:24:23,649
-Michael Jackson: We've started trying to avoid saying uh low and like high priority
+Speaker A: We've started trying to avoid saying uh low and like high priority
 
 455
 00:24:23,649 --> 00:24:28,360
-Michael Jackson: because what we've observed is that people start thinking that oh,
+Speaker A: because what we've observed is that people start thinking that oh,
 
 456
 00:24:28,360 --> 00:24:31,160
-Michael Jackson: my stuff is important, so like it has to be high.
+Speaker A: my stuff is important, so like it has to be high.
 
 457
 00:24:31,700 --> 00:24:33,721
-Michael Jackson: And then if like every priority is high,
+Speaker A: And then if like every priority is high,
 
 458
 00:24:33,721 --> 00:24:35,880
-Michael Jackson: then this doesn't actually help us with anything.
+Speaker A: then this doesn't actually help us with anything.
 
 459
 00:24:36,460 --> 00:24:41,062
-Michael Jackson: Uh, so instead, we uh we started using normal priority
+Speaker A: Uh, so instead, we uh we started using normal priority
 
 460
 00:24:41,062 --> 00:24:44,200
-Michael Jackson: for just like normal uh events like router change.
+Speaker A: for just like normal uh events like router change.
 
 461
 00:24:44,750 --> 00:24:49,177
-Michael Jackson: And then user blocking priority for things that have to happen right now,
+Speaker A: And then user blocking priority for things that have to happen right now,
 
 462
 00:24:49,177 --> 00:24:50,680
-Michael Jackson: such as, for example, hover.
+Speaker A: such as, for example, hover.
 
 463
 00:24:51,370 --> 00:24:56,160
-Michael Jackson: And uh so that they interrupt uh things at the normal priority.
+Speaker A: And uh so that they interrupt uh things at the normal priority.
 
 464
 00:24:57,390 --> 00:25:00,575
@@ -2608,7 +2608,7 @@ Speaker C: For the hooks?
 
 653
 00:34:29,939 --> 00:34:30,938
-Michael Jackson: Attachments.
+Speaker A: Attachments.
 
 654
 00:34:30,938 --> 00:34:32,069
@@ -2664,7 +2664,7 @@ Speaker C: Yeah, no, right. Yeah, no, useEffect is way better.
 
 667
 00:35:03,360 --> 00:35:05,510
-Michael Jackson: Do we want to reveal the original name?
+Speaker A: Do we want to reveal the original name?
 
 668
 00:35:06,560 --> 00:35:08,980
@@ -2676,7 +2676,7 @@ Speaker D: It was bad. We shouldn't.
 
 670
 00:35:10,594 --> 00:35:11,448
-Michael Jackson: Sebastian,
+Speaker A: Sebastian,
 
 671
 00:35:11,448 --> 00:35:13,700
@@ -2692,11 +2692,11 @@ Speaker G: then no one could spell it, including-
 
 674
 00:35:21,360 --> 00:35:23,530
-Michael Jackson: Even Sebastian wrote Augmenters.
+Speaker A: Even Sebastian wrote Augmenters.
 
 675
 00:35:23,970 --> 00:35:27,450
-Michael Jackson: Like ors, or, E-R-S.
+Speaker A: Like ors, or, E-R-S.
 
 676
 00:35:28,320 --> 00:35:30,947
@@ -2916,79 +2916,79 @@ Speaker C: I thought that was an interesting thing.
 
 730
 00:38:01,970 --> 00:38:05,800
-Michael Jackson: So I remember moving from Backbone to React at some point.
+Speaker A: So I remember moving from Backbone to React at some point.
 
 731
 00:38:06,360 --> 00:38:08,810
-Michael Jackson: And one thing that really impressed me about
+Speaker A: And one thing that really impressed me about
 
 732
 00:38:08,810 --> 00:38:11,370
-Michael Jackson: React is that I could just like cut some
+Speaker A: React is that I could just like cut some
 
 733
 00:38:11,380 --> 00:38:14,556
-Michael Jackson: code from a from a component and move it into
+Speaker A: code from a from a component and move it into
 
 734
 00:38:14,556 --> 00:38:17,040
-Michael Jackson: another component and it would not crash.
+Speaker A: another component and it would not crash.
 
 735
 00:38:17,640 --> 00:38:21,070
-Michael Jackson: So like maybe like I need to also move event handlers for it to work,
+Speaker A: So like maybe like I need to also move event handlers for it to work,
 
 736
 00:38:21,270 --> 00:38:24,400
-Michael Jackson: but it did not crash like it usually did crash in Backbone.
+Speaker A: but it did not crash like it usually did crash in Backbone.
 
 737
 00:38:25,270 --> 00:38:27,440
-Michael Jackson: But that only worked with the render method.
+Speaker A: But that only worked with the render method.
 
 738
 00:38:28,200 --> 00:38:31,592
-Michael Jackson: So like it's if I needed to move some life cycles,
+Speaker A: So like it's if I needed to move some life cycles,
 
 739
 00:38:31,592 --> 00:38:34,865
-Michael Jackson: then I need to think, okay, what is the order of those things?
+Speaker A: then I need to think, okay, what is the order of those things?
 
 740
 00:38:34,865 --> 00:38:36,670
-Michael Jackson: How do I merge them together?
+Speaker A: How do I merge them together?
 
 741
 00:38:36,750 --> 00:38:40,300
-Michael Jackson: And like usually I would need to fiddle quite a bit before I could do it.
+Speaker A: And like usually I would need to fiddle quite a bit before I could do it.
 
 742
 00:38:40,810 --> 00:38:44,930
-Michael Jackson: But it's interesting that with uh with hooks, you can actually like copy and paste.
+Speaker A: But it's interesting that with uh with hooks, you can actually like copy and paste.
 
 743
 00:38:45,430 --> 00:38:49,810
-Michael Jackson: Um so some IDEs uh let you extract the function.
+Speaker A: Um so some IDEs uh let you extract the function.
 
 744
 00:38:50,320 --> 00:38:52,510
-Michael Jackson: And that's kind of like extract extracting a
+Speaker A: And that's kind of like extract extracting a
 
 745
 00:38:52,510 --> 00:38:54,500
-Michael Jackson: custom hook is just extracting the function.
+Speaker A: custom hook is just extracting the function.
 
 746
 00:38:54,960 --> 00:38:57,690
-Michael Jackson: And it's also easier to copy and paste some rendering code
+Speaker A: And it's also easier to copy and paste some rendering code
 
 747
 00:38:57,880 --> 00:39:00,559
-Michael Jackson: together with like the effects and the state it uses.
+Speaker A: together with like the effects and the state it uses.
 
 748
 00:39:00,559 --> 00:39:02,570
-Michael Jackson: And it should just work in another component.
+Speaker A: And it should just work in another component.
 
 749
 00:39:03,140 --> 00:39:05,680
@@ -3060,7 +3060,7 @@ Speaker C: That would be awesome if we used Flash on the React website.
 
 766
 00:39:52,710 --> 00:39:54,990
-Michael Jackson: You can probably use a hook for that.
+Speaker A: You can probably use a hook for that.
 
 767
 00:39:56,631 --> 00:39:59,864
@@ -3496,91 +3496,91 @@ Speaker E: not just the ones that you happen to think about right now.
 
 875
 00:46:11,230 --> 00:46:15,640
-Michael Jackson: I also wanted to add that I think with this API,
+Speaker A: I also wanted to add that I think with this API,
 
 876
 00:46:15,640 --> 00:46:19,000
-Michael Jackson: it's it's pretty noticeable when it goes wrong.
+Speaker A: it's it's pretty noticeable when it goes wrong.
 
 877
 00:46:19,800 --> 00:46:25,070
-Michael Jackson: But I think what's less noticeable is like when you compare it to a classic example,
+Speaker A: But I think what's less noticeable is like when you compare it to a classic example,
 
 878
 00:46:25,660 --> 00:46:29,553
-Michael Jackson: you probably usually compare it to like um to a classic example,
+Speaker A: you probably usually compare it to like um to a classic example,
 
 879
 00:46:29,553 --> 00:46:31,710
-Michael Jackson: just componentDidMount and componentWillUnmount.
+Speaker A: just componentDidMount and componentWillUnmount.
 
 880
 00:46:33,020 --> 00:46:36,847
-Michael Jackson: And these are actually insufficient in many cases.
+Speaker A: And these are actually insufficient in many cases.
 
 881
 00:46:36,847 --> 00:46:42,180
-Michael Jackson: So if you open our documentation for the hooks proposal and
+Speaker A: So if you open our documentation for the hooks proposal and
 
 882
 00:46:42,210 --> 00:46:46,520
-Michael Jackson: read the whole page uh called Using This uh the effect hook.
+Speaker A: read the whole page uh called Using This uh the effect hook.
 
 883
 00:46:46,990 --> 00:46:50,530
-Michael Jackson: It compares the uh the example with a class and with a hook.
+Speaker A: It compares the uh the example with a class and with a hook.
 
 884
 00:46:50,910 --> 00:46:53,932
-Michael Jackson: And then it points out that the example using the class
+Speaker A: And then it points out that the example using the class
 
 885
 00:46:53,932 --> 00:46:57,573
-Michael Jackson: is actually subtly broken because in the example,
+Speaker A: is actually subtly broken because in the example,
 
 886
 00:46:57,573 --> 00:47:04,120
-Michael Jackson: it subscribes to userById and inMount and unsubscribes in componentWillUnmount.
+Speaker A: it subscribes to userById and inMount and unsubscribes in componentWillUnmount.
 
 887
 00:47:04,900 --> 00:47:09,480
-Michael Jackson: And this is like uh representative of a lot of React components, how they do things.
+Speaker A: And this is like uh representative of a lot of React components, how they do things.
 
 888
 00:47:10,230 --> 00:47:14,964
-Michael Jackson: But if the ID changes midway, you actually need to remember to
+Speaker A: But if the ID changes midway, you actually need to remember to
 
 889
 00:47:14,964 --> 00:47:18,980
-Michael Jackson: unsubscribe from the previous ID and subscribe to the next one.
+Speaker A: unsubscribe from the previous ID and subscribe to the next one.
 
 890
 00:47:19,420 --> 00:47:22,591
-Michael Jackson: Otherwise, you're gonna have like a memory leak and potentially
+Speaker A: Otherwise, you're gonna have like a memory leak and potentially
 
 891
 00:47:22,591 --> 00:47:25,300
-Michael Jackson: a bug because you unsubscribe from the wrong one later.
+Speaker A: a bug because you unsubscribe from the wrong one later.
 
 892
 00:47:25,960 --> 00:47:31,380
-Michael Jackson: And so hooks kind of force you to confront all these things a bit earlier.
+Speaker A: And so hooks kind of force you to confront all these things a bit earlier.
 
 893
 00:47:31,880 --> 00:47:35,747
-Michael Jackson: And so it seems like they make they make it a bit steeper
+Speaker A: And so it seems like they make they make it a bit steeper
 
 894
 00:47:35,790 --> 00:47:38,680
-Michael Jackson: climb because you have have to like think about them.
+Speaker A: climb because you have have to like think about them.
 
 895
 00:47:39,120 --> 00:47:40,470
-Michael Jackson: But then once you get it right,
+Speaker A: But then once you get it right,
 
 896
 00:47:40,580 --> 00:47:45,480
-Michael Jackson: it's probably more correct than what you would have written in a class.
+Speaker A: it's probably more correct than what you would have written in a class.
 
 897
 00:47:46,110 --> 00:47:47,320
@@ -3596,31 +3596,31 @@ Speaker C: this effect is dependent on the ID of the user, right? And so-
 
 900
 00:47:57,230 --> 00:48:00,391
-Michael Jackson: So you you would start by not like by not specifying
+Speaker A: So you you would start by not like by not specifying
 
 901
 00:48:00,391 --> 00:48:02,960
-Michael Jackson: anything and just resubscribing every time.
+Speaker A: anything and just resubscribing every time.
 
 902
 00:48:03,270 --> 00:48:05,160
-Michael Jackson: And so it's consistent by default.
+Speaker A: And so it's consistent by default.
 
 903
 00:48:05,390 --> 00:48:09,680
-Michael Jackson: And like if your API is just reassigning the reference, then it doesn't even matter.
+Speaker A: And like if your API is just reassigning the reference, then it doesn't even matter.
 
 904
 00:48:09,680 --> 00:48:11,400
-Michael Jackson: Like it's not a performance problem.
+Speaker A: Like it's not a performance problem.
 
 905
 00:48:11,680 --> 00:48:15,350
-Michael Jackson: But if it is, then this is where you say, okay, it depends on ID.
+Speaker A: But if it is, then this is where you say, okay, it depends on ID.
 
 906
 00:48:15,860 --> 00:48:18,190
-Michael Jackson: And in this case, you can optimize it like this.
+Speaker A: And in this case, you can optimize it like this.
 
 907
 00:48:18,770 --> 00:48:22,070
@@ -3952,135 +3952,135 @@ Speaker F: people using React and hopefully you end up with a better result.
 
 989
 00:52:47,410 --> 00:52:52,840
-Michael Jackson: Uh, I wanted to address the "it's not just JavaScript" specifically,
+Speaker A: Uh, I wanted to address the "it's not just JavaScript" specifically,
 
 990
 00:52:53,360 --> 00:52:55,132
-Michael Jackson: which is, I think it comes up a lot,
+Speaker A: which is, I think it comes up a lot,
 
 991
 00:52:55,132 --> 00:52:59,914
-Michael Jackson: especially uh with regards to the hooks design and the its
+Speaker A: especially uh with regards to the hooks design and the its
 
 992
 00:52:59,914 --> 00:53:04,280
-Michael Jackson: dependence on the call order and the unconditional uh thing.
+Speaker A: dependence on the call order and the unconditional uh thing.
 
 993
 00:53:04,930 --> 00:53:09,420
-Michael Jackson: Um, and I think that um People
+Speaker A: Um, and I think that um People
 
 994
 00:53:09,420 --> 00:53:12,675
-Michael Jackson: feel uh people feel that it's
+Speaker A: feel uh people feel that it's
 
 995
 00:53:12,675 --> 00:53:16,580
-Michael Jackson: surprising that we add a limitation on what you can do.
+Speaker A: surprising that we add a limitation on what you can do.
 
 996
 00:53:17,210 --> 00:53:22,817
-Michael Jackson: But if you think about it, uh there is already plenty of limitations.
+Speaker A: But if you think about it, uh there is already plenty of limitations.
 
 997
 00:53:22,817 --> 00:53:26,860
-Michael Jackson: So if you, for example, your your render function,
+Speaker A: So if you, for example, your your render function,
 
 998
 00:53:26,860 --> 00:53:30,260
-Michael Jackson: even in a class, is supposed to be pure.
+Speaker A: even in a class, is supposed to be pure.
 
 999
 00:53:31,120 --> 00:53:33,950
-Michael Jackson: So you can't just like put setTimeout in it.
+Speaker A: So you can't just like put setTimeout in it.
 
 1000
 00:53:34,670 --> 00:53:39,160
-Michael Jackson: So does it mean that it's not JavaScript because you can't setTimeout it?
+Speaker A: So does it mean that it's not JavaScript because you can't setTimeout it?
 
 1001
 00:53:39,730 --> 00:53:41,341
-Michael Jackson: Um, probably not.
+Speaker A: Um, probably not.
 
 1002
 00:53:41,341 --> 00:53:43,440
-Michael Jackson: It just means that we constrain it because we
+Speaker A: It just means that we constrain it because we
 
 1003
 00:53:43,440 --> 00:53:46,360
-Michael Jackson: know that we can benefit from these constraints.
+Speaker A: know that we can benefit from these constraints.
 
 1004
 00:53:46,360 --> 00:53:48,040
-Michael Jackson: Because now that it's pure,
+Speaker A: Because now that it's pure,
 
 1005
 00:53:48,390 --> 00:53:52,965
-Michael Jackson: uh we can uh render it piece by piece uh without worrying
+Speaker A: uh we can uh render it piece by piece uh without worrying
 
 1006
 00:53:52,965 --> 00:53:56,107
-Michael Jackson: about like showing intermediate uh uh results
+Speaker A: about like showing intermediate uh uh results
 
 1007
 00:53:56,107 --> 00:53:58,360
-Michael Jackson: to the user and then commit it all together.
+Speaker A: to the user and then commit it all together.
 
 1008
 00:53:58,910 --> 00:54:01,530
-Michael Jackson: And so React takes advantage of that purity.
+Speaker A: And so React takes advantage of that purity.
 
 1009
 00:54:02,100 --> 00:54:07,050
-Michael Jackson: And it seems that uh with hooks uh is also limiting you,
+Speaker A: And it seems that uh with hooks uh is also limiting you,
 
 1010
 00:54:07,050 --> 00:54:09,610
-Michael Jackson: but it also gives you the benefit in return,
+Speaker A: but it also gives you the benefit in return,
 
 1011
 00:54:09,960 --> 00:54:13,290
-Michael Jackson: which is that uh you can create these stateful abstractions
+Speaker A: which is that uh you can create these stateful abstractions
 
 1012
 00:54:13,400 --> 00:54:16,730
-Michael Jackson: like custom hooks uh that can compose with each other.
+Speaker A: like custom hooks uh that can compose with each other.
 
 1013
 00:54:16,730 --> 00:54:19,420
-Michael Jackson: And you can use one hook multiple times.
+Speaker A: And you can use one hook multiple times.
 
 1014
 00:54:19,420 --> 00:54:21,050
-Michael Jackson: You can pass data between them.
+Speaker A: You can pass data between them.
 
 1015
 00:54:21,280 --> 00:54:25,930
-Michael Jackson: And this is what is enabled by that uh unconditional uh rule.
+Speaker A: And this is what is enabled by that uh unconditional uh rule.
 
 1016
 00:54:26,290 --> 00:54:28,527
-Michael Jackson: And if you think about it, even in a class,
+Speaker A: And if you think about it, even in a class,
 
 1017
 00:54:28,527 --> 00:54:32,360
-Michael Jackson: uh you don't try to define your state conditionally,
+Speaker A: uh you don't try to define your state conditionally,
 
 1018
 00:54:32,690 --> 00:54:35,690
-Michael Jackson: and you don't define your life cycles conditionally.
+Speaker A: and you don't define your life cycles conditionally.
 
 1019
 00:54:36,200 --> 00:54:37,660
-Michael Jackson: So it's a bit of a mind shift,
+Speaker A: So it's a bit of a mind shift,
 
 1020
 00:54:37,800 --> 00:54:41,930
-Michael Jackson: but I I think I disagree with saying uh it's not JavaScript.
+Speaker A: but I I think I disagree with saying uh it's not JavaScript.
 
 1021
 00:54:42,080 --> 00:54:44,970
-Michael Jackson: I think it is a useful subset of JavaScript.
+Speaker A: I think it is a useful subset of JavaScript.
 
 1022
 00:54:45,700 --> 00:54:48,410

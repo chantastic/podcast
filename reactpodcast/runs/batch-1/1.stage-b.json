@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "e11000a3917427be098ed76730e467bcf01b89a56018169a3d34173feb371f66",
+ "cacheKey": "0a9a2e19b35655228be0776050b94d8b61d2ffb4e12a2d5002ac53adb5d0c4d7",
  "seeds": [
   "Michael Jackson",
   "Nicolas Gallagher",
@@ -40,9 +40,9 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 15434,
-  "outputTokens": 1854,
-  "usd": 0.0988,
-  "basis": "observed (16 runs)"
+  "outputTokens": 1753,
+  "usd": 0.0968,
+  "basis": "observed (23 runs)"
  },
  "usage": {
   "input": 0,
@@ -50,7 +50,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 2717,
+ "runMs": 2927,
  "calls": [
   {
    "chunk": 0,
@@ -649,7 +649,7 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T18:26:11.478Z",
+ "createdAt": "2026-11-30T20:42:15.647Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,

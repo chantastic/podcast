@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "a34ccd5f16ed8990373158caf0c3b7a19730749ac097ce0e6a7eb5eab2730cc3",
+ "cacheKey": "e51d69024dfd1fd097273ada3b45b1b673078a1b54c7c09e3ae3d2e5c9610d41",
  "seeds": [
   "Michael Jackson",
   "David Khourshid",
@@ -41,9 +41,9 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 14774,
-  "outputTokens": 1774,
-  "usd": 0.0946,
-  "basis": "observed (16 runs)"
+  "outputTokens": 1678,
+  "usd": 0.0927,
+  "basis": "observed (23 runs)"
  },
  "usage": {
   "input": 0,
@@ -51,7 +51,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3074,
+ "runMs": 3176,
  "calls": [
   {
    "chunk": 0,
@@ -222,7 +222,7 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T18:28:11.791Z",
+ "createdAt": "2026-11-30T20:44:35.443Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,

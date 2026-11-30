@@ -2,7 +2,7 @@ WEBVTT
 
 1
 00:00:07.780 --> 00:00:09.230
-<v Michael Jackson>The sounds of React.
+<v Speaker A>The sounds of React.
 
 2
 00:00:10.870 --> 00:00:12.470
@@ -218,7 +218,7 @@ WEBVTT
 
 55
 00:03:30.920 --> 00:03:32.590
-<v Michael Jackson>Yeah, that was fun.
+<v Speaker A>Yeah, that was fun.
 
 56
 00:03:33.360 --> 00:03:34.670
@@ -234,7 +234,7 @@ WEBVTT
 
 59
 00:03:38.630 --> 00:03:41.530
-<v Michael Jackson>Maybe not on anything at all.
+<v Speaker A>Maybe not on anything at all.
 
 60
 00:03:41.530 --> 00:03:42.414
@@ -242,23 +242,23 @@ WEBVTT
 
 61
 00:03:42.414 --> 00:03:44.320
-<v Michael Jackson>Yeah, I I I was actually just struggling.
+<v Speaker A>Yeah, I I I was actually just struggling.
 
 62
 00:03:44.340 --> 00:03:47.154
-<v Michael Jackson>I was like Okay, when you get to me, what do you say?
+<v Speaker A>I was like Okay, when you get to me, what do you say?
 
 63
 00:03:47.154 --> 00:03:49.084
-<v Michael Jackson>Because like, I'm not sure what I've been working on.
+<v Speaker A>Because like, I'm not sure what I've been working on.
 
 64
 00:03:49.084 --> 00:03:50.860
-<v Michael Jackson>I guess I've been writing docs.
+<v Speaker A>I guess I've been writing docs.
 
 65
 00:03:51.450 --> 00:03:52.690
-<v Michael Jackson>Well, there's like-
+<v Speaker A>Well, there's like-
 
 66
 00:03:52.850 --> 00:03:53.346
@@ -278,11 +278,11 @@ WEBVTT
 
 70
 00:03:58.510 --> 00:04:02.899
-<v Michael Jackson>Uh, I wanted to correct you though, because it's not the entire React team here.
+<v Speaker A>Uh, I wanted to correct you though, because it's not the entire React team here.
 
 71
 00:04:02.899 --> 00:04:04.700
-<v Michael Jackson>So Dominic is in London.
+<v Speaker A>So Dominic is in London.
 
 72
 00:04:04.930 --> 00:04:06.220
@@ -554,23 +554,23 @@ WEBVTT
 
 139
 00:07:29.330 --> 00:07:32.820
-<v Michael Jackson>Yeah. I think it's good to clarify that, like,
+<v Speaker A>Yeah. I think it's good to clarify that, like,
 
 140
 00:07:32.820 --> 00:07:36.660
-<v Michael Jackson>some people commented that maybe it's because we don't care about server rendering,
+<v Speaker A>some people commented that maybe it's because we don't care about server rendering,
 
 141
 00:07:37.250 --> 00:07:41.540
-<v Michael Jackson>but it's just because it can't fit into the current server render architecture,
+<v Speaker A>but it's just because it can't fit into the current server render architecture,
 
 142
 00:07:41.870 --> 00:07:45.957
-<v Michael Jackson>and revamping that architecture is actually like a large piece
+<v Speaker A>and revamping that architecture is actually like a large piece
 
 143
 00:07:45.957 --> 00:07:49.190
-<v Michael Jackson>of work that we're going to be doing in the next months.
+<v Speaker A>of work that we're going to be doing in the next months.
 
 144
 00:07:49.450 --> 00:07:52.550
@@ -806,7 +806,7 @@ WEBVTT
 
 202
 00:10:44.051 --> 00:10:45.765
-<v Michael Jackson>Yeah, it was like 3 hours.
+<v Speaker A>Yeah, it was like 3 hours.
 
 203
 00:10:45.765 --> 00:10:46.711
@@ -814,7 +814,7 @@ WEBVTT
 
 204
 00:10:46.711 --> 00:10:48.050
-<v Michael Jackson>if you didn't want to mess it up.
+<v Speaker A>if you didn't want to mess it up.
 
 205
 00:10:48.480 --> 00:10:51.186
@@ -1814,43 +1814,43 @@ WEBVTT
 
 454
 00:24:18.170 --> 00:24:23.649
-<v Michael Jackson>We've started trying to avoid saying uh low and like high priority
+<v Speaker A>We've started trying to avoid saying uh low and like high priority
 
 455
 00:24:23.649 --> 00:24:28.360
-<v Michael Jackson>because what we've observed is that people start thinking that oh,
+<v Speaker A>because what we've observed is that people start thinking that oh,
 
 456
 00:24:28.360 --> 00:24:31.160
-<v Michael Jackson>my stuff is important, so like it has to be high.
+<v Speaker A>my stuff is important, so like it has to be high.
 
 457
 00:24:31.700 --> 00:24:33.721
-<v Michael Jackson>And then if like every priority is high,
+<v Speaker A>And then if like every priority is high,
 
 458
 00:24:33.721 --> 00:24:35.880
-<v Michael Jackson>then this doesn't actually help us with anything.
+<v Speaker A>then this doesn't actually help us with anything.
 
 459
 00:24:36.460 --> 00:24:41.062
-<v Michael Jackson>Uh, so instead, we uh we started using normal priority
+<v Speaker A>Uh, so instead, we uh we started using normal priority
 
 460
 00:24:41.062 --> 00:24:44.200
-<v Michael Jackson>for just like normal uh events like router change.
+<v Speaker A>for just like normal uh events like router change.
 
 461
 00:24:44.750 --> 00:24:49.177
-<v Michael Jackson>And then user blocking priority for things that have to happen right now,
+<v Speaker A>And then user blocking priority for things that have to happen right now,
 
 462
 00:24:49.177 --> 00:24:50.680
-<v Michael Jackson>such as, for example, hover.
+<v Speaker A>such as, for example, hover.
 
 463
 00:24:51.370 --> 00:24:56.160
-<v Michael Jackson>And uh so that they interrupt uh things at the normal priority.
+<v Speaker A>And uh so that they interrupt uh things at the normal priority.
 
 464
 00:24:57.390 --> 00:25:00.575
@@ -2610,7 +2610,7 @@ WEBVTT
 
 653
 00:34:29.939 --> 00:34:30.938
-<v Michael Jackson>Attachments.
+<v Speaker A>Attachments.
 
 654
 00:34:30.938 --> 00:34:32.069
@@ -2666,7 +2666,7 @@ WEBVTT
 
 667
 00:35:03.360 --> 00:35:05.510
-<v Michael Jackson>Do we want to reveal the original name?
+<v Speaker A>Do we want to reveal the original name?
 
 668
 00:35:06.560 --> 00:35:08.980
@@ -2678,7 +2678,7 @@ WEBVTT
 
 670
 00:35:10.594 --> 00:35:11.448
-<v Michael Jackson>Sebastian,
+<v Speaker A>Sebastian,
 
 671
 00:35:11.448 --> 00:35:13.700
@@ -2694,11 +2694,11 @@ WEBVTT
 
 674
 00:35:21.360 --> 00:35:23.530
-<v Michael Jackson>Even Sebastian wrote Augmenters.
+<v Speaker A>Even Sebastian wrote Augmenters.
 
 675
 00:35:23.970 --> 00:35:27.450
-<v Michael Jackson>Like ors, or, E-R-S.
+<v Speaker A>Like ors, or, E-R-S.
 
 676
 00:35:28.320 --> 00:35:30.947
@@ -2918,79 +2918,79 @@ WEBVTT
 
 730
 00:38:01.970 --> 00:38:05.800
-<v Michael Jackson>So I remember moving from Backbone to React at some point.
+<v Speaker A>So I remember moving from Backbone to React at some point.
 
 731
 00:38:06.360 --> 00:38:08.810
-<v Michael Jackson>And one thing that really impressed me about
+<v Speaker A>And one thing that really impressed me about
 
 732
 00:38:08.810 --> 00:38:11.370
-<v Michael Jackson>React is that I could just like cut some
+<v Speaker A>React is that I could just like cut some
 
 733
 00:38:11.380 --> 00:38:14.556
-<v Michael Jackson>code from a from a component and move it into
+<v Speaker A>code from a from a component and move it into
 
 734
 00:38:14.556 --> 00:38:17.040
-<v Michael Jackson>another component and it would not crash.
+<v Speaker A>another component and it would not crash.
 
 735
 00:38:17.640 --> 00:38:21.070
-<v Michael Jackson>So like maybe like I need to also move event handlers for it to work,
+<v Speaker A>So like maybe like I need to also move event handlers for it to work,
 
 736
 00:38:21.270 --> 00:38:24.400
-<v Michael Jackson>but it did not crash like it usually did crash in Backbone.
+<v Speaker A>but it did not crash like it usually did crash in Backbone.
 
 737
 00:38:25.270 --> 00:38:27.440
-<v Michael Jackson>But that only worked with the render method.
+<v Speaker A>But that only worked with the render method.
 
 738
 00:38:28.200 --> 00:38:31.592
-<v Michael Jackson>So like it's if I needed to move some life cycles,
+<v Speaker A>So like it's if I needed to move some life cycles,
 
 739
 00:38:31.592 --> 00:38:34.865
-<v Michael Jackson>then I need to think, okay, what is the order of those things?
+<v Speaker A>then I need to think, okay, what is the order of those things?
 
 740
 00:38:34.865 --> 00:38:36.670
-<v Michael Jackson>How do I merge them together?
+<v Speaker A>How do I merge them together?
 
 741
 00:38:36.750 --> 00:38:40.300
-<v Michael Jackson>And like usually I would need to fiddle quite a bit before I could do it.
+<v Speaker A>And like usually I would need to fiddle quite a bit before I could do it.
 
 742
 00:38:40.810 --> 00:38:44.930
-<v Michael Jackson>But it's interesting that with uh with hooks, you can actually like copy and paste.
+<v Speaker A>But it's interesting that with uh with hooks, you can actually like copy and paste.
 
 743
 00:38:45.430 --> 00:38:49.810
-<v Michael Jackson>Um so some IDEs uh let you extract the function.
+<v Speaker A>Um so some IDEs uh let you extract the function.
 
 744
 00:38:50.320 --> 00:38:52.510
-<v Michael Jackson>And that's kind of like extract extracting a
+<v Speaker A>And that's kind of like extract extracting a
 
 745
 00:38:52.510 --> 00:38:54.500
-<v Michael Jackson>custom hook is just extracting the function.
+<v Speaker A>custom hook is just extracting the function.
 
 746
 00:38:54.960 --> 00:38:57.690
-<v Michael Jackson>And it's also easier to copy and paste some rendering code
+<v Speaker A>And it's also easier to copy and paste some rendering code
 
 747
 00:38:57.880 --> 00:39:00.559
-<v Michael Jackson>together with like the effects and the state it uses.
+<v Speaker A>together with like the effects and the state it uses.
 
 748
 00:39:00.559 --> 00:39:02.570
-<v Michael Jackson>And it should just work in another component.
+<v Speaker A>And it should just work in another component.
 
 749
 00:39:03.140 --> 00:39:05.680
@@ -3062,7 +3062,7 @@ WEBVTT
 
 766
 00:39:52.710 --> 00:39:54.990
-<v Michael Jackson>You can probably use a hook for that.
+<v Speaker A>You can probably use a hook for that.
 
 767
 00:39:56.631 --> 00:39:59.864
@@ -3498,91 +3498,91 @@ WEBVTT
 
 875
 00:46:11.230 --> 00:46:15.640
-<v Michael Jackson>I also wanted to add that I think with this API,
+<v Speaker A>I also wanted to add that I think with this API,
 
 876
 00:46:15.640 --> 00:46:19.000
-<v Michael Jackson>it's it's pretty noticeable when it goes wrong.
+<v Speaker A>it's it's pretty noticeable when it goes wrong.
 
 877
 00:46:19.800 --> 00:46:25.070
-<v Michael Jackson>But I think what's less noticeable is like when you compare it to a classic example,
+<v Speaker A>But I think what's less noticeable is like when you compare it to a classic example,
 
 878
 00:46:25.660 --> 00:46:29.553
-<v Michael Jackson>you probably usually compare it to like um to a classic example,
+<v Speaker A>you probably usually compare it to like um to a classic example,
 
 879
 00:46:29.553 --> 00:46:31.710
-<v Michael Jackson>just componentDidMount and componentWillUnmount.
+<v Speaker A>just componentDidMount and componentWillUnmount.
 
 880
 00:46:33.020 --> 00:46:36.847
-<v Michael Jackson>And these are actually insufficient in many cases.
+<v Speaker A>And these are actually insufficient in many cases.
 
 881
 00:46:36.847 --> 00:46:42.180
-<v Michael Jackson>So if you open our documentation for the hooks proposal and
+<v Speaker A>So if you open our documentation for the hooks proposal and
 
 882
 00:46:42.210 --> 00:46:46.520
-<v Michael Jackson>read the whole page uh called Using This uh the effect hook.
+<v Speaker A>read the whole page uh called Using This uh the effect hook.
 
 883
 00:46:46.990 --> 00:46:50.530
-<v Michael Jackson>It compares the uh the example with a class and with a hook.
+<v Speaker A>It compares the uh the example with a class and with a hook.
 
 884
 00:46:50.910 --> 00:46:53.932
-<v Michael Jackson>And then it points out that the example using the class
+<v Speaker A>And then it points out that the example using the class
 
 885
 00:46:53.932 --> 00:46:57.573
-<v Michael Jackson>is actually subtly broken because in the example,
+<v Speaker A>is actually subtly broken because in the example,
 
 886
 00:46:57.573 --> 00:47:04.120
-<v Michael Jackson>it subscribes to userById and inMount and unsubscribes in componentWillUnmount.
+<v Speaker A>it subscribes to userById and inMount and unsubscribes in componentWillUnmount.
 
 887
 00:47:04.900 --> 00:47:09.480
-<v Michael Jackson>And this is like uh representative of a lot of React components, how they do things.
+<v Speaker A>And this is like uh representative of a lot of React components, how they do things.
 
 888
 00:47:10.230 --> 00:47:14.964
-<v Michael Jackson>But if the ID changes midway, you actually need to remember to
+<v Speaker A>But if the ID changes midway, you actually need to remember to
 
 889
 00:47:14.964 --> 00:47:18.980
-<v Michael Jackson>unsubscribe from the previous ID and subscribe to the next one.
+<v Speaker A>unsubscribe from the previous ID and subscribe to the next one.
 
 890
 00:47:19.420 --> 00:47:22.591
-<v Michael Jackson>Otherwise, you're gonna have like a memory leak and potentially
+<v Speaker A>Otherwise, you're gonna have like a memory leak and potentially
 
 891
 00:47:22.591 --> 00:47:25.300
-<v Michael Jackson>a bug because you unsubscribe from the wrong one later.
+<v Speaker A>a bug because you unsubscribe from the wrong one later.
 
 892
 00:47:25.960 --> 00:47:31.380
-<v Michael Jackson>And so hooks kind of force you to confront all these things a bit earlier.
+<v Speaker A>And so hooks kind of force you to confront all these things a bit earlier.
 
 893
 00:47:31.880 --> 00:47:35.747
-<v Michael Jackson>And so it seems like they make they make it a bit steeper
+<v Speaker A>And so it seems like they make they make it a bit steeper
 
 894
 00:47:35.790 --> 00:47:38.680
-<v Michael Jackson>climb because you have have to like think about them.
+<v Speaker A>climb because you have have to like think about them.
 
 895
 00:47:39.120 --> 00:47:40.470
-<v Michael Jackson>But then once you get it right,
+<v Speaker A>But then once you get it right,
 
 896
 00:47:40.580 --> 00:47:45.480
-<v Michael Jackson>it's probably more correct than what you would have written in a class.
+<v Speaker A>it's probably more correct than what you would have written in a class.
 
 897
 00:47:46.110 --> 00:47:47.320
@@ -3598,31 +3598,31 @@ WEBVTT
 
 900
 00:47:57.230 --> 00:48:00.391
-<v Michael Jackson>So you you would start by not like by not specifying
+<v Speaker A>So you you would start by not like by not specifying
 
 901
 00:48:00.391 --> 00:48:02.960
-<v Michael Jackson>anything and just resubscribing every time.
+<v Speaker A>anything and just resubscribing every time.
 
 902
 00:48:03.270 --> 00:48:05.160
-<v Michael Jackson>And so it's consistent by default.
+<v Speaker A>And so it's consistent by default.
 
 903
 00:48:05.390 --> 00:48:09.680
-<v Michael Jackson>And like if your API is just reassigning the reference, then it doesn't even matter.
+<v Speaker A>And like if your API is just reassigning the reference, then it doesn't even matter.
 
 904
 00:48:09.680 --> 00:48:11.400
-<v Michael Jackson>Like it's not a performance problem.
+<v Speaker A>Like it's not a performance problem.
 
 905
 00:48:11.680 --> 00:48:15.350
-<v Michael Jackson>But if it is, then this is where you say, okay, it depends on ID.
+<v Speaker A>But if it is, then this is where you say, okay, it depends on ID.
 
 906
 00:48:15.860 --> 00:48:18.190
-<v Michael Jackson>And in this case, you can optimize it like this.
+<v Speaker A>And in this case, you can optimize it like this.
 
 907
 00:48:18.770 --> 00:48:22.070
@@ -3954,135 +3954,135 @@ WEBVTT
 
 989
 00:52:47.410 --> 00:52:52.840
-<v Michael Jackson>Uh, I wanted to address the "it's not just JavaScript" specifically,
+<v Speaker A>Uh, I wanted to address the "it's not just JavaScript" specifically,
 
 990
 00:52:53.360 --> 00:52:55.132
-<v Michael Jackson>which is, I think it comes up a lot,
+<v Speaker A>which is, I think it comes up a lot,
 
 991
 00:52:55.132 --> 00:52:59.914
-<v Michael Jackson>especially uh with regards to the hooks design and the its
+<v Speaker A>especially uh with regards to the hooks design and the its
 
 992
 00:52:59.914 --> 00:53:04.280
-<v Michael Jackson>dependence on the call order and the unconditional uh thing.
+<v Speaker A>dependence on the call order and the unconditional uh thing.
 
 993
 00:53:04.930 --> 00:53:09.420
-<v Michael Jackson>Um, and I think that um People
+<v Speaker A>Um, and I think that um People
 
 994
 00:53:09.420 --> 00:53:12.675
-<v Michael Jackson>feel uh people feel that it's
+<v Speaker A>feel uh people feel that it's
 
 995
 00:53:12.675 --> 00:53:16.580
-<v Michael Jackson>surprising that we add a limitation on what you can do.
+<v Speaker A>surprising that we add a limitation on what you can do.
 
 996
 00:53:17.210 --> 00:53:22.817
-<v Michael Jackson>But if you think about it, uh there is already plenty of limitations.
+<v Speaker A>But if you think about it, uh there is already plenty of limitations.
 
 997
 00:53:22.817 --> 00:53:26.860
-<v Michael Jackson>So if you, for example, your your render function,
+<v Speaker A>So if you, for example, your your render function,
 
 998
 00:53:26.860 --> 00:53:30.260
-<v Michael Jackson>even in a class, is supposed to be pure.
+<v Speaker A>even in a class, is supposed to be pure.
 
 999
 00:53:31.120 --> 00:53:33.950
-<v Michael Jackson>So you can't just like put setTimeout in it.
+<v Speaker A>So you can't just like put setTimeout in it.
 
 1000
 00:53:34.670 --> 00:53:39.160
-<v Michael Jackson>So does it mean that it's not JavaScript because you can't setTimeout it?
+<v Speaker A>So does it mean that it's not JavaScript because you can't setTimeout it?
 
 1001
 00:53:39.730 --> 00:53:41.341
-<v Michael Jackson>Um, probably not.
+<v Speaker A>Um, probably not.
 
 1002
 00:53:41.341 --> 00:53:43.440
-<v Michael Jackson>It just means that we constrain it because we
+<v Speaker A>It just means that we constrain it because we
 
 1003
 00:53:43.440 --> 00:53:46.360
-<v Michael Jackson>know that we can benefit from these constraints.
+<v Speaker A>know that we can benefit from these constraints.
 
 1004
 00:53:46.360 --> 00:53:48.040
-<v Michael Jackson>Because now that it's pure,
+<v Speaker A>Because now that it's pure,
 
 1005
 00:53:48.390 --> 00:53:52.965
-<v Michael Jackson>uh we can uh render it piece by piece uh without worrying
+<v Speaker A>uh we can uh render it piece by piece uh without worrying
 
 1006
 00:53:52.965 --> 00:53:56.107
-<v Michael Jackson>about like showing intermediate uh uh results
+<v Speaker A>about like showing intermediate uh uh results
 
 1007
 00:53:56.107 --> 00:53:58.360
-<v Michael Jackson>to the user and then commit it all together.
+<v Speaker A>to the user and then commit it all together.
 
 1008
 00:53:58.910 --> 00:54:01.530
-<v Michael Jackson>And so React takes advantage of that purity.
+<v Speaker A>And so React takes advantage of that purity.
 
 1009
 00:54:02.100 --> 00:54:07.050
-<v Michael Jackson>And it seems that uh with hooks uh is also limiting you,
+<v Speaker A>And it seems that uh with hooks uh is also limiting you,
 
 1010
 00:54:07.050 --> 00:54:09.610
-<v Michael Jackson>but it also gives you the benefit in return,
+<v Speaker A>but it also gives you the benefit in return,
 
 1011
 00:54:09.960 --> 00:54:13.290
-<v Michael Jackson>which is that uh you can create these stateful abstractions
+<v Speaker A>which is that uh you can create these stateful abstractions
 
 1012
 00:54:13.400 --> 00:54:16.730
-<v Michael Jackson>like custom hooks uh that can compose with each other.
+<v Speaker A>like custom hooks uh that can compose with each other.
 
 1013
 00:54:16.730 --> 00:54:19.420
-<v Michael Jackson>And you can use one hook multiple times.
+<v Speaker A>And you can use one hook multiple times.
 
 1014
 00:54:19.420 --> 00:54:21.050
-<v Michael Jackson>You can pass data between them.
+<v Speaker A>You can pass data between them.
 
 1015
 00:54:21.280 --> 00:54:25.930
-<v Michael Jackson>And this is what is enabled by that uh unconditional uh rule.
+<v Speaker A>And this is what is enabled by that uh unconditional uh rule.
 
 1016
 00:54:26.290 --> 00:54:28.527
-<v Michael Jackson>And if you think about it, even in a class,
+<v Speaker A>And if you think about it, even in a class,
 
 1017
 00:54:28.527 --> 00:54:32.360
-<v Michael Jackson>uh you don't try to define your state conditionally,
+<v Speaker A>uh you don't try to define your state conditionally,
 
 1018
 00:54:32.690 --> 00:54:35.690
-<v Michael Jackson>and you don't define your life cycles conditionally.
+<v Speaker A>and you don't define your life cycles conditionally.
 
 1019
 00:54:36.200 --> 00:54:37.660
-<v Michael Jackson>So it's a bit of a mind shift,
+<v Speaker A>So it's a bit of a mind shift,
 
 1020
 00:54:37.800 --> 00:54:41.930
-<v Michael Jackson>but I I think I disagree with saying uh it's not JavaScript.
+<v Speaker A>but I I think I disagree with saying uh it's not JavaScript.
 
 1021
 00:54:42.080 --> 00:54:44.970
-<v Michael Jackson>I think it is a useful subset of JavaScript.
+<v Speaker A>I think it is a useful subset of JavaScript.
 
 1022
 00:54:45.700 --> 00:54:48.410

@@ -1,0 +1,2721 @@
+WEBVTT
+
+1
+00:00:06.180 --> 00:00:11.110
+<v Michael Jackson>This episode of the React Podcast is brought to you by ReactTraining.com.
+
+2
+00:00:11.110 --> 00:00:13.575
+<v Michael Jackson>In-person, hands-on training for development
+
+3
+00:00:13.575 --> 00:00:16.630
+<v Michael Jackson>teams from React community leaders and experts.
+
+4
+00:00:16.630 --> 00:00:20.190
+<v Michael Jackson>Visit ReactTraining.com to learn more.
+
+5
+00:00:25.220 --> 00:00:30.553
+<v Michael Jackson>Hello, everybody, and welcome back to another exciting episode of the React Podcast.
+
+6
+00:00:30.553 --> 00:00:31.850
+<v Michael Jackson>I am your host, Michael Jackson.
+
+7
+00:00:31.900 --> 00:00:34.970
+<v Michael Jackson>Jackson here with my co-host Michael Chan.
+
+8
+00:00:34.970 --> 00:00:36.330
+<v chantastic>Hello, everyone.
+
+9
+00:00:36.480 --> 00:00:41.770
+<v Michael Jackson>And we have a very special guest with us this week, Sophie Alpert,
+
+10
+00:00:41.920 --> 00:00:46.890
+<v Michael Jackson>who is the engineering manager for React at Facebook.
+
+11
+00:00:47.620 --> 00:00:48.730
+<v chantastic>Hi, it's great to be here.
+
+12
+00:00:48.890 --> 00:00:51.837
+<v Michael Jackson>Thank you so much for joining us on the show this week, Sophie.
+
+13
+00:00:51.837 --> 00:00:54.570
+<v Michael Jackson>Now, are you uh are are you at work right now?
+
+14
+00:00:54.730 --> 00:00:55.370
+<v chantastic>Yeah, I am.
+
+15
+00:00:55.370 --> 00:01:00.858
+<v chantastic>I'm in a I'm in a conference room uh with a name from- it's a Seinfeld reference,
+
+16
+00:01:00.858 --> 00:01:03.919
+<v chantastic>I think, although I don't follow Seinfeld, so I don't get any of them.
+
+17
+00:01:03.919 --> 00:01:06.970
+<v chantastic>But, you know, we we name our conference rooms fun things,
+
+18
+00:01:06.970 --> 00:01:09.570
+<v chantastic>and I guess people thought this was fun.
+
+19
+00:01:10.320 --> 00:01:12.690
+<v Michael Jackson>Well, are you in the new building?
+
+20
+00:01:12.920 --> 00:01:15.090
+<v chantastic>Um, we have a lot of buildings.
+
+21
+00:01:15.200 --> 00:01:18.850
+<v chantastic>Uh, right right now I work in uh what we call Building 23,
+
+22
+00:01:19.860 --> 00:01:21.843
+<v chantastic>which I guess is the 23rd building,
+
+23
+00:01:21.843 --> 00:01:25.570
+<v chantastic>but from by some count, although we don't have any buildings less than 10.
+
+24
+00:01:27.000 --> 00:01:29.941
+<v chantastic>But uh, but I'm I'm I'm moving in a couple of weeks
+
+25
+00:01:29.950 --> 00:01:33.180
+<v chantastic>to uh a newer new building that's about to open. So
+
+26
+00:01:33.540 --> 00:01:37.950
+<v Michael Jackson>now, does the, does the whole React team sit together in Building 23 right now?
+
+27
+00:01:38.180 --> 00:01:41.354
+<v chantastic>Yeah, well, the folks of us who are in the US do.
+
+28
+00:01:41.354 --> 00:01:45.230
+<v chantastic>Um, we also have 2 in London and they sit in London.
+
+29
+00:01:45.490 --> 00:01:46.001
+<v Michael Jackson>That's right.
+
+30
+00:01:46.001 --> 00:01:50.590
+<v Michael Jackson>So how, how many, uh, how many people now on the React team these days?
+
+31
+00:01:50.750 --> 00:01:55.217
+<v chantastic>Yeah, so, uh, the React core team is what we, uh, what we call my team.
+
+32
+00:01:55.217 --> 00:01:58.130
+<v chantastic>That's, uh, me plus, uh, 6 other people.
+
+33
+00:01:58.130 --> 00:02:03.270
+<v chantastic>So 4 here in California and 4- sorry, 2 in London.
+
+34
+00:02:03.420 --> 00:02:08.735
+<v chantastic>And uh we're responsible for what you think of as React and ReactDOM.
+
+35
+00:02:08.735 --> 00:02:12.963
+<v chantastic>And so that's basically all of the uh the entire web version of React as
+
+36
+00:02:12.963 --> 00:02:17.670
+<v chantastic>well as the parts of React that are shared between uh web and native.
+
+37
+00:02:17.960 --> 00:02:21.527
+<v chantastic>Um there we do have a separate React Native team that I'm not counting and
+
+38
+00:02:21.527 --> 00:02:26.210
+<v chantastic>also a team that works on uh Relay and some of our other related projects.
+
+39
+00:02:26.520 --> 00:02:29.598
+<v Michael Jackson>And that's your full-time job, is that right?
+
+40
+00:02:29.598 --> 00:02:32.700
+<v Michael Jackson>To work on React and bring us all joy and happiness?
+
+41
+00:02:32.770 --> 00:02:37.490
+<v chantastic>Yeah, the the 7 of us, we we just uh work on making your life better.
+
+42
+00:02:37.680 --> 00:02:38.738
+<v Michael Jackson>Yeah, that's that's awesome.
+
+43
+00:02:38.738 --> 00:02:42.098
+<v Michael Jackson>You know, I saw on your um I saw on your on your website,
+
+44
+00:02:42.098 --> 00:02:44.221
+<v Michael Jackson>sophiebits.com— by the way,
+
+45
+00:02:44.221 --> 00:02:47.665
+<v Michael Jackson>uh Sophie is sophiebits on pretty much anywhere you go, on Twitter,
+
+46
+00:02:47.665 --> 00:02:51.880
+<v Michael Jackson>GitHub, um and and she also has this website, sophiebits.com.
+
+47
+00:02:52.270 --> 00:02:54.130
+<v Michael Jackson>She says, "I'm a software engineer.
+
+48
+00:02:54.220 --> 00:02:56.320
+<v Michael Jackson>I build things to help people."
+
+49
+00:02:57.140 --> 00:03:02.320
+<v Michael Jackson>Uh, and I thought that was a pretty cool way to describe uh what you do.
+
+50
+00:03:02.680 --> 00:03:05.453
+<v Michael Jackson>You haven't always been at Facebook, Sophie.
+
+51
+00:03:05.453 --> 00:03:08.800
+<v Michael Jackson>You used to be at Khan Academy.
+
+52
+00:03:08.800 --> 00:03:12.020
+<v Michael Jackson>And in fact, that's when I first met you.
+
+53
+00:03:12.390 --> 00:03:17.400
+<v Michael Jackson>Um, in fact, when I first got into React, uh, you were already there.
+
+54
+00:03:17.770 --> 00:03:19.351
+<v Michael Jackson>And you had been there for a long time.
+
+55
+00:03:19.351 --> 00:03:22.646
+<v Michael Jackson>Can you tell us a little bit about uh when you first kind of
+
+56
+00:03:22.646 --> 00:03:25.600
+<v Michael Jackson>started working with with React and when you first discovered it?
+
+57
+00:03:25.930 --> 00:03:29.210
+<v chantastic>Yeah, so at the time I was working at Khan Academy.
+
+58
+00:03:29.340 --> 00:03:35.177
+<v chantastic>Um it's uh it's an educational nonprofit uh if if you're not familiar.
+
+59
+00:03:35.177 --> 00:03:38.804
+<v chantastic>And uh I was working on this interactive math question
+
+60
+00:03:38.804 --> 00:03:41.790
+<v chantastic>editor uh where you can build your own math questions.
+
+61
+00:03:41.790 --> 00:03:46.804
+<v chantastic>And um and at the time I was building it in Backbone with
+
+62
+00:03:46.804 --> 00:03:49.852
+<v chantastic>a bunch of Backbone views and uh struggling a little bit
+
+63
+00:03:49.852 --> 00:03:54.329
+<v chantastic>because it was a a pretty complex project and I uh you
+
+64
+00:03:54.329 --> 00:03:57.090
+<v chantastic>know couldn't make everything fit together all the time.
+
+65
+00:03:57.230 --> 00:04:00.513
+<v chantastic>Um but then uh React came out.
+
+66
+00:04:00.513 --> 00:04:03.663
+<v chantastic>I I I remember I saw it on on Hacker News, I believe.
+
+67
+00:04:03.663 --> 00:04:10.147
+<v chantastic>This was in in uh the end of May in 2013, so almost 5 years ago.
+
+68
+00:04:10.147 --> 00:04:13.370
+<v chantastic>Uh we're we're a couple of weeks short of React's 5-year birthday.
+
+69
+00:04:13.690 --> 00:04:15.420
+<v chantastic>Uh in in open source at least.
+
+70
+00:04:15.420 --> 00:04:20.683
+<v chantastic>And and I looked at React and it just seemed like an
+
+71
+00:04:20.683 --> 00:04:23.930
+<v chantastic>absolutely perfect fit for the project that I was working on.
+
+72
+00:04:24.570 --> 00:04:28.630
+<v chantastic>And so I went home that weekend and rewrote all of my
+
+73
+00:04:28.630 --> 00:04:33.150
+<v chantastic>code in React and and it ended up uh being faster,
+
+74
+00:04:33.380 --> 00:04:35.650
+<v chantastic>less code, and easier to understand.
+
+75
+00:04:36.100 --> 00:04:40.440
+<v chantastic>Uh and so I looked at it and I was like, well, may maybe there's something here.
+
+76
+00:04:42.690 --> 00:04:47.449
+<v chantastic>And ended up uh deploying that to production about a week later.
+
+77
+00:04:47.449 --> 00:04:50.986
+<v chantastic>So something like 10 days after React was open-sourced,
+
+78
+00:04:50.986 --> 00:04:52.500
+<v chantastic>uh I had it running in production,
+
+79
+00:04:52.500 --> 00:04:56.340
+<v chantastic>which in hindsight is uh is a bit ludicrous,
+
+80
+00:04:56.380 --> 00:05:01.260
+<v chantastic>um and I maybe maybe not the the best decision,
+
+81
+00:05:01.810 --> 00:05:05.010
+<v chantastic>um but uh it it worked out great.
+
+82
+00:05:05.200 --> 00:05:06.683
+<v Michael Jackson>I'm gonna use another word for that.
+
+83
+00:05:06.683 --> 00:05:08.090
+<v Michael Jackson>How about Awesome.
+
+84
+00:05:08.400 --> 00:05:09.610
+<v Sophie Alpert>That is pretty amazing.
+
+85
+00:05:09.900 --> 00:05:13.676
+<v chantastic>I mean, at the time, I was super excited by React because it seemed so great.
+
+86
+00:05:13.676 --> 00:05:16.650
+<v chantastic>I you know I I read all the docs in one night and then I there
+
+87
+00:05:16.650 --> 00:05:18.683
+<v chantastic>there weren't very many docs at the time and I was like,
+
+88
+00:05:18.683 --> 00:05:20.050
+<v chantastic>I still don't really get what's happening.
+
+89
+00:05:20.050 --> 00:05:21.570
+<v chantastic>And then I read all the source code,
+
+90
+00:05:21.700 --> 00:05:24.490
+<v chantastic>um which there was also a lot less of at the time,
+
+91
+00:05:24.700 --> 00:05:27.867
+<v chantastic>and was like, you know, I think there's there there's something here.
+
+92
+00:05:27.867 --> 00:05:29.970
+<v chantastic>And and I I I really just jumped on it.
+
+93
+00:05:30.060 --> 00:05:34.250
+<v chantastic>Um but uh yeah, in in in retrospect, I'm like,
+
+94
+00:05:34.490 --> 00:05:39.171
+<v chantastic>Did I really deploy that to production less than 2 weeks after it was released?
+
+95
+00:05:39.171 --> 00:05:40.200
+<v chantastic>And the answer is yes.
+
+96
+00:05:40.510 --> 00:05:44.460
+<v Sophie Alpert>As as someone who's now managing that project,
+
+97
+00:05:45.000 --> 00:05:48.486
+<v Sophie Alpert>um do you do you kind of go back to those those memories
+
+98
+00:05:48.486 --> 00:05:52.620
+<v Sophie Alpert>of your early experiences um making uh Khan Academy,
+
+99
+00:05:53.190 --> 00:05:56.366
+<v Sophie Alpert>um in in like thinking in in making decisions for
+
+100
+00:05:56.366 --> 00:05:59.550
+<v Sophie Alpert>kind of the product that is uh React and React DOM?
+
+101
+00:05:59.870 --> 00:06:00.637
+<v chantastic>Absolutely.
+
+102
+00:06:00.637 --> 00:06:07.284
+<v chantastic>One of the most important things when doing the job that I do is to think about the
+
+103
+00:06:07.284 --> 00:06:10.370
+<v chantastic>experience that people actually using React
+
+104
+00:06:10.370 --> 00:06:12.570
+<v chantastic>and building these products are going to have.
+
+105
+00:06:13.480 --> 00:06:16.399
+<v chantastic>Because basically on the React team,
+
+106
+00:06:16.410 --> 00:06:21.222
+<v chantastic>our goal is to make it easier to build high-quality user interfaces,
+
+107
+00:06:21.222 --> 00:06:24.930
+<v chantastic>and it's a lot easier to do that if you know what building,
+
+108
+00:06:25.310 --> 00:06:27.910
+<v chantastic>you know, what building user interfaces is like.
+
+109
+00:06:28.540 --> 00:06:32.446
+<v chantastic>Um, and so for that reason, basically everybody we have
+
+110
+00:06:32.446 --> 00:06:37.690
+<v chantastic>working on on React and uh has built products before,
+
+111
+00:06:37.710 --> 00:06:43.351
+<v chantastic>um because you know it it it it's really helpful to have that that experience.
+
+112
+00:06:43.351 --> 00:06:46.644
+<v chantastic>And so we're we're always trying to look at uh
+
+113
+00:06:46.644 --> 00:06:50.013
+<v chantastic>finding ways to you know make make make it easier
+
+114
+00:06:50.013 --> 00:06:52.397
+<v chantastic>and uh take you know things that might be
+
+115
+00:06:52.397 --> 00:06:54.512
+<v chantastic>challenging today and make make them a lot simpler.
+
+116
+00:06:54.512 --> 00:06:57.444
+<v chantastic>And you know that that can come down down in a lot of ways.
+
+117
+00:06:57.470 --> 00:07:01.400
+<v chantastic>Um you know it can be uh making React run
+
+118
+00:07:01.400 --> 00:07:04.030
+<v chantastic>faster so that your apps are more performant,
+
+119
+00:07:04.360 --> 00:07:09.845
+<v chantastic>or it can be building better debugging tools so that when your your apps fall apart,
+
+120
+00:07:09.870 --> 00:07:11.210
+<v chantastic>you can figure out why quicker.
+
+121
+00:07:11.760 --> 00:07:15.930
+<v Michael Jackson>Now, can you describe a little bit about what
+
+122
+00:07:16.080 --> 00:07:19.747
+<v Michael Jackson>kind of the dynamic is like uh on the React team?
+
+123
+00:07:19.747 --> 00:07:23.202
+<v Michael Jackson>I know I know a few uh people on the React team.
+
+124
+00:07:23.202 --> 00:07:27.938
+<v Michael Jackson>I don't I haven't met everybody, um but I met most of the people.
+
+125
+00:07:27.938 --> 00:07:31.289
+<v Michael Jackson>I saw Andrew, I think it was Andrew, no,
+
+126
+00:07:31.289 --> 00:07:34.147
+<v Michael Jackson>it was Brian the other night who tweeted something
+
+127
+00:07:34.147 --> 00:07:36.600
+<v Michael Jackson>about how you all went out to dinner to together,
+
+128
+00:07:37.060 --> 00:07:41.859
+<v Michael Jackson>and he was just like, oh, you know, like, it was great, you know.
+
+129
+00:07:41.859 --> 00:07:45.150
+<v Michael Jackson>And then, uh, and then I saw quite a bit of,
+
+130
+00:07:45.150 --> 00:07:48.550
+<v Michael Jackson>uh, joking going back, going back and forth.
+
+131
+00:07:48.599 --> 00:07:52.394
+<v Michael Jackson>Is that- is it- is it generally a pretty, pretty kind of- I mean,
+
+132
+00:07:52.394 --> 00:07:54.310
+<v Michael Jackson>it seems like a pretty fun team to work on.
+
+133
+00:07:54.580 --> 00:07:58.286
+<v chantastic>Yeah, I think so. You know, we, we try to keep it, it pretty lighthearted,
+
+134
+00:07:58.286 --> 00:08:00.727
+<v chantastic>and, and we, we all get, get along pretty well.
+
+135
+00:08:00.727 --> 00:08:03.710
+<v chantastic>And so um you know you'll you'll often finding
+
+136
+00:08:03.800 --> 00:08:06.000
+<v chantastic>find us teasing each other a little bit.
+
+137
+00:08:06.210 --> 00:08:11.009
+<v Sophie Alpert>I did notice that on Twitter there's a— was it @ACDexplained? Is that—
+
+138
+00:08:11.009 --> 00:08:12.080
+<v chantastic>uh-huh.
+
+139
+00:08:12.480 --> 00:08:14.369
+<v chantastic>I think it's just @ACDexplained.
+
+140
+00:08:14.369 --> 00:08:15.536
+<v Sophie Alpert>Okay, yeah, that's right.
+
+141
+00:08:15.580 --> 00:08:18.813
+<v chantastic>Yeah, um yeah, that that's a Twitter account.
+
+142
+00:08:18.813 --> 00:08:21.672
+<v chantastic>Um I think it's not a secret who the creator is,
+
+143
+00:08:21.672 --> 00:08:24.152
+<v chantastic>but I I won't give it away just in case it is.
+
+144
+00:08:24.152 --> 00:08:28.423
+<v chantastic>But uh you know it's a you know Andrew likes to
+
+145
+00:08:28.423 --> 00:08:32.250
+<v chantastic>make these uh somewhat clever jokes sometimes,
+
+146
+00:08:32.250 --> 00:08:37.715
+<v chantastic>and so uh so another member of our team made uh made acd-explained to help
+
+147
+00:08:37.730 --> 00:08:41.410
+<v chantastic>explain Andrew's jokes when they're when they're a little bit too cryptic.
+
+148
+00:08:41.770 --> 00:08:42.680
+<v Sophie Alpert>It's really amazing.
+
+149
+00:08:42.680 --> 00:08:48.170
+<v Sophie Alpert>I've I've very much enjoyed that addition to the uh the React conversation.
+
+150
+00:08:48.810 --> 00:08:53.223
+<v Michael Jackson>So you've been working on React now at uh Facebook for about,
+
+151
+00:08:53.223 --> 00:08:56.230
+<v Michael Jackson>I think it's maybe about 2 years?
+
+152
+00:08:56.460 --> 00:08:58.470
+<v chantastic>Um, it's over 3, actually.
+
+153
+00:08:58.640 --> 00:09:00.455
+<v Michael Jackson>Oh geez. Wow.
+
+154
+00:09:00.550 --> 00:09:03.229
+<v Michael Jackson>I I remember one of the first things- so you but
+
+155
+00:09:03.280 --> 00:09:06.150
+<v Michael Jackson>but but you were contributing to React even before,
+
+156
+00:09:06.540 --> 00:09:08.380
+<v Michael Jackson>uh even before you went to Facebook.
+
+157
+00:09:08.380 --> 00:09:10.630
+<v Michael Jackson>I mean, you were you were using React at Khan Academy,
+
+158
+00:09:10.630 --> 00:09:13.577
+<v Michael Jackson>but you were actually contributing um real code,
+
+159
+00:09:13.577 --> 00:09:15.930
+<v Michael Jackson>which is I think why it made made sense, you know,
+
+160
+00:09:15.980 --> 00:09:20.360
+<v Michael Jackson>to to kind of segue into the position that you are that you're in now at Facebook.
+
+161
+00:09:20.550 --> 00:09:26.321
+<v chantastic>Yeah, so I told you that, you know, in like June of 2013 when React was released,
+
+162
+00:09:26.321 --> 00:09:31.477
+<v chantastic>I I began to use it and then uh very shortly after that I began to hang
+
+163
+00:09:31.477 --> 00:09:35.640
+<v chantastic>out in the the chat room they had for uh people interested in React
+
+164
+00:09:35.700 --> 00:09:39.409
+<v chantastic>and and and also ended up running into a few bugs in in
+
+165
+00:09:39.409 --> 00:09:42.307
+<v chantastic>React at the time because it was obviously a much newer
+
+166
+00:09:42.380 --> 00:09:46.020
+<v chantastic>project and um ended up contributing back bug fixes
+
+167
+00:09:46.020 --> 00:09:48.770
+<v chantastic>and working on on larger and larger things over time.
+
+168
+00:09:49.660 --> 00:09:52.799
+<v chantastic>And eventually, uh by the end of 2014,
+
+169
+00:09:52.799 --> 00:09:56.560
+<v chantastic>I I found that I was spending most of my spare time on
+
+170
+00:09:56.920 --> 00:10:00.072
+<v chantastic>on React and and and really figured that it was
+
+171
+00:10:00.130 --> 00:10:01.840
+<v chantastic>it was time to just come work on it full-time.
+
+172
+00:10:02.150 --> 00:10:04.480
+<v Sophie Alpert>So I I have a question with regard to that.
+
+173
+00:10:04.590 --> 00:10:08.880
+<v Sophie Alpert>If if someone was uh kind of wanting to carve out the same you know path
+
+174
+00:10:09.030 --> 00:10:13.840
+<v Sophie Alpert>towards kind of full-time React development that you were uh able to take,
+
+175
+00:10:13.980 --> 00:10:16.160
+<v Sophie Alpert>what would you what would you recommend for them?
+
+176
+00:10:16.160 --> 00:10:17.680
+<v Sophie Alpert>Like what what does that look like?
+
+177
+00:10:17.990 --> 00:10:19.500
+<v Sophie Alpert>Uh 3.5 years later?
+
+178
+00:10:19.790 --> 00:10:22.700
+<v chantastic>React is a much more mature project now,
+
+179
+00:10:22.700 --> 00:10:27.420
+<v chantastic>and so that means that there are a lot fewer
+
+180
+00:10:27.550 --> 00:10:32.057
+<v chantastic>uh easy opportunities to contribute to the project versus when when I was starting.
+
+181
+00:10:32.057 --> 00:10:36.073
+<v chantastic>There were there were so so many things that needed fixing and so so many features
+
+182
+00:10:36.073 --> 00:10:40.165
+<v chantastic>that didn't exist yet that it was it was pretty easy to just look and and see gaps,
+
+183
+00:10:40.165 --> 00:10:46.580
+<v chantastic>whereas now um we have uh what we think is a pretty cohesive set of features,
+
+184
+00:10:47.030 --> 00:10:52.634
+<v chantastic>um and we also have our own idea of what we're trying to get
+
+185
+00:10:52.634 --> 00:10:54.796
+<v chantastic>to with the project and where where we're trying to take it.
+
+186
+00:10:54.796 --> 00:10:59.233
+<v chantastic>And that that actually does mean that it's harder to end up contributing to it,
+
+187
+00:10:59.233 --> 00:11:03.040
+<v chantastic>especially as somebody who's uh you know not completely
+
+188
+00:11:03.040 --> 00:11:05.110
+<v chantastic>steeped in all of our plans and things like that.
+
+189
+00:11:05.310 --> 00:11:09.511
+<v chantastic>That said, we do, uh you know we love having open source contributors.
+
+190
+00:11:09.511 --> 00:11:16.033
+<v chantastic>We have We file GitHub issues now and then and label them good first issue,
+
+191
+00:11:16.033 --> 00:11:17.780
+<v chantastic>I think is the name of the tag.
+
+192
+00:11:18.480 --> 00:11:23.220
+<v chantastic>And those are are issues that can can really help us,
+
+193
+00:11:23.340 --> 00:11:26.786
+<v chantastic>but hopefully don't require a ton of context
+
+194
+00:11:26.830 --> 00:11:29.077
+<v chantastic>about about React that most people won't have.
+
+195
+00:11:29.077 --> 00:11:32.227
+<v chantastic>And so we we try to explain it so that some somebody
+
+196
+00:11:32.227 --> 00:11:34.100
+<v chantastic>who's interested in the project can get started.
+
+197
+00:11:34.290 --> 00:11:38.408
+<v Sophie Alpert>That's interesting. So how has your uh your experience been kind of transitioning
+
+198
+00:11:38.408 --> 00:11:43.944
+<v Sophie Alpert>from from products at Khan Academy to- or like a
+
+199
+00:11:43.944 --> 00:11:49.021
+<v Sophie Alpert>user-facing product to a product that is kind of a platform
+
+200
+00:11:49.021 --> 00:11:52.900
+<v Sophie Alpert>or a tool for people to build their applications on.
+
+201
+00:11:53.210 --> 00:11:55.657
+<v Sophie Alpert>Did a lot of those skills transfer over,
+
+202
+00:11:55.657 --> 00:11:59.700
+<v Sophie Alpert>or has it been a totally new set of skills that you've had to learn and get good at?
+
+203
+00:12:00.150 --> 00:12:03.140
+<v chantastic>For the most part, the skills overlap a lot.
+
+204
+00:12:03.370 --> 00:12:06.970
+<v chantastic>You know, I'm still developing JavaScript on the web in some sense,
+
+205
+00:12:06.970 --> 00:12:12.790
+<v chantastic>and uh still need to know a lot of the same things that you would need to know for,
+
+206
+00:12:13.290 --> 00:12:16.750
+<v chantastic>uh, for, for building any user interface.
+
+207
+00:12:16.820 --> 00:12:20.967
+<v chantastic>But, uh, certainly the, the exact balance of how things fit together is,
+
+208
+00:12:21.030 --> 00:12:23.710
+<v chantastic>is a little bit different. We end up doing, you know, more,
+
+209
+00:12:23.710 --> 00:12:26.470
+<v chantastic>more algorithmic work and things like that, uh, while,
+
+210
+00:12:26.570 --> 00:12:27.910
+<v chantastic>while developing React itself,
+
+211
+00:12:28.060 --> 00:12:31.590
+<v chantastic>because we want to make sure it's as optimized as we can make it.
+
+212
+00:12:31.820 --> 00:12:35.701
+<v Michael Jackson>From what I understand, uh, React itself though is kind of
+
+213
+00:12:35.730 --> 00:12:40.690
+<v Michael Jackson>treated as a product within the larger Facebook org, right?
+
+214
+00:12:40.690 --> 00:12:44.810
+<v Michael Jackson>It's uh your your customers aren't uh you know
+
+215
+00:12:44.810 --> 00:12:48.780
+<v Michael Jackson>really like the uh the end users of facebook.com,
+
+216
+00:12:48.820 --> 00:12:54.450
+<v Michael Jackson>but your customers are more like other engineering teams uh at Facebook itself.
+
+217
+00:12:54.680 --> 00:12:56.370
+<v chantastic>Yeah, that that's absolutely right.
+
+218
+00:12:56.370 --> 00:12:59.812
+<v chantastic>And so then when making decisions about what we want to work on,
+
+219
+00:12:59.812 --> 00:13:01.580
+<v chantastic>we need to take into account that,
+
+220
+00:13:02.260 --> 00:13:04.606
+<v chantastic>uh you know, we we need to make sure that we're
+
+221
+00:13:04.606 --> 00:13:07.180
+<v chantastic>solving the use cases that these teams have.
+
+222
+00:13:07.760 --> 00:13:14.218
+<v chantastic>And we need to ideally make it so that they want to use React because, um, you know,
+
+223
+00:13:14.218 --> 00:13:18.235
+<v chantastic>we're we're we're not in any position to force them to use it if they don't want to.
+
+224
+00:13:18.235 --> 00:13:21.220
+<v chantastic>And so, you know, if we think we have something to offer them,
+
+225
+00:13:21.220 --> 00:13:24.260
+<v chantastic>then it's it's sort of on us to convince them of that.
+
+226
+00:13:24.450 --> 00:13:29.780
+<v Michael Jackson>Do you get any kinds of competition from other teams inside Facebook who are like,
+
+227
+00:13:30.030 --> 00:13:34.045
+<v Michael Jackson>ah, my thing is way cooler than React, you should use my thing instead?
+
+228
+00:13:34.110 --> 00:13:34.820
+<v Michael Jackson>Does that happen?
+
+229
+00:13:35.080 --> 00:13:38.350
+<v chantastic>Uh, remarkably, we haven't run into that very much on on the web.
+
+230
+00:13:38.350 --> 00:13:41.857
+<v chantastic>React is powering almost all of our our interfaces.
+
+231
+00:13:41.857 --> 00:13:44.826
+<v chantastic>Um, you know, we do have some cases where we're actually
+
+232
+00:13:44.826 --> 00:13:48.674
+<v chantastic>using older technologies uh for various reasons,
+
+233
+00:13:48.674 --> 00:13:51.160
+<v chantastic>like a lot of our homepage is still server-driven,
+
+234
+00:13:51.160 --> 00:13:55.020
+<v chantastic>but I wouldn't say that we we really have any like React
+
+235
+00:13:55.020 --> 00:13:58.870
+<v chantastic>competitors that are uh trying to to displace React.
+
+236
+00:13:59.270 --> 00:14:03.350
+<v chantastic>Um, most of that competition actually comes from externally.
+
+237
+00:14:03.740 --> 00:14:07.530
+<v Michael Jackson>So, um, yeah, so the external competition would be,
+
+238
+00:14:07.950 --> 00:14:10.840
+<v Michael Jackson>I guess, other kinds of JavaScript frameworks, right?
+
+239
+00:14:10.840 --> 00:14:13.140
+<v Michael Jackson>You know, whatever, whatever other people are doing.
+
+240
+00:14:13.140 --> 00:14:16.659
+<v Michael Jackson>And in that case, it's, it's not really like- I,
+
+241
+00:14:16.659 --> 00:14:18.710
+<v Michael Jackson>I wouldn't exactly word it as like competition.
+
+242
+00:14:18.710 --> 00:14:22.509
+<v Michael Jackson>It's more like, I guess it's more like R&amp;D, it seems like.
+
+243
+00:14:22.560 --> 00:14:24.419
+<v chantastic>Yeah, you're, you're absolutely right.
+
+244
+00:14:24.419 --> 00:14:27.470
+<v chantastic>We, you know, I, I did say competition, but we,
+
+245
+00:14:27.470 --> 00:14:30.913
+<v chantastic>we try to be very friendly with with all of the other frameworks
+
+246
+00:14:30.913 --> 00:14:34.410
+<v chantastic>that are trying to solve problems in the same space because you know
+
+247
+00:14:34.410 --> 00:14:36.906
+<v chantastic>we're trying to solve a lot of the same problems
+
+248
+00:14:36.906 --> 00:14:39.363
+<v chantastic>as they are and it's helpful for us to just
+
+249
+00:14:39.363 --> 00:14:41.165
+<v chantastic>have a collaborative atmosphere and I don't
+
+250
+00:14:41.165 --> 00:14:43.266
+<v chantastic>wanna you know I don't wanna fight anybody here.
+
+251
+00:14:43.266 --> 00:14:48.050
+<v chantastic>And so um you know like actually Facebook sponsors a couple other uh
+
+252
+00:14:48.550 --> 00:14:52.259
+<v chantastic>projects that you might consider to be quote unquote React competitors
+
+253
+00:14:52.259 --> 00:14:56.064
+<v chantastic>because you know we we really do want to to encourage those projects to
+
+254
+00:14:56.064 --> 00:15:00.310
+<v chantastic>grow and to to innovate because uh we we can all learn from each other.
+
+255
+00:15:00.640 --> 00:15:03.097
+<v Sophie Alpert>This is something that's that that has always been attractive
+
+256
+00:15:03.097 --> 00:15:07.110
+<v Sophie Alpert>to me about the React community, even from the very beginning.
+
+257
+00:15:07.420 --> 00:15:11.241
+<v Sophie Alpert>I feel like some frameworks have really kind of tried to make
+
+258
+00:15:11.241 --> 00:15:14.190
+<v Sophie Alpert>the story about competition and like, you know, they do this,
+
+259
+00:15:14.190 --> 00:15:17.313
+<v Sophie Alpert>we do this thing better, they do this, we do this thing, you know,
+
+260
+00:15:17.313 --> 00:15:21.030
+<v Sophie Alpert>in a better way, and have that be the story of their framework.
+
+261
+00:15:21.520 --> 00:15:25.970
+<v Sophie Alpert>And I've always loved kind of the spirit of React,
+
+262
+00:15:26.000 --> 00:15:27.650
+<v Sophie Alpert>which is this is the thing that works for us.
+
+263
+00:15:27.650 --> 00:15:30.630
+<v Sophie Alpert>It's a thing that works for facebook.com.
+
+264
+00:15:30.870 --> 00:15:32.650
+<v Sophie Alpert>Um, we enjoy it.
+
+265
+00:15:32.650 --> 00:15:38.370
+<v Sophie Alpert>We have put, you know, some of our— we've put great engineers behind it.
+
+266
+00:15:38.370 --> 00:15:39.130
+<v Sophie Alpert>We believe in it.
+
+267
+00:15:39.130 --> 00:15:42.503
+<v Sophie Alpert>We want to push it forward, and hopefully it's useful to you as well.
+
+268
+00:15:42.503 --> 00:15:44.347
+<v Sophie Alpert>Um, but other people are doing great work,
+
+269
+00:15:44.347 --> 00:15:46.680
+<v Sophie Alpert>and we're going to borrow from that and kind of,
+
+270
+00:15:46.980 --> 00:15:49.990
+<v Sophie Alpert>uh, you know, hopefully what we've done can
+
+271
+00:15:50.480 --> 00:15:52.927
+<v Sophie Alpert>uh be adopted into those frameworks as well.
+
+272
+00:15:52.927 --> 00:15:55.850
+<v Sophie Alpert>And I just, I I guess this is more just a statement,
+
+273
+00:15:55.850 --> 00:15:59.974
+<v Sophie Alpert>but I've always appreciated and um enjoyed the spirit
+
+274
+00:15:59.974 --> 00:16:03.290
+<v Sophie Alpert>that you're talking about, that um kind of friendly,
+
+275
+00:16:03.540 --> 00:16:06.827
+<v Sophie Alpert>uh maybe slightly competitive, but like with a spirit of,
+
+276
+00:16:06.827 --> 00:16:09.130
+<v Sophie Alpert>hey, we're all in this together,
+
+277
+00:16:09.370 --> 00:16:13.120
+<v Sophie Alpert>um just trying to move things forward and uh learn from each other.
+
+278
+00:16:13.460 --> 00:16:15.940
+<v Sophie Alpert>So congratulations on doing that well.
+
+279
+00:16:16.110 --> 00:16:20.923
+<v chantastic>Well, thank you. I, you know, one thing I like to look at for inspiration is, uh,
+
+280
+00:16:20.923 --> 00:16:27.620
+<v chantastic>back a decade or more ago, uh, you would have the Netscape and IE teams,
+
+281
+00:16:27.620 --> 00:16:30.555
+<v chantastic>I believe, sending sending each other cakes, uh,
+
+282
+00:16:30.555 --> 00:16:34.982
+<v chantastic>when they had major version releases, or it might have been Firefox and IE.
+
+283
+00:16:34.982 --> 00:16:40.190
+<v chantastic>Um, even though, you know, those browsers were so often pitted against each other,
+
+284
+00:16:40.540 --> 00:16:44.270
+<v chantastic>um, but but under all of that, there was this camaraderie.
+
+285
+00:16:44.670 --> 00:16:47.870
+<v Michael Jackson>I remember that. I remember seeing some pictures of cakes.
+
+286
+00:16:48.020 --> 00:16:50.782
+<v Michael Jackson>I think I saw like a Firefox cake one time.
+
+287
+00:16:50.782 --> 00:16:53.542
+<v Michael Jackson>I'm pretty sure we could uh could pull up some pictures
+
+288
+00:16:53.542 --> 00:16:55.950
+<v Michael Jackson>of that online without uh without too much trouble.
+
+289
+00:16:56.260 --> 00:17:00.694
+<v Michael Jackson>So help me understand, what is it like for a for a a day
+
+290
+00:17:00.694 --> 00:17:06.100
+<v Michael Jackson>in the life of of a a core React engineer at Facebook?
+
+291
+00:17:06.310 --> 00:17:10.328
+<v Michael Jackson>Um it's it's my understanding that uh that a
+
+292
+00:17:10.328 --> 00:17:13.238
+<v Michael Jackson>lot of the work at Facebook, uh for example,
+
+293
+00:17:13.238 --> 00:17:15.770
+<v Michael Jackson>you know, a lot of products obviously are built in React,
+
+294
+00:17:16.310 --> 00:17:19.850
+<v Michael Jackson>and that when React itself uh changes,
+
+295
+00:17:20.000 --> 00:17:26.311
+<v Michael Jackson>that the React engineers are responsible for uh actually going and and
+
+296
+00:17:26.311 --> 00:17:30.226
+<v Michael Jackson>make sure that the product teams not only know about those changes,
+
+297
+00:17:30.270 --> 00:17:33.770
+<v Michael Jackson>but actually are making commits on other products to help
+
+298
+00:17:33.770 --> 00:17:38.094
+<v Michael Jackson>them uh to to keep their code up to date with those changes. Is that right?
+
+299
+00:17:38.094 --> 00:17:41.708
+<v Michael Jackson>This is, I think, why there are a lot of the um you know
+
+300
+00:17:41.708 --> 00:17:45.090
+<v Michael Jackson>the code mods and things like like what Christophe does. Is that right?
+
+301
+00:17:45.550 --> 00:17:50.990
+<v chantastic>At Facebook, we have over 50,000 React components in our codebase.
+
+302
+00:17:51.240 --> 00:17:55.267
+<v chantastic>We also use a single version of React across all of them.
+
+303
+00:17:55.267 --> 00:17:58.830
+<v chantastic>It's it it's a monorepo, a single stack for all of our websites.
+
+304
+00:17:58.980 --> 00:18:05.490
+<v chantastic>And this means that it's a lot easier to make sweeping changes to the codebase
+
+305
+00:18:05.490 --> 00:18:08.882
+<v chantastic>because you can you know you can update all of it in a single commit.
+
+306
+00:18:08.882 --> 00:18:14.200
+<v chantastic>Um however, it also means that in order for us to upgrade React,
+
+307
+00:18:14.750 --> 00:18:17.870
+<v chantastic>we need to make sure that nobody's relying on
+
+308
+00:18:18.180 --> 00:18:20.590
+<v chantastic>something that that doesn't work in the new version.
+
+309
+00:18:20.760 --> 00:18:24.343
+<v chantastic>And so, yeah, it's it's basically on us to make
+
+310
+00:18:24.343 --> 00:18:27.250
+<v chantastic>sure that when we make breaking changes to React,
+
+311
+00:18:27.490 --> 00:18:30.777
+<v chantastic>we're not breaking anybody's code because, you know,
+
+312
+00:18:30.777 --> 00:18:33.910
+<v chantastic>if we did, then that's that's sort of on us.
+
+313
+00:18:33.910 --> 00:18:37.476
+<v chantastic>If, you know, if people can't interact with their friends on Facebook,
+
+314
+00:18:37.476 --> 00:18:40.820
+<v chantastic>that's that's not not what we want to make happen.
+
+315
+00:18:40.820 --> 00:18:47.434
+<v chantastic>And so, um, so our team basically is responsible for uh figuring out how
+
+316
+00:18:47.434 --> 00:18:51.148
+<v chantastic>to bring everybody along on this journey when we make breaking changes.
+
+317
+00:18:51.148 --> 00:18:54.363
+<v chantastic>And so this is actually something that a lot of people don't realize about our team,
+
+318
+00:18:54.363 --> 00:18:57.860
+<v chantastic>but we spend uh a huge amount of time working
+
+319
+00:18:57.900 --> 00:19:00.520
+<v chantastic>on these migration strategies to figure out,
+
+320
+00:19:00.890 --> 00:19:03.300
+<v chantastic>you know, how we can do these breaking changes gradually,
+
+321
+00:19:03.300 --> 00:19:08.224
+<v chantastic>how we can uh get people to move on to the the newest APIs.
+
+322
+00:19:08.224 --> 00:19:11.690
+<v chantastic>And in in a lot of cases, we can do it in some sort of automated
+
+323
+00:19:11.690 --> 00:19:15.290
+<v chantastic>way if we can write a script to to rewrite people's components.
+
+324
+00:19:15.300 --> 00:19:20.470
+<v chantastic>Uh the the most sophisticated example of that um was
+
+325
+00:19:20.620 --> 00:19:25.406
+<v chantastic>when we converted from React.createClass to ES6 classes,
+
+326
+00:19:25.406 --> 00:19:29.510
+<v chantastic>and we we open sourced uh that that script a couple years ago.
+
+327
+00:19:29.760 --> 00:19:34.013
+<v chantastic>That's the sort of thing that really helps us not get left behind.
+
+328
+00:19:34.013 --> 00:19:36.369
+<v chantastic>And then it it it's also good practice for us
+
+329
+00:19:36.369 --> 00:19:40.383
+<v chantastic>because if our team of 7 people is responsible
+
+330
+00:19:40.383 --> 00:19:45.350
+<v chantastic>for upgrading these 50,000 components to work with the the newest version of React,
+
+331
+00:19:45.480 --> 00:19:48.947
+<v chantastic>then it probably means that that any other company is also
+
+332
+00:19:48.947 --> 00:19:52.310
+<v chantastic>going to be able to to upgrade to the latest version as well.
+
+333
+00:19:52.680 --> 00:19:53.840
+<v Sophie Alpert>In your experience with that,
+
+334
+00:19:53.840 --> 00:19:56.800
+<v Sophie Alpert>what have been some of the most uh winning strategies or
+
+335
+00:19:57.040 --> 00:19:59.630
+<v Sophie Alpert>lessons that you learned the hard way that are
+
+336
+00:19:59.910 --> 00:20:03.640
+<v Sophie Alpert>like now part of every pre-release checklist?
+
+337
+00:20:04.080 --> 00:20:08.320
+<v chantastic>The biggest thing we've done actually is automating as much as
+
+338
+00:20:08.320 --> 00:20:11.840
+<v chantastic>we can because it just makes it so much easier to make progress.
+
+339
+00:20:11.840 --> 00:20:16.600
+<v chantastic>So we have must be thousands of automated tests for React that
+
+340
+00:20:16.810 --> 00:20:20.491
+<v chantastic>capture as much as we can for all of the core behaviors of React.
+
+341
+00:20:20.530 --> 00:20:22.600
+<v chantastic>We add a test whenever there's any sort of
+
+342
+00:20:22.600 --> 00:20:25.160
+<v chantastic>regression to make sure it it never happens again.
+
+343
+00:20:25.700 --> 00:20:28.710
+<v chantastic>And uh we like we were actually able to use this
+
+344
+00:20:28.910 --> 00:20:31.897
+<v chantastic>test suite when we rewrote all of React last year
+
+345
+00:20:31.897 --> 00:20:35.373
+<v chantastic>to make sure that the the new version was basically
+
+346
+00:20:35.373 --> 00:20:37.210
+<v chantastic>completely compatible with the old version.
+
+347
+00:20:37.330 --> 00:20:41.750
+<v chantastic>We also recently worked on an automated release script where
+
+348
+00:20:42.120 --> 00:20:45.918
+<v chantastic>you know we can run the tests and push everything to npm.
+
+349
+00:20:45.918 --> 00:20:49.483
+<v chantastic>We have a whole bunch of packages and tag it and put it on Bower,
+
+350
+00:20:49.483 --> 00:20:51.696
+<v chantastic>I think, and we have You know,
+
+351
+00:20:51.696 --> 00:20:55.200
+<v chantastic>it there there's quite quite a number of steps to a release,
+
+352
+00:20:55.200 --> 00:21:00.190
+<v chantastic>and and it actually used to take us uh a few hours to do a release.
+
+353
+00:21:00.190 --> 00:21:03.040
+<v chantastic>Now now you can do one in like 10 minutes.
+
+354
+00:21:03.470 --> 00:21:08.749
+<v Michael Jackson>I'm glad you mentioned the uh the rewrite of React uh that happened last year.
+
+355
+00:21:08.749 --> 00:21:10.864
+<v Michael Jackson>For for anybody who's not familiar with that,
+
+356
+00:21:10.864 --> 00:21:17.102
+<v Michael Jackson>the the uh React 16 release uh is uh was
+
+357
+00:21:17.102 --> 00:21:20.470
+<v Michael Jackson>a was a pretty vast departure internally.
+
+358
+00:21:20.920 --> 00:21:23.763
+<v Michael Jackson>Uh from what was what was previously done.
+
+359
+00:21:23.763 --> 00:21:28.410
+<v Michael Jackson>In fact, you, Sophie, wrote a post on the uh on the Facebook
+
+360
+00:21:28.490 --> 00:21:33.439
+<v Michael Jackson>Code blog uh last uh last towards the end of last year.
+
+361
+00:21:33.439 --> 00:21:36.186
+<v Michael Jackson>You said uh an API-compatible,
+
+362
+00:21:36.186 --> 00:21:41.054
+<v Michael Jackson>that's React 16 was an API-compatible rewrite of our frontend library.
+
+363
+00:21:41.054 --> 00:21:44.350
+<v Michael Jackson>You described it like uh you described it
+
+364
+00:21:44.350 --> 00:21:47.902
+<v Michael Jackson>like replacing the engine of a running car.
+
+365
+00:21:47.902 --> 00:21:50.910
+<v Michael Jackson>So here you are cruising down cruising down the road,
+
+366
+00:21:51.110 --> 00:21:54.520
+<v Michael Jackson>And uh somebody hops out the uh hops out the window onto the hood,
+
+367
+00:21:54.520 --> 00:21:56.640
+<v Michael Jackson>they pop it open, and they swap out the engine,
+
+368
+00:21:57.040 --> 00:21:59.280
+<v Michael Jackson>and the car is uh the car is still going down.
+
+369
+00:21:59.510 --> 00:22:03.137
+<v Michael Jackson>Can can you tell us a little bit about that experience? What was that like?
+
+370
+00:22:03.140 --> 00:22:06.080
+<v Michael Jackson>And and and why was the uh why was the rewrite
+
+371
+00:22:06.480 --> 00:22:08.640
+<v Michael Jackson>uh something that you determined to do?
+
+372
+00:22:08.960 --> 00:22:12.653
+<v chantastic>We hit a point where it was getting harder and harder to
+
+373
+00:22:12.653 --> 00:22:17.200
+<v chantastic>make changes to React because we had a fair amount of
+
+374
+00:22:17.700 --> 00:22:21.642
+<v chantastic>legacy code debt that was um you know from the the
+
+375
+00:22:21.642 --> 00:22:24.850
+<v chantastic>infrastructure that was built up when React was first written.
+
+376
+00:22:24.890 --> 00:22:28.318
+<v chantastic>But we had found over time that you know the things
+
+377
+00:22:28.360 --> 00:22:31.709
+<v chantastic>that we wanted React to do had changed slightly.
+
+378
+00:22:31.709 --> 00:22:36.740
+<v chantastic>And so um we found that it was pretty hard to make some
+
+379
+00:22:36.980 --> 00:22:39.680
+<v chantastic>changes that you that you might even think would be simple.
+
+380
+00:22:39.680 --> 00:22:46.143
+<v chantastic>Like um one of the features we added in React 16 is fragment support
+
+381
+00:22:46.143 --> 00:22:50.070
+<v chantastic>where you can return more than one component from your render method.
+
+382
+00:22:50.070 --> 00:22:53.950
+<v chantastic>And this change sounds really simple when you describe it,
+
+383
+00:22:54.070 --> 00:22:56.836
+<v chantastic>but it was actually very difficult to make that happen with
+
+384
+00:22:56.836 --> 00:23:01.070
+<v chantastic>our old codebase because basically everything assumed that
+
+385
+00:23:01.450 --> 00:23:03.910
+<v chantastic>you know that every component would turn into a single node.
+
+386
+00:23:03.910 --> 00:23:07.307
+<v chantastic>It would you know when you say, I want to render this app component,
+
+387
+00:23:07.307 --> 00:23:10.968
+<v chantastic>then it would be like, well, what is the HTML element that that maps to.
+
+388
+00:23:10.968 --> 00:23:15.840
+<v chantastic>And so, uh, so in order to break some of those fundamental assumptions, uh,
+
+389
+00:23:16.130 --> 00:23:19.370
+<v chantastic>we ended up doing uh uh this large-scale rewrite
+
+390
+00:23:19.490 --> 00:23:21.520
+<v chantastic>of almost all of the internals of React.
+
+391
+00:23:21.910 --> 00:23:25.983
+<v Michael Jackson>So how does- how did a project like that actually sort of come to pass?
+
+392
+00:23:25.983 --> 00:23:29.172
+<v Michael Jackson>You know, I mean, how do you like allocate time for that and determine,
+
+393
+00:23:29.172 --> 00:23:31.352
+<v Michael Jackson>okay, who's gonna- who's gonna do this?
+
+394
+00:23:31.352 --> 00:23:35.720
+<v Michael Jackson>I mean, how do you- how do you break down something that big, I guess, into,
+
+395
+00:23:35.720 --> 00:23:41.420
+<v Michael Jackson>uh I mean, a rewrite of React seems like a a a huge a huge engineering task.
+
+396
+00:23:41.450 --> 00:23:43.881
+<v Michael Jackson>I'm sure you'd had you'd had you know a lot of
+
+397
+00:23:43.881 --> 00:23:46.597
+<v Michael Jackson>engineering experience you know obviously before that,
+
+398
+00:23:46.650 --> 00:23:49.361
+<v Michael Jackson>but but even to me at this point in my career,
+
+399
+00:23:49.361 --> 00:23:53.196
+<v Michael Jackson>it seems just like a just like a like a huge task.
+
+400
+00:23:53.200 --> 00:23:56.700
+<v Michael Jackson>I don't know I don't even know how I would how I would approach something like that.
+
+401
+00:23:56.700 --> 00:23:59.780
+<v Michael Jackson>What can you tell us any anything about the process?
+
+402
+00:24:00.100 --> 00:24:03.367
+<v chantastic>Yeah, I mean, I I wrote quite a bit about it in my
+
+403
+00:24:03.367 --> 00:24:06.483
+<v chantastic>post that you you mentioned on the Facebook Code blog,
+
+404
+00:24:06.560 --> 00:24:09.382
+<v chantastic>but Basically, um, you know,
+
+405
+00:24:09.382 --> 00:24:12.503
+<v chantastic>I have to give a lot of the credit to Sebastian on our team.
+
+406
+00:24:12.503 --> 00:24:16.521
+<v chantastic>He, the rewrite was really his idea and he he
+
+407
+00:24:16.521 --> 00:24:18.690
+<v chantastic>planned out the architecture that we ended up with.
+
+408
+00:24:18.860 --> 00:24:23.821
+<v chantastic>But, um, once we had an idea of what we were aiming for,
+
+409
+00:24:23.821 --> 00:24:30.118
+<v chantastic>it was basically just trying to build it up piece by piece and then and then try
+
+410
+00:24:30.118 --> 00:24:34.347
+<v chantastic>to make as many of the tests pass as possible as we were as we were doing that.
+
+411
+00:24:34.347 --> 00:24:36.866
+<v chantastic>And so, you know, we started out and I'm sure it was like
+
+412
+00:24:36.866 --> 00:24:41.423
+<v chantastic>2 out of 700 test files passing or something like that.
+
+413
+00:24:41.423 --> 00:24:45.054
+<v chantastic>And then, uh, and then it was just more, more and more over time.
+
+414
+00:24:45.054 --> 00:24:46.145
+<v chantastic>We started out with the,
+
+415
+00:24:46.145 --> 00:24:49.730
+<v chantastic>the data structures and then supporting very, very limited use cases.
+
+416
+00:24:49.730 --> 00:24:55.907
+<v chantastic>You know, at first I think it did some semblance of an init- of an initial render,
+
+417
+00:24:55.907 --> 00:24:58.943
+<v chantastic>but it didn't support setState, it didn't support anything like that.
+
+418
+00:24:58.943 --> 00:25:02.990
+<v chantastic>And, uh, just, just gradually added all the features back. I,
+
+419
+00:25:03.350 --> 00:25:07.187
+<v Michael Jackson>I remember following along actually watching the tests, uh, you know,
+
+420
+00:25:07.187 --> 00:25:10.409
+<v Michael Jackson>watching the isfiberreadyyet.com Tom slowly go
+
+421
+00:25:10.409 --> 00:25:13.260
+<v Michael Jackson>green over the course of like several months.
+
+422
+00:25:13.810 --> 00:25:15.045
+<v Michael Jackson>Uh, that was pretty cool.
+
+423
+00:25:15.045 --> 00:25:19.028
+<v Michael Jackson>Are are uh a lot of the— uh I I've looked through the the Facebook—
+
+424
+00:25:19.040 --> 00:25:20.995
+<v Michael Jackson>uh or sorry, it's the React codebase,
+
+425
+00:25:21.020 --> 00:25:22.530
+<v Michael Jackson>not obviously not as much as you have,
+
+426
+00:25:22.550 --> 00:25:25.820
+<v Michael Jackson>but I've looked through there and I've noticed that a lot of the tests,
+
+427
+00:25:26.420 --> 00:25:29.020
+<v Michael Jackson>um not not all of them, but a lot of them are written,
+
+428
+00:25:29.380 --> 00:25:31.180
+<v Michael Jackson>you know, using the public API,
+
+429
+00:25:31.370 --> 00:25:35.595
+<v Michael Jackson>which is uh totally awesome and allows you to do stuff like that, right?
+
+430
+00:25:35.595 --> 00:25:37.517
+<v Michael Jackson>Because if it's all written using internal API,
+
+431
+00:25:37.517 --> 00:25:41.390
+<v Michael Jackson>then you basically just have to throw all those tests away in a situation like that.
+
+432
+00:25:41.610 --> 00:25:46.030
+<v chantastic>Yeah, and that that's a big thing that we actually learned while doing this rewrite.
+
+433
+00:25:46.340 --> 00:25:50.077
+<v chantastic>A fair number of our tests uh at the time were testing
+
+434
+00:25:50.077 --> 00:25:53.430
+<v chantastic>these internal modules where when we had written the test,
+
+435
+00:25:53.440 --> 00:25:57.494
+<v chantastic>we had said, oh yeah, of course we're gonna keep using this module forever.
+
+436
+00:25:57.494 --> 00:26:01.960
+<v chantastic>And then and then it just came to light that that was simply not true.
+
+437
+00:26:02.400 --> 00:26:05.230
+<v chantastic>And so we needed to convert a lot of those
+
+438
+00:26:05.390 --> 00:26:10.130
+<v chantastic>tests to be uh based on the public API.
+
+439
+00:26:10.630 --> 00:26:16.552
+<v chantastic>Um but in turn, you know, we we have been able to do that uh with the
+
+440
+00:26:16.552 --> 00:26:20.780
+<v chantastic>rewrite to make sure that both versions of React pass all the same tests.
+
+441
+00:26:20.850 --> 00:26:25.710
+<v chantastic>And then another thing that we recently did that was enabled by this was uh running
+
+442
+00:26:25.718 --> 00:26:31.997
+<v chantastic>the majority of our tests against the actual built bundles versus You know,
+
+443
+00:26:31.997 --> 00:26:34.553
+<v chantastic>previously we were requiring a bunch of internal
+
+444
+00:26:34.553 --> 00:26:39.167
+<v chantastic>modules directly and um now now we are actually
+
+445
+00:26:39.167 --> 00:26:42.750
+<v chantastic>able to run like 90% of our tests against the
+
+446
+00:26:42.750 --> 00:26:46.199
+<v chantastic>exact bundles that we ship to npm and that we we
+
+447
+00:26:46.199 --> 00:26:49.700
+<v chantastic>use at Facebook and to make sure that nothing in our
+
+448
+00:26:49.700 --> 00:26:53.842
+<v chantastic>packaging process actually even introduces any issues
+
+449
+00:26:53.842 --> 00:26:58.860
+<v chantastic>because uh we have uh a a a build process that is
+
+450
+00:26:59.000 --> 00:27:01.600
+<v chantastic>is more elaborate than I think we'd like it to be,
+
+451
+00:27:01.810 --> 00:27:06.000
+<v chantastic>but uh we we need to support uh a lot of different use cases and certain
+
+452
+00:27:06.420 --> 00:27:10.880
+<v chantastic>files are replaced in certain build configurations and things like that. So
+
+453
+00:27:11.230 --> 00:27:15.600
+<v Sophie Alpert>I I feel like there was an article written about this, maybe on the React blog.
+
+454
+00:27:15.910 --> 00:27:21.910
+<v chantastic>Yeah, that's true. Um Dan Abramov wrote a post um at the end of last year, I think,
+
+455
+00:27:21.940 --> 00:27:23.680
+<v chantastic>uh probably in November or December,
+
+456
+00:27:24.160 --> 00:27:26.981
+<v chantastic>um called Improving the Repository Infrastructure.
+
+457
+00:27:26.981 --> 00:27:30.849
+<v chantastic>It's on our blog and he talked about a lot of these improvements we did,
+
+458
+00:27:30.849 --> 00:27:33.370
+<v chantastic>including running the tests against the bundles and
+
+459
+00:27:33.370 --> 00:27:35.770
+<v chantastic>the automated release script that I mentioned earlier.
+
+460
+00:27:36.120 --> 00:27:38.621
+<v Sophie Alpert>Yeah, I feel like that's a really helpful resource, um, you know,
+
+461
+00:27:38.621 --> 00:27:43.579
+<v Sophie Alpert>for people who are just getting into uh open source and testing in general.
+
+462
+00:27:43.579 --> 00:27:48.810
+<v Sophie Alpert>It really laid out a lot of the things that that you all had learned, and um,
+
+463
+00:27:49.390 --> 00:27:53.450
+<v Sophie Alpert>it it does seem like lessons that a lot of people have to learn on their own,
+
+464
+00:27:53.450 --> 00:27:56.340
+<v Sophie Alpert>and it really is nice to see them all documented
+
+465
+00:27:56.340 --> 00:27:59.430
+<v Sophie Alpert>in that in that one spot for a really big project.
+
+466
+00:27:59.750 --> 00:28:02.550
+<v Michael Jackson>Oh man, it's it's a helpful lesson for me to learn.
+
+467
+00:28:02.650 --> 00:28:06.442
+<v Michael Jackson>I've got a bug right now on on on the React Router
+
+468
+00:28:06.442 --> 00:28:10.420
+<v Michael Jackson>website that is not present in development,
+
+469
+00:28:10.600 --> 00:28:13.860
+<v Michael Jackson>um that is only present after the build has
+
+470
+00:28:13.860 --> 00:28:16.020
+<v Michael Jackson>run and the thing is shipped to production.
+
+471
+00:28:16.230 --> 00:28:20.840
+<v Michael Jackson>And and I'm like, I'm listening to this conversation, I'm like,
+
+472
+00:28:20.850 --> 00:28:24.533
+<v Michael Jackson>maybe I should be doing some of that sort of like end-to-end,
+
+473
+00:28:24.533 --> 00:28:27.360
+<v Michael Jackson>you know, here's the final bundle, okay, now run your tests.
+
+474
+00:28:27.920 --> 00:28:30.644
+<v chantastic>Yeah, running tests on the production version
+
+475
+00:28:30.644 --> 00:28:32.824
+<v chantastic>of React is also something we we learned.
+
+476
+00:28:32.824 --> 00:28:37.827
+<v chantastic>You know, we have two two versions of React where the the development one has more
+
+477
+00:28:37.827 --> 00:28:42.348
+<v chantastic>warnings and it does like PropTypes checking, which we actually skip in production.
+
+478
+00:28:42.348 --> 00:28:46.560
+<v chantastic>And uh we were running most of our tests against the development builds
+
+479
+00:28:46.710 --> 00:28:52.240
+<v chantastic>because we had to assert that certain warnings get fired and things like that.
+
+480
+00:28:52.340 --> 00:28:55.027
+<v chantastic>But there were some cases where we would mess
+
+481
+00:28:55.027 --> 00:28:56.760
+<v chantastic>up and the dev build would work fine and
+
+482
+00:28:56.760 --> 00:28:59.845
+<v chantastic>the production build would be broken and then our tests wouldn't wouldn't catch it.
+
+483
+00:28:59.845 --> 00:29:04.220
+<v chantastic>And so we we also ended up rewriting our tests so that we
+
+484
+00:29:04.220 --> 00:29:06.473
+<v chantastic>so that we can run them against the production builds.
+
+485
+00:29:06.473 --> 00:29:10.540
+<v chantastic>And then for the tests that are verifying that a certain warning is logged,
+
+486
+00:29:10.690 --> 00:29:12.060
+<v chantastic>then we just say, oh, well,
+
+487
+00:29:12.170 --> 00:29:14.346
+<v chantastic>we don't expect that warning to be logged in production,
+
+488
+00:29:14.346 --> 00:29:16.380
+<v chantastic>but we expect everything else to be exactly the same.
+
+489
+00:29:16.770 --> 00:29:20.542
+<v Michael Jackson>You said your build process is a little more complex than you'd like.
+
+490
+00:29:20.542 --> 00:29:23.825
+<v Michael Jackson>What are you using for the uh for the build at at Facebook?
+
+491
+00:29:23.825 --> 00:29:27.053
+<v Michael Jackson>I mean I mean I'm sure there are like multiple steps and multiple things involved,
+
+492
+00:29:27.053 --> 00:29:29.160
+<v Michael Jackson>but what does it generally kind of look like?
+
+493
+00:29:29.490 --> 00:29:33.040
+<v chantastic>So for React itself, a lot of it is custom.
+
+494
+00:29:33.040 --> 00:29:36.260
+<v chantastic>We actually have our own build scripts inside the React repo,
+
+495
+00:29:36.710 --> 00:29:40.100
+<v chantastic>um and uh a fair amount of them are custom.
+
+496
+00:29:40.100 --> 00:29:43.764
+<v chantastic>We also do make use of Rollup as
+
+497
+00:29:43.764 --> 00:29:47.284
+<v chantastic>our bundler and um Google Closure
+
+498
+00:29:47.284 --> 00:29:52.529
+<v chantastic>Compiler uh to minify the code after after it's bundled together.
+
+499
+00:29:52.550 --> 00:29:57.700
+<v chantastic>But um we also have we we have a lot of custom logic because
+
+500
+00:29:58.200 --> 00:30:02.033
+<v chantastic>certain certain things behave differently in certain environments.
+
+501
+00:30:02.100 --> 00:30:05.512
+<v chantastic>There's uh there's some files where we want to fork their
+
+502
+00:30:05.512 --> 00:30:08.723
+<v chantastic>behavior when running in React Native and things like that.
+
+503
+00:30:08.723 --> 00:30:11.820
+<v chantastic>And so there there there's quite an elaborate process.
+
+504
+00:30:12.280 --> 00:30:17.049
+<v Michael Jackson>Okay. So uh I would like to spend just a little bit of time talking about,
+
+505
+00:30:17.049 --> 00:30:18.820
+<v Michael Jackson>you know, stuff that, you know,
+
+506
+00:30:18.820 --> 00:30:22.100
+<v Michael Jackson>just talking about the future, talking about stuff that you're anticipating,
+
+507
+00:30:22.410 --> 00:30:24.843
+<v Michael Jackson>stuff that uh stuff that you're excited about.
+
+508
+00:30:24.843 --> 00:30:28.187
+<v Michael Jackson>Obviously we've had Uh, we've had both Dan and
+
+509
+00:30:28.187 --> 00:30:31.098
+<v Michael Jackson>Andrew on the podcast in the last couple of months.
+
+510
+00:30:31.120 --> 00:30:34.933
+<v Michael Jackson>Uh, we had Dan on uh literally the week before he
+
+511
+00:30:34.933 --> 00:30:39.000
+<v Michael Jackson>went up and uh gave his talk at uh JSConf Iceland.
+
+512
+00:30:39.840 --> 00:30:42.743
+<v Michael Jackson>Uh, and then we had Andrew on a couple of weeks after that.
+
+513
+00:30:42.743 --> 00:30:46.520
+<v Michael Jackson>And and we've talked a little bit about the async React.
+
+514
+00:30:46.890 --> 00:30:50.200
+<v Michael Jackson>Um, I I assume you're anticipating that, you're excited about that.
+
+515
+00:30:50.630 --> 00:30:53.920
+<v Michael Jackson>Uh, how's how's that work coming along uh internally at Facebook?
+
+516
+00:30:54.281 --> 00:30:55.570
+<v chantastic>You know, it's going really well.
+
+517
+00:30:55.620 --> 00:30:59.160
+<v chantastic>Um, with everything we release on React,
+
+518
+00:30:59.420 --> 00:31:03.610
+<v chantastic>we want to try to test it ourselves first to make sure that it's good,
+
+519
+00:31:04.240 --> 00:31:07.394
+<v chantastic>because we don't want to release something and have
+
+520
+00:31:07.394 --> 00:31:09.868
+<v chantastic>a lot of people jump on it and be really excited
+
+521
+00:31:09.868 --> 00:31:12.323
+<v chantastic>for it and then find out that it it doesn't really
+
+522
+00:31:12.323 --> 00:31:14.187
+<v chantastic>work as well as we we thought it would work.
+
+523
+00:31:14.187 --> 00:31:17.554
+<v chantastic>And and that that that's one of the advantages we have of
+
+524
+00:31:17.554 --> 00:31:21.230
+<v chantastic>actually developing something like this at Facebook is you know,
+
+525
+00:31:21.230 --> 00:31:25.137
+<v chantastic>we we operate at a pretty large scale and so we can make sure
+
+526
+00:31:25.137 --> 00:31:30.310
+<v chantastic>that whatever features we have work uh work at that scale.
+
+527
+00:31:31.110 --> 00:31:35.603
+<v chantastic>Um and so right now we are running our first production
+
+528
+00:31:35.603 --> 00:31:39.660
+<v chantastic>tests of these async rendering capabilities,
+
+529
+00:31:39.660 --> 00:31:43.502
+<v chantastic>uh trying to see how how they behave in in
+
+530
+00:31:43.502 --> 00:31:46.640
+<v chantastic>the real world on on real components and Um,
+
+531
+00:31:47.150 --> 00:31:49.040
+<v chantastic>the the results aren't quite in yet,
+
+532
+00:31:49.170 --> 00:31:52.509
+<v chantastic>but hopefully hopefully they'll they'll look good and
+
+533
+00:31:52.509 --> 00:31:54.952
+<v chantastic>then hopefully we can get these capabilities
+
+534
+00:31:54.980 --> 00:31:57.650
+<v chantastic>out so that other people can use them as well.
+
+535
+00:31:58.120 --> 00:32:02.936
+<v chantastic>Um, however, uh the the version of React that we run
+
+536
+00:32:02.936 --> 00:32:07.990
+<v chantastic>at Facebook is always trailing what we have on GitHub.
+
+537
+00:32:08.110 --> 00:32:11.112
+<v chantastic>Uh we we sync in the master branch from GitHub to
+
+538
+00:32:11.112 --> 00:32:13.630
+<v chantastic>our internal repos about once every week or two.
+
+539
+00:32:14.100 --> 00:32:18.390
+<v chantastic>And so all of these uh capabilities that
+
+540
+00:32:18.390 --> 00:32:20.750
+<v chantastic>we're testing are actually already on GitHub.
+
+541
+00:32:20.750 --> 00:32:23.643
+<v chantastic>They're just disabled in in most of the build configurations
+
+542
+00:32:23.643 --> 00:32:26.973
+<v chantastic>because we're not quite ready to have people use them.
+
+543
+00:32:26.973 --> 00:32:29.870
+<v chantastic>But if you're really adventurous, you can go find them there.
+
+544
+00:32:30.020 --> 00:32:35.243
+<v Michael Jackson>Oh, so you don't you don't actually run a specific version of React at GitHub.
+
+545
+00:32:35.243 --> 00:32:39.373
+<v Michael Jackson>You run more like a SHA, like uh you know like if
+
+546
+00:32:39.373 --> 00:32:41.069
+<v Michael Jackson>you're if you're doing it every couple of weeks.
+
+547
+00:32:41.069 --> 00:32:44.240
+<v Michael Jackson>I don't I don't think releases happen that often, do they?
+
+548
+00:32:44.490 --> 00:32:45.777
+<v chantastic>No, they they don't.
+
+549
+00:32:45.777 --> 00:32:49.160
+<v chantastic>And so, yeah, we whenever we run our sync
+
+550
+00:32:49.160 --> 00:32:51.930
+<v chantastic>script to import the latest version of React,
+
+551
+00:32:51.940 --> 00:32:54.800
+<v chantastic>it just grabs whatever's on master at that time.
+
+552
+00:32:54.960 --> 00:32:59.537
+<v Michael Jackson>That's so awesome. It's like living, breathing software, you know?
+
+553
+00:32:59.537 --> 00:33:02.824
+<v Michael Jackson>It's not like, oh, this is software at such and such a version.
+
+554
+00:33:02.824 --> 00:33:05.440
+<v Michael Jackson>It's like, oh yeah, whatever's on master, let's run that.
+
+555
+00:33:05.780 --> 00:33:08.345
+<v Sophie Alpert>Feels almost like those early days at uh Khan Academy,
+
+556
+00:33:08.345 --> 00:33:13.697
+<v Sophie Alpert>just uh shipping React 2 weeks after you uh Yeah, a little bit like that.
+
+557
+00:33:13.697 --> 00:33:17.150
+<v Michael Jackson>There was just one more topic that I wanted to touch on.
+
+558
+00:33:18.140 --> 00:33:20.417
+<v Michael Jackson>And uh thank you, by the way,
+
+559
+00:33:20.417 --> 00:33:23.330
+<v Michael Jackson>for for sharing everything that you have with us about about React.
+
+560
+00:33:24.020 --> 00:33:28.371
+<v Michael Jackson>Um and this is a a topic that I think is uh is
+
+561
+00:33:28.371 --> 00:33:31.558
+<v Michael Jackson>important for a lot of people to you know that are
+
+562
+00:33:31.558 --> 00:33:33.400
+<v Michael Jackson>hearing this podcast and in this industry to
+
+563
+00:33:33.400 --> 00:33:37.910
+<v Michael Jackson>understand um and and and have some understanding for.
+
+564
+00:33:37.910 --> 00:33:43.220
+<v Michael Jackson>So Sophie, last year, Uh, or was it- no, it wasn't last year at all. It was earlier.
+
+565
+00:33:43.460 --> 00:33:44.510
+<v Michael Jackson>Oh no, it was last year.
+
+566
+00:33:44.521 --> 00:33:46.719
+<v Michael Jackson>It was in August of last year, the, the,
+
+567
+00:33:46.719 --> 00:33:50.840
+<v Michael Jackson>the blog post that you had on your blog where you said, "Hi, I'm trans."
+
+568
+00:33:51.630 --> 00:33:55.230
+<v Michael Jackson>And, uh, and you said, you know, that, that you'd known for a long time that,
+
+569
+00:33:55.250 --> 00:33:58.250
+<v Michael Jackson>you know, if, if somebody gave you the choice, um,
+
+570
+00:33:58.350 --> 00:34:01.653
+<v Michael Jackson>you know, that, that you would choose to be a woman, that, that,
+
+571
+00:34:01.653 --> 00:34:04.664
+<v Michael Jackson>um, that this was something that you'd felt for a long time.
+
+572
+00:34:04.664 --> 00:34:08.420
+<v Michael Jackson>And, and so at a certain point, you made the decision.
+
+573
+00:34:08.750 --> 00:34:11.190
+<v Michael Jackson>You said, I'm I'm I'm going to transition.
+
+574
+00:34:11.970 --> 00:34:16.420
+<v Michael Jackson>Um, and, you know, one of the things that really affected me
+
+575
+00:34:16.420 --> 00:34:20.670
+<v Michael Jackson>uh uh personally about that post is you talked about how,
+
+576
+00:34:21.090 --> 00:34:25.000
+<v Michael Jackson>you know, about 50% of people who
+
+577
+00:34:25.670 --> 00:34:29.402
+<v Michael Jackson>who experience uh gender dysphoria,
+
+578
+00:34:29.402 --> 00:34:33.800
+<v Michael Jackson>which is the clinical term for for people who uh don't identify with
+
+579
+00:34:33.920 --> 00:34:39.479
+<v Michael Jackson>uh with the gender that their that their body is uh attempt suicide.
+
+580
+00:34:40.489 --> 00:34:44.167
+<v Michael Jackson>And uh as somebody who who kind of you know struggles with mental illness,
+
+581
+00:34:44.167 --> 00:34:46.679
+<v Michael Jackson>I've I've written about it on you know various occasions,
+
+582
+00:34:46.979 --> 00:34:49.118
+<v Michael Jackson>uh that that that number really,
+
+583
+00:34:49.118 --> 00:34:52.989
+<v Michael Jackson>really uh really shocked me and and really uh really broke my heart.
+
+584
+00:34:53.039 --> 00:34:59.546
+<v Michael Jackson>So I wanted to give uh give you a chance and and uh and uh just to just
+
+585
+00:34:59.546 --> 00:35:06.300
+<v Michael Jackson>to maybe remind us all a little bit about what we can do um as as people,
+
+586
+00:35:06.300 --> 00:35:09.732
+<v Michael Jackson>as individuals in our in our communities and as part of
+
+587
+00:35:09.732 --> 00:35:14.289
+<v Michael Jackson>the React community to help and to be more inclusive.
+
+588
+00:35:14.360 --> 00:35:17.940
+<v Michael Jackson>Uh what are things that we can do to to help
+
+589
+00:35:18.080 --> 00:35:21.665
+<v Michael Jackson>people who are um who who might feel out
+
+590
+00:35:21.665 --> 00:35:25.100
+<v Michael Jackson>of place because they uh because you know
+
+591
+00:35:25.100 --> 00:35:27.970
+<v Michael Jackson>they they have this they struggle with this.
+
+592
+00:35:28.290 --> 00:35:33.798
+<v chantastic>You uh you cited that 50% number, 50% of people who are trans end up committing
+
+593
+00:35:33.798 --> 00:35:39.300
+<v chantastic>suicide or attempting to commit suicide uh at some point in their their lives.
+
+594
+00:35:39.300 --> 00:35:42.463
+<v chantastic>And um the thing that I forgot to mention in
+
+595
+00:35:42.463 --> 00:35:45.410
+<v chantastic>that post and probably should have is that um
+
+596
+00:35:45.640 --> 00:35:50.250
+<v chantastic>the overwhelming majority of those people are
+
+597
+00:35:50.250 --> 00:35:54.610
+<v chantastic>people who don't get the chance to transition.
+
+598
+00:35:55.780 --> 00:35:59.670
+<v chantastic>People who aren't able to to live out who they really are,
+
+599
+00:35:59.670 --> 00:36:06.577
+<v chantastic>um and and face uh um or people who who face you know various uh
+
+600
+00:36:06.577 --> 00:36:10.967
+<v chantastic>various aspects of of discrimination in the course of of doing so.
+
+601
+00:36:10.967 --> 00:36:16.211
+<v chantastic>Um and so the biggest thing
+
+602
+00:36:16.211 --> 00:36:18.177
+<v chantastic>that I can ask for is just for
+
+603
+00:36:18.177 --> 00:36:24.523
+<v chantastic>people to uh try to be welcoming to people who you know,
+
+604
+00:36:24.523 --> 00:36:28.820
+<v chantastic>might not behave, you know, might not dress the same way that you're used to,
+
+605
+00:36:28.820 --> 00:36:33.182
+<v chantastic>or might not uh present themselves the the same way as you're used to,
+
+606
+00:36:33.182 --> 00:36:36.730
+<v chantastic>and and understand that, um, you know,
+
+607
+00:36:36.900 --> 00:36:40.720
+<v chantastic>sort of the the way they choose to to present is is not
+
+608
+00:36:40.970 --> 00:36:43.311
+<v chantastic>really any of your business, it's it's their business.
+
+609
+00:36:43.311 --> 00:36:48.490
+<v chantastic>And um, and also try to just have some empathy for
+
+610
+00:36:48.680 --> 00:36:51.938
+<v chantastic>people who are going through uh a difficult process.
+
+611
+00:36:51.938 --> 00:36:56.870
+<v chantastic>I I remember actually, At React Conf last year, um,
+
+612
+00:36:57.590 --> 00:37:00.960
+<v chantastic>that was probably in March if I remember right, um,
+
+613
+00:37:01.610 --> 00:37:08.600
+<v chantastic>I was on a Q&amp;A panel at near the end of the conference and I remember I had, um,
+
+614
+00:37:08.600 --> 00:37:14.380
+<v chantastic>that this was before I I transitioned and and but before I I came out publicly,
+
+615
+00:37:14.630 --> 00:37:18.910
+<v chantastic>um, and I I remember I was wearing nail polish uh when I was on that panel
+
+616
+00:37:18.910 --> 00:37:24.089
+<v chantastic>and then when I was looking at the the YouTube video of that panel later,
+
+617
+00:37:24.089 --> 00:37:29.840
+<v chantastic>I I saw a comment uh that said, I think, "What's with the nail polish?
+
+618
+00:37:29.840 --> 00:37:31.580
+<v chantastic>Is this a freak show or something?"
+
+619
+00:37:31.840 --> 00:37:35.546
+<v chantastic>And I deleted that comment um and turned off comments,
+
+620
+00:37:35.546 --> 00:37:38.822
+<v chantastic>which we had intended to do on all of our videos actually.
+
+621
+00:37:38.822 --> 00:37:41.500
+<v chantastic>Um so so you won't won't see it there if you look now,
+
+622
+00:37:41.530 --> 00:37:46.140
+<v chantastic>but that that comment was pretty demoralizing for me.
+
+623
+00:37:46.250 --> 00:37:46.950
+<v Sophie Alpert>Yeah.
+
+624
+00:37:47.260 --> 00:37:52.190
+<v chantastic>As, you know, somebody who is trying to, to find herself.
+
+625
+00:37:52.430 --> 00:37:56.913
+<v chantastic>Um, and I, you know, I, I clearly, I,
+
+626
+00:37:56.913 --> 00:37:59.606
+<v chantastic>I made it past that, and I'm, I'm still around, um,
+
+627
+00:37:59.606 --> 00:38:03.036
+<v chantastic>and I'm, I'm actually very happy living as a woman now,
+
+628
+00:38:03.036 --> 00:38:04.910
+<v chantastic>which, which I've, I've been able to do.
+
+629
+00:38:05.140 --> 00:38:09.406
+<v Michael Jackson>I thank you so much for, uh, for taking the time to speak to that, to that question.
+
+630
+00:38:09.406 --> 00:38:15.251
+<v Michael Jackson>I know that's, uh, it's not a React question It's more just a a a people question
+
+631
+00:38:15.251 --> 00:38:19.978
+<v Michael Jackson>and it's a it's a it's uh you know being nice and being respectful to people,
+
+632
+00:38:19.978 --> 00:38:23.400
+<v Michael Jackson>which you know the more I the more software that I do,
+
+633
+00:38:23.940 --> 00:38:27.960
+<v Michael Jackson>uh the more I learn and understand that it really is just about people.
+
+634
+00:38:28.350 --> 00:38:33.790
+<v Michael Jackson>I feel like software sometimes is kind of a uh it's the it's the medium,
+
+635
+00:38:34.270 --> 00:38:36.310
+<v Michael Jackson>you know, that we we write code,
+
+636
+00:38:36.750 --> 00:38:41.294
+<v Michael Jackson>but it you know sharing code and sharing thoughts about code
+
+637
+00:38:41.294 --> 00:38:44.750
+<v Michael Jackson>and and talking about code and giving conference talks.
+
+638
+00:38:45.210 --> 00:38:49.003
+<v Michael Jackson>Uh it really is just about connecting people and helping people.
+
+639
+00:38:49.003 --> 00:38:53.320
+<v Michael Jackson>And uh and so uh so I thank you for taking the taking
+
+640
+00:38:53.320 --> 00:38:56.270
+<v Michael Jackson>the time to uh to talk about that here on the podcast.
+
+641
+00:38:56.680 --> 00:38:57.380
+<v chantastic>Thank you too.
+
+642
+00:38:57.580 --> 00:38:59.850
+<v Sophie Alpert>I I have a question if if that's all right.
+
+643
+00:39:00.070 --> 00:39:00.560
+<v chantastic>Go ahead.
+
+644
+00:39:00.620 --> 00:39:04.184
+<v Sophie Alpert>So I have I have two kids, uh Rock and Ruby,
+
+645
+00:39:04.184 --> 00:39:08.840
+<v Sophie Alpert>and they're what, 4 and 7, I think, going on 5 and 8.
+
+646
+00:39:08.880 --> 00:39:13.309
+<v Sophie Alpert>And I'm just wondering, like, as a as a parent of, you know, of of 2 kids,
+
+647
+00:39:13.430 --> 00:39:16.740
+<v Sophie Alpert>what's what's the best way to, I guess,
+
+648
+00:39:16.740 --> 00:39:20.780
+<v Sophie Alpert>leave that leave that conversational door open for my kids?
+
+649
+00:39:21.390 --> 00:39:27.872
+<v chantastic>You know, I think the biggest thing you can do is to just explain
+
+650
+00:39:27.872 --> 00:39:33.750
+<v chantastic>things to them and explain that you know, this is how people are,
+
+651
+00:39:33.750 --> 00:39:36.990
+<v chantastic>you know, in in the same way where, um, you know,
+
+652
+00:39:36.990 --> 00:39:41.350
+<v chantastic>if your kids see a gay couple and ask like, oh, what like what's with that?
+
+653
+00:39:41.350 --> 00:39:44.853
+<v chantastic>What does that mean? You know, there there's two ways you can react to that.
+
+654
+00:39:44.853 --> 00:39:48.260
+<v chantastic>You can either, uh, you can just say like,
+
+655
+00:39:48.610 --> 00:39:52.120
+<v chantastic>it's just two men who love each other, or two two women who love each other.
+
+656
+00:39:52.120 --> 00:39:56.680
+<v chantastic>And if you say that, then kids will probably just say, oh, cool.
+
+657
+00:39:56.970 --> 00:40:00.068
+<v chantastic>And then move on to the next thing because you know they're not
+
+658
+00:40:00.068 --> 00:40:04.060
+<v chantastic>born with these these prejudices that uh that we we have as adults.
+
+659
+00:40:04.090 --> 00:40:09.780
+<v chantastic>Um and so um that's really the the same thing
+
+660
+00:40:09.780 --> 00:40:12.583
+<v chantastic>you have to do for for anything like this.
+
+661
+00:40:12.583 --> 00:40:16.480
+<v chantastic>And you know I have some friends who who are trans who've talked to
+
+662
+00:40:16.480 --> 00:40:23.152
+<v chantastic>kids and um you know like what one friend of mine said um said like,
+
+663
+00:40:23.152 --> 00:40:26.096
+<v chantastic>I used to be a girl, but I took a magic potion that
+
+664
+00:40:26.096 --> 00:40:28.580
+<v chantastic>turned me into to a boy because I wanted to be a boy.
+
+665
+00:40:28.650 --> 00:40:31.660
+<v chantastic>And the the kids thought that that was like so cool.
+
+666
+00:40:31.660 --> 00:40:36.320
+<v chantastic>And um you know you'll just just opening
+
+667
+00:40:36.320 --> 00:40:38.890
+<v chantastic>these doors to make sure that people
+
+668
+00:40:39.450 --> 00:40:45.391
+<v chantastic>know that this is even a possibility uh will help them help them find themselves.
+
+669
+00:40:45.391 --> 00:40:48.020
+<v chantastic>I mean you know most people in this world aren't trans,
+
+670
+00:40:48.020 --> 00:40:51.630
+<v chantastic>and so statistically your kids probably aren't trans,
+
+671
+00:40:51.700 --> 00:40:53.499
+<v chantastic>but uh for the case that they are,
+
+672
+00:40:53.499 --> 00:40:55.616
+<v chantastic>you know you you want to be you want to be
+
+673
+00:40:55.616 --> 00:40:57.160
+<v chantastic>there and you want to be supportive for that.
+
+674
+00:40:57.260 --> 00:40:59.530
+<v chantastic>Because uh when when you're not,
+
+675
+00:40:59.530 --> 00:41:03.349
+<v chantastic>I think that that's where we we get into those statistics we mentioned earlier.
+
+676
+00:41:03.349 --> 00:41:05.160
+<v Sophie Alpert>Oh, absolutely. Well, thank you for that.
+
+677
+00:41:05.430 --> 00:41:09.165
+<v Michael Jackson>Okay, so Sophiebits, uh twitter.com/SophieBits,
+
+678
+00:41:09.165 --> 00:41:12.551
+<v Michael Jackson>github.com/SophieBits, sophiebits.com.
+
+679
+00:41:12.551 --> 00:41:15.012
+<v Michael Jackson>Thank you so much for joining us, Sophie Alpert.
+
+680
+00:41:15.012 --> 00:41:18.600
+<v Michael Jackson>And we will see y'all next week on the React Podcast.

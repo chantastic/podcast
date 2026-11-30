@@ -1,0 +1,4275 @@
+1
+00:00:06,500 --> 00:00:11,430
+Michael Jackson: This episode of the React Podcast is brought to you by ReactTraining.com.
+
+2
+00:00:11,480 --> 00:00:13,840
+Michael Jackson: In-person, hands-on training for development
+
+3
+00:00:13,840 --> 00:00:16,990
+Michael Jackson: teams from React community leaders and experts.
+
+4
+00:00:17,140 --> 00:00:20,430
+Michael Jackson: Visit ReactTraining.com to learn more.
+
+5
+00:00:25,720 --> 00:00:28,411
+Michael Jackson: Hey everybody, welcome back to the React Podcast.
+
+6
+00:00:28,411 --> 00:00:29,921
+Michael Jackson: I am your host, Michael Jackson.
+
+7
+00:00:29,921 --> 00:00:32,978
+Michael Jackson: I'm here with my co-host, Michael Chan.
+
+8
+00:00:32,978 --> 00:00:34,290
+chantastic: Hello again.
+
+9
+00:00:34,920 --> 00:00:38,610
+Michael Jackson: And we have a very special guest today, Mr. Ken Wheeler.
+
+10
+00:00:39,280 --> 00:00:40,120
+Ken Wheeler: What up? What up?
+
+11
+00:00:41,140 --> 00:00:44,530
+Michael Jackson: I, I, I, uh, I gave Ken very specific instructions to
+
+12
+00:00:44,670 --> 00:00:47,570
+Michael Jackson: tell you all how delighted he was to be here, et cetera.
+
+13
+00:00:48,180 --> 00:00:49,236
+Michael Jackson: But, uh, I
+
+14
+00:00:49,236 --> 00:00:49,374
+Ken Wheeler: just
+
+15
+00:00:49,380 --> 00:00:50,130
+Michael Jackson: couldn't make it happen.
+
+16
+00:00:51,640 --> 00:00:53,343
+chantastic: He forgot. Too much.
+
+17
+00:00:53,343 --> 00:00:56,090
+Ken Wheeler: I got intimidated. You guys have such incredible radio voices.
+
+18
+00:00:56,350 --> 00:00:57,690
+Michael Jackson: You know, you freeze up.
+
+19
+00:00:57,780 --> 00:01:01,200
+Michael Jackson: We're actually rolling. I get it. You get nervous. It's fine. It's fine.
+
+20
+00:01:01,200 --> 00:01:03,480
+Ken Wheeler: Yeah, it's just my defense mechanism. What up?
+
+21
+00:01:06,130 --> 00:01:09,650
+Michael Jackson: Uh, all right, so Ken, in case you are not familiar with Ken,
+
+22
+00:01:09,700 --> 00:01:15,060
+Michael Jackson: has done, uh, a ton of work in React, a lot of work even before React.
+
+23
+00:01:15,630 --> 00:01:19,720
+Michael Jackson: Um, I met Ken probably- I'm trying to think- maybe like,
+
+24
+00:01:20,600 --> 00:01:23,040
+Michael Jackson: oh, I don't know, probably 2 or 3 years ago.
+
+25
+00:01:23,040 --> 00:01:25,160
+Michael Jackson: I think we met at one of the React comps.
+
+26
+00:01:25,380 --> 00:01:26,560
+Ken Wheeler: I think it was React Conf 2.
+
+27
+00:01:26,940 --> 00:01:28,510
+chantastic: Was that the one that you spoke at?
+
+28
+00:01:28,680 --> 00:01:29,720
+chantastic: You did a lightning talk.
+
+29
+00:01:30,130 --> 00:01:30,510
+Ken Wheeler: Yeah.
+
+30
+00:01:30,920 --> 00:01:32,860
+chantastic: Yeah. Yeah. It was like the second or third one.
+
+31
+00:01:33,260 --> 00:01:33,737
+Michael Jackson: Yeah.
+
+32
+00:01:33,737 --> 00:01:36,630
+Ken Wheeler: I did. I gave a lightning talk at the second as well as the third one,
+
+33
+00:01:36,840 --> 00:01:38,160
+Ken Wheeler: but it was the second one.
+
+34
+00:01:38,520 --> 00:01:40,665
+chantastic: Yeah. Yeah. Yeah. About React Native or whatever.
+
+35
+00:01:40,665 --> 00:01:42,400
+chantastic: And you were like super nervous back then.
+
+36
+00:01:42,690 --> 00:01:45,060
+Ken Wheeler: Oh my God. Holy- oh dude, I was shitting my pants.
+
+37
+00:01:45,106 --> 00:01:45,525
+chantastic: Yeah.
+
+38
+00:01:45,525 --> 00:01:48,640
+Ken Wheeler: That was the scariest. That was my first talk and my first conference.
+
+39
+00:01:48,930 --> 00:01:49,970
+chantastic: Well, I mean, how many have you done now?
+
+40
+00:01:49,970 --> 00:01:51,540
+chantastic: You've done like what, like 100?
+
+41
+00:01:51,850 --> 00:01:53,490
+Ken Wheeler: Several. Yeah, quite a few.
+
+42
+00:01:54,130 --> 00:01:56,130
+Ken Wheeler: Um, now I I give zero fucks.
+
+43
+00:01:56,250 --> 00:01:57,290
+Ken Wheeler: I just get up there.
+
+44
+00:01:57,397 --> 00:01:59,517
+Ken Wheeler: But you know, at the time it was like React Conf.
+
+45
+00:01:59,540 --> 00:02:01,512
+Ken Wheeler: Like, React Conf is so official, you know.
+
+46
+00:02:01,512 --> 00:02:03,250
+Ken Wheeler: I I had like spoken at like a meetup, right?
+
+47
+00:02:03,250 --> 00:02:05,649
+Ken Wheeler: And you're like, you know, you just go up there and like put
+
+48
+00:02:05,649 --> 00:02:08,430
+Ken Wheeler: your laptop up and they don't even give you a microphone.
+
+49
+00:02:08,690 --> 00:02:11,981
+Ken Wheeler: React Conf, there's like some lady with a clipboard and like they have you with
+
+50
+00:02:12,030 --> 00:02:15,980
+Ken Wheeler: like like a like a ShamWow microphone and she's sitting there counting me down.
+
+51
+00:02:15,980 --> 00:02:17,770
+Ken Wheeler: She's like, all right, 3, 2, 1.
+
+52
+00:02:18,000 --> 00:02:19,869
+Ken Wheeler: One, go, and you walk out and there's like bright lights.
+
+53
+00:02:19,869 --> 00:02:20,980
+Ken Wheeler: I'm like, what the fuck is this?
+
+54
+00:02:21,020 --> 00:02:23,790
+Michael Jackson: Smile, smile. What's wrong with you? Walk faster.
+
+55
+00:02:23,970 --> 00:02:27,420
+chantastic: That conference definitely is the most official, like timeline-wise.
+
+56
+00:02:27,469 --> 00:02:29,480
+chantastic: I mean, from the very beginning, it's always been like,
+
+57
+00:02:29,520 --> 00:02:30,990
+chantastic: no, it's time to get off the stage. Go.
+
+58
+00:02:31,350 --> 00:02:33,697
+Ken Wheeler: Yeah. It's like fucking going on Maury or some shit.
+
+59
+00:02:33,697 --> 00:02:37,470
+Ken Wheeler: It was- I was like, what the fuck?
+
+60
+00:02:37,670 --> 00:02:39,910
+Michael Jackson: No, no, this is, this is interesting because, you know,
+
+61
+00:02:39,910 --> 00:02:42,283
+Michael Jackson: recently I've actually- I haven't actually
+
+62
+00:02:42,283 --> 00:02:45,630
+Michael Jackson: done any uh conferences in like the last year.
+
+63
+00:02:45,910 --> 00:02:50,581
+Michael Jackson: I think since I was up at React Rally last year, but I've done a ton of meetups.
+
+64
+00:02:50,581 --> 00:02:56,250
+Michael Jackson: I spoke at the React uh Chicago meetup, Boston, uh New York last fall.
+
+65
+00:02:56,780 --> 00:02:59,020
+Michael Jackson: And I just love speaking at meetups, dude.
+
+66
+00:02:59,020 --> 00:03:00,170
+chantastic: Oh, meetups are the best.
+
+67
+00:03:00,350 --> 00:03:01,388
+Michael Jackson: I just love the vibe.
+
+68
+00:03:01,388 --> 00:03:03,378
+Michael Jackson: You know, you just get up there and you know,
+
+69
+00:03:03,400 --> 00:03:06,550
+Michael Jackson: people are like gnawing on pizza crust and like,
+
+70
+00:03:06,577 --> 00:03:08,123
+Michael Jackson: you know, just having a drink or whatever.
+
+71
+00:03:08,123 --> 00:03:10,090
+Michael Jackson: And everybody's just real relaxed and chill
+
+72
+00:03:10,090 --> 00:03:13,225
+Michael Jackson: and and you get feedback from the audience.
+
+73
+00:03:13,225 --> 00:03:16,480
+Michael Jackson: You know, something something that is that you don't get a lot in conferences is,
+
+74
+00:03:16,640 --> 00:03:21,010
+Michael Jackson: you know, if you make a mistake or something, you know, there's just dead silence.
+
+75
+00:03:21,280 --> 00:03:23,690
+Michael Jackson: But if I'm in a meetup and I make a mistake, somebody's like,
+
+76
+00:03:23,690 --> 00:03:26,474
+Michael Jackson: oh, hey, you forgot your semicolon on line 74.
+
+77
+00:03:26,530 --> 00:03:29,090
+Michael Jackson: And I'm like, oh, thank you, man. I appreciate that.
+
+78
+00:03:29,090 --> 00:03:31,030
+Michael Jackson: You know, it's it just feels like there's a
+
+79
+00:03:31,030 --> 00:03:33,957
+Michael Jackson: little bit more of a kind of live atmosphere.
+
+80
+00:03:33,957 --> 00:03:36,463
+Michael Jackson: It seems to me like we were talking about this a while back on Twitter, Ken.
+
+81
+00:03:36,463 --> 00:03:39,130
+Michael Jackson: Weren't weren't you involved in that little conversation a little bit?
+
+82
+00:03:39,490 --> 00:03:41,400
+Ken Wheeler: But yeah, I definitely share the sentiment.
+
+83
+00:03:41,400 --> 00:03:45,230
+Ken Wheeler: I think it's cool at meetups where you can meet every single person.
+
+84
+00:03:46,030 --> 00:03:48,050
+Ken Wheeler: At a conference, like you don't get to meet every single person,
+
+85
+00:03:48,050 --> 00:03:50,860
+Ken Wheeler: you know what I mean? I mean, you could, you try, but that'd be weird.
+
+86
+00:03:51,460 --> 00:03:54,352
+Ken Wheeler: Um, so it's like, you know, at a meetup,
+
+87
+00:03:54,360 --> 00:03:57,460
+Ken Wheeler: like you're just there and you can see every single person,
+
+88
+00:03:57,460 --> 00:04:02,260
+Ken Wheeler: whereas like some conferences, you know, it's just a, a sea of, of folk.
+
+89
+00:04:02,910 --> 00:04:05,716
+chantastic: So that's interesting. What's, what's one of your tricks then for trying
+
+90
+00:04:05,716 --> 00:04:08,230
+chantastic: to meet as many people as you can at a conference?
+
+91
+00:04:08,550 --> 00:04:09,910
+Ken Wheeler: Oh, I just go stand around.
+
+92
+00:04:10,960 --> 00:04:13,010
+Ken Wheeler: I just go stand places like, uh-
+
+93
+00:04:13,490 --> 00:04:15,140
+Michael Jackson: People aren't intimidated by you?
+
+94
+00:04:15,140 --> 00:04:16,860
+Michael Jackson: Like, oh crap, that's Ken Wheeler.
+
+95
+00:04:17,170 --> 00:04:18,417
+Ken Wheeler: No, no, no, no, no.
+
+96
+00:04:18,417 --> 00:04:21,270
+Ken Wheeler: I mean, you know, if I was like an intellectual or,
+
+97
+00:04:21,270 --> 00:04:23,250
+Ken Wheeler: you know, something like that, you know, perhaps, so,
+
+98
+00:04:23,250 --> 00:04:26,230
+Ken Wheeler: you know, if I took myself very seriously, um, but,
+
+99
+00:04:26,230 --> 00:04:28,241
+Ken Wheeler: you know, I, I carry myself like a fucking idiot.
+
+100
+00:04:28,300 --> 00:04:32,022
+Ken Wheeler: So I think that, you know, most people, you know, they're like, hey, this guy.
+
+101
+00:04:32,022 --> 00:04:34,140
+Ken Wheeler: I'm like, what's up, buddy? What's going on?
+
+102
+00:04:35,740 --> 00:04:40,644
+chantastic: It is true. You do have a very, uh, what is it, approachable persona online.
+
+103
+00:04:40,644 --> 00:04:44,948
+chantastic: I mean, like the sheer number of people who tweet at you every time they barbecue.
+
+104
+00:04:44,960 --> 00:04:46,015
+chantastic: I mean, myself included.
+
+105
+00:04:46,015 --> 00:04:48,743
+chantastic: I like, I can't even stop myself from doing it,
+
+106
+00:04:48,743 --> 00:04:51,640
+chantastic: even though I find it laughable sometimes. It's amazing.
+
+107
+00:04:52,560 --> 00:04:54,619
+chantastic: I saw the salmon today. It looked beautiful.
+
+108
+00:04:54,619 --> 00:04:57,130
+Ken Wheeler: Oh man. Oh, was it nuts from the garden?
+
+109
+00:04:57,130 --> 00:04:59,687
+Ken Wheeler: Oh, what a, what a salmon.
+
+110
+00:04:59,687 --> 00:05:03,289
+Michael Jackson: Even though I am, yeah, I, I feel the same way as you, Michael Chan,
+
+111
+00:05:03,289 --> 00:05:06,230
+Michael Jackson: even though I am highly offended by the foul language.
+
+112
+00:05:06,300 --> 00:05:08,198
+Michael Jackson: That spews from this man's mouth.
+
+113
+00:05:08,198 --> 00:05:12,150
+Michael Jackson: I cannot I cannot keep myself from faving his tweets
+
+114
+00:05:12,350 --> 00:05:14,998
+Michael Jackson: and interacting with him all the time on Twitter.
+
+115
+00:05:14,998 --> 00:05:16,403
+Michael Jackson: It's just like constantly.
+
+116
+00:05:16,403 --> 00:05:18,390
+Michael Jackson: He's he's he's got a great Twitter presence.
+
+117
+00:05:19,170 --> 00:05:19,410
+chantastic: Yeah, it's
+
+118
+00:05:19,630 --> 00:05:20,094
+Ken Wheeler: good.
+
+119
+00:05:20,094 --> 00:05:23,750
+Michael Jackson: I was just I was just teasing you there, by the way.
+
+120
+00:05:23,900 --> 00:05:27,320
+Michael Jackson: You um for for those of you who don't know, Ken was like—
+
+121
+00:05:28,020 --> 00:05:29,624
+Michael Jackson: he was he was hitting on me pretty hard
+
+122
+00:05:29,624 --> 00:05:31,639
+Michael Jackson: yesterday about my name being Michael Jackson.
+
+123
+00:05:31,639 --> 00:05:35,767
+Michael Jackson: So oh, just had to just had to just had to get some get some rubs back in there.
+
+124
+00:05:35,767 --> 00:05:38,130
+Ken Wheeler: Dude, that might have been the funniest shit I've ever written in my entire life.
+
+125
+00:05:38,180 --> 00:05:39,010
+Ken Wheeler: Life.
+
+126
+00:05:42,040 --> 00:05:44,450
+Michael Jackson: You've been hit by a set interval,
+
+127
+00:05:47,320 --> 00:05:50,050
+chantastic: dude. I unstart that just so I could start it again,
+
+128
+00:05:50,240 --> 00:05:52,210
+Ken Wheeler: man. I was real proud of that.
+
+129
+00:05:52,210 --> 00:05:53,870
+Ken Wheeler: That was like probably the highlight of my day.
+
+130
+00:05:53,950 --> 00:05:54,830
+Michael Jackson: It was so good.
+
+131
+00:05:54,830 --> 00:05:56,762
+chantastic: Did you- okay, did that come right to you,
+
+132
+00:05:56,762 --> 00:05:59,230
+chantastic: or were you like going through Michael Jackson songs?
+
+133
+00:05:59,260 --> 00:06:00,920
+Ken Wheeler: No, no, that, that was, that was like immediate.
+
+134
+00:06:01,130 --> 00:06:03,490
+Ken Wheeler: That, that, that's how that works, you know?
+
+135
+00:06:03,490 --> 00:06:06,850
+Ken Wheeler: Like, if I think about something It never works out,
+
+136
+00:06:06,850 --> 00:06:09,200
+Ken Wheeler: but you know, sometimes it was just click and-
+
+137
+00:06:10,520 --> 00:06:11,617
+chantastic: It was so beautiful.
+
+138
+00:06:11,617 --> 00:06:13,050
+chantastic: It was- I was so glad to have been there.
+
+139
+00:06:13,800 --> 00:06:15,350
+Michael Jackson: I was glad to have been there too.
+
+140
+00:06:15,654 --> 00:06:16,770
+Michael Jackson: All right, Ken.
+
+141
+00:06:16,770 --> 00:06:20,300
+Michael Jackson: Now, now, before that, before I met you a couple of years back at this conference,
+
+142
+00:06:20,450 --> 00:06:23,703
+Michael Jackson: which got us off on this tangent, what were you doing?
+
+143
+00:06:23,703 --> 00:06:26,983
+Michael Jackson: Because right now you are the director of open source at Formidable.
+
+144
+00:06:26,983 --> 00:06:29,440
+Michael Jackson: Obviously, Formidable does a ton of stuff with React.
+
+145
+00:06:29,520 --> 00:06:31,020
+Michael Jackson: Uh, he's done a lot with React Native.
+
+146
+00:06:31,580 --> 00:06:33,917
+Michael Jackson: Tell us how you got into that role at, uh,
+
+147
+00:06:33,917 --> 00:06:37,130
+Michael Jackson: into your current role as the director of open source at Formidable.
+
+148
+00:06:37,460 --> 00:06:42,130
+Ken Wheeler: Yeah, so, um, I was working on, uh,
+
+149
+00:06:42,130 --> 00:06:44,890
+Ken Wheeler: so I've worked on retail, right?
+
+150
+00:06:44,890 --> 00:06:46,890
+Ken Wheeler: Not like, like, like working at The Gap,
+
+151
+00:06:46,900 --> 00:06:49,543
+Ken Wheeler: but like retail e-commerce for, uh, point of
+
+152
+00:06:49,543 --> 00:06:50,356
+Michael Jackson: sale systems.
+
+153
+00:06:50,356 --> 00:06:53,290
+Ken Wheeler: Yeah, yeah, yeah. For, for, you know, like a decade.
+
+154
+00:06:53,730 --> 00:06:55,206
+Ken Wheeler: Like, that's, that's pretty much all I do.
+
+155
+00:06:55,206 --> 00:06:57,032
+Ken Wheeler: That's, that's the entire- you know,
+
+156
+00:06:57,032 --> 00:06:59,320
+Ken Wheeler: I've never worked on like a product or at a startup or anything.
+
+157
+00:06:59,680 --> 00:07:01,050
+Ken Wheeler: It's always been some kind of retail.
+
+158
+00:07:01,760 --> 00:07:05,610
+Ken Wheeler: Um, so at the time I was working at this company where, uh,
+
+159
+00:07:05,610 --> 00:07:08,730
+Ken Wheeler: we were building websites for like New York fashion companies,
+
+160
+00:07:09,270 --> 00:07:14,663
+Ken Wheeler: which is probably a side effect of, uh, you know, just the the region, right?
+
+161
+00:07:14,663 --> 00:07:16,281
+Ken Wheeler: Because if you're not in fintech, you know,
+
+162
+00:07:16,281 --> 00:07:17,920
+Ken Wheeler: you're doing like, you know, fashion e-com.
+
+163
+00:07:18,450 --> 00:07:20,580
+Ken Wheeler: So I'm sitting there making the websites for like,
+
+164
+00:07:21,240 --> 00:07:24,090
+Ken Wheeler: like Marc Jacobs and Tom Ford and stuff like that.
+
+165
+00:07:24,480 --> 00:07:25,040
+Michael Jackson: Oh wow.
+
+166
+00:07:25,080 --> 00:07:29,071
+Ken Wheeler: Um, on this platform uh called Demandware, which was, which was funny.
+
+167
+00:07:29,071 --> 00:07:30,910
+Ken Wheeler: It was like, uh, you know, it's web development,
+
+168
+00:07:30,910 --> 00:07:33,483
+Ken Wheeler: but it was like you write, uh, everything in JavaScript.
+
+169
+00:07:33,483 --> 00:07:35,980
+Ken Wheeler: They had like this like thing called, uh, Demandware Script,
+
+170
+00:07:36,290 --> 00:07:39,170
+Ken Wheeler: which is like an ECMAScript variant, like server-side ECMAScript.
+
+171
+00:07:39,230 --> 00:07:42,760
+Ken Wheeler: And then, you know, there's like a visual- like you built your, uh,
+
+172
+00:07:42,920 --> 00:07:48,130
+Ken Wheeler: your APIs like with like these, like a visual programming thing. It was bananas.
+
+173
+00:07:48,900 --> 00:07:53,880
+Ken Wheeler: Um, but yeah, I was doing that for, for work. Pretty much. Um,
+
+174
+00:07:54,220 --> 00:07:55,760
+Michael Jackson: I've never even heard of this.
+
+175
+00:07:55,760 --> 00:07:56,720
+Ken Wheeler: Yeah. Yeah.
+
+176
+00:07:56,720 --> 00:07:59,870
+Michael Jackson: It sounds kind of like a, it sounds like an ActionScript type thing.
+
+177
+00:08:00,560 --> 00:08:02,062
+Ken Wheeler: No, I mean, it's, it's like a, uh,
+
+178
+00:08:02,062 --> 00:08:04,286
+Ken Wheeler: like a proprietary e-commerce platform kind of thing.
+
+179
+00:08:04,286 --> 00:08:06,240
+Ken Wheeler: Like, have you ever heard of like ATG Commerce?
+
+180
+00:08:07,220 --> 00:08:09,733
+Michael Jackson: No, dude. This is a completely separate world. Yeah.
+
+181
+00:08:09,733 --> 00:08:13,650
+chantastic: That's wild. Is it, is it kind of like Framer in the way that there's
+
+182
+00:08:13,850 --> 00:08:15,200
+Ken Wheeler: like a- you know, like Magento?
+
+183
+00:08:15,930 --> 00:08:16,430
+Michael Jackson: Yes. Yeah.
+
+184
+00:08:16,430 --> 00:08:18,850
+Ken Wheeler: Imagine like Magento if you had millions of dollars.
+
+185
+00:08:19,760 --> 00:08:20,349
+Michael Jackson: Uh,
+
+186
+00:08:20,349 --> 00:08:22,747
+Ken Wheeler: it was like that sort of thing. Like, you know,
+
+187
+00:08:22,747 --> 00:08:26,081
+chantastic: no, no, but the like the like drag and drop uh programming thing,
+
+188
+00:08:26,081 --> 00:08:29,510
+chantastic: is it kind of like the, like the way that Framer does it?
+
+189
+00:08:29,540 --> 00:08:30,832
+chantastic: I'm not too familiar with it.
+
+190
+00:08:30,832 --> 00:08:32,363
+chantastic: I haven't really messed with Framer.
+
+191
+00:08:32,363 --> 00:08:36,080
+Ken Wheeler: It's like, um, you know, if you were to build like a flowchart type thing.
+
+192
+00:08:36,480 --> 00:08:36,790
+chantastic: Okay.
+
+193
+00:08:36,790 --> 00:08:38,190
+Ken Wheeler: Remember like Visual Basic?
+
+194
+00:08:39,040 --> 00:08:39,305
+chantastic: Yeah.
+
+195
+00:08:39,305 --> 00:08:41,660
+Ken Wheeler: You know how you'd like put stuff on the screen and then click it and you'd have
+
+196
+00:08:41,660 --> 00:08:44,670
+Ken Wheeler: like a little side menu that would have like all like the properties of that thing.
+
+197
+00:08:45,260 --> 00:08:45,494
+chantastic: Okay.
+
+198
+00:08:45,494 --> 00:08:49,400
+Ken Wheeler: It was kind of like that, but it was like a node and like line-to-node type thing.
+
+199
+00:08:50,440 --> 00:08:51,275
+chantastic: That is so wild.
+
+200
+00:08:51,275 --> 00:08:54,057
+Ken Wheeler: Like you'd have like your start node and your end node
+
+201
+00:08:54,057 --> 00:08:56,920
+Ken Wheeler: and your end node could be like, uh, like a template.
+
+202
+00:08:56,990 --> 00:09:01,950
+Ken Wheeler: So you'd have like JSON or you'd have like a, uh, HTML template, but in the, in the,
+
+203
+00:09:01,950 --> 00:09:03,940
+Ken Wheeler: uh, interim, right, you could do things like
+
+204
+00:09:03,980 --> 00:09:06,182
+Ken Wheeler: put data into scope with these different,
+
+205
+00:09:06,182 --> 00:09:08,520
+Ken Wheeler: uh, like, uh, script nodes that would go out and,
+
+206
+00:09:09,110 --> 00:09:11,093
+Ken Wheeler: you know, make a call for data or some shit like that.
+
+207
+00:09:11,140 --> 00:09:13,320
+Ken Wheeler: So it would like build up like your, your data scope,
+
+208
+00:09:13,370 --> 00:09:14,820
+Ken Wheeler: which then got passed to your template.
+
+209
+00:09:15,300 --> 00:09:19,360
+Ken Wheeler: Um, it was actually pretty fucking wild now that I think about that in retrospect.
+
+210
+00:09:19,430 --> 00:09:21,010
+Ken Wheeler: At the time it was like a pain in the ass.
+
+211
+00:09:21,010 --> 00:09:22,510
+Ken Wheeler: I'm like, what is this?
+
+212
+00:09:22,620 --> 00:09:25,131
+Ken Wheeler: You know, I just wanted to do like Node work. Uh,
+
+213
+00:09:25,131 --> 00:09:26,220
+Michael Jackson: well, and then you started,
+
+214
+00:09:26,280 --> 00:09:30,150
+Michael Jackson: you started dabbling in the JavaScript stuff on the side, right?
+
+215
+00:09:30,150 --> 00:09:33,235
+Michael Jackson: Which is, or like, I mean, you're always doing JavaScript on the front end.
+
+216
+00:09:33,235 --> 00:09:35,530
+Ken Wheeler: Well, yeah, it was, it was full stacky.
+
+217
+00:09:35,530 --> 00:09:40,530
+Ken Wheeler: So it was like, most of what I did was, was being the front end person.
+
+218
+00:09:40,700 --> 00:09:44,292
+Ken Wheeler: Um, and when you're making fashion websites Um,
+
+219
+00:09:44,292 --> 00:09:49,580
+Ken Wheeler: the extent of your JavaScript is styled dropdown menus and carousel.
+
+220
+00:09:50,670 --> 00:09:53,640
+Ken Wheeler: Um, so what at one point, right,
+
+221
+00:09:53,640 --> 00:09:58,830
+Ken Wheeler: I was actually writing a new carousel from scratch for each website.
+
+222
+00:09:59,710 --> 00:10:00,020
+chantastic: Oh
+
+223
+00:10:00,470 --> 00:10:02,331
+Ken Wheeler: yeah, because, you know, it was just, it was like,
+
+224
+00:10:02,331 --> 00:10:04,688
+Ken Wheeler: you know, you had like Flexslider and,
+
+225
+00:10:04,688 --> 00:10:07,320
+Ken Wheeler: um, I guess there were some of the other ones out at the time.
+
+226
+00:10:08,030 --> 00:10:09,555
+Michael Jackson: Dude, you might have, you might have heard
+
+227
+00:10:09,555 --> 00:10:11,200
+Michael Jackson: of something that I wrote back in the day.
+
+228
+00:10:11,200 --> 00:10:14,430
+Michael Jackson: Did you ever, did you ever come across something called Shadowbox?
+
+229
+00:10:14,590 --> 00:10:15,830
+Ken Wheeler: Yeah. You wrote that shit?
+
+230
+00:10:16,550 --> 00:10:17,314
+Michael Jackson: Yeah, dude.
+
+231
+00:10:17,314 --> 00:10:19,360
+Ken Wheeler: Get the heck out of town. That's fucking hilarious.
+
+232
+00:10:19,669 --> 00:10:21,050
+Ken Wheeler: That was my shadow box.
+
+233
+00:10:21,670 --> 00:10:24,110
+Michael Jackson: Yeah, dude. That was 2008, man.
+
+234
+00:10:24,184 --> 00:10:26,380
+Ken Wheeler: Yeah. No, no, I used to use that shit all the time.
+
+235
+00:10:26,730 --> 00:10:28,078
+Michael Jackson: That's funny, dude.
+
+236
+00:10:28,078 --> 00:10:30,020
+Ken Wheeler: That was like the modals and the images, right?
+
+237
+00:10:30,600 --> 00:10:35,536
+Michael Jackson: Yep. That was the, that was the very first time I ever saw a lightbox was,
+
+238
+00:10:35,536 --> 00:10:37,904
+Michael Jackson: um, it was called Lightbox.
+
+239
+00:10:38,010 --> 00:10:39,760
+Michael Jackson: Uh, what was the guy's name that did it?
+
+240
+00:10:40,200 --> 00:10:43,769
+Michael Jackson: Anyway, he made the Lightbox and you could basically just put images in it.
+
+241
+00:10:44,410 --> 00:10:47,730
+Michael Jackson: And so what I wanted to do was I wanted to be able to lightbox anything.
+
+242
+00:10:47,920 --> 00:10:50,100
+Michael Jackson: So I made Shadowbox because I was like,
+
+243
+00:10:50,230 --> 00:10:53,210
+Michael Jackson: it'll be like the dark counterpart of the Lightbox.
+
+244
+00:10:53,650 --> 00:10:56,878
+Michael Jackson: And then you can put like fricking SWFs in there.
+
+245
+00:10:56,878 --> 00:10:57,743
+Ken Wheeler: Yeah. Oh yeah.
+
+246
+00:10:57,743 --> 00:10:59,110
+Michael Jackson: Iframes and like-
+
+247
+00:10:59,110 --> 00:11:00,698
+Ken Wheeler: SWFs. Yeah. Yeah.
+
+248
+00:11:00,698 --> 00:11:04,050
+Ken Wheeler: I used to, I used to do exclusively Flash work for like restaurants.
+
+249
+00:11:04,120 --> 00:11:07,463
+Ken Wheeler: You know, you make like restaurant websites with like The music,
+
+250
+00:11:07,463 --> 00:11:11,970
+Ken Wheeler: animation, intro and shit like that. Um, yeah. Wow. Shadowbox. How about that?
+
+251
+00:11:12,720 --> 00:11:16,497
+Michael Jackson: So, so, so you got tired of making a separate carousel for every site
+
+252
+00:11:16,550 --> 00:11:19,900
+Michael Jackson: and is that when you kind of distilled Slick Carousel out of that?
+
+253
+00:11:20,470 --> 00:11:21,533
+Ken Wheeler: Yeah. Yeah.
+
+254
+00:11:21,533 --> 00:11:24,458
+Ken Wheeler: So I was like, um, almost any open source that
+
+255
+00:11:24,458 --> 00:11:26,800
+Ken Wheeler: I've ever written has come directly from anger.
+
+256
+00:11:27,470 --> 00:11:31,330
+Ken Wheeler: Anything that's been good has been a result of me being pissed the fuck off.
+
+257
+00:11:31,670 --> 00:11:33,133
+Michael Jackson: Yeah. And you just need it, right?
+
+258
+00:11:33,133 --> 00:11:35,174
+Michael Jackson: You're just like, oh my gosh, this sucks.
+
+259
+00:11:35,220 --> 00:11:36,368
+Michael Jackson: I'm just gonna write this thing.
+
+260
+00:11:36,500 --> 00:11:37,780
+Ken Wheeler: Yeah. I've had enough of this shit.
+
+261
+00:11:38,080 --> 00:11:39,543
+Ken Wheeler: So, and then
+
+262
+00:11:39,543 --> 00:11:40,450
+Michael Jackson: I, I feel you.
+
+263
+00:11:40,560 --> 00:11:43,100
+Ken Wheeler: Yeah, so I, I ended up writing that carousel.
+
+264
+00:11:43,550 --> 00:11:46,327
+Ken Wheeler: Um, I think that was for Marc Jacobs, I think,
+
+265
+00:11:46,327 --> 00:11:48,240
+Ken Wheeler: is the, the project where I lost my shit.
+
+266
+00:11:48,730 --> 00:11:50,140
+Ken Wheeler: Yeah, so that got pretty popular.
+
+267
+00:11:50,910 --> 00:11:53,830
+Ken Wheeler: Um, I mean, I just used it internally, like, at first,
+
+268
+00:11:54,190 --> 00:11:58,097
+Ken Wheeler: and then I was like, hey, I should probably let other people use this.
+
+269
+00:11:58,097 --> 00:12:01,043
+Ken Wheeler: It's, it's pretty, pretty helpful. Um,
+
+270
+00:12:01,043 --> 00:12:02,296
+Michael Jackson: you put it up on your GitHub?
+
+271
+00:12:02,296 --> 00:12:02,657
+Ken Wheeler: Yeah.
+
+272
+00:12:02,657 --> 00:12:05,651
+Ken Wheeler: And I, I didn't know, you know, I mean, back then, like, I released the thing where,
+
+273
+00:12:05,651 --> 00:12:12,460
+Ken Wheeler: um Uh, it would do styled checkboxes, dropdowns, and something else.
+
+274
+00:12:13,330 --> 00:12:14,918
+Ken Wheeler: Videos, right?
+
+275
+00:12:14,918 --> 00:12:18,740
+Ken Wheeler: Like, because you would override the styles on those and give you like image ones.
+
+276
+00:12:18,740 --> 00:12:20,570
+Ken Wheeler: And that was called HandsomeJS.
+
+277
+00:12:20,847 --> 00:12:23,580
+Ken Wheeler: And I was like really excited because it got like 30 stars.
+
+278
+00:12:23,810 --> 00:12:27,870
+Ken Wheeler: I was like, wow, wow, we're making it big here. I was so excited.
+
+279
+00:12:28,240 --> 00:12:30,511
+Ken Wheeler: And, uh, so I was like, you know what, let's push this out, see how it goes.
+
+280
+00:12:30,511 --> 00:12:33,820
+Ken Wheeler: And it was just, you know, just bananas. Crazy amount of stars.
+
+281
+00:12:33,820 --> 00:12:38,660
+Ken Wheeler: I was like, wow, okay. Um, so yeah, that's, that's where I became embittered.
+
+282
+00:12:40,370 --> 00:12:42,717
+Ken Wheeler: And during the maintenance of that, you know,
+
+283
+00:12:42,717 --> 00:12:45,260
+Ken Wheeler: you go in, you know, all excited and bright-eyed,
+
+284
+00:12:45,810 --> 00:12:51,180
+Ken Wheeler: um, and then, you know, open source just tears your soul out of you. But I digress.
+
+285
+00:12:51,840 --> 00:12:52,073
+Ken Wheeler: Um,
+
+286
+00:12:52,073 --> 00:12:54,200
+chantastic: well, you know, that, that, that's interesting though,
+
+287
+00:12:54,200 --> 00:12:57,344
+chantastic: is that it feels like a lot of people reminisce
+
+288
+00:12:57,344 --> 00:13:00,462
+chantastic: about that happy place for them where they put
+
+289
+00:13:00,462 --> 00:13:03,719
+chantastic: something out into the world and a lot of people were just kind of happy
+
+290
+00:13:03,719 --> 00:13:07,212
+chantastic: that it existed and you got your 30 stars and you felt like a champ, right?
+
+291
+00:13:07,212 --> 00:13:07,510
+Michael Jackson: Yeah.
+
+292
+00:13:07,760 --> 00:13:09,779
+chantastic: And then there's that, that other side of it,
+
+293
+00:13:09,779 --> 00:13:13,350
+chantastic: which seemed to happen directly after that for you with Slick Carousel,
+
+294
+00:13:13,700 --> 00:13:16,710
+chantastic: where you get the nasty side where you get the stars,
+
+295
+00:13:16,710 --> 00:13:17,986
+chantastic: but like you get all the jerks too.
+
+296
+00:13:17,986 --> 00:13:19,557
+Ken Wheeler: You don't get the nasty at first, right?
+
+297
+00:13:19,557 --> 00:13:21,484
+Ken Wheeler: Because you're so excited that people are using it
+
+298
+00:13:21,484 --> 00:13:24,390
+Ken Wheeler: and that your shit is relevant that you're not like,
+
+299
+00:13:24,540 --> 00:13:26,363
+Ken Wheeler: you know, like I would remember like people
+
+300
+00:13:26,363 --> 00:13:28,280
+Ken Wheeler: would put in bug reports and I'd be like, on it.
+
+301
+00:13:28,560 --> 00:13:30,860
+Ken Wheeler: You know, I just go running, fucking, you know,
+
+302
+00:13:30,860 --> 00:13:32,819
+Ken Wheeler: stay up till 4 in the morning fixing things.
+
+303
+00:13:32,819 --> 00:13:35,306
+Ken Wheeler: I'm like, oh, we have the best, the best version out now.
+
+304
+00:13:35,306 --> 00:13:38,730
+Ken Wheeler: Just released it, fixed a bunch of stuff, you know, all proud of myself and shit.
+
+305
+00:13:39,310 --> 00:13:41,740
+Ken Wheeler: Um, and then over time, right, and you know,
+
+306
+00:13:41,740 --> 00:13:44,670
+Ken Wheeler: once you work out the things that actually matter that are actual bugs,
+
+307
+00:13:45,120 --> 00:13:47,860
+Ken Wheeler: then all the bugs that get filed are just, you know, fucking petty,
+
+308
+00:13:48,200 --> 00:13:51,666
+Ken Wheeler: you know, just like, you know, it's, yeah, it's nitpicking.
+
+309
+00:13:51,666 --> 00:13:55,360
+Ken Wheeler: It's like, um, you know, people are very entitled Shit like that.
+
+310
+00:13:55,420 --> 00:13:57,000
+Ken Wheeler: And then like, you're sitting there,
+
+311
+00:13:57,000 --> 00:13:59,140
+Ken Wheeler: you've stayed up for a month till 4 in the morning.
+
+312
+00:13:59,480 --> 00:14:03,653
+Ken Wheeler: And, you know, it took longer than that, you know, for a couple of months there,
+
+313
+00:14:03,653 --> 00:14:06,772
+Ken Wheeler: I was like super responsive with the issues and stuff.
+
+314
+00:14:06,772 --> 00:14:09,079
+Michael Jackson: Well, and sometimes, and sometimes a lot of that
+
+315
+00:14:09,079 --> 00:14:12,711
+Michael Jackson: stuff that comes later too is like, um, you know,
+
+316
+00:14:12,711 --> 00:14:15,290
+Michael Jackson: you've established a baseline and it's time
+
+317
+00:14:15,290 --> 00:14:18,520
+Michael Jackson: for somebody to kind of build on top of that.
+
+318
+00:14:19,270 --> 00:14:20,380
+Michael Jackson: And, you know, they're trying to,
+
+319
+00:14:20,380 --> 00:14:22,680
+Michael Jackson: they're trying to fit something into the core and you're like,
+
+320
+00:14:22,710 --> 00:14:24,160
+Michael Jackson: yeah, this isn't really the core.
+
+321
+00:14:24,440 --> 00:14:27,550
+Michael Jackson: This isn't really the job that I was trying to do or that
+
+322
+00:14:27,550 --> 00:14:30,250
+Michael Jackson: this thing that this piece of code was trying to do. That's something else.
+
+323
+00:14:30,250 --> 00:14:31,423
+Michael Jackson: Yeah, that's your thing.
+
+324
+00:14:31,423 --> 00:14:36,380
+Ken Wheeler: Hard. It's hard to to keep the original vision or to keep control of the scope.
+
+325
+00:14:36,740 --> 00:14:37,110
+Michael Jackson: Yeah.
+
+326
+00:14:37,110 --> 00:14:40,590
+Ken Wheeler: People are like, well, oh, this is my fucking favorite. Oh my God.
+
+327
+00:14:40,590 --> 00:14:44,127
+Ken Wheeler: Where people are like, um, oh, well, this doesn't do this.
+
+328
+00:14:44,127 --> 00:14:45,778
+Ken Wheeler: And you know, if if you're not gonna add it,
+
+329
+00:14:45,810 --> 00:14:48,190
+Ken Wheeler: then I'm just gonna have to use this other one. Like,
+
+330
+00:14:48,580 --> 00:14:50,527
+Michael Jackson: yeah. Oh my gosh, you're killing me.
+
+331
+00:14:50,527 --> 00:14:51,602
+Michael Jackson: You're killing me.
+
+332
+00:14:51,680 --> 00:14:55,643
+Michael Jackson: Are you telling me that you're gonna have to go and read somebody else's? Free code.
+
+333
+00:14:55,643 --> 00:14:59,810
+Ken Wheeler: Wow. What am I gonna do with the the lost revenue?
+
+334
+00:15:01,960 --> 00:15:07,000
+Michael Jackson: That uh I really appreciated that actually with uh uh Ryan Florence,
+
+335
+00:15:07,000 --> 00:15:11,350
+Michael Jackson: actually my friend from uh last couple of years I've been doing a lot of React with.
+
+336
+00:15:11,430 --> 00:15:15,056
+Michael Jackson: He uh he actually helped me to understand that perspective better than anybody.
+
+337
+00:15:15,056 --> 00:15:20,298
+Michael Jackson: One one summer, I think it was like 2 years ago now, when unpkg was like still very,
+
+338
+00:15:20,298 --> 00:15:23,402
+Michael Jackson: very new, just like a just like an experiment really.
+
+339
+00:15:23,402 --> 00:15:27,840
+Michael Jackson: I took the whole server down for like 15 or 20 minutes or something.
+
+340
+00:15:28,320 --> 00:15:30,730
+Michael Jackson: And um and and yeah, somebody came in with that
+
+341
+00:15:30,730 --> 00:15:32,310
+Michael Jackson: kind of attitude and they were just like, well,
+
+342
+00:15:32,800 --> 00:15:34,465
+Michael Jackson: I just obviously can't rely on this thing,
+
+343
+00:15:34,465 --> 00:15:36,907
+Michael Jackson: so I'm gonna have to blah blah blah blah blah blah and use something else.
+
+344
+00:15:36,907 --> 00:15:40,860
+Michael Jackson: And I was like- and and me being the person who was like,
+
+345
+00:15:41,050 --> 00:15:45,145
+Michael Jackson: who had created it, um I guess I'm a little bit more on the like,
+
+346
+00:15:45,170 --> 00:15:47,670
+Michael Jackson: oh, I'm so sorry side, you know, like, oh,
+
+347
+00:15:47,670 --> 00:15:49,850
+Michael Jackson: I want to make this nice, I want to make this good.
+
+348
+00:15:50,310 --> 00:15:51,610
+Michael Jackson: And Ryan was just like, "Well,
+
+349
+00:15:51,720 --> 00:15:55,470
+Michael Jackson: we're gonna miss your your weekly unpkg subscription."
+
+350
+00:15:56,560 --> 00:15:57,040
+Ken Wheeler: Yeah.
+
+351
+00:15:58,350 --> 00:16:00,590
+Michael Jackson: And I was like, "Thank you, man. You're right.
+
+352
+00:16:00,590 --> 00:16:01,917
+Michael Jackson: You're absolutely right."
+
+353
+00:16:01,917 --> 00:16:05,750
+Michael Jackson: Because I really just made this thing and wanted to,
+
+354
+00:16:05,750 --> 00:16:07,748
+Michael Jackson: you know, just try to share it with some people.
+
+355
+00:16:07,750 --> 00:16:12,921
+Michael Jackson: And uh and here's this dude coming in here with this attitude like, "Oh, well, blah.
+
+356
+00:16:12,921 --> 00:16:14,002
+Michael Jackson: I'm gonna go use something else."
+
+357
+00:16:14,002 --> 00:16:16,230
+Michael Jackson: And and I just I needed that. I appreciated that.
+
+358
+00:16:16,260 --> 00:16:17,400
+Ken Wheeler: You guys are nice.
+
+359
+00:16:17,650 --> 00:16:23,204
+Ken Wheeler: Fellows, nicer fellows than I. And, uh, you know, I don't know if we
+
+360
+00:16:23,204 --> 00:16:24,118
+Michael Jackson: are gentlemen, you might
+
+361
+00:16:24,118 --> 00:16:25,970
+Ken Wheeler: say. Gentlemen, yeah, gentle sirs.
+
+362
+00:16:26,140 --> 00:16:28,820
+Ken Wheeler: I, I don't know if you've noticed, but, uh,
+
+363
+00:16:28,850 --> 00:16:31,740
+Ken Wheeler: I don't do real well with arguing on the internet.
+
+364
+00:16:32,280 --> 00:16:33,163
+Michael Jackson: Yeah, right.
+
+365
+00:16:33,163 --> 00:16:35,363
+Ken Wheeler: So, uh, right, yeah, that, that,
+
+366
+00:16:35,363 --> 00:16:38,980
+Ken Wheeler: that's particularly challenging for me when you have,
+
+367
+00:16:38,980 --> 00:16:42,203
+Ken Wheeler: uh, people talking shit, you know.
+
+368
+00:16:42,203 --> 00:16:43,999
+Ken Wheeler: And it's like, you know, a lot, a lot of people are like,
+
+369
+00:16:44,010 --> 00:16:46,496
+Ken Wheeler: you know, I guess a little bit more enlightened You know,
+
+370
+00:16:46,496 --> 00:16:47,734
+Ken Wheeler: they're like, okay, well, you know,
+
+371
+00:16:47,734 --> 00:16:49,600
+Ken Wheeler: he can feel that way, but you know, that's how it is.
+
+372
+00:16:49,600 --> 00:16:51,480
+Ken Wheeler: Okay, no problem, bud. Go ahead, do your thing.
+
+373
+00:16:51,670 --> 00:16:53,952
+Ken Wheeler: You know me, I'm like, I'm like, I will fucking kill you.
+
+374
+00:16:54,020 --> 00:16:55,830
+Michael Jackson: No, that's not how it is.
+
+375
+00:16:56,150 --> 00:16:59,238
+chantastic: Yeah. What's the- what's the thing that gets under your skin most?
+
+376
+00:16:59,238 --> 00:17:00,544
+chantastic: Because everyone's got a trigger,
+
+377
+00:17:00,544 --> 00:17:05,080
+chantastic: and like a lot of people can, can take a lot in a certain,
+
+378
+00:17:05,110 --> 00:17:08,440
+chantastic: a certain way, or a certain type of criticism they can just take all day, right?
+
+379
+00:17:08,440 --> 00:17:10,512
+chantastic: But then, but then there's- for everybody,
+
+380
+00:17:10,512 --> 00:17:12,542
+chantastic: there's that one thing that just drives them nuts.
+
+381
+00:17:12,542 --> 00:17:15,700
+chantastic: What's that like core thing that just puts you off with,
+
+382
+00:17:15,700 --> 00:17:17,220
+chantastic: uh, with some of these commenters?
+
+383
+00:17:17,220 --> 00:17:19,940
+Ken Wheeler: Um, well, there's two things I don't like.
+
+384
+00:17:21,090 --> 00:17:26,420
+Ken Wheeler: Um, when, when I don't like being attacked personally, um,
+
+385
+00:17:26,420 --> 00:17:29,900
+Ken Wheeler: especially when people try and make you feel bad for, for just being yourself.
+
+386
+00:17:30,090 --> 00:17:32,730
+Ken Wheeler: Because I'm a big fan of being myself and I strive to do it.
+
+387
+00:17:33,090 --> 00:17:37,036
+Ken Wheeler: Um, so when, you know, people are like, this guy's, you know,
+
+388
+00:17:37,036 --> 00:17:40,020
+Ken Wheeler: toxically masculine or whatever the fuck, you know,
+
+389
+00:17:40,020 --> 00:17:42,560
+Ken Wheeler: I'm like Fuck, I will beat the shit out of you.
+
+390
+00:17:42,560 --> 00:17:45,420
+Ken Wheeler: And then, you know, obviously that, that affirms that, you know what I mean?
+
+391
+00:17:45,420 --> 00:17:51,640
+Ken Wheeler: It's like, you know, but it's like, it's like, what the fuck?
+
+392
+00:17:51,640 --> 00:17:53,960
+Ken Wheeler: When did they- when did, when did that become a bad thing?
+
+393
+00:17:54,040 --> 00:18:00,360
+Ken Wheeler: You know, um, that and, and, and also intellectual dishonesty, right?
+
+394
+00:18:00,650 --> 00:18:05,840
+Ken Wheeler: Where, where someone will, um, where it's inconceivable to me that
+
+395
+00:18:05,870 --> 00:18:08,880
+Ken Wheeler: they don't know that they're wrong and they're still arguing.
+
+396
+00:18:09,020 --> 00:18:13,840
+Michael Jackson: Yeah, you feel like they're uh like they're like they just refuse to concede.
+
+397
+00:18:13,870 --> 00:18:16,350
+Ken Wheeler: I had this one uh guy on this one issue, right,
+
+398
+00:18:16,500 --> 00:18:20,570
+Ken Wheeler: who who insisted that he was a customer of my product,
+
+399
+00:18:20,880 --> 00:18:23,277
+Ken Wheeler: which was which was an open source library.
+
+400
+00:18:23,277 --> 00:18:24,890
+Ken Wheeler: It was Slick, right?
+
+401
+00:18:25,360 --> 00:18:29,026
+Ken Wheeler: He insisted that he was a customer and was entitled to customer
+
+402
+00:18:29,026 --> 00:18:32,710
+Ken Wheeler: service and that I was a bad steward of customer service,
+
+403
+00:18:33,320 --> 00:18:36,150
+Ken Wheeler: um, for for so for one reason or another.
+
+404
+00:18:36,270 --> 00:18:37,730
+Ken Wheeler: And there was a big pile on.
+
+405
+00:18:37,730 --> 00:18:39,837
+Ken Wheeler: A bunch of people came in, they're like are you out of your mind?
+
+406
+00:18:39,837 --> 00:18:41,210
+Ken Wheeler: You're not a- you're not a customer.
+
+407
+00:18:41,520 --> 00:18:43,767
+Ken Wheeler: Yeah, he's like, well, and like, you know,
+
+408
+00:18:43,767 --> 00:18:46,671
+Ken Wheeler: this- he knew he was wrong, but he just kept going with it.
+
+409
+00:18:46,671 --> 00:18:50,329
+Ken Wheeler: He wouldn't- he wouldn't concede, right?
+
+410
+00:18:50,329 --> 00:18:51,970
+Ken Wheeler: And I reported you to GitHub.
+
+411
+00:18:51,970 --> 00:18:54,090
+Ken Wheeler: And I'm like, you reported me to GitHub?
+
+412
+00:18:55,010 --> 00:19:00,080
+Ken Wheeler: Okay, okay, yeah, fucking- they're gonna take down a 20,000-star repo for fucking,
+
+413
+00:19:00,290 --> 00:19:02,620
+Ken Wheeler: you know, Timmy- Timmy don't do shit.
+
+414
+00:19:02,714 --> 00:19:03,836
+Ken Wheeler: Get the fuck out of here.
+
+415
+00:19:03,836 --> 00:19:05,560
+chantastic: So, so that's the- so that's the bad stuff.
+
+416
+00:19:05,560 --> 00:19:06,944
+chantastic: But what's- what's some of the good stuff?
+
+417
+00:19:06,970 --> 00:19:10,463
+chantastic: Because obviously you're the- you're the director of open source at Formidable,
+
+418
+00:19:10,463 --> 00:19:13,779
+chantastic: so You have to, you have to be getting some, some value of it.
+
+419
+00:19:13,779 --> 00:19:16,370
+chantastic: Like, what's the, what's the part that keeps, keeps driving you?
+
+420
+00:19:16,390 --> 00:19:20,679
+Ken Wheeler: Two things. The first thing is, uh, every once in a while, uh,
+
+421
+00:19:20,679 --> 00:19:24,007
+Ken Wheeler: someone will reach out and say that it helped- like,
+
+422
+00:19:24,030 --> 00:19:25,510
+Ken Wheeler: one of the things I built helped them,
+
+423
+00:19:25,800 --> 00:19:28,500
+Ken Wheeler: or they- it was, you know, it was awesome, or they had a good time with it, or,
+
+424
+00:19:28,700 --> 00:19:32,070
+Ken Wheeler: oh man, dude, I was time crunched, I was fucked, and, you know, this saved me.
+
+425
+00:19:32,600 --> 00:19:36,720
+Ken Wheeler: And, uh, you know, that, that's just downright heartwarming. I like that shit.
+
+426
+00:19:37,290 --> 00:19:38,470
+Ken Wheeler: Um, that's good.
+
+427
+00:19:39,060 --> 00:19:41,420
+Ken Wheeler: And, you know, for for every, you know,
+
+428
+00:19:41,700 --> 00:19:46,150
+Ken Wheeler: uh dude who insists he's a customer, um, for every 100 of those,
+
+429
+00:19:46,150 --> 00:19:49,244
+Ken Wheeler: you know, it's made up for when you have one person who is,
+
+430
+00:19:49,244 --> 00:19:51,740
+Ken Wheeler: you know, literally grateful that you wrote it.
+
+431
+00:19:52,010 --> 00:19:54,197
+Ken Wheeler: Um, that's cool as hell, you know.
+
+432
+00:19:54,197 --> 00:19:56,950
+Ken Wheeler: You you provided value, and that's the shit.
+
+433
+00:19:57,130 --> 00:20:00,660
+Ken Wheeler: Um, uh, I guess the other thing is, um,
+
+434
+00:20:00,810 --> 00:20:04,311
+Ken Wheeler: seeing it in use Right, like, that's
+
+435
+00:20:04,370 --> 00:20:04,462
+Michael Jackson: fun.
+
+436
+00:20:04,462 --> 00:20:09,730
+Ken Wheeler: That's really like, like, like, um, uh, Julian Shapiro, who made Velocity,
+
+437
+00:20:10,580 --> 00:20:15,610
+Ken Wheeler: um, also made this thing called libscore, and it went and it scraped.
+
+438
+00:20:15,610 --> 00:20:17,281
+Ken Wheeler: I mean, it doesn't really work with bundled stuff,
+
+439
+00:20:17,281 --> 00:20:19,630
+Ken Wheeler: so I mean, it might now, but at the time it didn't.
+
+440
+00:20:19,850 --> 00:20:21,590
+Ken Wheeler: But so, so things like, uh, you know,
+
+441
+00:20:21,590 --> 00:20:24,271
+Ken Wheeler: that were like global on the window, it could pick up at the time.
+
+442
+00:20:24,271 --> 00:20:25,022
+Ken Wheeler: I don't know, you know,
+
+443
+00:20:25,022 --> 00:20:27,664
+Ken Wheeler: I don't know the current state of how that works, but at the time,
+
+444
+00:20:27,664 --> 00:20:31,940
+Ken Wheeler: you know, if it was on the window or, you know, as a jQuery uh function extension.
+
+445
+00:20:32,170 --> 00:20:34,320
+Ken Wheeler: Yeah, it would it would go and it would tally it up.
+
+446
+00:20:34,329 --> 00:20:38,380
+Ken Wheeler: Um and seeing everywhere that Slick was used, you know, like, you know,
+
+447
+00:20:38,380 --> 00:20:41,751
+Ken Wheeler: like it was like, you know, fucking Home Depot or Harvard or shit like that.
+
+448
+00:20:41,751 --> 00:20:42,820
+Ken Wheeler: And I'm like, wow.
+
+449
+00:20:43,290 --> 00:20:45,051
+Michael Jackson: I wish I had something like that nowadays though,
+
+450
+00:20:45,051 --> 00:20:47,953
+Michael Jackson: because I've wondered that about like React Router,
+
+451
+00:20:47,953 --> 00:20:52,791
+Michael Jackson: for example, or like, like unpkg, like where, like who's using this stuff?
+
+452
+00:20:52,791 --> 00:20:55,893
+Michael Jackson: Sometimes I I try and grep through the logs You know,
+
+453
+00:20:55,893 --> 00:20:58,370
+Michael Jackson: but there are- I don't know, I should be better.
+
+454
+00:20:58,370 --> 00:21:02,220
+Ken Wheeler: It's hard to get a pulse on, like, uh, you know, at Formidable we make Victory and,
+
+455
+00:21:02,220 --> 00:21:04,229
+Ken Wheeler: you know, we kind of want to know who is using it.
+
+456
+00:21:04,350 --> 00:21:07,160
+Ken Wheeler: There's not really a way to know that other than me going
+
+457
+00:21:07,160 --> 00:21:11,020
+Ken Wheeler: out on Twitter and being like, hey, who uses Victory?
+
+458
+00:21:13,500 --> 00:21:16,341
+Michael Jackson: And then you would get everybody who follows you on Twitter and they would tell you.
+
+459
+00:21:16,341 --> 00:21:19,568
+Michael Jackson: Yeah, but you, you know, you know that you're just missing- like,
+
+460
+00:21:19,568 --> 00:21:20,925
+Michael Jackson: that's just the tip of the iceberg.
+
+461
+00:21:20,925 --> 00:21:21,388
+Ken Wheeler: Yeah, yeah.
+
+462
+00:21:21,388 --> 00:21:25,350
+Ken Wheeler: Like, I mean, you know, obviously, you know, we're in this, this React bubble.
+
+463
+00:21:25,350 --> 00:21:27,600
+Ken Wheeler: So there's gonna be a lot of good hits, right?
+
+464
+00:21:27,630 --> 00:21:30,330
+Ken Wheeler: But there's, there's definitely stuff that's, uh,
+
+465
+00:21:30,330 --> 00:21:33,116
+Ken Wheeler: also there's stuff they're just not gonna tell you, you know.
+
+466
+00:21:33,116 --> 00:21:35,279
+Ken Wheeler: You know, there's probably some kind of compliance thing
+
+467
+00:21:35,279 --> 00:21:37,680
+Ken Wheeler: or something where they're not gonna own up to it.
+
+468
+00:21:38,290 --> 00:21:39,578
+Michael Jackson: So you mentioned Victory.
+
+469
+00:21:39,578 --> 00:21:42,310
+Michael Jackson: You, you guys, uh, were, uh, let's see,
+
+470
+00:21:42,310 --> 00:21:46,200
+Michael Jackson: you're working on- so Victory is just one of the projects that,
+
+471
+00:21:46,270 --> 00:21:50,760
+Michael Jackson: uh, one of the open source, uh, projects that, that Formidable puts out.
+
+472
+00:21:50,810 --> 00:21:52,932
+Michael Jackson: You've also got uh Spectacle.
+
+473
+00:21:52,932 --> 00:21:55,844
+Michael Jackson: Is that one that's put out by Formidable or was that like a personal thing?
+
+474
+00:21:55,844 --> 00:22:01,010
+Ken Wheeler: I mean, it's it's I I wrote it, but it's it's uh just kind of all bleeds together.
+
+475
+00:22:01,090 --> 00:22:02,963
+Ken Wheeler: All the open source that I've done since I've
+
+476
+00:22:02,963 --> 00:22:06,560
+Ken Wheeler: joined Formidable has been under Formidable. That's the deal.
+
+477
+00:22:06,685 --> 00:22:09,881
+Michael Jackson: There's also— uh so Spectacle is this cool library for
+
+478
+00:22:09,881 --> 00:22:13,336
+Michael Jackson: doing uh in-browser kind of like uh presentations, right?
+
+479
+00:22:13,336 --> 00:22:14,899
+Michael Jackson: Like Keynote stuff.
+
+480
+00:22:14,980 --> 00:22:16,630
+Michael Jackson: Um there's also urql.
+
+481
+00:22:16,630 --> 00:22:17,256
+Ken Wheeler: urql.
+
+482
+00:22:17,256 --> 00:22:20,012
+Michael Jackson: Probably one of the best named libraries out there.
+
+483
+00:22:20,012 --> 00:22:21,650
+Michael Jackson: The one uh that one's agreed.
+
+484
+00:22:21,700 --> 00:22:25,385
+Michael Jackson: That one's for doing, um, golly, what's it called? GraphQL. Yeah.
+
+485
+00:22:25,385 --> 00:22:29,610
+Ken Wheeler: It's like an Apollo Client type thing, but like a real- it's a simplified-
+
+486
+00:22:30,270 --> 00:22:32,490
+Michael Jackson: Was, was that one that came out of that?
+
+487
+00:22:32,870 --> 00:22:37,068
+Michael Jackson: I mean, that- I, I was that- you, you spoke earlier about like, oh yeah,
+
+488
+00:22:37,068 --> 00:22:40,310
+Michael Jackson: sometimes you just get so fed up that you just, you just make something.
+
+489
+00:22:40,310 --> 00:22:41,681
+Michael Jackson: Was that one, was that one of those?
+
+490
+00:22:41,681 --> 00:22:43,620
+Ken Wheeler: So I'll tell you the story about urql real quick.
+
+491
+00:22:44,170 --> 00:22:45,621
+Michael Jackson: Yeah. I would love to hear that actually,
+
+492
+00:22:45,621 --> 00:22:48,180
+Michael Jackson: because everywhere I go, everybody's like, oh, Apollo.
+
+493
+00:22:48,240 --> 00:22:48,610
+Ken Wheeler: Yeah.
+
+494
+00:22:48,617 --> 00:22:50,050
+Michael Jackson: Is the thing. So, um.
+
+495
+00:22:51,180 --> 00:22:53,950
+chantastic: I love that. I love, Ken, that like everything has this like
+
+496
+00:22:53,950 --> 00:22:56,327
+chantastic: really good story attached to it with you.
+
+497
+00:22:56,327 --> 00:22:58,495
+chantastic: Like, let me tell you the story about that one little bit.
+
+498
+00:22:58,495 --> 00:23:04,226
+Ken Wheeler: So, uh, yeah, with, with urql, um, so I, I don't know, have you done much GraphQL?
+
+499
+00:23:04,226 --> 00:23:04,884
+Ken Wheeler: Do you do it?
+
+500
+00:23:04,884 --> 00:23:05,905
+Michael Jackson: I, I have done some.
+
+501
+00:23:05,905 --> 00:23:07,134
+Michael Jackson: Yeah, not a whole lot.
+
+502
+00:23:07,134 --> 00:23:09,790
+Michael Jackson: My, my, my experience really ends with, uh,
+
+503
+00:23:09,790 --> 00:23:13,180
+Michael Jackson: I've used some of Apollo and then I've also played with GraphiQL,
+
+504
+00:23:13,590 --> 00:23:15,709
+Michael Jackson: but admittedly I haven't, haven't played with urql at all.
+
+505
+00:23:16,220 --> 00:23:19,460
+chantastic: Yeah, and mine is limited specifically to uh Gatsby.
+
+506
+00:23:19,700 --> 00:23:22,820
+Ken Wheeler: So um GraphQL is kind of the shit.
+
+507
+00:23:23,850 --> 00:23:27,150
+Ken Wheeler: Uh it's actually absolutely the shit.
+
+508
+00:23:27,770 --> 00:23:33,430
+Ken Wheeler: Um and one thing that frustrated me was uh not
+
+509
+00:23:33,430 --> 00:23:36,631
+Ken Wheeler: being able to use it on everything, right?
+
+510
+00:23:36,760 --> 00:23:41,700
+Ken Wheeler: Um there's a lot of places where uh it makes a lot of sense and it's not being used.
+
+511
+00:23:42,180 --> 00:23:45,861
+Ken Wheeler: Um You know, and I think that, uh, you know,
+
+512
+00:23:45,861 --> 00:23:47,970
+Ken Wheeler: it's, it's certainly getting more popular now,
+
+513
+00:23:48,180 --> 00:23:50,106
+Ken Wheeler: but at the time, you know, it was popular,
+
+514
+00:23:50,106 --> 00:23:52,930
+Ken Wheeler: but it wasn't like super like in-prod popular.
+
+515
+00:23:53,150 --> 00:23:54,565
+Michael Jackson: Yeah. Like everybody knows what it is.
+
+516
+00:23:54,565 --> 00:23:58,442
+Michael Jackson: They all know the name, but nobody's actually building stuff with it.
+
+517
+00:23:58,442 --> 00:23:59,507
+Ken Wheeler: Yeah. Yeah.
+
+518
+00:23:59,507 --> 00:24:00,543
+Ken Wheeler: It's like machine learning.
+
+519
+00:24:00,610 --> 00:24:00,970
+Michael Jackson: Yeah.
+
+520
+00:24:00,970 --> 00:24:02,264
+Ken Wheeler: Like everybody talks about that shit.
+
+521
+00:24:02,264 --> 00:24:04,387
+Ken Wheeler: Like, you know, who the fuck fucking writes machine learning?
+
+522
+00:24:04,470 --> 00:24:07,140
+Michael Jackson: Oh no, I do. Yeah. All the time. Yeah. Do you?
+
+523
+00:24:07,140 --> 00:24:08,422
+Ken Wheeler: Yeah. Yeah, totally. Yeah.
+
+524
+00:24:08,422 --> 00:24:10,270
+Ken Wheeler: I've heard the word TensorFlow before.
+
+525
+00:24:10,780 --> 00:24:17,220
+Ken Wheeler: Um, but you know, the idea with urql um was that I wanted to use GraphQL at work.
+
+526
+00:24:18,100 --> 00:24:21,610
+Ken Wheeler: Um, and the way I saw it was that in order to do that,
+
+527
+00:24:21,680 --> 00:24:24,280
+Ken Wheeler: in order to get the clients to say yes to using it,
+
+528
+00:24:24,960 --> 00:24:27,600
+Ken Wheeler: um GraphQL had to get a little bit more widespread.
+
+529
+00:24:27,600 --> 00:24:31,880
+Ken Wheeler: It had to get more user share so that the developers would tell their bosses,
+
+530
+00:24:31,930 --> 00:24:34,846
+Ken Wheeler: of course you should be using GraphQL. You know what I mean?
+
+531
+00:24:34,950 --> 00:24:37,080
+Ken Wheeler: Not just like, yeah, I've I've heard of this.
+
+532
+00:24:37,870 --> 00:24:40,920
+Ken Wheeler: So, what I wanted to do is lower the barrier to entry.
+
+533
+00:24:42,140 --> 00:24:46,560
+Ken Wheeler: Again, at the time, Apollo was a little rough to get started with.
+
+534
+00:24:48,550 --> 00:24:51,170
+Ken Wheeler: You know, especially for somebody who doesn't know anything about GraphQL.
+
+535
+00:24:51,382 --> 00:24:55,480
+Ken Wheeler: And also at the time, like you had to import like like to get it going.
+
+536
+00:24:55,650 --> 00:24:58,980
+Ken Wheeler: Like they they have a a a beautiful amount of abstraction going there.
+
+537
+00:24:59,720 --> 00:25:05,380
+Ken Wheeler: Um, and that allows Apollo to work um across a number of different frameworks.
+
+538
+00:25:05,510 --> 00:25:06,961
+Ken Wheeler: Um, you know, it's it's all split out.
+
+539
+00:25:06,961 --> 00:25:10,988
+Ken Wheeler: It's it's It's heavily abstracted, um, which, you know,
+
+540
+00:25:10,988 --> 00:25:13,164
+Ken Wheeler: is good in that sense, but in the sense of getting started,
+
+541
+00:25:13,164 --> 00:25:16,520
+Ken Wheeler: when you have to npm install 8 things, uh, to get going,
+
+542
+00:25:17,200 --> 00:25:19,743
+Ken Wheeler: um, you know, that that that's a little bit of friction.
+
+543
+00:25:19,743 --> 00:25:23,620
+Ken Wheeler: And, you know, my my whole value-add most of the time is reducing friction.
+
+544
+00:25:24,270 --> 00:25:26,510
+Ken Wheeler: Um, so I said, how how could how could we get this done,
+
+545
+00:25:26,600 --> 00:25:28,760
+Ken Wheeler: uh, you know, in in the least amount of code possible?
+
+546
+00:25:29,460 --> 00:25:31,480
+Ken Wheeler: Um, so I reduced it to one import.
+
+547
+00:25:32,430 --> 00:25:34,463
+Ken Wheeler: Um, and then, you know, as far as like, uh,
+
+548
+00:25:34,463 --> 00:25:36,110
+Ken Wheeler: you know, if you're if you're doing connections,
+
+549
+00:25:36,620 --> 00:25:37,737
+Ken Wheeler: um you're using, you know,
+
+550
+00:25:37,760 --> 00:25:40,109
+Ken Wheeler: higher-order components or using render props or what have you.
+
+551
+00:25:40,620 --> 00:25:43,430
+Ken Wheeler: Um, you know, with Apollo, you had to nest them at the time.
+
+552
+00:25:43,430 --> 00:25:46,092
+Ken Wheeler: Like, if you wanted to do like multiple connections on a single component,
+
+553
+00:25:46,092 --> 00:25:48,137
+Ken Wheeler: you'd have to like nest it and stuff like that.
+
+554
+00:25:48,137 --> 00:25:49,840
+Ken Wheeler: So I wanted to do it- it's just one component,
+
+555
+00:25:49,920 --> 00:25:51,750
+Ken Wheeler: it's just a query component, and you can,
+
+556
+00:25:51,940 --> 00:25:54,790
+Ken Wheeler: you can just- you could attach your mutations with that,
+
+557
+00:25:54,860 --> 00:25:57,830
+Ken Wheeler: you can attach your queries to that, they'll update.
+
+558
+00:25:58,350 --> 00:26:02,459
+Ken Wheeler: So the idea was to make it, uh, as simple as possible.
+
+559
+00:26:02,459 --> 00:26:07,788
+Ken Wheeler: Not even extended to the cache Um, I'm not smart enough to understand how
+
+560
+00:26:07,788 --> 00:26:12,214
+Ken Wheeler: Apollo's cache works and not even come close to be able to rewrite it.
+
+561
+00:26:12,214 --> 00:26:13,120
+Michael Jackson: Caching is so hard.
+
+562
+00:26:13,140 --> 00:26:13,640
+Ken Wheeler: Yeah, it's,
+
+563
+00:26:13,670 --> 00:26:13,960
+Michael Jackson: it's,
+
+564
+00:26:14,190 --> 00:26:18,020
+Ken Wheeler: yeah, it's like a really, really involved like normalization setup and,
+
+565
+00:26:18,110 --> 00:26:19,550
+Ken Wheeler: you know, I'm just not that smart.
+
+566
+00:26:20,150 --> 00:26:24,600
+Ken Wheeler: Um, so I came up with a, a simpler way to do the caching.
+
+567
+00:26:25,430 --> 00:26:28,057
+Ken Wheeler: Um, and, you know, it's, it's all trade-offs, you know.
+
+568
+00:26:28,057 --> 00:26:31,397
+Ken Wheeler: It's like, um, if you're just putting something out You know,
+
+569
+00:26:31,397 --> 00:26:32,960
+Ken Wheeler: it's like, it's sort of like the thing where it's like,
+
+570
+00:26:33,000 --> 00:26:37,130
+Ken Wheeler: you know, uh, somebody might be wary to use create-react-app,
+
+571
+00:26:37,130 --> 00:26:39,800
+Ken Wheeler: um, in prod, so to say, right?
+
+572
+00:26:39,800 --> 00:26:43,201
+Ken Wheeler: You know, if you're doing like prod for a client, um, but for like everything,
+
+573
+00:26:43,201 --> 00:26:46,400
+Ken Wheeler: literally everything else up to the point of it going into prod, it's fine.
+
+574
+00:26:46,900 --> 00:26:49,817
+Ken Wheeler: You know, I mean, the same sort of thing with urql, where it's like, you know,
+
+575
+00:26:49,817 --> 00:26:51,850
+Ken Wheeler: if you really need like that, like,
+
+576
+00:26:52,420 --> 00:26:57,170
+Ken Wheeler: in-prod Fortune 500 company control, sure, you know, Apollo will do.
+
+577
+00:26:57,750 --> 00:27:02,500
+Ken Wheeler: Um, but for everything else, I mean, urql, you know, it's, it's to, to,
+
+578
+00:27:03,300 --> 00:27:06,987
+Ken Wheeler: to do anything beyond that would just be, uh, premature optimization.
+
+579
+00:27:06,987 --> 00:27:10,023
+Michael Jackson: So is this the refetch function that you're talking about where you said,
+
+580
+00:27:10,023 --> 00:27:13,090
+Michael Jackson: oh, I'm, I've, you know, I found a simpler way around having the cache?
+
+581
+00:27:13,600 --> 00:27:15,290
+Michael Jackson: Are you talking about the refetch function?
+
+582
+00:27:16,480 --> 00:27:20,765
+Ken Wheeler: No, it's, it's, it's, um, so I, I couldn't figure out the normalization.
+
+583
+00:27:20,765 --> 00:27:24,786
+Ken Wheeler: So what I did was anytime you have a query on a component Um,
+
+584
+00:27:24,786 --> 00:27:29,910
+Ken Wheeler: I I go through the actual- I I parse out the query, uh, into AST.
+
+585
+00:27:30,560 --> 00:27:35,280
+Ken Wheeler: Um, I go and insert this type name, uh, property.
+
+586
+00:27:36,160 --> 00:27:39,511
+Ken Wheeler: And what what type name does, it's an introspective property that'll give you the
+
+587
+00:27:39,511 --> 00:27:43,910
+Ken Wheeler: the type of the the GraphQL object thing that's being,
+
+588
+00:27:44,180 --> 00:27:46,630
+Ken Wheeler: uh, provided there, right?
+
+589
+00:27:46,840 --> 00:27:51,461
+Ken Wheeler: Um, so what you can do is you can create an index of the type names Right.
+
+590
+00:27:51,461 --> 00:27:55,490
+Ken Wheeler: So you have like, you know, fucking post user and image in this query.
+
+591
+00:27:55,900 --> 00:27:58,828
+Ken Wheeler: So anytime, anytime post gets updated, right,
+
+592
+00:27:58,828 --> 00:28:01,941
+Ken Wheeler: then you've got an invalidation and then added
+
+593
+00:28:01,941 --> 00:28:03,882
+Ken Wheeler: an escape hatch where you can do a granular
+
+594
+00:28:03,882 --> 00:28:07,820
+Ken Wheeler: like uh uh shouldComponentUpdate style invalidation where you're
+
+595
+00:28:07,890 --> 00:28:10,800
+Ken Wheeler: given the stuff that's changing compared to the stuff that was prior.
+
+596
+00:28:10,800 --> 00:28:14,170
+Ken Wheeler: And then you can make that determination, return true or false. Um
+
+597
+00:28:14,170 --> 00:28:18,143
+Michael Jackson: so so so let me see if I understand this again, not having done that much GraphQL.
+
+598
+00:28:18,143 --> 00:28:20,290
+Michael Jackson: You've got a GraphQL query.
+
+599
+00:28:20,710 --> 00:28:25,060
+Michael Jackson: Um, you said you can insert a type name, which tells you, I guess,
+
+600
+00:28:25,060 --> 00:28:27,582
+Michael Jackson: the types of objects that you're getting back from your query,
+
+601
+00:28:27,582 --> 00:28:31,390
+Michael Jackson: like whether it's a user or a to-do item or
+
+602
+00:28:31,390 --> 00:28:32,920
+Michael Jackson: whatever you're getting back from your query,
+
+603
+00:28:32,920 --> 00:28:38,700
+Michael Jackson: friends, uh, to use the Facebook uh example, the canonical Facebook example.
+
+604
+00:28:39,029 --> 00:28:40,571
+Michael Jackson: So you so you insert this type name,
+
+605
+00:28:40,571 --> 00:28:42,920
+Michael Jackson: now you know the types of objects that you're getting back.
+
+606
+00:28:43,660 --> 00:28:46,040
+Michael Jackson: And then uh and then what do you do with those objects?
+
+607
+00:28:46,040 --> 00:28:52,670
+Michael Jackson: You you you have like a fine-grained way to say, um, you said shouldComponentUpdate.
+
+608
+00:28:52,670 --> 00:28:54,020
+Michael Jackson: It's kind of like a way to say-
+
+609
+00:28:54,460 --> 00:28:55,421
+Ken Wheeler: This is all changing.
+
+610
+00:28:55,421 --> 00:28:55,820
+Michael Jackson: Okay.
+
+611
+00:28:55,852 --> 00:28:58,300
+Ken Wheeler: Yeah, my buddy Phil at Formidable is rewriting it.
+
+612
+00:28:58,570 --> 00:29:00,980
+Ken Wheeler: So it's gonna be it's gonna be a little bit more of a big boy cache.
+
+613
+00:29:01,610 --> 00:29:04,400
+Ken Wheeler: Uh, but you know, the way that it originally was set up is,
+
+614
+00:29:04,610 --> 00:29:06,980
+Ken Wheeler: uh, if if you have a query that has posts,
+
+615
+00:29:07,240 --> 00:29:11,740
+Ken Wheeler: right, it knows that it has posts and registers it with a subscriber, right?
+
+616
+00:29:12,360 --> 00:29:15,489
+Ken Wheeler: So then anytime you call a mutation, if you mutate a post,
+
+617
+00:29:15,620 --> 00:29:17,890
+Ken Wheeler: it's going to invalidate anything that has posts.
+
+618
+00:29:18,540 --> 00:29:19,720
+Michael Jackson: Okay. That makes sense.
+
+619
+00:29:19,920 --> 00:29:22,727
+Michael Jackson: So by posts, you're not talking about the HTTP method.
+
+620
+00:29:22,727 --> 00:29:24,454
+Michael Jackson: You're talking about like an object type, right?
+
+621
+00:29:24,454 --> 00:29:28,590
+Michael Jackson: So you've got an object type of posts and and something is mutating the posts.
+
+622
+00:29:28,600 --> 00:29:30,670
+Michael Jackson: Now you're the one who's getting the posts.
+
+623
+00:29:30,690 --> 00:29:34,400
+Michael Jackson: Now you, you're you're whatever you had cached is now invalid.
+
+624
+00:29:35,540 --> 00:29:38,440
+Ken Wheeler: Yeah. So say you have uh uh friends, right?
+
+625
+00:29:38,440 --> 00:29:42,280
+Ken Wheeler: You have a list of friends and you you connect the query friends to this list.
+
+626
+00:29:43,260 --> 00:29:45,748
+Ken Wheeler: If you have an if you have like an add friend button and and
+
+627
+00:29:45,748 --> 00:29:49,000
+Ken Wheeler: then the mutation occurs and it knows that a friend was added.
+
+628
+00:29:49,630 --> 00:29:51,720
+Ken Wheeler: Now that friends list is gonna,
+
+629
+00:29:51,970 --> 00:29:58,440
+Ken Wheeler: is gonna aggressively invalidate on the basis that a friend had changed. Yeah.
+
+630
+00:29:58,830 --> 00:30:01,840
+Ken Wheeler: With, with, with the escape hatch of having this,
+
+631
+00:30:01,840 --> 00:30:04,228
+Ken Wheeler: it's a prop, it's called should invalidate.
+
+632
+00:30:04,228 --> 00:30:04,450
+Michael Jackson: Got it.
+
+633
+00:30:04,580 --> 00:30:09,360
+Michael Jackson: So you can say, so you can say no in the case where you know for sure that your,
+
+634
+00:30:09,360 --> 00:30:12,970
+Michael Jackson: that the friends that you're fetching do not need to be refetched.
+
+635
+00:30:13,920 --> 00:30:14,907
+Ken Wheeler: Exactly. Yeah.
+
+636
+00:30:14,907 --> 00:30:17,588
+Ken Wheeler: So if you, you know, any condition, like, you know, you just have a list of,
+
+637
+00:30:17,588 --> 00:30:21,720
+Ken Wheeler: you know, friends who are, you know, uh, you know, the property real friend is true.
+
+638
+00:30:22,050 --> 00:30:23,220
+Ken Wheeler: Yeah.
+
+639
+00:30:23,470 --> 00:30:28,613
+Ken Wheeler: Um, if you know, if Timmy's not real friends, then, you know, don't,
+
+640
+00:30:28,613 --> 00:30:29,936
+Ken Wheeler: don't even worry about invalidating that
+
+641
+00:30:29,936 --> 00:30:31,500
+Ken Wheeler: because he's not gonna be in the list anyway.
+
+642
+00:30:31,860 --> 00:30:33,260
+Michael Jackson: He's just a guy I knew in high school.
+
+643
+00:30:33,330 --> 00:30:34,330
+Michael Jackson: We're not real friends.
+
+644
+00:30:34,910 --> 00:30:36,910
+chantastic: I'm liking this app. Where can I download it?
+
+645
+00:30:37,150 --> 00:30:40,260
+Michael Jackson: The app that'll tell you who is your real friends and who's not.
+
+646
+00:30:40,640 --> 00:30:43,380
+Michael Jackson: This sounds actually like a, a really nice way to do it.
+
+647
+00:30:43,380 --> 00:30:48,360
+Michael Jackson: So you, you decided to, uh, you said, hey, I just want to use some GraphQL.
+
+648
+00:30:48,380 --> 00:30:52,410
+Michael Jackson: I don't need a lot of this, uh, sort of fancy stuff that Apollo's doing.
+
+649
+00:30:52,990 --> 00:30:56,464
+Michael Jackson: Um, you know, uh uh you give a shout out to Apollo.
+
+650
+00:30:56,464 --> 00:30:59,000
+Michael Jackson: You say, hey, this library wouldn't even be possible without Apollo.
+
+651
+00:30:59,000 --> 00:31:00,920
+Michael Jackson: Apollo made GraphQL click for me.
+
+652
+00:31:01,390 --> 00:31:04,510
+Michael Jackson: So I'm giving some shout outs to those people, which I I think is really cool.
+
+653
+00:31:04,510 --> 00:31:06,100
+Michael Jackson: But then, you know, I want to take—
+
+654
+00:31:06,100 --> 00:31:07,866
+Michael Jackson: I want to kind of have my own take on it and do
+
+655
+00:31:07,866 --> 00:31:10,481
+Michael Jackson: this a little bit more, more simply, I guess.
+
+656
+00:31:10,481 --> 00:31:12,045
+Ken Wheeler: Yeah. And I mean, I mean, since then,
+
+657
+00:31:12,045 --> 00:31:16,360
+Ken Wheeler: Apollo has taken inspiration from a ton of that stuff and put it into Apollo.
+
+658
+00:31:16,950 --> 00:31:18,380
+Ken Wheeler: Um, which is great.
+
+659
+00:31:19,090 --> 00:31:21,383
+Ken Wheeler: Um, because that's kind of the point in the first place.
+
+660
+00:31:21,400 --> 00:31:22,167
+Michael Jackson: Yeah. Yeah.
+
+661
+00:31:22,167 --> 00:31:25,770
+Michael Jackson: You, you wanted to get about- get a lot of that stuff back in there, right?
+
+662
+00:31:25,980 --> 00:31:28,350
+Ken Wheeler: I mean, I mean, when you think about it, it's like, uh,
+
+663
+00:31:28,350 --> 00:31:31,229
+Ken Wheeler: if, if this thing is gonna just have an update- I mean,
+
+664
+00:31:31,229 --> 00:31:33,888
+Ken Wheeler: in React it's all about, you know, controlling your updates, right?
+
+665
+00:31:33,920 --> 00:31:34,090
+Michael Jackson: Yeah.
+
+666
+00:31:34,460 --> 00:31:36,137
+Ken Wheeler: And if you're doing a mutation, I mean, I mean,
+
+667
+00:31:36,137 --> 00:31:38,590
+Ken Wheeler: if you're doing an add friend, like, how often are you adding a friend?
+
+668
+00:31:38,630 --> 00:31:38,930
+Michael Jackson: No,
+
+669
+00:31:39,210 --> 00:31:39,459
+Ken Wheeler: right?
+
+670
+00:31:39,459 --> 00:31:39,712
+Michael Jackson: No.
+
+671
+00:31:39,800 --> 00:31:42,644
+Ken Wheeler: Is it really that bad if the thing updates when you add a friend, right?
+
+672
+00:31:42,644 --> 00:31:44,914
+Ken Wheeler: Like once, once every- what, however, you know,
+
+673
+00:31:44,914 --> 00:31:49,615
+Ken Wheeler: it's not like the thing's on like a It's not like it's like polling. Yeah.
+
+674
+00:31:49,615 --> 00:31:50,260
+Michael Jackson: Yeah.
+
+675
+00:31:50,260 --> 00:31:50,760
+Ken Wheeler: Um.
+
+676
+00:31:51,010 --> 00:31:52,380
+chantastic: Yeah. Yeah.
+
+677
+00:31:52,380 --> 00:31:55,690
+chantastic: This is, this is something that's super fascinating to me is just,
+
+678
+00:31:55,800 --> 00:31:59,948
+chantastic: I don't know what happened, but, or if this is just, this always happens,
+
+679
+00:31:59,948 --> 00:32:02,878
+chantastic: it's just part of the adoption curve and I just haven't been a
+
+680
+00:32:02,878 --> 00:32:05,790
+chantastic: part of enough adoption curves to know that it's just standard.
+
+681
+00:32:06,450 --> 00:32:12,583
+chantastic: But this whole thing of like component pre-optimization just drives me batty. Like,
+
+682
+00:32:12,583 --> 00:32:14,940
+Michael Jackson: don't, don't get me started. Don't get me started.
+
+683
+00:32:15,270 --> 00:32:18,491
+Ken Wheeler: It comes from Hacker News because anytime you post anything there,
+
+684
+00:32:18,570 --> 00:32:18,930
+Michael Jackson: yeah,
+
+685
+00:32:19,650 --> 00:32:21,687
+Ken Wheeler: um, you get, you get two inevitable questions
+
+686
+00:32:21,687 --> 00:32:23,900
+Ken Wheeler: regardless of what you're, you're posting.
+
+687
+00:32:24,690 --> 00:32:26,620
+Ken Wheeler: And they are, why do we need this?
+
+688
+00:32:26,787 --> 00:32:30,320
+Ken Wheeler: And what about perf? And
+
+689
+00:32:30,690 --> 00:32:31,060
+chantastic: yeah,
+
+690
+00:32:31,060 --> 00:32:35,660
+Ken Wheeler: what a fucking shitty contribution to any conversation that is.
+
+691
+00:32:36,210 --> 00:32:40,192
+chantastic: Well, that's, that's real unfortunate because like your library- I mean,
+
+692
+00:32:40,192 --> 00:32:41,920
+chantastic: the answer to like, why do we need this,
+
+693
+00:32:41,990 --> 00:32:46,811
+chantastic: is like Well, the, the- what it takes to actually use
+
+694
+00:32:46,811 --> 00:32:50,790
+chantastic: Apollo is too hard right now for the majority of people.
+
+695
+00:32:51,320 --> 00:32:54,190
+chantastic: Um, was sure, but at the time, right?
+
+696
+00:32:54,540 --> 00:32:58,500
+chantastic: Um, and then also what about perf is like, don't care as much.
+
+697
+00:32:59,060 --> 00:33:01,973
+chantastic: So like it's really hard on just those two metrics
+
+698
+00:33:01,973 --> 00:33:04,522
+chantastic: alone to communicate the value of something like this,
+
+699
+00:33:04,522 --> 00:33:10,118
+chantastic: which increases the adoption of Apollo and um also gives the, you know,
+
+700
+00:33:10,118 --> 00:33:15,583
+chantastic: the people developing these APIs um, another point of reference to say like, oh,
+
+701
+00:33:15,583 --> 00:33:17,797
+chantastic: this is like the simpler approach that people want and
+
+702
+00:33:17,797 --> 00:33:20,610
+chantastic: they're willing to make that trade-off to, you know, to perf.
+
+703
+00:33:20,970 --> 00:33:24,558
+chantastic: Um, so let's try to like incorporate some of those people into this fold.
+
+704
+00:33:24,558 --> 00:33:27,180
+Ken Wheeler: It's like the whole like, why do we need this thing?
+
+705
+00:33:27,620 --> 00:33:30,289
+Ken Wheeler: Uh, most of the shit that gets posted up usually
+
+706
+00:33:30,289 --> 00:33:33,103
+Ken Wheeler: in every README I have and in most READMEs, right?
+
+707
+00:33:33,103 --> 00:33:34,951
+Ken Wheeler: Like the first thing is why we need this.
+
+708
+00:33:34,951 --> 00:33:35,542
+Michael Jackson: Here's why.
+
+709
+00:33:35,590 --> 00:33:37,454
+Ken Wheeler: So, you know, you know, it's not that,
+
+710
+00:33:37,454 --> 00:33:40,249
+Ken Wheeler: it's just this sort of like rhetorical, like, dickhead question.
+
+711
+00:33:40,249 --> 00:33:41,845
+Ken Wheeler: Like, why do we need this? You know what I mean?
+
+712
+00:33:41,845 --> 00:33:43,410
+Michael Jackson: Like, didn't even take time to click through.
+
+713
+00:33:43,940 --> 00:33:46,311
+Ken Wheeler: There's no value in it because, you know, they're,
+
+714
+00:33:46,311 --> 00:33:49,708
+Ken Wheeler: they're kind of reiterating it because they're, they're saying, you know, I,
+
+715
+00:33:49,708 --> 00:33:52,990
+Ken Wheeler: I read or didn't read the why we need this paragraph
+
+716
+00:33:52,990 --> 00:33:54,632
+Ken Wheeler: and I'm just gonna go ahead and, you know,
+
+717
+00:33:54,632 --> 00:33:58,110
+Ken Wheeler: kind of say that we don't need this by saying why do we need this,
+
+718
+00:33:59,530 --> 00:34:02,470
+Ken Wheeler: which is why I don't like Hacker News.
+
+719
+00:34:02,470 --> 00:34:06,370
+Michael Jackson: The other question about perf is, uh,
+
+720
+00:34:07,340 --> 00:34:09,610
+Michael Jackson: because it's, it's always the first question that,
+
+721
+00:34:09,690 --> 00:34:14,604
+Michael Jackson: uh, I mean, you all know that I teach React and it's it's always the first question.
+
+722
+00:34:14,604 --> 00:34:15,691
+Michael Jackson: I mean, I know you both do as well.
+
+723
+00:34:15,691 --> 00:34:19,080
+Michael Jackson: It's it's it's always the first question uh out of out of somebody's mouth,
+
+724
+00:34:19,090 --> 00:34:22,040
+Michael Jackson: even when we're like just getting started with React,
+
+725
+00:34:22,100 --> 00:34:24,170
+Michael Jackson: you know, we're just starting to talk about
+
+726
+00:34:24,760 --> 00:34:27,840
+Michael Jackson: JSX and creating objects to describe the DOM.
+
+727
+00:34:27,840 --> 00:34:30,176
+Michael Jackson: And then it's like, well, how's that gonna perform?
+
+728
+00:34:30,240 --> 00:34:32,980
+Michael Jackson: And it's like, what do you mean?
+
+729
+00:34:33,350 --> 00:34:34,860
+Michael Jackson: What do you what do you even mean?
+
+730
+00:34:34,950 --> 00:34:38,527
+Michael Jackson: When we talk about performance, there are so many levels of performance.
+
+731
+00:34:38,527 --> 00:34:42,069
+Michael Jackson: There's There's network, there's cache, there's like CPU,
+
+732
+00:34:42,069 --> 00:34:45,539
+Michael Jackson: there's memory, there's like raw, you know,
+
+733
+00:34:45,789 --> 00:34:48,407
+Michael Jackson: download this bundle and and execute, you know,
+
+734
+00:34:48,407 --> 00:34:53,629
+Michael Jackson: interpret the the the code and and and um and then there's run runtime performance.
+
+735
+00:34:54,179 --> 00:34:56,859
+chantastic: Well, and there's how quick can you change it when there's a bug?
+
+736
+00:34:57,319 --> 00:34:58,029
+Michael Jackson: Yeah. Yeah.
+
+737
+00:34:58,559 --> 00:35:04,686
+Michael Jackson: And and so often the the question is just so sort of lazily and
+
+738
+00:35:04,686 --> 00:35:08,810
+Michael Jackson: kind of like just thrown out there like How, how does this perform?
+
+739
+00:35:08,880 --> 00:35:09,993
+Ken Wheeler: It's not even a real question.
+
+740
+00:35:09,993 --> 00:35:13,570
+Ken Wheeler: They're just signaling, you know, it's like, it's like, oh, look at me,
+
+741
+00:35:13,570 --> 00:35:16,590
+Ken Wheeler: I give a shit about perf, but you don't even actually give a shit about perf.
+
+742
+00:35:17,279 --> 00:35:18,379
+Ken Wheeler: It's like, what are you doing?
+
+743
+00:35:18,379 --> 00:35:19,593
+Ken Wheeler: What are we, what are we even doing?
+
+744
+00:35:19,593 --> 00:35:22,210
+Ken Wheeler: We're rendering lists of shit on the internet that
+
+745
+00:35:22,670 --> 00:35:24,845
+Ken Wheeler: really don't matter most of the time, you know.
+
+746
+00:35:24,845 --> 00:35:26,118
+Ken Wheeler: It's not like I was sitting here monitoring
+
+747
+00:35:26,118 --> 00:35:28,790
+Ken Wheeler: the oxygen levels of astronauts or something.
+
+748
+00:35:28,904 --> 00:35:31,786
+Ken Wheeler: I mean, I get, I get like startup perf and yeah,
+
+749
+00:35:31,786 --> 00:35:34,710
+Ken Wheeler: it's relation to like uh, like conversion.
+
+750
+00:35:34,880 --> 00:35:36,310
+Michael Jackson: No, I, I, I agree with you, Ken.
+
+751
+00:35:36,310 --> 00:35:37,720
+Michael Jackson: It's, it's not even a real question.
+
+752
+00:35:37,730 --> 00:35:41,448
+Michael Jackson: It's like, uh, if it's like- so usually what I do is I,
+
+753
+00:35:41,448 --> 00:35:43,270
+Michael Jackson: I have one of two responses to that question.
+
+754
+00:35:43,447 --> 00:35:47,350
+Michael Jackson: Usually I either, if I'm feeling kind of like snarky,
+
+755
+00:35:47,350 --> 00:35:50,703
+Michael Jackson: I'll put as much effort into the response as somebody put into the question,
+
+756
+00:35:50,703 --> 00:35:54,860
+Michael Jackson: and I'll just say it performs great, at which point the conversation is over.
+
+757
+00:35:55,153 --> 00:35:57,599
+Michael Jackson: Or- yeah, exactly.
+
+758
+00:35:57,599 --> 00:35:59,440
+Michael Jackson: Oh, oh, it performs great. Next question.
+
+759
+00:35:59,630 --> 00:36:00,194
+chantastic: Blazing.
+
+760
+00:36:00,194 --> 00:36:04,044
+Michael Jackson: Um, or or what I'll say is I'll say, well, um,
+
+761
+00:36:04,044 --> 00:36:06,917
+Michael Jackson: you know, let's let's ask Chrome, you know,
+
+762
+00:36:06,917 --> 00:36:10,610
+Michael Jackson: and if you pop open Chrome's performance tab down there in the tools,
+
+763
+00:36:10,861 --> 00:36:13,770
+Michael Jackson: uh the only thing you've got there is a record button,
+
+764
+00:36:14,490 --> 00:36:19,340
+Michael Jackson: which which means you have to measure this stuff and profile it before you
+
+765
+00:36:19,340 --> 00:36:23,420
+Michael Jackson: can figure out like if you actually have a performance problem or not,
+
+766
+00:36:23,520 --> 00:36:26,847
+Michael Jackson: which in the vast majority of conversations about quote
+
+767
+00:36:26,847 --> 00:36:30,380
+Michael Jackson: unquote performance uh that we have in technology.
+
+768
+00:36:30,434 --> 00:36:31,740
+Michael Jackson: Nobody's profiling.
+
+769
+00:36:32,130 --> 00:36:36,240
+Michael Jackson: You know, where where where is where's the uh you know where is the bottleneck?
+
+770
+00:36:36,490 --> 00:36:38,440
+Michael Jackson: If you don't profile, you don't know where
+
+771
+00:36:38,440 --> 00:36:40,060
+Michael Jackson: the bottleneck is that you're talking about.
+
+772
+00:36:40,060 --> 00:36:42,640
+Michael Jackson: You're just looking at and thinking, "Oh, well, it's slow.
+
+773
+00:36:42,880 --> 00:36:46,633
+Michael Jackson: We should have written this in Vue," or whatever, right?
+
+774
+00:36:46,633 --> 00:36:48,863
+Michael Jackson: Like, "I heard that technology X,
+
+775
+00:36:48,863 --> 00:36:51,660
+Michael Jackson: I heard that some other technology doesn't have this problem."
+
+776
+00:36:51,660 --> 00:36:53,391
+Michael Jackson: I mean, we did this at Twitter when I was there.
+
+777
+00:36:53,391 --> 00:36:59,980
+Michael Jackson: We uh We uh we had written our whole app in Ruby and uh and you know we're like,
+
+778
+00:36:59,980 --> 00:37:02,580
+Michael Jackson: well, we heard Scala's faster.
+
+779
+00:37:02,610 --> 00:37:05,169
+Michael Jackson: So like everything, we're just gonna rewrite everything in
+
+780
+00:37:05,169 --> 00:37:07,931
+Michael Jackson: Scala and like everything's a service now and everything.
+
+781
+00:37:07,931 --> 00:37:11,820
+Michael Jackson: And Twitter, like, well, anyway, maybe we'll need to edit this out,
+
+782
+00:37:11,820 --> 00:37:17,200
+Michael Jackson: but Twitter engineering is like the the the it's just crazy. It's crazy.
+
+783
+00:37:17,330 --> 00:37:19,990
+Michael Jackson: Let me just let me just let me just say that. It's just crazy.
+
+784
+00:37:20,060 --> 00:37:23,520
+Michael Jackson: But um but anyway, the the rewrite doesn't solve any problems, right?
+
+785
+00:37:23,520 --> 00:37:25,660
+Michael Jackson: You have to you have to the point is you got to measure.
+
+786
+00:37:26,060 --> 00:37:27,080
+Michael Jackson: You got to profile.
+
+787
+00:37:27,490 --> 00:37:30,590
+Michael Jackson: Once you see the bottleneck, now let's talk about performance.
+
+788
+00:37:30,640 --> 00:37:33,230
+Michael Jackson: And and in React, what I've found is there's always an answer.
+
+789
+00:37:33,700 --> 00:37:36,609
+Michael Jackson: You know, it was if you need to throw in a shouldComponentUpdate,
+
+790
+00:37:36,609 --> 00:37:40,238
+Michael Jackson: if you need to throw in a PureComponent, we can address this performance problem.
+
+791
+00:37:40,238 --> 00:37:44,523
+Michael Jackson: But but don't ask me how does this perform without having profiled,
+
+792
+00:37:44,523 --> 00:37:46,630
+Michael Jackson: without having measured, uh you know,
+
+793
+00:37:46,630 --> 00:37:49,166
+Michael Jackson: or or without even knowing like what the question is.
+
+794
+00:37:49,166 --> 00:37:51,478
+Michael Jackson: Like what what is the aspect,
+
+795
+00:37:51,580 --> 00:37:53,710
+Michael Jackson: what is the performance aspect that we are concerned about?
+
+796
+00:37:53,970 --> 00:37:55,029
+Ken Wheeler: If somebody says, "What about perf?"
+
+797
+00:37:55,029 --> 00:37:56,470
+Ken Wheeler: There's only one answer to that.
+
+798
+00:37:57,870 --> 00:38:04,180
+Ken Wheeler: And that is, are you using object or array literals as props? And that's that.
+
+799
+00:38:04,420 --> 00:38:05,420
+Michael Jackson: Yeah. Yeah.
+
+800
+00:38:05,420 --> 00:38:08,630
+Michael Jackson: Then that that that gives them something to think about, right?
+
+801
+00:38:09,330 --> 00:38:11,925
+Ken Wheeler: Yeah. And then you can go into the whole lesson about that and you
+
+802
+00:38:11,925 --> 00:38:15,702
+Ken Wheeler: know the actual update cycle and what what triggers updates.
+
+803
+00:38:15,702 --> 00:38:19,260
+Michael Jackson: Just just just don't use a render prop, whatever you do.
+
+804
+00:38:20,070 --> 00:38:22,610
+Michael Jackson: Because that'll kill- that'll kill the performance of your whole app.
+
+805
+00:38:22,964 --> 00:38:24,950
+Ken Wheeler: Oh, just murder the performance.
+
+806
+00:38:25,900 --> 00:38:28,710
+chantastic: You know, actually, that reminds me of a tweet that you, uh, mentioned.
+
+807
+00:38:28,710 --> 00:38:31,300
+chantastic: I think- did- okay, correct me if I'm wrong,
+
+808
+00:38:31,540 --> 00:38:34,826
+chantastic: but you had, with regards to URQL, you had, uh,
+
+809
+00:38:34,826 --> 00:38:39,490
+chantastic: changed it from like an actual render, like the prop name render,
+
+810
+00:38:39,490 --> 00:38:42,270
+chantastic: to like, uh, function children, right?
+
+811
+00:38:42,480 --> 00:38:46,244
+chantastic: And you said something about- was it, uh, performance or like API?
+
+812
+00:38:46,244 --> 00:38:48,320
+Ken Wheeler: No, it was API. So, um,
+
+813
+00:38:48,490 --> 00:38:48,860
+Michael Jackson: Yeah.
+
+814
+00:38:49,690 --> 00:38:55,180
+Ken Wheeler: Having the prop be named render, um, uh,
+
+815
+00:38:55,180 --> 00:39:00,280
+Ken Wheeler: I guess you couldn't do a functional child with that.
+
+816
+00:39:00,850 --> 00:39:05,100
+Ken Wheeler: Whereas when you name it children, you can supply it as an explicit prop.
+
+817
+00:39:05,610 --> 00:39:05,927
+Michael Jackson: Yeah.
+
+818
+00:39:05,927 --> 00:39:09,300
+Ken Wheeler: Or, you know, an implicit child function.
+
+819
+00:39:09,700 --> 00:39:12,059
+Michael Jackson: Just lets you write it different when you're writing the JSX.
+
+820
+00:39:12,059 --> 00:39:16,230
+Michael Jackson: Let's see, you have two options if you name it children. Yeah. Twofer.
+
+821
+00:39:16,380 --> 00:39:19,856
+Ken Wheeler: It's the more flexible option, which, uh,
+
+822
+00:39:19,856 --> 00:39:21,820
+Ken Wheeler: you know, and I, I don't think there's any,
+
+823
+00:39:22,250 --> 00:39:27,050
+Ken Wheeler: uh, intricacies as far as how React handles children there.
+
+824
+00:39:27,050 --> 00:39:29,690
+Ken Wheeler: It's really just API flexibility.
+
+825
+00:39:30,000 --> 00:39:33,007
+chantastic: Yeah, I was just, I was just curious because it's something that like I,
+
+826
+00:39:33,060 --> 00:39:37,560
+chantastic: I have liked the- or I guess up until the new Context API came out,
+
+827
+00:39:37,740 --> 00:39:41,331
+chantastic: I really liked that, uh, basically like delegating render.
+
+828
+00:39:41,340 --> 00:39:44,020
+chantastic: I felt like it was a lot clearer and easier to understand.
+
+829
+00:39:44,310 --> 00:39:47,470
+chantastic: Than like kind of passing in a block with a function inside of it.
+
+830
+00:39:47,690 --> 00:39:49,668
+chantastic: Um, and so I was kind of curious to get a little
+
+831
+00:39:49,668 --> 00:39:52,639
+chantastic: bit more information on what it was that actually-
+
+832
+00:39:52,639 --> 00:39:54,580
+Ken Wheeler: I liked it too, but I got my mind changed.
+
+833
+00:39:54,650 --> 00:39:55,170
+chantastic: Yeah.
+
+834
+00:39:55,210 --> 00:39:59,750
+chantastic: I mean, it was really more just- it was easier to explain to people, in my opinion.
+
+835
+00:39:59,750 --> 00:40:02,697
+chantastic: It's like, oh yeah, you have this render function, you're just passing that back up.
+
+836
+00:40:02,697 --> 00:40:04,190
+chantastic: Like you're just giving that back, you know,
+
+837
+00:40:04,500 --> 00:40:06,220
+chantastic: control back to whoever's implementing it.
+
+838
+00:40:06,960 --> 00:40:07,430
+Michael Jackson: Agree.
+
+839
+00:40:07,970 --> 00:40:10,510
+chantastic: But whatevs.
+
+840
+00:40:10,850 --> 00:40:13,750
+Michael Jackson: One last topic and then we'll wrap this up.
+
+841
+00:40:13,980 --> 00:40:15,560
+Michael Jackson: You've been getting into ReasonML lately.
+
+842
+00:40:16,240 --> 00:40:16,820
+Ken Wheeler: That's right.
+
+843
+00:40:16,820 --> 00:40:19,550
+Michael Jackson: You're like on all the most cutting edge stuff, Ken.
+
+844
+00:40:20,280 --> 00:40:22,010
+Ken Wheeler: That's just that's just how I'm doing it out here.
+
+845
+00:40:22,490 --> 00:40:26,360
+Michael Jackson: Just how you roll. So uh so ReasonML, help me understand.
+
+846
+00:40:26,790 --> 00:40:28,560
+Michael Jackson: Uh what have you been working on?
+
+847
+00:40:28,960 --> 00:40:32,081
+Ken Wheeler: Um been having trouble uh getting clients to
+
+848
+00:40:32,081 --> 00:40:35,980
+Ken Wheeler: say yes to it because it's so new and so edge.
+
+849
+00:40:36,940 --> 00:40:41,660
+Ken Wheeler: Um, but I'm really, really liking it in the context of React Native.
+
+850
+00:40:42,870 --> 00:40:46,720
+Ken Wheeler: Um, you see, with, uh, native applications,
+
+851
+00:40:46,810 --> 00:40:50,150
+Ken Wheeler: when there's an error, they completely shit the bed.
+
+852
+00:40:51,440 --> 00:40:53,934
+Ken Wheeler: Um, you know, as opposed to the web where it
+
+853
+00:40:53,950 --> 00:40:55,410
+Ken Wheeler: can kind of chug along and you'd be all right,
+
+854
+00:40:55,410 --> 00:40:56,430
+Ken Wheeler: and you're like, hey, what happened?
+
+855
+00:40:56,430 --> 00:40:59,820
+Ken Wheeler: This thing is kind of messed up, you know, it's malfunctioning robot.
+
+856
+00:41:00,360 --> 00:41:03,500
+Ken Wheeler: Um, you know, native apps just crash.
+
+857
+00:41:03,860 --> 00:41:07,286
+Ken Wheeler: You know, so so errors in in native are bad.
+
+858
+00:41:07,286 --> 00:41:10,790
+Ken Wheeler: Um, so you want to do what you can to not have that happen.
+
+859
+00:41:11,970 --> 00:41:14,402
+Ken Wheeler: Um, you know, I'm not gonna make any extravagant
+
+860
+00:41:14,402 --> 00:41:19,020
+Ken Wheeler: like Elm-like claims about no errors, but uh,
+
+861
+00:41:19,380 --> 00:41:22,699
+Ken Wheeler: you know, it is a sound type system and will not let
+
+862
+00:41:22,699 --> 00:41:27,150
+Ken Wheeler: your ass get away with uh having unhandled null.
+
+863
+00:41:28,300 --> 00:41:33,080
+Ken Wheeler: So um there's a lot of safety there in that respect.
+
+864
+00:41:33,200 --> 00:41:40,186
+Ken Wheeler: Um beyond that, uh it's it's really nice as far as like a programming paradigm.
+
+865
+00:41:40,186 --> 00:41:43,814
+Ken Wheeler: Like you know when you went from writing like jQuery stuff to to writing
+
+866
+00:41:43,814 --> 00:41:47,320
+Ken Wheeler: React stuff and it was a completely different style of programming,
+
+867
+00:41:47,630 --> 00:41:49,800
+Ken Wheeler: you started thinking about problems differently.
+
+868
+00:41:50,450 --> 00:41:54,528
+Ken Wheeler: It's that kind of change where now you're using uh
+
+869
+00:41:54,528 --> 00:41:57,560
+Ken Wheeler: you know this like JavaScript-y flavor of OCaml.
+
+870
+00:41:58,130 --> 00:42:01,549
+Ken Wheeler: And you have, um, see,
+
+871
+00:42:01,549 --> 00:42:04,443
+Ken Wheeler: here's here's the crazy thing about it is you have these things,
+
+872
+00:42:04,443 --> 00:42:06,390
+Ken Wheeler: you know, it's not just first-class types,
+
+873
+00:42:06,390 --> 00:42:08,270
+Ken Wheeler: which are the shit, might I add,
+
+874
+00:42:08,950 --> 00:42:12,590
+Ken Wheeler: but these first-class types are actually like data structures too.
+
+875
+00:42:13,450 --> 00:42:15,732
+Ken Wheeler: At the same time, it's both a type and a data structure,
+
+876
+00:42:15,732 --> 00:42:17,457
+Ken Wheeler: sort of like a TypeScript enum.
+
+877
+00:42:17,457 --> 00:42:23,870
+Ken Wheeler: Um, so you have these variant types, um, which themselves are are data.
+
+878
+00:42:24,100 --> 00:42:26,290
+Ken Wheeler: Right, it's, it's, yeah, yeah, it's data.
+
+879
+00:42:26,680 --> 00:42:31,176
+Ken Wheeler: Um, they're, uh, um, you know,
+
+880
+00:42:31,176 --> 00:42:33,620
+Ken Wheeler: so you have the pattern matching and you have the variant types,
+
+881
+00:42:34,110 --> 00:42:38,086
+Ken Wheeler: uh, and it, it has some, some patterns that you might,
+
+882
+00:42:38,086 --> 00:42:41,822
+Ken Wheeler: you know, it's like almost like state machine-y, uh, kind of stuff where it's,
+
+883
+00:42:41,822 --> 00:42:44,693
+Ken Wheeler: uh, you know, you're not using strings or anything like that.
+
+884
+00:42:44,693 --> 00:42:45,493
+Ken Wheeler: And then like, you have
+
+885
+00:42:45,493 --> 00:42:50,469
+Michael Jackson: one thing, one thing I'm super interested in taking advantage of is the,
+
+886
+00:42:50,469 --> 00:42:52,318
+Michael Jackson: the pattern matching Oh, it's
+
+887
+00:42:52,318 --> 00:42:56,420
+Ken Wheeler: fantastic. And it's, and it's, it's- you will not write Reason without it.
+
+888
+00:42:56,680 --> 00:42:57,890
+Ken Wheeler: It's- yeah, yeah, it's-
+
+889
+00:42:58,040 --> 00:42:58,363
+Michael Jackson: yeah,
+
+890
+00:42:58,363 --> 00:42:59,740
+Ken Wheeler: especially Reason React.
+
+891
+00:42:59,970 --> 00:43:01,480
+Ken Wheeler: If you're doing like a reducer component,
+
+892
+00:43:01,480 --> 00:43:03,203
+Ken Wheeler: the pattern matching, right, is right there.
+
+893
+00:43:03,203 --> 00:43:07,190
+Michael Jackson: Yeah, I took a look at the, uh, router that they did in Reason React,
+
+894
+00:43:07,240 --> 00:43:09,180
+Michael Jackson: and it was all just, just a pattern match.
+
+895
+00:43:09,180 --> 00:43:10,570
+Michael Jackson: I mean, that's all routing is, right?
+
+896
+00:43:10,570 --> 00:43:14,511
+Michael Jackson: It's, um, so that's the perfect, uh, case for a pattern matcher.
+
+897
+00:43:14,511 --> 00:43:17,630
+Ken Wheeler: Yeah, it's like whenever you thought you've hit a wall with it Right?
+
+898
+00:43:17,630 --> 00:43:20,030
+Ken Wheeler: You're like, ah, I knew they didn't have this covered.
+
+899
+00:43:20,550 --> 00:43:23,150
+Ken Wheeler: You go and you look and you're like, ah, they've done it again.
+
+900
+00:43:26,660 --> 00:43:28,670
+chantastic: So when you're using Reason React,
+
+901
+00:43:28,780 --> 00:43:31,131
+chantastic: does it feel like you're kind of- like I know
+
+902
+00:43:31,131 --> 00:43:33,403
+chantastic: that it uses- it kind of targets React, right?
+
+903
+00:43:33,403 --> 00:43:37,241
+chantastic: Like you're writing Reason and it kind of has this like integration.
+
+904
+00:43:37,300 --> 00:43:38,110
+Ken Wheeler: It's React, yeah.
+
+905
+00:43:38,440 --> 00:43:40,660
+chantastic: Does it does it feel for the most part,
+
+906
+00:43:40,670 --> 00:43:43,710
+chantastic: because I know they have different um components,
+
+907
+00:43:43,810 --> 00:43:47,200
+chantastic: uh than the kind of React library itself does.
+
+908
+00:43:47,200 --> 00:43:49,950
+chantastic: Does it feel like you're kind of off-grid a little bit,
+
+909
+00:43:50,000 --> 00:43:53,400
+chantastic: or does it feel like you're like- I mean, first class, you're right there?
+
+910
+00:43:54,260 --> 00:43:58,000
+Ken Wheeler: It feels like if I were to write like a React fantasy API.
+
+911
+00:43:59,730 --> 00:44:02,200
+Ken Wheeler: Seriously, it's like a React fantasy API.
+
+912
+00:44:02,330 --> 00:44:07,296
+Ken Wheeler: All right, like imagine if, uh, if it was all just functions and,
+
+913
+00:44:07,296 --> 00:44:11,010
+Ken Wheeler: um, you know, you didn't have classes Um,
+
+914
+00:44:11,320 --> 00:44:13,690
+Ken Wheeler: and everything- like, like, imagine if you put like,
+
+915
+00:44:13,850 --> 00:44:17,790
+Ken Wheeler: like modern-day React and like, like an Elm type thing together, right?
+
+916
+00:44:17,790 --> 00:44:22,690
+Ken Wheeler: Like you took like React, Elm, and Redux and smashed them all together Hulk style.
+
+917
+00:44:23,030 --> 00:44:25,570
+Ken Wheeler: Um, that's sort of what it feels like.
+
+918
+00:44:25,720 --> 00:44:26,143
+chantastic: Okay.
+
+919
+00:44:26,143 --> 00:44:28,970
+Ken Wheeler: Um, but there's, there's, there's, there's accoutrements, right?
+
+920
+00:44:29,080 --> 00:44:32,290
+Ken Wheeler: So it's like you have, uh, you have things like prop punning, right?
+
+921
+00:44:33,330 --> 00:44:35,386
+Ken Wheeler: So yeah, like, yeah, like you're not writing,
+
+922
+00:44:35,386 --> 00:44:37,940
+Ken Wheeler: you know, data equals bracket data, right?
+
+923
+00:44:37,940 --> 00:44:39,097
+Ken Wheeler: You just write data.
+
+924
+00:44:39,097 --> 00:44:42,551
+Ken Wheeler: Um, yeah, you have things like, uh, uh, like,
+
+925
+00:44:42,620 --> 00:44:44,630
+Ken Wheeler: like, who likes positional arguments, right?
+
+926
+00:44:44,670 --> 00:44:50,280
+Ken Wheeler: You have, you have, you have named arguments, um, optional arguments even, right?
+
+927
+00:44:50,700 --> 00:44:53,830
+Ken Wheeler: You can, you can do like an underscore before an argument
+
+928
+00:44:53,970 --> 00:44:55,960
+Ken Wheeler: and then it doesn't bitch about it being unused.
+
+929
+00:44:56,540 --> 00:44:58,309
+chantastic: And those are all part of the language, right?
+
+930
+00:44:58,309 --> 00:45:01,760
+chantastic: So it's like you don't have like the PropTypes thing at that point because it's all
+
+931
+00:45:01,890 --> 00:45:02,200
+Ken Wheeler: all,
+
+932
+00:45:02,750 --> 00:45:03,254
+chantastic: all Reason.
+
+933
+00:45:03,254 --> 00:45:06,000
+Ken Wheeler: It's all the language, you know, some stuff is a little bit different, right?
+
+934
+00:45:06,130 --> 00:45:10,440
+Ken Wheeler: Like, um, uh, some of the operators, like, like for you,
+
+935
+00:45:10,440 --> 00:45:14,332
+Ken Wheeler: you have to keep in mind you're still, you're still writing OCaml, right?
+
+936
+00:45:14,332 --> 00:45:17,160
+Ken Wheeler: So it's like, you can't, you know, this isn't, this isn't,
+
+937
+00:45:17,800 --> 00:45:21,020
+Ken Wheeler: uh, JavaScript and it's not, it's surely not HTML.
+
+938
+00:45:21,130 --> 00:45:25,290
+Ken Wheeler: So you can't just have this like freeform text all over the place, right?
+
+939
+00:45:25,630 --> 00:45:28,920
+Ken Wheeler: So like you have to do this thing like ReasonReact.String
+
+940
+00:45:29,050 --> 00:45:31,920
+Ken Wheeler: and then the text that you want to, to cast the string.
+
+941
+00:45:31,920 --> 00:45:34,860
+Ken Wheeler: There's a lot of like, like casting type stuff that you need to do.
+
+942
+00:45:35,250 --> 00:45:39,489
+Ken Wheeler: You know, this, this type coercion shit isn't, isn't there, right?
+
+943
+00:45:39,489 --> 00:45:43,380
+Ken Wheeler: So, you know, if you have, if you have a boolean or you, I mean, you, you have to,
+
+944
+00:45:43,490 --> 00:45:46,270
+Ken Wheeler: you know, if you want to do booleans in React, you do have to cast that to string.
+
+945
+00:45:46,890 --> 00:45:49,700
+Ken Wheeler: But, uh, something like, like an integer, right?
+
+946
+00:45:49,700 --> 00:45:50,900
+Ken Wheeler: You have to cast that to string.
+
+947
+00:45:51,030 --> 00:45:54,730
+Ken Wheeler: You have to say int of string or string of int rather. Um,
+
+948
+00:45:55,320 --> 00:46:00,280
+Michael Jackson: yeah, that feels like that could get a little bit kind of unwieldy sometimes,
+
+949
+00:46:00,280 --> 00:46:02,630
+Michael Jackson: but I can understand why they're doing it.
+
+950
+00:46:02,770 --> 00:46:05,140
+Ken Wheeler: You get used to it because it has to have a type, you
+
+951
+00:46:05,190 --> 00:46:05,490
+Michael Jackson: know?
+
+952
+00:46:05,510 --> 00:46:07,470
+Ken Wheeler: Yeah. And, and that's just, that's just the,
+
+953
+00:46:07,620 --> 00:46:11,650
+Ken Wheeler: the one of the parts of it being just sound as fuck, you know?
+
+954
+00:46:11,730 --> 00:46:14,680
+Ken Wheeler: It's like, it's like, you know, you see yourself doing it and you're like, shit,
+
+955
+00:46:14,759 --> 00:46:19,726
+Ken Wheeler: like, how often in JavaScript is it just doing this for me and fucking it up?
+
+956
+00:46:20,440 --> 00:46:20,810
+chantastic: Yeah.
+
+957
+00:46:20,810 --> 00:46:25,030
+Ken Wheeler: Like, you know, so it's- I guess that, that's a, that's a pretty cool part.
+
+958
+00:46:25,920 --> 00:46:28,057
+chantastic: That's true. You sleep better at night, right?
+
+959
+00:46:28,110 --> 00:46:31,130
+chantastic: Because like It's a pain in the butt to write it the first time,
+
+960
+00:46:31,390 --> 00:46:32,770
+chantastic: but then you never worry about it again.
+
+961
+00:46:33,110 --> 00:46:36,720
+Ken Wheeler: I'm giving a talk tomorrow and it's a Reason talk, right?
+
+962
+00:46:37,050 --> 00:46:43,340
+Ken Wheeler: But uh the whole first half of the talk is about making your app sturdier, right?
+
+963
+00:46:43,340 --> 00:46:47,254
+Ken Wheeler: And there's- I have never felt as confident about the sturdiness
+
+964
+00:46:47,254 --> 00:46:49,770
+Ken Wheeler: of an application than when it was written in Reason.
+
+965
+00:46:50,140 --> 00:46:51,350
+chantastic: Yeah, ever.
+
+966
+00:46:51,910 --> 00:46:55,281
+Michael Jackson: That's the endorsement. That's all. That's all. I'm serious.
+
+967
+00:46:55,300 --> 00:46:56,660
+Michael Jackson: That's all, that's all I need to hear.
+
+968
+00:46:56,880 --> 00:47:02,750
+Ken Wheeler: So I was- I MC'd Seattle JS, and I, uh,
+
+969
+00:47:02,990 --> 00:47:06,960
+Ken Wheeler: felt bad going to a conference and just talking and not presenting.
+
+970
+00:47:06,960 --> 00:47:08,518
+Ken Wheeler: I felt like I wanted to help out a little bit more.
+
+971
+00:47:08,518 --> 00:47:10,080
+Ken Wheeler: A lot of people working really hard to make that happen.
+
+972
+00:47:10,080 --> 00:47:12,694
+Ken Wheeler: So I said, hey, maybe I should, uh, make a conference app.
+
+973
+00:47:12,694 --> 00:47:15,370
+Ken Wheeler: We don't have a conference app, you know, perhaps I should make one.
+
+974
+00:47:15,452 --> 00:47:18,510
+Ken Wheeler: So I made it with Reason in React Native.
+
+975
+00:47:18,890 --> 00:47:21,630
+Ken Wheeler: Reason React Native, uh, it was BS React Native.
+
+976
+00:47:21,920 --> 00:47:23,350
+Ken Wheeler: Um, which is the bindings.
+
+977
+00:47:23,630 --> 00:47:25,560
+Ken Wheeler: There's also Rebolt now, which you can use.
+
+978
+00:47:25,630 --> 00:47:31,225
+Ken Wheeler: But, um, I, I was writing it and finishing it on the plane to Seattle to go-
+
+979
+00:47:31,225 --> 00:47:32,550
+Michael Jackson: oh, no way, your way there?
+
+980
+00:47:32,820 --> 00:47:35,120
+Ken Wheeler: Yeah. And I didn't have Wi-Fi, right?
+
+981
+00:47:35,120 --> 00:47:38,013
+Ken Wheeler: But I was still editing it because I have a compiler, right,
+
+982
+00:47:38,013 --> 00:47:40,559
+Ken Wheeler: that is sitting here telling me whether this is good or not.
+
+983
+00:47:40,559 --> 00:47:43,255
+Ken Wheeler: And, uh, one of, one of the things that really made
+
+984
+00:47:43,255 --> 00:47:46,310
+Ken Wheeler: Reason stand out for me is when I landed and got Wi-Fi-
+
+985
+00:47:46,560 --> 00:47:47,273
+Michael Jackson: you've gotta be kidding me-
+
+986
+00:47:47,273 --> 00:47:47,650
+Ken Wheeler: it worked.
+
+987
+00:47:48,500 --> 00:47:49,280
+Michael Jackson: What?
+
+988
+00:47:49,660 --> 00:47:52,812
+Ken Wheeler: It worked. Now I was sitting, I was sitting there flying blind, right?
+
+989
+00:47:52,812 --> 00:47:55,950
+Ken Wheeler: Just, just coding, just kind of relying on the type system to
+
+990
+00:47:55,950 --> 00:47:58,390
+Ken Wheeler: make sure that this would actually run and not shit the bed.
+
+991
+00:47:58,930 --> 00:48:00,470
+Ken Wheeler: Dude, ran it, it worked.
+
+992
+00:48:00,760 --> 00:48:03,910
+Ken Wheeler: And that, that, that was a big step for me.
+
+993
+00:48:04,050 --> 00:48:08,390
+Ken Wheeler: And, uh, I thought it was cool because I, I put the first Reason in the App Store.
+
+994
+00:48:09,370 --> 00:48:09,670
+chantastic: Nice.
+
+995
+00:48:09,670 --> 00:48:10,270
+Ken Wheeler: Blau.
+
+996
+00:48:10,390 --> 00:48:10,830
+chantastic: Nice.
+
+997
+00:48:10,830 --> 00:48:11,830
+Ken Wheeler: Blau.
+
+998
+00:48:12,590 --> 00:48:14,470
+Ken Wheeler: First in, holler at your boy.
+
+999
+00:48:14,720 --> 00:48:17,425
+Michael Jackson: It was that, it was that app, that conference app for Seattle.
+
+1000
+00:48:17,425 --> 00:48:19,192
+Ken Wheeler: Yeah. Yeah. I think that was the first one. Yeah.
+
+1001
+00:48:19,192 --> 00:48:20,790
+Ken Wheeler: And it was, it was non-trivial too.
+
+1002
+00:48:20,953 --> 00:48:21,660
+Michael Jackson: Yeah.
+
+1003
+00:48:21,770 --> 00:48:24,240
+Ken Wheeler: It was, uh, dude, some fancy work,
+
+1004
+00:48:24,360 --> 00:48:25,460
+Michael Jackson: Ken. Nice work, dude.
+
+1005
+00:48:26,210 --> 00:48:26,560
+Ken Wheeler: America.
+
+1006
+00:48:27,370 --> 00:48:30,711
+chantastic: So the, so the value for React Native is definitely there.
+
+1007
+00:48:30,711 --> 00:48:32,350
+chantastic: It seems to feel more natural.
+
+1008
+00:48:32,600 --> 00:48:36,323
+chantastic: It seems to kind of, uh, be a better fit for that system,
+
+1009
+00:48:36,420 --> 00:48:38,300
+chantastic: um, given the error situation.
+
+1010
+00:48:38,490 --> 00:48:40,105
+chantastic: Um, do you feel like it's, uh,
+
+1011
+00:48:40,130 --> 00:48:43,140
+chantastic: as good of a bet on the web or are there still some hurdles there?
+
+1012
+00:48:43,570 --> 00:48:44,676
+Ken Wheeler: I do, I do.
+
+1013
+00:48:44,720 --> 00:48:49,381
+Ken Wheeler: And, um, the reason that I do is if you look at something like,
+
+1014
+00:48:49,381 --> 00:48:51,340
+Ken Wheeler: like Sunil's like bs-nice,
+
+1015
+00:48:51,490 --> 00:48:56,066
+Ken Wheeler: right, you're, uh, and then this is present in the React Native bindings too.
+
+1016
+00:48:56,066 --> 00:49:00,146
+Ken Wheeler: When you're doing CSS, um, it's typed, right?
+
+1017
+00:49:00,146 --> 00:49:03,593
+Ken Wheeler: So like, uh, anywhere where it accepts like a string value, right,
+
+1018
+00:49:03,593 --> 00:49:09,490
+Ken Wheeler: like if you have like a none or block or something like that, um, these are enums.
+
+1019
+00:49:10,540 --> 00:49:14,520
+Ken Wheeler: Right, so it's like, uh, if if if you're not providing a value
+
+1020
+00:49:14,520 --> 00:49:17,470
+Ken Wheeler: that's valid at compile time, it's gonna tell you, right?
+
+1021
+00:49:17,470 --> 00:49:18,880
+Ken Wheeler: So it's checking your CSS for you.
+
+1022
+00:49:19,000 --> 00:49:19,180
+chantastic: Yep.
+
+1023
+00:49:19,230 --> 00:49:19,694
+Michael Jackson: Yep.
+
+1024
+00:49:19,694 --> 00:49:22,806
+Ken Wheeler: So from a CSS perspective, you know, it's there and it's solid.
+
+1025
+00:49:22,806 --> 00:49:27,730
+Ken Wheeler: So, you know, it's it's while the errors are a bigger deal in React Native,
+
+1026
+00:49:28,240 --> 00:49:30,600
+Ken Wheeler: um, in regular React on the web, it's great too.
+
+1027
+00:49:30,600 --> 00:49:34,080
+Ken Wheeler: And I just want to add one more thing about Reason before we wrap that up.
+
+1028
+00:49:34,280 --> 00:49:37,410
+Ken Wheeler: Um, there's also a project called Reprocessing Right,
+
+1029
+00:49:37,410 --> 00:49:39,210
+Ken Wheeler: which is a Reason port of Processing,
+
+1030
+00:49:39,840 --> 00:49:44,000
+Ken Wheeler: um, where you can make, uh, you can make, uh, games, right?
+
+1031
+00:49:44,000 --> 00:49:45,630
+Ken Wheeler: And this has nothing to do with React, right?
+
+1032
+00:49:45,630 --> 00:49:48,210
+Ken Wheeler: It's like a game loop and you're just writing it in Reason.
+
+1033
+00:49:48,400 --> 00:49:51,920
+Ken Wheeler: You know, there's no React architecture, um, and it's fantastic.
+
+1034
+00:49:52,330 --> 00:49:59,150
+Ken Wheeler: And it renders to OpenGL on the web, it renders to native Android and native iOS.
+
+1035
+00:49:59,360 --> 00:49:59,700
+chantastic: Wild.
+
+1036
+00:49:59,744 --> 00:50:04,435
+Ken Wheeler: Native and OpenGL native on the desktop. And this is native code.
+
+1037
+00:50:04,435 --> 00:50:05,592
+Ken Wheeler: I'm not talking about React Native.
+
+1038
+00:50:05,592 --> 00:50:07,488
+Ken Wheeler: It's- there's no interpreted JavaScript thread.
+
+1039
+00:50:07,488 --> 00:50:08,560
+Ken Wheeler: This shit goes native.
+
+1040
+00:50:08,910 --> 00:50:10,365
+Ken Wheeler: It compiles to native code.
+
+1041
+00:50:10,365 --> 00:50:10,840
+Michael Jackson: Crazy.
+
+1042
+00:50:11,030 --> 00:50:12,304
+Ken Wheeler: Um, which is bananas.
+
+1043
+00:50:12,304 --> 00:50:17,140
+Ken Wheeler: You, you write a game one time and you get it for free on the web,
+
+1044
+00:50:17,350 --> 00:50:18,980
+Ken Wheeler: uh, mobile devices, and your desktop.
+
+1045
+00:50:19,310 --> 00:50:23,640
+Michael Jackson: So, uh, didn't Jared Forsyth do a game in that?
+
+1046
+00:50:23,770 --> 00:50:24,420
+Ken Wheeler: He did too.
+
+1047
+00:50:25,230 --> 00:50:28,850
+Michael Jackson: Yeah, it was like a game with like a ship flying around.
+
+1048
+00:50:29,400 --> 00:50:31,890
+Michael Jackson: I thought I saw, but that- yeah, that's really cool.
+
+1049
+00:50:32,240 --> 00:50:33,410
+Ken Wheeler: I did throw rocks too.
+
+1050
+00:50:34,130 --> 00:50:37,570
+Michael Jackson: Yeah, and he, and he published the game on iOS and on Android,
+
+1051
+00:50:37,570 --> 00:50:39,970
+Michael Jackson: and you could play it on the desktop as well. Well, cool.
+
+1052
+00:50:39,970 --> 00:50:43,300
+Michael Jackson: Well, Ken, we have gone for almost an hour now,
+
+1053
+00:50:43,300 --> 00:50:44,990
+Michael Jackson: which I think is the longest we've gone.
+
+1054
+00:50:45,230 --> 00:50:45,548
+Ken Wheeler: Wow.
+
+1055
+00:50:45,548 --> 00:50:48,497
+Michael Jackson: Or with anybody. So this is amazing.
+
+1056
+00:50:48,610 --> 00:50:50,190
+Michael Jackson: Thank you for sticking with us for so long,
+
+1057
+00:50:50,330 --> 00:50:52,100
+Ken Wheeler: dude. Thanks for having me for so long.
+
+1058
+00:50:52,600 --> 00:50:54,180
+Ken Wheeler: I'm usually thrown out at this point.
+
+1059
+00:50:54,640 --> 00:50:55,477
+Michael Jackson: Ken Wheeler, everybody.
+
+1060
+00:50:55,477 --> 00:50:57,824
+Michael Jackson: Thank you for— thank you for joining us on the React Podcast.
+
+1061
+00:50:57,824 --> 00:51:00,233
+Michael Jackson: Let's see, let's get your handles out here. What are we—
+
+1062
+00:51:00,233 --> 00:51:04,060
+Ken Wheeler: Ken_Wheeler on Twitter, Ken Wheeler on GitHub,
+
+1063
+00:51:04,230 --> 00:51:09,860
+Ken Wheeler: Ken Wheeler on MySpace, SexyBabyKitten5 on AOL Instant Messenger.
+
+1064
+00:51:09,860 --> 00:51:11,180
+Michael Jackson: No, you were not.
+
+1065
+00:51:13,810 --> 00:51:14,181
+Ken Wheeler: Yep.
+
+1066
+00:51:14,181 --> 00:51:17,030
+Michael Jackson: All right, Ken, thank you so much for joining us today,
+
+1067
+00:51:17,030 --> 00:51:19,990
+Michael Jackson: and, uh, we will see you all next week.
+
+1068
+00:51:20,060 --> 00:51:23,330
+Michael Jackson: On another uh episode of the React Podcast.
+
+1069
+00:51:23,330 --> 00:51:30,330
+Ken Wheeler: Holla!
