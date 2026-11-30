@@ -3,7 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import { episodePath, personPath, fmtDate, LINK_LABELS } from '../site.js';
 import * as LD from '../structured-data.js';
 const { show, env, person } = Astro.props;
-const links = Object.entries(LINK_LABELS).filter(([k]) => person.links[k]).map(([k, label]) => ({ label, url: person.links[k] }));
+// Profile links (egghead, YouTube, …) are listed here only, not in each episode's credits.
+const links = [
+  ...Object.entries(LINK_LABELS).filter(([k]) => person.links[k]).map(([k, label]) => ({ label, url: person.links[k] })),
+  ...(person.profileLinks || []).map((l) => ({ label: l.label, url: l.url })),
+];
 const ld = LD.personLd(show, person);
 const n = person.episodes.length;
 ---

@@ -1,7 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildFeed, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml } from '../src/feed.js';
+import { entitiesFromJson } from '../src/entities-json.js';
+import { composeNotes } from '../src/notes.js';
+import { buildFeed as build, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml } from '../src/feed.js';
 import { canonicalizeLinks, episodeUrl } from '../src/urls.js';
 import { metaDescription } from '../src/site.js';
 import { legacyRedirect } from '../src/redirects.js';
@@ -9,6 +11,8 @@ import { legacyRedirect } from '../src/redirects.js';
 const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));
 const eps = JSON.parse(readFileSync(new URL('../data/reactpodcast/episodes.json', import.meta.url)));
 const env = { ...show.environments.production, name: 'production' };
+const entities = entitiesFromJson(JSON.parse(readFileSync(new URL('../data/reactpodcast/entities.json', import.meta.url))));
+const buildFeed = (s, e, list, opts = {}) => build(s, e, list, { entities, ...opts });
 
 test('feed keeps every GUID, pubDate, title and duration verbatim', () => {
   const xml = buildFeed(show, env, eps);
@@ -193,7 +197,7 @@ test('feed item description and content:encoded stay under 4,000 characters', ()
   const xml = buildFeed(show, env, eps);
   const items = feedItemBodies(xml);
   assert.equal(items.length, eps.length);
-  const long = new Set([41, 46, 62, 64, 68, 69, 70, 71, 75, 76, 83, 85, 87, 98]);
+  const long = new Set([69, 83, 85, 87, 98]);
   let maxLen = 0;
   for (const item of items) {
     const src = eps.find((e) => e.number === item.number);
@@ -206,10 +210,10 @@ test('feed item description and content:encoded stay under 4,000 characters', ()
       const url = episodeUrl(env, src);
       assert.ok(item.description.includes(`Full show notes: <a href="${url}">${url}</a>`), `footer ${item.number}`);
       assert.ok(item.description.includes('Featuring') || /chantastic|Chantastic/.test(item.description), `names ${item.number}`);
-      // Source record is unchanged and still over the cap.
-      assert.ok((src.contentHtml || src.descriptionHtml).length >= FEED_NOTES_MAX, `source ${item.number} still full`);
+      // Source record is unchanged; the rendered notes are over the cap.
+      assert.ok(composeNotes(show, src.contentHtml || src.descriptionHtml, entities.get(src.guid)).length >= FEED_NOTES_MAX, `source ${item.number} still full`);
     } else {
-      const expected = cleanHtml(canonicalizeLinks(show, src.descriptionHtml));
+      const expected = cleanHtml(canonicalizeLinks(show, composeNotes(show, src.descriptionHtml, entities.get(src.guid))));
       assert.equal(item.description, expected, `short description ${item.number} is unchanged`);
       assert.equal(item.description.includes('Full show notes:'), false);
     }

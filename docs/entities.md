@@ -17,17 +17,35 @@ Hosts, guests and sponsors are entities in D1 (`migrations/0002_entities.sql`). 
 - `episode_terms (show_id, episode_guid, term, note)` (0005): per-episode transcription seed terms that are not
   a person, alias or sponsor.
 
-## Notes rendered from entities (in progress)
-Goal: a person's or sponsor's name/links/CTA are edited once and every episode page and feed item follows.
-`src/notes.js` is the one renderer for episode-page notes and the feed's `<description>` / `<content:encoded>`.
-Until `shows/<id>.json` sets `"notesFromEntities": true` it returns the stored notes unchanged (byte-identical
-output). With the flag on it replaces the stored Featuring section with a list generated from `episode_people` +
-`person_links` + `person_profile_links`, and stored sponsor reads with each sponsor's CTA; all other notes
-content is untouched and the feed's 4,000-character trim still applies.
-`node scripts/entities-dry-run.mjs reactpodcast` writes `data/reactpodcast/entities-review.csv`: every link,
-name, credit and sponsor change the switch would make, with the decision behind it (`decided_by`) or
-`needs_chan=yes`. Steps: PR A (schema 0005, renderer behind the flag, dry run), PR B (done: profile links via
-`entities-overrides.json` `profileLinks`, aliases, ep 27 role, CTAs via `sponsor-ctas.json`, display name `chantastic`), PR C (strip stored blocks, turn the flag on), PR D (`podcast:person`), PR E (seed terms).
+## Notes rendered from entities (on since PR C)
+A person's or sponsor's name/links/CTA are edited once and every episode page and feed item follows.
+`src/notes.js` is the one renderer for episode-page notes and the feed's `<description>` / `<content:encoded>`;
+`shows/reactpodcast.json` sets `"notesFromEntities": true`.
+
+- **Stored notes carry no credits or sponsor reads.** `node scripts/strip-entity-notes.mjs reactpodcast`
+  (src/notes-strip.js) removed them from `episodes.json` and left `<!--featuring-->` / `<!--sponsors-->` slots
+  where they were; `data/reactpodcast/notes-strip-log.json` lists every removal. It is idempotent; re-run it
+  after any re-import or `normalize-episode-data.py`, then seed D1. The notes test fails if a record still
+  carries credits.
+- **Credits** = `episode_people` (guests by position, then hosts) + `person_links` (Twitter / GitHub / Website;
+  a medium.com / codepen.io website keeps that label). Content that sat under the old Featuring heading after
+  the credit lines (ep 67 project lists, ep 85 course plug, eps 117-123 Discord notes) stays in place.
+- **Profile links** (`person_profile_links`: egghead, YouTube, Instagram, …) are shown on the person page (and
+  its JSON-LD `sameAs`) only, not in each episode's credits.
+- **Company / organisation links** that were in credit lines (palmer.net, Fullstack React, Accessible360, Fix My
+  Churn, Level Up Tutorials, CodeNewbie, Codeland, chromatic) are now items at the top of the episode's Links
+  list ("Jared Palmer — Consultancy"); ep 52 got a Links section for it.
+- **Sponsors**: one normalized CTA per sponsor (`sponsors.cta`, `cta_url`, approved by Chan 2026-11-29),
+  rendered where the reads were. Non-sponsor items in a Sponsors section stay (ep 66 React Day Berlin
+  discount; ep 114 Amazon Associate disclosure); ep 44's Manning discount is its own section.
+- Without slots (new episodes), credits go before the first `<h2>` and sponsors at the end. `buildFeed` throws
+  if the flag is on and no entities are passed (`src/entities.js` notesEntities for D1,
+  `src/entities-json.js` for offline builds).
+
+`data/reactpodcast/entities-review.csv` is the pre-switch review (PR A/B dry run) with the decision behind each
+change. Steps: PR A (schema 0005, renderer behind the flag), PR B (profile links, aliases, ep 27 role, CTAs,
+display name `chantastic`), PR C (done: stored blocks stripped, flag on), PR D (`podcast:person`), PR E (seed
+terms).
 
 Migration 0005 also adds triggers: any change to people, person_links, person_profile_links, episode_people,
 sponsors or episode_sponsors touches `episodes.updated_at` for the affected episodes, so the feed's

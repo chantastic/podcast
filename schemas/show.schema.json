@@ -289,6 +289,10 @@
     "authorPerson": {
       "$ref": "defs.schema.json#/$defs/slug",
       "description": "people.slug of show.author, for JSON-LD (the feed keeps show.author as text)"
+    },
+    "notesFromEntities": {
+      "type": "boolean",
+      "description": "render episode credits and sponsor blocks from entities (src/notes.js)"
     }
   }
 }

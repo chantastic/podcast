@@ -1,15 +1,21 @@
 // Show notes for an episode page and the feed's <description> / <content:encoded>, from ONE place.
 //
-// Stored notes (episodes.content_html / description_html) still carry their own copy of the "Featuring"
-// credits and the sponsor reads. They are moving into entities (docs/entities.md): people + person_links +
-// person_profile_links for credits, sponsors.cta for sponsor blocks, so a name or link is changed once.
+// Credits ("Featuring") and sponsor reads live in entities (docs/entities.md): people + person_links for
+// credits, sponsors.cta for sponsor blocks, so a name or link is changed once. The stored notes
+// (episodes.content_html / description_html) no longer carry them; scripts/strip-entity-notes.mjs removed
+// them and left two slots where they were:
+//   <!--featuring-->  where the Featuring list goes (else: before the first <h2>),
+//   <!--sponsors-->   where the sponsor blocks go (else: appended as a Sponsors section).
 //
 // Until a show sets `notesFromEntities: true` (shows/<id>.json), composeNotes returns the stored HTML
-// unchanged, so pages and feed are byte-identical to the stored notes. With the flag on it:
-//   1. removes the stored <h2>Featuring</h2> section and every stored sponsor block whose sponsor has a CTA,
-//   2. inserts a generated Featuring list (guests by position, then hosts) before the first <h2>,
-//   3. appends a generated Sponsors section (one normalized CTA per sponsor).
+// unchanged. With the flag on it fills the slots with a generated Featuring list (guests by position, then
+// hosts; Twitter / GitHub / Website only, profile links stay on person pages) and one normalized CTA per
+// sponsor. Notes without slots get the list before their first <h2> and the sponsors at the end (nothing
+// stored is ever removed at render time; scripts/strip-entity-notes.mjs --check guards that notes are stripped).
 // The feed then applies its usual cleanHtml / canonicalizeLinks / 4,000-character trim to the result.
+
+export const FEATURING_SLOT = '<!--featuring-->';
+export const SPONSORS_SLOT = '<!--sponsors-->';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const H2 = /<h2[^>]*>([\s\S]*?)<\/h2>/gi;
@@ -32,8 +38,8 @@ export function h2Sections(html) {
   const marks = [...html.matchAll(H2)].map((m) => ({ start: m.index, headEnd: m.index + m[0].length, title: text(m[1]) }));
   return marks.map((m, i) => ({ ...m, end: i + 1 < marks.length ? marks[i + 1].start : html.length }));
 }
-const isFeaturing = (t) => /^featuring\b/i.test(t);
-const isSponsors = (t) => /^spons[eo]r/i.test(t);
+export const isFeaturing = (t) => /^featuring\b/i.test(t);
+export const isSponsors = (t) => /^spons[eo]r/i.test(t);
 
 // <h3>Name</h3>… blocks inside a Sponsors section: [{ start, end, name }] (offsets into html).
 export function sponsorBlocks(html, section) {
@@ -63,16 +69,15 @@ export function matchSponsor(block, blockHtml, sponsors) {
 }
 const namedIn = (blockHtml, s) => new RegExp(`\\b${s.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(text(blockHtml));
 
+export const namedInText = namedIn;
 export const sponsorMentions = (blockHtml, sponsors) => sponsors.filter((s) => { const h = hostOf(s.url); return (h && blockHtml.includes(h)) || namedIn(blockHtml, s); }).length;
 
 export function creditsHtml(people) {
   if (!people?.length) return '';
   const ordered = [...people.filter((p) => p.role !== 'host'), ...people.filter((p) => p.role === 'host')];
   const li = ordered.map((p) => {
-    const links = [
-      ...LINK_ORDER.filter((k) => p.links?.[k]).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`),
-      ...(p.profileLinks || []).map((l) => `<a href="${esc(l.url)}">${esc(l.label)}</a>`),
-    ];
+    // Profile links (egghead, YouTube, …) are shown on the person page only, not in every episode's credits.
+    const links = LINK_ORDER.filter((k) => p.links?.[k]).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
     return `<li>${esc(p.name)}${links.length ? ` — ${links.join(', ')}` : ''}</li>`;
   });
   return `<h2>Featuring</h2>\n<ul>\n${li.join('\n')}\n</ul>\n`;
@@ -84,41 +89,34 @@ export function sponsorCtaHtml(s) {
   return `<h3>${esc(s.name)}</h3>\n<p>${esc(s.cta)}${url ? ` <a href="${esc(url)}">${esc(linkText(url))}</a>` : ''}</p>\n`;
 }
 
-// Stored notes with the Featuring section and the blocks of `ctaSponsors` removed.
-export function stripEntityBlocks(html, ctaSponsors = []) {
-  const cuts = [];
-  for (const s of h2Sections(html)) {
-    if (isFeaturing(s.title)) cuts.push([s.start, s.end]);
-    else if (isSponsors(s.title)) {
-      const blocks = sponsorBlocks(html, s);
-      // An untitled block that mentions more than one sponsor is never dropped (it would take the others with it).
-      const drop = blocks.filter((b) => matchSponsor(b, html.slice(b.start, b.end), ctaSponsors)
-        && !(b.untitled && sponsorMentions(html.slice(b.start, b.end), ctaSponsors) > 1));
-      if (drop.length && drop.length === blocks.length && !html.slice(s.headEnd, blocks[0].start).trim()) cuts.push([s.start, s.end]);
-      else for (const b of drop) cuts.push([b.start, b.end]);
-    }
-  }
-  let out = html;
-  for (const [a, b] of cuts.sort((x, y) => y[0] - x[0])) out = out.slice(0, a) + out.slice(b);
-  return out;
-}
-
-// people: [{ name, role, links: {x, github, website}, profileLinks: [{url, label}] }] in position order.
+// people: [{ name, role, links: {x, github, website} }] in position order.
 // sponsors: [{ name, url, cta, cta_url }]; only sponsors with a cta are rendered from the entity.
 export function composeNotes(show, html, { people = [], sponsors = [] } = {}) {
   if (!html || !notesFromEntities(show)) return html;
-  const withCta = sponsors.filter((s) => s.cta);
-  let body = stripEntityBlocks(html, withCta);
-  const blocks = withCta.map(sponsorCtaHtml).join('');
-  // A stored Sponsors section that still has reads (sponsors without a CTA) takes the generated blocks.
-  const kept = h2Sections(body).find((s) => isSponsors(s.title));
-  if (kept && blocks) body = body.slice(0, kept.end).replace(/\s+$/, '') + '\n' + blocks.replace(/\n$/, '') + body.slice(kept.end);
-  const credits = creditsHtml(people);
-  const first = h2Sections(body)[0];
-  const at = first ? first.start : body.length;
-  const head = body.slice(0, at), tail = body.slice(at);
-  const sep = head && !/\n$/.test(head) && credits ? '\n' : '';
-  const sponsorSection = withCta.length && !kept ? `<h2>Sponsors</h2>\n${blocks}` : '';
-  return rtrimNl(head + sep + credits + tail) + (sponsorSection ? `\n${sponsorSection}` : '');
+  return fillSlots(html, people, sponsors.filter((s) => s.cta));
 }
 const rtrimNl = (s) => s.replace(/\s+$/, '');
+
+function fillSlots(html, people, withCta) {
+  const blocks = withCta.map(sponsorCtaHtml).join('');
+  let out = html;
+  const si = out.indexOf(SPONSORS_SLOT);
+  if (si >= 0) {
+    const inSection = h2Sections(out).some((s) => isSponsors(s.title) && s.start < si && si < s.end);
+    out = out.slice(0, si) + (blocks ? (inSection ? blocks : `<h2>Sponsors</h2>\n${blocks}`) : '') + out.slice(si + SPONSORS_SLOT.length);
+  } else if (blocks) {
+    const kept = h2Sections(out).find((s) => isSponsors(s.title));
+    out = kept ? out.slice(0, kept.end).replace(/\s+$/, '') + '\n' + blocks + out.slice(kept.end)
+      : rtrimNl(out) + `\n<h2>Sponsors</h2>\n${blocks}`;
+  }
+  const credits = creditsHtml(people);
+  const fi = out.indexOf(FEATURING_SLOT);
+  if (fi >= 0) out = out.slice(0, fi) + credits + out.slice(fi + FEATURING_SLOT.length);
+  else if (credits) {
+    const first = h2Sections(out)[0];
+    const at = first ? first.start : out.length;
+    const head = out.slice(0, at);
+    out = head + (head && !/\n$/.test(head) ? '\n' : '') + credits + out.slice(at);
+  }
+  return rtrimNl(out);
+}

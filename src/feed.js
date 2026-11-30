@@ -1,6 +1,6 @@
 import { esc, cdata } from './xml.js';
 import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks } from './urls.js';
-import { composeNotes } from './notes.js';
+import { composeNotes, notesFromEntities } from './notes.js';
 import { transcriptMediaKey } from './transcripts.js';
 
 // RFC 2822 UTC, matching existing <lastBuildDate> style. HTTP Last-Modified uses GMT (toUTCString).
@@ -183,6 +183,8 @@ function feedItemNotes(show, env, episode, html, entities) {
 // from the stored episode records; never regenerate them.
 // `entities` (Map guid -> { people, sponsors }) is only needed when the show renders notes from entities.
 export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {}) {
+  // Stored notes no longer carry credits or sponsor reads; building without entities would drop them.
+  if (notesFromEntities(show) && !entities) throw new Error('buildFeed: show renders notes from entities; pass { entities }');
   const self = feedUrl(show, env);
   const eps = [...episodes].sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
   const showImg = imageUrl(show, env);
