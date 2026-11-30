@@ -277,6 +277,14 @@ describe('speakers and comparison', () => {
     const r2 = nameSpeakersFromPeople(segs.map((s) => (s.start_ms === 940000 ? { ...s, text: 'We also have two awesome friends of mine.' } : s)), people);
     assert.deepEqual(r2.matches.C, { name: 'chantastic', slug: 'chantastic', by: 'the one person and the one voice left' });
   });
+  test('no host introduction and three or more voices: nobody is guessed to be the host', () => {
+    const segs = say([['A', 7000, 'The sounds of React.', 40000], ['B', 50000, 'We are here with the whole team.', 900000], ['C', 960000, 'Happy to be here.', 500000], ['A', 1470000, 'I have been writing docs.', 300000]]);
+    const r = nameSpeakersFromPeople(segs, [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }, { slug: 'sophie-alpert', name: 'Sophie Alpert', role: 'guest' }]);
+    assert.deepEqual(r.speakerMap, { A: 'Speaker A', B: 'Speaker B', C: 'Speaker C' });
+    assert.match(r.doubts[0], /no introduction in the first 3 min and 3 voices; not named/);
+    const two = nameSpeakersFromPeople(segs.filter((s) => s.speaker !== 'C'), [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }]);
+    assert.deepEqual(two.speakerMap, { A: 'Michael Jackson', B: 'Dan Abramov' }, 'two voices: the first speaker is still taken as host, with a doubt');
+  });
   test('a guest who introduces himself is named; "this is James\'s project" names nobody; two unknown voices stay unnamed', () => {
     const dan = nameSpeakersFromPeople(say([['A', 0, 'I am your host, Michael Jackson. This is Dan\'s big week.', 20000], ['B', 36000, "Hi everyone, I'm Dan. I work on React.", 900000], ['C', 940000, 'And I work on it too.', 800000]]),
       [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }, { slug: 'andrew-clark', name: 'Andrew Clark', role: 'guest' }, { slug: 'sophie-alpert', name: 'Sophie Alpert', role: 'guest' }]);
@@ -398,6 +406,10 @@ describe('caption cues (sentence-level, from the word list)', () => {
     assert.ok(cues.length >= 3 && cues.every((c) => c.text.length <= 84 && !c.exact));
     assert.equal(cues[0].start_ms, 10000); assert.equal(cues[cues.length - 1].end_ms, t.end_ms);
     assert.equal(cues.map((c) => c.text).join(' '), LONG);
+  });
+  test('one word stretched past the limit still ends at 7 seconds', () => {
+    const t = { id: 0, speaker: 'A', speaker_name: 'Ken', start_ms: 3083330, end_ms: 3098210, text: 'Holla!', words: [{ text: 'Holla!', start: 3083330, end: 3098210 }] };
+    assert.deepEqual(toCues([t]).map((c) => [c.text, c.start_ms, c.end_ms]), [['Holla!', 3083330, 3090330]]);
   });
   test('rendered WebVTT keeps the speaker voice tag on every cue', () => {
     const vtt = renderVtt(toCues([turn(0, 'A', 0, 'Welcome to the show. How are you doing today my friend?')]));

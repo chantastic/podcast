@@ -37,10 +37,13 @@ export function nameSpeakersFromPeople(segments, people = [], { introMs = 180000
     const names = spoken(host).map((n) => esc(n.toLowerCase())).join('|');
     const said = new RegExp(`\\b(?:(?:i'm|i am|this is|my name is)(?:,?\\s+your host,?)?|your host,?)\\s+${TITLE}(?:${names})\\b`, 'i');
     const intro = segments.find((s) => s.start_ms <= introMs && said.test(s.text));
-    const label = intro?.speaker ?? segments[0]?.speaker;
+    // No introduction: with two voices the first speaker is the host often enough to say so (with a doubt). With three
+    // or more it is a guess, and a wrong name is worse than none: episode 27 opens with a clip of a guest.
+    const voices = labels.filter((l) => talk.get(l) >= 30000).length;
+    const label = intro?.speaker ?? (voices <= 2 ? segments[0]?.speaker : null);
     if (label != null) take(label, host, intro ? 'host introduction' : 'first segment');
     if (intro) introAt = intro.start_ms;
-    else doubts.push(`host ${host.name}: no "I'm ${host.name}" in the first ${introMs / 60000} min; took the first speaker`);
+    else doubts.push(label != null ? `host ${host.name}: no "I'm ${host.name}" in the first ${introMs / 60000} min; took the first speaker` : `host ${host.name}: no introduction in the first ${introMs / 60000} min and ${voices} voices; not named`);
   }
   // A short read before the host's introduction, given its own label by the recogniser.
   const opening = labels.find((l) => !map[l] && introAt != null && turns.get(l) <= 2 && talk.get(l) < 60000 && segments.filter((s) => s.speaker === l).every((s) => s.start_ms < introAt) && segments.some((s) => s.speaker === l && /brought to you by|sponsor/i.test(s.text)));
