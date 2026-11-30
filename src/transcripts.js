@@ -39,14 +39,31 @@ export const esc = (s) => String(s ?? '')
   .replace(/"/g, '&quot;');
 
 // Named speakers with a people.slug link to /people/<slug>. Generic labels, Sponsor and Promo stay plain text.
+// The page reads by speaker: consecutive segments from the same speaker are one turn, whatever size the stored
+// segments are. When they are caption-sized (a sentence each), a turn is their text run together; a long turn is
+// broken into paragraphs of about PAGE_PARAGRAPH characters, at a segment boundary. Each paragraph keeps a timestamp
+// to seek to; the speaker's name is on the first paragraph of the turn only. Captions (VTT, SRT) are not affected.
+export const PAGE_PARAGRAPH = 700;
 export function renderTranscriptHtml(segments, { speakers = [] } = {}) {
   const slugs = new Map((speakers || []).map((s) => [s.label, s.slug]));
-  const parts = (segments || []).map((seg) => {
-    const name = seg.speaker_name || `Speaker ${seg.speaker || ''}`.trim();
-    const slug = slugs.get(seg.speaker);
-    const who = slug ? `<a href="/people/${esc(slug)}">${esc(name)}</a>` : esc(name);
-    return `<p><a class="t" href="${timestampHash(seg.start_ms)}">[${clockTime(seg.start_ms)}]</a> ${who}: ${esc(seg.text)}</p>`;
-  });
+  const key = (seg) => seg.speaker ?? seg.speaker_name ?? '';
+  const parts = [];
+  let prev = null, para = null;
+  const flush = () => { if (para) parts.push(`<p${para.cont ? ' class="cont"' : ''}><a class="t" href="${timestampHash(para.start)}">[${clockTime(para.start)}]</a> ${para.who}${esc(para.text.join(' '))}</p>`); para = null; };
+  for (const seg of segments || []) {
+    const text = String(seg.text ?? '').trim();
+    const same = prev != null && key(seg) === prev;
+    const full = para && para.text.join(' ').length + text.length + 1 > PAGE_PARAGRAPH;
+    if (!same || full || !para) {
+      flush();
+      const name = seg.speaker_name || `Speaker ${seg.speaker || ''}`.trim();
+      const slug = slugs.get(seg.speaker);
+      para = { start: seg.start_ms, cont: same, who: same ? '' : `${slug ? `<a href="/people/${esc(slug)}">${esc(name)}</a>` : esc(name)}: `, text: [] };
+    }
+    para.text.push(text);
+    prev = key(seg);
+  }
+  flush();
   return `<div class="transcript">\n${parts.join('\n')}\n</div>`;
 }
 

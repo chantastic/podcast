@@ -20,6 +20,27 @@ export async function episodePeople(db, showId, guid) {
   return results.map((r) => ({ ...r, links: links[r.slug] || {} }));
 }
 
+// Other episodes this episode's guests were guests on: [{ slug, name, episodes: [{ number, title, slug, publishedAt }] }],
+// guests in page order, each one's episodes newest first. Guests with no other episode are left out. Hosts are not
+// listed: "more with the host" is every episode.
+export async function episodeRelated(db, showId, guid) {
+  const { results } = await db.prepare(
+    `SELECT p.slug AS personSlug, p.name AS personName, ${EP}
+     FROM episode_people here JOIN episode_people other ON other.show_id = here.show_id AND other.person_slug = here.person_slug
+       AND other.role = 'guest' AND other.episode_guid != here.episode_guid
+     JOIN episodes e ON e.show_id = other.show_id AND e.guid = other.episode_guid
+     JOIN people p ON p.slug = here.person_slug
+     WHERE here.show_id = ? AND here.episode_guid = ? AND here.role = 'guest'
+     ORDER BY here.position, p.name, e.published_at DESC`).bind(showId, guid).all();
+  const out = [];
+  for (const r of results) {
+    let g = out.find((x) => x.slug === r.personSlug);
+    if (!g) out.push(g = { slug: r.personSlug, name: r.personName, episodes: [] });
+    g.episodes.push({ number: r.number, title: r.title, slug: r.slug, publishedAt: r.publishedAt, duration: r.duration });
+  }
+  return out;
+}
+
 export async function episodeSponsors(db, showId, guid) {
   const { results } = await db.prepare(
     `SELECT s.slug, s.name, s.url FROM episode_sponsors es JOIN sponsors s ON s.slug = es.sponsor_slug
