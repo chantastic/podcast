@@ -30,3 +30,16 @@ test('segments that are already one per turn render as before', () => {
   assert.equal(paras(html).length, 2);
   assert.match(paras(html)[0], /^<p><a class="t" href="#t=00:06">\[00:00:06\]<\/a> Michael Jackson: x{2000}<\/p>$/);
 });
+
+// The grouping is for reading on the page only. Anything played along with the audio keeps one entry per sentence.
+test('captions keep one cue per stored sentence; only the page groups them', async () => {
+  const { renderWebVtt, renderSrt } = await import('../src/transcripts.js');
+  const { renderPodcastJson } = await import('../src/transcription/exporters.js');
+  const segs = [seg('B', 'Sara Vieira', 422000, 'Uh, yeah, at the beginning we were using Redux, then we changed to, uh, Apollo.'), seg('B', 'Sara Vieira', 425000, "And I've actually never used Relay in my life."),
+    seg('B', 'Sara Vieira', 428000, "I have no idea if it's actually better, worse, just different, interesting. No idea."), seg('B', 'Sara Vieira', 435000, "I've only used Apollo."), seg('A', 'chantastic', 446000, "We aren't. So sad.")];
+  assert.equal(paras(renderTranscriptHtml(segs)).length, 2, 'page: one paragraph per speaker turn');
+  assert.equal(renderWebVtt(segs).match(/ --> /g).length, 5, 'vtt: one cue per sentence');
+  assert.equal(renderSrt(segs).match(/ --> /g).length, 5, 'srt: one cue per sentence');
+  assert.equal(JSON.parse(renderPodcastJson(segs)).segments.length, 5, 'podcast json: one segment per sentence');
+  assert.match(renderWebVtt(segs), /00:07:05\.000 --> 00:07:07\.000\n<v Sara Vieira>And I've actually never used Relay in my life\./);
+});
