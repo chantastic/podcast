@@ -11,27 +11,15 @@
 //              the correction model, reading the sentence, may.
 //   variants   other spellings that always mean this term (matched whole, any casing).
 //
-// Two levels: TECH below is shared by every show; a show adds its own in shows/transcription/<show>.json "dictionary".
+// Two levels: TECH below is shared by every show and stays small; a show adds its own field's terms in
+// shows/transcription/<show>.json "dictionary".
 export const TECH = [
-  { term: 'GitHub' }, { term: 'GitLab' }, { term: 'JavaScript' }, { term: 'TypeScript' }, { term: 'CoffeeScript' }, { term: 'ReasonML' },
-  { term: 'OCaml' }, { term: 'GraphQL' }, { term: 'PostgreSQL' }, { term: 'MySQL' }, { term: 'MongoDB' }, { term: 'WebAssembly' },
-  { term: 'MobX' }, { term: 'XState' }, { term: 'Redux' }, { term: 'RxJS' }, { term: 'jQuery' }, { term: 'JSX' }, { term: 'ESLint' },
-  { term: 'CodeSandbox' }, { term: 'CodePen' }, { term: 'Popmotion' }, { term: 'RedwoodJS' }, { term: 'Webflow' }, { term: 'Firefox' },
-  { term: 'macOS' }, { term: 'iOS' }, { term: 'YouTube' }, { term: 'LinkedIn' }, { term: 'WordPress' }, { term: 'DevTools' },
-  { term: 'npm' }, { term: 'webpack' }, { term: 'JAMstack' }, { term: 'left-pad', variants: ['leftpad'] },
-  // The recogniser writes the symbol and then says it again.
-  { term: 'C#', variants: ['C# sharp'] }, { term: 'F#', variants: ['F# sharp'] },
-  // From batch 1 (episodes 1-10).
-  { term: 'stylis' }, { term: 'unpkg' }, { term: 'Prepack' }, { term: 'ReactXP' }, { term: 'Thinkmill' }, { term: 'WebpackBin' },
-  { term: '6to5', variants: ['sixtofive', 'six to five', '6 to 5'] }, { term: 'MobX-State-Tree', variants: ['MobX State Tree', 'MobXState tree'] },
-  { term: 'Lodash', variants: ['low-dash', 'lo-dash', 'lowdash'] },
-  { term: 'Node.js', variants: ['NodeJS'] }, { term: 'Next.js', variants: ['NextJS'] }, { term: 'Vue.js', variants: ['VueJS'] },
-  { term: 'React Native' }, { term: 'React Router' }, { term: 'Create React App' }, { term: 'Visual Studio Code' }, { term: 'VS Code', variants: ['VSCode'] },
+  // Kept short on purpose: names any show might say, whatever its subject. A show's own field (frameworks, tools,
+  // companies, people) goes in that show's "dictionary", not here.
+  { term: 'GitHub' }, { term: 'JavaScript' }, { term: 'TypeScript' }, { term: 'YouTube' }, { term: 'LinkedIn' }, { term: 'WordPress' },
+  { term: 'macOS' }, { term: 'iOS' },
   // Also ordinary words: left to the model.
-  ...['React', 'Elm', 'Flow', 'Relay', 'Remix', 'Yarn', 'Jest', 'Cypress', 'Babel', 'Gatsby', 'Ember', 'Angular', 'Apollo', 'Storybook', 'Prettier',
-    'Deno', 'Svelte', 'Vue', 'Immer', 'Rust', 'Swift', 'Python', 'Ruby', 'Java', 'Go', 'Suspense', 'Hooks', 'Netlify', 'Vercel', 'Figma', 'Sketch',
-    'Twitter', 'Slack', 'Chrome', 'Safari', 'Windows', 'Linux', 'Docker', 'Kubernetes', 'Rails', 'Django', 'Express', 'Parcel', 'Rollup',
-    'glamor', 'Emotion', 'Zeit', 'Cerebral', 'Sass', 'classnames'].map((term) => ({ term, ambiguous: true })),
+  ...['Twitter', 'Slack', 'Chrome', 'Safari', 'Windows', 'Linux'].map((term) => ({ term, ambiguous: true })),
 ];
 
 const coreOf = (w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}#+]+$/gu, '');
