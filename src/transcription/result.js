@@ -74,4 +74,5 @@ export function renderMarkdown({ title, segments }) {
   return `# ${title}\n\n${segments.map((s) => `**[${clockTime(s.start_ms)}] ${s.speaker_name}:** ${s.text}`).join('\n\n')}\n`;
 }
 
-export const renderVtt = (segments) => renderWebVtt(segments);
+// Takes cues (toCues in ./cues.js), one WebVTT cue each. Speaker turns go to the page, not to caption files.
+export const renderVtt = (cues) => renderWebVtt(cues);

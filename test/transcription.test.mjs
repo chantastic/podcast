@@ -6,7 +6,8 @@ import { buildSeeds, fingerprint, canonicalJson, estimateUsd, notesLinks, isProp
 import { inputsFromData, loadInputsD1 } from '../src/transcription/inputs.js';
 import { requestBody } from '../src/transcription/assemblyai.js';
 import { submitRun, syncRun } from '../src/transcription/run.js';
-import { nameSpeakers, nameSpeakersFromPeople, toSegments } from '../src/transcription/result.js';
+import { nameSpeakers, nameSpeakersFromPeople, toSegments, renderVtt } from '../src/transcription/result.js';
+import { toCues } from '../src/transcription/cues.js';
 import { validateEdit, evidenceTokens, evidenceText, chunkSegments, wordSegments, applyPins, runStageB, runStageC, budgetFor, parseOutput, tokenCostUsd } from '../src/transcription/correct.js';
 import { runChecks } from '../src/transcription/checks.js';
 import * as store from '../src/transcription/store.js';
@@ -316,6 +317,53 @@ const SEGS = () => [
   { id: 0, start_ms: 0, end_ms: 4000, speaker: 'A', text: "I'm Chantastic. I work at Men Dix", words: ["I'm", 'Chantastic.', 'I', 'work', 'at', 'Men', 'Dix'].map((t, i) => ({ text: t, start: i * 500, confidence: i === 5 ? 0.4 : 0.95 })) },
   { id: 1, start_ms: 4000, end_ms: 9000, speaker: 'B', text: 'We use Reducers, and the bat shed.', words: ['We', 'use', 'Reducers,', 'and', 'the', 'bat', 'shed.'].map((t, i) => ({ text: t, start: 4000 + i * 500, confidence: i === 5 ? 0.3 : 0.95 })) },
 ];
+// ---------- caption cues ----------
+const turn = (id, speaker, startMs, text, msPerWord = 400) => {
+  const toks = text.split(' ');
+  return { id, speaker, speaker_name: `Name ${speaker}`, start_ms: startMs, end_ms: startMs + toks.length * msPerWord, text, words: toks.map((t, i) => ({ text: t, start: startMs + i * msPerWord, end: startMs + (i + 1) * msPerWord - 50, confidence: 0.9 })) };
+};
+describe('caption cues (sentence-level, from the word list)', () => {
+  const LONG = 'So the thing that I keep coming back to, when people ask me about state, is that you almost never need a library for it, because the platform already gives you most of what you want and the rest is small.';
+  test('one cue per sentence, timed from its first and last word; never across a speaker change', () => {
+    const cues = toCues([turn(0, 'A', 0, "Welcome to the show. I'm Chantastic. How are you doing today?"), turn(1, 'B', 6000, 'Doing really well, thanks. Happy to be here with you.')]);
+    assert.deepEqual(cues.map((c) => [c.speaker, c.text]), [['A', "Welcome to the show. I'm Chantastic."], ['A', 'How are you doing today?'], ['B', 'Doing really well, thanks.'], ['B', 'Happy to be here with you.']]);
+    assert.deepEqual([cues[0].start_ms, cues[0].end_ms], [0, 2350]); // "I'm Chantastic." is under a second, so it joins the sentence before it
+    assert.deepEqual(cues.map((c) => c.segment), [0, 0, 1, 1]);
+    assert.ok(cues.every((c) => c.speaker_name === `Name ${c.speaker}` && c.exact));
+  });
+  test('a long sentence is split to 84 characters and 7 seconds, at a clause mark when one is near the middle', () => {
+    const cues = toCues([turn(0, 'A', 0, LONG)]);
+    assert.ok(cues.length >= 3);
+    for (const c of cues) { assert.ok(c.text.length <= 84, c.text); assert.ok(c.end_ms - c.start_ms <= 7000); }
+    assert.equal(cues.map((c) => c.text).join(' '), LONG, 'no word lost or reordered');
+    assert.ok(cues.slice(0, -1).some((c) => /,$/.test(c.text)), 'breaks at a comma');
+    for (let i = 1; i < cues.length; i++) assert.ok(cues[i].start_ms >= cues[i - 1].end_ms);
+    const slow = toCues([turn(0, 'A', 0, 'One two three four five six seven eight nine ten.', 1000)]);
+    assert.ok(slow.length >= 2 && slow.every((c) => c.end_ms - c.start_ms <= 7000));
+  });
+  test('cues under a second join a neighbour in the same turn, and never the next speaker', () => {
+    const cues = toCues([turn(0, 'A', 0, 'Yeah. Totally. That is exactly how I think about it.'), turn(1, 'B', 5000, 'Right.')]);
+    assert.deepEqual(cues.map((c) => c.text), ['Yeah. Totally. That is exactly how I think about it.', 'Right.']);
+    assert.equal(cues[1].speaker, 'B');
+  });
+  test('initials and abbreviations do not end a sentence', () => {
+    const cues = toCues([turn(0, 'A', 0, 'My guest today is Kent C. Dodds from Utah. We compare React vs. Vue in depth.')]);
+    assert.deepEqual(cues.map((c) => c.text), ['My guest today is Kent C. Dodds from Utah.', 'We compare React vs. Vue in depth.']);
+  });
+  test('a turn without aligned words still gets short cues, with times spread by length', () => {
+    const t = { ...turn(0, 'A', 10000, LONG), words: null };
+    const cues = toCues([t]);
+    assert.ok(cues.length >= 3 && cues.every((c) => c.text.length <= 84 && !c.exact));
+    assert.equal(cues[0].start_ms, 10000); assert.equal(cues[cues.length - 1].end_ms, t.end_ms);
+    assert.equal(cues.map((c) => c.text).join(' '), LONG);
+  });
+  test('rendered WebVTT keeps the speaker voice tag on every cue', () => {
+    const vtt = renderVtt(toCues([turn(0, 'A', 0, 'Welcome to the show. How are you doing today my friend?')]));
+    assert.equal(vtt.match(/<v Name A>/g).length, 2);
+    assert.match(vtt, /00:00:00\.000 --> 00:00:01\.550\n<v Name A>Welcome to the show\./);
+  });
+});
+
 describe('stage B validation (code applies, model only proposes)', () => {
   const opts = (extra = {}) => ({ segs: SEGS(), chunk: { ids: [0, 1], context: [] }, seedTokens: evidenceTokens(['Mendix', 'MobX']), notesTokens: evidenceTokens(['Packt book']), threshold: 0.6, minModelKnowledge: 0.9, ...extra });
   const v = (e, o) => validateEdit({ confidence: 0.95, reason: 'r', ...e }, opts(o));
@@ -354,6 +402,19 @@ describe('stage B validation (code applies, model only proposes)', () => {
     assert.deepEqual(r.applied.map((x) => x.id), [1]);
     assert.deepEqual(r.stale.map((x) => [x.id, x.reason]), [[2, 'expected old text no longer matches']]);
     assert.equal(r.segs[0].start_ms, 0); assert.equal(r.segs[0].speaker, 'A');
+    // the word list stays lined up: "Mendix" takes the span of "Men Dix", the other words keep their times
+    assert.deepEqual(r.segs[0].words.map((w) => [w.text, w.start]), [["I'm", 0], ['Chantastic.', 500], ['I', 1000], ['work', 1500], ['at', 2000], ['Mendix', 2500]]);
+    assert.equal(r.segs[0].words[5].end, 4000);
+  });
+  test('a pin that changes the word count keeps real times for the rest of the turn', () => {
+    const r = applyPins(SEGS(), [{ id: 1, payload: { at: '0:05', old: 'the bat shed.', new: 'the batch, it shed.' }, who: 'chan', why: 'listened' }]);
+    const w = r.segs[1].words;
+    assert.equal(r.segs[1].text, 'We use Reducers, and the batch, it shed.');
+    assert.deepEqual(w.map((x) => x.text), r.segs[1].text.split(' '));
+    assert.deepEqual(w.slice(0, 4).map((x) => x.start), [4000, 4500, 5000, 5500]);
+    assert.equal(w[4].start, 6000); assert.equal(w[w.length - 1].end, 9000);
+    assert.ok(w.every((x, i) => !i || x.start >= w[i - 1].start));
+    assert.ok(toCues(r.segs).every((c) => c.exact));
   });
   test('checks: right / flagged / wrong', () => {
     const segs = SEGS();

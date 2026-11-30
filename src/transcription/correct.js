@@ -19,6 +19,7 @@ import { renderMarkdown, renderVtt, nameSpeakersFromPeople } from './result.js';
 import { soundsAlike } from './diff.js';
 import { clockTime } from '../transcripts.js';
 import * as store from './store.js';
+import { wordSegments, toCues, replaceInSegment } from './cues.js';
 
 export const PROMPT_VERSION = 'c1';
 const round4 = (n) => Math.round(n * 10000) / 10000;
@@ -37,16 +38,8 @@ export function evidenceText({ episode, people = [], sponsors = [], notesFromEnt
 }
 
 // ---------- segments ----------
-// Stage A raw -> segments with ids and words (aligned 1:1 with the segment text tokens).
-export function wordSegments(raw) {
-  return (raw.utterances || []).map((u, id) => {
-    const text = String(u.text || '').trim();
-    const toks = text.split(/\s+/);
-    const words = (u.words || []).map((w) => ({ text: w.text, start: w.start, end: w.end, confidence: w.confidence, speaker: w.speaker }));
-    const aligned = words.length === toks.length && words.every((w, i) => w.text === toks[i]);
-    return { id, start_ms: u.start, end_ms: u.end, speaker: u.speaker, text, words: aligned ? words : null };
-  });
-}
+// Speaker turns with ids and words: wordSegments in ./cues.js (re-exported here for existing callers).
+export { wordSegments };
 
 // ~chunkMinutes per chunk, split on segment boundaries; each chunk carries the previous chunk's last N segments as
 // read-only context.
@@ -306,7 +299,8 @@ export async function runStageB(io, ctx, { slug, version, model, input, force = 
 const parseAt = (at) => { if (at == null) return null; if (typeof at === 'number') return at; const p = String(at).split(':').map(Number); return p.reduce((a, x) => a * 60 + x, 0) * 1000; };
 // pins: [{ id, payload: { at, segment?, old, new }, who, why }]. Replaces `old` with `new` in the segment that
 // contains `at` (or the given segment id), only when `old` occurs exactly once there. Word counts may change here
-// (a human listened); word timings are kept for unchanged words, changed words keep the span of the words they replace.
+// (a human listened). The word list stays lined up with the text (replaceInSegment), so captions keep real word times:
+// unchanged words keep theirs, changed words share the span of the words they replace.
 export function applyPins(segs, pins) {
   const applied = [], stale = [];
   for (const p of pins) {
@@ -315,8 +309,7 @@ export function applyPins(segs, pins) {
     const s = segment != null ? segs[segment] : segs.find((x) => ms >= x.start_ms - 1000 && ms <= x.end_ms + 1000 && x.text.includes(old)) || segs.find((x) => ms >= x.start_ms && ms <= x.end_ms);
     const n = s ? s.text.split(old).length - 1 : 0;
     if (!s || n !== 1) { stale.push({ id: p.id, at: p.payload.at, old, new: neu, who: p.who, why: p.why, reason: !s ? 'no segment at that time' : n ? 'expected text occurs more than once' : 'expected old text no longer matches' }); continue; }
-    s.text = s.text.replace(old, neu);
-    s.words = null; // the word list no longer lines up with the text; captions render from text
+    replaceInSegment(s, old, neu);
     applied.push({ id: p.id, segment: s.id, at: p.payload.at, old, new: neu, who: p.who, why: p.why });
   }
   return { segs, applied, stale };
@@ -337,17 +330,19 @@ export async function runStageC(io, ctx, { slug, input, stageA, stageB, model, t
   const afterB = segs.map((s) => ({ ...s, words: s.words && s.words.map((w) => ({ ...w })) }));
   const pins = await store.fixes(io.db, show.id, slug, 'pin');
   const p = applyPins(segs, pins);
+  // One source, two shapes: `out` is speaker turns (page, markdown, html); `cues` is sentence-level captions (vtt).
   const out = p.segs.map(({ id, start_ms, end_ms, speaker, speaker_name, text }) => ({ id, start_ms, end_ms, speaker, speaker_name, text }));
-  const cKey = (await fingerprint({ b: stageB?.cacheKey || 'none', stageA: stageA.fingerprint, pins: pins.map((x) => [x.id, x.payload]), render: 'c1', speakers: named.speakerMap })).slice(0, 12);
+  const cues = toCues(p.segs, config.cues);
+  const cKey = (await fingerprint({ b: stageB?.cacheKey || 'none', stageA: stageA.fingerprint, pins: pins.map((x) => [x.id, x.payload]), render: 'c2', cues: config.cues || null, speakers: named.speakerMap })).slice(0, 12);
   const base = `${show.r2Prefix}transcripts/versions/${slug}/${stageA.version}.${model ? modelTag(model) : 'uncorrected'}.${cKey}`;
   const keys = { vtt: `${base}.vtt`, md: `${base}.md`, html: `${base}.html`, json: `${base}.json` };
-  await io.media.put(keys.vtt, renderVtt(out), 'text/vtt; charset=utf-8');
+  await io.media.put(keys.vtt, renderVtt(cues), 'text/vtt; charset=utf-8');
   await io.media.put(keys.md, renderMarkdown({ title, segments: out }), 'text/markdown; charset=utf-8');
   await io.media.put(keys.html, renderHtml({ title, segments: out }), 'text/html; charset=utf-8');
-  await io.media.put(keys.json, JSON.stringify({ stage: 'C', slug, version: stageA.version, model: model || null, stageB: stageB?.cacheKey || null, pins: { applied: p.applied, stale: p.stale }, speakers: named.speakers, doubts: named.doubts, segments: out }), 'application/json; charset=utf-8');
+  await io.media.put(keys.json, JSON.stringify({ stage: 'C', slug, version: stageA.version, model: model || null, stageB: stageB?.cacheKey || null, pins: { applied: p.applied, stale: p.stale }, speakers: named.speakers, doubts: named.doubts, segments: out, cues }), 'application/json; charset=utf-8');
   // Raw-like shape of the stage B result (for the over-correction diff against stage A).
   const draftRaw = { ...raw, text: afterB.map((s) => s.text).join(' '), utterances: afterB.map((s, i) => ({ ...raw.utterances[i], text: s.text, words: s.words || raw.utterances[i].words })), words: afterB.flatMap((s, i) => s.words || raw.utterances[i].words) };
-  return { keys, cKey, pins: { applied: p.applied, stale: p.stale }, segments: out, named, raw, draftRaw };
+  return { keys, cKey, pins: { applied: p.applied, stale: p.stale }, segments: out, cues, named, raw, draftRaw };
 }
 
 // Spending guard shared by stage A and B in one run: run cap + month cap (both include correction).

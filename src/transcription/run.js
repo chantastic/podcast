@@ -15,6 +15,7 @@ import { loadInputsD1 } from './inputs.js';
 import { requestBody, submit, getTranscript } from './assemblyai.js';
 import { toSegments, nameSpeakersFromPeople, renderMarkdown, renderVtt } from './result.js';
 import * as store from './store.js';
+import { wordSegments, toCues } from './cues.js';
 
 const round = (n) => Math.round(n * 10000) / 10000;
 const mediaUrl = (show, key) => `${show.environments.production.mediaOrigin}/${key.split('/').map(encodeURIComponent).join('/')}`;
@@ -88,7 +89,9 @@ export async function completeVersion(io, { show, config }, row, raw, { forceFai
   const keys = { json: store.versionKey(show, row.slug, row.version, 'json'), vtt: store.versionKey(show, row.slug, row.version, 'vtt'), md: store.versionKey(show, row.slug, row.version, 'md') };
   if (forceFailure === 'store') throw new Error('forced failure before writing the draft (forceFailure: store)');
   await io.media.put(keys.json, JSON.stringify(raw), 'application/json; charset=utf-8');
-  await io.media.put(keys.vtt, renderVtt(named.segments), 'text/vtt; charset=utf-8');
+  // Captions are sentence-level cues from the word list; the stored segments stay speaker turns (the page shows turns).
+  const cues = toCues(wordSegments(raw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name })), config.cues);
+  await io.media.put(keys.vtt, renderVtt(cues), 'text/vtt; charset=utf-8');
   await io.media.put(keys.md, renderMarkdown({ title: ep?.title || row.slug, segments: named.segments }), 'text/markdown; charset=utf-8');
   const params = typeof row.params === 'string' ? JSON.parse(row.params) : row.params || {};
   const costUsd = estimateUsd(raw.audio_duration, config.pricing, { keyterms: (params.keyterms_prompt || []).length > 0, prompt: !!params.prompt, speakerLabels: !!params.speaker_labels });

@@ -38,6 +38,26 @@ Gateway: AssemblyAI LLM Gateway (same key and balance as transcription; `config.
 per-show config value (`config.correction.model`, pricing in `config.correction.models`). Correction cost counts against
 the same run and month caps as transcription.
 
+## Captions (cues) and the page (turns)
+
+Both come from one source, the corrected word list (stage A words, stage B edits, pins). They are cut differently:
+
+- **Page, markdown, html:** speaker turns, one paragraph per turn.
+- **VTT:** sentence-level cues (`src/transcription/cues.js`, `toCues`). A caption app shows one cue at a time, so a
+  three-minute turn is not usable as one cue.
+
+Cue rules: never cross a speaker change; break at the end of a sentence; split a sentence longer than 84 characters or
+7 seconds near its middle, at a comma, semicolon, colon or dash when one is close; join a cue under 1 second to its
+neighbour in the same turn when the joined cue still fits. Every cue keeps its `<v Speaker>` tag. Limits can be set per
+show as `cues: { maxChars, maxMs, minMs }` in `shows/transcription/<show>.json`.
+
+Cue times are the real start of the first word and end of the last word. A pin keeps the word list lined up with the
+text: words it does not touch keep their times, and the words it writes share the span of the words they replace. Only a
+turn the provider returned without aligned words falls back to times spread by word length (`exact: false` on the cue).
+
+The stage C json holds both `segments` (turns) and `cues`. The live `/media/.../transcripts/<slug>.vtt` route still
+renders from the turns stored in D1; promotion has to carry the cues across (not built yet).
+
 ## Fixes (inputs)
 ```sh
 node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "company Michel worked at"      # A, B, C (also episode_terms)
