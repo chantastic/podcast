@@ -179,6 +179,14 @@ in the record. In order:
    turns, under a minute): the host, with a doubt. A show whose sponsor reads are not the host's sets
    `openingRead: "sponsor"` and gets the label `Sponsor`.
 
+**Speaker Identification** (AssemblyAI) goes over the top of these rules when an episode has it: group episodes
+request it with the transcription, and a follow-up runs when three or more voices turn up with no host introduction.
+`nameEpisodeSpeakers` (`src/transcription/speaker-id.js`) is the one function every stage calls. It reads the mapping
+from the raw result or from the `speaker-id.json` sidecar beside the version, and uses a name only when that person is
+credited on the episode. Where it disagrees with the words-only rules, it wins and the disagreement is recorded as a
+doubt. In the trial on ten group episodes it was right on every credited voice, including a seven-voice panel; the
+words-only rules had two people swapped on one episode and gave up on two.
+
 Naming runs in stage C, so a change to these rules re-renders for free (`render`); no transcription or model call.
 
 ## Captions (cues) and the page (turns)

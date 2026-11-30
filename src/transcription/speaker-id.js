@@ -1,3 +1,4 @@
+import { nameSpeakersFromPeople } from './result.js';
 // AssemblyAI Speaker Identification (Speech Understanding). Used on group episodes only:
 //   - Before transcription, if metadata says the episode is a group, include it on the original request
 //     (`speech_understanding.request.speaker_identification`, effort "low").
@@ -109,13 +110,27 @@ export function applySpeakerIdMapping(named, mapping, people = []) {
     const sidName = mapping[s.label];
     if (!sidName || sidName === s.label) return s;
     const person = byName.get(String(sidName).toLowerCase());
-    return { ...s, name: person?.name || sidName, slug: person?.slug ?? s.slug };
+    // Only someone credited on this episode. A name from anywhere else is ignored and the label keeps what the
+    // transcript's own words gave it (episode 3: an ad read was named after a co-host who is not on that episode).
+    if (!person) return s;
+    return { ...s, name: person.name, slug: person.slug };
   });
   const speakerMap = Object.fromEntries(speakers.map((s) => [s.label, s.name]));
   const segments = (named.segments || []).map((s) => ({ ...s, speaker_name: speakerMap[s.speaker] || s.speaker_name }));
   const matches = { ...(named.matches || {}) };
-  for (const s of speakers) matches[s.label] = { ...(matches[s.label] || {}), name: s.name, slug: s.slug, by: mapping[s.label] && mapping[s.label] !== s.label ? 'speaker identification' : matches[s.label]?.by };
-  return { ...named, speakers, speakerMap, segments, matches };
+  const doubts = [...(named.doubts || [])];
+  for (const s of speakers) {
+    const sidName = mapping[s.label], was = named.matches?.[s.label];
+    const used = !!sidName && sidName !== s.label && byName.has(String(sidName).toLowerCase());
+    if (sidName && sidName !== s.label && !used) doubts.push(`speaker ${s.label}: speaker identification said "${sidName}", who is not credited on this episode; ignored`);
+    if (used && was?.slug && was.slug !== s.slug) doubts.push(`speaker ${s.label}: speaker identification says ${s.name}; the transcript's words suggested ${was.name}`);
+    matches[s.label] = { ...(was || {}), name: s.name, slug: s.slug, by: used ? 'speaker identification' : was?.by };
+  }
+  // A doubt about a label that speaker identification has since named no longer applies.
+  const named_ = new Set(speakers.filter((s) => matches[s.label].by === 'speaker identification').map((s) => s.label));
+  const hostSlugs = new Set(people.filter((p) => p.role === 'host').map((p) => p.slug));
+  const hostNamed = speakers.some((x) => named_.has(x.label) && hostSlugs.has(x.slug));
+  return { ...named, speakers, speakerMap, segments, matches, doubts: doubts.filter((d) => !(hostNamed && /^host /.test(d))).filter((d) => { const m = /^speaker (\S+): \d+s (?:not attributed|opening read)/.exec(d); return !(m && named_.has(m[1])); }) };
 }
 
 export async function identifySpeakers(fetchFn, apiKey, { transcriptId, people, effort = SPEAKER_ID_EFFORT }) {
@@ -127,4 +142,20 @@ export async function identifySpeakers(fetchFn, apiKey, { transcriptId, people, 
   let data; try { data = JSON.parse(text); } catch { data = { error: text.slice(0, 500) }; }
   if (!res.ok) throw new Error(`AssemblyAI Speaker Identification: HTTP ${res.status} ${data?.error || ''}`.trim());
   return data;
+}
+
+// The one place speakers are named, for every stage. The transcript's own words first (nameSpeakersFromPeople), then
+// Speaker Identification over the top when the episode has it: in the raw result (requested with the transcription)
+// or in the sidecar a follow-up wrote. `segments` are speaker turns in transcript order; they come back with letter
+// labels and names.
+export function nameEpisodeSpeakers(raw, segments, people, options = {}, sidecar = null) {
+  const mapping = (speakerIdFromTranscript(raw) || speakerIdFromTranscript(sidecar?.response || sidecar))?.mapping || null;
+  const lettered = segments.map((s) => ({ ...s, speaker: diarizedSpeaker(s, mapping) }));
+  const named = nameSpeakersFromPeople(lettered, people, options);
+  return mapping ? applySpeakerIdMapping(named, mapping, people) : named;
+}
+export const speakerIdSidecarKey = (show, slug, version) => `${show.r2Prefix}transcripts/versions/${slug}/${version}/speaker-id.json`;
+export async function readSpeakerIdSidecar(io, show, slug, version) {
+  const doc = await io.media.get(speakerIdSidecarKey(show, slug, version));
+  try { return doc ? JSON.parse(doc) : null; } catch { return null; }
 }

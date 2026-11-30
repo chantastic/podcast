@@ -9,6 +9,7 @@ import { isGroupEpisode, speakerIdentificationRequest, shouldFollowUpSpeakerId, 
 import { submitRun, syncRun } from '../src/transcription/run.js';
 import { nameSpeakers, nameSpeakersFromPeople, toSegments, renderVtt } from '../src/transcription/result.js';
 import { toCues, replaceTokens } from '../src/transcription/cues.js';
+import { nameEpisodeSpeakers } from '../src/transcription/speaker-id.js';
 import { exportAll, renderPodcastJson, EXPORTERS } from '../src/transcription/exporters.js';
 import { buildDictionary, normaliseSegment } from '../src/transcription/dictionary.js';
 import { validateEdit, evidenceTokens, evidenceText, chunkSegments, wordSegments, applyPins, runStageB, runStageC, budgetFor, parseOutput, tokenCostUsd, correctionPlan, estimateCorrection } from '../src/transcription/correct.js';
@@ -298,6 +299,34 @@ describe('speakers and comparison', () => {
     assert.match(r.doubts[0], /no introduction in the first 3 min and 3 voices; not named/);
     const two = nameSpeakersFromPeople(segs.filter((s) => s.speaker !== 'C'), [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }]);
     assert.deepEqual(two.speakerMap, { A: 'Michael Jackson', B: 'Dan Abramov' }, 'two voices: the first speaker is still taken as host, with a doubt');
+  });
+  // Shapes and outcomes below are from the Speaker Identification trial on episodes 3, 11 and 27.
+  const sid = (mapping) => ({ response: { speech_understanding: { response: { speaker_identification: { mapping, status: 'success' } } } } });
+  test('speaker identification names the voices, in every stage; only people credited on the episode', () => {
+    const chan = { slug: 'chantastic', name: 'chantastic', role: 'host', aliases: [{ alias: 'Michael Chan', kind: 'spoken' }] };
+    const sophie = { slug: 'sophie-alpert', name: 'Sophie Alpert', role: 'guest' };
+    // 11: the words pointed the wrong way round; identification has the guest as the one who talks most
+    const e11 = say([['A', 0, 'I am your host, Michael Jackson. My co-host, Michael Chan, and Sophie Alpert.', 700000], ['B', 710000, 'Thanks for having me.', 1400000], ['C', 2200000, 'Hey.', 220000]]);
+    const r11 = nameEpisodeSpeakers({}, e11, [MJ, chan, sophie], {}, sid({ A: 'Michael Jackson', B: 'Sophie Alpert', C: 'chantastic' }));
+    assert.deepEqual(r11.speakerMap, { A: 'Michael Jackson', B: 'Sophie Alpert', C: 'chantastic' });
+    assert.equal(r11.matches.B.by, 'speaker identification');
+    assert.deepEqual(r11.segments.map((x) => x.speaker_name), ['Michael Jackson', 'Sophie Alpert', 'chantastic']);
+    // 3: an ad read named after someone who is not on the episode is ignored; the opening-read rule still applies
+    const e3 = say([['A', 6000, 'This episode is brought to you by ReactTraining.com.', 22000], ['B', 30000, 'I am your host, Michael Jackson, with Mr. Dan Abramov.', 900000], ['C', 940000, "Hi everyone, I'm Dan.", 1100000]]);
+    const r3 = nameEpisodeSpeakers({}, e3, [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }], {}, sid({ A: 'chantastic', B: 'Michael Jackson', C: 'Dan Abramov' }));
+    assert.deepEqual(r3.speakerMap, { A: 'Michael Jackson', B: 'Michael Jackson', C: 'Dan Abramov' });
+    assert.ok(r3.doubts.some((d) => /said "chantastic", who is not credited on this episode; ignored/.test(d)));
+    // 27: no host introduction, a panel; identification names them and the "host not named" doubt goes
+    const e27 = say([['A', 7000, 'The sounds of React.', 40000], ['C', 96000, 'Hello everybody, we are here with the React core team.', 1100000], ['D', 1300000, 'I love you, Michael.', 500000]]);
+    const people27 = [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }, { slug: 'andrew-clark', name: 'Andrew Clark', role: 'guest' }];
+    assert.deepEqual(nameEpisodeSpeakers({}, e27, people27).speakerMap, { A: 'Speaker A', C: 'Speaker C', D: 'Speaker D' });
+    const r27 = nameEpisodeSpeakers({}, e27, people27, {}, sid({ A: 'Dan Abramov', C: 'Michael Jackson', D: 'Andrew Clark' }));
+    assert.deepEqual(r27.speakerMap, { A: 'Dan Abramov', C: 'Michael Jackson', D: 'Andrew Clark' });
+    assert.deepEqual(r27.doubts, []);
+    // requested with the transcription: the raw result carries the mapping and names in place of letters
+    const inline = { speech_understanding: { response: { speaker_identification: { mapping: { A: 'Michael Jackson', B: 'Sophie Alpert', C: 'chantastic' } } } } };
+    const named = nameEpisodeSpeakers(inline, e11.map((x) => ({ ...x, speaker: { A: 'Michael Jackson', B: 'Sophie Alpert', C: 'chantastic' }[x.speaker] })), [MJ, chan, sophie]);
+    assert.deepEqual(named.segments.map((x) => [x.speaker, x.speaker_name]), [['A', 'Michael Jackson'], ['B', 'Sophie Alpert'], ['C', 'chantastic']]);
   });
   test('a guest who introduces himself is named; "this is James\'s project" names nobody; two unknown voices stay unnamed', () => {
     const dan = nameSpeakersFromPeople(say([['A', 0, 'I am your host, Michael Jackson. This is Dan\'s big week.', 20000], ['B', 36000, "Hi everyone, I'm Dan. I work on React.", 900000], ['C', 940000, 'And I work on it too.', 800000]]),
