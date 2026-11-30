@@ -69,11 +69,11 @@
         }
       },
       "gemma-4-31b": {
-        "region": "us",
         "usdPerMTokens": {
           "input": 0.14,
           "output": 0.4
-        }
+        },
+        "note": "Stand-in for plumbing checks only (the account has gateway access to this model). Region omitted: the gateway answered 'model_region can only be set to global' for this account."
       }
     }
   },

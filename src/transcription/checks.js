@@ -29,7 +29,9 @@ export function runChecks(items, { segments, listens = [], applied = [], rejecte
       const hits = hay.match(re) || [];
       ok = hits.length === 0; evidence = ok ? 'none found' : `${hits.length}× ${[...new Set(hits)].slice(0, 3).join(', ')}`;
     } else {
-      const n = textAt.reduce((a, t) => a + count(t, it.expect), 0);
+      // Count over the union of segments (spots close together share segments; never count one segment twice).
+      const union = [...new Map(segsAt.flat().map((x) => [x.start_ms, x])).values()];
+      const n = count(union.map((x) => x.text).join(' '), it.expect);
       const min = it.min ?? Math.max(1, spots.length);
       ok = n >= min;
       const snippet = textAt.map((t, i) => { const j = t.indexOf(it.expect); const k = j >= 0 ? j : Math.max(0, t.length / 2 - 60); return `${Array.isArray(it.at) ? it.at[i] : it.at}: …${t.slice(Math.max(0, k - 50), k + 70)}…`; });
