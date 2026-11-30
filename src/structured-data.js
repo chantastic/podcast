@@ -1,7 +1,7 @@
 // schema.org JSON-LD for every page. Each page emits one {"@context", "@graph"} block whose nodes are
 // linked by stable @id values on the canonical (production) origin, so staging pages describe the same
 // entities as production. See docs/structured-data.md for the @id scheme and the property choices.
-import { mediaUrl, episodePath, feedUrl, imageUrl } from './urls.js';
+import { mediaUrl, episodePath, feedUrl, imageUrl, personImageUrl } from './urls.js';
 import { canonicalOrigin, isoDuration, metaDescription } from './site.js';
 
 const LINK_ORDER = ['website', 'x', 'github'];
@@ -33,6 +33,12 @@ function websiteNode(show) {
 
 // Short Person / Organization nodes so a page that mentions someone names them without loading their page.
 const personNode = (show, p) => ({ '@type': 'Person', '@id': ids(show).person(p), name: p.name, url: `${ids(show).origin}/people/${p.slug}` });
+// Person with their own profiles (sameAs) and photo, for pages that carry the person's details.
+const personDetailNode = (show, p) => {
+  const sameAs = [...LINK_ORDER.map((k) => p.links?.[k]), ...(p.profileLinks || []).map((l) => l.url)].filter(Boolean);
+  const image = personImageUrl(show.environments.production, p);
+  return { ...personNode(show, p), ...(sameAs.length ? { sameAs } : {}), ...(image ? { image } : {}) };
+};
 const orgNode = (show, s) => ({ '@type': 'Organization', '@id': ids(show).organization(s), name: s.name, url: `${ids(show).origin}/sponsors/${s.slug}` });
 
 export function seriesNode(show, hosts = []) {
@@ -119,7 +125,7 @@ export function episodeLd(show, e, { people = [], sponsors = [] } = {}) {
   return graph(
     pageNode(show, 'WebPage', path, e.title, crumbs, { description: metaDescription(e.summary || e.subtitle || show.description) || undefined, mainEntity: ref(I.episode(e)), primaryImageOfPage: imageUrl(show, prod, e) }),
     episode,
-    people.map((p) => personNode(show, p)),
+    people.map((p) => personDetailNode(show, p)),
     sponsors.map((s) => orgNode(show, s)),
     breadcrumbs(show, path, crumbs),
   );
@@ -170,11 +176,10 @@ export function peopleLd(show, people) {
 export function personLd(show, person) {
   const I = ids(show);
   const path = `/people/${person.slug}`;
-  const sameAs = [...LINK_ORDER.map((k) => person.links?.[k]), ...(person.profileLinks || []).map((l) => l.url)].filter(Boolean);
   const crumbs = [['People', '/people'], [person.name, path]];
   return graph(
     pageNode(show, 'ProfilePage', path, person.name, crumbs, { mainEntity: ref(I.person(person)) }),
-    { ...personNode(show, person), ...(sameAs.length ? { sameAs } : {}), mainEntityOfPage: ref(I.page(path)) },
+    { ...personDetailNode(show, person), mainEntityOfPage: ref(I.page(path)) },
     breadcrumbs(show, path, crumbs),
   );
 }

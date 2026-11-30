@@ -78,3 +78,21 @@ heading, from an `<h3>` naming a known sponsor whose block links to it (flagged 
 `data/<show>/entities-overrides.json` (aliases, canonical names, organisations that are not people, bad links,
 sponsor patterns, promos that are not sponsors). Existing slugs in entities.json are kept on regeneration.
 Everything the script could not decide is listed under `review` in entities.json.
+
+## Person photos and `podcast:person` (PR D)
+
+Every feed item lists its people as Podcasting 2.0 `<podcast:person role="host|guest" href="https://chantastic.fm/people/<slug>" img="…">Name</podcast:person>`, hosts first, after the transcript tags. Episode pages' JSON-LD Person nodes carry `sameAs` (the person's website, X and GitHub links, plus profile links on person pages) and `image`.
+
+Photos live in `data/reactpodcast/person-photos.json` and are copied into `entities.json` as `person.image` by `scripts/extract-entities.py`:
+
+- **GitHub linked** → hotlinked: `https://avatars.githubusercontent.com/u/<id>?v=4` (keyed by account id, so it survives renames). Never copied to R2.
+- **No usable GitHub** (gone, org account, or identicon) → the X avatar via `https://unavatar.io/x/<handle>?fallback=false`, resized to 400×400 JPEG and stored in R2 `reactpodcast-media` at `reactpodcast/people/<slug>.jpg` (`image.key`).
+- **Nothing reliable** → no `image`; the tag has no `img`. Photos are never guessed.
+
+`scripts/fetch-person-photos.py` builds the candidates, a manifest with flags (name mismatches, identicons, duplicates), and the 400px copies; a contact sheet is reviewed by Chan before anything ships.
+
+D1: `migrations/0006_person_images.sql` adds nullable `people.image_url`, `image_key`, `image_source`; `scripts/seed-entities.py` fills them (only where empty unless `--replace`).
+
+Deploy order: upload the R2 copies → apply 0006 → seed the image columns → merge and deploy.
+
+`extract-entities.py` now reads credit links from the pre-PR-C notes (stored notes no longer hold them): `scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/episodes.json`. It refuses stripped notes.

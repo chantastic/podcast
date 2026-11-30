@@ -220,3 +220,20 @@ test('feed item description and content:encoded stay under 4,000 characters', ()
   }
   assert.ok(maxLen < FEED_NOTES_MAX);
 });
+
+test('every item credits its people as podcast:person (hosts, then guests) with page href and photo when known', () => {
+  const xml = buildFeed(show, env, eps);
+  const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]);
+  assert.equal(items.length, 123);
+  for (const it of items) assert.ok(it.includes('<podcast:person '), 'each item has person tags');
+  const ep1 = items.find((it) => it.includes('<itunes:episode>1</itunes:episode>'));
+  assert.deepEqual([...ep1.matchAll(/<podcast:person [^\n]*/g)].map((m) => m[0]), [
+    '<podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://avatars.githubusercontent.com/u/92839?v=4">Michael Jackson</podcast:person>',
+    '<podcast:person role="guest" href="https://chantastic.fm/people/nicolas-gallagher" img="https://avatars.githubusercontent.com/u/239676?v=4">Nicolas Gallagher</podcast:person>',
+  ]);
+  const ep54 = items.find((it) => it.includes('<itunes:episode>54</itunes:episode>'));
+  assert.match(ep54, /<podcast:person role="guest" href="https:\/\/chantastic\.fm\/people\/aaron-cannon">Aaron Cannon<\/podcast:person>/, 'no photo, no img');
+  const ep52 = items.find((it) => it.includes('<itunes:episode>52</itunes:episode>'));
+  assert.match(ep52, /img="https:\/\/chantastic\.fm\/media\/reactpodcast\/people\/sophia-shoemaker\.jpg">Sophia Shoemaker</);
+  for (const m of xml.matchAll(/<podcast:person role="([^"]+)"/g)) assert.ok(['host', 'guest'].includes(m[1]));
+});

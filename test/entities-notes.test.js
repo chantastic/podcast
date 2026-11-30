@@ -10,7 +10,7 @@ test('notesEntities loads credits with links and sponsors with their approved CT
   expect(all.get(ep1).people[1].links).toEqual({ x: 'https://twitter.com/necolas', github: 'https://github.com/necolas', website: 'https://nicolasgallagher.com' });
   expect(all.get(ep123).sponsors.map((s) => [s.slug, !!s.cta, s.cta_url])).toEqual([['retool', true, null], ['honeybadger', true, null]]);
   const ep87 = (await env.DB.prepare("SELECT guid FROM episodes WHERE number = 87").first()).guid;
-  expect(all.get(ep87).people.find((p) => p.slug === 'chantastic')).toEqual({ slug: 'chantastic', name: 'chantastic', role: 'host', links: { x: 'https://twitter.com/chantastic', github: 'https://github.com/chantastic', website: 'https://chan.dev' } });
+  expect(all.get(ep87).people.find((p) => p.slug === 'chantastic')).toEqual({ slug: 'chantastic', name: 'chantastic', role: 'host', links: { x: 'https://twitter.com/chantastic', github: 'https://github.com/chantastic', website: 'https://chan.dev' }, imageUrl: 'https://avatars.githubusercontent.com/u/658360?v=4', imageKey: null });
   const one = await notesEntities(env.DB, 'reactpodcast', ep123);
   expect([...one.keys()]).toEqual([ep123]);
   expect(one.get(ep123)).toEqual(all.get(ep123));

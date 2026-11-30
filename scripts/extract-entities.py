@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Extract people (hosts, guests) and sponsors for a show into data/<show>/entities.json.
 
-usage: scripts/extract-entities.py <show-id> <episodes.json>
-  episodes.json may be the archive export or data/<show>/episodes.json (preferred after
-  scripts/normalize-episode-data.py, so links and headings match the cleaned notes).
+usage: scripts/extract-entities.py <show-id> <episodes.json | git:<ref>:<path>>
+  Links and sponsors are read from notes that still carry their credits and sponsor reads. Since PR C the
+  stored notes do not (scripts/strip-entity-notes.mjs), so pass the last unstripped version:
+    scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/episodes.json
+  (or the archive export). Stripped notes are refused.
   roles/names: data/<show>/guests.json (transcripts pipeline: Featuring blocks + titles, typo fixes)
   links:       "Name — Twitter, GitHub, Website" lines in the show notes
   sponsors:    Sponsor(s)/Sponsored By sections of the show notes
@@ -22,7 +24,14 @@ D = root / 'data' / show
 
 def load_notes(path):
     """Accept the archive export ({episode, content_encoded, ...}) or repo episodes.json."""
-    rows = json.load(open(path))
+    if path.startswith('git:'):
+        import subprocess
+        _, ref, rel = path.split(':', 2)
+        rows = json.loads(subprocess.run(['git', 'show', f'{ref}:{rel}'], cwd=root, capture_output=True, text=True, check=True).stdout)
+    else:
+        rows = json.load(open(path))
+    if any('<!--featuring-->' in (e.get('contentHtml') or '') for e in rows):
+        sys.exit(f'{path}: notes are stripped (PR C); pass git:a95f085:data/<show>/episodes.json')
     out = {}
     for e in rows:
         if 'number' in e and 'contentHtml' in e:
@@ -249,11 +258,14 @@ for slug, s in sponsors.items():
 for x in ov.get('notSponsors', []):
     review.append({'kind': 'sponsor', 'episode': x['episode'], 'text': f'not recorded as a sponsor: {x["text"]} ({x["why"]})'})
 
+# person photos (data/<show>/person-photos.json): { url } hotlinked or { key } in the show's R2 media, + source
+photos = json.load(open(D / 'person-photos.json'))['people'] if (D / 'person-photos.json').exists() else {}
 out = {
     'source': {'archive': str(notes_path), 'guests': f'data/{show}/guests.json', 'overrides': f'data/{show}/entities-overrides.json'},
     'people': [{'slug': s, 'name': p['name'], 'aliases': sorted(p['aliases']),
                 'links': {k: v[1] for k, v in sorted(links.get(s, {}).items())},
-                **({'profileLinks': ov['profileLinks'][s]} if ov.get('profileLinks', {}).get(s) else {})} for s, p in sorted(people.items())],
+                **({'profileLinks': ov['profileLinks'][s]} if ov.get('profileLinks', {}).get(s) else {}),
+                **({'image': photos[s]} if s in photos else {})} for s, p in sorted(people.items())],
     'episodePeople': rels,
     'sponsors': sorted(sponsors.values(), key=lambda s: s['slug']),
     'episodeSponsors': srels,

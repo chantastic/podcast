@@ -1,6 +1,6 @@
 {
   "source": {
-    "archive": "data/reactpodcast/episodes.json",
+    "archive": "git:a95f085:data/reactpodcast/episodes.json",
     "guests": "data/reactpodcast/guests.json",
     "overrides": "data/reactpodcast/entities-overrides.json"
   },
@@ -28,7 +28,11 @@
           "url": "https://egghead.io/instructors/adam-wathan?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/4323180?v=4",
+        "source": "https://github.com/adamwathan"
+      }
     },
     {
       "slug": "alex-banks",
@@ -40,6 +44,10 @@
         "github": "https://github.com/moontahoe",
         "website": "https://moonhighway.com",
         "x": "https://twitter.com/moontahoe"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/5952082?v=4",
+        "source": "https://github.com/moontahoe"
       }
     },
     {
@@ -50,6 +58,10 @@
         "github": "https://github.com/alexreardon",
         "website": "https://medium.com/@alexandereardon",
         "x": "https://twitter.com/alexandereardon"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/2182637?v=4",
+        "source": "https://github.com/alexreardon"
       }
     },
     {
@@ -59,6 +71,10 @@
       "links": {
         "github": "https://github.com/acdlite",
         "x": "https://twitter.com/acdlite"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/3624098?v=4",
+        "source": "https://github.com/acdlite"
       }
     },
     {
@@ -69,6 +85,10 @@
         "github": "https://github.com/beccanelson",
         "website": "https://becca.is",
         "x": "https://twitter.com/beccaliz"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/17576084?v=4",
+        "source": "https://github.com/beccanelson"
       }
     },
     {
@@ -79,6 +99,10 @@
         "github": "https://github.com/bradfrost",
         "website": "https://bradfrost.com",
         "x": "https://twitter.com/brad_frost"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/383701?v=4",
+        "source": "https://github.com/bradfrost"
       }
     },
     {
@@ -89,6 +113,10 @@
         "github": "https://github.com/bvaughn",
         "website": "https://www.briandavidvaughn.com/#/home",
         "x": "https://twitter.com/brian_d_vaughn"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/29597?v=4",
+        "source": "https://github.com/bvaughn"
       }
     },
     {
@@ -98,6 +126,10 @@
       "links": {
         "website": "https://burkeknowswords.com/",
         "x": "https://twitter.com/burkeholland"
+      },
+      "image": {
+        "key": "reactpodcast/people/burke-holland.jpg",
+        "source": "https://x.com/burkeholland"
       }
     },
     {
@@ -108,6 +140,10 @@
         "github": "https://github.com/cassidoo",
         "website": "https://cassidoo.co",
         "x": "https://twitter.com/cassidoo"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1454517?v=4",
+        "source": "https://github.com/cassidoo"
       }
     },
     {
@@ -118,6 +154,10 @@
         "github": "https://github.com/chancestrickland",
         "website": "https://chances.dev",
         "x": "https://twitter.com/chancethedev"
+      },
+      "image": {
+        "key": "reactpodcast/people/chance-strickland.jpg",
+        "source": "https://x.com/chancethedev"
       }
     },
     {
@@ -137,7 +177,11 @@
           "url": "https://egghead.io/instructors/michael-chan?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/658360?v=4",
+        "source": "https://github.com/chantastic"
+      }
     },
     {
       "slug": "chris-biscardi",
@@ -153,7 +197,11 @@
           "url": "https://egghead.io/instructors/chris-biscardi?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/551247?v=4",
+        "source": "https://github.com/ChristopherBiscardi"
+      }
     },
     {
       "slug": "chris-sev",
@@ -165,6 +213,10 @@
         "github": "https://github.com/chris-on-code",
         "website": "https://learn.chrisoncode.io",
         "x": "https://twitter.com/chrisoncode"
+      },
+      "image": {
+        "key": "reactpodcast/people/chris-sev.jpg",
+        "source": "https://x.com/chrisoncode"
       }
     },
     {
@@ -175,6 +227,10 @@
         "github": "https://github.com/christoomey",
         "website": "https://ctoomey.com",
         "x": "https://twitter.com/christoomey"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/420113?v=4",
+        "source": "https://github.com/christoomey"
       }
     },
     {
@@ -190,7 +246,11 @@
           "url": "http://www.cracked.com/blog/author/Mortal+Wombat/",
           "label": "Writing"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/10716545?v=4",
+        "source": "https://github.com/hsubox76"
+      }
     },
     {
       "slug": "dan-abramov",
@@ -200,6 +260,10 @@
         "github": "https://github.com/gaearon",
         "website": "https://medium.com/@dan_abramov",
         "x": "https://twitter.com/dan_abramov"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/810438?v=4",
+        "source": "https://github.com/gaearon"
       }
     },
     {
@@ -209,6 +273,10 @@
       "links": {
         "website": "https://www.dariacaraway.com/",
         "x": "https://twitter.com/dariacaraway"
+      },
+      "image": {
+        "key": "reactpodcast/people/daria-caraway.jpg",
+        "source": "https://x.com/dariacaraway"
       }
     },
     {
@@ -219,6 +287,10 @@
         "github": "https://github.com/geddski",
         "website": "https://mastery.games",
         "x": "https://twitter.com/geddski"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/515722?v=4",
+        "source": "https://github.com/geddski"
       }
     },
     {
@@ -229,6 +301,10 @@
         "github": "https://github.com/davidkpiano",
         "website": "https://codepen.io/davidkpiano/",
         "x": "https://twitter.com/davidkpiano"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1093738?v=4",
+        "source": "https://github.com/davidkpiano"
       }
     },
     {
@@ -239,6 +315,10 @@
         "github": "https://github.com/devonbl",
         "website": "https://devonbrookelindsey.com",
         "x": "https://twitter.com/devonbl"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/233058?v=4",
+        "source": "https://github.com/devonbl"
       }
     },
     {
@@ -249,6 +329,10 @@
         "github": "https://github.com/broccolini",
         "website": "https://broccolini.net",
         "x": "https://twitter.com/broccolini"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/334891?v=4",
+        "source": "https://github.com/broccolini"
       }
     },
     {
@@ -258,6 +342,10 @@
       "links": {
         "github": "https://github.com/domyen",
         "x": "https://twitter.com/domyen"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/263385?v=4",
+        "source": "https://github.com/domyen"
       }
     },
     {
@@ -273,7 +361,11 @@
           "url": "https://egghead.io/instructors/domitrius-clark?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/10120288?v=4",
+        "source": "https://github.com/domitriusclark"
+      }
     },
     {
       "slug": "eli-white",
@@ -283,6 +375,10 @@
         "github": "https://github.com/TheSavior",
         "website": "https://www.eli-white.com",
         "x": "https://twitter.com/eli_white"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/182048486?v=4",
+        "source": "https://github.com/TheSavior"
       }
     },
     {
@@ -292,6 +388,10 @@
       "links": {
         "github": "https://github.com/emplums",
         "x": "https://twitter.com/emplums"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/8960591?v=4",
+        "source": "https://github.com/emplums"
       }
     },
     {
@@ -313,6 +413,10 @@
       "links": {
         "github": "https://github.com/erikras",
         "x": "https://twitter.com/erikras"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/4396759?v=4",
+        "source": "https://github.com/erikras"
       }
     },
     {
@@ -328,7 +432,11 @@
           "url": "https://www.youtube.com/user/Baconbrix",
           "label": "YouTube"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/9664363?v=4",
+        "source": "https://github.com/EvanBacon"
+      }
     },
     {
       "slug": "eve-porcello",
@@ -338,6 +446,10 @@
         "github": "https://github.com/eveporcello",
         "website": "https://moonhighway.com",
         "x": "https://twitter.com/eveporcello"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/4429852?v=4",
+        "source": "https://github.com/eveporcello"
       }
     },
     {
@@ -348,6 +460,10 @@
         "github": "https://github.com/GantMan",
         "website": "https://gantlaborde.com",
         "x": "https://twitter.com/gantlaborde"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/997157?v=4",
+        "source": "https://github.com/GantMan"
       }
     },
     {
@@ -358,6 +474,10 @@
         "github": "https://github.com/hshoff",
         "website": "https://medium.com/@hshoff",
         "x": "https://twitter.com/hshoff"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/339208?v=4",
+        "source": "https://github.com/hshoff"
       }
     },
     {
@@ -368,6 +488,10 @@
         "github": "https://github.com/hzoo",
         "website": "https://www.henryzoo.com",
         "x": "https://twitter.com/left_pad"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/588473?v=4",
+        "source": "https://github.com/hzoo"
       }
     },
     {
@@ -378,6 +502,10 @@
         "github": "https://github.com/housseindjirdeh",
         "website": "https://houssein.me",
         "x": "https://twitter.com/hdjirdeh"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/12476932?v=4",
+        "source": "https://github.com/housseindjirdeh"
       }
     },
     {
@@ -388,6 +516,10 @@
         "github": "https://github.com/CompuIves",
         "website": "https://ivesvh.com",
         "x": "https://twitter.com/compuives"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/587016?v=4",
+        "source": "https://github.com/CompuIves"
       }
     },
     {
@@ -398,6 +530,10 @@
         "github": "https://github.com/jamesknelson",
         "website": "https://jamesknelson.com/",
         "x": "https://twitter.com/james_k_nelson"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/161707?v=4",
+        "source": "https://github.com/jamesknelson"
       }
     },
     {
@@ -408,6 +544,10 @@
         "github": "https://github.com/jlongster",
         "website": "https://jlongster.com",
         "x": "https://twitter.com/jlongster"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/17031?v=4",
+        "source": "https://github.com/jlongster"
       }
     },
     {
@@ -418,6 +558,10 @@
         "github": "https://github.com/jergason",
         "website": "https://jamison.dance",
         "x": "https://twitter.com/jamison_dance"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/72027?v=4",
+        "source": "https://github.com/jergason"
       }
     },
     {
@@ -428,6 +572,10 @@
         "github": "https://github.com/jamonholmgren",
         "website": "https://jamonholmgren.com",
         "x": "https://twitter.com/jamonholmgren"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1479215?v=4",
+        "source": "https://github.com/jamonholmgren"
       }
     },
     {
@@ -438,6 +586,10 @@
         "github": "https://github.com/jevakallio",
         "website": "https://jevakallio.dev",
         "x": "https://twitter.com/jevakallio"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1203949?v=4",
+        "source": "https://github.com/jevakallio"
       }
     },
     {
@@ -448,6 +600,10 @@
         "github": "https://github.com/jaredpalmer",
         "website": "https://jaredpalmer.com",
         "x": "https://twitter.com/jaredpalmer"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/4060187?v=4",
+        "source": "https://github.com/jaredpalmer"
       }
     },
     {
@@ -458,6 +614,10 @@
         "github": "https://github.com/jlengstorf",
         "website": "https://lengstorf.com",
         "x": "https://twitter.com/jlengstorf"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/163561?v=4",
+        "source": "https://github.com/jlengstorf"
       }
     },
     {
@@ -468,6 +628,10 @@
         "github": "https://github.com/JedWatson",
         "website": "https://www.thinkmill.com.au",
         "x": "https://twitter.com/jedwatson"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/872310?v=4",
+        "source": "https://github.com/JedWatson"
       }
     },
     {
@@ -478,6 +642,10 @@
         "github": "https://github.com/knitcodemonkey",
         "website": "https://www.jenluker.com/",
         "x": "https://twitter.com/knitcodemonkey"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1584489?v=4",
+        "source": "https://github.com/knitcodemonkey"
       }
     },
     {
@@ -488,6 +656,10 @@
         "github": "https://github.com/jcreighton",
         "website": "https://noti.st",
         "x": "https://twitter.com/gurlcode"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/5232812?v=4",
+        "source": "https://github.com/jcreighton"
       }
     },
     {
@@ -497,6 +669,10 @@
       "links": {
         "github": "https://github.com/josephsavona",
         "x": "https://twitter.com/en_js"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/6425824?v=4",
+        "source": "https://github.com/josephsavona"
       }
     },
     {
@@ -507,6 +683,10 @@
         "github": "https://github.com/joelhooks",
         "website": "https://joelhooks.com",
         "x": "https://twitter.com/jhooks"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/86834?v=4",
+        "source": "https://github.com/joelhooks"
       }
     },
     {
@@ -517,6 +697,10 @@
         "github": "https://github.com/jonrohan",
         "website": "https://jonrohan.codes",
         "x": "https://twitter.com/jonrohan"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/54012?v=4",
+        "source": "https://github.com/jonrohan"
       }
     },
     {
@@ -527,6 +711,10 @@
         "github": "https://github.com/jcutrell",
         "website": "https://jonathancutrell.com",
         "x": "https://twitter.com/jcutrell"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/302832?v=4",
+        "source": "https://github.com/jcutrell"
       }
     },
     {
@@ -542,7 +730,11 @@
           "url": "https://www.instagram.com/thugdebugger/",
           "label": "Instagram"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/9955512?v=4",
+        "source": "https://github.com/thugdebugger"
+      }
     },
     {
       "slug": "ken-wheeler",
@@ -552,6 +744,10 @@
         "github": "https://github.com/kenwheeler",
         "website": "https://kenwheeler.github.io",
         "x": "https://twitter.com/ken_wheeler"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/286616?v=4",
+        "source": "https://github.com/kenwheeler"
       }
     },
     {
@@ -562,6 +758,10 @@
         "github": "https://github.com/kentcdodds",
         "website": "https://kentcdodds.com",
         "x": "https://twitter.com/kentcdodds"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1500684?v=4",
+        "source": "https://github.com/kentcdodds"
       }
     },
     {
@@ -572,6 +772,10 @@
         "github": "https://github.com/kitze",
         "website": "https://kitze.io",
         "x": "https://twitter.com/thekitze"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1160594?v=4",
+        "source": "https://github.com/kitze"
       }
     },
     {
@@ -582,6 +786,10 @@
         "github": "https://github.com/kkemple",
         "website": "https://kurtiskemple.com",
         "x": "https://twitter.com/kurtiskemple"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/3629876?v=4",
+        "source": "https://github.com/kkemple"
       }
     },
     {
@@ -591,6 +799,10 @@
       "links": {
         "github": "https://github.com/tkh44",
         "x": "https://twitter.com/tkh44"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/662750?v=4",
+        "source": "https://github.com/tkh44"
       }
     },
     {
@@ -601,6 +813,10 @@
         "github": "https://github.com/kyleshevlin",
         "website": "https://kyleshevlin.com/",
         "x": "https://twitter.com/kyleshevlin"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/4333144?v=4",
+        "source": "https://github.com/kyleshevlin"
       }
     },
     {
@@ -613,6 +829,10 @@
         "github": "https://github.com/laras126",
         "website": "https://notlaura.com",
         "x": "https://twitter.com/laras126"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/445861?v=4",
+        "source": "https://github.com/laras126"
       }
     },
     {
@@ -629,7 +849,11 @@
           "url": "https://egghead.io/instructors/laurie-barth?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/15000607?v=4",
+        "source": "https://github.com/laurieontech"
+      }
     },
     {
       "slug": "laurie-voss",
@@ -639,6 +863,10 @@
         "github": "https://github.com/seldo",
         "website": "https://seldo.com",
         "x": "https://twitter.com/seldo"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/185893?v=4",
+        "source": "https://github.com/seldo"
       }
     },
     {
@@ -649,6 +877,10 @@
         "github": "https://github.com/leebyron",
         "website": "https://leebyron.com",
         "x": "https://twitter.com/leeb"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/50130?v=4",
+        "source": "https://github.com/leebyron"
       }
     },
     {
@@ -664,7 +896,11 @@
           "url": "https://dribbble.com/mappleton",
           "label": "Dribbble"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/maggie-appleton.jpg",
+        "source": "https://x.com/mappletons"
+      }
     },
     {
       "slug": "marcy-sutton",
@@ -674,6 +910,10 @@
         "github": "https://github.com/marcysutton",
         "website": "https://marcysutton.com",
         "x": "https://twitter.com/marcysutton"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1045233?v=4",
+        "source": "https://github.com/marcysutton"
       }
     },
     {
@@ -684,6 +924,10 @@
         "github": "https://github.com/InventingWithMonster",
         "website": "https://inventingwithmonster.io",
         "x": "https://twitter.com/mattgperry"
+      },
+      "image": {
+        "key": "reactpodcast/people/matt-perry.jpg",
+        "source": "https://x.com/mattgperry"
       }
     },
     {
@@ -694,6 +938,10 @@
         "github": "https://github.com/mxstbr",
         "website": "https://mxstbr.com",
         "x": "https://twitter.com/mxstbr"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/7525670?v=4",
+        "source": "https://github.com/mxstbr"
       }
     },
     {
@@ -704,6 +952,10 @@
         "github": "https://github.com/mjackson",
         "website": "https://mjackson.me",
         "x": "https://twitter.com/mjackson"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/92839?v=4",
+        "source": "https://github.com/mjackson"
       }
     },
     {
@@ -716,6 +968,10 @@
         "github": "https://github.com/mweststrate",
         "website": "https://michel.codes",
         "x": "https://twitter.com/mweststrate"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1820292?v=4",
+        "source": "https://github.com/mweststrate"
       }
     },
     {
@@ -726,6 +982,10 @@
         "github": "https://github.com/dabit3",
         "website": "https://medium.com/@dabit3",
         "x": "https://twitter.com/dabit3"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1857282?v=4",
+        "source": "https://github.com/dabit3"
       }
     },
     {
@@ -736,6 +996,10 @@
         "github": "https://github.com/necolas",
         "website": "https://nicolasgallagher.com",
         "x": "https://twitter.com/necolas"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/239676?v=4",
+        "source": "https://github.com/necolas"
       }
     },
     {
@@ -745,6 +1009,10 @@
       "links": {
         "github": "https://github.com/NTillmann",
         "x": "https://twitter.com/nikolaitillmann"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/6457462?v=4",
+        "source": "https://github.com/NTillmann"
       }
     },
     {
@@ -754,6 +1022,10 @@
       "links": {
         "github": "https://github.com/nikolasburk",
         "x": "https://twitter.com/nikolasburk"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/4058327?v=4",
+        "source": "https://github.com/nikolasburk"
       }
     },
     {
@@ -763,6 +1035,10 @@
       "links": {
         "github": "https://github.com/nitin42",
         "x": "https://twitter.com/NTulswani"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/16336071?v=4",
+        "source": "https://github.com/nitin42"
       }
     },
     {
@@ -781,6 +1057,10 @@
       "links": {
         "website": "https://blacktechpipeline.substack.com/p/coming-soon",
         "x": "https://twitter.com/ParissAthena"
+      },
+      "image": {
+        "key": "reactpodcast/people/pariss-athena.jpg",
+        "source": "https://x.com/ParissAthena"
       }
     },
     {
@@ -790,6 +1070,10 @@
       "links": {
         "github": "https://github.com/drcmda",
         "x": "https://twitter.com/0xca0a"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/2223602?v=4",
+        "source": "https://github.com/drcmda"
       }
     },
     {
@@ -799,6 +1083,10 @@
       "links": {
         "github": "https://github.com/petehunt",
         "x": "https://twitter.com/floydophone"
+      },
+      "image": {
+        "key": "reactpodcast/people/pete-hunt.jpg",
+        "source": "https://x.com/floydophone"
       }
     },
     {
@@ -811,6 +1099,10 @@
         "github": "https://github.com/phanatic",
         "website": "https://phanatic.github.io",
         "x": "https://twitter.com/PhaniRajuyn"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/82819?v=4",
+        "source": "https://github.com/phanatic"
       }
     },
     {
@@ -821,6 +1113,10 @@
         "github": "https://github.com/rachelnabors",
         "website": "http://rachelnabors.com",
         "x": "https://twitter.com/rachelnabors"
+      },
+      "image": {
+        "key": "reactpodcast/people/rachel-nabors.jpg",
+        "source": "https://x.com/rachelnabors"
       }
     },
     {
@@ -831,6 +1127,10 @@
         "github": "https://github.com/SunburnedGoose",
         "website": "https://controlactual.io",
         "x": "https://twitter.com/RickCasey"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/984608?v=4",
+        "source": "https://github.com/SunburnedGoose"
       }
     },
     {
@@ -841,6 +1141,10 @@
         "github": "https://github.com/ryanflorence",
         "website": "https://ryanflorence.com",
         "x": "https://twitter.com/ryanflorence"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/100200?v=4",
+        "source": "https://github.com/ryanflorence"
       }
     },
     {
@@ -851,6 +1155,10 @@
         "github": "https://github.com/samselikoff",
         "website": "https://samselikoff.com",
         "x": "https://twitter.com/samselikoff"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/2922250?v=4",
+        "source": "https://github.com/samselikoff"
       }
     },
     {
@@ -861,6 +1169,10 @@
         "github": "https://github.com/SaraVieira",
         "website": "https://sara.fail",
         "x": "https://twitter.com/nikkitaftw"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1051509?v=4",
+        "source": "https://github.com/SaraVieira"
       }
     },
     {
@@ -870,6 +1182,10 @@
       "links": {
         "website": "https://saron.io",
         "x": "https://twitter.com/saronyitbarek"
+      },
+      "image": {
+        "key": "reactpodcast/people/saron-yitbarek.jpg",
+        "source": "https://x.com/saronyitbarek"
       }
     },
     {
@@ -880,6 +1196,10 @@
         "github": "https://github.com/stolinski",
         "website": "https://www.scotttolinski.com",
         "x": "https://twitter.com/stolinski"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/669383?v=4",
+        "source": "https://github.com/stolinski"
       }
     },
     {
@@ -890,6 +1210,10 @@
         "github": "https://github.com/sebmarkbage",
         "website": "https://medium.com/@sebmarkbage",
         "x": "https://twitter.com/sebmarkbage"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/63648?v=4",
+        "source": "https://github.com/sebmarkbage"
       }
     },
     {
@@ -904,6 +1228,10 @@
         "github": "https://github.com/sw-yx",
         "website": "https://www.swyx.io",
         "x": "https://twitter.com/swyx"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/134159161?v=4",
+        "source": "https://github.com/sw-yx"
       }
     },
     {
@@ -914,6 +1242,10 @@
         "github": "https://github.com/sxywu",
         "website": "https://sxywu.com",
         "x": "https://twitter.com/sxywu"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1448449?v=4",
+        "source": "https://github.com/sxywu"
       }
     },
     {
@@ -928,7 +1260,11 @@
           "url": "http://newsletter.fullstackreact.com/",
           "label": "Newsletter"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/sophia-shoemaker.jpg",
+        "source": "https://x.com/wisecobbler"
+      }
     },
     {
       "slug": "sophie-alpert",
@@ -938,6 +1274,10 @@
         "github": "https://github.com/sophiebits",
         "website": "https://sophiebits.com",
         "x": "https://twitter.com/sophiebits"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/6820?v=4",
+        "source": "https://github.com/sophiebits"
       }
     },
     {
@@ -947,6 +1287,10 @@
       "links": {
         "github": "https://github.com/threepointone",
         "x": "https://twitter.com/threepointone"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/18808?v=4",
+        "source": "https://github.com/threepointone"
       }
     },
     {
@@ -957,6 +1301,10 @@
         "github": "https://github.com/Swizec",
         "website": "https://swizec.com",
         "x": "https://twitter.com/swizec"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/56883?v=4",
+        "source": "https://github.com/Swizec"
       }
     },
     {
@@ -967,6 +1315,10 @@
         "github": "https://github.com/timneutkens",
         "website": "https://timn.tech",
         "x": "https://twitter.com/timneutkens"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/6324199?v=4",
+        "source": "https://github.com/timneutkens"
       }
     },
     {
@@ -977,6 +1329,10 @@
         "github": "https://github.com/tjvantoll",
         "website": "https://www.tjvantoll.com",
         "x": "https://twitter.com/tjvantoll"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/544280?v=4",
+        "source": "https://github.com/tjvantoll"
       }
     },
     {
@@ -987,6 +1343,10 @@
         "github": "https://github.com/tmeasday",
         "website": "http://tom.thesnail.org",
         "x": "https://twitter.com/tmeasday"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/132554?v=4",
+        "source": "https://github.com/tmeasday"
       }
     },
     {
@@ -997,6 +1357,10 @@
         "github": "https://github.com/mojombo",
         "website": "https://tom.preston-werner.com",
         "x": "https://twitter.com/mojombo"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1?v=4",
+        "source": "https://github.com/mojombo"
       }
     },
     {
@@ -1007,6 +1371,10 @@
         "github": "https://github.com/tlakomy",
         "website": "https://djquery.com",
         "x": "https://twitter.com/tlakomy"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/16646517?v=4",
+        "source": "https://github.com/tlakomy"
       }
     },
     {
@@ -1017,6 +1385,10 @@
         "github": "https://github.com/tylermcginnis",
         "website": "https://ui.dev",
         "x": "https://twitter.com/tylermcginnis"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/2933430?v=4",
+        "source": "https://github.com/tylermcginnis"
       }
     },
     {
@@ -1027,6 +1399,10 @@
         "github": "https://github.com/vaidehijoshi",
         "website": "https://vaidehi.com",
         "x": "https://twitter.com/vaidehijoshi"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/6921610?v=4",
+        "source": "https://github.com/vaidehijoshi"
       }
     },
     {
@@ -1036,6 +1412,10 @@
       "links": {
         "website": "https://www.valgeisler.com",
         "x": "https://twitter.com/lovevalgeisler"
+      },
+      "image": {
+        "key": "reactpodcast/people/val-geisler.jpg",
+        "source": "https://x.com/lovevalgeisler"
       }
     },
     {
@@ -1046,6 +1426,10 @@
         "github": "https://github.com/vincentriemer",
         "website": "https://vincentriemer.com",
         "x": "https://twitter.com/vincentriemer"
+      },
+      "image": {
+        "url": "https://avatars.githubusercontent.com/u/1398555?v=4",
+        "source": "https://github.com/vincentriemer"
       }
     }
   ],

@@ -1,5 +1,5 @@
 import { esc, cdata } from './xml.js';
-import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks } from './urls.js';
+import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks, personImageUrl } from './urls.js';
 import { composeNotes, notesFromEntities } from './notes.js';
 import { transcriptMediaKey } from './transcripts.js';
 
@@ -173,6 +173,8 @@ export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX) {
   return best + suffix;
 }
 
+const personTags = (people = []) => [...people.filter((p) => p.role === 'host'), ...people.filter((p) => p.role === 'guest')];
+
 // Same notes as the episode page (src/notes.js), then the feed-only cleanup and 4,000-character trim.
 function feedItemNotes(show, env, episode, html, entities) {
   return trimFeedHtml(cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))), episodeUrl(env, episode));
@@ -255,6 +257,11 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
       const srt = mediaUrl(env, transcriptMediaKey(show, e.slug, 'srt'));
       L.push(`      <podcast:transcript url="${esc(vtt)}" type="text/vtt"/>`);
       L.push(`      <podcast:transcript url="${esc(srt)}" type="application/x-subrip"/>`);
+    }
+    // Podcasting 2.0 credits from entities: hosts, then guests (episode order); href = their page on this site.
+    for (const p of personTags(entities?.get(e.guid)?.people)) {
+      const img = personImageUrl(env, p);
+      L.push(`      <podcast:person role="${p.role}" href="${esc(`${env.siteOrigin}/people/${p.slug}`)}"${img ? ` img="${esc(img)}"` : ''}>${esc(p.name)}</podcast:person>`);
     }
     L.push('    </item>');
   }

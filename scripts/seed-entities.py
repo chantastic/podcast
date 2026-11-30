@@ -22,6 +22,11 @@ def statements(show, replace=False):
         yield f"INSERT INTO people (slug, name) VALUES ({q(p['slug'])}, {q(p['name'])}) ON CONFLICT (slug) {upd(['name'])};"
         for a in p['aliases']:
             yield f"INSERT INTO person_aliases (alias, person_slug) VALUES ({q(a)}, {q(p['slug'])}) ON CONFLICT DO NOTHING;"
+        img = p.get('image') or {}
+        if img:
+            # A separate statement (0006 columns): the JSON wins with --replace, else only fills an empty record.
+            yield (f"UPDATE people SET image_url = {q(img.get('url'))}, image_key = {q(img.get('key'))}, image_source = {q(img.get('source'))} "
+                   f"WHERE slug = {q(p['slug'])}{'' if replace else ' AND image_url IS NULL AND image_key IS NULL'};")
         for kind, url in p['links'].items():
             yield f"INSERT INTO person_links (person_slug, kind, url) VALUES ({q(p['slug'])}, {q(kind)}, {q(url)}) ON CONFLICT (person_slug, kind) {upd(['url'])};"
         for i, l in enumerate(p.get('profileLinks', [])):

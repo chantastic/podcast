@@ -70,6 +70,29 @@
           }
         }
       }
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source"
+      ],
+      "description": "Photo from the person's own linked profile (PR D): url = hotlinked GitHub avatar, or key = R2 copy in the show's media (people without GitHub). source = the profile it came from. Exactly one of url / key.",
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://avatars\\.githubusercontent\\.com/u/[0-9]+\\?v=4$"
+        },
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+/people/[a-z0-9-]+\\.jpg$"
+        },
+        "source": {
+          "$ref": "defs.schema.json#/$defs/httpsUrl"
+        }
+      },
+      "minProperties": 2,
+      "maxProperties": 2
     }
   }
 }

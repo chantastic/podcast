@@ -14,9 +14,10 @@ async function linksFor(db, slugs) {
 // [{ slug, name, role, links }] in page order (hosts first)
 export async function episodePeople(db, showId, guid) {
   const { results } = await db.prepare(
-    `SELECT p.slug, p.name, ep.role FROM episode_people ep JOIN people p ON p.slug = ep.person_slug
+    `SELECT p.slug, p.name, ep.role, p.image_url AS imageUrl, p.image_key AS imageKey FROM episode_people ep JOIN people p ON p.slug = ep.person_slug
      WHERE ep.show_id = ? AND ep.episode_guid = ? ORDER BY ep.position, p.name`).bind(showId, guid).all();
-  return results;
+  const links = await linksFor(db, results.map((r) => r.slug));
+  return results.map((r) => ({ ...r, links: links[r.slug] || {} }));
 }
 
 export async function episodeSponsors(db, showId, guid) {
@@ -38,7 +39,7 @@ export async function listPeople(db, showId) {
 
 // { slug, name, links, episodes: [{ number, title, slug, publishedAt, duration, role }] } or null
 export async function getPerson(db, showId, slug) {
-  const p = await db.prepare('SELECT slug, name FROM people WHERE slug = ?').bind(slug).first();
+  const p = await db.prepare('SELECT slug, name, image_url AS imageUrl, image_key AS imageKey FROM people WHERE slug = ?').bind(slug).first();
   if (!p) return null;
   const { results } = await db.prepare(
     `SELECT ${EP}, ep.role FROM episode_people ep JOIN episodes e ON e.show_id = ep.show_id AND e.guid = ep.episode_guid
@@ -68,14 +69,14 @@ export async function getSponsor(db, showId, slug) {
   return { ...s, episodes: results };
 }
 
-// Map guid -> { people: [{ slug, name, role, links }], sponsors: [{ slug, name, url, cta, cta_url }] }
+// Map guid -> { people: [{ slug, name, role, links, imageUrl, imageKey }], sponsors: [{ slug, name, url, cta, cta_url }] }
 // for rendering notes from entities (src/notes.js). One episode when `guid` is given, else the whole show (feed).
 // Profile links are not part of episode credits; getPerson loads them for the person page.
 export async function notesEntities(db, showId, guid = null) {
   const where = guid ? 'AND ep.episode_guid = ?' : '';
   const args = guid ? [showId, guid] : [showId];
   const [{ results: rel }, { results: links }, { results: spons }] = await Promise.all([
-    db.prepare(`SELECT ep.episode_guid AS guid, p.slug, p.name, ep.role FROM episode_people ep JOIN people p ON p.slug = ep.person_slug
+    db.prepare(`SELECT ep.episode_guid AS guid, p.slug, p.name, ep.role, p.image_url AS imageUrl, p.image_key AS imageKey FROM episode_people ep JOIN people p ON p.slug = ep.person_slug
       WHERE ep.show_id = ? ${where} ORDER BY ep.episode_guid, ep.position, p.name`).bind(...args).all(),
     db.prepare(`SELECT l.person_slug, l.kind, l.url FROM person_links l WHERE l.person_slug IN
       (SELECT ep.person_slug FROM episode_people ep WHERE ep.show_id = ? ${where})`).bind(...args).all(),
@@ -86,7 +87,7 @@ export async function notesEntities(db, showId, guid = null) {
   for (const l of links) (linkMap[l.person_slug] ||= {})[l.kind] = l.url;
   const out = new Map();
   const at = (g) => out.get(g) || out.set(g, { people: [], sponsors: [] }).get(g);
-  for (const r of rel) at(r.guid).people.push({ slug: r.slug, name: r.name, role: r.role, links: linkMap[r.slug] || {} });
+  for (const r of rel) at(r.guid).people.push({ slug: r.slug, name: r.name, role: r.role, links: linkMap[r.slug] || {}, imageUrl: r.imageUrl, imageKey: r.imageKey });
   for (const s of spons) { const { guid: g, ...rest } = s; at(g).sponsors.push(rest); }
   return out;
 }
