@@ -182,6 +182,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "121": [
@@ -220,6 +228,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "14": [
@@ -271,6 +287,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "31": [
@@ -302,6 +326,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "101": [
@@ -322,6 +354,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "102": [
@@ -342,6 +382,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "103": [
@@ -362,6 +410,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "104": [
@@ -382,6 +438,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "105": [
@@ -402,6 +466,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "106": [
@@ -422,6 +494,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "107": [
@@ -442,6 +522,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "108": [
@@ -462,6 +550,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "109": [
@@ -482,6 +578,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "110": [
@@ -502,6 +606,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "111": [
@@ -522,6 +634,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "112": [
@@ -542,6 +662,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "113": [
@@ -562,6 +690,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "114": [
@@ -591,6 +727,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "115": [
@@ -611,6 +755,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "116": [
@@ -631,6 +783,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "117": [
@@ -651,6 +811,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "119": [
@@ -671,6 +839,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "120": [
@@ -709,6 +885,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "122": [
@@ -729,6 +913,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "123": [
@@ -749,6 +941,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "1": [
@@ -926,6 +1126,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ],
   "98": [
@@ -937,6 +1145,14 @@
       "find": "Spec",
       "replace": "Michael Chan",
       "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm (Michael Chan)",
+      "replace": "hi+podcast@chan.dev (Michael Chan)",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
     }
   ]
 }
