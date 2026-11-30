@@ -91,6 +91,18 @@ export function sponsorCtaHtml(s) {
 
 // people: [{ name, role, links: {x, github, website} }] in position order.
 // sponsors: [{ name, url, cta, cta_url }]; only sponsors with a cta are rendered from the entity.
+// The page lists a guest's other episodes itself (episodeRelated in ./entities.js). A hand-written list item in the
+// notes that links to one of those same episodes would say it twice, so it is left out of the page. Only list items
+// whose first link is this show's own /episodes/<number> (a relative link, or one of `origins`; run after
+// canonicalizeLinks so old hostnames already point here). The stored notes, and the feed, are not changed.
+export function dropRelatedLinks(html, related = [], origins = []) {
+  const numbers = new Set(related.flatMap((g) => g.episodes.map((e) => String(e.number))));
+  if (!html || !numbers.size) return html;
+  const own = origins.filter(Boolean).map((o) => o.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  const item = new RegExp(`[ \\t]*<li>\\s*<a href="(?:${own || '(?!)'})?/episodes/(\\d+)/?(?:[?#][^"]*)?"[^>]*>[\\s\\S]*?</li>\\s*?\\n?`, 'g');
+  return html.replace(item, (li, n) => (numbers.has(n) ? '' : li));
+}
+
 export function composeNotes(show, html, { people = [], sponsors = [] } = {}) {
   if (!html || !notesFromEntities(show)) return html;
   return fillSlots(html, people, sponsors.filter((s) => s.cta));

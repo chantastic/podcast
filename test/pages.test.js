@@ -73,6 +73,19 @@ describe('people and sponsors', () => {
     expect((await render(Page, 'production', path)).status).toBe(404);
   });
 
+  test("an episode lists its guest's other episodes; the hand-written link to the same episode leaves the notes", async () => {
+    const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
+    expect(html).toContain('<h2>More with <a href="/people/cassidy-williams">Cassidy Williams</a></h2>');
+    expect(html).toContain('<li><a href="/episodes/40">40: Lift as you Climb with Cassidy Williams</a>');
+    expect(html).not.toContain('href="https://chantastic.fm/episodes/40"');
+    // 70 (Andrew Clark): both of his other episodes, newest first; hosts get no block
+    const ep70 = await (await render(EpisodePage, 'production', '/episodes/70')).text();
+    expect(ep70).toMatch(/<h2>More with <a href="\/people\/andrew-clark">Andrew Clark<\/a><\/h2>\s*<ul><li><a href="\/episodes\/27">27: [^<]+<\/a>[\s\S]*?<li><a href="\/episodes\/6">6: /);
+    expect(ep70).not.toContain('More with <a href="/people/chantastic">');
+    // a guest with no other episode: no block
+    const ep61 = await (await render(EpisodePage, 'production', '/episodes/61')).text();
+    expect(ep61).not.toContain('More with');
+  });
   test('episode pages link hosts, guests and sponsors in show-note order', async () => {
     const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
     expect(html).toContain('Hosted by <a href="/people/chantastic">chantastic</a> · With <a href="/people/cassidy-williams">Cassidy Williams</a>');

@@ -1,0 +1,33 @@
+name: Update page fixtures (temporary, this branch only)
+
+# The page tests compare rendered HTML with files in test/fixtures/pages. This branch changes episode pages on
+# purpose, so the files are re-rendered here and committed back. Removed before the pull request is ready.
+on:
+  push:
+    branches: [episodes/related]
+
+permissions:
+  contents: write
+
+jobs:
+  fixtures:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: UPDATE_FIXTURES=1 npx vitest run test/pages.test.js
+      - run: npm test
+      - run: npm run build
+      - name: Commit the re-rendered fixtures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add test/fixtures/pages
+          git diff --cached --quiet || git commit -m "Re-render page fixtures for related episodes"
+          git push

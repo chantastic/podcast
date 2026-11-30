@@ -2,7 +2,7 @@
 // episodes from D1. Returns props for <Page>, or a Response (legacy redirect / transcript fallback).
 import { env as bindings } from 'cloudflare:workers';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
-import { episodePeople, episodeSponsors, listPeople, getPerson, listSponsors, getSponsor, notesEntities } from './entities.js';
+import { episodePeople, episodeSponsors, episodeRelated, listPeople, getPerson, listSponsors, getSponsor, notesEntities } from './entities.js';
 import { notesFromEntities } from './notes.js';
 import { matchRoute, legacyOrNull, redirect, episodePath } from './site.js';
 
@@ -27,14 +27,15 @@ export async function loadPage(Astro, expected) {
       const e = await getEpisode(db, show.id, route.slug);
       if (e) {
         if (expected === 'transcript') return redirect(`${episodePath(e)}#transcript`);
-        const [people, sponsors, transcript] = await Promise.all([
+        const [people, sponsors, transcript, related] = await Promise.all([
           episodePeople(db, show.id, e.guid),
           episodeSponsors(db, show.id, e.guid),
           getTranscript(db, show.id, e.slug),
+          episodeRelated(db, show.id, e.guid),
         ]);
         // Notes rendered from entities need each person's links and each sponsor's CTA (src/notes.js).
         const rich = notesFromEntities(show) ? (await notesEntities(db, show.id, e.guid)).get(e.guid) : null;
-        return { view: 'episode', show, env, e, people: rich?.people ?? people, sponsors: rich?.sponsors ?? sponsors, transcript };
+        return { view: 'episode', show, env, e, people: rich?.people ?? people, sponsors: rich?.sponsors ?? sponsors, transcript, related };
       }
     }
   }

@@ -1,11 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Credits from './Credits.astro';
-import { episodePath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks, metaDescription } from '../site.js';
+import { episodePath, personPath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks, metaDescription } from '../site.js';
 import { renderTranscriptHtml, withSeekableTimestamps, hasTranscript } from '../transcripts.js';
 import * as LD from '../structured-data.js';
-import { composeNotes } from '../notes.js';
-const { show, env, e, people = [], sponsors = [], transcript = null } = Astro.props;
+import { composeNotes, dropRelatedLinks } from '../notes.js';
+const { show, env, e, people = [], sponsors = [], transcript = null, related = [] } = Astro.props;
 const path = episodePath(e);
 const audio = mediaUrl(env, e.audioKey);
 const showTranscript = hasTranscript(e, transcript);
@@ -20,7 +20,11 @@ const transcriptInner = transcript
 <Credits people={people} sponsors={sponsors} />
 <audio id="episode-audio" controls preload="none" src={audio}></audio><button type="button" class="play" data-play data-seek data-src={audio} data-title={e.title} data-href={path} hidden>Play episode</button>
 <p class="meta"><a href={audio} download>Download MP3</a>{showTranscript && <Fragment> · <a href="#transcript">Jump to transcript</a></Fragment>}</p>
-<div class="notes" set:html={canonicalizeLinks(show, composeNotes(show, e.contentHtml || e.descriptionHtml || '', { people, sponsors }))}></div>
+<div class="notes" set:html={dropRelatedLinks(canonicalizeLinks(show, composeNotes(show, e.contentHtml || e.descriptionHtml || '', { people, sponsors })), related, [show.environments.production.siteOrigin, env.siteOrigin])}></div>
+{related.map((g) => <section class="related">
+<h2>More with <a href={personPath(g)}>{g.name}</a></h2>
+<ul>{g.episodes.map((x) => <li><a href={episodePath(x)}>{x.number}: {x.title}</a> <span class="meta">· {fmtDate(x.publishedAt)}</span></li>)}</ul>
+</section>)}
 {showTranscript && <Fragment>
 <h2 id="transcript">Transcript</h2>
 <div set:html={transcriptInner}></div>
