@@ -63,6 +63,7 @@
   },
   "legacyRedirects": {
     "exact": {
+      "/people/michael-chan": "/people/chantastic",
       "/episodes/": "/episodes",
       "/privacy": "/",
       "/rss": "/feed.xml",

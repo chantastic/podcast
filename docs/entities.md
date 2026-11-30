@@ -38,7 +38,7 @@ Only durable facts are stored: no employer, company, job title or bio. Show note
 episode content.
 
 ## Slugs are speaker ids
-A person's slug (e.g. `michael-chan`) is permanent. The transcripts pipeline (GLI-22) maps speaker labels to these
+A person's slug (e.g. `chantastic`) is permanent. (Michael Chan's was renamed from `michael-chan` to `chantastic` on Nov 29, 2026 at his request; `/people/michael-chan` 301s via `legacyRedirects.exact`.) The transcripts pipeline (GLI-22) maps speaker labels to these
 slugs, and `scripts/extract-entities.py` fails if they disagree with the `*_slug` fields in
 `data/<show>/guests.json` (copied from the transcripts pipeline). Slugs are ASCII (`Tomasz Łakomy` → `tomasz-lakomy`).
 Rename a person by changing `people.name`; add the old name to `person_aliases`.

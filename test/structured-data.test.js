@@ -36,7 +36,7 @@ const node = (block, type, id) => block['@graph'].find((n) => [].concat(n['@type
 const PAGES = [
   [HomePage, '/'], [EpisodesPage, '/episodes'], [EpisodePage, '/episodes/123'], [EpisodePage, '/episodes/1'], [EpisodePage, '/episodes/27'],
   [EpisodePage, '/episodes/18'], [EpisodePage, '/episodes/14'], [EpisodePage, '/episodes/112'],
-  [PeoplePage, '/people'], [PersonPage, '/people/michael-chan'], [PersonPage, '/people/kitze'],
+  [PeoplePage, '/people'], [PersonPage, '/people/chantastic'], [PersonPage, '/people/kitze'],
   [SponsorsPage, '/sponsors'], [SponsorPage, '/sponsors/infinite-red'],
 ];
 
@@ -55,8 +55,8 @@ describe('page shapes', () => {
     const b = await ld(HomePage, '/');
     expect(node(b, 'WebSite', `${O}/#website`)).toMatchObject({ url: `${O}/`, name: 'chantastic.fm', about: { '@id': `${O}/#series` } });
     const s = node(b, 'PodcastSeries', `${O}/#series`);
-    expect(s).toMatchObject({ webFeed: `${O}/feed.xml`, author: { '@id': `${O}/people/michael-chan#person` } });
-    expect(s.actor).toEqual([{ '@id': `${O}/people/michael-chan#person` }, { '@id': `${O}/people/michael-jackson#person` }]);
+    expect(s).toMatchObject({ webFeed: `${O}/feed.xml`, author: { '@id': `${O}/people/chantastic#person` } });
+    expect(s.actor).toEqual([{ '@id': `${O}/people/chantastic#person` }, { '@id': `${O}/people/michael-jackson#person` }]);
   });
 
   test('episode: PodcastEpisode with series, number, date, ISO duration, audio, hosts, guests, sponsors, transcript', async () => {
@@ -66,7 +66,7 @@ describe('page shapes', () => {
       '@id': `${O}/episodes/123#episode`, url: `${O}/episodes/123`, episodeNumber: 123, datePublished: '2020-12-17T13:00:00Z', duration: 'PT59M33S',
       image: `${O}/media/reactpodcast/artwork/123.jpg`, partOfSeries: { '@id': `${O}/#series` },
       associatedMedia: { '@type': 'AudioObject', contentUrl: `${O}/media/reactpodcast/audio/123.mp3`, encodingFormat: 'audio/mpeg', contentSize: '57483189' },
-      actor: [{ '@id': `${O}/people/michael-chan#person` }], contributor: [{ '@id': `${O}/people/cassidy-williams#person` }],
+      actor: [{ '@id': `${O}/people/chantastic#person` }], contributor: [{ '@id': `${O}/people/cassidy-williams#person` }],
       sponsor: [{ '@id': `${O}/sponsors/retool#organization` }, { '@id': `${O}/sponsors/honeybadger#organization` }],
     });
     expect(e.subjectOf).toBeUndefined();
@@ -97,12 +97,12 @@ describe('page shapes', () => {
   });
 
   test('person: name, url, sameAs (website, X, GitHub); ProfilePage', async () => {
-    const b = await ld(PersonPage, '/people/michael-chan');
+    const b = await ld(PersonPage, '/people/chantastic');
     expect(node(b, 'Person')).toEqual({
-      '@type': 'Person', '@id': `${O}/people/michael-chan#person`, name: 'Michael Chan', url: `${O}/people/michael-chan`,
-      sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic'], mainEntityOfPage: { '@id': `${O}/people/michael-chan` },
+      '@type': 'Person', '@id': `${O}/people/chantastic#person`, name: 'Michael Chan', url: `${O}/people/chantastic`,
+      sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic'], mainEntityOfPage: { '@id': `${O}/people/chantastic` },
     });
-    expect(node(b, 'ProfilePage')).toMatchObject({ mainEntity: { '@id': `${O}/people/michael-chan#person` } });
+    expect(node(b, 'ProfilePage')).toMatchObject({ mainEntity: { '@id': `${O}/people/chantastic#person` } });
   });
 
   test('sponsor: Organization with name, url and sameAs', async () => {

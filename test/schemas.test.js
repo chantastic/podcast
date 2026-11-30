@@ -40,7 +40,7 @@ describe('transcript records', () => {
   const t = {
     show_id: 'reactpodcast', slug: '18', guid: 'g', assemblyai_id: 'a', speech_model: 'm', text: 'Hi.', audio_duration_seconds: 1,
     segments: [{ start_ms: 0, end_ms: 900, speaker: 'A', speaker_name: 'Michael Chan', text: 'Hi.' }],
-    speakers: [{ label: 'A', name: 'Michael Chan', slug: 'michael-chan', talk_time_ms: 900, turns: 1 }],
+    speakers: [{ label: 'A', name: 'Michael Chan', slug: 'chantastic', talk_time_ms: 900, turns: 1 }],
     speaker_map: { A: 'Michael Chan' }, r2_json_key: 'transcripts/18.json', r2_md_key: 'transcripts/18.md', r2_vtt_key: 'transcripts/18.vtt',
     created_at: '2026-11-29T19:25:28Z', updated_at: '2026-11-29T19:25:28Z',
   };

@@ -13,7 +13,7 @@ INSERT INTO transcripts (
   'assemblyai-stt-3-7',
   'This episode of React Podcast is brought to you by ReactTraining.com. This is React Podcast, and I''m Chantastic. So before Facebook, I was at Microsoft.',
   '[{"start_ms":6660,"end_ms":20510,"speaker":"A","speaker_name":"Sponsor","text":"This episode of React Podcast is brought to you by ReactTraining.com."},{"start_ms":20510,"end_ms":59370,"speaker":"B","speaker_name":"Michael Chan","text":"This is React Podcast, and I''m Chantastic."},{"start_ms":59370,"end_ms":90000,"speaker":"C","speaker_name":"Nikolai Tillmann","text":"So before Facebook, I was at Microsoft."}]',
-  '[{"label":"A","name":"Sponsor","slug":null,"talk_time_ms":13850,"turns":1},{"label":"B","name":"Michael Chan","slug":"michael-chan","talk_time_ms":314770,"turns":26},{"label":"C","name":"Nikolai Tillmann","slug":"nikolai-tillmann","talk_time_ms":1031839,"turns":26}]',
+  '[{"label":"A","name":"Sponsor","slug":null,"talk_time_ms":13850,"turns":1},{"label":"B","name":"Michael Chan","slug":"chantastic","talk_time_ms":314770,"turns":26},{"label":"C","name":"Nikolai Tillmann","slug":"nikolai-tillmann","talk_time_ms":1031839,"turns":26}]',
   '{"A":"Sponsor","B":"Michael Chan","C":"Nikolai Tillmann"}',
   1387,
   'transcripts/18.json',

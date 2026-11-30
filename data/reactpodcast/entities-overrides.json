@@ -1,7 +1,7 @@
 {
   "_comment": "Curation rules for scripts/extract-entities.py (show-specific). Roles and name corrections come from data/reactpodcast/guests.json (transcripts pipeline, GLI-22); this file adds what that list doesn't cover.",
   "aliases": {
-    "michael-chan": [
+    "chantastic": [
       "chantastic",
       "Chantastic"
     ],
