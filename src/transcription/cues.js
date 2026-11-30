@@ -94,9 +94,24 @@ export function toCues(segments, options = {}) {
   return cues;
 }
 
-// Replace `old` (which occurs once in the turn's text) with `neu` and keep the word list lined up with the text.
-// Words outside the replaced span keep their times. Replaced words keep their own times when the word count is the
-// same; otherwise the new words share the time span of the words they replace.
+// Replace `count` tokens of the turn starting at token `at` with `tokens`, keeping the word list lined up with the
+// text. Words outside the span keep their times. Replaced words keep their own times when the count is the same;
+// otherwise the new words share the time span of the words they replace.
+export function replaceTokens(seg, at, count, tokens, mark = {}) {
+  const cur = tokensOf(seg.text);
+  const had = seg.words && seg.words.length === cur.length ? seg.words : null;
+  seg.text = [...cur.slice(0, at), ...tokens, ...cur.slice(at + count)].join(' ');
+  if (!had) { seg.words = null; return; }
+  const b = at + count - 1, replaced = had.slice(at, at + count);
+  const endOf = (i) => (typeof had[i].end === 'number' ? had[i].end : (had[i + 1]?.start ?? seg.end_ms));
+  let fresh = [];
+  if (tokens.length === count) fresh = tokens.map((t, j) => ({ ...replaced[j], text: t, ...mark }));
+  else if (tokens.length && count) fresh = spreadTimes(tokens, replaced[0].start, endOf(b)).map((w) => ({ ...w, speaker: replaced[0].speaker, ...mark }));
+  else if (tokens.length) { const t = had[at]?.start ?? endOf(had.length - 1); fresh = tokens.map((text) => ({ text, start: t, end: t, ...mark })); }
+  seg.words = [...had.slice(0, at), ...fresh, ...had.slice(at + count)];
+}
+
+// Replace `old` (which occurs once in the turn's text) with `neu`, whatever its word boundaries (a pin).
 export function replaceInSegment(seg, old, neu) {
   const text = seg.text, idx = text.indexOf(old);
   if (idx < 0) return false;
@@ -104,15 +119,8 @@ export function replaceInSegment(seg, old, neu) {
   const a = spans.findIndex((s) => s.end > idx);
   let b = a;
   while (b + 1 < spans.length && spans[b + 1].start < idx + old.length) b++;
-  const had = seg.words && seg.words.length === spans.length ? seg.words : null;
   const next = tokensOf(text.slice(spans[a].start, idx) + neu + text.slice(idx + old.length, spans[b].end));
-  seg.text = (text.slice(0, idx) + neu + text.slice(idx + old.length)).replace(/\s+/g, ' ').trim();
-  if (!had) { seg.words = null; return true; }
-  const replaced = had.slice(a, b + 1);
-  const endOf = (i) => (typeof had[i].end === 'number' ? had[i].end : (had[i + 1]?.start ?? seg.end_ms));
-  const fresh = next.length === replaced.length
-    ? next.map((t, j) => ({ ...replaced[j], text: t, pinned: true }))
-    : spreadTimes(next, replaced[0].start, endOf(b)).map((w) => ({ ...w, speaker: replaced[0].speaker, pinned: true }));
-  seg.words = [...had.slice(0, a), ...fresh, ...had.slice(b + 1)];
+  if (seg.words && seg.words.length !== spans.length) seg.words = null;
+  replaceTokens(seg, a, b - a + 1, next, { pinned: true });
   return true;
 }

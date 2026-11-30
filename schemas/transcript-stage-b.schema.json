@@ -121,6 +121,8 @@
             "chunk": true, "segment": true, "ms": true, "speaker": true, "old": true, "new": true, "source": true, "reason": true, "confidence": true, "model": true,
             "status": { "const": "applied" },
             "at": { "type": "integer", "minimum": 0, "description": "Word index in the segment where the edit was applied." },
+            "replaced": { "type": "array", "items": { "type": "string" }, "description": "The transcript's own tokens the edit covered, with their punctuation. Absent on records written before word-count changes were allowed." },
+            "tokens": { "type": "array", "items": { "type": "string" }, "description": "What those tokens became. May be a different number of tokens than replaced." },
             "segmentBefore": { "type": "string" },
             "overCorrection": {
               "type": ["object", "null"],
@@ -146,7 +148,8 @@
           "properties": {
             "chunk": true, "segment": true, "ms": true, "speaker": true, "old": true, "new": true, "source": true, "reason": true, "confidence": true, "model": true,
             "status": { "const": "rejected" },
-            "why": { "type": "string", "description": "Reason from validateEdit, e.g. word-count change, punctuation, no unique match, or model-knowledge below the confidence floor." }
+            "why": { "type": "string", "description": "Reason from validateEdit, e.g. word-count change, punctuation, no unique match, or model-knowledge below the confidence floor." },
+            "noop": { "const": true, "description": "The proposal had identical old and new text. Counted apart from real rejections." }
           }
         }
       ]
