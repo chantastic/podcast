@@ -42,6 +42,119 @@ export const rssAuthor = (a) => (a ? a.replace(/\(([^)]*)\)/, (_, n) => `(${n.re
 // Escape bare ampersands and drop empty href attributes in show-notes HTML.
 export const cleanHtml = (h) => (h ? h.replace(/&(?!(?:[a-zA-Z][a-zA-Z0-9]*|#\d+|#x[0-9a-fA-F]+);)/g, '&amp;').replace(/<a href="">([\s\S]*?)<\/a>/g, '$1') : h);
 
+// Apple Podcasts caps item <description> / <content:encoded> at 4,000 characters (markup included).
+// Trim only the feed copy; episode records and pages stay complete. Cut at a block or list-item
+// boundary (never mid-tag or mid-word), keep the opening (host/guest names), and append a
+// "Full show notes" link. Total length, including that link, stays under the cap.
+export const FEED_NOTES_MAX = 4000;
+const VOID_TAGS = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr']);
+const CUT_AFTER = new Set(['p', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'blockquote', 'pre', 'div', 'table', 'thead', 'tbody', 'tr', 'dl', 'dt', 'dd', 'section', 'article', 'figure', 'figcaption']);
+
+export function feedNotesFooter(pageUrl) {
+  return `<p>Full show notes: <a href="${esc(pageUrl)}">${esc(pageUrl)}</a></p>`;
+}
+
+function rtrim(s) {
+  return s.replace(/\s+$/, '');
+}
+
+function closeOpen(stack) {
+  return [...stack].reverse().map((t) => `</${t}>`).join('');
+}
+
+// Drop a heading that would be left with no following content after a cut.
+function dropTrailingHeadings(s) {
+  let out = rtrim(s);
+  const re = /<h[1-6][^>]*>[\s\S]*?<\/h[1-6]>$/i;
+  while (re.test(out)) {
+    const next = rtrim(out.replace(re, ''));
+    if (!next) break;
+    out = next;
+  }
+  return out;
+}
+
+function openTagsAt(html, end) {
+  const stack = [];
+  const tagRe = /<!--[\s\S]*?-->|<[^>]+>/g;
+  let m;
+  while ((m = tagRe.exec(html)) && m.index < end) {
+    const raw = m[0];
+    if (raw.startsWith('<!--')) continue;
+    const name = (raw.match(/^<\/?([a-zA-Z][a-zA-Z0-9]*)/) || [])[1];
+    if (!name) continue;
+    const lower = name.toLowerCase();
+    if (m.index + raw.length > end) break;
+    if (/^<\//.test(raw)) {
+      if (stack.at(-1) === lower) stack.pop();
+      else {
+        const i = stack.lastIndexOf(lower);
+        if (i >= 0) stack.splice(i, 1);
+      }
+    } else if (!VOID_TAGS.has(lower) && !/\/\s*>$/.test(raw)) {
+      stack.push(lower);
+    }
+  }
+  return stack;
+}
+
+// Last word-boundary cut that is not inside a tag, then close any open tags.
+function cutAtWord(html, budget) {
+  let pos = Math.min(html.length, budget);
+  // Back out of a partial tag.
+  const lt = html.lastIndexOf('<', pos - 1);
+  const gt = html.lastIndexOf('>', pos - 1);
+  if (lt > gt) pos = lt;
+  // Word boundary.
+  const slice = html.slice(0, pos);
+  const sp = slice.search(/\s\S*$/);
+  if (sp >= 0 && sp >= Math.floor(budget * 0.5)) pos = sp;
+  let prefix = rtrim(html.slice(0, pos));
+  prefix += closeOpen(openTagsAt(html, prefix.length));
+  return dropTrailingHeadings(prefix);
+}
+
+export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX) {
+  if (!html || html.length < max) return html;
+  const suffix = `\n${feedNotesFooter(pageUrl)}`;
+  const budget = max - suffix.length - 1; // total must stay strictly under max
+  if (budget < 1) return suffix.trim();
+
+  const stack = [];
+  let best = '';
+  const tagRe = /<!--[\s\S]*?-->|<[^>]+>/g;
+  let m;
+  while ((m = tagRe.exec(html))) {
+    const raw = m[0];
+    if (raw.startsWith('<!--')) continue;
+    const name = (raw.match(/^<\/?([a-zA-Z][a-zA-Z0-9]*)/) || [])[1];
+    if (!name) continue;
+    const lower = name.toLowerCase();
+    if (/^<\//.test(raw)) {
+      if (stack.at(-1) === lower) stack.pop();
+      else {
+        const i = stack.lastIndexOf(lower);
+        if (i >= 0) stack.splice(i, 1);
+      }
+      if (CUT_AFTER.has(lower)) {
+        const prefix = html.slice(0, m.index + raw.length);
+        const candidate = dropTrailingHeadings(rtrim(prefix + closeOpen(stack)));
+        if (candidate.length <= budget && candidate.length >= best.length) best = candidate;
+      }
+    } else if (!VOID_TAGS.has(lower) && !/\/\s*>$/.test(raw)) {
+      stack.push(lower);
+    }
+  }
+
+  if (!best) best = cutAtWord(html, budget);
+  return best + suffix;
+}
+
+function feedItemNotes(show, env, episode, html) {
+  return trimFeedHtml(cleanHtml(canonicalizeLinks(show, html)), episodeUrl(env, episode));
+}
+
+
 // Builds the RSS 2.0 feed. Item GUIDs, pubDates, titles and durations are emitted verbatim
 // from the stored episode records; never regenerate them.
 export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
@@ -91,11 +204,11 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
     L.push('    <item>');
     L.push(`      <guid isPermaLink="${e.guidIsPermaLink ? 'true' : 'false'}">${esc(e.guid)}</guid>`);
     L.push(`      <title>${esc(e.title)}</title>`);
-    L.push(`      <description>${cdata(cleanHtml(canonicalizeLinks(show, e.descriptionHtml)))}</description>`);
+    L.push(`      <description>${cdata(feedItemNotes(show, env, e, e.descriptionHtml))}</description>`);
     L.push(`      <pubDate>${esc(e.pubDate)}</pubDate>`);
     if (e.rssAuthor) L.push(`      <author>${esc(rssAuthor(e.rssAuthor))}</author>`);
     L.push(`      <link>${esc(episodeUrl(env, e))}</link>`);
-    if (e.contentHtml) L.push(`      <content:encoded>${cdata(cleanHtml(canonicalizeLinks(show, e.contentHtml)))}</content:encoded>`);
+    if (e.contentHtml) L.push(`      <content:encoded>${cdata(feedItemNotes(show, env, e, e.contentHtml))}</content:encoded>`);
     L.push(`      <enclosure url="${esc(mediaUrl(env, e.audioKey))}" length="${e.audioBytes}" type="${esc(e.audioType)}"/>`);
     L.push(`      <itunes:title>${esc(e.itunesTitle || e.title)}</itunes:title>`);
     if (e.author) L.push(`      <itunes:author>${esc(e.author)}</itunes:author>`);

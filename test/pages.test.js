@@ -331,3 +331,14 @@ describe('review fixes: notes markup, stale links, meta descriptions', () => {
     expect(ep.description).not.toMatch(/what sk(?!ills)/);
   });
 });
+
+describe('episode pages keep complete show notes when the feed is trimmed', () => {
+  test('episode 87 page still includes the sponsor section that exceeds the feed cap', async () => {
+    const html = await (await render(EpisodePage, 'production', '/episodes/87')).text();
+    expect(html).toContain('<h2>Sponsors</h2>');
+    expect(html).toContain('https://reactpodcast.infinite.red');
+    expect(html).toContain('Chris Biscardi');
+    // The page must not be the trimmed feed copy.
+    expect(html).not.toContain('Full show notes: https://chantastic.fm/episodes/87');
+  });
+});

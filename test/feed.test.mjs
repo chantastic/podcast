@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { buildFeed } from '../src/feed.js';
+import { buildFeed, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml } from '../src/feed.js';
+import { canonicalizeLinks, episodeUrl } from '../src/urls.js';
 import { metaDescription } from '../src/site.js';
 import { legacyRedirect } from '../src/redirects.js';
 
@@ -86,4 +87,120 @@ test('feed has no HTML transcript tags or transcript text in item descriptions',
   for (const e of eps) {
     assert.ok((e.summary || '').length < 4000, `itunes:summary ${e.number} is under 4,000 characters`);
   }
+});
+
+
+function feedItemBodies(xml) {
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => {
+    const item = m[1];
+    const cdata = (tag) => {
+      const re = new RegExp(`<${tag}><!\\[CDATA\\[([\\s\\S]*?)\\]\\]><\\/${tag}>`);
+      return (item.match(re) || [])[1] || '';
+    };
+    return {
+      number: Number((item.match(/<itunes:episode>(\d+)<\/itunes:episode>/) || [])[1]),
+      description: cdata('description'),
+      content: cdata('content:encoded'),
+    };
+  });
+}
+
+function assertBalancedHtml(html, label) {
+  const voidTags = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr']);
+  const stack = [];
+  const tagRe = /<!--[\s\S]*?-->|<[^>]+>/g;
+  let m;
+  while ((m = tagRe.exec(html))) {
+    const raw = m[0];
+    if (raw.startsWith('<!--')) continue;
+    const name = (raw.match(/^<\/?([a-zA-Z][a-zA-Z0-9]*)/) || [])[1];
+    assert.ok(name, `${label}: unparsable tag ${raw}`);
+    const lower = name.toLowerCase();
+    if (/^<\//.test(raw)) {
+      assert.equal(stack.at(-1), lower, `${label}: unexpected </${lower}>, open=${stack.join('/')}`);
+      stack.pop();
+    } else if (!voidTags.has(lower) && !/\/\s*>$/.test(raw)) {
+      stack.push(lower);
+    }
+  }
+  assert.deepEqual(stack, [], `${label}: unclosed ${stack.join('/')}`);
+  assert.equal(/<[^>]*$/.test(html), false, `${label}: ends mid-tag`);
+}
+
+test('trimFeedHtml leaves short notes unchanged and does not append a footer', () => {
+  const html = '<p>Short notes with <a href="https://example.com">a link</a>.</p>';
+  assert.equal(trimFeedHtml(html, 'https://chantastic.fm/episodes/1'), html);
+  assert.equal(trimFeedHtml('', 'https://chantastic.fm/episodes/1'), '');
+  assert.equal(trimFeedHtml(null, 'https://chantastic.fm/episodes/1'), null);
+});
+
+test('trimFeedHtml cuts at a whole list item, closes tags, and ends with a Full show notes link', () => {
+  const lis = Array.from({ length: 80 }, (_, i) => `<li><a href="https://example.com/${i}">Link number ${i} about a longer topic name</a></li>`).join('\n');
+  const html = [
+    '<p>This week we sit down with Jane Guest and host chantastic.</p>',
+    '<h2>Featuring</h2>',
+    '<ul>',
+    '<li>Jane Guest</li>',
+    '<li>chantastic</li>',
+    '</ul>',
+    '<h2>Links</h2>',
+    `<ul>\n${lis}\n</ul>`,
+    '<h2>Sponsors</h2>',
+    '<p>A sponsor blurb that should not appear once the links list overflows the cap.</p>',
+  ].join('\n');
+  assert.ok(html.length > FEED_NOTES_MAX);
+  const url = 'https://chantastic.fm/episodes/87';
+  const out = trimFeedHtml(html, url);
+  assert.ok(out.length < FEED_NOTES_MAX, `trimmed length ${out.length}`);
+  assert.ok(out.includes('Jane Guest'));
+  assert.ok(out.includes('chantastic'));
+  assert.ok(out.includes('<h2>Featuring</h2>'));
+  assert.equal(out.includes('sponsor blurb'), false);
+  assert.ok(out.endsWith(`\n${feedNotesFooter(url)}`));
+  assert.ok(/<\/(li|ul|p)>\n<p>Full show notes:/.test(out));
+  assertBalancedHtml(out, 'trimmed list');
+});
+
+test('trimFeedHtml closes a nested list when it cuts after an inner list item', () => {
+  const html = `<p>Intro with Alex Name.</p>\n<ul>\n<li>One<ul>\n<li>Nested A</li>\n<li>Nested B ${'padding '.repeat(80)}</li>\n</ul></li>\n<li>Two should not fit</li>\n</ul>`;
+  const url = 'https://chantastic.fm/episodes/1';
+  const footer = `\n${feedNotesFooter(url)}`;
+  // Tight cap: intro + first inner item + closers + footer must fit; the huge Nested B must not.
+  const max = 400;
+  const out = trimFeedHtml(html, url, max);
+  assert.ok(out.length < max, `length ${out.length}`);
+  assert.ok(out.includes('Alex Name'));
+  assert.ok(out.includes('Nested A'));
+  assert.equal(out.includes('Nested B'), false);
+  assert.equal(out.includes('Two should not fit'), false);
+  assert.ok(out.endsWith(footer));
+  assertBalancedHtml(out, 'nested list');
+});
+
+test('feed item description and content:encoded stay under 4,000 characters', () => {
+  const xml = buildFeed(show, env, eps);
+  const items = feedItemBodies(xml);
+  assert.equal(items.length, eps.length);
+  const long = new Set([41, 46, 62, 64, 68, 69, 70, 71, 75, 76, 83, 85, 87, 98]);
+  let maxLen = 0;
+  for (const item of items) {
+    const src = eps.find((e) => e.number === item.number);
+    assert.ok(item.description.length < FEED_NOTES_MAX, `description ${item.number} is ${item.description.length}`);
+    if (item.content) assert.ok(item.content.length < FEED_NOTES_MAX, `content:encoded ${item.number} is ${item.content.length}`);
+    maxLen = Math.max(maxLen, item.description.length, item.content.length);
+    assertBalancedHtml(item.description, `description ${item.number}`);
+    if (item.content) assertBalancedHtml(item.content, `content ${item.number}`);
+    if (long.has(item.number)) {
+      const url = episodeUrl(env, src);
+      assert.ok(item.description.includes(`Full show notes: <a href="${url}">${url}</a>`), `footer ${item.number}`);
+      assert.ok(item.description.includes('Featuring') || /chantastic|Chantastic/.test(item.description), `names ${item.number}`);
+      // Source record is unchanged and still over the cap.
+      assert.ok((src.contentHtml || src.descriptionHtml).length >= FEED_NOTES_MAX, `source ${item.number} still full`);
+    } else {
+      const expected = cleanHtml(canonicalizeLinks(show, src.descriptionHtml));
+      assert.equal(item.description, expected, `short description ${item.number} is unchanged`);
+      assert.equal(item.description.includes('Full show notes:'), false);
+    }
+  }
+  assert.ok(maxLen < FEED_NOTES_MAX);
 });
