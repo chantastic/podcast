@@ -148,6 +148,24 @@ Gateway: AssemblyAI LLM Gateway (same key and balance as transcription; `config.
 per-show config value (`config.correction.model`, pricing in `config.correction.models`). Correction cost counts against
 the same run and month caps as transcription.
 
+## Who is speaking
+
+`nameSpeakersFromPeople` (`src/transcription/result.js`) turns the recogniser's labels (A, B, C) into the episode's
+credited people. It uses only what is said, never a voice, and leaves what it cannot tell as `Speaker X` with a doubt
+in the record. In order:
+
+1. **Host:** the label that says "I'm <host>", "I am your host, <host>" or "this is <host>" in the first three
+   minutes. Failing that, the first speaker, with a doubt.
+2. **Everyone else, by evidence:** a self-introduction ("I'm Dan"), or being handed the floor: a turn that ends with a
+   person's name, followed by a new voice ("...my guest today, Mr. James Long." then "Hello everyone"). A full name is
+   strong evidence; a first name is weak and counts only when one credited person has it.
+3. **One guest and no evidence:** the label that talks most. **One person and one real voice left:** each other.
+4. **An opening read the recogniser split off** ("brought to you by..." before the host's introduction, one or two
+   turns, under a minute): the host, with a doubt. A show whose sponsor reads are not the host's sets
+   `openingRead: "sponsor"` and gets the label `Sponsor`.
+
+Naming runs in stage C, so a change to these rules re-renders for free (`render`); no transcription or model call.
+
 ## Captions (cues) and the page (turns)
 
 Both come from one source, the corrected word list (stage A words, stage B edits, pins). They are cut differently:

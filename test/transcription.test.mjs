@@ -245,6 +245,44 @@ describe('transcribe job (fake D1/R2/provider)', () => {
 });
 
 describe('speakers and comparison', () => {
+  // Openings below are from batch 1 (episodes 2, 3 and 7), shortened.
+  const say = (rows) => rows.map(([speaker, start, text, len = 3000]) => ({ speaker, start_ms: start, end_ms: start + len, text }));
+  const MJ = { slug: 'michael-jackson', name: 'Michael Jackson', role: 'host' };
+  const names = (r) => Object.fromEntries(Object.entries(r.matches).map(([l, m]) => [l, [m.name, m.by]]));
+  test('"I am your host, <name>" names the host; an opening read the recogniser split off goes to the host', () => {
+    const segs = say([['A', 6000, 'This episode of the React Podcast is brought to you by ReactTraining.com. Visit ReactTraining.com to learn more.', 14000],
+      ['B', 24000, 'Hello, everybody, and welcome back to the React Podcast. I am your host, Michael Jackson, and I have a very special guest with me today, Mr. Jared Palmer. Say hi, Jared.', 12000],
+      ['C', 36000, "Hey, how's it going?", 900000], ['B', 940000, 'So Jared, tell us about After.js.', 600000]]);
+    const r = nameSpeakersFromPeople(segs, [MJ, { slug: 'jared-palmer', name: 'Jared Palmer', role: 'guest' }]);
+    assert.deepEqual(names(r), { B: ['Michael Jackson', 'host introduction'], C: ['Jared Palmer', 'only guest, most talk time'], A: ['Michael Jackson', 'opening read before the host introduction'] });
+    assert.deepEqual(r.doubts, ['speaker A: 14s opening read given to the host (the recogniser split it off)']);
+    const sponsor = nameSpeakersFromPeople(segs, [MJ, { slug: 'jared-palmer', name: 'Jared Palmer', role: 'guest' }], { openingRead: 'sponsor' });
+    assert.deepEqual(sponsor.matches.A, { name: 'Sponsor', slug: null, by: 'opening read before the host introduction' });
+  });
+  test('several guests: each is named when handed the floor by name; the last person takes the last voice', () => {
+    const segs = say([['A', 6000, "Hello, everybody. I am your host, Michael Jackson, and I'm joined by a very special guest with me here today, Mr. James Long.", 30000],
+      ['B', 36000, "Hello everyone, I'm excited to be here. Thanks for having me, Michael.", 900000],
+      ['A', 940000, 'We also have two awesome friends of mine. I want to welcome them back to the show, uh Mr. Michael Chan.', 20000],
+      ['C', 968000, "How's it going? Oh, sorry.", 99000], ['A', 1075000, 'And Mr. Jed Watson.', 2000], ['D', 1077000, 'Hey everyone, it was really nice to be back.', 500000],
+      ['A', 1600000, 'Hey, we only have smart people on the React Podcast here, Michael.', 3000], ['D', 1603000, 'Ha.', 1000]]);
+    const people = [MJ, { slug: 'chantastic', name: 'chantastic', role: 'host', aliases: [{ alias: 'Michael Chan', kind: 'spoken' }, { alias: 'Chantastic', kind: 'variant' }] },
+      { slug: 'james-long', name: 'James Long', role: 'guest' }, { slug: 'jed-watson', name: 'Jed Watson', role: 'guest' }];
+    const r = nameSpeakersFromPeople(segs, people);
+    assert.deepEqual(r.speakerMap, { A: 'Michael Jackson', B: 'James Long', C: 'chantastic', D: 'Jed Watson' });
+    assert.equal(r.doubts.length, 0);
+    // "Michael" is two people here, so "..., Michael." followed by D says nothing about D
+    assert.equal(r.matches.D.by, 'introduced by name');
+    // without the hand-off to the co-host, he is still placed: one person and one voice are left
+    const r2 = nameSpeakersFromPeople(segs.map((s) => (s.start_ms === 940000 ? { ...s, text: 'We also have two awesome friends of mine.' } : s)), people);
+    assert.deepEqual(r2.matches.C, { name: 'chantastic', slug: 'chantastic', by: 'the one person and the one voice left' });
+  });
+  test('a guest who introduces himself is named; "this is James\'s project" names nobody; two unknown voices stay unnamed', () => {
+    const dan = nameSpeakersFromPeople(say([['A', 0, 'I am your host, Michael Jackson. This is Dan\'s big week.', 20000], ['B', 36000, "Hi everyone, I'm Dan. I work on React.", 900000], ['C', 940000, 'And I work on it too.', 800000]]),
+      [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }, { slug: 'andrew-clark', name: 'Andrew Clark', role: 'guest' }, { slug: 'sophie-alpert', name: 'Sophie Alpert', role: 'guest' }]);
+    assert.deepEqual([dan.matches.A.name, dan.matches.B.name, dan.matches.B.by, dan.matches.C.name], ['Michael Jackson', 'Dan Abramov', 'introduced by name', 'Speaker C']);
+    assert.deepEqual(dan.doubts, ['speaker C: 800s not attributed (2 of 3 people unplaced)']);
+  });
+
   test('speakers are named from the episode people, never a previous transcript', () => {
     const segs = toSegments({ utterances: [{ speaker: 'X', start: 0, end: 3900, text: "This is React Podcast. I'm Chantastic." }, { speaker: 'Y', start: 4100, end: 9000, text: 'Thanks for having me.' }, { speaker: 'Z', start: 20000, end: 21000, text: 'ad' }] });
     const r = nameSpeakersFromPeople(segs, [{ slug: 'chantastic', name: 'chantastic', role: 'host' }, { slug: 'g', name: 'Guest Person', role: 'guest' }], { speakerNames: { chantastic: 'Michael Chan' } });
