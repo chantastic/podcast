@@ -137,6 +137,10 @@
       ],
       "pattern": "^[A-Za-z0-9_-]+$",
       "description": "Simplecast short token used in /episodes/<n>-<token> URLs"
+    },
+    "updated_at": {
+      "$ref": "defs.schema.json#/$defs/dateTimeUtc",
+      "description": "Last time this D1 row changed. The live feed lastBuildDate / Last-Modified is the later of this (max across episodes), show.feedUpdatedAt, and the Worker deploy timestamp."
     }
   }
 }

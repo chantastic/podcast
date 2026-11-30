@@ -3,6 +3,8 @@ import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { readFileSync } from 'node:fs';
 import { resolveHost } from '../shows/index.js';
 import { lint, extractJsonLd } from '../scripts/lint-jsonld.mjs';
+import { episodeLd } from '../src/structured-data.js';
+import { metaDescription } from '../src/site.js';
 import HomePage from '../src/pages/index.astro';
 import EpisodesPage from '../src/pages/episodes/index.astro';
 import EpisodePage from '../src/pages/episodes/[slug].astro';
@@ -17,6 +19,7 @@ import SponsorPage from '../src/pages/sponsors/[slug].astro';
 const ORIGINS = { staging: 'https://podcast-host.chantastic.workers.dev', production: 'https://chantastic.fm' };
 const O = ORIGINS.production;
 const episodes = JSON.parse(readFileSync(new URL('../data/reactpodcast/episodes.json', import.meta.url)));
+const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));
 const ents = JSON.parse(readFileSync(new URL('../data/reactpodcast/entities.json', import.meta.url)));
 let container;
 beforeAll(async () => { container = await AstroContainer.create(); });
@@ -141,4 +144,23 @@ describe('across the site', () => {
     const missing = [...referenced].filter(([id]) => !defined.has(id));
     expect(missing).toEqual([]);
   }, 60000);
+});
+
+describe('JSON-LD descriptions: WebPage is word-boundary truncated, PodcastEpisode stays full', () => {
+  test('every episode', () => {
+    for (const e of episodes) {
+      const graph = episodeLd(show, e)['@graph'];
+      const page = graph.find((n) => n['@type'] === 'WebPage' && (n['@id']?.endsWith(`/episodes/${e.number}`) || n['@id']?.endsWith(`/episodes/${e.slug}`)));
+      const ep = graph.find((n) => n['@type'] === 'PodcastEpisode');
+      const full = e.summary || e.subtitle || '';
+      const short = metaDescription(full);
+      expect(ep.description, `episode ${e.number} PodcastEpisode`).toBe(full);
+      if (short) expect(page?.description, `episode ${e.number} WebPage`).toBe(short);
+      if (full.length > 300) {
+        expect(short.endsWith('…')).toBe(true);
+        expect(short.length).toBeLessThanOrEqual(300);
+        expect(short).not.toBe(full.slice(0, 300));
+      }
+    }
+  });
 });

@@ -55,6 +55,34 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
     const both = await edge('/feed.xml', { headers: { 'If-None-Match': '"no-match"', 'If-Modified-Since': lastModified } });
     expect(both.status).toBe(200);
   });
+  test('changing an episode row changes Last-Modified and ETag; an older IMS is 200', async () => {
+    const before = await edge('/feed.xml');
+    const lm1 = before.headers.get('last-modified');
+    const etag1 = before.headers.get('etag');
+    const row = await bindings.DB.prepare("SELECT guid, summary, updated_at FROM episodes WHERE show_id = 'reactpodcast' AND number = 112").first();
+    expect(row).toBeTruthy();
+    const newer = new Date(Date.parse(lm1) + 60_000).toISOString();
+    await bindings.DB.prepare('UPDATE episodes SET summary = ?, updated_at = ? WHERE show_id = ? AND guid = ?')
+      .bind(`${row.summary} x`, newer, 'reactpodcast', row.guid).run();
+    try {
+      const after = await edge('/feed.xml');
+      expect(Date.parse(after.headers.get('last-modified'))).toBeGreaterThan(Date.parse(lm1));
+      expect(after.headers.get('etag')).not.toBe(etag1);
+      const xml = await after.text();
+      expect(xml).toContain(`<lastBuildDate>${new Date(newer).toUTCString().replace(/GMT$/, '+0000')}</lastBuildDate>`);
+      const imsOld = await edge('/feed.xml', { headers: { 'If-Modified-Since': 'Sun, 29 Nov 2026 19:00:00 GMT' } });
+      expect(imsOld.status).toBe(200);
+      expect((await imsOld.text()).length).toBeGreaterThan(0);
+      const imsNew = await edge('/feed.xml', { headers: { 'If-Modified-Since': after.headers.get('last-modified') } });
+      expect(imsNew.status).toBe(304);
+    } finally {
+      await bindings.DB.prepare('UPDATE episodes SET summary = ?, updated_at = ? WHERE show_id = ? AND guid = ?')
+        .bind(row.summary, row.updated_at, 'reactpodcast', row.guid).run();
+    }
+    const restored = await edge('/feed.xml');
+    expect(restored.headers.get('etag')).toBe(etag1);
+    expect(restored.headers.get('last-modified')).toBe(lm1);
+  });
   test('robots.txt allows Anthropic fetchers and disallows everyone else on staging', async () => {
     expect(await (await edge('/robots.txt')).text()).toBe('User-agent: Claude-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: *\nDisallow: /\n');
   });

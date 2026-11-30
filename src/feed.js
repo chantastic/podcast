@@ -1,6 +1,32 @@
 import { esc, cdata } from './xml.js';
 import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks } from './urls.js';
 
+// RFC 2822 UTC, matching existing <lastBuildDate> style. HTTP Last-Modified uses GMT (toUTCString).
+export function rfc2822Utc(date) {
+  return new Date(date).toUTCString().replace(/GMT$/, '+0000');
+}
+
+function parseTime(v) {
+  if (v == null || v === '') return NaN;
+  if (typeof v === 'number' && Number.isFinite(v)) return v < 1e12 ? v * 1000 : v;
+  const t = Date.parse(String(v));
+  return t;
+}
+
+// Latest moment any feed input changed: show.feedUpdatedAt (config floor), a Worker
+// deploy timestamp, and max(episode.updatedAt) from D1. ETag stays a content hash;
+// this timestamp only drives lastBuildDate / Last-Modified so If-Modified-Since
+// cannot 304 a body the client does not actually have.
+export function feedBuiltAt(show, episodes, bundleBuiltAt) {
+  let max = 0;
+  for (const v of [show.feedUpdatedAt, bundleBuiltAt, ...(episodes || []).map((e) => e.updatedAt)]) {
+    const t = parseTime(v);
+    if (!Number.isNaN(t) && t > max) max = t;
+  }
+  if (!max) max = Date.now();
+  return { ms: max, rfc2822: rfc2822Utc(max), httpDate: new Date(max).toUTCString() };
+}
+
 // Validator-driven output normalisation. These never touch GUIDs, titles, pubDates or durations.
 // itunes:explicit must be "true"/"false" (Apple accepts yes/no, the RSS validators do not).
 export const explicitValue = (v) => (/^(yes|true|explicit)$/i.test(String(v)) ? 'true' : 'false');
