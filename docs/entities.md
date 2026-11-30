@@ -69,6 +69,7 @@ people row in D1 (otherwise the old URL still renders).
 python3 scripts/normalize-episode-data.py reactpodcast   # after import; typo/link/heading cleanup (never titles, GUIDs, dates, or durations)
 python3 scripts/extract-entities.py reactpodcast data/reactpodcast/episodes.json   # writes entities.json from the cleaned notes
 python3 scripts/seed-entities.py reactpodcast > entities.sql            # adds missing rows; edits made in D1 win
+node scripts/add-entities.mjs reactpodcast --apply                      # production: the above + photos for new people
 python3 scripts/seed-entities.py reactpodcast --replace > entities.sql  # JSON wins; rewrites this show's relations
 npx wrangler d1 execute podcast-host --remote --file entities.sql
 ```
@@ -102,7 +103,7 @@ python3 scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/e
 
 It is re-runnable: it rewrites `person-photos.json`, keeps earlier `exclude` decisions, writes the 400px copies and a manifest with flags (X/GitHub name mismatch, X account created after the person's last episode = possible reused handle, low resolution, duplicates). Without `--x-profiles` it uses unavatar.io (free tier: 25 lookups/day). Review the contact sheet, then upload (`--print-upload` prints the `wrangler r2 object put` commands) and seed D1.
 
-**Keeping photos fresh**: the `person-photos` scheduled job (`src/jobs/person-photos.js`, see `docs/jobs.md`) re-fetches every reviewed photo with the same rules and never replaces a photo with a blank one. It writes only R2 (never D1, so feed dates don't move).
+**New guests and refreshes**: the `person-photos` job (`src/jobs/person-photos.js`, `docs/jobs.md`) runs on demand, never on a schedule. `scripts/add-entities.mjs <show> --apply` is the step that adds people to production: it seeds D1 (`seed-entities.py` → `wrangler d1 execute --remote`), then runs the job for people without a photo (`{"missing": true}`) and writes the new photos into `person-photos.json`; re-run `extract-entities.py` and commit. Without `--apply` it only prints the plan. Refresh one person or everyone with `node scripts/run-job.mjs person-photos --slug <slug>` / `--all`.
 
 Deploy order: upload the R2 copies → back up D1 → apply 0006 → seed the image columns → merge and deploy.
 

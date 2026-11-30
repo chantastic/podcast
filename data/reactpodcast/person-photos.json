@@ -194,7 +194,10 @@
   },
   "jonathan-cutrell": {
    "key": "reactpodcast/people/jonathan-cutrell.jpg",
-   "source": "https://x.com/jcutrell"
+   "source": "https://github.com/jcutrell",
+   "exclude": [
+    "x"
+   ]
   },
   "justin-e-samuels": {
    "key": "reactpodcast/people/justin-e-samuels.jpg",

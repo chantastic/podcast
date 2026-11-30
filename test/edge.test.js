@@ -179,3 +179,15 @@ describe('chantastic.fm (production environment, not indexable until the cutover
     expect((await at('https://chantastic.fm/media/other/a.mp3')).status).toBe(404);
   });
 });
+
+describe('/_jobs (on-demand jobs, src/jobs/http.js)', () => {
+  test('does not exist while the JOBS_TOKEN secret is unset, and needs the token when it is', async () => {
+    const at = (url, init, b = bindings) => handleEdge(new Request(url, init), b, { waitUntil() {} });
+    expect((await at('https://chantastic.fm/_jobs/person-photos', { method: 'POST' })).status).toBe(404);
+    expect((await at('https://chantastic.fm/_jobs', {})).status).toBe(404);
+    const withToken = Object.assign(Object.create(bindings), { JOBS_TOKEN: 'sekrit' });
+    expect((await at('https://chantastic.fm/_jobs/person-photos', { method: 'POST' }, withToken)).status).toBe(401);
+    const list = await at('https://chantastic.fm/_jobs', { headers: { authorization: 'Bearer sekrit' } }, withToken);
+    expect((await list.json()).jobs).toEqual([expect.objectContaining({ name: 'person-photos', cron: null })]);
+  });
+});

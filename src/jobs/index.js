@@ -1,29 +1,39 @@
-// Scheduled jobs. Each job is a module in src/jobs/ exporting { name, cron, description, run(env, ctx) } and is
-// registered in JOBS below; wrangler.jsonc "triggers.crons" must list every job's cron (a test checks this).
-// Jobs run inside the podcast-host Worker with its bindings (DB, MEDIA, ...). To switch one off without a deploy-time
-// code change, set the var JOB_<NAME>_DISABLED=1 (e.g. JOB_PERSON_PHOTOS_DISABLED). Run one locally with
-// `npx wrangler dev --test-scheduled` and `curl "http://localhost:8787/__scheduled?cron=<cron>"`.
+// Jobs. Each job is a module in src/jobs/ exporting { name, description, run(env, params), cron? } and is registered
+// in JOBS below. Every job can be run on demand: POST /_jobs/<name> with a JSON body of params (src/jobs/http.js;
+// scripts/run-job.mjs is the CLI). A job MAY also set `cron`; then wrangler.jsonc "triggers.crons" must list it
+// (test/jobs.test.mjs checks both ways) and src/worker.js's scheduled() runs it. None has a cron today.
+// To switch a job off without a code change, set the var JOB_<NAME>_DISABLED=1 (e.g. JOB_PERSON_PHOTOS_DISABLED).
 import personPhotos from './person-photos.js';
 
 export const JOBS = [personPhotos];
 
 const disabledVar = (name) => `JOB_${name.toUpperCase().replace(/-/g, '_')}_DISABLED`;
+export const findJob = (name, jobs = JOBS) => jobs.find((j) => j.name === name) || null;
 
-export async function runScheduled(controller, env, ctx, jobs = JOBS) {
-  const due = jobs.filter((j) => j.cron === controller.cron);
-  const results = [];
-  for (const job of due) {
-    if (env[disabledVar(job.name)]) { console.log(JSON.stringify({ job: job.name, skipped: 'disabled' })); continue; }
-    const started = Date.now();
-    try {
-      const summary = await job.run(env, { now: new Date(controller.scheduledTime ?? Date.now()), ctx });
-      console.log(JSON.stringify({ job: job.name, ok: true, ms: Date.now() - started, ...summary }));
-      results.push({ job: job.name, ok: true, ...summary });
-    } catch (err) {
-      console.error(JSON.stringify({ job: job.name, ok: false, ms: Date.now() - started, error: String(err?.stack || err) }));
-      results.push({ job: job.name, ok: false, error: String(err) });
-    }
+// Run one job; logs one JSON line (Workers Logs are persisted) and returns { job, ok, ...summary | error }.
+export async function runJob(job, env, params = {}) {
+  if (env[disabledVar(job.name)]) {
+    console.log(JSON.stringify({ job: job.name, skipped: 'disabled' }));
+    return { job: job.name, ok: false, skipped: 'disabled' };
   }
-  if (results.some((r) => !r.ok)) throw new Error(`scheduled job failed: ${results.filter((r) => !r.ok).map((r) => r.job).join(', ')}`);
+  const started = Date.now();
+  try {
+    const summary = await job.run(env, params);
+    console.log(JSON.stringify({ job: job.name, ok: true, ms: Date.now() - started, ...summary }));
+    return { job: job.name, ok: true, ...summary };
+  } catch (err) {
+    console.error(JSON.stringify({ job: job.name, ok: false, ms: Date.now() - started, error: String(err?.stack || err) }));
+    return { job: job.name, ok: false, error: String(err?.message || err) };
+  }
+}
+
+// Cron entry (src/worker.js scheduled()): runs every job whose cron matches, and fails the invocation if one failed.
+export async function runScheduled(controller, env, ctx, jobs = JOBS) {
+  const results = [];
+  for (const job of jobs.filter((j) => j.cron && j.cron === controller.cron)) {
+    results.push(await runJob(job, env, { now: new Date(controller.scheduledTime ?? Date.now()), ctx }));
+  }
+  const failed = results.filter((r) => !r.ok && !r.skipped);
+  if (failed.length) throw new Error(`scheduled job failed: ${failed.map((r) => r.job).join(', ')}`);
   return results;
 }

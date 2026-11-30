@@ -8,7 +8,7 @@ export default {
   async fetch(request, env, ctx) {
     return (await handleEdge(request, env, ctx)) ?? handle(request, env, ctx);
   },
-  // Cron triggers (wrangler.jsonc "triggers") run the jobs in src/jobs/.
+  // Cron triggers (wrangler.jsonc "triggers") run jobs in src/jobs/ that set a cron. None does today.
   async scheduled(controller, env, ctx) {
     await runScheduled(controller, env, ctx);
   },

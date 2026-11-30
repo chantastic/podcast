@@ -15,7 +15,8 @@ Writes:
   data/<show>/person-photos.json  {people: {slug: {key, source, exclude?}}}  (then run extract-entities.py + seed-entities.py)
   <out>/400/<slug>.jpg            the R2 copies (upload with --print-upload)
   <out>/manifest.json             source, what was tried, and flags for a human (name mismatch, new account, ...)
-usage: fetch-person-photos.py <show> <out-dir> [--x-profiles FILE] [--exclude slug:x ...] [--print-upload]"""
+usage: fetch-person-photos.py <show> <out-dir> [--x-profiles FILE] [--exclude slug:x ...] [--only slug ...] [--print-upload]
+(In production the person-photos job does the same on demand: scripts/run-job.mjs, docs/jobs.md.)"""
 from collections import Counter
 import argparse, json, os, io, re, subprocess, hashlib, unicodedata, urllib.request, urllib.error
 from PIL import Image
@@ -23,6 +24,7 @@ from PIL import Image
 ap = argparse.ArgumentParser()
 ap.add_argument('show'); ap.add_argument('out')
 ap.add_argument('--x-profiles'); ap.add_argument('--exclude', action='append', default=[])
+ap.add_argument('--only', action='append', default=[], help='fetch only these slugs; everyone else keeps their current entry')
 ap.add_argument('--print-upload', action='store_true', help='print the wrangler commands that upload <out>/400 to R2')
 a = ap.parse_args()
 show, out = a.show, a.out
@@ -111,9 +113,14 @@ def try_github(p, login, rec):
     rec['profileName'] = u.get('name')
     return dict(source='github', profile=f'https://github.com/{login}', fetched=url, data=data, flags=flags)
 
+prev_manifest = json.load(open(f'{out}/manifest.json')) if a.only and os.path.exists(f'{out}/manifest.json') else {}
 manifest, photos = {}, {}
 for p in ent['people']:
     slug, links = p['slug'], p.get('links', {})
+    if a.only and slug not in a.only:
+        if slug in prev: photos[slug] = prev[slug]
+        if slug in prev_manifest: manifest[slug] = prev_manifest[slug]
+        continue
     rec = {'name': p['name'], 'photo': None, 'source': None, 'profile': None, 'flags': [], 'tried': [], 'exclude': sorted(excl.get(slug, []))}
     got = None
     h = re.match(r'https?://(?:www\.)?(?:twitter|x)\.com/([^/?#]+)', links.get('x') or '')
@@ -136,7 +143,9 @@ by = {}
 for s, r in manifest.items():
     if r.get('rawSha256'): by.setdefault(r['rawSha256'], []).append(s)
 for ss in by.values():
-    for s in ss if len(ss) > 1 else []: manifest[s]['flags'].append(f'same image as {", ".join(x for x in ss if x != s)}')
+    for s in ss if len(ss) > 1 else []:
+        if any(f.startswith('same image as') for f in manifest[s]['flags']): continue
+        manifest[s]['flags'].append(f'same image as {", ".join(x for x in ss if x != s)}')
 json.dump(manifest, open(f'{out}/manifest.json', 'w'), indent=1, ensure_ascii=False)
 json.dump({'_about': 'Person photos. From each person\'s own linked profile only: X avatar first, GitHub avatar fallback, never default/blank '
            'avatars; "exclude" lists linked profiles a human ruled out (e.g. a reused X handle). Every photo is an R2 copy at key '

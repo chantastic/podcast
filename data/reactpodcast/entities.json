@@ -719,8 +719,11 @@
       },
       "image": {
         "key": "reactpodcast/people/jonathan-cutrell.jpg",
-        "source": "https://x.com/jcutrell"
-      }
+        "source": "https://github.com/jcutrell"
+      },
+      "photoExclude": [
+        "x"
+      ]
     },
     {
       "slug": "justin-e-samuels",

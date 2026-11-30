@@ -8,6 +8,7 @@ import { episodePath } from './urls.js';
 import { hasTimedSegments, renderWebVtt, renderSrt, transcriptMediaPath } from './transcripts.js';
 import { listPeople, listSponsors, notesEntities } from './entities.js';
 import { notesFromEntities } from './notes.js';
+import { handleJobRequest } from './jobs/http.js';
 
 const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
 
@@ -33,6 +34,8 @@ export async function handleEdge(request, bindings, ctx) {
     if (trFile) return serveGeneratedTranscript(request, bindings, show.id, decodeURIComponent(trFile[1]), trFile[2]);
     return serveMedia(request, bindings, ctx, key);
   }
+  // On-demand jobs (src/jobs/http.js): 404 unless the JOBS_TOKEN secret is set.
+  if (url.pathname === '/_jobs' || url.pathname.startsWith('/_jobs/')) return handleJobRequest(request, bindings);
   if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405 });
 
   const p = url.pathname;
