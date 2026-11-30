@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { handleEdge } from '../src/edge.js';
 import { env as bindings } from 'cloudflare:workers'; // test/support fake D1 (see vitest.config.mjs)
 
@@ -7,7 +7,7 @@ const S = 'https://podcast-host.chantastic.workers.dev';
 const edge = (path, init) => handleEdge(new Request(S + path, init), bindings, { waitUntil() {} });
 
 describe('src/edge.js hands HTML routes to Astro and keeps everything else', () => {
-  test.each(['/', '/episodes', '/episodes/112', '/episodes/112/transcript', '/people', '/people/michael-chan', '/sponsors', '/sponsors/retool', '/42', '/nope'])('%s -> Astro', async (p) => {
+  test.each(['/', '/episodes', '/episodes/112', '/people', '/people/michael-chan', '/sponsors', '/sponsors/retool', '/42', '/nope'])('%s -> Astro', async (p) => {
     expect(await edge(p)).toBeNull();
   });
   test('feed is byte-identical to feeds/reactpodcast.staging.xml (the live staging feed)', async () => {
@@ -15,7 +15,9 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
     expect(res.status).toBe(200);
     expect(res.headers.get('content-type')).toBe('application/rss+xml; charset=utf-8');
     const xml = await res.text();
-    expect(xml).toBe(readFileSync(new URL('../feeds/reactpodcast.staging.xml', import.meta.url), 'utf8'));
+    const stagingFeed = new URL('../feeds/reactpodcast.staging.xml', import.meta.url);
+    if (process.env.UPDATE_FEEDS) writeFileSync(stagingFeed, xml);
+    expect(xml).toBe(readFileSync(stagingFeed, 'utf8'));
     expect(xml).toContain('<itunes:block>yes</itunes:block>');
     expect(res.headers.get('content-length')).toBe(String(new TextEncoder().encode(xml).byteLength));
   });
@@ -90,9 +92,10 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
     const res = await edge('/sitemap.xml');
     expect(res.headers.get('content-type')).toBe('application/xml; charset=utf-8');
     const xml = await res.text();
-    expect(xml).toContain(`<loc>${S}/episodes/112/transcript</loc>`);
-    expect(xml).toContain(`<loc>${S}/episodes/18/transcript</loc>`);
-    expect(xml).toContain(`<loc>${S}/episodes/14/transcript</loc>`);
+    expect(xml).toContain(`<loc>${S}/episodes/112</loc>`);
+    expect(xml).toContain(`<loc>${S}/episodes/18</loc>`);
+    expect(xml).not.toContain('/transcript</loc>');
+    expect(xml).not.toContain('/transcripts/');
     for (const p of ['/people', '/people/michael-chan', '/people/cassidy-williams', '/sponsors', '/sponsors/infinite-red']) expect(xml).toContain(`<loc>${S}${p}</loc>`);
     expect(xml.match(/<loc>[^<]*\/people\/[^<]+<\/loc>/g)).toHaveLength(99);
     expect(xml.match(/<loc>[^<]*\/sponsors\/[^<]+<\/loc>/g)).toHaveLength(12);
@@ -111,14 +114,39 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
   test('media outside the show prefix is 404', async () => {
     expect((await edge('/media/othershow/a.mp3')).status).toBe(404);
   });
-  test('unknown episode transcript.vtt is 404', async () => {
+  test('unknown episode transcript files are 404', async () => {
     expect((await edge('/episodes/999/transcript.vtt')).status).toBe(404);
+    expect((await edge('/media/reactpodcast/transcripts/999.vtt')).status).toBe(404);
+    expect((await edge('/media/reactpodcast/transcripts/112.vtt')).status).toBe(404);
+    expect((await edge('/media/reactpodcast/transcripts/112.srt')).status).toBe(404);
   });
-  test('D1 transcript.vtt is served from R2 with a text/vtt type', async () => {
+  test('legacy /episodes/N/transcript.vtt redirects to the media VTT URL', async () => {
     const res = await edge('/episodes/18/transcript.vtt');
-    expect(res.status).toBe(200);
-    expect(res.headers.get('content-type')).toBe('text/vtt; charset=utf-8');
-    expect(await res.text()).toMatch(/^WEBVTT/m);
+    expect(res.status).toBe(301);
+    expect(res.headers.get('location')).toBe('/media/reactpodcast/transcripts/18.vtt');
+  });
+  test('generated VTT and SRT have speaker labels, text/vtt or x-subrip, and X-Robots-Tag: noindex', async () => {
+    const vtt = await edge('/media/reactpodcast/transcripts/18.vtt');
+    expect(vtt.status).toBe(200);
+    expect(vtt.headers.get('content-type')).toBe('text/vtt; charset=utf-8');
+    expect(vtt.headers.get('x-robots-tag')).toBe('noindex');
+    const vttBody = await vtt.text();
+    expect(vttBody).toMatch(/^WEBVTT/m);
+    expect(vttBody).toContain('<v Sponsor>This episode of React Podcast is brought to you by ReactTraining.com.');
+    expect(vttBody).toContain("<v Michael Chan>This is React Podcast, and I'm Chantastic.");
+    const srt = await edge('/media/reactpodcast/transcripts/18.srt');
+    expect(srt.status).toBe(200);
+    expect(srt.headers.get('content-type')).toBe('application/x-subrip; charset=utf-8');
+    expect(srt.headers.get('x-robots-tag')).toBe('noindex');
+    const srtBody = await srt.text();
+    expect(srtBody).toContain('00:00:06,660 --> 00:00:20,510');
+    expect(srtBody).toContain('Sponsor: This episode of React Podcast is brought to you by ReactTraining.com.');
+  });
+  test('old transcript HTML paths 301 to the episode anchor', async () => {
+    const res = await edge('/episodes/18/transcript');
+    expect([res.status, res.headers.get('location')]).toEqual([301, '/episodes/18#transcript']);
+    const html = await edge('/episodes/112/transcript');
+    expect([html.status, html.headers.get('location')]).toEqual([301, '/episodes/112#transcript']);
   });
 });
 
@@ -134,7 +162,9 @@ describe('chantastic.fm (production environment, not indexable until the cutover
   });
   test('feed: chantastic.fm URLs, title, itunes:block, no reactpodcast.com', async () => {
     const xml = await (await at('https://chantastic.fm/feed.xml')).text();
-    expect(xml).toBe(readFileSync(new URL('../feeds/reactpodcast.production.xml', import.meta.url), 'utf8'));
+    const prodFeed = new URL('../feeds/reactpodcast.production.xml', import.meta.url);
+    if (process.env.UPDATE_FEEDS) writeFileSync(prodFeed, xml);
+    expect(xml).toBe(readFileSync(prodFeed, 'utf8'));
     expect(xml).toContain('<atom:link href="https://chantastic.fm/feed.xml" rel="self" type="application/rss+xml"/>');
     expect(xml).toContain('<title>chantastic.fm</title>');
     expect(xml).toContain('<link>https://chantastic.fm/</link>');

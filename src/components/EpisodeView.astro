@@ -2,18 +2,52 @@
 import Layout from '../layouts/Layout.astro';
 import Credits from './Credits.astro';
 import { episodePath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks, metaDescription } from '../site.js';
+import { renderTranscriptHtml, withSeekableTimestamps, hasTranscript } from '../transcripts.js';
 import * as LD from '../structured-data.js';
-const { show, env, e, people = [], sponsors = [] } = Astro.props;
+const { show, env, e, people = [], sponsors = [], transcript = null } = Astro.props;
 const path = episodePath(e);
 const audio = mediaUrl(env, e.audioKey);
+const showTranscript = hasTranscript(e, transcript);
+const transcriptInner = transcript
+  ? renderTranscriptHtml(transcript.segments, { speakers: transcript.speakers })
+  : (e.transcriptHtml ? `<div class="transcript">\n${withSeekableTimestamps(canonicalizeLinks(show, e.transcriptHtml))}\n</div>` : '');
 ---
 <Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={metaDescription(e.summary || e.subtitle || show.description)} path={path} ld={LD.episodeLd(show, e, { people, sponsors })} image={imageUrl(show, env, e)}>
 <article>
 <h1>{e.title}</h1>
 <div class="meta">Episode {e.number} · {fmtDate(e.publishedAt)} · {e.duration}</div>
 <Credits people={people} sponsors={sponsors} />
-<audio controls preload="none" src={audio}></audio>
-<p class="meta"><a href={audio} download>Download MP3</a>{e.hasTranscript && <Fragment> · <a href={`${path}/transcript`}>Read the transcript</a></Fragment>}</p>
+<audio id="episode-audio" controls preload="none" src={audio}></audio>
+<p class="meta"><a href={audio} download>Download MP3</a>{showTranscript && <Fragment> · <a href="#transcript">Jump to transcript</a></Fragment>}</p>
 <div class="notes" set:html={canonicalizeLinks(show, e.contentHtml || e.descriptionHtml || '')}></div>
+{showTranscript && <Fragment>
+<h2 id="transcript">Transcript</h2>
+<div set:html={transcriptInner}></div>
+</Fragment>}
 </article>
+{showTranscript && <Fragment>
+<style is:inline>
+.transcript p{margin:.85em 0}.transcript .t{color:var(--mut);font-variant-numeric:tabular-nums;text-decoration:none;margin-right:.35em}.transcript .t:hover{text-decoration:underline}
+</style>
+<script is:inline>
+(function () {
+  var audio = document.getElementById('episode-audio');
+  if (!audio) return;
+  function seconds(hash) {
+    var m = /^#t=(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(hash || '');
+    if (!m) return null;
+    return (m[1] ? Number(m[1]) : 0) * 3600 + Number(m[2]) * 60 + Number(m[3]);
+  }
+  function seek() {
+    var s = seconds(location.hash);
+    if (s == null) return;
+    var go = function () { audio.currentTime = s; };
+    if (audio.readyState >= 1) go();
+    else audio.addEventListener('loadedmetadata', go, { once: true });
+  }
+  window.addEventListener('hashchange', seek);
+  seek();
+})();
+</script>
+</Fragment>}
 </Layout>

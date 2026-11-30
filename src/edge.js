@@ -3,7 +3,9 @@ import { buildFeed, feedBuiltAt } from './feed.js';
 import { sitemap, robots } from './seo.js';
 import { serveMedia } from './media.js';
 import { legacyQueryRedirect } from './redirects.js';
-import { listEpisodes, getTranscript } from './db.js';
+import { listEpisodes, getEpisode, getTranscript } from './db.js';
+import { episodePath } from './urls.js';
+import { hasTimedSegments, renderWebVtt, renderSrt, transcriptMediaPath } from './transcripts.js';
 import { listPeople, listSponsors } from './entities.js';
 
 const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
@@ -26,6 +28,8 @@ export async function handleEdge(request, bindings, ctx) {
   if (isMediaHost || (role === 'site+media' && mediaPrefix && url.pathname.startsWith(mediaPrefix + '/'))) {
     const key = decodeURIComponent(url.pathname.slice(isMediaHost ? 1 : mediaPrefix.length + 1));
     if (!key.startsWith(show.r2Prefix)) return new Response('Not found', { status: 404 });
+    const trFile = key.slice(show.r2Prefix.length).match(/^transcripts\/([^/]+)\.(vtt|srt)$/);
+    if (trFile) return serveGeneratedTranscript(request, bindings, show.id, decodeURIComponent(trFile[1]), trFile[2]);
     return serveMedia(request, bindings, ctx, key);
   }
   if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405 });
@@ -59,16 +63,17 @@ export async function handleEdge(request, bindings, ctx) {
     }
     return new Response(request.method === 'HEAD' ? null : xml, { headers });
   }
-  const vtt = p.match(/^\/episodes\/([^/]+)\/transcript\.vtt$/);
-  if (vtt) {
-    if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
-    const row = await getTranscript(bindings.DB, show.id, decodeURIComponent(vtt[1]));
-    if (!row?.r2VttKey) return new Response('Not found', { status: 404 });
-    const obj = await bindings.MEDIA.get(row.r2VttKey);
-    if (!obj) return new Response('Not found', { status: 404 });
-    const headers = { 'content-type': 'text/vtt; charset=utf-8', 'cache-control': 'public, max-age=86400', 'access-control-allow-origin': '*' };
-    if (obj.size != null) headers['content-length'] = String(obj.size);
-    return new Response(request.method === 'HEAD' ? null : obj.body, { status: 200, headers });
+  const trPage = p.match(/^\/episodes\/([^/]+)\/transcript$/);
+  if (trPage) {
+    const e = await getEpisode(bindings.DB, show.id, decodeURIComponent(trPage[1]));
+    if (e) return redirect(`${episodePath(e)}#transcript`);
+  }
+  const oldVtt = p.match(/^\/episodes\/([^/]+)\/transcript\.vtt$/);
+  if (oldVtt) {
+    const slug = decodeURIComponent(oldVtt[1]);
+    const row = await getTranscript(bindings.DB, show.id, slug);
+    if (!hasTimedSegments(row)) return new Response('Not found', { status: 404 });
+    return redirect(transcriptMediaPath(show, slug, 'vtt'));
   }
 
   if (p === '/robots.txt') return new Response(robots(show, env), { headers: { 'content-type': 'text/plain' } });
@@ -78,4 +83,21 @@ export async function handleEdge(request, bindings, ctx) {
     return new Response(sitemap(show, env, eps, { people, sponsors }), { headers: { 'content-type': 'application/xml; charset=utf-8' } });
   }
   return null;
+}
+
+async function serveGeneratedTranscript(request, bindings, showId, slug, format) {
+  if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
+  const row = await getTranscript(bindings.DB, showId, slug);
+  if (!hasTimedSegments(row)) return new Response('Not found', { status: 404 });
+  const body = format === 'srt' ? renderSrt(row.segments) : renderWebVtt(row.segments);
+  const bytes = new TextEncoder().encode(body);
+  const type = format === 'srt' ? 'application/x-subrip; charset=utf-8' : 'text/vtt; charset=utf-8';
+  const headers = {
+    'content-type': type,
+    'cache-control': 'public, max-age=86400, must-revalidate',
+    'x-robots-tag': 'noindex',
+    'access-control-allow-origin': '*',
+    'content-length': String(bytes.byteLength),
+  };
+  return new Response(request.method === 'HEAD' ? null : bytes, { status: 200, headers });
 }

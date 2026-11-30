@@ -8,7 +8,6 @@ import { metaDescription } from '../src/site.js';
 import HomePage from '../src/pages/index.astro';
 import EpisodesPage from '../src/pages/episodes/index.astro';
 import EpisodePage from '../src/pages/episodes/[slug].astro';
-import TranscriptPage from '../src/pages/episodes/[slug]/transcript.astro';
 import PeoplePage from '../src/pages/people/index.astro';
 import PersonPage from '../src/pages/people/[slug].astro';
 import SponsorsPage from '../src/pages/sponsors/index.astro';
@@ -36,8 +35,7 @@ const node = (block, type, id) => block['@graph'].find((n) => [].concat(n['@type
 
 const PAGES = [
   [HomePage, '/'], [EpisodesPage, '/episodes'], [EpisodePage, '/episodes/123'], [EpisodePage, '/episodes/1'], [EpisodePage, '/episodes/27'],
-  [EpisodePage, '/episodes/18'], [EpisodePage, '/episodes/14'],
-  [TranscriptPage, '/episodes/112/transcript'], [TranscriptPage, '/episodes/18/transcript'], [TranscriptPage, '/episodes/14/transcript'],
+  [EpisodePage, '/episodes/18'], [EpisodePage, '/episodes/14'], [EpisodePage, '/episodes/112'],
   [PeoplePage, '/people'], [PersonPage, '/people/michael-chan'], [PersonPage, '/people/kitze'],
   [SponsorsPage, '/sponsors'], [SponsorPage, '/sponsors/infinite-red'],
 ];
@@ -70,8 +68,9 @@ describe('page shapes', () => {
       associatedMedia: { '@type': 'AudioObject', contentUrl: `${O}/media/reactpodcast/audio/123.mp3`, encodingFormat: 'audio/mpeg', contentSize: '57483189' },
       actor: [{ '@id': `${O}/people/michael-chan#person` }], contributor: [{ '@id': `${O}/people/cassidy-williams#person` }],
       sponsor: [{ '@id': `${O}/sponsors/retool#organization` }, { '@id': `${O}/sponsors/honeybadger#organization` }],
-      subjectOf: { '@id': `${O}/episodes/123/transcript` },
     });
+    expect(e.subjectOf).toBeUndefined();
+    expect(JSON.stringify(b)).not.toContain('/transcript');
     expect(node(b, 'Person', `${O}/people/cassidy-williams#person`)).toMatchObject({ name: 'Cassidy Williams' });
     expect(node(b, 'Organization', `${O}/sponsors/retool#organization`)).toMatchObject({ name: 'Retool' });
     expect(node(b, 'BreadcrumbList').itemListElement.map((i) => i.name)).toEqual(['Home', 'Episodes', '123: Cassidy Williams on Dreams and Disasters in 2020']);
@@ -84,21 +83,17 @@ describe('page shapes', () => {
     expect(e.subjectOf).toBeUndefined();
   });
 
-  test('transcript: AudioObject.transcript holds the text; the episode points at the page', async () => {
-    const b = await ld(TranscriptPage, '/episodes/112/transcript');
-    const a = node(b, 'AudioObject', `${O}/episodes/112#audio`);
-    expect(a.transcript.length).toBeGreaterThan(10000);
-    expect(a.transcript).not.toMatch(/<[a-z]/i);
-    expect(node(b, 'PodcastEpisode')).toMatchObject({ subjectOf: { '@id': `${O}/episodes/112/transcript` }, associatedMedia: { '@id': `${O}/episodes/112#audio` } });
-  });
-
-  test('D1 transcript: AudioObject.transcript is the plain text; episode 18 links the page', async () => {
-    const ep = node(await ld(EpisodePage, '/episodes/18'), 'PodcastEpisode');
-    expect(ep.subjectOf).toEqual({ '@id': `${O}/episodes/18/transcript` });
-    const b = await ld(TranscriptPage, '/episodes/18/transcript');
-    const a = node(b, 'AudioObject', `${O}/episodes/18#audio`);
-    expect(a.transcript).toContain("I'm Chantastic");
-    expect(a.transcript).not.toMatch(/<[a-z]/i);
+  test('episode JSON-LD does not include transcript text or a transcript page', async () => {
+    for (const path of ['/episodes/123', '/episodes/112', '/episodes/18', '/episodes/14']) {
+      const b = await ld(EpisodePage, path);
+      const ep = node(b, 'PodcastEpisode');
+      expect(ep.subjectOf, path).toBeUndefined();
+      const audio = ep.associatedMedia;
+      expect(audio.transcript, path).toBeUndefined();
+      const dumped = JSON.stringify(b);
+      expect(dumped, path).not.toContain('/transcript');
+      expect(dumped, path).not.toContain("I'm Chantastic");
+    }
   });
 
   test('person: name, url, sameAs (website, X, GitHub); ProfilePage', async () => {
@@ -128,7 +123,7 @@ describe('across the site', () => {
     const pages = [
       ...PAGES,
       ...episodes.map((e) => [EpisodePage, `/episodes/${e.slug}`]),
-      ...episodes.filter((e) => e.transcriptHtml || ['14', '18'].includes(String(e.slug))).map((e) => [TranscriptPage, `/episodes/${e.slug}/transcript`]),
+      [EpisodePage, '/episodes/14'], [EpisodePage, '/episodes/18'], [EpisodePage, '/episodes/112'],
       ...ents.people.map((p) => [PersonPage, `/people/${p.slug}`]),
       ...ents.sponsors.map((s) => [SponsorPage, `/sponsors/${s.slug}`]),
     ];

@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { clockTime, timestampHash, parseTimestampHash, renderTranscriptHtml } from '../src/transcripts.js';
+import { clockTime, timestampHash, parseTimestampHash, renderTranscriptHtml, withSeekableTimestamps, clockToMs, renderWebVtt, renderSrt, formatVttTime, hasTimedSegments } from '../src/transcripts.js';
 import { getTranscript, getEpisode, listEpisodes } from '../src/db.js';
 import { env } from 'cloudflare:workers';
 import { buildFeed } from '../src/feed.js';
@@ -72,15 +72,53 @@ describe('D1 accessors', () => {
   });
 });
 
+describe('cue formats', () => {
+  const segs = [
+    { start_ms: 6660, end_ms: 20510, speaker: 'A', speaker_name: 'Sponsor', text: 'Brought to you by <React>.' },
+    { start_ms: 20510, end_ms: 30000, speaker: 'B', speaker_name: 'Michael Chan', text: "I'm Chantastic." },
+  ];
+  test('WebVTT has speaker voice tags and escaped text', () => {
+    const vtt = renderWebVtt(segs);
+    expect(vtt).toMatch(/^WEBVTT\n/);
+    expect(vtt).toContain('00:00:06.660 --> 00:00:20.510');
+    expect(vtt).toContain('<v Sponsor>Brought to you by &lt;React&gt;.');
+    expect(vtt).toContain("<v Michael Chan>I'm Chantastic.");
+    expect(formatVttTime(0)).toBe('00:00:00.000');
+  });
+  test('SRT uses speaker labels and comma milliseconds', () => {
+    const srt = renderSrt(segs);
+    expect(srt).toContain('00:00:06,660 --> 00:00:20,510');
+    expect(srt).toContain('Sponsor: Brought to you by <React>.');
+    expect(srt).toContain("Michael Chan: I'm Chantastic.");
+  });
+  test('Simplecast [M:SS] timestamps become seek links; other brackets stay text', () => {
+    const html = withSeekableTimestamps('<p>Kent: [0:03] Hello</p><p>[laughter]</p>');
+    expect(html).toContain('<a class="t" href="#t=00:03">[0:03]</a>');
+    expect(html).toContain('[laughter]');
+    expect(clockToMs('0:03')).toBe(3000);
+    expect(clockToMs('1:02:03')).toBe(3723000);
+  });
+  test('hasTimedSegments requires start_ms', () => {
+    expect(hasTimedSegments({ segments: segs })).toBe(true);
+    expect(hasTimedSegments({ segments: [] })).toBe(false);
+    expect(hasTimedSegments(null)).toBe(false);
+  });
+});
+
 describe('feed transcript tags', () => {
-  test('Simplecast episodes keep the HTML tag; D1 fixtures also get a VTT tag', async () => {
+  test('timed episodes get VTT and SRT media tags; untimed episodes get none; no HTML tag', async () => {
     const envProd = { ...show.environments.production, name: 'production', block: true };
     const eps = await listEpisodes(env.DB, 'reactpodcast', { full: true });
     const xml = buildFeed(show, envProd, eps, { lastBuildDate: show.feedUpdatedAt });
-    expect(xml).toContain('<podcast:transcript url="https://chantastic.fm/episodes/112/transcript" type="text/html"/>');
-    expect(xml).not.toContain('/episodes/112/transcript.vtt');
-    expect(xml).toContain('<podcast:transcript url="https://chantastic.fm/episodes/18/transcript" type="text/html"/>');
-    expect(xml).toContain('<podcast:transcript url="https://chantastic.fm/episodes/18/transcript.vtt" type="text/vtt"/>');
+    expect(xml).not.toContain('type="text/html"');
+    expect(xml).not.toContain('/episodes/18/transcript"');
+    expect(xml).not.toContain('/episodes/112/transcript');
+    expect(xml).not.toContain('/episodes/18/transcript.vtt');
+    expect(xml).toContain('<podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/18.vtt" type="text/vtt"/>');
+    expect(xml).toContain('<podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/18.srt" type="application/x-subrip"/>');
+    expect(xml).toContain('<podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/14.vtt" type="text/vtt"/>');
+    expect(xml).not.toContain('/transcripts/112.vtt');
+    expect(xml).not.toContain('/transcripts/112.srt');
     expect(xml).toContain('<itunes:block>yes</itunes:block>');
     expect(xml).not.toContain('reactpodcast.com');
   });
