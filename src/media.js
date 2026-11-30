@@ -1,5 +1,7 @@
 // Serves R2 objects with byte-range support and edge caching (Cache API).
 // Note: the Cache API is a no-op on *.workers.dev; caching only takes effect on a custom domain.
+// Feed and HTML pages do not use caches.default — they rely on Cache-Control + content-derived ETag
+// (feed) and short max-age with must-revalidate (pages) so a deploy or D1 change is not pinned by IMS.
 function parseRange(header, size) {
   const m = /^bytes=(\d*)-(\d*)$/.exec((header || '').trim());
   if (!m || (m[1] === '' && m[2] === '')) return null;

@@ -251,7 +251,7 @@ describe('middleware', () => {
     const c = ctx('https://podcast-host.chantastic.workers.dev/');
     const res = await onRequest(c, page);
     expect(c.locals.host.show.id).toBe('reactpodcast');
-    expect(Object.fromEntries(res.headers)).toEqual({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300', 'x-robots-tag': 'noindex' });
+    expect(Object.fromEntries(res.headers)).toEqual({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, must-revalidate', 'x-robots-tag': 'noindex' });
   });
   test('chantastic.fm HTML is noindex too (not indexable until the cutover)', async () => {
     const res = await onRequest(ctx('https://chantastic.fm/'), page);
@@ -297,13 +297,20 @@ describe('review fixes: notes markup, stale links, meta descriptions', () => {
     expect(ep70).not.toContain('reactpodcast.simplecast.fm');
   });
 
-  test('episode 123 meta description trims at a word boundary', async () => {
+  test('episode 123 meta and WebPage descriptions trim at a word boundary; PodcastEpisode stays full', async () => {
     const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
-    const m = html.match(/<meta name="description" content="([^"]*)">/);
+    const m = html.match(/<meta name="description" content="([^"]*)">/s);
     expect(m).toBeTruthy();
     const desc = m[1];
     expect(desc).not.toContain('what sk');
     expect(desc.endsWith('…') || desc.endsWith('&hellip;')).toBe(true);
     expect(desc.length).toBeLessThanOrEqual(300);
+    const ld = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
+    const page = ld['@graph'].find((n) => n['@type'] === 'WebPage' && n['@id']?.endsWith('/episodes/123'));
+    const ep = ld['@graph'].find((n) => n['@type'] === 'PodcastEpisode');
+    expect(page.description).toBe(desc);
+    expect(page.description).not.toContain('what sk');
+    expect(ep.description).toContain('what skills');
+    expect(ep.description).not.toMatch(/what sk(?!ills)/);
   });
 });

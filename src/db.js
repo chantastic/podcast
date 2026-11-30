@@ -7,6 +7,7 @@ const ROW = (r) => ({
   imageKey: r.image_key, slug: r.slug, legacyToken: r.legacy_token,
   hasTranscript: !!(r.has_transcript ?? r.transcript_html ?? r.transcript_vtt_key),
   transcriptVttKey: r.transcript_vtt_key ?? null,
+  updatedAt: r.updated_at ?? null,
 });
 const LIST_COLS = `e.number, e.guid, e.title, e.pub_date, e.published_at, e.duration, e.duration_seconds, e.slug, e.audio_key, e.audio_type,
   (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript,

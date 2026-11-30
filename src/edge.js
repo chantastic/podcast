@@ -1,5 +1,5 @@
 import { resolveHost } from '../shows/index.js';
-import { buildFeed } from './feed.js';
+import { buildFeed, feedBuiltAt } from './feed.js';
 import { sitemap, robots } from './seo.js';
 import { serveMedia } from './media.js';
 import { legacyQueryRedirect } from './redirects.js';
@@ -36,10 +36,12 @@ export async function handleEdge(request, bindings, ctx) {
 
   if (p === show.feedPath) {
     const eps = await listEpisodes(bindings.DB, show.id, { full: true });
-    const xml = new TextEncoder().encode(buildFeed(show, env, eps, { lastBuildDate: show.feedUpdatedAt }));
+    // lastBuildDate / Last-Modified follow the latest D1 or deploy change; ETag stays a hash of the body.
+    const built = feedBuiltAt(show, eps, bindings.CF_VERSION_METADATA?.timestamp);
+    const xml = new TextEncoder().encode(buildFeed(show, env, eps, { lastBuildDate: built.rfc2822 }));
     const digest = await crypto.subtle.digest('SHA-256', xml);
     const etag = '"' + [...new Uint8Array(digest)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('') + '"';
-    const headers = { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=900', 'access-control-allow-origin': '*', etag, 'last-modified': new Date(show.feedUpdatedAt).toUTCString(), 'content-length': String(xml.byteLength) };
+    const headers = { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=900, must-revalidate', 'access-control-allow-origin': '*', etag, 'last-modified': built.httpDate, 'content-length': String(xml.byteLength) };
     const inmHeader = request.headers.get('if-none-match');
     const inm = (inmHeader || '').split(',').map((t) => t.trim().replace(/^W\//, '').replace(/-gz"$/, '"'));
     // If-None-Match takes precedence; If-Modified-Since is ignored when INM is present (RFC 9110).

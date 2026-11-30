@@ -10,7 +10,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
   // Astro injects an image endpoint at /_image even though no page uses astro:assets; keep it a plain 404.
   const res = new URL(context.request.url).pathname === '/_image' ? await next('/__not-found') : await next();
   if ((res.headers.get('content-type') || '').startsWith('text/html')) {
-    const headers = new Headers({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' });
+    const headers = new Headers({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, must-revalidate' });
     if (!host.env.indexable) headers.set('x-robots-tag', 'noindex');
     return new Response(res.body, { status: res.status, headers });
   }

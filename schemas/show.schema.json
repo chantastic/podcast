@@ -153,7 +153,8 @@
       "$ref": "defs.schema.json#/$defs/rfc2822"
     },
     "feedUpdatedAt": {
-      "$ref": "defs.schema.json#/$defs/rfc2822"
+      "$ref": "defs.schema.json#/$defs/rfc2822",
+      "description": "Floor for channel lastBuildDate / Last-Modified. The live feed uses the later of this value, max(episode.updated_at) in D1, and the Worker deploy timestamp."
     },
     "environments": {
       "type": "object",
