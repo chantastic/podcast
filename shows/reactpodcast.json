@@ -20,6 +20,7 @@
   ],
   "keywords": "AI, Software, Hardware, Content Creation, React, React Podcast, JavaScript, Programming",
   "podcastGuid": "7b52726f-4fe8-525e-9e5d-8e9320f34a3e",
+  "locked": "yes",
   "image": {
     "key": "reactpodcast/artwork/show-3000x3000.jpg",
     "width": 3000,

@@ -38,6 +38,18 @@ test('channel copy, subtitle, keywords, Technology category and itunes:block sta
   assert.equal((channel.match(/<itunes:subtitle>/g) || []).length, 1);
 });
 
+test('channel emits a permanent podcast:locked tag independent of itunes:block', () => {
+  const locked = '<podcast:locked owner="hi+podcast@chan.dev">yes</podcast:locked>';
+  assert.equal(show.locked, 'yes');
+  const withBlock = buildFeed(show, { ...env, block: true }, eps);
+  const withoutBlock = buildFeed(show, { ...env, block: false }, eps);
+  assert.ok(withBlock.slice(0, withBlock.indexOf('<item>')).includes(locked));
+  assert.ok(withoutBlock.slice(0, withoutBlock.indexOf('<item>')).includes(locked));
+  assert.ok(withBlock.includes('<itunes:block>yes</itunes:block>'));
+  assert.equal(withoutBlock.includes('<itunes:block>yes</itunes:block>'), false);
+  assert.equal((withBlock.match(/<podcast:locked /g) || []).length, 1);
+});
+
 test('legacy URLs redirect to episode pages', () => {
   const nums = new Set(eps.map((e) => e.number));
   assert.deepEqual(legacyRedirect(show, '/42', nums), { location: '/episodes/42', status: 301 });
