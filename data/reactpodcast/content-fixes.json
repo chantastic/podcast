@@ -18,6 +18,14 @@
       "find": "href=\"https://facebook.github.io/create-react-app/docs/adding-typescript\"",
       "replace": "href=\"https://create-react-app.dev/docs/adding-typescript\"",
       "why": "dead facebook.github.io CRA docs; official successor is create-react-app.dev"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "18": [
@@ -29,6 +37,14 @@
       "find": "Nikolai Tillman",
       "replace": "Nikolai Tillmann",
       "why": "misspelling of the guest's name (title already has Tillmann)"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "35": [
@@ -40,6 +56,14 @@
       "find": "<a href=\"https://mattperry.photography\">Github</a>, <a href=\"https://github.com/InventingWithMonster\">Website</a>",
       "replace": "<a href=\"https://github.com/InventingWithMonster\">GitHub</a>, <a href=\"https://mattperry.photography\">Website</a>",
       "why": "GitHub and Website labels were swapped"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "49": [
@@ -60,6 +84,14 @@
       "find": "Level Up Totorials",
       "replace": "Level Up Tutorials",
       "why": "typo"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "50": [
@@ -71,6 +103,14 @@
       "find": "<a href=\"\">How to Build a Magical Living Room by Saron Yitbarek</a>",
       "replace": "<a href=\"https://www.youtube.com/watch?v=nOscsODuol4\">How to Build a Magical Living Room by Saron Yitbarek</a>",
       "why": "empty href; official RubyConf 2018 keynote recording"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "51": [
@@ -93,6 +133,14 @@
       "find": "Michel Westrate —",
       "replace": "Michel Weststrate —",
       "why": "misspelling of the guest's name in the Featuring line"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "63": [
@@ -113,6 +161,14 @@
       "find": "using using",
       "replace": "using",
       "why": "doubled word"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "77": [
@@ -133,6 +189,14 @@
       "find": "href=\"https://facebook.github.io/jsx/\"",
       "replace": "href=\"https://web.archive.org/web/20200123143855/https://facebook.github.io/jsx/\"",
       "why": "dead JSX spec site; no live rendered copy, closest Wayback snapshot to the episode date (2020-01-16)"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "95": [
@@ -144,6 +208,14 @@
       "find": "<a href=\"https://mastery.games/\">Twitter</a>",
       "replace": "<a href=\"https://twitter.com/geddski\">Twitter</a>",
       "why": "links list labelled Twitter but pointed at mastery.games"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "99": [
@@ -247,6 +319,14 @@
       "find": "href=\"https://github.com/hshoff/vx\">GitHub</a>",
       "replace": "href=\"https://github.com/hshoff\">GitHub</a>",
       "why": "GitHub label pointed at the vx repo; use the profile (the vx repo link in the list stays)"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "71": [
@@ -258,6 +338,14 @@
       "find": "href=\"https://twitter.com/en_js?lang=en\"",
       "replace": "href=\"https://twitter.com/en_js\"",
       "why": "tracking query on the Twitter profile URL"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "118": [
@@ -306,6 +394,14 @@
       "find": "<h2>Help Gabe Get Healthy</h2>\n<p><a href=\"https://twitter.com/gabe_g2i\">Gabe Greenberg</a> is a friend and community organizer of Reactiflux. Our silent sponsor this week encourages you to support Gabe in getting the treatment he needs to regain a healthy life. Read more and donate <a href=\"https://www.gofundme.com/help-gabe-get-healthy1\">here</a></p>\n",
       "replace": "",
       "why": "remove cause-style fundraiser callout (GoFundMe for Gabe Greenberg)"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "100": [
@@ -960,6 +1056,14 @@
       "find": "href=\"https://facebook.github.io/react-native/docs/components-and-apis.html\"",
       "replace": "href=\"https://reactnative.dev/docs/components-and-apis\"",
       "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "55": [
@@ -971,6 +1075,14 @@
       "find": "href=\"https://facebook.github.io/flux/\"",
       "replace": "href=\"https://facebookarchive.github.io/flux/\"",
       "why": "dead facebook.github.io Flux docs; official archive is facebookarchive.github.io/flux"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "56": [
@@ -982,6 +1094,14 @@
       "find": "href=\"https://facebook.github.io/react-native/docs/animated\"",
       "replace": "href=\"https://reactnative.dev/docs/animated\"",
       "why": "dead facebook.github.io React Native docs; official successor is reactnative.dev"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "81": [
@@ -1011,6 +1131,14 @@
       "find": "href=\"https://facebook.github.io/react-native/\"",
       "replace": "href=\"https://reactnative.dev/\"",
       "why": "dead facebook.github.io React Native homepage; official successor is reactnative.dev"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "69": [
@@ -1031,6 +1159,14 @@
       "find": "href=\"https://conf.reactjs.org/event.html?frank\"",
       "replace": "href=\"https://conf2019.reactjs.org/event.html?frank\"",
       "why": "same talk page on the 2019 year archive; original conf.reactjs.org/event.html?frank is a 404 on the 2021 site (raw-import form)"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "73": [
@@ -1051,6 +1187,14 @@
       "find": "href=\"https://facebook.github.io/metro/\"",
       "replace": "href=\"https://metrobundler.dev/\"",
       "why": "dead facebook.github.io Metro docs; official successor is metrobundler.dev"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "76": [
@@ -1071,6 +1215,14 @@
       "find": "href=\"https://conf.reactjs.org\"",
       "replace": "href=\"https://conf2019.reactjs.org\"",
       "why": "conf.react.dev lists conf2019.reactjs.org as the 2019 archive; conf.reactjs.org is now the 2021 site"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "29": [
@@ -1082,6 +1234,14 @@
       "find": "href=\"https://conf.reactjs.org\"",
       "replace": "href=\"https://conf2018.reactjs.org\"",
       "why": "conf.react.dev lists conf2018.reactjs.org as the 2018 archive; conf.reactjs.org is now the 2021 site"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "36": [
@@ -1093,6 +1253,14 @@
       "find": "href=\"https://conf.reactjs.org\"",
       "replace": "href=\"https://conf2018.reactjs.org\"",
       "why": "conf.react.dev lists conf2018.reactjs.org as the 2018 archive; conf.reactjs.org is now the 2021 site"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "37": [
@@ -1104,6 +1272,14 @@
       "find": "href=\"https://conf.reactjs.org\"",
       "replace": "href=\"https://conf2018.reactjs.org\"",
       "why": "conf.react.dev lists conf2018.reactjs.org as the 2018 archive; conf.reactjs.org is now the 2021 site"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "59": [
@@ -1115,6 +1291,14 @@
       "find": "href=\"https://conf.reactjs.org\"",
       "replace": "href=\"https://conf2019.reactjs.org\"",
       "why": "conf.react.dev lists conf2019.reactjs.org as the 2019 archive; conf.reactjs.org is now the 2021 site"
+    },
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ],
   "97": [
@@ -1153,6 +1337,736 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    }
+  ],
+  "2": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "3": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "4": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "5": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "6": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "7": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "8": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "9": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "10": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "11": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "12": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "13": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "15": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "16": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "17": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "19": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "20": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "21": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "22": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "23": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "24": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "25": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "26": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "27": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "28": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "30": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "32": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "33": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "34": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "38": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "39": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "40": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "42": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "43": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "44": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "45": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "46": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "47": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "48": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "52": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "53": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "54": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "57": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "58": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "60": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "61": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "62": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "64": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "65": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "66": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "67": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "68": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "70": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "72": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "74": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "75": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "78": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "79": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "80": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "82": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "83": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "84": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "85": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "86": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "87": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "88": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "89": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "90": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "91": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "92": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "93": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "94": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    }
+  ],
+  "96": [
+    {
+      "field": [
+        "rssAuthor"
+      ],
+      "find": "shows@spec.fm",
+      "replace": "hi+podcast@chan.dev",
+      "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
     }
   ]
 }
