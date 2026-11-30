@@ -204,6 +204,8 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
   // Channel podcast:guid is permanent (uuidv5 of the original feed URL). For this show it is
   // uuidv5(ns ead4c236-bf58-58c6-a2c6-a6b28d128cb6, 'feeds.simplecast.com/JoR28o79') and must never change.
   L.push(`    <podcast:guid>${esc(show.podcastGuid)}</podcast:guid>`);
+  // podcast:locked is a permanent Podcasting 2.0 flag (owner-controlled import lock).
+  // It is independent of itunes:block / env.block and must not be cleared with the launch lock.
   if (show.locked) L.push(`    <podcast:locked owner="${esc(show.owner.email)}">${esc(show.locked)}</podcast:locked>`);
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
   L.push(`    <itunes:type>${esc(show.type)}</itunes:type>`);
