@@ -102,11 +102,13 @@ node scripts/transcribe.mjs fix seed - "Chantastic" --scope show --who chan --wh
 node scripts/transcribe.mjs fix note 67 "Packt" --who chan --why "publisher named at 45:13"         # B, C
 node scripts/transcribe.mjs fix pin 51 24:59 "is like" "is like with MobX" --who chan --why "listened"   # C only
 node scripts/transcribe.mjs fix listen 51 <listen-id> dismissed --who chan --why "audio is right"
+node scripts/transcribe.mjs fix remove <id> --who chan --why "stand-in pin, no longer needed"
 node scripts/transcribe.mjs fixes 51 ; node scripts/transcribe.mjs stale
 ```
 Pins apply last and deterministically; a pin whose expected old text no longer matches is stale: skipped and listed in
 every report, never forced. Note fixes are stage B evidence (and queued for the episode Links on approval; the live notes
-are not changed here). Any fix marks the episode stale from the earliest stage it affects.
+are not changed here). Any fix marks the episode stale from the earliest stage it affects. `fix remove <id>` sets
+`active = 0` (rows are kept) and marks stale from the same stage as adding that kind of fix.
 
 ## Running
 ```sh

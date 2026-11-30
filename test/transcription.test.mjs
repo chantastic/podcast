@@ -530,6 +530,26 @@ describe('stage B/C end to end (fake gateway)', () => {
     await store.markStale(h.io.db, 'reactpodcast', '61', 'A', h.io.now());
     await store.markStale(h.io.db, 'reactpodcast', '61', 'B', h.io.now());
     assert.equal((await store.stale(h.io.db, 'reactpodcast'))[0].reason, 'A');
+    assert.equal(await store.clearStaleIfSatisfied(h.io.db, 'reactpodcast', '61', 'B'), false, 'B+C must not clear a pending A re-run');
+    assert.equal((await store.stale(h.io.db, 'reactpodcast'))[0].reason, 'A');
+    await store.clearStale(h.io.db, 'reactpodcast', '61');
+    await store.markStale(h.io.db, 'reactpodcast', '61', 'B', h.io.now());
+    assert.equal(await store.clearStaleIfSatisfied(h.io.db, 'reactpodcast', '61', 'C'), false, 'stage C only must not clear a pending B re-run');
+    assert.equal(await store.clearStaleIfSatisfied(h.io.db, 'reactpodcast', '61', 'B'), true);
+    assert.equal((await store.stale(h.io.db, 'reactpodcast')).length, 0);
+  });
+  test('deactivateFix retires a pin; it is no longer listed', async () => {
+    const h = harness();
+    const keep = await store.addFix(h.io.db, { showId: 'reactpodcast', slug: '51', kind: 'pin', payload: { at: '3:36', old: 'a', new: 'b' }, who: 't', why: 'keep' }, h.io.now());
+    const drop = await store.addFix(h.io.db, { showId: 'reactpodcast', slug: '51', kind: 'pin', payload: { at: '24:59', old: 'because um, you', new: 'because um, with MobX you' }, who: 't', why: 'stand-in' }, h.io.now());
+    const row = await store.deactivateFix(h.io.db, { showId: 'reactpodcast', id: drop });
+    assert.equal(row.active, 0);
+    assert.equal(row.kind, 'pin');
+    assert.equal(row.payload.at, '24:59');
+    const listed = await store.fixes(h.io.db, 'reactpodcast', '51', 'pin');
+    assert.deepEqual(listed.map((f) => f.id), [keep]);
+    await assert.rejects(store.deactivateFix(h.io.db, { showId: 'reactpodcast', id: drop }), /already inactive/);
+    await assert.rejects(store.deactivateFix(h.io.db, { showId: 'reactpodcast', id: 99999 }), /no such fix/);
   });
 });
 const stageBKeyOf = (b) => `reactpodcast/transcripts/versions/61/${b.plan.v.version}/correct/fake-${b.plan.cacheKey.slice(0, 16)}.json`;

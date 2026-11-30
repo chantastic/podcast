@@ -45,6 +45,13 @@ export async function showSeedTerms(db, showId) {
   const rows = await db.all("SELECT payload FROM transcript_fixes WHERE show_id = ? AND slug IS NULL AND kind = 'seed' AND active = 1 ORDER BY id", [showId]);
   return rows.map((r) => JSON.parse(r.payload).term);
 }
+export async function deactivateFix(db, { showId, id }) {
+  const [row] = await db.all('SELECT id, slug, kind, payload, who, why, active, created_at FROM transcript_fixes WHERE show_id = ? AND id = ?', [showId, id]);
+  if (!row) throw new Error(`no such fix ${id}`);
+  if (!row.active) throw new Error(`fix ${id} is already inactive`);
+  await db.run('UPDATE transcript_fixes SET active = 0 WHERE show_id = ? AND id = ?', [showId, id]);
+  return { ...row, payload: JSON.parse(row.payload), active: 0 };
+}
 const STAGE_ORDER = { A: 0, B: 1, C: 2 };
 export async function markStale(db, showId, slug, stage, now) {
   const [cur] = await db.all('SELECT reason FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
@@ -53,6 +60,16 @@ export async function markStale(db, showId, slug, stage, now) {
 }
 export const stale = (db, showId) => db.all('SELECT slug, since, reason FROM transcript_stale WHERE show_id = ? ORDER BY CAST(slug AS INTEGER)', [showId]);
 export const clearStale = (db, showId, slug) => db.run('DELETE FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
+// Only clear a stale flag if this run actually covered that stage (running B+C must not drop a pending A re-run).
+export async function clearStaleIfSatisfied(db, showId, slug, ranFrom) {
+  const [cur] = await db.all('SELECT reason FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
+  if (!cur) return false;
+  if (STAGE_ORDER[ranFrom] <= STAGE_ORDER[cur.reason]) {
+    await clearStale(db, showId, slug);
+    return true;
+  }
+  return false;
+}
 
 // ---- stage B runs ----
 export async function correctionRun(db, k) {

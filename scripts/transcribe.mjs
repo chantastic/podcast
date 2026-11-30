@@ -15,7 +15,7 @@
 //   node scripts/transcribe.mjs fix note 67 "Packt" [--href URL] --who chan --why "..."      -> re-runs B, C
 //   node scripts/transcribe.mjs fix pin 51 24:59 "because um, you" "because um, with MobX you" --who chan --why "..."  -> C
 //   node scripts/transcribe.mjs fix listen 51 <listen-id> dismissed|fixed [--fix-id N] --who chan --why "..."
-//   node scripts/transcribe.mjs fixes [51]  |  stale
+//   node scripts/transcribe.mjs fix remove <id> --who chan --why "..."   # deactivate a fix; stale from the same stage as adding it\n//   node scripts/transcribe.mjs fixes [51]  |  stale
 //   node scripts/transcribe.mjs diff 61 [--version N] [--expect "Phani Raju" ...] [--out dir]   live vs draft report (review only)
 //
 // Nothing here writes the live `transcripts` table. --show <id> picks the show (default reactpodcast).
@@ -265,7 +265,19 @@ async function fix(args) {
     const id = await store.addFix(x.db, { showId: ctx.show.id, slug: e.slug, kind: 'listen', payload: { listen_id: listenId, decision, fix_id: args.fixId ? Number(args.fixId) : null }, who, why }, now);
     return console.log(JSON.stringify({ fix: id, kind, slug: e.slug, listenId, decision }));
   }
-  throw new Error('fix seed|note|pin|listen ...');
+  if (kind === 'remove') {
+    const id = Number(ep);
+    if (!Number.isInteger(id) || id < 1) throw new Error('fix remove <id>');
+    const row = await store.deactivateFix(x.db, { showId: ctx.show.id, id });
+    const stage = { seed: 'A', note: 'B', pin: 'C' }[row.kind];
+    if (stage && row.kind === 'seed' && !row.slug) {
+      for (const r of await x.db.all('SELECT slug FROM episodes WHERE show_id = ?', [ctx.show.id])) await store.markStale(x.db, ctx.show.id, r.slug, 'A', now);
+      return console.log(JSON.stringify({ fix: id, removed: true, kind: row.kind, scope: 'show', payload: row.payload, who, why, stale: 'all episodes (stage A)' }));
+    }
+    if (stage && row.slug) await store.markStale(x.db, ctx.show.id, row.slug, stage, now);
+    return console.log(JSON.stringify({ fix: id, removed: true, kind: row.kind, slug: row.slug, payload: row.payload, who, why, stale: stage || null }));
+  }
+  throw new Error('fix seed|note|pin|listen|remove ...');
 }
 
 async function fixesCmd(args) {
@@ -312,7 +324,7 @@ async function correct(args, { stageCOnly = false } = {}) {
     if (!b) { summary.push({ slug, model, error: err }); continue; }
     const stageA = b.plan.v;
     const c = await runStageC(x, ctx, { slug, input, stageA, stageB: b.doc, model, title: input.episode.title });
-    await store.clearStale(x.db, ctx.show.id, slug);
+    await store.clearStaleIfSatisfied(x.db, ctx.show.id, slug, stageCOnly ? 'C' : 'B');
     const diff = compare({ live: { segments: wordSegments(c.raw) }, liveRaw: c.raw, draft: c.draftRaw, baseLabel: 'stage A', keyterms: b.plan.seeds, dict });
     const listenFixes = (await store.fixes(x.db, ctx.show.id, slug, 'listen')).map((f) => f.payload);
     const listens = b.doc.listens.map((l) => ({ ...l, resolution: listenFixes.find((f) => f.listen_id === l.id) || null }));
