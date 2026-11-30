@@ -18,7 +18,7 @@ const transcriptInner = transcript
 <h1>{e.title}</h1>
 <div class="meta">Episode {e.number} · {fmtDate(e.publishedAt)} · {e.duration}</div>
 <Credits people={people} sponsors={sponsors} />
-<audio id="episode-audio" controls preload="none" src={audio}></audio>
+<audio id="episode-audio" controls preload="none" src={audio}></audio><button type="button" class="play" data-play data-seek data-src={audio} data-title={e.title} data-href={path} hidden>Play episode</button>
 <p class="meta"><a href={audio} download>Download MP3</a>{showTranscript && <Fragment> · <a href="#transcript">Jump to transcript</a></Fragment>}</p>
 <div class="notes" set:html={canonicalizeLinks(show, composeNotes(show, e.contentHtml || e.descriptionHtml || '', { people, sponsors }))}></div>
 {showTranscript && <Fragment>
@@ -30,25 +30,5 @@ const transcriptInner = transcript
 <style is:inline>
 .transcript p{margin:.85em 0}.transcript .t{color:var(--mut);font-variant-numeric:tabular-nums;text-decoration:none;margin-right:.35em}.transcript .t:hover{text-decoration:underline}
 </style>
-<script is:inline>
-(function () {
-  var audio = document.getElementById('episode-audio');
-  if (!audio) return;
-  function seconds(hash) {
-    var m = /^#t=(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(hash || '');
-    if (!m) return null;
-    return (m[1] ? Number(m[1]) : 0) * 3600 + Number(m[2]) * 60 + Number(m[3]);
-  }
-  function seek() {
-    var s = seconds(location.hash);
-    if (s == null) return;
-    var go = function () { audio.currentTime = s; };
-    if (audio.readyState >= 1) go();
-    else audio.addEventListener('loadedmetadata', go, { once: true });
-  }
-  window.addEventListener('hashchange', seek);
-  seek();
-})();
-</script>
 </Fragment>}
 </Layout>
