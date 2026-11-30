@@ -12,7 +12,18 @@
   "d1_databases": [{ "binding": "DB", "database_name": "podcast-host", "database_id": "d5e36e7d-67c2-4f91-acdc-08c672990f85" }],
   "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "reactpodcast-media" }],
   // Deploy timestamp is folded into feed lastBuildDate / Last-Modified (with D1 updated_at).
-  "version_metadata": { "binding": "CF_VERSION_METADATA" }
+  "version_metadata": { "binding": "CF_VERSION_METADATA" },
+  // Persist invocation logs (UA, path, status, conditional request headers) so feed rechecks can be audited.
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    }
+  }
   // reactpodcast.com is NOT attached. After its DNS moves to Cloudflare (docs/cutover.md, needs approval), add
   // { "pattern": "reactpodcast.com", "custom_domain": true } and www: both 301 to chantastic.fm (already in config).
 }
