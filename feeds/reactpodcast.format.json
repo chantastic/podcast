@@ -1,5 +1,5 @@
 {
   "_comment": "Feed format lock (test/feed-dates.test.js): sha256 of feeds/reactpodcast.staging.xml without its <lastBuildDate>, and the show.feedUpdatedAt that goes with it. When code or config changes the feed bytes, bump feedUpdatedAt and update both here.",
   "feedUpdatedAt": "Sun, 29 Nov 2026 19:00:00 +0000",
-  "sha256": "6ecd880adcd11397e3fe92f58cb903709323912ea61636921dfd974d8c06d3e5"
+  "sha256": "416625b4108355e7a74c62b1865eae1702963519fcce49d6529be299eceaae17"
 }

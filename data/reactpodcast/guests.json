@@ -852,16 +852,17 @@
     "slug": "27",
     "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
     "title": "27: React Today and Tomorrow with the React Core Team",
-    "host": "unconfirmed",
-    "host_source": "unclear_panel",
-    "cohosts": [],
+    "host": "Michael Jackson",
+    "host_source": "featuring_plus_era",
+    "cohosts": [
+      "Michael Chan"
+    ],
     "guests": [
       "Sebastian Markb\u00e5ge",
       "Sophie Alpert",
       "Dan Abramov",
       "Andrew Clark",
-      "Brian Vaughn",
-      "Michael Jackson"
+      "Brian Vaughn"
     ],
     "guest_source": "featuring",
     "title_guests": [],
@@ -871,7 +872,8 @@
       "Dan Abramov",
       "Andrew Clark",
       "Brian Vaughn",
-      "Michael Jackson"
+      "Michael Jackson",
+      "Michael Chan"
     ],
     "brands_ignored": [],
     "corrections": [],
@@ -879,20 +881,21 @@
       "multiple_guests",
       "panel",
       "no_individual_names_in_title",
-      "host_unclear"
+      "cohost_listed"
     ],
     "needs_review": true,
     "existing_transcript": false,
-    "host_slug": null,
+    "host_slug": "michael-jackson",
     "guest_slugs": [
       "sebastian-markbage",
       "sophie-alpert",
       "dan-abramov",
       "andrew-clark",
-      "brian-vaughn",
-      "michael-jackson"
+      "brian-vaughn"
     ],
-    "cohost_slugs": []
+    "cohost_slugs": [
+      "chantastic"
+    ]
   },
   {
     "episode": 28,

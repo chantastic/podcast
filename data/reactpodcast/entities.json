@@ -1906,37 +1906,44 @@
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "sebastian-markbage",
-      "role": "guest",
+      "person": "chantastic",
+      "role": "host",
       "position": 1
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "sophie-alpert",
+      "person": "sebastian-markbage",
       "role": "guest",
       "position": 2
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "dan-abramov",
+      "person": "sophie-alpert",
       "role": "guest",
       "position": 3
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "andrew-clark",
+      "person": "dan-abramov",
       "role": "guest",
       "position": 4
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "brian-vaughn",
+      "person": "andrew-clark",
       "role": "guest",
       "position": 5
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "brian-vaughn",
+      "role": "guest",
+      "position": 6
     },
     {
       "episode": 28,
