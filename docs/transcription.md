@@ -77,7 +77,11 @@ model's label, finds a reason:
 | Lane | Needs | Config |
 |---|---|---|
 | `dictionary` | the new words are dictionary terms, they sound like the old words, confidence at least 0.6 | `dictionaryMinConfidence` |
+| `evidence` | the new words are in the seeds or notes (found by code, whatever source the model wrote), they sound like the old words, confidence at least 0.6 | `dictionaryMinConfidence` |
 | `sounds-alike` | the new words sound like the old words, confidence at least 0.75 | `soundsAlikeMinConfidence` |
+
+A `seed` or `notes` edit under 0.9 is held to the same test: it must sound like the old words and reach 0.6. In the
+trial a mis-cased seed got `JAMstack` changed to `JAMStack` at 0.5.
 
 An edit let through this way carries `lane` in the record and is counted in the report. Unset either config value to
 close that lane. The sound test is `soundsAlike` in `src/transcription/diff.js`; it is deliberately crude
@@ -96,6 +100,18 @@ writes a new record with `replay` set, `costUsd` 0 and no gateway call. Change t
 the question is new, so the model is called. `--force` always calls it. Records from before this split are read back
 from their applied and rejected lists (`replay.from: "record"`).
 
+## Stale flags
+
+A fix marks its episode stale from the stage it feeds (seed: A, note: B, pin: C). The flag moves on as stages run:
+
+- A transcription finishes (`sync`): a flag at A becomes B, if that version was submitted after the flag was last
+  raised. Before this, nothing cleared a flag at A and the next run paid to transcribe the episode again.
+- `correct` clears a flag at B or C. It also clears a flag at A when the transcription it used was submitted after the
+  flag was raised (an episode transcribed before this rule existed is cleared by re-running `correct`, which is free).
+- `render` clears a flag at C only.
+- A second fix on an already-stale episode moves the flag's `since` forward, so a transcription submitted between the
+  two fixes does not count as covering the second.
+
 ## Spelling dictionary
 
 `src/transcription/dictionary.js` plus the show's `dictionary` in `shows/transcription/<show>.json`. It says how a term
@@ -105,6 +121,9 @@ is written. It is not the hint list: hints go to the recogniser and stay lean; t
   `low-dash` to `Lodash`, `Chantastic` to `chantastic`. Listed as `normalised` in the stage C record. Word times kept.
 - **Ambiguous terms** (`ambiguous: true`: React, Flow, Relay, Spec) are also ordinary words. Code never rewrites them.
   They count as evidence when the correction model proposes them (the `dictionary` lane above).
+- **A doubled symbol** is one term: `C# sharp` and `C#, sharp,` become `C#`.
+- **An initial for a seeded name** is written out: with `Michel Weststrate` in the episode's seeds, `M. Weststrate's`
+  becomes `Michel Weststrate's`. Only for full names in that episode's seeds.
 - A show entry replaces a shared entry with the same term. `variants` are other spellings that always mean the term.
 
 Add to the shared list only what is true for every show. A name, a network or a sponsor belongs to the show.

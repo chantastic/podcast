@@ -26,7 +26,7 @@ import { buildDictionary, normaliseSegment } from './dictionary.js';
 export const PROMPT_VERSION = 'c2';
 // Bump when validateEdit's rules change. Part of the stage B cache key, not of the question put to the model, so a
 // validator change replays stored proposals instead of paying the model again.
-export const VALIDATOR_VERSION = 'v3';
+export const VALIDATOR_VERSION = 'v4';
 const round4 = (n) => Math.round(n * 10000) / 10000;
 
 // ---------- evidence ----------
@@ -233,13 +233,22 @@ export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictToke
   const conf = Number(e.confidence);
   // Below the floor a model-knowledge edit gets through only by one of two lanes, both decided by code, not by the
   // model's label: the new words are dictionary terms, or (higher bar) the new words simply sound like the old ones.
+  // Evidence is what the code finds, whatever source the model wrote: the new words are in the seeds or notes
+  // (lane "evidence") or in the dictionary (lane "dictionary"). With evidence the bar is dictionaryMin, without it
+  // soundsAlikeMin (lane "sounds-alike"). A seed or notes edit under the floor is held to the same sound test: the
+  // trial applied "JAMstack" -> "JAMStack" at 0.5 on the strength of a mis-cased seed.
   let lane = null;
-  if (e.source === 'model-knowledge' && !(conf >= minModelKnowledge)) {
+  const lanesOn = soundsAlikeMin != null || dictionaryMin != null;
+  if (!(conf >= minModelKnowledge) && (e.source === 'model-knowledge' || lanesOn)) {
     const olds = oldT.length === newT.length ? changed.map((i) => replaced[i]) : replaced, news = oldT.length === newT.length ? changed.map((i) => out[i]) : out;
     const alike = soundsAlike(olds, news.join(' '));
-    if (alike && dictionaryMin != null && conf >= dictionaryMin && newCore.length && newCore.every(inDict)) lane = 'dictionary';
+    const named = newCore.length > 0 && newCore.some((w) => !isOrdinary(w, seedTokens, dictTokens));
+    const evidenced = named && newCore.every((w) => backedBy(seedTokens, w) || backedBy(notesTokens, w));
+    if (alike && dictionaryMin != null && conf >= dictionaryMin && evidenced) lane = 'evidence';
+    else if (alike && dictionaryMin != null && conf >= dictionaryMin && newCore.length && newCore.every(inDict)) lane = 'dictionary';
     else if (alike && soundsAlikeMin != null && conf >= soundsAlikeMin) lane = 'sounds-alike';
-    else return bad(`model-knowledge below ${minModelKnowledge} confidence (${e.confidence})`);
+    else return bad(e.source === 'model-knowledge' ? `model-knowledge below ${minModelKnowledge} confidence (${e.confidence})` : `${e.source} edit below ${minModelKnowledge} confidence (${e.confidence}) that ${alike ? 'is under the evidence bar' : 'does not sound like the original'}`);
+    if (e.source !== 'model-knowledge' && lane === 'evidence') lane = null; // a seed or notes edit that passed is just that
   }
   // An ordinary word may change only where the recogniser was unsure. Casing-only changes (Reducers -> reducers) are
   // allowed fixes and skip this check.
@@ -436,7 +445,7 @@ export async function runStageC(io, ctx, { slug, input, stageA, stageB, model, t
     replaceTokens(s, e.at, replaced.length, tokens);
   }
   // Dictionary spellings, by code: after the model's edits, before pins (a pin has the last word).
-  const dictionary = buildDictionary(config.dictionary || []);
+  const dictionary = buildDictionary(config.dictionary || [], { names: JSON.parse(stageA.params || '{}').keyterms_prompt || [] });
   const normalised = segs.flatMap((s) => normaliseSegment(s, dictionary, replaceTokens));
   const afterB = segs.map((s) => ({ ...s, words: s.words && s.words.map((w) => ({ ...w })) }));
   const pins = await store.fixes(io.db, show.id, slug, 'pin');
@@ -444,7 +453,7 @@ export async function runStageC(io, ctx, { slug, input, stageA, stageB, model, t
   // One source, two shapes: `out` is speaker turns (page, markdown, html); `cues` is sentence-level captions (vtt).
   const out = p.segs.map(({ id, start_ms, end_ms, speaker, speaker_name, text }) => ({ id, start_ms, end_ms, speaker, speaker_name, text }));
   const cues = toCues(p.segs, config.cues);
-  const cKey = (await fingerprint({ b: stageB?.cacheKey || 'none', stageA: stageA.fingerprint, pins: pins.map((x) => [x.id, x.payload]), render: 'c3', cues: config.cues || null, speakers: named.speakerMap, dictionary: dictionary.key })).slice(0, 12);
+  const cKey = (await fingerprint({ b: stageB?.cacheKey || 'none', stageA: stageA.fingerprint, pins: pins.map((x) => [x.id, x.payload]), render: 'c4', cues: config.cues || null, speakers: named.speakerMap, dictionary: dictionary.key })).slice(0, 12);
   const base = `${show.r2Prefix}transcripts/versions/${slug}/${stageA.version}.${model ? modelTag(model) : 'uncorrected'}.${cKey}`;
   const keys = { md: `${base}.md`, html: `${base}.html`, json: `${base}.json` };
   // Caption files for other apps (vtt, srt, Podcasting 2.0 json): the same cues, one exporter each.

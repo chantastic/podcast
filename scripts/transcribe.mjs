@@ -324,7 +324,7 @@ async function correct(args, { stageCOnly = false } = {}) {
     if (!b) { summary.push({ slug, model, error: err }); continue; }
     const stageA = b.plan.v;
     const c = await runStageC(x, ctx, { slug, input, stageA, stageB: b.doc, model, title: input.episode.title });
-    await store.clearStaleIfSatisfied(x.db, ctx.show.id, slug, stageCOnly ? 'C' : 'B');
+    await store.clearStaleIfSatisfied(x.db, ctx.show.id, slug, stageCOnly ? 'C' : 'B', stageA.created_at);
     const diff = compare({ live: { segments: wordSegments(c.raw) }, liveRaw: c.raw, draft: c.draftRaw, baseLabel: 'stage A', keyterms: b.plan.seeds, dict });
     const listenFixes = (await store.fixes(x.db, ctx.show.id, slug, 'listen')).map((f) => f.payload);
     const listens = b.doc.listens.map((l) => ({ ...l, resolution: listenFixes.find((f) => f.listen_id === l.id) || null }));

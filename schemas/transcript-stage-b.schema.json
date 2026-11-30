@@ -148,7 +148,7 @@
             "replaced": { "type": "array", "items": { "type": "string" }, "description": "The transcript's own tokens the edit covered, with their punctuation. Absent on records written before word-count changes were allowed." },
             "tokens": { "type": "array", "items": { "type": "string" }, "description": "What those tokens became. May be a different number of tokens than replaced." },
             "segmentBefore": { "type": "string" },
-            "lane": { "enum": ["dictionary", "sounds-alike"], "description": "Set when a model-knowledge edit under the confidence floor was let through: its new words are dictionary terms, or they sound like the old ones." },
+            "lane": { "enum": ["evidence", "dictionary", "sounds-alike"], "description": "Set when a model-knowledge edit under the confidence floor was let through: its new words are dictionary terms, or they sound like the old ones." },
             "overCorrection": {
               "type": ["object", "null"],
               "additionalProperties": false,

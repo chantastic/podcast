@@ -96,6 +96,7 @@ export async function completeVersion(io, { show, config }, row, raw, { forceFai
   const params = typeof row.params === 'string' ? JSON.parse(row.params) : row.params || {};
   const costUsd = estimateUsd(raw.audio_duration, config.pricing, { keyterms: (params.keyterms_prompt || []).length > 0, prompt: !!params.prompt, speakerLabels: !!params.speaker_labels });
   await store.markCompleted(io.db, k, { text: raw.text || '', segments: named.segments, speakers: named.speakers, speakerMap: named.speakerMap, durationSeconds: raw.audio_duration, costUsd, speechModel: raw.speech_model_used || config.speechModel, keys }, io.now());
+  await store.stageADone(io.db, show.id, row.slug, row.created_at);
   return { version: row.version, costUsd, speakers: named.matches, doubts: named.doubts, keys };
 }
 

@@ -409,6 +409,14 @@ describe('spelling dictionary (applied by code, never sent to the recogniser)', 
     assert.deepEqual(done, [{ segment: 0, at: 2, old: 'Github', new: 'GitHub', term: 'GitHub' }, { segment: 0, at: 4, old: 'javascript', new: 'JavaScript', term: 'JavaScript' }]);
     assert.equal(normaliseSegment(s, dict, replaceTokens).length, 0, 'a second pass changes nothing');
   });
+  test('trial leftovers fixed by code: a doubled symbol, a package name, an initial for a seeded name', () => {
+    assert.equal(fix('it exists in C#, sharp, but also C# sharp and Leftpad broke').s.text, 'it exists in C#, but also C# and left-pad broke');
+    const named = buildDictionary([], { names: ['Michel Weststrate', 'Immer', 'React Native'] });
+    const s = turn(0, 'A', 0, "following M. Weststrate's work, and M Weststrate, but not M. Jackson or Michel.");
+    normaliseSegment(s, named, replaceTokens);
+    assert.equal(s.text, "following Michel Weststrate's work, and Michel Weststrate, but not M. Jackson or Michel.");
+    assert.deepEqual(s.words.map((w) => w.text), s.text.split(' '));
+  });
   test('a show term replaces a shared one', () => {
     assert.equal(buildDictionary([{ term: 'Jamstack', variants: ['JAMstack'] }]).terms.filter((t) => t.term.toLowerCase() === 'jamstack').map((t) => t.term).join(), 'Jamstack');
   });
@@ -480,6 +488,13 @@ describe('stage B validation (code applies, model only proposes)', () => {
     assert.match(lanes('ask Patio about pricing', { old: 'Patio', new: 'Stripe', confidence: 0.85 }).why, /below 0.9/, 'confident-sounding swap to an unrelated word');
     assert.match(lanes('React Podcast on Speck, a network', { old: 'Speck,', new: 'Spec,', confidence: 0.5 }).why, /below 0.9/);
     assert.equal(lanes('we use low-dash for that', { old: 'low-dash', new: 'Lodash', confidence: 0.95 }).lane, null, 'at or over the floor no lane is needed');
+    // evidence is what code finds, not the model's label: Swizec is a seed, the model called it model-knowledge
+    assert.equal(lanes('thanks to Swizzitz, see you', { old: 'Swizzitz,', new: 'Swizec,', confidence: 0.65 }).lane, 'evidence');
+    // and a seed label does not excuse a low-confidence swap that does not sound like what was said
+    assert.match(lanes('we talked to Mendix about it', { old: 'Mendix', new: 'Swizec', source: 'seed', confidence: 0.7 }).why, /does not sound like the original/);
+    assert.match(lanes('thanks to Swizzitz, see you', { old: 'Swizzitz,', new: 'Swizec,', source: 'seed', confidence: 0.5 }).why, /under the evidence bar/);
+    assert.equal(lanes('thanks to Swizzitz, see you', { old: 'Swizzitz,', new: 'Swizec,', source: 'seed', confidence: 0.7 }).ok, true);
+    assert.equal(lanes('we talked to Mendix about it', { old: 'Mendix', new: 'Swizec', source: 'seed', confidence: 0.95 }).ok, true, 'at or over the floor a seed edit stands as before');
     assert.match(lanes('we use low-dash for that', { old: 'low-dash', new: 'Lodash', confidence: 0.85 }, { rules: { soundsAlikeMin: null, dictionaryMin: null } }).why, /below 0.9/, 'lanes are off unless configured');
   });
   test('ordinary words change only where marked low-confidence; casing fixes are allowed', () => {
@@ -618,6 +633,24 @@ describe('stage B/C end to end (fake gateway)', () => {
     assert.match(p2.evidence, /phanatic\.github\.io/);
     await assert.rejects(runStageB(h.io, ctx, { slug: '61', model: 'fake', input, budget: await budgetFor(h.io, ctx, 0.000001) }), /over the run cap/);
     assert.equal(sent.length, 0);
+  });
+  test('a finished transcription moves a stage A flag on, so the next run does not pay for it again', async () => {
+    const h = harness();
+    const db = h.io.db, at = (t) => new Date(t);
+    await store.markStale(db, 'reactpodcast', '61', 'A', at('2026-11-30T10:00:00Z'));
+    assert.equal(await store.stageADone(db, 'reactpodcast', '61', '2026-11-30T09:00:00.000Z'), false, 'submitted before the fix: does not cover it');
+    assert.equal(await store.stageADone(db, 'reactpodcast', '61', '2026-11-30T11:00:00.000Z'), true);
+    assert.equal((await store.stale(db, 'reactpodcast'))[0].reason, 'B');
+    // a later seed fix raises it again, and a version submitted before that fix no longer covers it
+    await store.markStale(db, 'reactpodcast', '61', 'A', at('2026-11-30T12:00:00Z'));
+    assert.equal((await store.stale(db, 'reactpodcast'))[0].reason, 'A');
+    await store.markStale(db, 'reactpodcast', '61', 'A', at('2026-11-30T13:00:00Z'));
+    assert.equal(await store.stageADone(db, 'reactpodcast', '61', '2026-11-30T12:30:00.000Z'), false, 'since moved forward with the second fix');
+    // an episode already transcribed after its flag (61 v3) is cleared by a run from stage B
+    assert.equal(await store.clearStaleIfSatisfied(db, 'reactpodcast', '61', 'B', '2026-11-30T12:30:00.000Z'), false);
+    assert.equal(await store.clearStaleIfSatisfied(db, 'reactpodcast', '61', 'C', '2026-11-30T14:00:00.000Z'), false, 'a render alone never clears a stage A flag');
+    assert.equal(await store.clearStaleIfSatisfied(db, 'reactpodcast', '61', 'B', '2026-11-30T14:00:00.000Z'), true);
+    assert.equal((await store.stale(db, 'reactpodcast')).length, 0);
   });
   test('fixes mark the episode stale at the earliest stage', async () => {
     const h = harness();
