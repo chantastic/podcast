@@ -18,5 +18,11 @@ A deploy does not move the feed's `Last-Modified` or `lastBuildDate`: they come 
 `src/feed.js`). If a code or config change alters the feed bytes, `test/feed-dates.test.js` fails until
 `feedUpdatedAt` in `shows/<show>.json` and `feeds/<show>.format.json` are bumped together.
 
+## CI on pull requests
+
+GitHub Actions (`.github/workflows/ci.yml`) runs `npm ci`, `npm test` and `npm run build` on every pull request and on
+pushes to `main`. It uses no secrets and never deploys: it only reports whether a branch would pass the production
+build before it is merged. Workers Builds stays the only thing that deploys.
+
 Manual deploys (`npm run deploy` from a laptop) still work but should be rare; the deployment list shows each one's
 source (`npx wrangler deployments list`).
