@@ -85,7 +85,7 @@ export async function completeVersion(io, { show, config }, row, raw, { forceFai
   const k = { showId: show.id, slug: row.slug, version: row.version };
   const [ep] = await io.db.all('SELECT title, guid FROM episodes WHERE show_id = ? AND slug = ?', [show.id, row.slug]);
   const people = ep ? await io.db.all('SELECT p.slug, p.name, ep.role FROM episode_people ep JOIN people p ON p.slug = ep.person_slug WHERE ep.show_id = ? AND ep.episode_guid = ? ORDER BY ep.position', [show.id, ep.guid]) : [];
-  const named = nameSpeakersFromPeople(toSegments(raw), people, { speakerNames: config.speakerNames || {} });
+  const named = nameSpeakersFromPeople(toSegments(raw), people, { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' });
   const keys = { json: store.versionKey(show, row.slug, row.version, 'json'), vtt: store.versionKey(show, row.slug, row.version, 'vtt'), md: store.versionKey(show, row.slug, row.version, 'md') };
   if (forceFailure === 'store') throw new Error('forced failure before writing the draft (forceFailure: store)');
   await io.media.put(keys.json, JSON.stringify(raw), 'application/json; charset=utf-8');

@@ -342,7 +342,7 @@ export async function runStageB(io, ctx, { slug, version, model, input, force = 
   }
   const raw = JSON.parse(await io.media.get(plan.v.r2_json_key));
   const people = input.people || [];
-  const named = nameSpeakersFromPeople(wordSegments(raw).map((s) => ({ ...s })), people, { speakerNames: config.speakerNames || {} });
+  const named = nameSpeakersFromPeople(wordSegments(raw).map((s) => ({ ...s })), people, { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' });
   const segs = wordSegments(raw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name }));
   const est = await estimateCorrection(io, ctx, plan, segs);
   const chunks = chunkSegments(segs, plan.settings);
@@ -442,7 +442,7 @@ export function renderHtml({ title, segments }) {
 export async function runStageC(io, ctx, { slug, input, stageA, stageB, model, title }) {
   const { show, config } = ctx;
   const raw = JSON.parse(await io.media.get(stageA.r2_json_key));
-  const named = nameSpeakersFromPeople(wordSegments(raw).map((s) => ({ ...s })), input.people || [], { speakerNames: config.speakerNames || {} });
+  const named = nameSpeakersFromPeople(wordSegments(raw).map((s) => ({ ...s })), input.people || [], { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' });
   const segs = wordSegments(raw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name }));
   for (const e of stageB?.applied || []) {
     const s = segs[e.segment], t = s.text.split(/\s+/);
