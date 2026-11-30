@@ -9,7 +9,30 @@ Hosts, guests and sponsors are entities in D1 (`migrations/0002_entities.sql`). 
   matching names to people (e.g. AssemblyAI speaker labels in the transcripts worker).
 - `person_links (person_slug, kind, url)`: `kind` is `x`, `github` or `website` (personal site). Nothing else.
 - `episode_people (show_id, episode_guid, person_slug, role, position)`: `role` is `host` or `guest`.
-- `sponsors (slug, name, url)` and `episode_sponsors (show_id, episode_guid, sponsor_slug, position)`.
+- `sponsors (slug, name, url, cta, cta_url)` and `episode_sponsors (show_id, episode_guid, sponsor_slug, position)`.
+  `cta` is the sponsor's one normalized pitch, shown with `cta_url` (else `url`) on every episode it sponsored
+  (migration 0005; NULL until approved, see docs/sponsor-ctas-review.md).
+- `person_profile_links (person_slug, url, label, position)` (0005): durable personal profiles that are not
+  x/github/website (Medium, egghead, YouTube, Instagram, CodePen, Dribbble, newsletter), with their link text.
+- `episode_terms (show_id, episode_guid, term, note)` (0005): per-episode transcription seed terms that are not
+  a person, alias or sponsor.
+
+## Notes rendered from entities (in progress)
+Goal: a person's or sponsor's name/links/CTA are edited once and every episode page and feed item follows.
+`src/notes.js` is the one renderer for episode-page notes and the feed's `<description>` / `<content:encoded>`.
+Until `shows/<id>.json` sets `"notesFromEntities": true` it returns the stored notes unchanged (byte-identical
+output). With the flag on it replaces the stored Featuring section with a list generated from `episode_people` +
+`person_links` + `person_profile_links`, and stored sponsor reads with each sponsor's CTA; all other notes
+content is untouched and the feed's 4,000-character trim still applies.
+`node scripts/entities-dry-run.mjs reactpodcast` writes `data/reactpodcast/entities-review.csv`: every link,
+name, credit and sponsor change the switch would make, with the decision behind it (`decided_by`) or
+`needs_chan=yes`. Steps: PR A (schema 0005, renderer behind the flag, dry run), PR B (populate profile links,
+aliases, roles, CTAs), PR C (strip stored blocks, turn the flag on), PR D (`podcast:person`), PR E (seed terms).
+
+Migration 0005 also adds triggers: any change to people, person_links, person_profile_links, episode_people,
+sponsors or episode_sponsors touches `episodes.updated_at` for the affected episodes, so the feed's
+Last-Modified moves when only an entity changes. Seed entities before episodes in fresh databases
+(test/support does) so a full reseed doesn't stamp every episode.
 
 Only durable facts are stored: no employer, company, job title or bio. Show notes that mention an employer stay as
 episode content.

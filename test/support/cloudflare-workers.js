@@ -10,7 +10,9 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const db = new DatabaseSync(':memory:');
 db.exec('PRAGMA foreign_keys = ON;');
 for (const f of readdirSync(`${root}migrations`).filter((f) => f.endsWith('.sql')).sort()) db.exec(readFileSync(`${root}migrations/${f}`, 'utf8'));
-for (const script of ['seed-d1.py', 'seed-entities.py']) db.exec(execFileSync('python3', [`scripts/${script}`, 'reactpodcast'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }));
+// Entities before episodes: the 0005 triggers touch episodes.updated_at on entity inserts, and seeding them first keeps
+// the fixture's updated_at at the column default (deterministic Last-Modified) exactly as before 0005.
+for (const script of ['seed-entities.py', 'seed-d1.py']) db.exec(execFileSync('python3', [`scripts/${script}`, 'reactpodcast'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }));
 db.exec(readFileSync(`${root}test/fixtures/d1/transcripts.sql`, 'utf8'));
 
 const plain = (r) => (r ? { ...r } : null);

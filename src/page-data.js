@@ -2,7 +2,8 @@
 // episodes from D1. Returns props for <Page>, or a Response (legacy redirect / transcript fallback).
 import { env as bindings } from 'cloudflare:workers';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
-import { episodePeople, episodeSponsors, listPeople, getPerson, listSponsors, getSponsor } from './entities.js';
+import { episodePeople, episodeSponsors, listPeople, getPerson, listSponsors, getSponsor, notesEntities } from './entities.js';
+import { notesFromEntities } from './notes.js';
 import { matchRoute, legacyOrNull, redirect, episodePath } from './site.js';
 
 export async function loadPage(Astro, expected) {
@@ -31,7 +32,9 @@ export async function loadPage(Astro, expected) {
           episodeSponsors(db, show.id, e.guid),
           getTranscript(db, show.id, e.slug),
         ]);
-        return { view: 'episode', show, env, e, people, sponsors, transcript };
+        // Notes rendered from entities need each person's links and each sponsor's CTA (src/notes.js).
+        const rich = notesFromEntities(show) ? (await notesEntities(db, show.id, e.guid)).get(e.guid) : null;
+        return { view: 'episode', show, env, e, people: rich?.people ?? people, sponsors: rich?.sponsors ?? sponsors, transcript };
       }
     }
   }

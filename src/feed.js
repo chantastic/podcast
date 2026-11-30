@@ -1,5 +1,6 @@
 import { esc, cdata } from './xml.js';
 import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks } from './urls.js';
+import { composeNotes } from './notes.js';
 import { transcriptMediaKey } from './transcripts.js';
 
 // RFC 2822 UTC, matching existing <lastBuildDate> style. HTTP Last-Modified uses GMT (toUTCString).
@@ -172,14 +173,16 @@ export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX) {
   return best + suffix;
 }
 
-function feedItemNotes(show, env, episode, html) {
-  return trimFeedHtml(cleanHtml(canonicalizeLinks(show, html)), episodeUrl(env, episode));
+// Same notes as the episode page (src/notes.js), then the feed-only cleanup and 4,000-character trim.
+function feedItemNotes(show, env, episode, html, entities) {
+  return trimFeedHtml(cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))), episodeUrl(env, episode));
 }
 
 
 // Builds the RSS 2.0 feed. Item GUIDs, pubDates, titles and durations are emitted verbatim
 // from the stored episode records; never regenerate them.
-export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
+// `entities` (Map guid -> { people, sponsors }) is only needed when the show renders notes from entities.
+export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {}) {
   const self = feedUrl(show, env);
   const eps = [...episodes].sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
   const showImg = imageUrl(show, env);
@@ -228,11 +231,11 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
     L.push('    <item>');
     L.push(`      <guid isPermaLink="${e.guidIsPermaLink ? 'true' : 'false'}">${esc(e.guid)}</guid>`);
     L.push(`      <title>${esc(e.title)}</title>`);
-    L.push(`      <description>${cdata(feedItemNotes(show, env, e, e.descriptionHtml))}</description>`);
+    L.push(`      <description>${cdata(feedItemNotes(show, env, e, e.descriptionHtml, entities))}</description>`);
     L.push(`      <pubDate>${esc(e.pubDate)}</pubDate>`);
     if (e.rssAuthor) L.push(`      <author>${esc(rssAuthor(e.rssAuthor))}</author>`);
     L.push(`      <link>${esc(episodeUrl(env, e))}</link>`);
-    if (e.contentHtml) L.push(`      <content:encoded>${cdata(feedItemNotes(show, env, e, e.contentHtml))}</content:encoded>`);
+    if (e.contentHtml) L.push(`      <content:encoded>${cdata(feedItemNotes(show, env, e, e.contentHtml, entities))}</content:encoded>`);
     L.push(`      <enclosure url="${esc(mediaUrl(env, e.audioKey))}" length="${e.audioBytes}" type="${esc(e.audioType)}"/>`);
     L.push(`      <itunes:title>${esc(e.itunesTitle || e.title)}</itunes:title>`);
     if (e.author) L.push(`      <itunes:author>${esc(e.author)}</itunes:author>`);

@@ -6,7 +6,8 @@ import { legacyQueryRedirect } from './redirects.js';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
 import { episodePath } from './urls.js';
 import { hasTimedSegments, renderWebVtt, renderSrt, transcriptMediaPath } from './transcripts.js';
-import { listPeople, listSponsors } from './entities.js';
+import { listPeople, listSponsors, notesEntities } from './entities.js';
+import { notesFromEntities } from './notes.js';
 
 const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
 
@@ -42,7 +43,8 @@ export async function handleEdge(request, bindings, ctx) {
     const eps = await listEpisodes(bindings.DB, show.id, { full: true });
     // lastBuildDate / Last-Modified follow the latest D1 or deploy change; ETag stays a hash of the body.
     const built = feedBuiltAt(show, eps, bindings.CF_VERSION_METADATA?.timestamp);
-    const xml = new TextEncoder().encode(buildFeed(show, env, eps, { lastBuildDate: built.rfc2822 }));
+    const entities = notesFromEntities(show) ? await notesEntities(bindings.DB, show.id) : undefined;
+    const xml = new TextEncoder().encode(buildFeed(show, env, eps, { lastBuildDate: built.rfc2822, entities }));
     const digest = await crypto.subtle.digest('SHA-256', xml);
     const etag = '"' + [...new Uint8Array(digest)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('') + '"';
     const headers = { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=900, must-revalidate', 'access-control-allow-origin': '*', etag, 'last-modified': built.httpDate, 'content-length': String(xml.byteLength) };
