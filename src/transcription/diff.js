@@ -83,7 +83,8 @@ function lev(a, b) {
   return v[b.length];
 }
 // Rough sound-alike key: ASR mishearings are rarely spelling-close ("Funny" for "Phani"), so compare these instead.
-export const phon = (w) => String(w).toLowerCase().replace(/[^a-z]/g, '').replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/c(?=[eiy])/g, 's').replace(/c/g, 'k')
+// "gh" and the w of "wr" are silent (right, write): without this, copyright and copy-on-write did not sound alike.
+export const phon = (w) => String(w).toLowerCase().replace(/[^a-z]/g, '').replace(/gh/g, '').replace(/wr/g, 'r').replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/c(?=[eiy])/g, 's').replace(/c/g, 'k')
   .replace(/z/g, 's').replace(/x/g, 'ks').replace(/w/g, 'v').replace(/q/g, 'k').replace(/[aeiouy]+/g, 'a').replace(/(.)\1+/g, '$1');
 export const sim = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
 // Does `oldWords` (array of words) sound like `term`? Same rule the over-correction check uses.

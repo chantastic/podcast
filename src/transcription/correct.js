@@ -26,7 +26,7 @@ import { buildDictionary, normaliseSegment } from './dictionary.js';
 export const PROMPT_VERSION = 'c2';
 // Bump when validateEdit's rules change. Part of the stage B cache key, not of the question put to the model, so a
 // validator change replays stored proposals instead of paying the model again.
-export const VALIDATOR_VERSION = 'v4';
+export const VALIDATOR_VERSION = 'v5';
 const round4 = (n) => Math.round(n * 10000) / 10000;
 
 // ---------- evidence ----------
@@ -176,7 +176,7 @@ export const COUNT_CHANGE = { maxOld: 12, maxNew: 6, maxGrowth: 2 };
 
 // One edit against the CURRENT text of its segment. Returns { ok, why } or { ok, at, replaced, tokens, changed }:
 // `replaced` are the transcript's tokens the edit covers, `tokens` what they become (transcript punctuation kept).
-export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictTokens = null, threshold, minModelKnowledge, soundsAlikeMin = null, dictionaryMin = null }) {
+export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictTokens = null, people = [], threshold, minModelKnowledge, soundsAlikeMin = null, dictionaryMin = null }) {
   const bad = (why, extra = {}) => ({ ok: false, why, ...extra });
   const s = segs[e.segment];
   if (!s) return bad('unknown segment');
@@ -191,6 +191,8 @@ export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictToke
   if (!hits.length) return bad('old text does not match the segment exactly');
   if (hits.length > 1) return bad('old text matches more than once in the segment');
   const at = hits[0], replaced = tokens.slice(at, at + oldT.length);
+  // A person the show has credited, on any episode: all the new words must come from ONE person's name.
+  const onePerson = (ws) => ws.length > 0 && people.some((p) => ws.every((w) => backedBy(p, w)));
   const words = s.words && s.words.length === tokens.length ? s.words.slice(at, at + oldT.length) : null;
   if (!['seed', 'notes', 'model-knowledge'].includes(e.source)) return bad(`unknown source ${e.source}`);
   const out = [], changed = [];
@@ -223,12 +225,12 @@ export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictToke
     // Allowed two ways: the new words are a name or term from the seeds or notes, or every word that goes was one
     // the recogniser was unsure of. "on to" -> "onto" is neither.
     const evidence = e.source === 'seed' ? seedTokens : e.source === 'notes' ? notesTokens : null;
-    const backed = !!evidence && fresh.length > 0 && fresh.some((t) => !isOrdinary(t, seedTokens, dictTokens)) && newCore.every((w) => backedBy(evidence, w));
+    const backed = fresh.length > 0 && fresh.some((t) => !isOrdinary(t, seedTokens, dictTokens)) && ((!!evidence && newCore.every((w) => backedBy(evidence, w))) || onePerson(newCore));
     const unsure = !!words && gone.length > 0 && gone.every((j) => isLow(words[j], threshold));
     if (!backed && !unsure) return bad(`${count} without seed or notes evidence or low-confidence words`);
   }
   const inDict = (w) => !!dictTokens && backedBy(dictTokens, w);
-  if (e.source === 'seed' && !newCore.every((w) => backedBy(seedTokens, w) || inDict(w))) return bad('source "seed" but the new words are not in the seed list');
+  if (e.source === 'seed' && !newCore.every((w) => backedBy(seedTokens, w) || inDict(w)) && !onePerson(newCore)) return bad('source "seed" but the new words are not in the seed list');
   if (e.source === 'notes' && !newCore.every((w) => backedBy(notesTokens, w))) return bad('source "notes" but the new words are not in the notes');
   const conf = Number(e.confidence);
   // Below the floor a model-knowledge edit gets through only by one of two lanes, both decided by code, not by the
@@ -243,7 +245,7 @@ export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictToke
     const olds = oldT.length === newT.length ? changed.map((i) => replaced[i]) : replaced, news = oldT.length === newT.length ? changed.map((i) => out[i]) : out;
     const alike = soundsAlike(olds, news.join(' '));
     const named = newCore.length > 0 && newCore.some((w) => !isOrdinary(w, seedTokens, dictTokens));
-    const evidenced = named && newCore.every((w) => backedBy(seedTokens, w) || backedBy(notesTokens, w));
+    const evidenced = named && (newCore.every((w) => backedBy(seedTokens, w) || backedBy(notesTokens, w)) || onePerson(newCore));
     if (alike && dictionaryMin != null && conf >= dictionaryMin && evidenced) lane = 'evidence';
     else if (alike && dictionaryMin != null && conf >= dictionaryMin && newCore.length && newCore.every(inDict)) lane = 'dictionary';
     else if (alike && soundsAlikeMin != null && conf >= soundsAlikeMin) lane = 'sounds-alike';
@@ -286,9 +288,10 @@ export async function correctionPlan(io, ctx, { slug, version, model, input }) {
   // cacheKey: the question plus how code judges the answer (validator version, lanes, dictionary).
   const proposalKey = await fingerprint({ stageA: { fingerprint: v.fingerprint, providerId: v.provider_id }, seeds, evidence, model, settings, rules: RULES, schema: OUTPUT_SCHEMA });
   const dictionary = buildDictionary(config.dictionary || []);
-  const validation = { validator: VALIDATOR_VERSION, soundsAlikeMin: c.soundsAlikeMinConfidence ?? null, dictionaryMin: c.dictionaryMinConfidence ?? null, dictionary: dictionary.key };
+  const people = await store.showPeople(io.db, show.id);
+  const validation = { validator: VALIDATOR_VERSION, people, soundsAlikeMin: c.soundsAlikeMinConfidence ?? null, dictionaryMin: c.dictionaryMinConfidence ?? null, dictionary: dictionary.key };
   const cacheKey = await fingerprint({ proposalKey, validation });
-  return { v, seeds, evidence, noteFixes, settings, proposalKey, cacheKey, dictionary, validation };
+  return { v, seeds, evidence, noteFixes, settings, proposalKey, cacheKey, dictionary, people, validation };
 }
 
 export const modelTag = (model) => String(model).replace(/[^a-z0-9.-]+/gi, '-').toLowerCase();
@@ -317,8 +320,12 @@ export async function estimateCorrection(io, ctx, plan, segs) {
   const chunks = chunkSegments(segs, plan.settings);
   let input = 0;
   for (const ch of chunks) input += chunkMessages({ segs, chunk: ch, seeds: plan.seeds, evidence: plan.evidence, threshold: c.lowConfidence }).reduce((a, x) => a + estTokens(x.content), 0);
-  const output = chunks.length * (c.estOutputTokensPerChunk || 4000);
-  return { chunks: chunks.length, inputTokens: input, outputTokens: output, usd: round4(tokenCostUsd(m, { input, output })) };
+  // Output: what this model actually wrote per input token on completed runs (with half again as margin), once there
+  // are three to go on; until then the configured guess per chunk. The guess put Opus at about three times its real cost.
+  const seen = await store.correctionUsage(io.db, ctx.show.id, plan.model);
+  const observed = seen.n >= 3;
+  const output = observed ? Math.ceil(input * (seen.output / seen.input) * 1.5) : chunks.length * (c.estOutputTokensPerChunk || 4000);
+  return { chunks: chunks.length, inputTokens: input, outputTokens: output, usd: round4(tokenCostUsd(m, { input, output })), basis: observed ? `observed (${seen.n} runs)` : 'configured' };
 }
 
 // Runs stage B for one episode (cached), returns the stored edit list document.
@@ -376,7 +383,7 @@ export async function runStageB(io, ctx, { slug, version, model, input, force = 
   // 2. Code judges the answer. Runs the same whether the answer is new or stored.
   const applied = [], rejected = [], listens = [];
   const seedTokens = evidenceTokens(plan.seeds), notesTokens = evidenceTokens([plan.evidence]);
-  const rules = { seedTokens, notesTokens, dictTokens: plan.dictionary.tokens, threshold: c.lowConfidence, minModelKnowledge: c.modelKnowledgeMinConfidence, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin };
+  const rules = { seedTokens, notesTokens, dictTokens: plan.dictionary.tokens, people: plan.people.map((n) => evidenceTokens([n])), threshold: c.lowConfidence, minModelKnowledge: c.modelKnowledgeMinConfidence, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin };
   for (const part of answer.chunks) {
     const chunk = chunks.find((ch) => ch.index === part.chunk);
     if (!chunk) continue;
@@ -400,7 +407,7 @@ export async function runStageB(io, ctx, { slug, version, model, input, force = 
   }
   const doc = { stage: 'B', slug, version: plan.v.version, stageA: { providerId: plan.v.provider_id, fingerprint: plan.v.fingerprint, r2: plan.v.r2_json_key }, model, gateway: c.gateway.name, settings: plan.settings, cacheKey: plan.cacheKey,
     seeds: plan.seeds, evidence: plan.evidence, estimate: est, usage, costUsd, runMs: Date.now() - t0, calls, applied, rejected, listens, createdAt: io.now().toISOString(),
-    validation: { validator: plan.validation.validator, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin, dictionaryTerms: plan.dictionary.terms.length }, ...(replay ? { replay } : {}) };
+    validation: { validator: plan.validation.validator, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin, dictionaryTerms: plan.dictionary.terms.length, showPeople: plan.people.length }, ...(replay ? { replay } : {}) };
   await io.media.put(r2Key, JSON.stringify(doc, null, 1), 'application/json; charset=utf-8');
   await store.finishCorrection(io.db, k, { status: 'completed', costUsd, inputTokens: usage.input, outputTokens: usage.output, runMs: doc.runMs, applied: applied.length, rejected: rejected.length, listens: listens.length, r2Key }, io.now());
   return { cached: false, replayed: !!replay, doc, plan };
