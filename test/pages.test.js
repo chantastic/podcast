@@ -23,7 +23,9 @@ const golden = (name, actual) => {
   if (process.env.UPDATE_FIXTURES) writeFileSync(fixture(name), actual);
   return readFileSync(fixture(name), 'utf8');
 };
-const norm = (s) => s.replace(/^<!DOCTYPE html>\n?/i, '<!doctype html>\n').replace(/&#39;/g, "'");
+// The client router's script is referenced by its path on the machine that renders (the build gives it a hashed
+// /_astro/ name); the path is replaced so the files are the same on every machine.
+const norm = (s) => s.replace(/^<!DOCTYPE html>\n?/i, '<!doctype html>\n').replace(/&#39;/g, "'").replace(/src="[^"]*ClientRouter\.astro[^"]*"/g, 'src="[client-router]"');
 
 const ORIGINS = { staging: 'https://podcast-host.chantastic.workers.dev', production: 'https://chantastic.fm' };
 let container;
