@@ -83,12 +83,15 @@ function lev(a, b) {
   return v[b.length];
 }
 const sim = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
+const tt0 = (t) => termTokens(t);
 const termTokens = (t) => String(t).split(/\s+/).map(norm).filter(Boolean);
 const squash = (xs) => xs.join('').replace(/[^\p{L}\p{N}]/gu, '');
 
 // Occurrences of a term: exact (normalised token match) and near (fuzzy >= 0.7 on the squashed window, n-1..n+1 tokens).
-export function findTerm(tokens, term) {
+export function findTerm(tokens, term, { dict } = {}) {
   const tt = termTokens(term), target = squash(tt), n = tt.length;
+  const isDomain = /\.[a-z]{2,}$/i.test(term);
+  const minSim = n === 1 ? 0.75 : 0.7;
   const exact = [], near = [], taken = new Uint8Array(tokens.length);
   for (let i = 0; i < tokens.length; i++) {
     let len = 0;
@@ -104,8 +107,11 @@ export function findTerm(tokens, term) {
       if (w.length < len || taken.subarray(i, i + len).some(Boolean)) continue;
       // windows start on a word that itself resembles the term's first word (not "in Immer", "on a")
       if (sim(w[0].n.replace(/[^\p{L}\p{N}]/gu, ''), tt[0].replace(/[^\p{L}\p{N}]/gu, '')) < 0.5 && sim(squash([w[0].n]), target) < 0.6) continue;
+      // ordinary words ("than I") are not a near miss; a domain's near miss must look like a domain
+      if (dict && w.every((x) => inDict(dict, x.n))) continue;
+      if (isDomain && !w.some((x) => /\w\.\w/.test(x.w))) continue;
       const s = sim(squash(w.map((x) => x.n)), target);
-      if (s >= 0.7 && (!best || s > best.s)) best = { i, len, s };
+      if (s >= minSim && (!best || s > best.s)) best = { i, len, s };
     }
     if (best) { near.push(best); i += best.len - 1; }
   }
@@ -131,9 +137,17 @@ export function timeLiveTokens(A, liveRaw) {
   return { tokens: A, exactTimes: true };
 }
 
+// Dictionary check that tolerates contractions and hyphenation ("they're", "low-dash").
+const FILLERS = new Set(['hmm', 'mm', 'mm-hmm', 'mhm', 'uh', 'um', 'uh-huh', 'yeah', 'yep', 'wow', 'oh', 'ah', 'okay', 'ok']);
+export function inDict(dict, n) {
+  if (FILLERS.has(n)) return true;
+  const base = n.replace(/'(s|re|ve|ll|d|m|t)$/, '').replace(/n't$/, '');
+  return dict.has(n) || dict.has(base) || (base.includes('-') && base.split('-').filter(Boolean).every((x) => dict.has(x)));
+}
+
 const text = (T, i0, i1) => T.slice(i0, i1).map((t) => t.w).join(' ');
-const isProper = (t, prev) => /^\p{Lu}/u.test(t.w) && t.n !== 'i' && !/^i'/.test(t.n) && prev && !/[.!?]$/.test(prev.w);
-const domainish = (t) => /\.[a-z]{2,}$/i.test(t.w.replace(/[^\w.]+$/, ''));
+const isProper = (t, prev, dict) => /^\p{Lu}/u.test(t.w) && t.n !== 'i' && !/^i'/.test(t.n) && !!prev && !/[.!?]$/.test(prev.w.replace(/["'”’)\]]+$/, '')) && !inDict(dict, t.n);
+const domainish = (t) => /\w\.[a-z]{2,}(\/\S*)?$/i.test(t.w.replace(/[^\w/]+$/, ''));
 
 // expected: [{ term, why }]. keyterms: the version's hint list. dict: Set of ordinary English words (lowercase).
 export function compare({ live, liveRaw, draft, keyterms = [], expected = [], dict = new Set(), context = 6 }) {
@@ -142,7 +156,8 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
   const ops = align(A, B);
   const { aToB, bToA } = indexMaps(ops, A.length, B.length);
   const kt = keyterms.map((t) => ({ term: t, toks: termTokens(t) })).filter((k) => k.toks.length);
-  const ktWords = new Set(kt.flatMap((k) => k.toks));
+  const ktAll = new Set(kt.flatMap((k) => k.toks));
+  const ktWords = new Set([...ktAll].filter((w) => !inDict(dict, w)));
   // key terms that overlap the changed span [i0, i1) (a term may extend past it: "Funny Raju" -> "Phani Raju")
   const hasTerm = (T, i0, i1) => (i0 === i1 ? [] : kt.filter((k) => {
     for (let i = Math.max(0, i0 - k.toks.length + 1); i < i1; i++) if (k.toks.every((x, j) => T[i + j]?.n === x)) return true;
@@ -156,15 +171,27 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
     removed += a1 - a0; added += b1 - b0;
     const oldTerms = hasTerm(A, a0, a1), newTerms = hasTerm(B, b0, b1);
     const gained = newTerms.filter((t) => !oldTerms.includes(t)), lost = oldTerms.filter((t) => !newTerms.includes(t));
-    const proper = [...A.slice(a0, a1).map((t, k) => isProper(t, A[a0 + k - 1]) || domainish(t) || ktWords.has(t.n)), ...B.slice(b0, b1).map((t, k) => isProper(t, B[b0 + k - 1]) || domainish(t) || ktWords.has(t.n))].some(Boolean);
     const oldWords = A.slice(a0, a1), newWords = B.slice(b0, b1);
-    const unknownNew = newWords.filter((t) => !dict.has(t.n.replace(/'s$/, '')) && !ktWords.has(t.n) && !/^\d/.test(t.n));
-    const oldAllGood = oldWords.length > 0 && oldWords.every((t) => dict.has(t.n.replace(/'s$/, '')) || ktWords.has(t.n) || /^\d/.test(t.n));
+    const oldProper = oldWords.filter((t, k) => isProper(t, A[a0 + k - 1], dict) || domainish(t));
+    const newProper = newWords.filter((t, k) => isProper(t, B[b0 + k - 1], dict) || domainish(t));
+    const proper = oldProper.length || newProper.length || [...oldWords, ...newWords].some((t) => ktWords.has(t.n));
+    const good = (t) => inDict(dict, t.n) || ktWords.has(t.n) || /^\d/.test(t.n);
+    const unknownNew = newWords.filter((t) => !good(t));
+    const oldAllGood = oldWords.length > 0 && oldWords.every(good);
+    const oldNames = oldProper.filter((t) => !ktWords.has(t.n) && !domainish(t));
+    // a gained term that sounds like what live had is a fix ("Fanny Razu" -> "Phani Raju"); one that does not
+    // ("Mendix" -> "MobX") may be the hint overreaching and needs an ear
+    const alike = gained.some((g) => sim(squash(oldWords.map((t) => t.n)), squash(termTokens(g))) >= 0.5 || oldWords.some((t) => tt0(g).some((x) => sim(t.n, x) >= 0.4)));
     let kind = 'other';
     if (lost.length && !gained.length) kind = 'regression:term-lost';
+    else if (gained.length && oldWords.some(domainish) && !gained.some((g) => oldWords.some((t) => t.n === norm(g)))) kind = 'review:hint-replaced-domain';
+    else if (gained.length && oldNames.length && !alike) kind = 'review:hint-replaced-name';
     else if (gained.length) kind = 'term-gained';
+    else if (oldNames.length && newWords.length && newWords.every((t) => inDict(dict, t.n) && !ktAll.has(t.n))) kind = 'regression?:name-lost';
+    else if (oldNames.length && newWords.some((t) => ktWords.has(t.n))) kind = oldNames.some((o) => newWords.some((t) => sim(o.n, t.n) >= 0.4)) ? 'name/term' : 'review:hint-replaced-name';
+    else if (oldWords.some(domainish) && newWords.some(domainish)) kind = 'review:domain-changed';
     else if (proper) kind = 'name/term';
-    if (kind === 'other' || kind === 'name/term') { if (oldAllGood && unknownNew.length) kind = kind === 'name/term' ? 'regression?:name/term' : 'regression?:garbled'; }
+    if ((kind === 'other' || kind === 'name/term') && oldAllGood && unknownNew.length) kind = kind === 'name/term' ? 'regression?:name/term' : 'regression?:garbled';
     changes.push({
       kind, gained, lost,
       draftMs: b0 < B.length ? B[Math.min(b0, B.length - 1)].ms : null,
@@ -177,7 +204,7 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
   }
   // Expected fixes: counts in each version, every occurrence side by side, verdict.
   const fixes = expected.map(({ term, why }) => {
-    const o = findTerm(A, term), n = findTerm(B, term);
+    const o = findTerm(A, term, { dict }), n = findTerm(B, term, { dict });
     const at = (T, x) => ({ ms: T[x.i].ms, text: text(T, x.i, x.i + x.len) });
     // what the other version says at the same spot (through the alignment)
     const other = (T, j, len) => text(T, Math.max(0, j - 1), Math.min(T.length, j + len + 1));
@@ -186,7 +213,8 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
       ...n.near.map((x) => ({ where: 'draft', match: `near ${Math.round(x.s * 100)}%`, ...at(B, x), otherMs: A[bToA[x.i]]?.ms, other: other(A, bToA[x.i], x.len) })),
       ...o.exact.map((x) => ({ where: 'live', match: 'exact', ...at(A, x), otherMs: B[aToB[x.i]]?.ms, other: other(B, aToB[x.i], x.len) })),
       ...o.near.map((x) => ({ where: 'live', match: `near ${Math.round(x.s * 100)}%`, ...at(A, x), otherMs: B[aToB[x.i]]?.ms, other: other(B, aToB[x.i], x.len) })),
-    ].sort((x, y) => x.ms - y.ms);
+    ].filter((x, _, all) => x.where === 'draft' || !all.some((d) => d.where === 'draft' && d.otherMs != null && Math.abs(d.otherMs - x.ms) < 2000))
+      .sort((x, y) => x.ms - y.ms);
     const verdict = !n.exact.length ? (o.exact.length ? 'REGRESSED' : 'not landed')
       : n.near.length ? 'partly landed' : n.exact.length >= o.exact.length ? 'landed' : 'partly landed';
     return { term, why, live: { exact: o.exact.length, near: o.near.length }, draft: { exact: n.exact.length, near: n.near.length }, verdict, occurrences };
@@ -197,6 +225,7 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
     words: { live: A.length, draft: B.length, removed, added, changedHunks: changes.length, casingOrPunctuationOnly: casing, diffRate: Math.round(((removed + added) / 2 / Math.max(1, A.length)) * 1000) / 10 },
     fixes, changes,
     nameTermChanges: changes.filter((c) => c.kind !== 'other' && c.kind !== 'regression?:garbled'),
+    review: changes.filter((c) => c.kind.startsWith('review:')),
     regressions: [...by('regression:'), ...by('regression?')].sort((x, y) => (x.draftMs ?? 0) - (y.draftMs ?? 0)),
   };
 }

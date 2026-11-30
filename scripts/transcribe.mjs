@@ -61,7 +61,8 @@ async function seeds(args) {
     show: ctx.show.id, generatedFrom: args.from || 'data', glossary: ctx.config.glossary,
     episodes: rows.map((r) => ({ number: r.number, slug: r.slug, title: r.title, prompt: r.prompt, keyterms: r.terms.map((t) => ({ term: t.term, sources: t.sources })) })),
   };
-  writeFileSync(new URL(`${base}.json`, root), JSON.stringify(json, null, 1) + '\n');
+  // one key term per line
+  writeFileSync(new URL(`${base}.json`, root), JSON.stringify(json, null, 1).replace(/\{\n\s+"term": ("(?:[^"\\]|\\.)*"),\n\s+"sources": \[\n((?:\s+"(?:[^"\\]|\\.)*",?\n)+)\s+\]\n\s+\}/g, (_, t, src) => `{ "term": ${t}, "sources": [${src.trim().split(/,?\n\s*/).join(', ')}] }`).replace(/\[\n\s+("[^\n]*",?\n\s+)*"[^\n]*"\n\s+\]/g, (m) => m.replace(/\n\s+/g, ' ')) + '\n');
   const aliases = new Map();
   for (const r of rows) for (const a of r.aliases) aliases.set(`${a.person}|${a.alias}`, a);
   const conflicts = new Map();
@@ -140,7 +141,7 @@ async function diff(args) {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, `${slug}.v${v.version}.diff.json`), JSON.stringify(report, null, 1));
   writeFileSync(join(dir, `${slug}.v${v.version}.diff.md`), renderReport(report));
-  console.log(JSON.stringify({ slug, version: v.version, words: r.words, fixes: r.fixes.map((f) => ({ term: f.term, live: f.live, draft: f.draft, verdict: f.verdict })), nameTermChanges: r.nameTermChanges.length, regressions: r.regressions.length, files: [join(dir, `${slug}.v${v.version}.diff.md`), join(dir, `${slug}.v${v.version}.diff.json`)] }, null, 1));
+  console.log(JSON.stringify({ slug, version: v.version, words: r.words, fixes: r.fixes.map((f) => ({ term: f.term, live: f.live, draft: f.draft, verdict: f.verdict })), nameTermChanges: r.nameTermChanges.length, review: r.review.length, regressions: r.regressions.length, files: [join(dir, `${slug}.v${v.version}.diff.md`), join(dir, `${slug}.v${v.version}.diff.json`)] }, null, 1));
 }
 
 const cell = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
@@ -152,7 +153,8 @@ export function renderReport(r) {
     '## Word counts', '', '| | |', '|---|---|',
     `| Words live / draft | ${w.live} / ${w.draft} |`, `| Changed spans | ${w.changedHunks} |`, `| Words removed from live / added in draft | ${w.removed} / ${w.added} |`,
     `| Word difference rate (avg of removed+added ÷ live words) | ${w.diffRate}% |`, `| Same word, casing/punctuation only | ${w.casingOrPunctuationOnly} |`,
-    `| Name/term changes | ${r.nameTermChanges.length} |`, `| Regressions (definite / possible) | ${r.regressions.filter((x) => x.kind.startsWith('regression:')).length} / ${r.regressions.filter((x) => x.kind.startsWith('regression?')).length} |`, '',
+    `| Name/term changes | ${r.nameTermChanges.length} |`, `| Regressions (definite / possible) | ${r.regressions.filter((x) => x.kind.startsWith('regression:')).length} / ${r.regressions.filter((x) => x.kind.startsWith('regression?')).length} |`,
+    `| Needs ear review (a hint replaced a different name/domain) | ${(r.review || []).length} |`, '',
     '## Expected fixes', '', '| Term | Live exact (near) | Draft exact (near) | Verdict |', '|---|---|---|---|',
     ...r.fixes.map((f) => `| ${cell(f.term)} | ${f.live.exact} (${f.live.near}) | ${f.draft.exact} (${f.draft.near}) | **${f.verdict}** |`), ''];
   for (const f of r.fixes) {
@@ -167,7 +169,11 @@ export function renderReport(r) {
   }
   L.push('## Name/term changes (every one)', '', '| Draft time | Live time | Live (old) | Draft (new) | Kind | Words −/+ |', '|---|---|---|---|---|---|');
   for (const c of r.nameTermChanges) L.push(`| ${ts(c.draftMs)} | ${ts(c.liveMs)} | ${cell(c.liveContext)} | ${cell(c.draftContext)} | ${c.kind}${c.gained.length ? ` +${c.gained.join(', ')}` : ''}${c.lost.length ? ` −${c.lost.join(', ')}` : ''} | ${c.words.removed}/${c.words.added} |`);
-  L.push('', '## Regressions', '', 'Definite: a key term in live is gone in the draft at that spot. Possible: live words were all ordinary dictionary words or key terms and the draft has a word that is neither (review by ear).', '',
+  L.push('', '## Needs ear review', '', 'A key term in the draft replaced a different name or domain that live had. Either a fix or the hint overreaching (e.g. a sponsor domain replacing a spoken vanity URL).', '',
+    '| Draft time | Live time | Live (old) | Draft (new) | Kind |', '|---|---|---|---|---|');
+  for (const c of r.review || []) L.push(`| ${ts(c.draftMs)} | ${ts(c.liveMs)} | ${cell(c.liveContext)} | ${cell(c.draftContext)} | ${c.kind} |`);
+  if (!(r.review || []).length) L.push('| — | — | none | | |');
+  L.push('', '## Regressions', '', 'Definite: a key term in live is gone in the draft at that spot. Possible: a name in live became ordinary words, or live words were all dictionary words/key terms and the draft has a word that is neither (review by ear).', '',
     '| Draft time | Live time | Live (old) | Draft (new) | Kind |', '|---|---|---|---|---|');
   for (const c of r.regressions) L.push(`| ${ts(c.draftMs)} | ${ts(c.liveMs)} | ${cell(c.liveContext)} | ${cell(c.draftContext)} | ${c.kind} |`);
   if (!r.regressions.length) L.push('| — | — | none found | | |');

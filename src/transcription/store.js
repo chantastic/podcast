@@ -19,10 +19,11 @@ export async function nextVersion(db, showId, slug) {
   return Number(r?.v || 1);
 }
 
-// Spend this calendar month (UTC): every attempt that reached the provider, at its actual cost when known.
+// Spend this calendar month (UTC): every attempt that reached the provider, at its actual cost when known. Attempts the
+// provider itself failed ('provider: ...', e.g. audio it could not download) are not billed and not counted.
 export async function monthSpendUsd(db, now) {
   const month = iso(now).slice(0, 7);
-  const [r] = await db.all("SELECT COALESCE(SUM(COALESCE(cost_usd, cost_estimate_usd)), 0) AS usd FROM transcript_versions WHERE provider_id IS NOT NULL AND substr(created_at, 1, 7) = ?", [month]);
+  const [r] = await db.all("SELECT COALESCE(SUM(COALESCE(cost_usd, cost_estimate_usd)), 0) AS usd FROM transcript_versions WHERE provider_id IS NOT NULL AND NOT (status = 'failed' AND error LIKE 'provider: %') AND substr(created_at, 1, 7) = ?", [month]);
   return Number(r?.usd || 0);
 }
 

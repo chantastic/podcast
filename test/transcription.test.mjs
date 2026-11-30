@@ -191,6 +191,8 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     h.results.set('tx2', { id: 'tx2', status: 'error', error: 'Download error, unable to download' });
     assert.equal((await syncRun(h.io, h.ctx, {})).results[0].status, 'failed');
     assert.match(h.db.prepare('SELECT error FROM transcript_versions WHERE version = 2').get().error, /Download error/);
+    const spent = (await submitRun(h.io, h.ctx, { episodes: [61], dryRun: true, force: true })).monthSpentUsd;
+    assert.equal(spent, estimateUsd(2914, config.pricing), 'the store failure (v1, billed) counts; the provider failure (v2) does not');
     // 'audio' sends a URL that does not exist
     const h2 = harness();
     await submitRun(h2.io, h2.ctx, { episodes: [61], forceFailure: 'audio' });
@@ -238,6 +240,14 @@ describe('speakers and comparison', () => {
     assert.match(md, /\| Phani Raju \| 0 \(0\) \| 1 \(0\) \| \*\*landed\*\* \|/);
     assert.match(md, /## Regressions/);
   });
+});
+
+test('compare: hint overreach and lost names are flagged for review', () => {
+  const live = { segments: [{ start_ms: 0, end_ms: 9000, speaker: 'A', speaker_name: 'H', text: 'I work at Mendix today. It was a Packt book. Visit reactpodcast.com/67 now.' }] };
+  const words = 'I work at MobX today. It was a Packed book. Visit reactpodcast.infinite.red now.'.split(' ').map((text, i) => ({ text, start: i * 500 }));
+  const r = compare({ live, draft: { words }, keyterms: ['MobX', 'reactpodcast.infinite.red'], dict: new Set(['i', 'work', 'at', 'today', 'it', 'was', 'a', 'packed', 'book', 'visit', 'now']) });
+  assert.deepEqual(r.changes.map((c) => [c.live, c.draft, c.kind]), [['Mendix', 'MobX', 'review:hint-replaced-name'], ['Packt', 'Packed', 'regression?:name-lost'], ['reactpodcast.com/67', 'reactpodcast.infinite.red', 'review:hint-replaced-domain']]);
+  assert.equal(r.review.length, 2);
 });
 
 describe('CLI helpers and registry', () => {
