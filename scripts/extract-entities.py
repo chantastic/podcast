@@ -261,13 +261,19 @@ for x in ov.get('notSponsors', []):
 # person photos (data/<show>/person-photos.json): { key } of the R2 copy in the show's media + source profile;
 # exclude = linked profiles a human ruled out as photo sources (e.g. a reused X handle), honoured by the refresh job
 photos = json.load(open(D / 'person-photos.json'))['people'] if (D / 'person-photos.json').exists() else {}
+# alias kinds (entities-overrides.json aliasKinds): spoken | former_name are transcription key terms; typo | variant are not
+alias_kinds = {k: v for k, v in ov.get('aliasKinds', {}).items() if not k.startswith('_')}
+for _s, _m in alias_kinds.items():
+    for _a, _k in _m.items():
+        assert _k in ('spoken', 'former_name', 'typo', 'variant'), (_s, _a, _k)
 out = {
     'source': {'archive': str(notes_path), 'guests': f'data/{show}/guests.json', 'overrides': f'data/{show}/entities-overrides.json'},
     'people': [{'slug': s, 'name': p['name'], 'aliases': sorted(p['aliases']),
                 'links': {k: v[1] for k, v in sorted(links.get(s, {}).items())},
                 **({'profileLinks': ov['profileLinks'][s]} if ov.get('profileLinks', {}).get(s) else {}),
                 **({'image': {k: photos[s][k] for k in ('key', 'source')}} if photos.get(s, {}).get('key') else {}),
-                **({'photoExclude': photos[s]['exclude']} if photos.get(s, {}).get('exclude') else {})} for s, p in sorted(people.items())],
+                **({'photoExclude': photos[s]['exclude']} if photos.get(s, {}).get('exclude') else {}),
+                **({'aliasKinds': {al: alias_kinds[s][al] for al in sorted(p['aliases']) if al in alias_kinds.get(s, {})}} if any(al in alias_kinds.get(s, {}) for al in p['aliases']) else {})} for s, p in sorted(people.items())],
     'episodePeople': rels,
     'sponsors': sorted(sponsors.values(), key=lambda s: s['slug']),
     'episodeSponsors': srels,

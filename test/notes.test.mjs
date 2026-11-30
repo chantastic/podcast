@@ -147,7 +147,7 @@ function db(upTo) {
   const d = new DatabaseSync(':memory:');
   d.exec('PRAGMA foreign_keys = ON;');
   for (const f of migrations.filter((f) => f <= upTo)) d.exec(readFileSync(new URL(`migrations/${f}`, root), 'utf8'));
-  const entitiesSql = seed('seed-entities.py').split('\n').filter((l) => upTo >= '0006' || !l.startsWith('UPDATE people SET image_')).join('\n');
+  const entitiesSql = seed('seed-entities.py').split('\n').filter((l) => (upTo >= '0006' || !l.startsWith('UPDATE people SET image_')) && (upTo >= '0007' || !l.startsWith('UPDATE person_aliases SET kind'))).join('\n');
   if (upTo >= '0005') d.exec(entitiesSql);
   else {
     // A pre-0005 database: today's entities minus what only exists from 0005 on (profile links, sponsor CTAs).
@@ -217,4 +217,16 @@ test('0006 only adds nullable people.image_* columns', () => {
   const sql = readFileSync(new URL('migrations/0006_person_images.sql', root), 'utf8').replace(/--.*$/gm, '');
   const stmts = sql.split(';').map((x) => x.trim()).filter(Boolean);
   assert.deepEqual(stmts, ['ALTER TABLE people ADD COLUMN image_key TEXT', 'ALTER TABLE people ADD COLUMN image_source TEXT', 'ALTER TABLE people ADD COLUMN image_exclude TEXT']);
+});
+
+test('0007 is additive: a nullable person_aliases.kind and the transcript_versions table, no triggers', () => {
+  const sql = readFileSync(new URL('migrations/0007_transcript_versions.sql', root), 'utf8').replace(/--.*$/gm, '');
+  const stmts = sql.split(';').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  assert.ok(stmts.every((x) => /^(ALTER TABLE person_aliases ADD COLUMN kind TEXT CHECK|CREATE TABLE IF NOT EXISTS transcript_versions|CREATE (UNIQUE )?INDEX IF NOT EXISTS transcript_versions_)/.test(x)), stmts.join('\n'));
+  assert.ok(!/\b(TRIGGER|UPDATE|DELETE|DROP|INSERT)\b/i.test(sql));
+  // seeding fills kinds; a pre-0007 seed skips them; every row and column that existed before is unchanged
+  const before = db('0006~'), after = db('0007~');
+  const tables = ['episodes', 'people', 'person_links', 'episode_people', 'sponsors', 'episode_sponsors', 'transcripts'];
+  assert.deepEqual(dump(after, tables), dump(before, tables));
+  assert.deepEqual(after.prepare("SELECT alias, kind FROM person_aliases WHERE person_slug IN ('emma-bostian', 'phani-raju') ORDER BY alias").all().map((r) => ({ ...r })), [{ alias: 'Emma Wedekind', kind: 'former_name' }, { alias: 'Rajuyn', kind: 'typo' }]);
 });

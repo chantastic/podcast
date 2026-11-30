@@ -188,6 +188,29 @@ describe('/_jobs (on-demand jobs, src/jobs/http.js)', () => {
     const withToken = Object.assign(Object.create(bindings), { JOBS_TOKEN: 'sekrit' });
     expect((await at('https://chantastic.fm/_jobs/person-photos', { method: 'POST' }, withToken)).status).toBe(401);
     const list = await at('https://chantastic.fm/_jobs', { headers: { authorization: 'Bearer sekrit' } }, withToken);
-    expect((await list.json()).jobs).toEqual([expect.objectContaining({ name: 'person-photos', cron: null })]);
+    expect((await list.json()).jobs).toEqual([
+      expect.objectContaining({ name: 'person-photos', cron: null }),
+      expect.objectContaining({ name: 'transcribe', cron: null }),
+      expect.objectContaining({ name: 'transcribe-sync', cron: null }),
+    ]);
+  });
+});
+
+describe('/_hooks/assemblyai (transcription webhook, src/jobs/transcribe.js)', () => {
+  test('does not exist while TRANSCRIBE_WEBHOOK_SECRET is unset, and needs the secret header when it is', async () => {
+    const at = (init, b = bindings) => handleEdge(new Request('https://chantastic.fm/_hooks/assemblyai', init), b, { waitUntil() {} });
+    expect((await at({ method: 'POST', body: '{}' })).status).toBe(404);
+    const withSecret = Object.assign(Object.create(bindings), { TRANSCRIBE_WEBHOOK_SECRET: 'hook' });
+    expect((await at({ method: 'POST', body: '{"transcript_id":"x"}' }, withSecret)).status).toBe(401);
+    expect((await at({ method: 'POST', body: '{"transcript_id":"x"}', headers: { 'x-webhook-secret': 'nope' } }, withSecret)).status).toBe(401);
+    expect((await at({ method: 'GET' }, withSecret)).status).toBe(405);
+    expect((await at({ method: 'POST', body: 'not json', headers: { 'x-webhook-secret': 'hook' } }, withSecret)).status).toBe(400);
+  });
+  test('the show transcription settings load in the Worker bundle', async () => {
+    const { showContext } = await import('../src/jobs/transcribe.js');
+    const { show, config } = await showContext();
+    expect(show.id).toBe('reactpodcast');
+    expect(config.speechModel).toBe('assemblyai-stt-3-7');
+    expect(config.caps.runUsd).toBeGreaterThan(0);
   });
 });

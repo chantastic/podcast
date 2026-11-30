@@ -1,0 +1,21 @@
+{
+  "_comment": "Transcript re-runs (src/transcription, src/jobs/transcribe.js, scripts/transcribe.mjs). Show-specific settings only; the code is show-agnostic. pricing is USD per hour of audio from the provider's public page (re-check before a full run); caps stop a run before submitting anything over them.",
+  "provider": "assemblyai",
+  "speechModel": "assemblyai-stt-3-7",
+  "speakerLabels": true,
+  "contextName": "React Podcast",
+  "promptSummaryWords": 60,
+  "glossary": [
+    "React", "React Native", "React Hooks", "JSX", "JavaScript", "TypeScript", "Node.js", "npm", "Yarn", "webpack", "Babel",
+    "ESLint", "Prettier", "Jest", "Cypress", "Storybook", "Redux", "MobX", "GraphQL", "Apollo", "Relay", "Next.js",
+    "Gatsby", "Remix", "Vercel", "Netlify", "CodeSandbox", "egghead", "styled-components", "CSS-in-JS", "Suspense",
+    "Concurrent Mode", "Vue", "Svelte", "Angular", "Ember", "Elm", "ReasonML", "Flow", "Deno", "JAMstack", "Chantastic",
+    "React Podcast", "React Router", "Reach Router", "Michael Jackson"
+  ],
+  "caps": { "runUsd": 2.0, "monthUsd": 10.0, "maxEpisodesPerRun": 5 },
+  "pricing": {
+    "source": "https://www.assemblyai.com/pricing",
+    "asOf": "2026-11-29",
+    "usdPerHour": { "model": 0.21, "speakerLabels": 0.02, "keyterms": 0.05, "prompt": 0.05 }
+  }
+}
