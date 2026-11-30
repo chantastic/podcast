@@ -119,8 +119,22 @@ documentation</a></li>
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   }
+  // A link that leaves the page for good would stop the audio: another site, the feed, a media file. Those open in a
+  // new tab. Only done here, in script: without scripts there is no bar to protect, and links behave as usual.
+  function outward() {
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.hasAttribute('download') || a.target) return;
+      var away = a.host !== location.host || a.hasAttribute('data-astro-reload') || /^\/media\//.test(a.pathname) || /\.(xml|vtt|srt|json|mp3|mp4)$/.test(a.pathname);
+      if (!away || !/^https?:$/.test(a.protocol)) return;
+      a.target = '_blank';
+      var rel = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
+      if (rel.indexOf('noopener') < 0) rel.push('noopener');
+      a.setAttribute('rel', rel.join(' '));
+    });
+  }
   // Runs on first load and after every in-site navigation.
   function enhance() {
+    outward();
     document.querySelectorAll('button[data-play]').forEach(function (btn) {
       btn.hidden = false;
       var own = btn.previousElementSibling;
@@ -130,20 +144,29 @@ documentation</a></li>
     var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
     if (s != null && btn) load(fromButton(btn), s); // a link to a moment in this episode: cue it, do not autoplay
   }
+  // A timestamp in a transcript: move this episode to that moment and play (the click is the user's gesture).
+  // Handled on the click itself: the client router changes the address for same-page links without a hashchange event.
+  var handled = '';
+  function jump(hash) {
+    var s = seconds(hash), btn = document.querySelector('button[data-play][data-seek]');
+    if (s == null || !btn) return false;
+    handled = hash;
+    setTimeout(function () { handled = ''; }, 500);
+    load(fromButton(btn), s);
+    audio().play().catch(function () {});
+    return true;
+  }
   document.addEventListener('click', function (ev) {
+    var link = ev.target.closest && ev.target.closest('a[href*="#t="]');
+    if (link && link.pathname === location.pathname && link.host === location.host) { jump(link.hash); return; }
     var btn = ev.target.closest && ev.target.closest('button[data-play]');
     if (!btn) return;
     var a = audio(), same = current && current.src === btn.dataset.src;
     load(fromButton(btn));
     if (same && !a.paused) a.pause(); else a.play().catch(function () {});
   });
-  // A timestamp in a transcript: move this episode to that moment and play (the click is the user's gesture).
-  window.addEventListener('hashchange', function () {
-    var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
-    if (s == null || !btn) return;
-    load(fromButton(btn), s);
-    audio().play().catch(function () {});
-  });
+  // The address bar edited by hand, or back and forward between two moments on the same page.
+  window.addEventListener('hashchange', function () { if (location.hash !== handled) jump(location.hash); });
   function wire() {
     var a = audio();
     if (!a || a.__wired) return;
