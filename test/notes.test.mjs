@@ -151,7 +151,7 @@ function db(upTo) {
   if (upTo >= '0005') d.exec(entitiesSql);
   else {
     // A pre-0005 database: today's entities minus what only exists from 0005 on (profile links, sponsor CTAs).
-    d.exec(entitiesSql.split('\n').filter((l) => !l.startsWith('INSERT INTO person_profile_links'))
+    d.exec(entitiesSql.split('\n').filter((l) => !l.startsWith('INSERT INTO person_profile_links') && !l.startsWith('INSERT INTO episode_terms'))
       .map((l) => l.replace(/^INSERT INTO sponsors \(slug, name, url, cta, cta_url\) VALUES \(('(?:[^']|'')*'), ('(?:[^']|'')*'), ('(?:[^']|'')*'|NULL), .*$/, 'INSERT INTO sponsors (slug, name, url) VALUES ($1, $2, $3);')).join('\n'));
   }
   d.exec(seed('seed-d1.py'));
@@ -229,4 +229,10 @@ test('0007 is additive: a nullable person_aliases.kind and the transcript_versio
   const tables = ['episodes', 'people', 'person_links', 'episode_people', 'sponsors', 'episode_sponsors', 'transcripts'];
   assert.deepEqual(dump(after, tables), dump(before, tables));
   assert.deepEqual(after.prepare("SELECT alias, kind FROM person_aliases WHERE person_slug IN ('emma-bostian', 'phani-raju') ORDER BY alias").all().map((r) => ({ ...r })), [{ alias: 'Emma Wedekind', kind: 'former_name' }, { alias: 'Rajuyn', kind: 'typo' }]);
+});
+
+test('0008 only adds transcripts.hand_edited (default 0) and hand_edit_note', () => {
+  const sql = readFileSync(new URL('migrations/0008_transcripts_hand_edited.sql', root), 'utf8').replace(/--.*$/gm, '');
+  const stmts = sql.split(';').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  assert.deepEqual(stmts, ['ALTER TABLE transcripts ADD COLUMN hand_edited INTEGER NOT NULL DEFAULT 0 CHECK (hand_edited IN (0, 1))', 'ALTER TABLE transcripts ADD COLUMN hand_edit_note TEXT']);
 });

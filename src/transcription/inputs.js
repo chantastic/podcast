@@ -2,7 +2,7 @@
 // committed JSON (scripts/transcribe.mjs seeds --from data, for review before seeding):
 //   { episode: { number, slug, guid, title, summary, notesHtml, audioKey, audioBytes, durationSeconds },
 //     people: [{ slug, name, role, aliases: [{ alias, kind }], links: { x, github, website } }],
-//     sponsors: [{ slug, name, url }], episodeTerms: [string] }
+//     sponsors: [{ slug, name, url, cta, cta_url }], episodeTerms: [string] }
 // `db` is anything with all(sql, params) -> rows (src/transcription/io.js wraps D1 and the wrangler CLI).
 
 const EPISODE_COLS = 'number, slug, guid, title, summary, content_html, audio_key, audio_bytes, duration_seconds';
@@ -23,7 +23,7 @@ export async function loadInputsD1(db, showId, numbers) {
   const aliases = slugs.length ? await db.all(`SELECT person_slug, alias, kind FROM person_aliases WHERE person_slug IN (${inList(slugs)}) ORDER BY alias`, slugs) : [];
   const links = slugs.length ? await db.all(`SELECT person_slug, kind, url FROM person_links WHERE person_slug IN (${inList(slugs)})`, slugs) : [];
   const sponsors = await db.all(
-    `SELECT es.episode_guid, s.slug, s.name, s.url FROM episode_sponsors es JOIN sponsors s ON s.slug = es.sponsor_slug
+    `SELECT es.episode_guid, s.slug, s.name, s.url, s.cta, s.cta_url FROM episode_sponsors es JOIN sponsors s ON s.slug = es.sponsor_slug
       WHERE es.show_id = ? AND es.episode_guid IN (${inList(guids)}) ORDER BY es.position, s.slug`, [showId, ...guids]);
   const terms = await db.all(`SELECT episode_guid, term FROM episode_terms WHERE show_id = ? AND episode_guid IN (${inList(guids)}) ORDER BY term`, [showId, ...guids]);
 
@@ -41,7 +41,7 @@ export async function loadInputsD1(db, showId, numbers) {
     inputs.push({
       episode: mapEpisode(e),
       people: people.filter((p) => p.episode_guid === e.guid).map(person),
-      sponsors: sponsors.filter((s) => s.episode_guid === e.guid).map(({ slug, name, url }) => ({ slug, name, url })),
+      sponsors: sponsors.filter((s) => s.episode_guid === e.guid).map(({ slug, name, url, cta, cta_url }) => ({ slug, name, url, cta, cta_url })),
       episodeTerms: terms.filter((t) => t.episode_guid === e.guid).map((t) => t.term),
     });
   }
@@ -62,8 +62,8 @@ export function inputsFromData(entities, episodes, number) {
     }),
     sponsors: entities.episodeSponsors.filter((x) => x.guid === e.guid).sort((a, b) => a.position - b.position).map((x) => {
       const s = sponsors.get(x.sponsor);
-      return { slug: s.slug, name: s.name, url: s.url || null };
+      return { slug: s.slug, name: s.name, url: s.url || null, cta: s.cta || null, cta_url: s.cta_url || null };
     }),
-    episodeTerms: [],
+    episodeTerms: (entities.episodeTerms || []).filter((x) => x.guid === e.guid).map((x) => x.term),
   };
 }

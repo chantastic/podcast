@@ -1,18 +1,21 @@
 // Per-episode transcription hints, built from data only (nothing show-specific here; the show's config supplies the
 // glossary, extra seeds, prompt wording, caps and pricing).
 //
-// Key terms come from these sources, highest priority first. When two sources give the same term with different
-// casing, the higher-priority casing wins and the conflict is logged.
-//   a. episode-seed   the episode's D1 episode_terms rows (hand-picked per-episode terms: products, projects, places)
-//   b. person         the episode's people: display name, aliases marked spoken/former_name (never typo/variant),
-//                     and their website's domain (e.g. swizec.com)
-//   c. sponsor        the episode's sponsors: name and website domain
+// Key terms come from these sources, highest priority first:
+//   a. episode-seed   the episode's extra seeds (D1 episode_terms; data: entities-overrides.json episodeTerms)
+//   b. person         the episode's people: display name and aliases marked spoken/former_name (never typo/variant)
+//   c. sponsor        the episode's sponsors' names
 //   d. glossary       show config transcription.glossary (show-wide terms)
-//   e. link           the episode notes' link texts (<= 6 words) and domains written as link text
+//   e. link           VISIBLE link text on the episode page (stored notes + the Featuring list and sponsor CTAs
+//                     rendered from entities, src/notes.js composeNotes). Never an href target: a URL is seeded only
+//                     when it is the text of a link, e.g. a sponsor CTA that reads "g2i.co" (Chan, 2026-11-29).
 //   f. title          uncommon words from the episode title
-// Then: drop terms under 3 characters, longer than 6 words, or URLs; drop ordinary English words mined from e/f;
-// dedupe case-insensitively. The episode description is NOT a key-term source: it becomes the context prompt.
+// Case-insensitive duplicates keep the higher-priority entry, except that the glossary decides casing (so the
+// glossary's "Chantastic" beats the display name "chantastic"); every casing conflict is logged.
+// Then: drop terms under 3 characters, longer than 6 words, or URLs with a scheme; drop ordinary English words
+// mined from e/f. The episode description is NOT a key-term source: it becomes the context prompt.
 import { COMMON_WORDS } from './common-words.js';
+import { composeNotes } from '../notes.js';
 
 export const SOURCES = ['episode-seed', 'person', 'sponsor', 'glossary', 'link', 'title'];
 export const SEEDED_ALIAS_KINDS = new Set(['spoken', 'former_name']);
@@ -37,7 +40,6 @@ export const fold = (s) => tidy(s).toLowerCase();
 export function host(url) {
   try { return new URL(url).hostname.replace(/^www\./, '').toLowerCase(); } catch { return null; }
 }
-const SKIP_HOSTS = /(^|\.)(twitter\.com|x\.com|github\.com|youtube\.com|youtu\.be|amzn\.to|amazon\.com|google\.com|wikipedia\.org|medium\.com|linkedin\.com|instagram\.com|facebook\.com|t\.co|bit\.ly|goo\.gl|dev\.to)$/;
 const looksLikeDomain = (s) => /^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(s);
 const isCommon = (term) => term.split(/\s+/).every((w) => COMMON_WORDS.has(w.toLowerCase().replace(/[^a-z']/g, '')) || w.length < 3);
 
@@ -48,7 +50,13 @@ export function notesLinks(html) {
   return out;
 }
 
-export function buildSeeds({ config = {}, episode, people = [], sponsors = [], episodeTerms = [] }) {
+// The episode page's visible links: stored notes, plus credits and sponsor CTAs when the show renders them from entities.
+export function visibleLinks({ episode, people = [], sponsors = [], notesFromEntities = false }) {
+  const html = notesFromEntities ? composeNotes({ notesFromEntities: true }, episode.notesHtml || '', { people, sponsors }) : episode.notesHtml;
+  return notesLinks(html);
+}
+
+export function buildSeeds({ config = {}, episode, people = [], sponsors = [], episodeTerms = [], notesFromEntities = false }) {
   const terms = new Map(); // fold -> { term, sources: [] }
   const conflicts = [], dropped = [], aliases = [];
   const add = (raw, source, { mined = false, detail } = {}) => {
@@ -63,7 +71,9 @@ export function buildSeeds({ config = {}, episode, people = [], sponsors = [], e
     const tag = detail ? `${source}:${detail}` : source;
     if (!cur) { terms.set(k, { term, sources: [tag] }); return; }
     if (!cur.sources.includes(tag)) cur.sources.push(tag);
-    if (cur.term !== term) conflicts.push({ kept: cur.term, keptFrom: cur.sources[0], other: term, otherFrom: tag });
+    if (cur.term === term) return;
+    if (source === 'glossary') { conflicts.push({ kept: term, keptFrom: 'glossary', other: cur.term, otherFrom: cur.sources[0] }); cur.term = term; }
+    else conflicts.push({ kept: cur.term, keptFrom: cur.sources.includes('glossary') ? 'glossary' : cur.sources[0], other: term, otherFrom: tag });
   };
 
   for (const s of episodeTerms) add(s, 'episode-seed');
@@ -75,16 +85,10 @@ export function buildSeeds({ config = {}, episode, people = [], sponsors = [], e
       aliases.push({ person: p.slug, alias: alias.alias, kind: alias.kind || 'unclassified', seeded: use });
       if (use) add(alias.alias, 'person', { detail: `${p.slug}:${alias.kind}` });
     }
-    const h = host(p.links?.website);
-    if (h && !SKIP_HOSTS.test(h)) add(h, 'person', { detail: `${p.slug}:website` });
   }
-  for (const s of sponsors) {
-    add(s.name, 'sponsor', { detail: s.slug });
-    const h = host(s.url);
-    if (h && !SKIP_HOSTS.test(h)) add(h, 'sponsor', { detail: `${s.slug}:website` });
-  }
+  for (const s of sponsors) add(s.name, 'sponsor', { detail: s.slug });
   for (const g of config.glossary || []) add(g, 'glossary');
-  for (const l of notesLinks(episode.notesHtml)) {
+  for (const l of visibleLinks({ episode, people, sponsors, notesFromEntities })) {
     if (!l.text || /^https?:\/\//i.test(l.text) || /[@"“”|]/.test(l.text)) continue;
     add(l.text, 'link', { mined: true });
   }

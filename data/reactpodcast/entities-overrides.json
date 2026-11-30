@@ -233,5 +233,12 @@
       "Shawn Wang": "spoken",
       "swyx (Shawn Wang)": "variant"
     }
+  },
+  "episodeTerms": {
+    "_comment": "Extra per-episode transcription seeds (D1 episode_terms): names/terms said on the episode that no person, sponsor or visible link text covers.",
+    "51": [
+      "Mendix",
+      "Reactive Conf"
+    ]
   }
 }

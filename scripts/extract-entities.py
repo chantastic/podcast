@@ -266,6 +266,10 @@ alias_kinds = {k: v for k, v in ov.get('aliasKinds', {}).items() if not k.starts
 for _s, _m in alias_kinds.items():
     for _a, _k in _m.items():
         assert _k in ('spoken', 'former_name', 'typo', 'variant'), (_s, _a, _k)
+# extra per-episode transcription seeds (entities-overrides.json episodeTerms) -> D1 episode_terms
+guid_by_num = {r['episode']: r['guid'] for r in rels}
+eterms = [{'episode': int(n), 'guid': guid_by_num[int(n)], 'term': t}
+          for n, ts in sorted(ov.get('episodeTerms', {}).items(), key=lambda kv: (len(kv[0]), kv[0])) if not n.startswith('_') for t in ts]
 out = {
     'source': {'archive': str(notes_path), 'guests': f'data/{show}/guests.json', 'overrides': f'data/{show}/entities-overrides.json'},
     'people': [{'slug': s, 'name': p['name'], 'aliases': sorted(p['aliases']),
@@ -277,6 +281,7 @@ out = {
     'episodePeople': rels,
     'sponsors': sorted(sponsors.values(), key=lambda s: s['slug']),
     'episodeSponsors': srels,
+    **({'episodeTerms': eterms} if eterms else {}),
     'review': review,
 }
 json.dump(out, open(D / 'entities.json', 'w'), indent=2, ensure_ascii=False)

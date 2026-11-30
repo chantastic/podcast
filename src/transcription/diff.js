@@ -82,6 +82,9 @@ function lev(a, b) {
   }
   return v[b.length];
 }
+// Rough sound-alike key: ASR mishearings are rarely spelling-close ("Funny" for "Phani"), so compare these instead.
+export const phon = (w) => String(w).toLowerCase().replace(/[^a-z]/g, '').replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/c(?=[eiy])/g, 's').replace(/c/g, 'k')
+  .replace(/z/g, 's').replace(/x/g, 'ks').replace(/w/g, 'v').replace(/q/g, 'k').replace(/[aeiouy]+/g, 'a').replace(/(.)\1+/g, '$1');
 const sim = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
 const tt0 = (t) => termTokens(t);
 const termTokens = (t) => String(t).split(/\s+/).map(norm).filter(Boolean);
@@ -150,7 +153,7 @@ const isProper = (t, prev, dict) => /^\p{Lu}/u.test(t.w) && t.n !== 'i' && !/^i'
 const domainish = (t) => /\w\.[a-z]{2,}(\/\S*)?$/i.test(t.w.replace(/[^\w/]+$/, ''));
 
 // expected: [{ term, why }]. keyterms: the version's hint list. dict: Set of ordinary English words (lowercase).
-export function compare({ live, liveRaw, draft, keyterms = [], expected = [], dict = new Set(), context = 6 }) {
+export function compare({ live, liveRaw, draft, baseLabel = 'live', keyterms = [], expected = [], dict = new Set(), context = 6 }) {
   const { tokens: A, exactTimes } = timeLiveTokens(liveTokens(live.segments), liveRaw);
   const B = draftTokens(draft);
   const ops = align(A, B);
@@ -181,6 +184,7 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
     const oldNames = oldProper.filter((t) => !ktWords.has(t.n) && !domainish(t));
     // a gained term that sounds like what live had is a fix ("Fanny Razu" -> "Phani Raju"); one that does not
     // ("Mendix" -> "MobX") may be the hint overreaching and needs an ear
+    const sounds = (g) => sim(phon(squash(oldWords.map((t) => t.n))), phon(squash(termTokens(g)))) >= 0.6 || oldWords.some((t) => tt0(g).some((x) => sim(phon(t.n), phon(x)) >= 0.6));
     const alike = gained.some((g) => sim(squash(oldWords.map((t) => t.n)), squash(termTokens(g))) >= 0.5 || oldWords.some((t) => tt0(g).some((x) => sim(t.n, x) >= 0.4)));
     let kind = 'other';
     if (lost.length && !gained.length) kind = 'regression:term-lost';
@@ -192,8 +196,13 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
     else if (oldWords.some(domainish) && newWords.some(domainish)) kind = 'review:domain-changed';
     else if (proper) kind = 'name/term';
     if ((kind === 'other' || kind === 'name/term') && oldAllGood && unknownNew.length) kind = kind === 'name/term' ? 'regression?:name/term' : 'regression?:garbled';
+    // Over-correction check (Chan, item 6): the new text has a seeded term here and the old text had a different
+    // capitalised word. Listed whether it looks like a fix or not; `alike` says whether the old word sounds like it.
+    const termsHere = hasTerm(B, b0, b1);
+    const capsOld = oldWords.filter((t) => /^\p{Lu}/u.test(t.w) && !termsHere.some((g) => termTokens(g).includes(t.n)));
+    const overCorrection = termsHere.length && capsOld.length ? { terms: termsHere, oldWords: capsOld.map((t) => t.w), soundsAlike: termsHere.some(sounds) } : null;
     changes.push({
-      kind, gained, lost,
+      kind, gained, lost, overCorrection,
       draftMs: b0 < B.length ? B[Math.min(b0, B.length - 1)].ms : null,
       liveMs: a0 < A.length ? A[Math.min(a0, A.length - 1)].ms : null,
       live: text(A, a0, a1), draft: text(B, b0, b1),
@@ -221,11 +230,12 @@ export function compare({ live, liveRaw, draft, keyterms = [], expected = [], di
   });
   const by = (k) => changes.filter((c) => c.kind.startsWith(k));
   return {
-    exactLiveTimes: exactTimes,
+    baseLabel, exactLiveTimes: exactTimes,
     words: { live: A.length, draft: B.length, removed, added, changedHunks: changes.length, casingOrPunctuationOnly: casing, diffRate: Math.round(((removed + added) / 2 / Math.max(1, A.length)) * 1000) / 10 },
     fixes, changes,
     nameTermChanges: changes.filter((c) => c.kind !== 'other' && c.kind !== 'regression?:garbled'),
     review: changes.filter((c) => c.kind.startsWith('review:')),
+    overCorrections: changes.filter((c) => c.overCorrection),
     regressions: [...by('regression:'), ...by('regression?')].sort((x, y) => (x.draftMs ?? 0) - (y.draftMs ?? 0)),
   };
 }

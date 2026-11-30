@@ -4051,6 +4051,18 @@
       "position": 1
     }
   ],
+  "episodeTerms": [
+    {
+      "episode": 51,
+      "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+      "term": "Mendix"
+    },
+    {
+      "episode": 51,
+      "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+      "term": "Reactive Conf"
+    }
+  ],
   "review": [
     {
       "kind": "role",

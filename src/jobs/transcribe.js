@@ -26,10 +26,10 @@ export const webhookFor = (env, show) => (env.TRANSCRIBE_WEBHOOK_SECRET
 
 export const transcribe = {
   name: 'transcribe',
-  description: 'Re-transcribe episodes with per-episode key terms into NEW draft versions (never replaces live). Params: { episodes, dryRun?, force?, maxRunUsd? }',
+  description: 'Re-transcribe episodes with per-episode key terms into NEW draft versions (never replaces live). Params: { episodes, dryRun?, force?, maxRunUsd?, approveHandEdited? }',
   async run(env, params = {}) {
     const ctx = await showContext(params.show);
-    return submitRun(workerIo(env), ctx, { episodes: params.episodes, dryRun: !!params.dryRun, force: !!params.force, maxRunUsd: params.maxRunUsd, webhook: webhookFor(env, ctx.show) });
+    return submitRun(workerIo(env), ctx, { episodes: params.episodes, dryRun: !!params.dryRun, force: !!params.force, maxRunUsd: params.maxRunUsd, approveHandEdited: params.approveHandEdited || [], webhook: webhookFor(env, ctx.show) });
   },
 };
 

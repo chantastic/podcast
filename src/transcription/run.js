@@ -18,7 +18,7 @@ const round = (n) => Math.round(n * 10000) / 10000;
 const mediaUrl = (show, key) => `${show.environments.production.mediaOrigin}/${key.split('/').map(encodeURIComponent).join('/')}`;
 
 export async function planEpisode(io, { show, config }, input) {
-  const seeds = buildSeeds({ config, ...input });
+  const seeds = buildSeeds({ config, ...input, notesFromEntities: show.notesFromEntities === true });
   const head = await io.media.head(input.episode.audioKey);
   if (!head) throw new Error(`audio not found in R2: ${input.episode.audioKey}`);
   const live = await store.liveTranscript(io.db, show.id, input.episode.slug);
@@ -26,10 +26,11 @@ export async function planEpisode(io, { show, config }, input) {
   const params = { speech_models: [config.speechModel], speaker_labels: !!config.speakerLabels, punctuate: true, format_text: true, keyterms_prompt: seeds.keyterms, prompt: seeds.prompt };
   const fp = await fingerprint({ provider: config.provider, audio: { key: input.episode.audioKey, etag: String(head.etag || '').replace(/"/g, ''), size: head.size ?? null }, params });
   const costUsd = estimateUsd(seconds, config.pricing, { keyterms: seeds.keyterms.length > 0, prompt: !!seeds.prompt, speakerLabels: !!config.speakerLabels });
-  return { slug: input.episode.slug, number: input.episode.number, title: input.episode.title, audioKey: input.episode.audioKey, seconds, params, fingerprint: fp, costUsd, seeds, hasLive: !!live };
+  return { slug: input.episode.slug, number: input.episode.number, title: input.episode.title, audioKey: input.episode.audioKey, seconds, params, fingerprint: fp, costUsd, seeds, hasLive: !!live, handEdited: !!live?.hand_edited, handEditNote: live?.hand_edit_note || null };
 }
 
-export async function submitRun(io, { show, config }, { episodes, dryRun = false, force = false, maxRunUsd, forceFailure, webhook } = {}) {
+// approveHandEdited: episode numbers/slugs whose live transcript is hand-edited and may still be re-run (a human said so).
+export async function submitRun(io, { show, config }, { episodes, dryRun = false, force = false, maxRunUsd, forceFailure, webhook, approveHandEdited = [] } = {}) {
   const caps = config.caps || {};
   if (!Array.isArray(episodes) || !episodes.length) throw new Error('episodes: give a list of episode numbers');
   if (caps.maxEpisodesPerRun && episodes.length > caps.maxEpisodesPerRun) throw new Error(`${episodes.length} episodes is over caps.maxEpisodesPerRun (${caps.maxEpisodesPerRun})`);
@@ -39,15 +40,17 @@ export async function submitRun(io, { show, config }, { episodes, dryRun = false
   const plans = [];
   for (const input of inputs) {
     const plan = await planEpisode(io, { show, config }, input);
+    const approved = approveHandEdited.map(String).some((a) => a === plan.slug || a === String(plan.number));
+    if (plan.handEdited && !approved) { plans.push({ ...plan, skip: { handEdited: true } }); continue; }
     const match = force ? null : await store.findActive(io.db, show.id, plan.fingerprint);
-    plans.push({ ...plan, skip: match ? { version: match.version, status: match.status, providerId: match.provider_id } : null });
+    plans.push({ ...plan, skip: match ? { version: match.version, status: match.status, providerId: match.provider_id } : null, handEditApproved: plan.handEdited && approved });
   }
   const todo = plans.filter((p) => !p.skip);
   const runUsd = round(todo.reduce((a, p) => a + p.costUsd, 0));
   const runCap = Math.min(caps.runUsd ?? Infinity, maxRunUsd ?? Infinity);
   const monthUsd = round(await store.monthSpendUsd(io.db, io.now()));
   const summary = (extra) => ({
-    episodes: plans.map((p) => ({ slug: p.slug, title: p.title, seconds: p.seconds, keyterms: p.seeds.keyterms.length, costUsd: p.costUsd, fingerprint: p.fingerprint.slice(0, 16), skipped: p.skip ? `same fingerprint as version ${p.skip.version} (${p.skip.status})` : undefined, ...(extra[p.slug] || {}) })),
+    episodes: plans.map((p) => ({ slug: p.slug, title: p.title, seconds: p.seconds, keyterms: p.seeds.keyterms.length, costUsd: p.costUsd, fingerprint: p.fingerprint.slice(0, 16), skipped: p.skip?.handEdited ? `live transcript is hand-edited (${p.handEditNote || 'no note'}); needs approval (approveHandEdited)` : p.skip ? `same fingerprint as version ${p.skip.version} (${p.skip.status})` : undefined, handEditApproved: p.handEditApproved || undefined, ...(extra[p.slug] || {}) })),
     runUsd, runCapUsd: runCap === Infinity ? null : runCap, monthSpentUsd: monthUsd, monthCapUsd: caps.monthUsd ?? null, dryRun,
   });
   if (runUsd > runCap) throw new Error(`estimated $${runUsd} is over the run cap $${runCap}; nothing submitted`);

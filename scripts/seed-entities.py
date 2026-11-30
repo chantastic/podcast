@@ -47,6 +47,8 @@ def statements(show, replace=False):
     for r in d['episodeSponsors']:
         yield (f"INSERT INTO episode_sponsors (show_id, episode_guid, sponsor_slug, position) VALUES "
                f"({q(show)}, {q(r['guid'])}, {q(r['sponsor'])}, {r['position']}) ON CONFLICT DO NOTHING;")
+    for r in d.get('episodeTerms', []):
+        yield f"INSERT INTO episode_terms (show_id, episode_guid, term) VALUES ({q(show)}, {q(r['guid'])}, {q(r['term'])}) ON CONFLICT DO NOTHING;"
 
 if __name__ == '__main__':
     for s in statements(sys.argv[1], '--replace' in sys.argv[2:]): print(s)

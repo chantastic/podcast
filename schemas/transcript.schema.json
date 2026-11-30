@@ -105,6 +105,21 @@
     },
     "updated_at": {
       "$ref": "defs.schema.json#/$defs/dateTimeUtc"
+    },
+    "hand_edited": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "description": "1 = a human edited this transcript after the provider; re-runs need approval to replace it."
+    },
+    "hand_edit_note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "What was hand-edited."
     }
   },
   "$defs": {

@@ -31,7 +31,8 @@ const sample = () => ({
 describe('seed terms', () => {
   test('sources, alias kinds, filters and priority', () => {
     const r = buildSeeds(sample());
-    assert.deepEqual(r.keyterms, ['Difference Engine', 'Pat Host', 'Ada Lovelace', 'Ada Byron', 'Countess', 'ada.example', 'Acme Cloud', 'acme.example', 'React', 'JSX', 'GraphQL', 'JAMstack', 'Analytical Engine', 'Engines']);
+    assert.deepEqual(r.keyterms, ['Difference Engine', 'Pat Host', 'Ada Lovelace', 'Ada Byron', 'Countess', 'Acme Cloud', 'React', 'JSX', 'GraphQL', 'JAMstack', 'Analytical Engine', 'Engines']);
+    assert.ok(!r.keyterms.some((t) => /example|x\.dev|jamstack\.org/.test(t)), 'never an href target');
     assert.ok(!r.keyterms.includes('Ada Lovelase'), 'typo aliases are never seeded');
     assert.ok(!r.keyterms.includes('ADA') && !r.keyterms.includes('Mystery'), 'variant and unclassified aliases are not seeded');
     assert.deepEqual(r.terms.find((t) => t.term === 'Ada Byron').sources, ['person:ada:former_name']);
@@ -42,6 +43,24 @@ describe('seed terms', () => {
     assert.equal(why.Ada, 'already inside a term');
     assert.ok(!r.keyterms.some((t) => /https?:/.test(t)));
     assert.deepEqual(r.aliases.map((a) => [a.alias, a.kind, a.seeded]), [['Ada Byron', 'former_name', true], ['Ada Lovelase', 'typo', false], ['ADA', 'variant', false], ['Countess', 'spoken', true], ['Mystery', 'unclassified', false]]);
+  });
+  test('visible link text only: rendered credits and sponsor CTAs count, hrefs never do', () => {
+    const s = sample();
+    s.sponsors[0].cta = 'Acme runs your stuff.';
+    s.sponsors.push({ slug: 'quiet', name: 'Quiet Co', url: 'https://quiet.example' }); // no CTA: not rendered from entities
+    const r = buildSeeds({ ...s, notesFromEntities: true });
+    assert.ok(r.keyterms.includes('acme.example/podcast?utm=1') || r.keyterms.includes('acme.example/podcast'), JSON.stringify(r.keyterms));
+    assert.ok(!r.keyterms.includes('quiet.example') && r.keyterms.includes('Quiet Co'));
+    assert.ok(!r.keyterms.includes('ada.example'), 'a person website shows as "Website", so its domain is not seeded');
+    assert.ok(r.dropped.some((d) => d.term === 'Website' && d.why === 'common words'));
+    assert.ok(!buildSeeds(s).keyterms.includes('Acme Cloud') === false);
+  });
+  test('the glossary decides casing', () => {
+    const s = sample(); s.people[0].name = 'chantastic'; s.config.glossary.push('Chantastic');
+    const r = buildSeeds(s);
+    assert.ok(r.keyterms.includes('Chantastic') && !r.keyterms.includes('chantastic'));
+    assert.equal(r.keyterms.indexOf('Chantastic'), 1, 'keeps the person position');
+    assert.deepEqual(r.conflicts.find((c) => c.kept === 'Chantastic'), { kept: 'Chantastic', keptFrom: 'glossary', other: 'chantastic', otherFrom: 'person:host' });
   });
   test('the description is the prompt, not key terms', () => {
     const p = contextPrompt(sample());
@@ -55,14 +74,17 @@ describe('seed terms', () => {
     assert.ok(r.dropped.some((d) => d.why === 'over 1000 terms'));
     for (const e of [51, 57, 61, 67].map((n) => buildSeeds({ config, ...inputsFromData(entities, episodes, n) }))) assert.ok(e.keyterms.every((t) => t.split(/\s+/).length <= 6 && t.length >= 3));
   });
-  test('real data: Emma Wedekind seeded on 57 (former_name), Rajuyn never (typo); trial episodes carry the expected terms', () => {
-    const k = (n) => buildSeeds({ config, ...inputsFromData(entities, episodes, n) }).keyterms;
+  test('real data: alias kinds, extra seeds, link-text-only, glossary casing', () => {
+    const k = (n) => buildSeeds({ config, ...inputsFromData(entities, episodes, n), notesFromEntities: show.notesFromEntities === true }).keyterms;
     assert.ok(k(57).includes('Emma Wedekind') && k(57).includes('Emma Bostian'));
     assert.ok(!k(61).includes('Rajuyn'));
-    for (const t of ['Phani Raju', 'phanatic.github.io']) assert.ok(k(61).includes(t), t);
-    for (const t of ['Michel Weststrate', 'Immer']) assert.ok(k(51).includes(t), t);
-    for (const t of ['Swizec Teller', 'swizec.com']) assert.ok(k(67).includes(t), t);
+    assert.ok(k(61).includes('Phani Raju') && !k(61).includes('phanatic.github.io'), 'website shows as "Website": not seeded');
+    for (const t of ['Michel Weststrate', 'Immer', 'Mendix', 'Reactive Conf', 'spec.fm']) assert.ok(k(51).includes(t), t);
     assert.ok(!k(51).includes('Michel Westrate'), 'typo alias for Michel');
+    assert.ok(!k(51).includes('michel.codes') && !k(51).includes('g2i.co') === false, 'g2i.co is the CTA link text');
+    for (const t of ['Swizec Teller', 'Infinite Red', 'Toptal', 'reactpodcast.infinite.red', 'toptal.com/freelance/jobs']) assert.ok(k(67).includes(t), t);
+    assert.ok(!k(67).includes('swizec.com') && !k(67).includes('toptal.com'));
+    for (const n of [51, 61, 67]) { assert.ok(k(n).includes('Chantastic') && !k(n).includes('chantastic')); assert.ok(!k(n).includes('Packt')); }
   });
   test('notes links decode entities', () => {
     assert.deepEqual(notesLinks('<a href="https://a.b/?x=1&amp;y=2">Tom &amp; Jerry</a>'), [{ href: 'https://a.b/?x=1&y=2', text: 'Tom & Jerry' }]);
@@ -157,7 +179,7 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     const sent = h.calls[0].body;
     assert.deepEqual(sent.speech_models, ['assemblyai-stt-3-7']);
     assert.equal(sent.audio_url, 'https://chantastic.fm/media/reactpodcast/audio/061.mp3');
-    assert.ok(sent.keyterms_prompt.includes('Phani Raju') && sent.keyterms_prompt.includes('phanatic.github.io') && !sent.keyterms_prompt.includes('Rajuyn'));
+    assert.ok(sent.keyterms_prompt.includes('Phani Raju') && !sent.keyterms_prompt.includes('phanatic.github.io') && !sent.keyterms_prompt.includes('Rajuyn'));
     assert.match(sent.prompt, /Phani Raju/);
     assert.equal((await syncRun(h.io, h.ctx, {})).pending, 1, 'still queued');
     h.complete('tx1', DRAFT_WORDS);
@@ -197,6 +219,18 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     const h2 = harness();
     await submitRun(h2.io, h2.ctx, { episodes: [61], forceFailure: 'audio' });
     assert.match(h2.calls[0].body.audio_url, /does-not-exist/);
+  });
+  test('a hand-edited live transcript is skipped unless the run approves it; promote refuses too', async () => {
+    const h = harness();
+    h.db.prepare("UPDATE transcripts SET hand_edited = 1, hand_edit_note = 'name pass' WHERE slug = '61'").run();
+    const r = await submitRun(h.io, h.ctx, { episodes: [61] });
+    assert.match(r.episodes[0].skipped, /hand-edited \(name pass\); needs approval/);
+    assert.equal(h.calls.length, 0);
+    assert.equal(r.runUsd, 0);
+    const ok = await submitRun(h.io, h.ctx, { episodes: [61], approveHandEdited: ['61'] });
+    assert.equal(ok.episodes[0].handEditApproved, true);
+    assert.equal(ok.episodes[0].version, 1);
+    assert.equal(h.db.prepare("SELECT hand_edited FROM transcripts WHERE slug = '61'").get().hand_edited, 1, 'flag untouched');
   });
   test('submit errors mark the version failed', async () => {
     const h = harness();
@@ -240,6 +274,14 @@ describe('speakers and comparison', () => {
     assert.match(md, /\| Phani Raju \| 0 \(0\) \| 1 \(0\) \| \*\*landed\*\* \|/);
     assert.match(md, /## Regressions/);
   });
+});
+
+test('over-correction check lists every seeded term that replaced a different capitalised word', () => {
+  const live = { segments: [{ start_ms: 0, end_ms: 9000, speaker: 'A', speaker_name: 'H', text: 'I work at Mendix. Thanks Funny Raju. We use Immer.' }] };
+  const words = 'I work at MobX. Thanks Phani Raju. We use Immer.'.split(' ').map((text, i) => ({ text, start: i * 500 }));
+  const r = compare({ live, draft: { words }, keyterms: ['MobX', 'Phani Raju', 'Immer'], dict: new Set(['i', 'work', 'at', 'thanks', 'we', 'use', 'funny']) });
+  assert.deepEqual(r.overCorrections.map((c) => [c.live, c.draft, c.overCorrection.terms, c.overCorrection.oldWords, c.overCorrection.soundsAlike]),
+    [['Mendix.', 'MobX.', ['MobX'], ['Mendix.'], false], ['Funny', 'Phani', ['Phani Raju'], ['Funny'], true]]);
 });
 
 test('compare: hint overreach and lost names are flagged for review', () => {

@@ -4,7 +4,7 @@ const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
 export const versionKey = (show, slug, version, ext) => `${show.r2Prefix}transcripts/versions/${slug}/${version}.${ext}`;
 
 export async function liveTranscript(db, showId, slug) {
-  const [r] = await db.all('SELECT slug, assemblyai_id, speech_model, text, segments, speakers, speaker_map, audio_duration_seconds, r2_json_key FROM transcripts WHERE show_id = ? AND slug = ?', [showId, slug]);
+  const [r] = await db.all('SELECT slug, assemblyai_id, speech_model, text, segments, speakers, speaker_map, audio_duration_seconds, r2_json_key, hand_edited, hand_edit_note FROM transcripts WHERE show_id = ? AND slug = ?', [showId, slug]);
   if (!r) return null;
   return { ...r, segments: JSON.parse(r.segments || '[]'), speakers: JSON.parse(r.speakers || '[]'), speaker_map: r.speaker_map ? JSON.parse(r.speaker_map) : null };
 }
