@@ -1,0 +1,31 @@
+name: CI
+
+# Runs the same checks as the production build (docs/deploy.md) on every pull request,
+# so a branch is known to pass before it is merged to main and deployed.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      # Same command as the Workers Builds build step.
+      - run: npm test
+      # First half of the deploy command (astro build && wrangler deploy). No deploy, no secrets.
+      - run: npm run build
