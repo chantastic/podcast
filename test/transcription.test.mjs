@@ -7,7 +7,7 @@ import { inputsFromData, loadInputsD1 } from '../src/transcription/inputs.js';
 import { requestBody } from '../src/transcription/assemblyai.js';
 import { submitRun, syncRun } from '../src/transcription/run.js';
 import { nameSpeakers, nameSpeakersFromPeople, toSegments, renderVtt } from '../src/transcription/result.js';
-import { toCues } from '../src/transcription/cues.js';
+import { toCues, replaceTokens } from '../src/transcription/cues.js';
 import { validateEdit, evidenceTokens, evidenceText, chunkSegments, wordSegments, applyPins, runStageB, runStageC, budgetFor, parseOutput, tokenCostUsd } from '../src/transcription/correct.js';
 import { runChecks } from '../src/transcription/checks.js';
 import * as store from '../src/transcription/store.js';
@@ -368,7 +368,8 @@ describe('stage B validation (code applies, model only proposes)', () => {
   const opts = (extra = {}) => ({ segs: SEGS(), chunk: { ids: [0, 1], context: [] }, seedTokens: evidenceTokens(['Mendix', 'MobX']), notesTokens: evidenceTokens(['Packt book']), threshold: 0.6, minModelKnowledge: 0.9, ...extra });
   const v = (e, o) => validateEdit({ confidence: 0.95, reason: 'r', ...e }, opts(o));
   test('rejects word-count changes, mismatches, punctuation and unsupported sources', () => {
-    assert.match(v({ segment: 0, old: 'Men Dix', new: 'Mendix', source: 'seed' }).why, /word count/);
+    assert.match(v({ segment: 1, old: 'the bat', new: 'that', source: 'model-knowledge' }).why, /word count \(2 -> 1\) without/);
+    assert.match(v({ segment: 1, old: 'We use', new: 'We all really do use', source: 'model-knowledge' }).why, /word count \(2 -> 5\)$/);
     assert.match(v({ segment: 0, old: 'Men Dicks', new: 'Mendix Inc', source: 'seed' }).why, /does not match/);
     assert.match(v({ segment: 1, old: 'shed.', new: 'shed!', source: 'model-knowledge' }).why, /punctuation/);
     assert.match(v({ segment: 1, old: 'shed.', new: 'shed', source: 'model-knowledge' }).why, /punctuation/);
@@ -377,6 +378,43 @@ describe('stage B validation (code applies, model only proposes)', () => {
     assert.match(v({ segment: 0, old: 'Dix', new: 'Vercel', source: 'model-knowledge', confidence: 0.5 }).why, /below 0.9/);
     assert.match(v({ segment: 0, old: 'Dix', new: 'Mendix', source: 'seed' }, { chunk: { ids: [1], context: [0] } }).why, /context segment/);
     assert.match(v({ segment: 9, old: 'a', new: 'b', source: 'seed' }).why, /unknown segment/);
+  });
+  // The cases below are the edits the gemma trial proposed on episodes 61, 51 and 67 (same words, short segments).
+  const seg = (text, low = []) => { const t = text.split(' '); return [{ id: 0, start_ms: 0, end_ms: t.length * 400, speaker: 'B', text, words: t.map((w, i) => ({ text: w, start: i * 400, end: i * 400 + 350, confidence: low.includes(i) ? 0.3 : 0.95 })) }]; };
+  const run = (text, e, { low = [], seeds = ['Swizec Teller', 'Michel Weststrate', 'spec.fm', '@PhaniRajuyn'], notes = ['swizec.com @swizec copy-on-write collections'] } = {}) => {
+    const segs = seg(text, low);
+    const r = validateEdit({ segment: 0, confidence: 1, reason: 'r', ...e }, { segs, chunk: { ids: [0], context: [] }, seedTokens: evidenceTokens(seeds), notesTokens: evidenceTokens(notes), threshold: 0.6, minModelKnowledge: 0.9 });
+    if (r.ok) replaceTokens(segs[0], r.at, r.replaced.length, r.tokens);
+    return { r, s: segs[0] };
+  };
+  test('a no-op is reported as a no-op before anything else', () => {
+    const { r } = run('and then and so on', { old: 'and', new: 'and', source: 'model-knowledge' });
+    assert.deepEqual([r.ok, r.why, r.noop], [false, 'no change', true]);
+  });
+  test('old text matches without the punctuation around it; the transcript keeps its own', () => {
+    assert.equal(run('go on swizzets.com, there is a form', { old: 'swizzets.com', new: 'swizec.com', source: 'notes' }).s.text, 'go on swizec.com, there is a form');
+    assert.equal(run('Thanks to Swizzitz. See you', { old: 'Swizzitz', new: 'Swizec', source: 'seed' }).s.text, 'Thanks to Swizec. See you');
+    assert.equal(run('field of copyright collections, that is prior art', { old: 'copyright collections', new: 'copy-on-write collections', source: 'notes' }, { low: [2] }).s.text, 'field of copy-on-write collections, that is prior art');
+    assert.match(run('a spec. and a spec, too', { old: 'spec', new: 'Swizec', source: 'seed' }).r.why, /more than once/);
+  });
+  test('handles, domains and seed terms are not ordinary words', () => {
+    assert.equal(run('find me at @swizzets on Twitter', { old: '@swizzets', new: '@swizec', source: 'notes' }).s.text, 'find me at @swizec on Twitter');
+    assert.match(run('find me at home on Twitter', { old: 'home', new: 'collections', source: 'notes' }).r.why, /not marked low-confidence/);
+  });
+  test('an initial written out may lose its full stop; other punctuation changes are still refused', () => {
+    assert.equal(run("following along M. Westrata's work", { old: "M. Westrata's", new: "Michel Weststrate's", source: 'seed' }).s.text, "following along Michel Weststrate's work");
+    assert.match(run('That is cool, right', { old: 'cool,', new: 'cool', source: 'model-knowledge' }).r.why, /punctuation/);
+  });
+  test('a split, doubled or spelled-out name may change the word count; rewording may not', () => {
+    const a = run('written in C# sharp codebase', { old: 'C# sharp', new: 'C#', source: 'model-knowledge' }, { low: [3] });
+    assert.equal(a.s.text, 'written in C# codebase');
+    assert.deepEqual(a.s.words.map((w) => w.text), ['written', 'in', 'C#', 'codebase']);
+    assert.deepEqual([a.s.words[2].start, a.s.words[2].end, a.s.words[3].start], [800, 1550, 1600], 'the kept word spans both; later words keep their times');
+    assert.match(run('written in C# sharp codebase', { old: 'C# sharp', new: 'C#', source: 'model-knowledge' }).r.why, /word count \(2 -> 1\) without/);
+    assert.equal(run('exists in C#, sharp, but we', { old: 'C#, sharp', new: 'C#', source: 'model-knowledge' }, { low: [3] }).s.text, 'exists in C#, but we');
+    assert.equal(run('on Twitter, @phana. N-I-R-A-J-U-Y-N. And my site', { old: '@phana. N-I-R-A-J-U-Y-N.', new: '@PhaniRajuyn.', source: 'seed' }).s.text, 'on Twitter, @PhaniRajuyn. And my site');
+    assert.match(run('you are on to something here', { old: 'on to something', new: 'onto something', source: 'model-knowledge' }).r.why, /word count \(3 -> 2\) without/);
+    assert.match(run('you are on to something here', { old: 'on to', new: 'onto', source: 'notes' }, { notes: ['onto'] }).r.why, /word count \(2 -> 1\) without/);
   });
   test('ordinary words change only where marked low-confidence; casing fixes are allowed', () => {
     assert.ok(v({ segment: 1, old: 'bat', new: 'bad', source: 'model-knowledge' }).ok, 'low-confidence word');
@@ -451,7 +489,7 @@ describe('stage B/C end to end (fake gateway)', () => {
     assert.ok(!/https?:\/\//.test(prompt), 'no URLs in the evidence');
     assert.match(prompt, /⟦Funny⟧/);
     assert.deepEqual(b.doc.applied.map((e) => e.new), ['Phani Raju.']);
-    assert.deepEqual(b.doc.rejected.map((e) => e.why), ['changes the word count (1 -> 2)', 'ordinary word changed but not marked low-confidence (< 0.6)']);
+    assert.deepEqual(b.doc.rejected.map((e) => e.why), ['changes the word count (1 -> 2) without seed or notes evidence or low-confidence words', 'ordinary word changed but not marked low-confidence (< 0.6)']);
     assert.equal(b.doc.listens.length, 1);
     assert.equal(b.doc.costUsd, Math.round(((1000 * 4 + 200 * 20) / 1e6) * 1.1 * 10000) / 10000, 'regional +10%');
     assert.equal(budget.run, b.doc.costUsd);

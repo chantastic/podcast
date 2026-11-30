@@ -48,10 +48,28 @@ episodes over `seedLimit` are flagged. Review: `node scripts/transcribe.mjs seed
 boundaries, previous chunk's last segments as read-only context): numbered segments with low-confidence words marked
 (`config.correction.lowConfidence`), the seed list, and the notes + description with URLs stripped (the only place the
 description is used). Output: edits `{segment, old, new, source: seed|notes|model-knowledge, reason, confidence}` and
-"needs a listen" notes. Code rejects: old text not matching the segment exactly (or more than once), word-count changes,
-punctuation changes, seed/notes edits whose new words are not in the seeds/notes, model-knowledge edits under
+"needs a listen" notes. Code rejects: old text that is not in the segment (or is there more than once), punctuation
+changes, seed/notes edits whose new words are not in the seeds/notes, model-knowledge edits under
 `modelKnowledgeMinConfidence`, and ordinary-word changes on words not marked low-confidence (casing-only fixes are
-allowed). Timestamps and speakers are never modified. Speakers are named from the episode's people.
+allowed).
+
+Validation details (from the gemma trial on 61, 51 and 67, where correct edits were refused):
+
+- **Matching ignores the punctuation around a word.** The model writes `swizzets.com`, the transcript has
+  `swizzets.com,`. The edit applies and the transcript keeps its own comma.
+- **Not ordinary words:** a handle (`@swizec`), a domain, or a seed term, even in lower case. Possessives count as
+  their name (`Weststrate's` is backed by the seed `Weststrate`).
+- **An initial written out** may lose its full stop (`M. Westrata's` to `Michel Weststrate's`).
+- **Word count** may change only to rejoin a name the recogniser split, doubled or spelled out (`Men Dix` to `Mendix`,
+  `C# sharp` to `C#`, a handle said letter by letter). It needs either new words that are a name from the seeds or
+  notes, or every dropped word marked low-confidence. Limits: at most 12 words in, 6 out, 2 more than before
+  (`COUNT_CHANGE`). `on to` to `onto` is refused. Word times stay real: replaced words share the span they replace.
+- **No-ops** (identical old and new) are checked first and marked `noop: true` in `rejected`, so reports count them
+  apart from real rejections.
+
+Applied edits record `replaced` (the transcript's tokens) and `tokens` (what they became); stage C replays those.
+
+Timestamps and speakers are never modified. Speakers are named from the episode's people.
 
 Gateway: AssemblyAI LLM Gateway (same key and balance as transcription; `config.correction.gateway`). The model is a
 per-show config value (`config.correction.model`, pricing in `config.correction.models`). Correction cost counts against
