@@ -1,0 +1,309 @@
+{
+ "stage": "B",
+ "slug": "118",
+ "version": 1,
+ "stageA": {
+  "providerId": "e0308553-77e2-482a-9b9e-4c9d5e5cbe23",
+  "fingerprint": "b23d85a868d93daf420c21d35f17c8c3ca63a94d2daa17d341470a70f49a9a97",
+  "r2": "reactpodcast/transcripts/versions/118/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "5f37ab4300191ca4fc14ba7ad8df5954e216920b7112e980450bf4682a5bcb52",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jenn Creighton",
+  "AWS Amplify",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 118: Jenn Creighton on Composition and Architecture\n\nEpisode notes:\nFeaturing\nJenn Creighton — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nDiscord\nJoin the discussion Discord 🎉🎊🥳\nListeners of React Podcast are chatting on Discord!\nJoin us Thursdays at 10am CT for a friendly chat thru the latest episode.\nIt's fun, interactive and all are welcome!\nDiscord invite\nLinks\nReact is Fiction at React Conf 2019\nThe How and Why of Flexible React Components at ReactJS Girls Conference 2019\n\" apropcalypse \" — a term Jenn coined for the eventual state of non-composable components\nSponsors\nAWS Amplify\nAWS Amplify is the fastest, easiest way to build web and mobile apps that scale. aws.amazon.com/amplify\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nJenn Creighton talks with chantastic about component architecture, composition from a perspective of writing, mastering interpersonal communication, and feeling your feelings.\nShe shows us how to save ourselves from the \"apropcalypse\" by leaning into age-old patterns of composition and organization.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25794,
+  "outputTokens": 2540,
+  "usd": 0.154,
+  "basis": "observed (32 runs)"
+ },
+ "usage": {
+  "input": 35273,
+  "output": 2111,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1833,
+ "runMs": 39242,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "5b7fb0bc-a00a-4ade-8c48-554925bf116f",
+   "ms": 7225,
+   "usage": {
+    "input": 7708,
+    "output": 479,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "1558dda0-732c-464c-b93c-0f365fea6044",
+   "ms": 6802,
+   "usage": {
+    "input": 8480,
+    "output": 414,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "b4b41fd6-73c8-4368-b4d3-966a3d41b4d2",
+   "ms": 7016,
+   "usage": {
+    "input": 7633,
+    "output": 488,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "d2238903-b162-48cb-aaab-74f769917d16",
+   "ms": 6588,
+   "usage": {
+    "input": 8161,
+    "output": 417,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "6c34d62d-00be-4179-95d9-d2e4b376cdf9",
+   "ms": 4875,
+   "usage": {
+    "input": 3291,
+    "output": 313,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 6,
+   "ms": 264372,
+   "speaker": "chantastic",
+   "old": "Sandy",
+   "new": "Sandi",
+   "source": "model-knowledge",
+   "reason": "The speaker known for talks and a book on composition is Sandi Metz.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 15,
+   "replaced": [
+    "Sandy"
+   ],
+   "tokens": [
+    "Sandi"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "You know, I find those talks extremely brave. Like one of my favorite speakers is Sandy Metz and she talks a lot about composition. And one of the things that, one of the tactics she uses is exactly what you're talking about. And this is in her, her, her book. In her talks where she does it the way that you expect it to be done. Yeah. And then she's like, but this is bad and let me show you why, because this happens. And then you're like, oh shit, that does happen. You're right. Like, and then it's- I love watching that stuff play out. It's so much more engaging. Like, I think a talk format to do it wrong and then be like, oh, but there's an oopsie here, an asterisk.",
+   "overCorrection": {
+    "oldWords": [
+     "Sandy"
+    ],
+    "newWords": [
+     "Sandi"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 102,
+   "ms": 1917900,
+   "speaker": "chantastic",
+   "old": "apocalypse.",
+   "new": "apropcalypse.",
+   "source": "notes",
+   "reason": "The notes name Jenn's coined term 'apropcalypse'; the recogniser misheard it as 'apocalypse'.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 128,
+   "replaced": [
+    "apocalypse."
+   ],
+   "tokens": [
+    "apropcalypse."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "those layout components are like, they drive me crazy sometimes cause you can't like always like, they're like, they're like dark boxes and you're just like, you don't know what it's supposed to do. And, but you just have to like read the docs, put things where they're supposed to be. And like, like, it's almost like someone telling you to like, kind of like shut up and just like, trust me, which It's like not helpful if like, if you have to do something else, right? Because you, you have to start over effectively if you need to change that thing at all or add a bunch of new props, which I think that you have like an amazing term for this. The, uh, the, like an apocalypse.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 103,
+   "ms": 1919680,
+   "speaker": "Jenn Creighton",
+   "old": "apocalyptic.",
+   "new": "apropcalypse.",
+   "source": "notes",
+   "reason": "Jenn is confirming her coined pun 'apropcalypse', as named in the episode notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 2,
+   "replaced": [
+    "apocalyptic."
+   ],
+   "tokens": [
+    "apropcalypse."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yes. The apocalyptic. Best pun I've ever made. When I made that pun, let me tell you how many people I told. I think pinged every frontend engineer I know. I was like, guess what? Guess what?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 194,
+   "ms": 3551281,
+   "speaker": "chantastic",
+   "old": "Chantastic",
+   "new": "chantastic",
+   "source": "seed",
+   "reason": "The host's name is styled in lowercase as chantastic, per the seed list.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "Chantastic"
+   ],
+   "tokens": [
+    "chantastic"
+   ],
+   "segmentBefore": "This has been episode 118 of React Podcast with Chantastic and guest Jenn Creighton. Jenn Creighton. A transcript for this episode has been sponsored by me and will be available soon. If you'd like to support the show by ordering a transcript and have your name read into an episode of React Podcast, send me a DM on Twitter @chantastic or @reactpodcast. You can find transcripts, links, and show notes at reactpodcast.com/118. Thanks to our sponsors who make this show possible. AWS Amplify, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST API, serverless functions, and so much more. Check out awsamplify.info/react. Infinite Red is your friendly expert resource for React and React Native. They've been working with developers and entrepreneurs like you to design, build, and ship quality apps, and they've been doing it for over 10 years. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 89,
+   "ms": 1654000,
+   "speaker": "Jenn Creighton",
+   "old": "fly guys",
+   "new": "reply guys",
+   "source": "model-knowledge",
+   "reason": "Low-confidence 'fly' in a Twitter context is clearly 'reply guys'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "5e68da12ee",
+   "segment": 41,
+   "ms": 675230,
+   "time": "00:11:15",
+   "speaker": "Jenn Creighton",
+   "words": "Relay and Facebook.",
+   "note": "Low-confidence words; possibly 'Relay are' or 'Relay is Facebook's'. Unclear, so left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c76dd7a3b8",
+   "segment": 8,
+   "ms": 319707,
+   "time": "00:05:19",
+   "speaker": "chantastic",
+   "words": "saying computer science",
+   "note": "Low-confidence 'saying'; possibly 'in computer science'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a786fce5df",
+   "segment": 65,
+   "ms": 1220740,
+   "time": "00:20:20",
+   "speaker": "Jenn Creighton",
+   "words": "always starts tiny little tooltip",
+   "note": "Likely 'starts with a tiny little tooltip'; words may be missing, so it was not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c32694bb47",
+   "segment": 104,
+   "ms": 1932430,
+   "time": "00:32:12",
+   "speaker": "chantastic",
+   "words": "a propcalypse",
+   "note": "This may be 'apropcalypse' rather than 'a propcalypse'; the same question applies in segments 105 and 106.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "18649c98d5",
+   "segment": 185,
+   "ms": 3485550,
+   "time": "00:58:05",
+   "speaker": "Jenn Creighton",
+   "words": "@girlcodegirl with a U",
+   "note": "Twitter handle likely misrecognised; Jenn Creighton's handle is probably @gurlcode ('girl code, girl with a U'), but the exact form isn't confirmed by the seeds or notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0fe45a1aab",
+   "segment": 194,
+   "ms": 3649718,
+   "time": "01:00:49",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name is not in the seeds or notes; the spelling could not be verified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:24:35.865Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
