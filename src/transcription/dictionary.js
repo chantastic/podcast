@@ -21,13 +21,17 @@ export const TECH = [
   { term: 'npm' }, { term: 'webpack' }, { term: 'JAMstack' }, { term: 'left-pad', variants: ['leftpad'] },
   // The recogniser writes the symbol and then says it again.
   { term: 'C#', variants: ['C# sharp'] }, { term: 'F#', variants: ['F# sharp'] },
+  // From batch 1 (episodes 1-10).
+  { term: 'stylis' }, { term: 'unpkg' }, { term: 'Prepack' }, { term: 'ReactXP' }, { term: 'Thinkmill' }, { term: 'WebpackBin' },
+  { term: '6to5', variants: ['sixtofive', 'six to five', '6 to 5'] }, { term: 'MobX-State-Tree', variants: ['MobX State Tree', 'MobXState tree'] },
   { term: 'Lodash', variants: ['low-dash', 'lo-dash', 'lowdash'] },
   { term: 'Node.js', variants: ['NodeJS'] }, { term: 'Next.js', variants: ['NextJS'] }, { term: 'Vue.js', variants: ['VueJS'] },
   { term: 'React Native' }, { term: 'React Router' }, { term: 'Create React App' }, { term: 'Visual Studio Code' }, { term: 'VS Code', variants: ['VSCode'] },
   // Also ordinary words: left to the model.
   ...['React', 'Elm', 'Flow', 'Relay', 'Remix', 'Yarn', 'Jest', 'Cypress', 'Babel', 'Gatsby', 'Ember', 'Angular', 'Apollo', 'Storybook', 'Prettier',
     'Deno', 'Svelte', 'Vue', 'Immer', 'Rust', 'Swift', 'Python', 'Ruby', 'Java', 'Go', 'Suspense', 'Hooks', 'Netlify', 'Vercel', 'Figma', 'Sketch',
-    'Twitter', 'Slack', 'Chrome', 'Safari', 'Windows', 'Linux', 'Docker', 'Kubernetes', 'Rails', 'Django', 'Express', 'Parcel', 'Rollup'].map((term) => ({ term, ambiguous: true })),
+    'Twitter', 'Slack', 'Chrome', 'Safari', 'Windows', 'Linux', 'Docker', 'Kubernetes', 'Rails', 'Django', 'Express', 'Parcel', 'Rollup',
+    'glamor', 'Emotion', 'Zeit', 'Cerebral', 'Sass', 'classnames'].map((term) => ({ term, ambiguous: true })),
 ];
 
 const coreOf = (w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}#+]+$/gu, '');
@@ -51,7 +55,10 @@ export function buildDictionary(showTerms = [], { names = [] } = {}) {
     rules.push({ from: [fold(parts[0][0]), ...parts.slice(1).map(fold)], to: parts, term: name, initial: true });
   }
   rules.sort((a, b) => b.from.length - a.from.length);
-  return { terms, rules, tokens: new Set(terms.flatMap((t) => t.term.split(/\s+/).map(coreOf)).filter(Boolean)), key: terms.map((t) => [t.term, t.ambiguous, t.variants]) };
+  // canon: how a single-word term is written, by its lower-case form. An edit the model proposes as "Glamor" is
+  // written "glamor" when that is the dictionary's spelling.
+  const canon = new Map(terms.filter((t) => !/\s/.test(t.term)).map((t) => [fold(t.term), t.term]));
+  return { terms, rules, canon, tokens: new Set(terms.flatMap((t) => t.term.split(/\s+/).map(coreOf)).filter(Boolean)), key: terms.map((t) => [t.term, t.ambiguous, t.variants]) };
 }
 
 // Rewrite unambiguous terms in one turn. `replace(seg, at, count, tokens)` keeps the word list in step (replaceTokens in

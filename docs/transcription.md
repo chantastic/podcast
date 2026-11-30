@@ -88,6 +88,15 @@ person's name. This list is never sent to the recogniser or shown to the model; 
 model proposed on its own may be applied. From the trial: `Saranya Barak` to `Saron Yitbarek` (guest of episode 50,
 mentioned in 61) and `Sebastien Marc Boguet` to `Sebastian Markbåge` (guest of 27, mentioned in 51).
 
+From batch 1 (episodes 1-10):
+
+- **A dictionary term in another casing** is written the dictionary's way: the model proposes `Glamor`, the record
+  says `glamor`. A `notes` or `seed` label is accepted when the new words are dictionary terms or one credited person.
+- **A join needs no evidence:** `React XP` to `ReactXP`, `Think Mill` to `Thinkmill`. Same letters, the spaces go, and
+  the result is a name (not `on to` to `onto`). It still has to clear the floor or a lane.
+- **Someone credited on this episode** passes at 0.75 without the sound test: `Well, Hayes, thank you` for the guest
+  Ives. A name from another episode still has to sound like what was heard.
+
 A name nobody has written down anywhere stays refused. Verify it, add a note on that episode, and run `correct` again.
 
 **Cost estimates** use what the model really wrote per input token on completed runs, plus half again, once three paid

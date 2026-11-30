@@ -418,6 +418,10 @@ describe('spelling dictionary (applied by code, never sent to the recogniser)', 
     assert.equal(s.text, "following Michel Weststrate's work, and Michel Weststrate, but not M. Jackson or Michel.");
     assert.deepEqual(s.words.map((w) => w.text), s.text.split(' '));
   });
+  test('batch 1 terms: a spelled-out old name, a split package name; Stylus is never rewritten by code', () => {
+    assert.equal(fix('back when it was SixtoFive and then six to five, we used MobXState tree. But Stylus is a preprocessor').s.text, 'back when it was 6to5 and then 6to5, we used MobX-State-Tree. But Stylus is a preprocessor');
+    assert.equal(fix('use Glamour or glamor with Unpackage').done.length, 0, 'ambiguous terms and near-words are left to the model');
+  });
   test('a show term replaces a shared one', () => {
     assert.equal(buildDictionary([{ term: 'Jamstack', variants: ['JAMstack'] }]).terms.filter((t) => t.term.toLowerCase() === 'jamstack').map((t) => t.term).join(), 'Jamstack');
   });
@@ -501,6 +505,28 @@ describe('stage B validation (code applies, model only proposes)', () => {
     assert.equal(lanes('the whole field of copyright collections, that is', { old: 'copyright', new: 'copy-on-write', source: 'notes', confidence: 0.7 }, { rules: { notesTokens: evidenceTokens(['Immer is built on copy-on-write collections']) } }).ok, true);
     assert.match(lanes('the whole field of copyright collections, that is', { old: 'copyright', new: 'copy-on-write', source: 'notes', confidence: 0 }, { rules: { notesTokens: evidenceTokens(['copy-on-write']) } }).why, /under the evidence bar/, 'the model said 0: it stays out');
     assert.match(lanes('we talked to Mendix about it', { old: 'Mendix', new: 'MobX', confidence: 0.85 }).why, /below 0.9/, 'Mendix and MobX still do not sound alike');
+    // ---- batch 1 (episodes 1-10) ----
+    const dict = buildDictionary([]);
+    const b1 = (text, e, extra = {}) => lanes(text, e, { ...extra, rules: { dictTokens: dict.tokens, dictCanon: dict.canon, ...(extra.rules || {}) } });
+    // a dictionary term proposed in another casing is written the dictionary's way
+    const g = b1('when is Glamour gonna ship', { old: 'Glamour', new: 'Glamor', confidence: 0.7 });
+    assert.deepEqual([g.ok, g.lane, g.tokens.join(' ')], [true, 'dictionary', 'glamor']);
+    // a notes label with a dictionary term (Stylus is another real tool: only the model, reading the passage, may choose)
+    const st = b1("at the same time, Stylus can't do that", { old: 'Stylus', new: 'Stylis', source: 'notes', confidence: 0.9 });
+    assert.deepEqual([st.ok, st.tokens.join(' ')], [true, 'stylis']);
+    // a lower-case dictionary term is not an ordinary word
+    assert.equal(b1('everything on Unpackage, that is', { old: 'Unpackage,', new: 'unpkg,', confidence: 0.9 }).ok, true);
+    // a join: same letters, the spaces go
+    assert.deepEqual(b1('we use React XP for that', { old: 'React XP', new: 'ReactXP', confidence: 0.8 }).tokens, ['ReactXP']);
+    assert.deepEqual(b1('works at Think Mill. He said', { old: 'Think Mill.', new: 'Thinkmill.', confidence: 0.85 }).tokens, ['Thinkmill.']);
+    assert.match(b1('you are on to something here', { old: 'on to', new: 'onto', confidence: 0.95 }).why, /word count/);
+    assert.match(b1('I worked at Health line for a year', { old: 'Health line', new: 'Healthline', confidence: 0.7 }).why, /below 0.9/, 'a join of a name nobody has listed still needs the sounds-alike bar');
+    assert.equal(b1('I worked at Health line for a year', { old: 'Health line', new: 'Healthline', confidence: 0.8 }).lane, 'sounds-alike');
+    // someone credited on this episode, misheard beyond recognition
+    const ives = [evidenceTokens(['Ives van Hoorne'])];
+    assert.equal(b1('All right. Well, Hayes, thank you so much', { old: 'Hayes,', new: 'Ives,', source: 'seed', confidence: 0.85 }, { rules: { seedTokens: evidenceTokens(['Ives van Hoorne']), episodePeople: ives } }).ok, true);
+    assert.match(b1('All right. Well, Hayes, thank you so much', { old: 'Hayes,', new: 'Ives,', source: 'seed', confidence: 0.85 }, { rules: { seedTokens: evidenceTokens(['Ives van Hoorne']) } }).why, /does not sound like/, 'not for a name from elsewhere');
+    assert.match(b1('All right. Well, Hayes, thank you so much', { old: 'Hayes,', new: 'Ives,', source: 'seed', confidence: 0.7 }, { rules: { seedTokens: evidenceTokens(['Ives van Hoorne']), episodePeople: ives } }).why, /below 0.9/);
     // evidence is what code finds, not the model's label: Swizec is a seed, the model called it model-knowledge
     assert.equal(lanes('thanks to Swizzitz, see you', { old: 'Swizzitz,', new: 'Swizec,', confidence: 0.65 }).lane, 'evidence');
     // and a seed label does not excuse a low-confidence swap that does not sound like what was said
