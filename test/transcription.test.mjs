@@ -94,7 +94,7 @@ describe('seed terms (lean)', () => {
     assert.ok(!k(51).includes('Reducers') && !k(51).includes('g2i.co'));
     for (const t of ['Swizec Teller', 'Infinite Red', 'Toptal']) assert.ok(k(67).includes(t), t);
     for (const t of ['reactpodcast.infinite.red', 'toptal.com/freelance/jobs', 'toptaljobs.com', 'swizec.com', 'learnwhileyoupoop', 'Hustle']) assert.ok(!k(67).includes(t), t);
-    for (const n of [51, 61, 67]) { assert.ok(k(n).includes('Chantastic') && !k(n).includes('chantastic')); assert.ok(k(n).length <= config.seedLimit, `${n}: ${k(n).length}`); }
+    for (const n of [51, 61, 67]) { assert.ok(k(n).includes('chantastic') && !k(n).includes('Chantastic'), 'the host is lower case'); assert.ok(k(n).length <= config.seedLimit, `${n}: ${k(n).length}`); }
   });
   test('notes links decode entities', () => {
     assert.deepEqual(notesLinks('<a href="https://a.b/?x=1&amp;y=2">Tom &amp; Jerry</a>'), [{ href: 'https://a.b/?x=1&y=2', text: 'Tom & Jerry' }]);
@@ -201,7 +201,7 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     assert.equal(v.provider_id, 'tx1');
     assert.equal(v.r2_json_key, 'reactpodcast/transcripts/versions/61/1.json');
     assert.ok(JSON.parse(v.segments).length === 2 && v.text.includes('phanatic.github.io'), 'chunked columns round-trip');
-    assert.deepEqual(JSON.parse(v.speaker_map), { A: 'Michael Chan', B: 'Phani Raju' });
+    assert.deepEqual(JSON.parse(v.speaker_map), { A: 'chantastic', B: 'Phani Raju' });
     assert.ok(h.media.has('reactpodcast/transcripts/versions/61/1.vtt') && h.media.has('reactpodcast/transcripts/versions/61/1.md'));
     assert.deepEqual(h.liveRow(), before, 'live transcripts row unchanged');
     const again = await submitRun(h.io, h.ctx, { episodes: [61] });
@@ -497,7 +497,7 @@ describe('stage B/C end to end (fake gateway)', () => {
     const again = await runStageB(h.io, ctx, { slug: '61', model: 'fake', input });
     assert.equal(again.cached, true); assert.equal(sent.length, 1, 'same inputs: no second call');
     const c = await runStageC(h.io, ctx, { slug: '61', input, stageA: b.plan.v, stageB: b.doc, model: 'fake', title: 'T' });
-    assert.deepEqual(c.segments.map((x) => [x.start_ms, x.end_ms, x.speaker, x.speaker_name, x.text]), [[0, 4000, 'A', 'Michael Chan', 'Welcome Phani Raju.'], [4000, 9000, 'B', 'Phani Raju', 'Thanks, my site is fnatic.github.io.']]);
+    assert.deepEqual(c.segments.map((x) => [x.start_ms, x.end_ms, x.speaker, x.speaker_name, x.text]), [[0, 4000, 'A', 'chantastic', 'Welcome Phani Raju.'], [4000, 9000, 'B', 'Phani Raju', 'Thanks, my site is fnatic.github.io.']]);
     assert.match(String(h.media.get(c.keys.html).body), /<meta name="robots" content="noindex">/);
     assert.match(c.keys.vtt, /^reactpodcast\/transcripts\/versions\/61\/1\.fake\.[0-9a-f]{12}\.vtt$/);
     assert.deepEqual(h.liveRow(), before, 'live transcript untouched');

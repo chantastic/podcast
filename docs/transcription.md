@@ -98,7 +98,7 @@ renders from the turns stored in D1; promotion has to carry the cues across (not
 ## Fixes (inputs)
 ```sh
 node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "company Michel worked at"      # A, B, C (also episode_terms)
-node scripts/transcribe.mjs fix seed - "Chantastic" --scope show --who chan --why "host"          # show-wide
+node scripts/transcribe.mjs fix seed - "chantastic" --scope show --who chan --why "host"          # show-wide
 node scripts/transcribe.mjs fix note 67 "Packt" --who chan --why "publisher named at 45:13"         # B, C
 node scripts/transcribe.mjs fix pin 51 24:59 "is like" "is like with MobX" --who chan --why "listened"   # C only
 node scripts/transcribe.mjs fix listen 51 <listen-id> dismissed --who chan --why "audio is right"
