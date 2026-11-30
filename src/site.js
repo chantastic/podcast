@@ -9,6 +9,14 @@ export const jsonLd = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
 // Canonical URLs always use the production origin so staging never competes with it.
 export const canonicalOrigin = (show) => show.environments.production.siteOrigin;
 
+// Page <meta name="description"> / og:description. Trim at a word boundary so a 300-character
+// cap never cuts mid-word (e.g. episode 123's "what sk").
+export function metaDescription(s, max = 300) {
+  if (!s || s.length <= max) return s;
+  const cut = s.slice(0, max - 1);
+  return cut.slice(0, Math.max(cut.lastIndexOf(' '), 200)).replace(/[\s,.;:]+$/, '') + '…';
+}
+
 // JSON-LD lives in src/structured-data.js.
 
 export const redirect = (location, status = 301) => new Response(null, { status, headers: { location, 'cache-control': 'public, max-age=86400' } });
