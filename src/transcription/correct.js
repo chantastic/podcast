@@ -15,11 +15,12 @@
 // stale render.
 import { fingerprint, decode } from './seeds.js';
 import { composeNotes } from '../notes.js';
-import { renderMarkdown, renderVtt, nameSpeakersFromPeople } from './result.js';
+import { renderMarkdown, nameSpeakersFromPeople } from './result.js';
 import { soundsAlike } from './diff.js';
 import { clockTime } from '../transcripts.js';
 import * as store from './store.js';
 import { wordSegments, toCues, replaceInSegment, replaceTokens } from './cues.js';
+import { exportAll } from './exporters.js';
 
 export const PROMPT_VERSION = 'c2';
 const round4 = (n) => Math.round(n * 10000) / 10000;
@@ -384,8 +385,9 @@ export async function runStageC(io, ctx, { slug, input, stageA, stageB, model, t
   const cues = toCues(p.segs, config.cues);
   const cKey = (await fingerprint({ b: stageB?.cacheKey || 'none', stageA: stageA.fingerprint, pins: pins.map((x) => [x.id, x.payload]), render: 'c2', cues: config.cues || null, speakers: named.speakerMap })).slice(0, 12);
   const base = `${show.r2Prefix}transcripts/versions/${slug}/${stageA.version}.${model ? modelTag(model) : 'uncorrected'}.${cKey}`;
-  const keys = { vtt: `${base}.vtt`, md: `${base}.md`, html: `${base}.html`, json: `${base}.json` };
-  await io.media.put(keys.vtt, renderVtt(cues), 'text/vtt; charset=utf-8');
+  const keys = { md: `${base}.md`, html: `${base}.html`, json: `${base}.json` };
+  // Caption files for other apps (vtt, srt, Podcasting 2.0 json): the same cues, one exporter each.
+  for (const x of exportAll(cues)) { keys[x.name] = `${base}.${x.ext}`; await io.media.put(keys[x.name], x.body, x.type); }
   await io.media.put(keys.md, renderMarkdown({ title, segments: out }), 'text/markdown; charset=utf-8');
   await io.media.put(keys.html, renderHtml({ title, segments: out }), 'text/html; charset=utf-8');
   await io.media.put(keys.json, JSON.stringify({ stage: 'C', slug, version: stageA.version, model: model || null, stageB: stageB?.cacheKey || null, pins: { applied: p.applied, stale: p.stale }, speakers: named.speakers, doubts: named.doubts, segments: out, cues }), 'application/json; charset=utf-8');
