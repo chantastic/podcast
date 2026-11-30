@@ -69,6 +69,46 @@ Validation details (from the gemma trial on 61, 51 and 67, where correct edits w
 
 Applied edits record `replaced` (the transcript's tokens) and `tokens` (what they became); stage C replays those.
 
+### The confidence floor and its two lanes
+
+A `model-knowledge` edit needs `modelKnowledgeMinConfidence` (0.9). Under that it is applied only when code, not the
+model's label, finds a reason:
+
+| Lane | Needs | Config |
+|---|---|---|
+| `dictionary` | the new words are dictionary terms, they sound like the old words, confidence at least 0.6 | `dictionaryMinConfidence` |
+| `sounds-alike` | the new words sound like the old words, confidence at least 0.75 | `soundsAlikeMinConfidence` |
+
+An edit let through this way carries `lane` in the record and is counted in the report. Unset either config value to
+close that lane. The sound test is `soundsAlike` in `src/transcription/diff.js`; it is deliberately crude
+(`copyright` and `copy-on-write` do not pass).
+
+### Replay: a rule change does not pay the model again
+
+Stage B keeps two things apart:
+
+- **The question** (`proposalKey`): the transcript, seeds, notes, model, prompt and settings. The model's answer is
+  stored once as `<model>-<proposalKey>.proposals.json`.
+- **The judgement** (`cacheKey`): the question plus `VALIDATOR_VERSION`, the lane thresholds and the dictionary.
+
+Change a validator rule, a threshold or the dictionary and `correct` finds the stored answer, judges it again and
+writes a new record with `replay` set, `costUsd` 0 and no gateway call. Change the prompt, seeds, notes or model and
+the question is new, so the model is called. `--force` always calls it. Records from before this split are read back
+from their applied and rejected lists (`replay.from: "record"`).
+
+## Spelling dictionary
+
+`src/transcription/dictionary.js` plus the show's `dictionary` in `shows/transcription/<show>.json`. It says how a term
+is written. It is not the hint list: hints go to the recogniser and stay lean; the dictionary never leaves the code.
+
+- **Unambiguous terms are fixed by code** in stage C, after the model's edits and before pins: `Github` to `GitHub`,
+  `low-dash` to `Lodash`, `Chantastic` to `chantastic`. Listed as `normalised` in the stage C record. Word times kept.
+- **Ambiguous terms** (`ambiguous: true`: React, Flow, Relay, Spec) are also ordinary words. Code never rewrites them.
+  They count as evidence when the correction model proposes them (the `dictionary` lane above).
+- A show entry replaces a shared entry with the same term. `variants` are other spellings that always mean the term.
+
+Add to the shared list only what is true for every show. A name, a network or a sponsor belongs to the show.
+
 Timestamps and speakers are never modified. Speakers are named from the episode's people.
 
 Gateway: AssemblyAI LLM Gateway (same key and balance as transcription; `config.correction.gateway`). The model is a

@@ -32,6 +32,15 @@
     }
   },
   "seedLimit": 35,
+  "_dictionaryNote": "Spelling dictionary for this show, added to the shared one in src/transcription/dictionary.js. Never sent to the recogniser. ambiguous: also an ordinary word, so only the correction model may write it.",
+  "dictionary": [
+    { "term": "chantastic" },
+    { "term": "React Podcast" },
+    { "term": "spec.fm" },
+    { "term": "Spec", "ambiguous": true },
+    { "term": "G2i" },
+    { "term": "Infinite Red" }
+  ],
   "_speakerNamesNote": "Empty on purpose (Chan, 2026-11-30): the host is \"chantastic\" everywhere, lower case. \"Michael Chan\" appears only where someone says it. A caption name here would override the people record.",
   "speakerNames": {},
   "correction": {
@@ -46,6 +55,8 @@
     "contextSegments": 3,
     "lowConfidence": 0.6,
     "modelKnowledgeMinConfidence": 0.9,
+    "soundsAlikeMinConfidence": 0.75,
+    "dictionaryMinConfidence": 0.6,
     "maxOutputTokens": 10000,
     "estOutputTokensPerChunk": 4000,
     "pricingAsOf": "2026-11-30",

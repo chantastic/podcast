@@ -82,7 +82,31 @@
       "type": "array",
       "items": { "$ref": "#/$defs/listen" }
     },
-    "createdAt": { "type": "string", "minLength": 1 }
+    "createdAt": { "type": "string", "minLength": 1 },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "How code judged the model's proposals. Part of the cache key; the question put to the model is not affected by it.",
+      "required": ["validator", "soundsAlikeMin", "dictionaryMin", "dictionaryTerms"],
+      "properties": {
+        "validator": { "type": "string" },
+        "soundsAlikeMin": { "type": ["number", "null"] },
+        "dictionaryMin": { "type": ["number", "null"] },
+        "dictionaryTerms": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "replay": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Present when the model was not called: its stored answer to the same question was judged again. costUsd and usage are then zero.",
+      "required": ["proposalKey", "from", "originalCostUsd", "originalCreatedAt"],
+      "properties": {
+        "proposalKey": { "type": "string" },
+        "from": { "enum": ["proposals", "record"] },
+        "originalCostUsd": { "type": ["number", "null"] },
+        "originalCreatedAt": { "type": ["string", "null"] }
+      }
+    }
   },
   "$defs": {
     "usage": {
@@ -124,6 +148,7 @@
             "replaced": { "type": "array", "items": { "type": "string" }, "description": "The transcript's own tokens the edit covered, with their punctuation. Absent on records written before word-count changes were allowed." },
             "tokens": { "type": "array", "items": { "type": "string" }, "description": "What those tokens became. May be a different number of tokens than replaced." },
             "segmentBefore": { "type": "string" },
+            "lane": { "enum": ["dictionary", "sounds-alike"], "description": "Set when a model-knowledge edit under the confidence floor was let through: its new words are dictionary terms, or they sound like the old ones." },
             "overCorrection": {
               "type": ["object", "null"],
               "additionalProperties": false,

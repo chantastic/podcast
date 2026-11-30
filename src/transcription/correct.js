@@ -21,8 +21,12 @@ import { clockTime } from '../transcripts.js';
 import * as store from './store.js';
 import { wordSegments, toCues, replaceInSegment, replaceTokens } from './cues.js';
 import { exportAll } from './exporters.js';
+import { buildDictionary, normaliseSegment } from './dictionary.js';
 
 export const PROMPT_VERSION = 'c2';
+// Bump when validateEdit's rules change. Part of the stage B cache key, not of the question put to the model, so a
+// validator change replays stored proposals instead of paying the model again.
+export const VALIDATOR_VERSION = 'v3';
 const round4 = (n) => Math.round(n * 10000) / 10000;
 
 // ---------- evidence ----------
@@ -147,7 +151,7 @@ export function parseOutput(content) {
 const core = (w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}#+]+$/gu, '');
 const edges = (w) => { const c = core(w); const i = c ? w.indexOf(c) : w.length; return [w.slice(0, i), w.slice(i + c.length)]; };
 // An ordinary word: all lower case. A handle (@swizec), a domain (swizec.com) or a seed term (lodash) is not ordinary.
-const isOrdinary = (w, seedTokens) => /^[\p{Ll}']+$/u.test(core(w)) && !/^[^\p{L}\p{N}]*@/u.test(w) && !seedTokens?.has(core(w));
+const isOrdinary = (w, seedTokens, dictTokens) => /^[\p{Ll}']+$/u.test(core(w)) && !/^[^\p{L}\p{N}]*@/u.test(w) && !seedTokens?.has(core(w)) && !dictTokens?.has(core(w));
 export function evidenceTokens(list) {
   const set = new Set();
   for (const t of list) for (const w of String(t).split(/\s+/)) { const c = core(w); if (c) { set.add(c); for (const p of c.split(/[^\p{L}\p{N}.]+/u)) if (p) set.add(p); } }
@@ -172,7 +176,7 @@ export const COUNT_CHANGE = { maxOld: 12, maxNew: 6, maxGrowth: 2 };
 
 // One edit against the CURRENT text of its segment. Returns { ok, why } or { ok, at, replaced, tokens, changed }:
 // `replaced` are the transcript's tokens the edit covers, `tokens` what they become (transcript punctuation kept).
-export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, threshold, minModelKnowledge }) {
+export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictTokens = null, threshold, minModelKnowledge, soundsAlikeMin = null, dictionaryMin = null }) {
   const bad = (why, extra = {}) => ({ ok: false, why, ...extra });
   const s = segs[e.segment];
   if (!s) return bad('unknown segment');
@@ -219,20 +223,30 @@ export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, threshol
     // Allowed two ways: the new words are a name or term from the seeds or notes, or every word that goes was one
     // the recogniser was unsure of. "on to" -> "onto" is neither.
     const evidence = e.source === 'seed' ? seedTokens : e.source === 'notes' ? notesTokens : null;
-    const backed = !!evidence && fresh.length > 0 && fresh.some((t) => !isOrdinary(t, seedTokens)) && newCore.every((w) => backedBy(evidence, w));
+    const backed = !!evidence && fresh.length > 0 && fresh.some((t) => !isOrdinary(t, seedTokens, dictTokens)) && newCore.every((w) => backedBy(evidence, w));
     const unsure = !!words && gone.length > 0 && gone.every((j) => isLow(words[j], threshold));
     if (!backed && !unsure) return bad(`${count} without seed or notes evidence or low-confidence words`);
   }
-  if (e.source === 'seed' && !newCore.every((w) => backedBy(seedTokens, w))) return bad('source "seed" but the new words are not in the seed list');
+  const inDict = (w) => !!dictTokens && backedBy(dictTokens, w);
+  if (e.source === 'seed' && !newCore.every((w) => backedBy(seedTokens, w) || inDict(w))) return bad('source "seed" but the new words are not in the seed list');
   if (e.source === 'notes' && !newCore.every((w) => backedBy(notesTokens, w))) return bad('source "notes" but the new words are not in the notes');
   const conf = Number(e.confidence);
-  if (e.source === 'model-knowledge' && !(conf >= minModelKnowledge)) return bad(`model-knowledge below ${minModelKnowledge} confidence (${e.confidence})`);
+  // Below the floor a model-knowledge edit gets through only by one of two lanes, both decided by code, not by the
+  // model's label: the new words are dictionary terms, or (higher bar) the new words simply sound like the old ones.
+  let lane = null;
+  if (e.source === 'model-knowledge' && !(conf >= minModelKnowledge)) {
+    const olds = oldT.length === newT.length ? changed.map((i) => replaced[i]) : replaced, news = oldT.length === newT.length ? changed.map((i) => out[i]) : out;
+    const alike = soundsAlike(olds, news.join(' '));
+    if (alike && dictionaryMin != null && conf >= dictionaryMin && newCore.length && newCore.every(inDict)) lane = 'dictionary';
+    else if (alike && soundsAlikeMin != null && conf >= soundsAlikeMin) lane = 'sounds-alike';
+    else return bad(`model-knowledge below ${minModelKnowledge} confidence (${e.confidence})`);
+  }
   // An ordinary word may change only where the recogniser was unsure. Casing-only changes (Reducers -> reducers) are
   // allowed fixes and skip this check.
-  if (oldT.length === newT.length && !casingOnly && changed.every((i) => isOrdinary(newT[i], seedTokens))) {
+  if (oldT.length === newT.length && !casingOnly && changed.every((i) => isOrdinary(newT[i], seedTokens, dictTokens))) {
     if (!words || changed.some((i) => !isLow(words[i], threshold))) return bad(`ordinary word changed but not marked low-confidence (< ${threshold})`);
   }
-  return { ok: true, at, replaced, tokens: out, changed, oldT, newT, casingOnly };
+  return { ok: true, at, replaced, tokens: out, changed, oldT, newT, casingOnly, lane };
 }
 
 function applyAt(s, at, count, tokens) { replaceTokens(s, at, count, tokens); }
@@ -259,12 +273,35 @@ export async function correctionPlan(io, ctx, { slug, version, model, input }) {
   const noteFixes = (await store.fixes(io.db, show.id, slug, 'note')).map((f) => f.payload);
   const evidence = evidenceText({ ...input, notesFromEntities: show.notesFromEntities === true, noteFixes });
   const settings = { promptVersion: PROMPT_VERSION, chunkMinutes: c.chunkMinutes, contextSegments: c.contextSegments, lowConfidence: c.lowConfidence, modelKnowledgeMinConfidence: c.modelKnowledgeMinConfidence, maxOutputTokens: c.maxOutputTokens };
-  const cacheKey = await fingerprint({ stageA: { fingerprint: v.fingerprint, providerId: v.provider_id }, seeds, evidence, model, settings, rules: RULES, schema: OUTPUT_SCHEMA });
-  return { v, seeds, evidence, noteFixes, settings, cacheKey };
+  // proposalKey: everything the model is asked. Same key, same question, so its stored answer is reused.
+  // cacheKey: the question plus how code judges the answer (validator version, lanes, dictionary).
+  const proposalKey = await fingerprint({ stageA: { fingerprint: v.fingerprint, providerId: v.provider_id }, seeds, evidence, model, settings, rules: RULES, schema: OUTPUT_SCHEMA });
+  const dictionary = buildDictionary(config.dictionary || []);
+  const validation = { validator: VALIDATOR_VERSION, soundsAlikeMin: c.soundsAlikeMinConfidence ?? null, dictionaryMin: c.dictionaryMinConfidence ?? null, dictionary: dictionary.key };
+  const cacheKey = await fingerprint({ proposalKey, validation });
+  return { v, seeds, evidence, noteFixes, settings, proposalKey, cacheKey, dictionary, validation };
 }
 
 export const modelTag = (model) => String(model).replace(/[^a-z0-9.-]+/gi, '-').toLowerCase();
 export const stageBKey = (show, slug, version, model, cacheKey) => `${show.r2Prefix}transcripts/versions/${slug}/${version}/correct/${modelTag(model)}-${cacheKey.slice(0, 16)}.json`;
+// What the model answered, before any validation: [{ chunk, edits, listen }] plus usage and cost. Written once per question.
+export const proposalsKey = (show, slug, version, model, proposalKey) => `${show.r2Prefix}transcripts/versions/${slug}/${version}/correct/${modelTag(model)}-${proposalKey.slice(0, 16)}.proposals.json`;
+
+// Stored answer for this question, if there is one. Records written before proposals were kept apart (their cache key
+// was the proposal key) are read back from their applied + rejected lists.
+async function storedProposals(io, show, slug, plan, model, chunks) {
+  const own = await io.media.get(proposalsKey(show, slug, plan.v.version, model, plan.proposalKey));
+  if (own) return { ...JSON.parse(own), from: 'proposals' };
+  const old = await io.media.get(stageBKey(show, slug, plan.v.version, model, plan.proposalKey));
+  if (!old) return null;
+  const d = JSON.parse(old);
+  if (d.stage !== 'B' || d.replay) return null;
+  const chunkOf = (segment) => chunks.find((ch) => ch.ids.includes(segment))?.index ?? 0;
+  const edits = [...d.applied, ...d.rejected].map((e, i) => ({ e, i })).sort((a, b) => (a.e.chunk - b.e.chunk) || (a.e.segment - b.e.segment) || (a.i - b.i)).map(({ e }) => e);
+  return { from: 'record', usage: d.usage, costUsd: d.costUsd, createdAt: d.createdAt, calls: d.calls,
+    chunks: chunks.map((ch) => ({ chunk: ch.index, edits: edits.filter((e) => e.chunk === ch.index).map(({ segment, old: o, new: n, source, reason, confidence }) => ({ segment, old: o, new: n, source, reason, confidence })),
+      listen: d.listens.filter((l) => chunkOf(l.segment) === ch.index).map(({ segment, words, note }) => ({ segment, words, note })) })) };
+}
 
 export async function estimateCorrection(io, ctx, plan, segs) {
   const c = ctx.config.correction, m = modelPricing(ctx.config, plan.model);
@@ -292,51 +329,72 @@ export async function runStageB(io, ctx, { slug, version, model, input, force = 
   const named = nameSpeakersFromPeople(wordSegments(raw).map((s) => ({ ...s })), people, { speakerNames: config.speakerNames || {} });
   const segs = wordSegments(raw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name }));
   const est = await estimateCorrection(io, ctx, plan, segs);
-  if (budget) budget.check(est.usd, `${slug} ${model}`);
-  await store.startCorrection(io.db, k, est.usd, io.now());
-  const t0 = Date.now();
+  const chunks = chunkSegments(segs, plan.settings);
   const m = modelPricing(config, model);
-  const usage = { input: 0, output: 0, cacheRead: 0 }, calls = [], applied = [], rejected = [], listens = [];
-  const seedTokens = evidenceTokens(plan.seeds), notesTokens = evidenceTokens([plan.evidence]);
-  try {
-    for (const chunk of chunkSegments(segs, plan.settings)) {
-      const msgs = chunkMessages({ segs, chunk, seeds: plan.seeds, evidence: plan.evidence, threshold: c.lowConfidence });
-      const res = await callGateway(io, config, model, msgs);
-      usage.input += res.usage.input; usage.output += res.usage.output; usage.cacheRead += res.usage.cacheRead;
-      let out;
-      try { out = parseOutput(res.content); } catch (err) { calls.push({ chunk: chunk.index, requestId: res.requestId, ms: res.ms, usage: res.usage, finish: res.finish, error: `unparseable output: ${err.message}` }); continue; }
-      calls.push({ chunk: chunk.index, requestId: res.requestId, ms: res.ms, usage: res.usage, finish: res.finish, edits: out.edits.length, listen: out.listen.length });
-      for (const e of out.edits) {
-        const s = segs[e.segment];
-        const base = { chunk: chunk.index, segment: e.segment, ms: s?.start_ms ?? null, speaker: s?.speaker_name ?? null, old: e.old, new: e.new, source: e.source, reason: e.reason, confidence: e.confidence, model };
-        const r = validateEdit(e, { segs, chunk, seedTokens, notesTokens, threshold: c.lowConfidence, minModelKnowledge: c.modelKnowledgeMinConfidence });
-        if (!r.ok) { rejected.push({ ...base, status: 'rejected', why: r.why, ...(r.noop ? { noop: true } : {}) }); continue; }
-        const wordMs = s.words?.[r.at]?.start ?? s.start_ms;
-        const before = s.text;
-        applyAt(s, r.at, r.replaced.length, r.tokens);
-        applied.push({ ...base, ms: wordMs, status: 'applied', at: r.at, replaced: r.replaced, tokens: r.tokens, segmentBefore: before, overCorrection: overCorrection(r.replaced, r.tokens, r.changed) });
+  const t0 = Date.now();
+  // 1. The model's answer: stored (free) or asked now (paid, then stored).
+  let answer = force ? null : await storedProposals(io, show, slug, plan, model, chunks);
+  const replay = answer ? { proposalKey: plan.proposalKey, from: answer.from, originalCostUsd: answer.costUsd ?? null, originalCreatedAt: answer.createdAt ?? null } : null;
+  let usage = { input: 0, output: 0, cacheRead: 0 }, calls = [], costUsd = 0;
+  if (!answer) {
+    if (budget) budget.check(est.usd, `${slug} ${model}`);
+    await store.startCorrection(io.db, k, est.usd, io.now());
+    const out = [];
+    try {
+      for (const chunk of chunks) {
+        const msgs = chunkMessages({ segs, chunk, seeds: plan.seeds, evidence: plan.evidence, threshold: c.lowConfidence });
+        const res = await callGateway(io, config, model, msgs);
+        usage.input += res.usage.input; usage.output += res.usage.output; usage.cacheRead += res.usage.cacheRead;
+        let parsed;
+        try { parsed = parseOutput(res.content); } catch (err) { calls.push({ chunk: chunk.index, requestId: res.requestId, ms: res.ms, usage: res.usage, finish: res.finish, error: `unparseable output: ${err.message}` }); continue; }
+        calls.push({ chunk: chunk.index, requestId: res.requestId, ms: res.ms, usage: res.usage, finish: res.finish, edits: parsed.edits.length, listen: parsed.listen.length });
+        out.push({ chunk: chunk.index, edits: parsed.edits, listen: parsed.listen });
       }
-      for (const l of out.listen) {
-        const s = segs[l.segment];
-        const toks = String(l.words || '').split(/\s+/).filter(Boolean);
-        const at = s ? findUnique(s.text.split(/\s+/), toks)[0] : undefined;
-        const ms = s ? (at != null && s.words ? s.words[at].start : s.start_ms) : null;
-        listens.push({ id: (await fingerprint({ slug, version: plan.v.version, segment: l.segment, words: l.words })).slice(0, 10), segment: l.segment, ms, time: ms != null ? clockTime(ms) : null, speaker: s?.speaker_name ?? null, words: l.words, note: l.note, model });
-      }
+    } catch (err) {
+      costUsd = round4(tokenCostUsd(m, usage));
+      await store.finishCorrection(io.db, k, { status: 'failed', costUsd, inputTokens: usage.input, outputTokens: usage.output, runMs: Date.now() - t0, error: err.message }, io.now());
+      if (budget) budget.spend(costUsd);
+      throw err;
     }
-  } catch (err) {
-    const costUsd = round4(tokenCostUsd(m, usage));
-    await store.finishCorrection(io.db, k, { status: 'failed', costUsd, inputTokens: usage.input, outputTokens: usage.output, runMs: Date.now() - t0, error: err.message }, io.now());
+    costUsd = round4(tokenCostUsd(m, usage));
+    answer = { chunks: out, usage, costUsd, calls, createdAt: io.now().toISOString() };
+    await io.media.put(proposalsKey(show, slug, plan.v.version, model, plan.proposalKey), JSON.stringify({ proposalKey: plan.proposalKey, slug, version: plan.v.version, model, ...answer }, null, 1), 'application/json; charset=utf-8');
     if (budget) budget.spend(costUsd);
-    throw err;
+  } else {
+    await store.startCorrection(io.db, k, 0, io.now());
+    calls = answer.calls || [];
   }
-  const costUsd = round4(tokenCostUsd(m, usage));
+  // 2. Code judges the answer. Runs the same whether the answer is new or stored.
+  const applied = [], rejected = [], listens = [];
+  const seedTokens = evidenceTokens(plan.seeds), notesTokens = evidenceTokens([plan.evidence]);
+  const rules = { seedTokens, notesTokens, dictTokens: plan.dictionary.tokens, threshold: c.lowConfidence, minModelKnowledge: c.modelKnowledgeMinConfidence, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin };
+  for (const part of answer.chunks) {
+    const chunk = chunks.find((ch) => ch.index === part.chunk);
+    if (!chunk) continue;
+    for (const e of part.edits) {
+      const s = segs[e.segment];
+      const base = { chunk: chunk.index, segment: e.segment, ms: s?.start_ms ?? null, speaker: s?.speaker_name ?? null, old: e.old, new: e.new, source: e.source, reason: e.reason, confidence: e.confidence, model };
+      const r = validateEdit(e, { segs, chunk, ...rules });
+      if (!r.ok) { rejected.push({ ...base, status: 'rejected', why: r.why, ...(r.noop ? { noop: true } : {}) }); continue; }
+      const wordMs = s.words?.[r.at]?.start ?? s.start_ms;
+      const before = s.text;
+      applyAt(s, r.at, r.replaced.length, r.tokens);
+      applied.push({ ...base, ms: wordMs, status: 'applied', at: r.at, replaced: r.replaced, tokens: r.tokens, ...(r.lane ? { lane: r.lane } : {}), segmentBefore: before, overCorrection: overCorrection(r.replaced, r.tokens, r.changed) });
+    }
+    for (const l of part.listen) {
+      const s = segs[l.segment];
+      const toks = String(l.words || '').split(/\s+/).filter(Boolean);
+      const at = s ? findUnique(s.text.split(/\s+/), toks)[0] : undefined;
+      const ms = s ? (at != null && s.words ? s.words[at].start : s.start_ms) : null;
+      listens.push({ id: (await fingerprint({ slug, version: plan.v.version, segment: l.segment, words: l.words })).slice(0, 10), segment: l.segment, ms, time: ms != null ? clockTime(ms) : null, speaker: s?.speaker_name ?? null, words: l.words, note: l.note, model });
+    }
+  }
   const doc = { stage: 'B', slug, version: plan.v.version, stageA: { providerId: plan.v.provider_id, fingerprint: plan.v.fingerprint, r2: plan.v.r2_json_key }, model, gateway: c.gateway.name, settings: plan.settings, cacheKey: plan.cacheKey,
-    seeds: plan.seeds, evidence: plan.evidence, estimate: est, usage, costUsd, runMs: Date.now() - t0, calls, applied, rejected, listens, createdAt: io.now().toISOString() };
+    seeds: plan.seeds, evidence: plan.evidence, estimate: est, usage, costUsd, runMs: Date.now() - t0, calls, applied, rejected, listens, createdAt: io.now().toISOString(),
+    validation: { validator: plan.validation.validator, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin, dictionaryTerms: plan.dictionary.terms.length }, ...(replay ? { replay } : {}) };
   await io.media.put(r2Key, JSON.stringify(doc, null, 1), 'application/json; charset=utf-8');
   await store.finishCorrection(io.db, k, { status: 'completed', costUsd, inputTokens: usage.input, outputTokens: usage.output, runMs: doc.runMs, applied: applied.length, rejected: rejected.length, listens: listens.length, r2Key }, io.now());
-  if (budget) budget.spend(costUsd);
-  return { cached: false, doc, plan };
+  return { cached: false, replayed: !!replay, doc, plan };
 }
 
 // ---------- stage C ----------
@@ -377,23 +435,26 @@ export async function runStageC(io, ctx, { slug, input, stageA, stageB, model, t
     if (t.slice(e.at, e.at + replaced.length).join(' ') !== replaced.join(' ')) throw new Error(`stage B edit no longer lines up (segment ${e.segment})`);
     replaceTokens(s, e.at, replaced.length, tokens);
   }
+  // Dictionary spellings, by code: after the model's edits, before pins (a pin has the last word).
+  const dictionary = buildDictionary(config.dictionary || []);
+  const normalised = segs.flatMap((s) => normaliseSegment(s, dictionary, replaceTokens));
   const afterB = segs.map((s) => ({ ...s, words: s.words && s.words.map((w) => ({ ...w })) }));
   const pins = await store.fixes(io.db, show.id, slug, 'pin');
   const p = applyPins(segs, pins);
   // One source, two shapes: `out` is speaker turns (page, markdown, html); `cues` is sentence-level captions (vtt).
   const out = p.segs.map(({ id, start_ms, end_ms, speaker, speaker_name, text }) => ({ id, start_ms, end_ms, speaker, speaker_name, text }));
   const cues = toCues(p.segs, config.cues);
-  const cKey = (await fingerprint({ b: stageB?.cacheKey || 'none', stageA: stageA.fingerprint, pins: pins.map((x) => [x.id, x.payload]), render: 'c2', cues: config.cues || null, speakers: named.speakerMap })).slice(0, 12);
+  const cKey = (await fingerprint({ b: stageB?.cacheKey || 'none', stageA: stageA.fingerprint, pins: pins.map((x) => [x.id, x.payload]), render: 'c3', cues: config.cues || null, speakers: named.speakerMap, dictionary: dictionary.key })).slice(0, 12);
   const base = `${show.r2Prefix}transcripts/versions/${slug}/${stageA.version}.${model ? modelTag(model) : 'uncorrected'}.${cKey}`;
   const keys = { md: `${base}.md`, html: `${base}.html`, json: `${base}.json` };
   // Caption files for other apps (vtt, srt, Podcasting 2.0 json): the same cues, one exporter each.
   for (const x of exportAll(cues)) { keys[x.name] = `${base}.${x.ext}`; await io.media.put(keys[x.name], x.body, x.type); }
   await io.media.put(keys.md, renderMarkdown({ title, segments: out }), 'text/markdown; charset=utf-8');
   await io.media.put(keys.html, renderHtml({ title, segments: out }), 'text/html; charset=utf-8');
-  await io.media.put(keys.json, JSON.stringify({ stage: 'C', slug, version: stageA.version, model: model || null, stageB: stageB?.cacheKey || null, pins: { applied: p.applied, stale: p.stale }, speakers: named.speakers, doubts: named.doubts, segments: out, cues }), 'application/json; charset=utf-8');
+  await io.media.put(keys.json, JSON.stringify({ stage: 'C', slug, version: stageA.version, model: model || null, stageB: stageB?.cacheKey || null, pins: { applied: p.applied, stale: p.stale }, speakers: named.speakers, doubts: named.doubts, normalised, segments: out, cues }), 'application/json; charset=utf-8');
   // Raw-like shape of the stage B result (for the over-correction diff against stage A).
   const draftRaw = { ...raw, text: afterB.map((s) => s.text).join(' '), utterances: afterB.map((s, i) => ({ ...raw.utterances[i], text: s.text, words: s.words || raw.utterances[i].words })), words: afterB.flatMap((s, i) => s.words || raw.utterances[i].words) };
-  return { keys, cKey, pins: { applied: p.applied, stale: p.stale }, segments: out, cues, named, raw, draftRaw };
+  return { keys, cKey, pins: { applied: p.applied, stale: p.stale }, normalised, segments: out, cues, named, raw, draftRaw };
 }
 
 // Spending guard shared by stage A and B in one run: run cap + month cap (both include correction).
