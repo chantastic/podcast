@@ -149,7 +149,13 @@ is written. It is not the hint list: hints go to the recogniser and stay lean; t
   becomes `Michel Weststrate's`. Only for full names in that episode's seeds.
 - A show entry replaces a shared entry with the same term. `variants` are other spellings that always mean the term.
 
-Add to the shared list only what is true for every show. A name, a network or a sponsor belongs to the show.
+The shared list is short on purpose (about fifteen names any show might say: GitHub, YouTube, iOS). Everything about
+a show's own field lives in that show's `dictionary`: for React Podcast, the React and web development terms, the
+host, the network and sponsors. A second show starts with the short shared list and adds its own.
+
+**When to add a term.** These transcripts do not have to be perfect, and this stays a general tool. Add a term when
+the same miss shows up across several episodes; leave a one-off alone. Add it to the show unless a show on an
+unrelated subject would need it too.
 
 Timestamps and speakers are never modified. Speakers are named from the episode's people.
 

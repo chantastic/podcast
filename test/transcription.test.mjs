@@ -175,7 +175,8 @@ describe('transcribe job (fake D1/R2/provider)', () => {
   });
   test('caps refuse the whole run before anything is sent', async () => {
     const h = harness();
-    const ctx = { ...h.ctx, config: { ...h.ctx.config, caps: { ...h.ctx.config.caps, maxEpisodesPerRun: 5 } } };
+    // The test sets every cap itself: the show's real caps change with each batch and must not decide this test.
+    const ctx = { ...h.ctx, config: { ...h.ctx.config, caps: { ...h.ctx.config.caps, runUsd: 2, monthUsd: 10, maxEpisodesPerRun: 5 } } };
     await assert.rejects(submitRun(h.io, ctx, { episodes: [61], maxRunUsd: 0.1 }), /over the run cap/);
     h.db.prepare(`INSERT INTO transcript_versions (show_id, slug, version, status, fingerprint, provider_id, params, cost_estimate_usd, created_at, updated_at) VALUES ('reactpodcast', '1', 1, 'completed', 'f', 'old', '{}', 9.9, '2026-11-01T00:00:00Z', 'x')`).run();
     await assert.rejects(submitRun(h.io, ctx, { episodes: [61] }), /over the month cap/);
@@ -275,6 +276,14 @@ describe('speakers and comparison', () => {
     // without the hand-off to the co-host, he is still placed: one person and one voice are left
     const r2 = nameSpeakersFromPeople(segs.map((s) => (s.start_ms === 940000 ? { ...s, text: 'We also have two awesome friends of mine.' } : s)), people);
     assert.deepEqual(r2.matches.C, { name: 'chantastic', slug: 'chantastic', by: 'the one person and the one voice left' });
+  });
+  test('no host introduction and three or more voices: nobody is guessed to be the host', () => {
+    const segs = say([['A', 7000, 'The sounds of React.', 40000], ['B', 50000, 'We are here with the whole team.', 900000], ['C', 960000, 'Happy to be here.', 500000], ['A', 1470000, 'I have been writing docs.', 300000]]);
+    const r = nameSpeakersFromPeople(segs, [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }, { slug: 'sophie-alpert', name: 'Sophie Alpert', role: 'guest' }]);
+    assert.deepEqual(r.speakerMap, { A: 'Speaker A', B: 'Speaker B', C: 'Speaker C' });
+    assert.match(r.doubts[0], /no introduction in the first 3 min and 3 voices; not named/);
+    const two = nameSpeakersFromPeople(segs.filter((s) => s.speaker !== 'C'), [MJ, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }]);
+    assert.deepEqual(two.speakerMap, { A: 'Michael Jackson', B: 'Dan Abramov' }, 'two voices: the first speaker is still taken as host, with a doubt');
   });
   test('a guest who introduces himself is named; "this is James\'s project" names nobody; two unknown voices stay unnamed', () => {
     const dan = nameSpeakersFromPeople(say([['A', 0, 'I am your host, Michael Jackson. This is Dan\'s big week.', 20000], ['B', 36000, "Hi everyone, I'm Dan. I work on React.", 900000], ['C', 940000, 'And I work on it too.', 800000]]),
@@ -398,6 +407,10 @@ describe('caption cues (sentence-level, from the word list)', () => {
     assert.equal(cues[0].start_ms, 10000); assert.equal(cues[cues.length - 1].end_ms, t.end_ms);
     assert.equal(cues.map((c) => c.text).join(' '), LONG);
   });
+  test('one word stretched past the limit still ends at 7 seconds', () => {
+    const t = { id: 0, speaker: 'A', speaker_name: 'Ken', start_ms: 3083330, end_ms: 3098210, text: 'Holla!', words: [{ text: 'Holla!', start: 3083330, end: 3098210 }] };
+    assert.deepEqual(toCues([t]).map((c) => [c.text, c.start_ms, c.end_ms]), [['Holla!', 3083330, 3090330]]);
+  });
   test('rendered WebVTT keeps the speaker voice tag on every cue', () => {
     const vtt = renderVtt(toCues([turn(0, 'A', 0, 'Welcome to the show. How are you doing today my friend?')]));
     assert.equal(vtt.match(/<v Name A>/g).length, 2);
@@ -432,7 +445,7 @@ describe('exporters (vtt, srt, Podcasting 2.0 json from the same cues)', () => {
 });
 
 describe('spelling dictionary (applied by code, never sent to the recogniser)', () => {
-  const dict = buildDictionary([{ term: 'chantastic' }, { term: 'Spec', ambiguous: true }]);
+  const dict = buildDictionary(config.dictionary); // the show's terms: React and web development, chantastic, Spec
   const fix = (text) => { const s = turn(0, 'A', 0, text); const done = normaliseSegment(s, dict, replaceTokens); return { s, done }; };
   test('unambiguous terms are rewritten wherever they appear; punctuation and possessives stay', () => {
     assert.equal(fix("On Github's site, javascript and react native: use NodeJS! I'm Chantastic.").s.text, "On GitHub's site, JavaScript and React Native: use Node.js! I'm chantastic.");
@@ -460,8 +473,12 @@ describe('spelling dictionary (applied by code, never sent to the recogniser)', 
     assert.equal(fix('back when it was SixtoFive and then six to five, we used MobXState tree. But Stylus is a preprocessor').s.text, 'back when it was 6to5 and then 6to5, we used MobX-State-Tree. But Stylus is a preprocessor');
     assert.equal(fix('use Glamour or glamor with Unpackage').done.length, 0, 'ambiguous terms and near-words are left to the model');
   });
-  test('a show term replaces a shared one', () => {
-    assert.equal(buildDictionary([{ term: 'Jamstack', variants: ['JAMstack'] }]).terms.filter((t) => t.term.toLowerCase() === 'jamstack').map((t) => t.term).join(), 'Jamstack');
+  test('the shared list is small and general; a show adds its field, and a show term replaces a shared one', () => {
+    const shared = buildDictionary([]);
+    assert.ok(shared.terms.length <= 20, `shared list has ${shared.terms.length} terms`);
+    for (const t of ['React', 'Lodash', 'stylis', 'webpack', 'chantastic']) assert.ok(!shared.terms.some((x) => x.term === t), `${t} belongs to a show`);
+    for (const t of ['React', 'Lodash', 'stylis', 'webpack', 'chantastic', 'GitHub']) assert.ok(buildDictionary(config.dictionary).terms.some((x) => x.term === t), t);
+    assert.equal(buildDictionary([{ term: 'Github' }]).terms.filter((t) => t.term.toLowerCase() === 'github').map((t) => t.term).join(), 'Github');
   });
 });
 
@@ -521,7 +538,7 @@ describe('stage B validation (code applies, model only proposes)', () => {
     const lanes = (text, e, extra = {}) => {
       const segs = seg(text, extra.low || []);
       return validateEdit({ segment: 0, reason: 'r', source: 'model-knowledge', ...e }, { segs, chunk: { ids: [0], context: [] }, seedTokens: evidenceTokens(['Swizec Teller']), notesTokens: evidenceTokens(['notes']),
-        dictTokens: buildDictionary([{ term: 'Spec', ambiguous: true }]).tokens, threshold: 0.6, minModelKnowledge: 0.9, soundsAlikeMin: 0.75, dictionaryMin: 0.6, ...extra.rules });
+        dictTokens: buildDictionary(config.dictionary).tokens, threshold: 0.6, minModelKnowledge: 0.9, soundsAlikeMin: 0.75, dictionaryMin: 0.6, ...extra.rules });
     };
     assert.equal(lanes('we use low-dash for that', { old: 'low-dash', new: 'Lodash', confidence: 0.85 }).lane, 'dictionary');
     assert.equal(lanes('React Podcast on Speck, a network', { old: 'Speck,', new: 'Spec,', confidence: 0.7 }).lane, 'dictionary');
@@ -544,7 +561,7 @@ describe('stage B validation (code applies, model only proposes)', () => {
     assert.match(lanes('the whole field of copyright collections, that is', { old: 'copyright', new: 'copy-on-write', source: 'notes', confidence: 0 }, { rules: { notesTokens: evidenceTokens(['copy-on-write']) } }).why, /under the evidence bar/, 'the model said 0: it stays out');
     assert.match(lanes('we talked to Mendix about it', { old: 'Mendix', new: 'MobX', confidence: 0.85 }).why, /below 0.9/, 'Mendix and MobX still do not sound alike');
     // ---- batch 1 (episodes 1-10) ----
-    const dict = buildDictionary([]);
+    const dict = buildDictionary(config.dictionary);
     const b1 = (text, e, extra = {}) => lanes(text, e, { ...extra, rules: { dictTokens: dict.tokens, dictCanon: dict.canon, ...(extra.rules || {}) } });
     // a dictionary term proposed in another casing is written the dictionary's way
     const g = b1('when is Glamour gonna ship', { old: 'Glamour', new: 'Glamor', confidence: 0.7 });

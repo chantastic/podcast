@@ -88,7 +88,8 @@ export function toCues(segments, options = {}) {
     }
     for (const p of merged) {
       const start = p[0].start;
-      cues.push({ start_ms: start, end_ms: Math.max(p[p.length - 1].end, start + 1), speaker: seg.speaker, speaker_name: seg.speaker_name, text: textOf(p), segment: seg.id ?? index, exact });
+      // A cue that cannot be split further (one word the recogniser stretched over laughter or music) still ends at maxMs.
+      cues.push({ start_ms: start, end_ms: Math.min(Math.max(p[p.length - 1].end, start + 1), start + o.maxMs), speaker: seg.speaker, speaker_name: seg.speaker_name, text: textOf(p), segment: seg.id ?? index, exact });
     }
   });
   return cues;

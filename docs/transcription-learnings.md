@@ -1,5 +1,10 @@
 # Transcription: what each batch taught us
 
+**Calibration (Chan, 2026-11-30).** The transcripts do not have to be perfect, and this must stay a general-purpose
+tool. Do not chase single cases or casing. A finding earns a change only when it recurs across episodes: a rule if any
+show would need it, a show dictionary term otherwise. Known small errors are accepted and not tracked. Per batch, look
+for three things: did it run, are the speakers named, is a guest's or sponsor's name wrong.
+
 The back catalog runs in small batches. After each one, every finding is filed here under one of two headings, with the
 change it led to. The point is that a fix made for React Podcast also improves the next show, where it can.
 
