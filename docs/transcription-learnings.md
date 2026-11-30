@@ -10,8 +10,7 @@ change it led to. The point is that a fix made for React Podcast also improves t
 
 When unsure, file it under this show. Promote it to general when a second show needs the same thing.
 
-How a batch is reviewed: [docs/transcription.md](transcription.md). Records: `data/reactpodcast/trials/` (trials) and
-`data/reactpodcast/runs/batch-N/` (batches).
+How a batch is reviewed: [docs/transcription.md](transcription.md). Records live on the orphan [`records`](https://github.com/chantastic/podcast/tree/records) branch (never merged into code): [`reactpodcast/trials/`](https://github.com/chantastic/podcast/tree/records/reactpodcast/trials) (trials) and [`reactpodcast/runs/batch-N/`](https://github.com/chantastic/podcast/tree/records/reactpodcast/runs) (batches).
 
 ## Trials (episodes 61, 51, 67; gemma, GLM-5.3, Sonnet 5.5, Opus 5.5)
 

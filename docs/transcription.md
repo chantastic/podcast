@@ -16,6 +16,8 @@ R2 keeps the raw AssemblyAI JSON (`versions/<slug>/<v>.json`), the stage B edit 
 and the stage C files (`versions/<slug>/<v>.<model>.<hash>.{vtt,md,html,json}`). Staged objects under `transcripts/versions/`
 are served with `x-robots-tag: noindex` and `cache-control: no-cache`.
 
+Git copies of those job records, for review in the repo, live on the orphan [`records`](https://github.com/chantastic/podcast/tree/records) branch (never merged into code): `reactpodcast/trials/` and `reactpodcast/runs/batch-N/`.
+
 ## Record shapes (model-independent)
 
 The reviewing model's name is a value, not a different schema. Opus 5.5, GLM-5.3 and Gemma write the same stage B and
