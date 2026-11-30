@@ -110,7 +110,7 @@
     "podcastGuid": {
       "type": "string",
       "format": "uuid",
-      "description": "podcast:guid (UUIDv5 of the feed URL); permanent"
+      "description": "Channel podcast:guid. UUIDv5 of the show's original RSS feed URL (podcast namespace ead4c236-bf58-58c6-a2c6-a6b28d128cb6); permanent and must never change, even if the public feed URL later moves."
     },
     "locked": {
       "enum": [

@@ -62,3 +62,14 @@ test('metaDescription leaves short text alone and trims mid-word cuts at a word 
   assert.equal(ep112.includes('of conten'), false);
   assert.ok(/of…$/.test(ep112));
 });
+
+// Channel podcast:guid is uuidv5(ns ead4c236-bf58-58c6-a2c6-a6b28d128cb6, 'feeds.simplecast.com/JoR28o79')
+// and must never change — not even if the public feed URL moves.
+test('channel podcast:guid is the Simplecast-derived uuidv5 and is emitted once in the channel', () => {
+  assert.equal(show.podcastGuid, '7b52726f-4fe8-525e-9e5d-8e9320f34a3e');
+  const xml = buildFeed(show, env, eps);
+  const channel = xml.slice(0, xml.indexOf('<item>'));
+  assert.equal((channel.match(/<podcast:guid>/g) || []).length, 1);
+  assert.ok(channel.includes('<podcast:guid>7b52726f-4fe8-525e-9e5d-8e9320f34a3e</podcast:guid>'));
+  assert.equal((xml.match(/<podcast:guid>/g) || []).length, 1);
+});

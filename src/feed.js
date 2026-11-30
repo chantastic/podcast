@@ -39,6 +39,8 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
   L.push(`      <title>${esc(show.title)}</title>`);
   L.push(`      <link>${esc(env.siteOrigin)}/</link>`);
   L.push('    </image>');
+  // Channel podcast:guid is permanent (uuidv5 of the original feed URL). For this show it is
+  // uuidv5(ns ead4c236-bf58-58c6-a2c6-a6b28d128cb6, 'feeds.simplecast.com/JoR28o79') and must never change.
   L.push(`    <podcast:guid>${esc(show.podcastGuid)}</podcast:guid>`);
   if (show.locked) L.push(`    <podcast:locked owner="${esc(show.owner.email)}">${esc(show.locked)}</podcast:locked>`);
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
