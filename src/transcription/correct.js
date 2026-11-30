@@ -26,7 +26,7 @@ import { buildDictionary, normaliseSegment } from './dictionary.js';
 export const PROMPT_VERSION = 'c2';
 // Bump when validateEdit's rules change. Part of the stage B cache key, not of the question put to the model, so a
 // validator change replays stored proposals instead of paying the model again.
-export const VALIDATOR_VERSION = 'v5';
+export const VALIDATOR_VERSION = 'v6';
 const round4 = (n) => Math.round(n * 10000) / 10000;
 
 // ---------- evidence ----------
@@ -176,12 +176,17 @@ export const COUNT_CHANGE = { maxOld: 12, maxNew: 6, maxGrowth: 2 };
 
 // One edit against the CURRENT text of its segment. Returns { ok, why } or { ok, at, replaced, tokens, changed }:
 // `replaced` are the transcript's tokens the edit covers, `tokens` what they become (transcript punctuation kept).
-export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictTokens = null, people = [], threshold, minModelKnowledge, soundsAlikeMin = null, dictionaryMin = null }) {
+export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictTokens = null, dictCanon = null, people = [], episodePeople = [], threshold, minModelKnowledge, soundsAlikeMin = null, dictionaryMin = null }) {
   const bad = (why, extra = {}) => ({ ok: false, why, ...extra });
   const s = segs[e.segment];
   if (!s) return bad('unknown segment');
   if (chunk && !chunk.ids.includes(e.segment)) return bad(chunk.context.includes(e.segment) ? 'context segment (read-only)' : 'segment not in this chunk');
-  const oldT = String(e.old ?? '').replace(/[⟦⟧]/g, '').trim().split(/\s+/).filter(Boolean), newT = String(e.new ?? '').replace(/[⟦⟧]/g, '').trim().split(/\s+/).filter(Boolean);
+  const oldT = String(e.old ?? '').replace(/[⟦⟧]/g, '').trim().split(/\s+/).filter(Boolean);
+  // A proposed word that is a dictionary term in another casing is written the dictionary's way ("Glamor" -> "glamor").
+  const newT = String(e.new ?? '').replace(/[⟦⟧]/g, '').trim().split(/\s+/).filter(Boolean).map((w) => {
+    const c = core(w), poss = /['’]s$/u.exec(c)?.[0] || '', stem = poss ? c.slice(0, -poss.length) : c, to = dictCanon?.get(stem.toLowerCase());
+    return to && to !== stem ? w.replace(stem, to) : w;
+  });
   if (!oldT.length || !newT.length) return bad('empty old or new text');
   // Checked first, so a model that proposes "and" -> "and" is counted as a no-op, not as a failed match.
   if (oldT.join(' ') === newT.join(' ')) return bad('no change', { noop: true });
@@ -225,13 +230,18 @@ export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictToke
     // Allowed two ways: the new words are a name or term from the seeds or notes, or every word that goes was one
     // the recogniser was unsure of. "on to" -> "onto" is neither.
     const evidence = e.source === 'seed' ? seedTokens : e.source === 'notes' ? notesTokens : null;
-    const backed = fresh.length > 0 && fresh.some((t) => !isOrdinary(t, seedTokens, dictTokens)) && ((!!evidence && newCore.every((w) => backedBy(evidence, w))) || onePerson(newCore));
+    // A join puts back together what the recogniser split ("React XP" -> "ReactXP", "Think Mill" -> "Thinkmill"): the
+    // letters are the same, only the spaces go. That is a spacing fix, not a rewording, and needs no evidence.
+    const letters = (ws) => ws.map((w) => core(w).toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')).join('');
+    // "on to" -> "onto" is also a join, of ordinary words; that stays refused.
+    const joined = newT.length < oldT.length && letters(oldT) === letters(newT) && newT.some((t) => !isOrdinary(t, seedTokens, dictTokens) || /\d/.test(t));
+    const backed = joined || (fresh.length > 0 && fresh.some((t) => !isOrdinary(t, seedTokens, dictTokens)) && ((!!evidence && newCore.every((w) => backedBy(evidence, w))) || onePerson(newCore) || newCore.every((w) => !!dictTokens && backedBy(dictTokens, w))));
     const unsure = !!words && gone.length > 0 && gone.every((j) => isLow(words[j], threshold));
     if (!backed && !unsure) return bad(`${count} without seed or notes evidence or low-confidence words`);
   }
   const inDict = (w) => !!dictTokens && backedBy(dictTokens, w);
   if (e.source === 'seed' && !newCore.every((w) => backedBy(seedTokens, w) || inDict(w)) && !onePerson(newCore)) return bad('source "seed" but the new words are not in the seed list');
-  if (e.source === 'notes' && !newCore.every((w) => backedBy(notesTokens, w))) return bad('source "notes" but the new words are not in the notes');
+  if (e.source === 'notes' && !newCore.every((w) => backedBy(notesTokens, w) || inDict(w)) && !onePerson(newCore)) return bad('source "notes" but the new words are not in the notes');
   const conf = Number(e.confidence);
   // Below the floor a model-knowledge edit gets through only by one of two lanes, both decided by code, not by the
   // model's label: the new words are dictionary terms, or (higher bar) the new words simply sound like the old ones.
@@ -246,7 +256,11 @@ export function validateEdit(e, { segs, chunk, seedTokens, notesTokens, dictToke
     const alike = soundsAlike(olds, news.join(' '));
     const named = newCore.length > 0 && newCore.some((w) => !isOrdinary(w, seedTokens, dictTokens));
     const evidenced = named && (newCore.every((w) => backedBy(seedTokens, w) || backedBy(notesTokens, w)) || onePerson(newCore));
-    if (alike && dictionaryMin != null && conf >= dictionaryMin && evidenced) lane = 'evidence';
+    // Someone credited on THIS episode, misheard beyond recognition ("Well, Hayes, thank you" for Ives): the sound test
+    // would refuse it, so their name passes without it, at the higher bar.
+    const here = newCore.length > 0 && episodePeople.some((p) => newCore.every((w) => backedBy(p, w)));
+    if (here && soundsAlikeMin != null && conf >= soundsAlikeMin) lane = 'evidence';
+    else if (alike && dictionaryMin != null && conf >= dictionaryMin && evidenced) lane = 'evidence';
     else if (alike && dictionaryMin != null && conf >= dictionaryMin && newCore.length && newCore.every(inDict)) lane = 'dictionary';
     else if (alike && soundsAlikeMin != null && conf >= soundsAlikeMin) lane = 'sounds-alike';
     else return bad(e.source === 'model-knowledge' ? `model-knowledge below ${minModelKnowledge} confidence (${e.confidence})` : `${e.source} edit below ${minModelKnowledge} confidence (${e.confidence}) that ${alike ? 'is under the evidence bar' : 'does not sound like the original'}`);
@@ -383,7 +397,7 @@ export async function runStageB(io, ctx, { slug, version, model, input, force = 
   // 2. Code judges the answer. Runs the same whether the answer is new or stored.
   const applied = [], rejected = [], listens = [];
   const seedTokens = evidenceTokens(plan.seeds), notesTokens = evidenceTokens([plan.evidence]);
-  const rules = { seedTokens, notesTokens, dictTokens: plan.dictionary.tokens, people: plan.people.map((n) => evidenceTokens([n])), threshold: c.lowConfidence, minModelKnowledge: c.modelKnowledgeMinConfidence, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin };
+  const rules = { seedTokens, notesTokens, dictTokens: plan.dictionary.tokens, dictCanon: plan.dictionary.canon, people: plan.people.map((n) => evidenceTokens([n])), episodePeople: people.flatMap((p) => [p.name, ...(p.aliases || []).filter((a) => !a.kind || a.kind === 'spoken').map((a) => a.alias)]).filter(Boolean).map((n) => evidenceTokens([n])), threshold: c.lowConfidence, minModelKnowledge: c.modelKnowledgeMinConfidence, soundsAlikeMin: plan.validation.soundsAlikeMin, dictionaryMin: plan.validation.dictionaryMin };
   for (const part of answer.chunks) {
     const chunk = chunks.find((ch) => ch.index === part.chunk);
     if (!chunk) continue;
