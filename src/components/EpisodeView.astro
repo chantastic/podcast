@@ -23,7 +23,7 @@ const transcriptInner = transcript
 <div class="notes" set:html={dropRelatedLinks(canonicalizeLinks(show, composeNotes(show, e.contentHtml || e.descriptionHtml || '', { people, sponsors })), related, [show.environments.production.siteOrigin, env.siteOrigin])}></div>
 {related.map((g) => <section class="related">
 <h2>More with <a href={personPath(g)}>{g.name}</a></h2>
-<ul>{g.episodes.map((x) => <li><a href={episodePath(x)}>{x.number}: {x.title}</a> <span class="meta">· {fmtDate(x.publishedAt)}</span></li>)}</ul>
+<ul>{g.episodes.map((x) => <li><a href={episodePath(x)}>{x.title}</a> <span class="meta">· {fmtDate(x.publishedAt)}</span></li>)}</ul>
 </section>)}
 {showTranscript && <Fragment>
 <h2 id="transcript">Transcript</h2>

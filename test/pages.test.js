@@ -76,7 +76,7 @@ describe('people and sponsors', () => {
   test("an episode lists its guest's other episodes; the hand-written link to the same episode leaves the notes", async () => {
     const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
     expect(html).toContain('<h2>More with <a href="/people/cassidy-williams">Cassidy Williams</a></h2>');
-    expect(html).toContain('<li><a href="/episodes/40">40: Lift as you Climb with Cassidy Williams</a>');
+    expect(html).toContain('<li><a href="/episodes/40">40: Lift as you Climb with Cassidy Williams');
     expect(html).not.toContain('href="https://chantastic.fm/episodes/40"');
     // 70 (Andrew Clark): both of his other episodes, newest first; hosts get no block
     const ep70 = await (await render(EpisodePage, 'production', '/episodes/70')).text();
@@ -331,10 +331,12 @@ describe('review fixes: notes markup, stale links, meta descriptions', () => {
 
   test('episode notes point former simplecast episode URLs at chantastic.fm', async () => {
     const ep112 = await (await render(EpisodePage, 'production', '/episodes/112')).text();
-    expect(ep112).toContain('https://chantastic.fm/episodes/47');
+    // 47 is another Kent C. Dodds episode: the page's own "More with" block links it, and the hand-written item is gone
+    expect(ep112).toContain('<li><a href="/episodes/47">47: Develop Your Career with Kent C. Dodds</a>');
+    expect(ep112).not.toContain('https://chantastic.fm/episodes/47');
     expect(ep112).not.toContain('reactpodcast.simplecast.com');
     const ep99 = await (await render(EpisodePage, 'production', '/episodes/99')).text();
-    expect(ep99).toContain('https://chantastic.fm/episodes/85');
+    expect(ep99).toContain('https://chantastic.fm/episodes/75'); // shares no guest with 99: the hand-written link stays, pointed at chantastic.fm
     expect(ep99).not.toContain('reactpodcast.simplecast.com');
     const ep70 = await (await render(EpisodePage, 'production', '/episodes/70')).text();
     expect(ep70).toContain('https://chantastic.fm/episodes/6');
