@@ -4,8 +4,9 @@
 // (test/jobs.test.mjs checks both ways) and src/worker.js's scheduled() runs it. None has a cron today.
 // To switch a job off without a code change, set the var JOB_<NAME>_DISABLED=1 (e.g. JOB_PERSON_PHOTOS_DISABLED).
 import personPhotos from './person-photos.js';
+import { transcribe, transcribeSync } from './transcribe.js';
 
-export const JOBS = [personPhotos];
+export const JOBS = [personPhotos, transcribe, transcribeSync];
 
 const disabledVar = (name) => `JOB_${name.toUpperCase().replace(/-/g, '_')}_DISABLED`;
 export const findJob = (name, jobs = JOBS) => jobs.find((j) => j.name === name) || null;

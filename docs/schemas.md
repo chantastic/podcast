@@ -12,6 +12,8 @@
 | `appearance.schema.json` | person on an episode | D1 `episode_people` |
 | `sponsorship.schema.json` | sponsor on an episode | D1 `episode_sponsors` |
 | `transcript.schema.json` | transcript | D1 `transcripts` (segments, speakers, speaker_map parsed from their JSON text) |
+| `transcript-stage-b.schema.json` | stage B correction record | R2 `<prefix>transcripts/versions/<slug>/<v>/correct/<model>-<key>.json` |
+| `transcript-stage-c.schema.json` | stage C render JSON | R2 `<prefix>transcripts/versions/<slug>/<v>.<model>.<hash>.json` |
 | `entities.schema.json` | entities seed file | `data/<id>/entities.json` |
 
 Every record schema sets `additionalProperties: false`, so unknown fields fail. In particular a person may only

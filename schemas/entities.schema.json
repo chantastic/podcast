@@ -119,6 +119,31 @@
           }
         }
       }
+    },
+    "episodeTerms": {
+      "type": "array",
+      "description": "Extra per-episode transcription seeds (D1 episode_terms).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "episode",
+          "guid",
+          "term"
+        ],
+        "properties": {
+          "episode": {
+            "type": "integer"
+          },
+          "guid": {
+            "type": "string"
+          },
+          "term": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
     }
   }
 }

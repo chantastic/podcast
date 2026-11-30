@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/transcript-stage-c.schema.json",
+  "title": "Transcript render record (stage C)",
+  "description": "Stored in R2 at <prefix>transcripts/versions/<slug>/<v>.<model>.<hash>.json by runStageC in src/transcription/correct.js after pins are applied. Same shape for every reviewing model. segments are speaker turns (page, markdown, html). cues are sentence-level captions (VTT). The live /media/.../transcripts/<slug>.vtt route is not this file; promotion is separate.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stage", "slug", "version", "model", "stageB", "pins", "speakers", "doubts", "segments", "cues"],
+  "properties": {
+    "stage": { "const": "C" },
+    "slug": { "type": "string", "minLength": 1 },
+    "version": { "type": "integer", "minimum": 1 },
+    "model": { "type": ["string", "null"], "description": "Reviewing model id, or null for an uncorrected render. Same document shape regardless of this value." },
+    "stageB": { "type": ["string", "null"], "description": "The stage B cacheKey this render was built from, or null." },
+    "pins": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["applied", "stale"],
+      "properties": {
+        "applied": { "type": "array", "items": { "$ref": "#/$defs/appliedPin" } },
+        "stale": { "type": "array", "items": { "$ref": "#/$defs/stalePin" } }
+      }
+    },
+    "speakers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "name", "slug", "talk_time_ms", "turns"],
+        "properties": {
+          "label": { "type": "string", "pattern": "^[A-Z]{1,2}$" },
+          "name": { "type": "string", "minLength": 1 },
+          "slug": { "type": ["string", "null"] },
+          "talk_time_ms": { "type": "integer", "minimum": 0 },
+          "turns": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "doubts": { "type": "array", "items": { "type": "string" }, "description": "Speaker-assignment doubts from nameSpeakersFromPeople (src/transcription/result.js)." },
+    "normalised": {
+      "type": "array",
+      "description": "Dictionary spellings applied by code (src/transcription/dictionary.js), after the model's edits and before pins.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["segment", "at", "old", "new", "term"],
+        "properties": {
+          "segment": { "type": "integer", "minimum": 0 },
+          "at": { "type": "integer", "minimum": 0 },
+          "old": { "type": "string" },
+          "new": { "type": "string" },
+          "term": { "type": "string" }
+        }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "start_ms", "end_ms", "speaker", "speaker_name", "text"],
+        "properties": {
+          "id": { "type": "integer", "minimum": 0 },
+          "start_ms": { "type": "number" },
+          "end_ms": { "type": "number" },
+          "speaker": { "type": "string" },
+          "speaker_name": { "type": "string" },
+          "text": { "type": "string" }
+        }
+      }
+    },
+    "cues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["start_ms", "end_ms", "speaker", "speaker_name", "text", "segment", "exact"],
+        "properties": {
+          "start_ms": { "type": "number" },
+          "end_ms": { "type": "number" },
+          "speaker": { "type": "string" },
+          "speaker_name": { "type": "string" },
+          "text": { "type": "string" },
+          "segment": { "type": "integer", "minimum": 0 },
+          "exact": { "type": "boolean", "description": "true when cue times come from aligned words; false when times were spread by length." }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "appliedPin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "segment", "at", "old", "new", "who", "why"],
+      "properties": {
+        "id": { "type": "integer" },
+        "segment": { "type": "integer", "minimum": 0 },
+        "at": { "type": ["string", "number", "null"] },
+        "old": { "type": "string" },
+        "new": { "type": "string" },
+        "who": { "type": "string" },
+        "why": { "type": "string" }
+      }
+    },
+    "stalePin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "old", "new", "reason"],
+      "properties": {
+        "id": { "type": "integer" },
+        "segment": { "type": "integer" },
+        "at": { "type": ["string", "number", "null"] },
+        "old": { "type": "string" },
+        "new": { "type": "string" },
+        "who": { "type": "string" },
+        "why": { "type": "string" },
+        "reason": { "type": "string" }
+      }
+    }
+  }
+}

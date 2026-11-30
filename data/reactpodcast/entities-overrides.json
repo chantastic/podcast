@@ -137,7 +137,7 @@
     "27": {
       "Michael Jackson": {
         "role": "host",
-        "why": "Chan 2026-11-29: Michael Jackson interviews the React core team (no other host)"
+        "why": "Chan 2026-11-29: Michael Jackson interviews the React core team. Chan 2026-11-30: chantastic did the intro and is credited as host, same role as on other cohosted episodes."
       }
     }
   },
@@ -203,5 +203,42 @@
       }
     ]
   },
-  "_decisions": "Chan 2026-11-29 (PT): entity link wins in conflicts (Sara Vieira 12, Ryan Florence 22/31, Matt Perry 35, Brian Vaughn), chan.dev/blog -> chan.dev, ep 27 Michael Jackson host, ep 90 Max Stoiber guest, display name 'chantastic' (slug chantastic), sponsor CTAs approved (sponsor-ctas.json)."
+  "_decisions": "Chan 2026-11-29 (PT): entity link wins in conflicts (Sara Vieira 12, Ryan Florence 22/31, Matt Perry 35, Brian Vaughn), chan.dev/blog -> chan.dev, ep 27 Michael Jackson host, ep 90 Max Stoiber guest, display name 'chantastic' (slug chantastic), sponsor CTAs approved (sponsor-ctas.json).",
+  "aliasKinds": {
+    "_comment": "How each alias is used: spoken (a name people actually say, e.g. a real name behind a handle) and former_name (a previous name said on the episode) are transcription key terms; typo (a misspelling seen in notes) and variant (formatting/casing) are kept only for matching and never seeded.",
+    "alex-banks": {
+      "Adam Banks": "typo"
+    },
+    "chantastic": {
+      "Chantastic": "variant",
+      "Michael Chan": "spoken"
+    },
+    "chris-sev": {
+      "Chris on Code": "spoken"
+    },
+    "emma-bostian": {
+      "Emma Wedekind": "former_name"
+    },
+    "lara-schenck": {
+      "Lara Schenk": "typo"
+    },
+    "michel-weststrate": {
+      "Michel Westrate": "typo"
+    },
+    "phani-raju": {
+      "Rajuyn": "typo"
+    },
+    "shawn-wang": {
+      "Shawn Swyx Wang": "spoken",
+      "Shawn Wang": "spoken",
+      "swyx (Shawn Wang)": "variant"
+    }
+  },
+  "episodeTerms": {
+    "_comment": "Extra per-episode transcription seeds (D1 episode_terms): names/terms said on the episode that no person, sponsor or visible link text covers.",
+    "51": [
+      "Mendix",
+      "Reactive Conf"
+    ]
+  }
 }

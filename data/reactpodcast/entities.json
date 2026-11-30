@@ -48,6 +48,9 @@
       "image": {
         "key": "reactpodcast/people/alex-banks.jpg",
         "source": "https://x.com/moontahoe"
+      },
+      "aliasKinds": {
+        "Adam Banks": "typo"
       }
     },
     {
@@ -184,6 +187,10 @@
       "image": {
         "key": "reactpodcast/people/chantastic.jpg",
         "source": "https://x.com/chantastic"
+      },
+      "aliasKinds": {
+        "Chantastic": "variant",
+        "Michael Chan": "spoken"
       }
     },
     {
@@ -219,7 +226,10 @@
       },
       "photoExclude": [
         "x"
-      ]
+      ],
+      "aliasKinds": {
+        "Chris on Code": "spoken"
+      }
     },
     {
       "slug": "chris-toomey",
@@ -409,6 +419,9 @@
         "github": "https://github.com/emmawedekind",
         "website": "https://emmawedekind.com",
         "x": "https://twitter.com/EmmaWedekind"
+      },
+      "aliasKinds": {
+        "Emma Wedekind": "former_name"
       }
     },
     {
@@ -841,6 +854,9 @@
       "image": {
         "key": "reactpodcast/people/lara-schenck.jpg",
         "source": "https://x.com/laras126"
+      },
+      "aliasKinds": {
+        "Lara Schenk": "typo"
       }
     },
     {
@@ -980,6 +996,9 @@
       "image": {
         "key": "reactpodcast/people/michel-weststrate.jpg",
         "source": "https://x.com/mweststrate"
+      },
+      "aliasKinds": {
+        "Michel Westrate": "typo"
       }
     },
     {
@@ -1111,6 +1130,9 @@
       "image": {
         "key": "reactpodcast/people/phani-raju.jpg",
         "source": "https://github.com/phanatic"
+      },
+      "aliasKinds": {
+        "Rajuyn": "typo"
       }
     },
     {
@@ -1240,6 +1262,11 @@
       "image": {
         "key": "reactpodcast/people/shawn-wang.jpg",
         "source": "https://x.com/swyx"
+      },
+      "aliasKinds": {
+        "Shawn Swyx Wang": "spoken",
+        "Shawn Wang": "spoken",
+        "swyx (Shawn Wang)": "variant"
       }
     },
     {
@@ -1879,37 +1906,44 @@
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "sebastian-markbage",
-      "role": "guest",
+      "person": "chantastic",
+      "role": "host",
       "position": 1
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "sophie-alpert",
+      "person": "sebastian-markbage",
       "role": "guest",
       "position": 2
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "dan-abramov",
+      "person": "sophie-alpert",
       "role": "guest",
       "position": 3
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "andrew-clark",
+      "person": "dan-abramov",
       "role": "guest",
       "position": 4
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "brian-vaughn",
+      "person": "andrew-clark",
       "role": "guest",
       "position": 5
+    },
+    {
+      "episode": 27,
+      "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
+      "person": "brian-vaughn",
+      "role": "guest",
+      "position": 6
     },
     {
       "episode": 28,
@@ -4022,6 +4056,18 @@
       "guid": "990a9681-9752-44cf-8821-650f267b2b87",
       "sponsor": "honeybadger",
       "position": 1
+    }
+  ],
+  "episodeTerms": [
+    {
+      "episode": 51,
+      "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+      "term": "Mendix"
+    },
+    {
+      "episode": 51,
+      "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
+      "term": "Reactive Conf"
     }
   ],
   "review": [

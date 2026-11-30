@@ -22,6 +22,9 @@ def statements(show, replace=False):
         yield f"INSERT INTO people (slug, name) VALUES ({q(p['slug'])}, {q(p['name'])}) ON CONFLICT (slug) {upd(['name'])};"
         for a in p['aliases']:
             yield f"INSERT INTO person_aliases (alias, person_slug) VALUES ({q(a)}, {q(p['slug'])}) ON CONFLICT DO NOTHING;"
+            if p.get('aliasKinds', {}).get(a):
+                # 0007 column: a separate statement so older databases still seed
+                yield f"UPDATE person_aliases SET kind = {q(p['aliasKinds'][a])} WHERE alias = {q(a)} AND person_slug = {q(p['slug'])}{'' if replace else ' AND kind IS NULL'};"
         img, ex = p.get('image') or {}, ','.join(p.get('photoExclude', [])) or None
         if img or ex:
             # A separate statement (0006 columns): the JSON wins with --replace, else only fills an empty record.
@@ -44,6 +47,8 @@ def statements(show, replace=False):
     for r in d['episodeSponsors']:
         yield (f"INSERT INTO episode_sponsors (show_id, episode_guid, sponsor_slug, position) VALUES "
                f"({q(show)}, {q(r['guid'])}, {q(r['sponsor'])}, {r['position']}) ON CONFLICT DO NOTHING;")
+    for r in d.get('episodeTerms', []):
+        yield f"INSERT INTO episode_terms (show_id, episode_guid, term) VALUES ({q(show)}, {q(r['guid'])}, {q(r['term'])}) ON CONFLICT DO NOTHING;"
 
 if __name__ == '__main__':
     for s in statements(sys.argv[1], '--replace' in sys.argv[2:]): print(s)

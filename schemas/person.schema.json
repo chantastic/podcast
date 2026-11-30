@@ -100,6 +100,18 @@
         ]
       },
       "description": "Linked profiles a human ruled out as photo sources (e.g. a reused X handle); the refresh job skips them."
+    },
+    "aliasKinds": {
+      "type": "object",
+      "description": "How each alias is used. spoken and former_name aliases are transcription key terms; typo and variant aliases are only for matching.",
+      "additionalProperties": {
+        "enum": [
+          "spoken",
+          "former_name",
+          "typo",
+          "variant"
+        ]
+      }
     }
   }
 }
