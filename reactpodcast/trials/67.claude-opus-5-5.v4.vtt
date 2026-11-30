@@ -1,0 +1,4101 @@
+WEBVTT
+
+1
+00:00:00.030 --> 00:00:01.470
+<v chantastic>This is React Podcast.
+
+2
+00:00:01.730 --> 00:00:03.150
+<v chantastic>I'm chantastic.
+
+3
+00:00:11.620 --> 00:00:16.950
+<v chantastic>This week we sit with Swizec Teller and learn how to get more done in every day.
+
+4
+00:00:16.950 --> 00:00:23.370
+<v chantastic>Swizec has an incredible work ethic, regularly blogging, vlogging, livestreaming,
+
+5
+00:00:23.440 --> 00:00:28.310
+<v chantastic>and writing books on your favorite web technologies, React and D3.
+
+6
+00:00:28.400 --> 00:00:32.140
+<v chantastic>How does he do it all and keep a full-time job at a startup?
+
+7
+00:00:32.160 --> 00:00:38.170
+<v chantastic>Today we try to find out what his secret is and how to mimic that focus.
+
+8
+00:00:38.430 --> 00:00:43.787
+<v chantastic>Before we dive in, a big thanks to our sponsors this week, Infinite Red and Toptal.
+
+9
+00:00:43.787 --> 00:00:48.343
+<v chantastic>Infinite Red builds beautiful, functional apps in React Native,
+
+10
+00:00:48.343 --> 00:00:51.901
+<v chantastic>and they want to help you bring your ideas to life.
+
+11
+00:00:51.901 --> 00:00:54.326
+<v chantastic>Got an idea you want to share with the world?
+
+12
+00:00:54.326 --> 00:00:55.450
+<v chantastic>They can build it.
+
+13
+00:00:55.700 --> 00:01:00.755
+<v chantastic>Got an old app that's all kinds of busted and need help making it agile again?
+
+14
+00:01:00.755 --> 00:01:02.590
+<v chantastic>They can help you fix it.
+
+15
+00:01:02.760 --> 00:01:07.090
+<v chantastic>Use their expertise in design, mobile, React Native,
+
+16
+00:01:07.110 --> 00:01:11.740
+<v chantastic>Ruby on Rails, Node, Phoenix, and Elixir to get your app on track.
+
+17
+00:01:11.740 --> 00:01:16.694
+<v chantastic>For a limited time, listeners of React Podcast get 2 tickets to
+
+18
+00:01:16.694 --> 00:01:20.990
+<v chantastic>Infinite Red's Chain React Conf when they start a new project.
+
+19
+00:01:21.140 --> 00:01:25.450
+<v chantastic>Chain React is North America's only React Native conference.
+
+20
+00:01:25.500 --> 00:01:28.096
+<v chantastic>And attendees are saying it's the friendliest,
+
+21
+00:01:28.096 --> 00:01:31.480
+<v chantastic>most educational conference they've ever been to.
+
+22
+00:01:31.480 --> 00:01:35.500
+<v chantastic>At the conference, you'll meet the team, discover what they're about,
+
+23
+00:01:35.550 --> 00:01:41.530
+<v chantastic>and see why they're the React Native industry experts to take your app the distance.
+
+24
+00:01:42.080 --> 00:01:45.973
+<v chantastic>To start a project, go to a very special URL just for you,
+
+25
+00:01:45.973 --> 00:01:49.718
+<v chantastic>reactpodcast.infinite.red.
+
+26
+00:01:49.718 --> 00:01:52.120
+<v chantastic>Yes, .red is a TLD.
+
+27
+00:01:52.510 --> 00:01:57.640
+<v chantastic>Get 2 tickets to Chain React Conf 2020 and build a beautiful,
+
+28
+00:01:57.790 --> 00:02:01.240
+<v chantastic>functional React Native app with Infinite Red.
+
+29
+00:02:01.710 --> 00:02:05.767
+<v chantastic>Now, to all you developers sitting on the fence about going independent,
+
+30
+00:02:05.790 --> 00:02:09.313
+<v chantastic>I want to tell you about toptaljobs.com.
+
+31
+00:02:09.313 --> 00:02:10.840
+<v chantastic>Tell me if this sounds like you.
+
+32
+00:02:10.990 --> 00:02:14.029
+<v chantastic>You're looking for the next big move in your career.
+
+33
+00:02:14.029 --> 00:02:17.325
+<v chantastic>You've done the 9-to-5 office thing and you've got
+
+34
+00:02:17.325 --> 00:02:20.680
+<v chantastic>the merit badges from working at big tech companies.
+
+35
+00:02:20.910 --> 00:02:23.344
+<v chantastic>You're at the top of your game and what you're looking
+
+36
+00:02:23.344 --> 00:02:27.260
+<v chantastic>for now Toptal is a way to take control of your career.
+
+37
+00:02:27.360 --> 00:02:30.433
+<v chantastic>You need to go to toptaljobs.com.
+
+38
+00:02:30.450 --> 00:02:33.180
+<v chantastic>At Toptal, you can accelerate your career,
+
+39
+00:02:33.180 --> 00:02:38.196
+<v chantastic>plug into jobs with top Silicon Valley and Fortune 500 clients.
+
+40
+00:02:38.196 --> 00:02:44.220
+<v chantastic>You can work however and wherever you like at a rate that you set.
+
+41
+00:02:44.220 --> 00:02:47.860
+<v chantastic>They have a ton of new and exciting React opportunities,
+
+42
+00:02:48.010 --> 00:02:50.689
+<v chantastic>but they're not limited to React.
+
+43
+00:02:50.689 --> 00:02:55.311
+<v chantastic>If you want to be a better T-shaped developer and master the entire stack,
+
+44
+00:02:55.311 --> 00:02:59.691
+<v chantastic>they have projects that will challenge you in all of the new,
+
+45
+00:02:59.691 --> 00:03:02.680
+<v chantastic>exciting frameworks and the old ones too.
+
+46
+00:03:02.680 --> 00:03:05.397
+<v chantastic>The question is, do you have what it takes to
+
+47
+00:03:05.397 --> 00:03:08.800
+<v chantastic>join the world's top 3% of freelance developers?
+
+48
+00:03:09.030 --> 00:03:10.314
+<v chantastic>Get started today.
+
+49
+00:03:10.314 --> 00:03:15.200
+<v chantastic>Go to toptaljobs.com and take back control of your career.
+
+50
+00:03:15.630 --> 00:03:22.510
+<v chantastic>Now let's talk hustle with Swizec Teller. Swizec.
+
+51
+00:03:23.130 --> 00:03:24.710
+<v chantastic>Welcome to React Podcast.
+
+52
+00:03:25.130 --> 00:03:26.930
+<v Swizec Teller>Hi, it's really nice to be here.
+
+53
+00:03:27.580 --> 00:03:28.579
+<v chantastic>I'm super glad to have you.
+
+54
+00:03:28.579 --> 00:03:33.270
+<v chantastic>We've been uh kind of developing a little bit of a uh Twitter relationship,
+
+55
+00:03:33.400 --> 00:03:36.803
+<v chantastic>and it's nice to kind of see your face, sit down,
+
+56
+00:03:36.803 --> 00:03:39.030
+<v chantastic>and have a like honest-to-God conversation.
+
+57
+00:03:39.320 --> 00:03:43.100
+<v Swizec Teller>Yeah, definitely. It's, it's a lot different after you've spent a while on the,
+
+58
+00:03:43.190 --> 00:03:47.640
+<v Swizec Teller>on the internet together and like, hey, I know what you're like as a person now.
+
+59
+00:03:48.420 --> 00:03:51.261
+<v chantastic>Yeah, I I I don't know if you have a rule like this,
+
+60
+00:03:51.261 --> 00:03:54.560
+<v chantastic>but I have a general rule in terms of following people on Twitter
+
+61
+00:03:55.050 --> 00:03:59.770
+<v chantastic>of um I don't tend to follow someone until I've actually met them,
+
+62
+00:03:59.880 --> 00:04:03.063
+<v chantastic>like shaking their hand or like had some kind of like interaction,
+
+63
+00:04:03.063 --> 00:04:06.670
+<v chantastic>like a a Zoom call or like a a live thing or something.
+
+64
+00:04:07.250 --> 00:04:09.040
+<v chantastic>Um even just listening to a talk, actually,
+
+65
+00:04:09.280 --> 00:04:12.840
+<v chantastic>um because you can't really know a person until
+
+66
+00:04:12.840 --> 00:04:15.090
+<v chantastic>you like get a little bit of their like nuance.
+
+67
+00:04:15.100 --> 00:04:17.240
+<v chantastic>Like you need to be able to like frame what
+
+68
+00:04:17.260 --> 00:04:20.594
+<v chantastic>they're saying through like their actual voice. Mm-hmm.
+
+69
+00:04:20.890 --> 00:04:22.780
+<v chantastic>Or else like you get into problems sometimes.
+
+70
+00:04:23.130 --> 00:04:27.726
+<v Swizec Teller>Yeah, I feel that. But I've also- I grew up on the internet pretty much,
+
+71
+00:04:27.726 --> 00:04:31.483
+<v Swizec Teller>so I'm very used to meeting people online first and
+
+72
+00:04:31.483 --> 00:04:34.070
+<v Swizec Teller>then eventually meeting them in person sometimes.
+
+73
+00:04:34.160 --> 00:04:34.760
+<v chantastic>Yeah.
+
+74
+00:04:36.290 --> 00:04:41.260
+<v chantastic>So, so you're not willing to risk it then, like to to to to not take that risk and,
+
+75
+00:04:41.260 --> 00:04:45.340
+<v chantastic>you know, risk knowing someone and then having that grow into something bigger.
+
+76
+00:04:45.780 --> 00:04:49.190
+<v Swizec Teller>I mean, I, I don't- I really- I go both ways.
+
+77
+00:04:49.190 --> 00:04:51.168
+<v Swizec Teller>I'm just very used to finding people online
+
+78
+00:04:51.230 --> 00:04:53.663
+<v Swizec Teller>first and like becoming friends and chatting,
+
+79
+00:04:53.663 --> 00:04:56.018
+<v Swizec Teller>and then eventually you see- you usually meet them
+
+80
+00:04:56.018 --> 00:04:58.250
+<v Swizec Teller>at a conference or you do a podcast or whatever.
+
+81
+00:04:58.650 --> 00:04:59.230
+<v chantastic>Yeah,
+
+82
+00:04:59.300 --> 00:04:59.750
+<v Swizec Teller>I don't know.
+
+83
+00:05:00.530 --> 00:05:02.469
+<v chantastic>That is a very satisfying moment when you,
+
+84
+00:05:02.469 --> 00:05:06.110
+<v chantastic>you actually meet someone in the first time in the, in the flesh.
+
+85
+00:05:06.500 --> 00:05:07.150
+<v Swizec Teller>Definitely.
+
+86
+00:05:07.860 --> 00:05:10.275
+<v chantastic>Um, are you going to any, uh, conferences this year?
+
+87
+00:05:10.275 --> 00:05:11.600
+<v chantastic>Are you, you speaking a lot?
+
+88
+00:05:11.900 --> 00:05:16.352
+<v Swizec Teller>I'm- I've actually been- I've been- I used to speak at conferences a lot more,
+
+89
+00:05:16.352 --> 00:05:18.990
+<v Swizec Teller>and now I've been kind of tapering off.
+
+90
+00:05:19.170 --> 00:05:23.286
+<v Swizec Teller>They've- it gets- I found it kind of gets boring after a while.
+
+91
+00:05:23.286 --> 00:05:28.200
+<v Swizec Teller>Or you- actually, what it is is that I realized that everyone who
+
+92
+00:05:28.200 --> 00:05:32.890
+<v Swizec Teller>speaks at conferences is a DevRel these days, and I just can't compete.
+
+93
+00:05:32.970 --> 00:05:37.520
+<v Swizec Teller>Yeah, you- it's your full-time job to apply to CFPs.
+
+94
+00:05:37.530 --> 00:05:39.040
+<v Swizec Teller>I, I can't keep that up.
+
+95
+00:05:39.460 --> 00:05:42.850
+<v Swizec Teller>My, my applications are never gonna be good enough to get accepted anywhere.
+
+96
+00:05:43.080 --> 00:05:43.630
+<v chantastic>Yeah.
+
+97
+00:05:44.020 --> 00:05:47.806
+<v Swizec Teller>I mean, I've actually had more luck getting full-day workshops
+
+98
+00:05:47.806 --> 00:05:51.480
+<v Swizec Teller>accepted than 30-minute talks, which is kind of crazy.
+
+99
+00:05:51.880 --> 00:05:55.590
+<v chantastic>That's interesting. So I'd love to kind of talk about that real quick.
+
+100
+00:05:56.050 --> 00:05:59.630
+<v chantastic>Do you usually pitch a workshop to a conference or do they
+
+101
+00:05:59.630 --> 00:06:02.990
+<v chantastic>have like a different kind of process for inviting workshops?
+
+102
+00:06:03.250 --> 00:06:07.570
+<v Swizec Teller>That's- I don't- I think I've pitched a workshop a couple of times,
+
+103
+00:06:07.610 --> 00:06:13.640
+<v Swizec Teller>but what I found actually tends to work is networking with conference organizers.
+
+104
+00:06:14.110 --> 00:06:20.220
+<v Swizec Teller>So they- because workshops are usually the main moneymaker for conferences, so they,
+
+105
+00:06:20.730 --> 00:06:23.189
+<v Swizec Teller>they want to- they know who does workshops and
+
+106
+00:06:23.189 --> 00:06:25.240
+<v Swizec Teller>they invite people to come give a workshop.
+
+107
+00:06:25.920 --> 00:06:27.840
+<v Swizec Teller>And usually there's profit sharing as well.
+
+108
+00:06:27.840 --> 00:06:31.430
+<v Swizec Teller>So it's not like for talks, a lot of the times you're essentially
+
+109
+00:06:31.430 --> 00:06:36.013
+<v Swizec Teller>volunteering and they open a CFP and a bunch of people submit,
+
+110
+00:06:36.013 --> 00:06:40.470
+<v Swizec Teller>and unless you're famous, you can, you can almost never get through.
+
+111
+00:06:40.950 --> 00:06:43.840
+<v Swizec Teller>Or I- or, or maybe I just suck at writing proposals.
+
+112
+00:06:43.840 --> 00:06:47.807
+<v Swizec Teller>But for workshops, I find that people are like, hey, we know you do workshops,
+
+113
+00:06:47.807 --> 00:06:49.820
+<v Swizec Teller>we know your workshops usually sell out,
+
+114
+00:06:50.230 --> 00:06:54.240
+<v Swizec Teller>so wanna come sell out at our conference instead of that other conference?
+
+115
+00:06:55.590 --> 00:07:00.580
+<v chantastic>That's interesting. I, I had never really thought about, uh, workshops as a uh,
+
+116
+00:07:00.840 --> 00:07:02.683
+<v chantastic>I guess like parallel track to giving talks.
+
+117
+00:07:02.683 --> 00:07:05.723
+<v chantastic>Because I feel like talks are, are the, the spot- like,
+
+118
+00:07:05.723 --> 00:07:07.143
+<v chantastic>that's the thing that's spotlighted, right?
+
+119
+00:07:07.143 --> 00:07:08.743
+<v chantastic>Like, everyone wants to like give talks.
+
+120
+00:07:08.820 --> 00:07:10.450
+<v chantastic>They want to get to- I remember me, like,
+
+121
+00:07:10.840 --> 00:07:15.250
+<v chantastic>that was like a huge point in my career when I got my first CFP accepted.
+
+122
+00:07:15.270 --> 00:07:17.210
+<v chantastic>I was like, yeah, I've, I've made it.
+
+123
+00:07:17.600 --> 00:07:21.800
+<v chantastic>And then you realize, like, I'm traveling for free, taking time off of work,
+
+124
+00:07:22.300 --> 00:07:27.950
+<v chantastic>and like, I, I don't feel as famous as I thought I would standing on stage for 30
+
+125
+00:07:28.840 --> 00:07:33.108
+<v Swizec Teller>Yeah, I mean, conferences are really good for like- have
+
+126
+00:07:33.108 --> 00:07:36.540
+<v Swizec Teller>you ever noticed how most of the people who are giving
+
+127
+00:07:36.550 --> 00:07:40.624
+<v Swizec Teller>talks are either at the beginning of their career and
+
+128
+00:07:40.624 --> 00:07:43.170
+<v Swizec Teller>they're doing it because they want to get a better job,
+
+129
+00:07:43.650 --> 00:07:46.193
+<v Swizec Teller>or they are a DevRel for a company and they're
+
+130
+00:07:46.193 --> 00:07:47.650
+<v Swizec Teller>actually just there to sell something?
+
+131
+00:07:49.160 --> 00:07:50.840
+<v chantastic>Yeah, I mean, it's a really high percentage.
+
+132
+00:07:51.290 --> 00:07:54.630
+<v Swizec Teller>Yeah, because like, I feel like people in the middle of their career,
+
+133
+00:07:54.670 --> 00:07:56.800
+<v Swizec Teller>they would have a lot of very interesting
+
+134
+00:07:56.800 --> 00:08:00.490
+<v Swizec Teller>perspectives but they just don't give talks because
+
+135
+00:08:01.180 --> 00:08:03.264
+<v Swizec Teller>they're not as excited about all of these
+
+136
+00:08:03.264 --> 00:08:05.480
+<v Swizec Teller>technologies because they're not new anymore, right?
+
+137
+00:08:05.500 --> 00:08:07.947
+<v Swizec Teller>It's hard to give a talk about something like, yeah,
+
+138
+00:08:07.947 --> 00:08:11.050
+<v Swizec Teller>I've seen this a million times already, it's just not interesting.
+
+139
+00:08:11.800 --> 00:08:16.359
+<v Swizec Teller>Or, um, just like taking time out of engineering and going for talks,
+
+140
+00:08:16.359 --> 00:08:20.080
+<v Swizec Teller>it can be- it can be tiring if you're not used to it, I guess.
+
+141
+00:08:20.080 --> 00:08:23.349
+<v Swizec Teller>And it's hard to do it enough to like build a career out of it.
+
+142
+00:08:23.349 --> 00:08:27.230
+<v Swizec Teller>You would have to go like give a talk every 2 weeks or something,
+
+143
+00:08:27.570 --> 00:08:29.648
+<v chantastic>right? Yeah, I'm always amazed.
+
+144
+00:08:29.648 --> 00:08:33.550
+<v chantastic>I mean, we could all just kind of like, you know, sit around and kind of like,
+
+145
+00:08:33.683 --> 00:08:36.270
+<v chantastic>you know, praise the work ethic of Kent C. Dodds.
+
+146
+00:08:36.570 --> 00:08:39.659
+<v chantastic>But like, I'm always amazed because like every single time I
+
+147
+00:08:39.659 --> 00:08:43.370
+<v chantastic>like look at like a new conference, I see his freaking face.
+
+148
+00:08:43.370 --> 00:08:44.490
+<v chantastic>It's giving a talk.
+
+149
+00:08:44.490 --> 00:08:46.840
+<v chantastic>I'm like, how does he do it?
+
+150
+00:08:46.920 --> 00:08:49.370
+<v Swizec Teller>I, I have no idea how he does that.
+
+151
+00:08:49.370 --> 00:08:54.398
+<v Swizec Teller>I Like, I just- I tried- I tried becoming a popular
+
+152
+00:08:54.398 --> 00:08:57.040
+<v Swizec Teller>conference speaker and it ended up being just too much work.
+
+153
+00:08:57.040 --> 00:09:01.760
+<v Swizec Teller>I was like, I'm just gonna go back into my hole and write code. It's easier.
+
+154
+00:09:02.180 --> 00:09:04.440
+<v chantastic>So what are some of the other ways then,
+
+155
+00:09:04.440 --> 00:09:08.700
+<v chantastic>like as you've kind of decided to taper off of the speaking,
+
+156
+00:09:08.740 --> 00:09:11.926
+<v chantastic>what are some of the other ways that you really like to to to get out there?
+
+157
+00:09:11.926 --> 00:09:15.656
+<v chantastic>I mean, there's so many avenues for putting yourself out there and
+
+158
+00:09:15.656 --> 00:09:18.960
+<v chantastic>showing off like what you can do and helping people in the community.
+
+159
+00:09:19.830 --> 00:09:22.340
+<v chantastic>What are some of the other ways that you really enjoy doing? That?
+
+160
+00:09:22.530 --> 00:09:25.469
+<v Swizec Teller>So what I've- what I found works best for me,
+
+161
+00:09:25.469 --> 00:09:28.750
+<v Swizec Teller>and maybe that's just because I've been doing it for so long, is blogging.
+
+162
+00:09:29.360 --> 00:09:33.030
+<v Swizec Teller>I, I try- I always feel like I'm not blogging enough,
+
+163
+00:09:33.300 --> 00:09:36.962
+<v Swizec Teller>but I've been probably averaging 2 to 3 blog
+
+164
+00:09:37.010 --> 00:09:40.940
+<v Swizec Teller>posts per week for the last many years.
+
+165
+00:09:41.400 --> 00:09:44.140
+<v Swizec Teller>But I've been blogging for like 10 years, so it's gotten a lot easier.
+
+166
+00:09:44.840 --> 00:09:49.420
+<v Swizec Teller>I find blogging relatively easy because I like writing.
+
+167
+00:09:49.420 --> 00:09:53.570
+<v Swizec Teller>I like expressing myself through writing, and It gives- writing,
+
+168
+00:09:53.820 --> 00:09:56.340
+<v Swizec Teller>writing a blog gives you time to really think about something,
+
+169
+00:09:56.340 --> 00:09:59.126
+<v Swizec Teller>and you can sit down and think about it without the
+
+170
+00:09:59.126 --> 00:10:02.461
+<v Swizec Teller>pressure of having an audience or anything like that.
+
+171
+00:10:02.510 --> 00:10:04.860
+<v Swizec Teller>You just write it, and if it's not good enough on the first try,
+
+172
+00:10:05.170 --> 00:10:09.330
+<v Swizec Teller>you just rewrite it and, and polish it until you feel like you're- it's ready.
+
+173
+00:10:09.950 --> 00:10:15.723
+<v Swizec Teller>The other one that I found is surprisingly easy- easy is a bad word,
+
+174
+00:10:15.723 --> 00:10:18.540
+<v Swizec Teller>but it's surprisingly enjoyable- is live coding.
+
+175
+00:10:19.190 --> 00:10:21.508
+<v Swizec Teller>Um, it takes takes a while to get used to,
+
+176
+00:10:21.508 --> 00:10:24.660
+<v Swizec Teller>but it's- you just turn on the camera and you go code something,
+
+177
+00:10:24.660 --> 00:10:26.934
+<v Swizec Teller>and if you do it consistently for a while,
+
+178
+00:10:26.934 --> 00:10:31.277
+<v Swizec Teller>you end up starting to have, uh, the same people start showing up in chat,
+
+179
+00:10:31.277 --> 00:10:32.880
+<v Swizec Teller>and you kind of build relationships that way.
+
+180
+00:10:32.880 --> 00:10:38.210
+<v Swizec Teller>And it's like a- it's a really cool way to put yourself out there to show stuff.
+
+181
+00:10:38.240 --> 00:10:41.660
+<v Swizec Teller>And I find it also really helps with focus because it's very
+
+182
+00:10:41.660 --> 00:10:45.620
+<v Swizec Teller>hard to go on Twitter when there's 10 people watching you code.
+
+183
+00:10:46.070 --> 00:10:47.487
+<v chantastic>Yeah, you know, that's true.
+
+184
+00:10:47.487 --> 00:10:50.565
+<v chantastic>There was- there was a week where I was like, where I was like,
+
+185
+00:10:50.565 --> 00:10:52.130
+<v chantastic>you know what, I'm gonna give live coding a try.
+
+186
+00:10:52.620 --> 00:10:54.720
+<v chantastic>And I was doing stuff for- I was like,
+
+187
+00:10:54.720 --> 00:10:56.760
+<v chantastic>I'll just do stuff that I was gonna do anyway for work.
+
+188
+00:10:57.420 --> 00:11:03.598
+<v chantastic>And I- that thing that you're talking about surprised me because all of
+
+189
+00:11:03.598 --> 00:11:06.890
+<v chantastic>those times where I would like hit a wall and normally go to Twitter,
+
+190
+00:11:06.890 --> 00:11:09.210
+<v chantastic>it was like, oh no, I actually have to press through because like
+
+191
+00:11:09.390 --> 00:11:13.086
+<v chantastic>there's people here and like I'm like doing this in the open.
+
+192
+00:11:13.140 --> 00:11:14.100
+<v Swizec Teller>Right, right.
+
+193
+00:11:14.200 --> 00:11:18.190
+<v Swizec Teller>And then, and then, and then you realize I, I just don't actually ever get stuck.
+
+194
+00:11:18.190 --> 00:11:20.830
+<v Swizec Teller>I'm just getting stuck because I give up quickly.
+
+195
+00:11:21.300 --> 00:11:23.860
+<v Swizec Teller>And you know, you know where I originally got the idea
+
+196
+00:11:23.860 --> 00:11:28.620
+<v Swizec Teller>that you can use live coding to, uh, to help with focus?
+
+197
+00:11:28.840 --> 00:11:29.100
+<v chantastic>Where?
+
+198
+00:11:29.330 --> 00:11:31.880
+<v Swizec Teller>So you, you know Minecraft, right?
+
+199
+00:11:32.150 --> 00:11:32.500
+<v chantastic>Yeah, yeah.
+
+200
+00:11:32.880 --> 00:11:34.140
+<v Swizec Teller>So you've heard of Notch?
+
+201
+00:11:34.770 --> 00:11:37.980
+<v Swizec Teller>He, he originally developed Minecraft fully
+
+202
+00:11:37.980 --> 00:11:41.680
+<v Swizec Teller>while live coding because he, he was like,
+
+203
+00:11:41.930 --> 00:11:46.320
+<v Swizec Teller>I can't focus otherwise, I'm just gonna live code whenever I work on Minecraft.
+
+204
+00:11:46.380 --> 00:11:49.090
+<v Swizec Teller>And he just built Minecraft live.
+
+205
+00:11:49.310 --> 00:11:52.579
+<v Swizec Teller>And that's also how he originally built the audience for Minecraft,
+
+206
+00:11:52.579 --> 00:11:55.350
+<v Swizec Teller>so that, so that he had a user base to start with.
+
+207
+00:11:55.690 --> 00:11:56.330
+<v chantastic>That's amazing.
+
+208
+00:11:56.330 --> 00:12:01.656
+<v chantastic>Now, you touched right there on something that is another big benefit of, of,
+
+209
+00:12:01.740 --> 00:12:05.843
+<v chantastic>of live coding and doing things in the open is we've kind of
+
+210
+00:12:05.843 --> 00:12:09.190
+<v chantastic>like thought about like marketing something as like having,
+
+211
+00:12:09.310 --> 00:12:11.223
+<v chantastic>having the thing done, having it be polished,
+
+212
+00:12:11.223 --> 00:12:14.150
+<v chantastic>and then like putting it out into the world and then having like a sales phase.
+
+213
+00:12:14.300 --> 00:12:14.950
+<v Swizec Teller>Yeah.
+
+214
+00:12:15.580 --> 00:12:18.251
+<v chantastic>But with live coding, it feels like you're kind of building
+
+215
+00:12:18.251 --> 00:12:21.010
+<v chantastic>your audience while you're discovering what the product is.
+
+216
+00:12:21.160 --> 00:12:23.170
+<v chantastic>And you've done this a ton.
+
+217
+00:12:23.590 --> 00:12:25.724
+<v chantastic>Um, how have you- have you learned about that?
+
+218
+00:12:25.724 --> 00:12:29.210
+<v chantastic>What have been some like good resources for you and what have you learned?
+
+219
+00:12:29.640 --> 00:12:33.583
+<v Swizec Teller>So I think the resource that really- actually,
+
+220
+00:12:33.583 --> 00:12:37.141
+<v Swizec Teller>what really made me realize this problem was
+
+221
+00:12:37.141 --> 00:12:40.610
+<v Swizec Teller>when I- I did my first startup in college.
+
+222
+00:12:41.230 --> 00:12:42.682
+<v Swizec Teller>And we did pretty well.
+
+223
+00:12:42.682 --> 00:12:46.590
+<v Swizec Teller>We we developed this thing that was amazing, or at least we thought it was amazing.
+
+224
+00:12:47.380 --> 00:12:50.530
+<v Swizec Teller>And then, you know, you launch it and crickets, right?
+
+225
+00:12:50.640 --> 00:12:53.215
+<v Swizec Teller>There's just nobody, there's literally nobody
+
+226
+00:12:53.215 --> 00:12:55.230
+<v Swizec Teller>waiting for your new fancy new startup.
+
+227
+00:12:55.870 --> 00:12:59.790
+<v Swizec Teller>So I realized that it's much better to first build an audience,
+
+228
+00:13:00.410 --> 00:13:03.846
+<v Swizec Teller>um whatever way you enjoy do it, building an audience.
+
+229
+00:13:03.846 --> 00:13:06.510
+<v Swizec Teller>So you build an audience and then you ask the audience,
+
+230
+00:13:06.740 --> 00:13:10.439
+<v Swizec Teller>Hey, what can I do to provide value to you? And then you just build that.
+
+231
+00:13:10.950 --> 00:13:14.420
+<v Swizec Teller>So instead of making something up, find an audience first,
+
+232
+00:13:14.490 --> 00:13:17.600
+<v Swizec Teller>then work on building an audience or a community or whatever,
+
+233
+00:13:18.070 --> 00:13:21.580
+<v Swizec Teller>and then build what they need so that when you're launching it,
+
+234
+00:13:22.150 --> 00:13:25.600
+<v Swizec Teller>you first of all, you know that you're solving a problem that somebody has.
+
+235
+00:13:25.670 --> 00:13:29.420
+<v Swizec Teller>You know, you you immediately have access to your first couple
+
+236
+00:13:29.420 --> 00:13:32.910
+<v Swizec Teller>of customers or leads at least to people you can talk to.
+
+237
+00:13:33.290 --> 00:13:36.580
+<v Swizec Teller>And then it also gives you a, like,
+
+238
+00:13:36.809 --> 00:13:39.450
+<v Swizec Teller>a trusted circle of people that you can iterate with.
+
+239
+00:13:39.730 --> 00:13:43.905
+<v Swizec Teller>Because, um, until people actually try what- whatever you're building,
+
+240
+00:13:43.905 --> 00:13:46.210
+<v Swizec Teller>you don't actually know what you should build to,
+
+241
+00:13:46.560 --> 00:13:48.500
+<v Swizec Teller>to make something useful, if that makes sense.
+
+242
+00:13:48.790 --> 00:13:49.850
+<v chantastic>Oh yeah, absolutely.
+
+243
+00:13:50.600 --> 00:13:54.730
+<v chantastic>So do you usually have, like, an idea for something and then,
+
+244
+00:13:54.730 --> 00:13:56.940
+<v chantastic>like, start, start building it and see what the audience is,
+
+245
+00:13:57.040 --> 00:14:01.790
+<v chantastic>or do the ideas come out of regular blogging,
+
+246
+00:14:01.940 --> 00:14:04.270
+<v chantastic>live streaming, and that kind of thing?
+
+247
+00:14:04.520 --> 00:14:06.270
+<v Swizec Teller>Honestly, honestly, it's a bit of both.
+
+248
+00:14:06.270 --> 00:14:10.283
+<v Swizec Teller>Like, one of my more successful uh
+
+249
+00:14:10.283 --> 00:14:13.390
+<v Swizec Teller>free projects was es6cheatsheet.com,
+
+250
+00:14:13.820 --> 00:14:16.720
+<v Swizec Teller>which was just a dynamic cheat sheet for JavaScript.
+
+251
+00:14:16.750 --> 00:14:20.683
+<v Swizec Teller>And I got the idea for that when I was teaching a workshop to real people,
+
+252
+00:14:20.710 --> 00:14:21.630
+<v Swizec Teller>and one of them mentioned,
+
+253
+00:14:22.080 --> 00:14:26.518
+<v Swizec Teller>you know, I really enjoy your workshop, but I understand none of this syntax.
+
+254
+00:14:26.518 --> 00:14:27.734
+<v Swizec Teller>This is just too hard for me.
+
+255
+00:14:27.734 --> 00:14:29.620
+<v Swizec Teller>And I was like, Oh right, of course,
+
+256
+00:14:29.660 --> 00:14:34.663
+<v Swizec Teller>people- it's like 2016, people don't all know ES6 yet.
+
+257
+00:14:34.663 --> 00:14:38.860
+<v Swizec Teller>They don't- not everyone is super used to this new JavaScript syntax.
+
+258
+00:14:38.860 --> 00:14:43.706
+<v Swizec Teller>So I built a resource for that, and it became like- it went viral for a little bit.
+
+259
+00:14:43.706 --> 00:14:47.747
+<v Swizec Teller>Now it doesn't get as much traffic anymore, but that was very successful.
+
+260
+00:14:47.747 --> 00:14:50.762
+<v Swizec Teller>So, um, I kind of- I kind of do a little bit of both.
+
+261
+00:14:50.762 --> 00:14:56.260
+<v Swizec Teller>I, I have an idea, and then I usually- I either test it out with Um,
+
+262
+00:14:56.410 --> 00:14:57.513
+<v Swizec Teller>if you follow me on Twitter,
+
+263
+00:14:57.513 --> 00:14:59.980
+<v Swizec Teller>you might notice sometimes I ask really weird questions,
+
+264
+00:14:59.980 --> 00:15:04.442
+<v Swizec Teller>and that's usually me doing research to see, will would people like this?
+
+265
+00:15:04.480 --> 00:15:06.610
+<v Swizec Teller>Would people want something like this?
+
+266
+00:15:07.050 --> 00:15:10.490
+<v Swizec Teller>Or you work on an you work on an idea and you post a tweet out,
+
+267
+00:15:10.960 --> 00:15:13.522
+<v Swizec Teller>and if it gets a lot of likes, you know you're on to something.
+
+268
+00:15:13.522 --> 00:15:18.700
+<v Swizec Teller>Or maybe if it doesn't, or if nobody cares, you should go work on something else.
+
+269
+00:15:19.670 --> 00:15:22.900
+<v Swizec Teller>There's a lot of easy ways you can test whether your
+
+270
+00:15:22.950 --> 00:15:24.840
+<v Swizec Teller>idea is something that you should keep pursuing.
+
+271
+00:15:25.200 --> 00:15:29.374
+<v chantastic>So do you feel like Twitter is like the best testbed for that, or do you use your,
+
+272
+00:15:29.374 --> 00:15:32.650
+<v chantastic>um, your newsletter and, and, and live streaming for that as well?
+
+273
+00:15:33.120 --> 00:15:35.930
+<v Swizec Teller>Twitter is really good because I have just
+
+274
+00:15:35.960 --> 00:15:38.100
+<v Swizec Teller>enough followers on Twitter to make it useful.
+
+275
+00:15:38.100 --> 00:15:41.110
+<v Swizec Teller>I don't have as many as like Kent C. Dodds or Sarah
+
+276
+00:15:41.110 --> 00:15:44.207
+<v Swizec Teller>Drasner or any of the actually famous people,
+
+277
+00:15:44.207 --> 00:15:46.813
+<v Swizec Teller>but I have just enough that if I shout into the void,
+
+278
+00:15:46.813 --> 00:15:48.480
+<v Swizec Teller>sometimes the void shouts back.
+
+279
+00:15:48.560 --> 00:15:54.449
+<v Swizec Teller>But yeah, so I usually- what I usually do is I I often test ideas with blog posts.
+
+280
+00:15:54.449 --> 00:15:58.410
+<v Swizec Teller>So I write a blog about some idea I have or just a
+
+281
+00:15:58.450 --> 00:16:00.980
+<v Swizec Teller>concept and then send it to my email newsletter,
+
+282
+00:16:01.290 --> 00:16:03.540
+<v Swizec Teller>to my newsletter, my Twitter, and so on.
+
+283
+00:16:03.540 --> 00:16:05.243
+<v Swizec Teller>And I see what the response is.
+
+284
+00:16:05.243 --> 00:16:10.830
+<v Swizec Teller>And if it gets good response, I then follow up and double down and work on it more.
+
+285
+00:16:11.280 --> 00:16:16.540
+<v chantastic>How do you manage- how do you balance- I know that you, like myself,
+
+286
+00:16:16.540 --> 00:16:19.412
+<v chantastic>have like a full-time job and then you also have this
+
+287
+00:16:19.430 --> 00:16:23.970
+<v chantastic>like side hustle and You have a partner and a parrot.
+
+288
+00:16:24.050 --> 00:16:27.690
+<v chantastic>And how do you manage all of these,
+
+289
+00:16:27.690 --> 00:16:31.730
+<v chantastic>these moving parts and keep any level of consistency?
+
+290
+00:16:32.010 --> 00:16:33.810
+<v Swizec Teller>So funny you should ask that.
+
+291
+00:16:34.190 --> 00:16:36.352
+<v Swizec Teller>How do I keep any level of consistency?
+
+292
+00:16:36.352 --> 00:16:38.370
+<v Swizec Teller>Because the only thing that I found,
+
+293
+00:16:38.510 --> 00:16:43.490
+<v Swizec Teller>the only way I found that you can do all of those things is if you have consistency.
+
+294
+00:16:43.870 --> 00:16:46.736
+<v Swizec Teller>Like it's- I've at least for me personally,
+
+295
+00:16:46.736 --> 00:16:51.693
+<v Swizec Teller>it's a lot easier to say I'm going to spend an hour every morning
+
+296
+00:16:51.693 --> 00:16:55.510
+<v Swizec Teller>when I wake up writing a blog post or creating something,
+
+297
+00:16:55.600 --> 00:16:56.650
+<v Swizec Teller>doing something creative,
+
+298
+00:16:57.060 --> 00:17:00.644
+<v Swizec Teller>than it is to say I'm not gonna do anything and then I'm going
+
+299
+00:17:00.660 --> 00:17:06.673
+<v Swizec Teller>to spend 3 hours working on something on Friday, or I'm good, or like switching off.
+
+300
+00:17:06.673 --> 00:17:10.462
+<v Swizec Teller>So what I do is I- and this is probably something that developed
+
+301
+00:17:10.462 --> 00:17:15.010
+<v Swizec Teller>over many years- I just keep a strict timeboxing schedule.
+
+302
+00:17:15.010 --> 00:17:19.663
+<v Swizec Teller>So it's I don't- I'm not very good at calendars or organizing myself,
+
+303
+00:17:19.663 --> 00:17:22.931
+<v Swizec Teller>but I'm pretty good at saying every morning from
+
+304
+00:17:22.931 --> 00:17:27.510
+<v Swizec Teller>like 7 AM to 9 AM I work on my side hustle,
+
+305
+00:17:27.880 --> 00:17:31.240
+<v Swizec Teller>and then I go to work and I'm at work for a specific period of time.
+
+306
+00:17:31.670 --> 00:17:35.127
+<v Swizec Teller>Then I go to the gym every day for the very- for the same time.
+
+307
+00:17:35.127 --> 00:17:38.130
+<v Swizec Teller>And then like just having that sort of cadence where everything
+
+308
+00:17:38.130 --> 00:17:41.530
+<v Swizec Teller>always happens at the same time and in the same sequence,
+
+309
+00:17:41.530 --> 00:17:44.660
+<v Swizec Teller>kind of it kind of helps you fit everything into
+
+310
+00:17:44.700 --> 00:17:47.620
+<v Swizec Teller>the same day because you have specific time boxes.
+
+311
+00:17:47.620 --> 00:17:52.350
+<v Swizec Teller>But it also helps with, um, with like the habit of it.
+
+312
+00:17:52.400 --> 00:17:55.866
+<v Swizec Teller>If you know that every day at 7 AM you're
+
+313
+00:17:55.866 --> 00:17:58.680
+<v Swizec Teller>gonna go into a text editor and start typing,
+
+314
+00:17:59.160 --> 00:18:01.253
+<v Swizec Teller>it makes it much easier to actually do that
+
+315
+00:18:01.320 --> 00:18:04.770
+<v Swizec Teller>because it's like your body wants to do it.
+
+316
+00:18:04.770 --> 00:18:08.329
+<v Swizec Teller>So it actually- you get like It's funny,
+
+317
+00:18:08.329 --> 00:18:11.420
+<v Swizec Teller>but you get to the point where if you don't do something,
+
+318
+00:18:11.550 --> 00:18:13.100
+<v Swizec Teller>that's when it feels weird and wrong.
+
+319
+00:18:13.110 --> 00:18:14.840
+<v chantastic>Interesting. Interesting.
+
+320
+00:18:15.010 --> 00:18:19.260
+<v chantastic>Now that also is kind of like a counterintuitive way of thinking,
+
+321
+00:18:19.810 --> 00:18:24.780
+<v chantastic>because I think a lot of people think that if they just had the time and the space,
+
+322
+00:18:24.990 --> 00:18:28.440
+<v chantastic>right, like if they just had a month alone in a cabin in the woods,
+
+323
+00:18:28.457 --> 00:18:31.440
+<v chantastic>they'd be able to do the thing that they've always wanted to do.
+
+324
+00:18:31.830 --> 00:18:33.260
+<v chantastic>And it's just not true.
+
+325
+00:18:33.400 --> 00:18:35.460
+<v chantastic>Uh, you know, what's more true is like if you,
+
+326
+00:18:35.500 --> 00:18:37.740
+<v chantastic>you wake up every day, you got your schedule,
+
+327
+00:18:38.060 --> 00:18:40.780
+<v chantastic>you do the 30 minutes to an hour that you can,
+
+328
+00:18:40.780 --> 00:18:42.300
+<v chantastic>and then eventually you have something.
+
+329
+00:18:42.650 --> 00:18:45.050
+<v Swizec Teller>Yeah, exactly. Because like, you would be surprised.
+
+330
+00:18:45.090 --> 00:18:49.373
+<v Swizec Teller>Open- try opening your iPhone sometimes and go to settings,
+
+331
+00:18:49.373 --> 00:18:51.685
+<v Swizec Teller>and there's that field that shows you you
+
+332
+00:18:51.685 --> 00:18:54.704
+<v Swizec Teller>actually spent 3 or 4 hours a day on Twitter,
+
+333
+00:18:54.740 --> 00:18:56.460
+<v Swizec Teller>or just in general on your phone.
+
+334
+00:18:56.840 --> 00:18:57.980
+<v Swizec Teller>That is a lot of hours.
+
+335
+00:18:58.520 --> 00:19:01.510
+<v Swizec Teller>Now imagine if if instead of splitting those
+
+336
+00:19:01.510 --> 00:19:04.220
+<v Swizec Teller>hours up into a minute here, 2 minutes there,
+
+337
+00:19:04.650 --> 00:19:08.654
+<v Swizec Teller>you collected all of it into 1 hour that's focused in the morning
+
+338
+00:19:08.654 --> 00:19:10.870
+<v Swizec Teller>and you didn't spend it on Twitter but on something else.
+
+339
+00:19:11.740 --> 00:19:16.020
+<v Swizec Teller>Um, and it's like that kind of that kind of stuff really works.
+
+340
+00:19:16.020 --> 00:19:21.110
+<v Swizec Teller>And uh in terms of not having time, there's a really good anecdote I heard once.
+
+341
+00:19:21.110 --> 00:19:24.700
+<v Swizec Teller>It's like uh it's basically there was a philosophy class, right?
+
+342
+00:19:24.950 --> 00:19:28.960
+<v Swizec Teller>The professor has a mason jar, and then he has a bunch of rocks,
+
+343
+00:19:29.310 --> 00:19:33.110
+<v Swizec Teller>a bunch of sand, and a bunch of really fine-grained sand.
+
+344
+00:19:33.760 --> 00:19:37.930
+<v Swizec Teller>And he says, how do you fit all of this into the mason jar?
+
+345
+00:19:38.120 --> 00:19:41.891
+<v Swizec Teller>And you- and you take the sand, and you- or like the fine sand,
+
+346
+00:19:41.891 --> 00:19:43.730
+<v Swizec Teller>and you pour that in, and the mason jar is full.
+
+347
+00:19:44.070 --> 00:19:47.720
+<v Swizec Teller>You can't put any of the rocks in, nothing fits anymore, it's just full.
+
+348
+00:19:48.240 --> 00:19:52.666
+<v Swizec Teller>So, and he says that that obviously is not the way to fit everything.
+
+349
+00:19:52.666 --> 00:19:55.380
+<v Swizec Teller>So he pours it out, and then he pours the rocks in first,
+
+350
+00:19:55.710 --> 00:19:57.360
+<v Swizec Teller>and they basically fill the jar.
+
+351
+00:19:57.670 --> 00:20:00.240
+<v Swizec Teller>Then he takes the sand, pours it into the jar,
+
+352
+00:20:00.240 --> 00:20:02.570
+<v Swizec Teller>and it finds all of the little cracks between the
+
+353
+00:20:02.570 --> 00:20:05.660
+<v Swizec Teller>rocks and manages to find the spot, the place.
+
+354
+00:20:05.980 --> 00:20:07.851
+<v Swizec Teller>Um, and then he takes the fine sand,
+
+355
+00:20:07.870 --> 00:20:11.360
+<v Swizec Teller>and it still finds the even smaller spaces between the, between the things.
+
+356
+00:20:11.360 --> 00:20:16.010
+<v Swizec Teller>And he says, you see, the, the rocks are your important things in life.
+
+357
+00:20:16.070 --> 00:20:20.570
+<v Swizec Teller>They're your partner, your family, your job, whatever.
+
+358
+00:20:20.990 --> 00:20:25.387
+<v Swizec Teller>Then the sand is, um, like, the sand is the slightly less important part,
+
+359
+00:20:25.387 --> 00:20:28.970
+<v Swizec Teller>and the fine sand is then like Twitter and Netflix and things like that.
+
+360
+00:20:29.200 --> 00:20:32.810
+<v Swizec Teller>And it's like, if you, if you make time for the important things first,
+
+361
+00:20:33.360 --> 00:20:35.753
+<v Swizec Teller>you will find time for the less important things as well.
+
+362
+00:20:35.753 --> 00:20:38.861
+<v Swizec Teller>You will always find time for the less important stuff
+
+363
+00:20:38.861 --> 00:20:43.080
+<v Swizec Teller>as long as you make these immovable big obstacles first.
+
+364
+00:20:43.740 --> 00:20:46.717
+<v Swizec Teller>Now, and then the the really cool thing is one of the students then
+
+365
+00:20:46.717 --> 00:20:51.240
+<v Swizec Teller>comes in and pours a beer into the into the mason jar and says,
+
+366
+00:20:51.560 --> 00:20:53.600
+<v Swizec Teller>you see, there's always time for a beer with friends.
+
+367
+00:20:54.710 --> 00:21:00.930
+<v chantastic>I love it. So how do you protect your time from like the easy stuff,
+
+368
+00:21:01.000 --> 00:21:06.000
+<v chantastic>like the the inertia of just like sitting back and like reading
+
+369
+00:21:06.000 --> 00:21:09.680
+<v chantastic>Twitter and feeling like you're networking, air quotes?
+
+370
+00:21:10.550 --> 00:21:13.140
+<v Swizec Teller>I mean, I honestly always feel like I'm really bad at that.
+
+371
+00:21:13.170 --> 00:21:18.233
+<v Swizec Teller>But one thing I do is that I always schedule like, work is easy to schedule.
+
+372
+00:21:18.233 --> 00:21:23.245
+<v Swizec Teller>It's always from 9:30 to 6:00 or whatever it is, and it's pretty easy.
+
+373
+00:21:23.245 --> 00:21:25.750
+<v Swizec Teller>You know, you have to be at the office and you have to go there,
+
+374
+00:21:25.750 --> 00:21:29.640
+<v Swizec Teller>and that's like a huge time block that is automatically reserved for you.
+
+375
+00:21:29.640 --> 00:21:31.100
+<v Swizec Teller>You don't have to think about that that much.
+
+376
+00:21:31.770 --> 00:21:35.960
+<v Swizec Teller>And then I always schedule my gym time after that,
+
+377
+00:21:36.480 --> 00:21:39.360
+<v Swizec Teller>so I- it's always in my calendar and it's an immovable obstacle.
+
+378
+00:21:39.360 --> 00:21:41.552
+<v Swizec Teller>If somebody wants to do something while I'm
+
+379
+00:21:41.552 --> 00:21:44.080
+<v Swizec Teller>supposed to be at the gym, the answer is no.
+
+380
+00:21:44.190 --> 00:21:46.326
+<v Swizec Teller>We're gonna either have to move it or it's not happening.
+
+381
+00:21:46.326 --> 00:21:48.866
+<v Swizec Teller>That's just, just the way it is. I need my gym time.
+
+382
+00:21:48.866 --> 00:21:52.280
+<v Swizec Teller>I'm not gonna be able to live with myself if I don't go.
+
+383
+00:21:52.710 --> 00:21:58.126
+<v Swizec Teller>And then I like have uh these times where that are reserved for my girlfriend,
+
+384
+00:21:58.126 --> 00:22:02.080
+<v Swizec Teller>and that's also- that's when I- that's when I'm- I belong to my girlfriend.
+
+385
+00:22:02.090 --> 00:22:04.480
+<v Swizec Teller>And unless it's a very special occasion,
+
+386
+00:22:05.030 --> 00:22:07.110
+<v Swizec Teller>nothing else happens during that, those times.
+
+387
+00:22:07.630 --> 00:22:10.920
+<v Swizec Teller>And then I kind of, for everything else, I find the time, basically.
+
+388
+00:22:11.080 --> 00:22:14.650
+<v chantastic>Yeah. Now, speaking of work and having like a big
+
+389
+00:22:14.650 --> 00:22:17.000
+<v chantastic>block of your time kind of accounted for.
+
+390
+00:22:17.240 --> 00:22:17.560
+<v Swizec Teller>Yeah.
+
+391
+00:22:17.850 --> 00:22:21.000
+<v chantastic>How do you manage that, that specific relationship?
+
+392
+00:22:21.150 --> 00:22:25.010
+<v chantastic>Because I know a lot of times there is, I guess, some companies that,
+
+393
+00:22:25.050 --> 00:22:29.800
+<v chantastic>that feel a benefit from a person who has a big following and,
+
+394
+00:22:29.800 --> 00:22:32.608
+<v chantastic>you know, livestreams and shares code and whatnot.
+
+395
+00:22:32.640 --> 00:22:35.000
+<v chantastic>But there's a lot of companies that are threatened by that.
+
+396
+00:22:35.550 --> 00:22:37.912
+<v chantastic>What has your experience been and what have you
+
+397
+00:22:37.912 --> 00:22:40.110
+<v chantastic>learned as you've done these public things?
+
+398
+00:22:40.580 --> 00:22:44.620
+<v Swizec Teller>So in my experience, it's always- it's been kind of a,
+
+399
+00:22:45.120 --> 00:22:47.323
+<v Swizec Teller>like, almost a little frowned upon.
+
+400
+00:22:47.323 --> 00:22:50.628
+<v Swizec Teller>Not, not actively discouraged per se.
+
+401
+00:22:50.628 --> 00:22:53.951
+<v Swizec Teller>It's more like we, we feel a little bit threatened by that,
+
+402
+00:22:53.951 --> 00:22:57.580
+<v Swizec Teller>and we would prefer if you just focused on us.
+
+403
+00:22:58.460 --> 00:23:01.127
+<v Swizec Teller>You're like, if everything just- you've- you just
+
+404
+00:23:01.150 --> 00:23:03.750
+<v Swizec Teller>really focused on what we want you to focus on.
+
+405
+00:23:04.170 --> 00:23:08.018
+<v Swizec Teller>But at the same time, if it's not impacting your work, if you're still delivering,
+
+406
+00:23:08.018 --> 00:23:11.140
+<v Swizec Teller>if you're getting everything done that you're supposed to get done,
+
+407
+00:23:11.780 --> 00:23:14.837
+<v Swizec Teller>they don't really have an argument for saying, well,
+
+408
+00:23:14.837 --> 00:23:17.233
+<v Swizec Teller>you do all of these other things, you could do even more for us.
+
+409
+00:23:17.233 --> 00:23:20.037
+<v Swizec Teller>Because at the end of the day, you need some variety in your life.
+
+410
+00:23:20.050 --> 00:23:23.060
+<v Swizec Teller>You can't just focus 100% on one thing.
+
+411
+00:23:23.500 --> 00:23:27.420
+<v Swizec Teller>But at the same time, it does- it's- I think usually
+
+412
+00:23:27.420 --> 00:23:30.100
+<v Swizec Teller>it ends up being very helpful when you need to hire.
+
+413
+00:23:30.740 --> 00:23:35.052
+<v Swizec Teller>It's helpful to have somebody on your team who can be- you can say, yeah,
+
+414
+00:23:35.052 --> 00:23:39.177
+<v Swizec Teller>I I'm just gonna message all of these people that
+
+415
+00:23:39.177 --> 00:23:42.030
+<v Swizec Teller>I'm networked with that they should come work here.
+
+416
+00:23:42.500 --> 00:23:46.210
+<v Swizec Teller>So it's it's more about making making sure that
+
+417
+00:23:46.210 --> 00:23:48.950
+<v Swizec Teller>your side hustle doesn't impact your work,
+
+418
+00:23:49.590 --> 00:23:54.151
+<v Swizec Teller>and then finding like those points of where you
+
+419
+00:23:54.151 --> 00:23:56.350
+<v Swizec Teller>can use your side hustle to be useful at work.
+
+420
+00:23:56.360 --> 00:24:00.245
+<v Swizec Teller>Like a big part for me is that a lot of my side hustle actively
+
+421
+00:24:00.245 --> 00:24:04.378
+<v Swizec Teller>makes me better at my day job because I learn new technologies,
+
+422
+00:24:04.378 --> 00:24:08.290
+<v Swizec Teller>I discover things, I play around with techniques and so on.
+
+423
+00:24:08.290 --> 00:24:12.929
+<v Swizec Teller>So that- it's kind of a mutually beneficial relationship.
+
+424
+00:24:12.929 --> 00:24:16.522
+<v Swizec Teller>I don't, I don't think it would work as well if I was side hustling
+
+425
+00:24:16.522 --> 00:24:20.610
+<v Swizec Teller>on making React courses and my day job was selling insurance.
+
+426
+00:24:21.560 --> 00:24:25.330
+<v chantastic>Yeah, it seems like those things might not be aligned as well.
+
+427
+00:24:25.490 --> 00:24:26.690
+<v Swizec Teller>Um, yeah, exactly.
+
+428
+00:24:26.910 --> 00:24:30.590
+<v chantastic>So it sounds like there's always a little bit of tension there.
+
+429
+00:24:30.960 --> 00:24:32.733
+<v chantastic>And I think I've experienced this too.
+
+430
+00:24:32.733 --> 00:24:34.690
+<v chantastic>Like, uh, there's always a little bit of tension
+
+431
+00:24:34.690 --> 00:24:37.210
+<v chantastic>there where the business's preference is,
+
+432
+00:24:37.400 --> 00:24:41.826
+<v chantastic>like you said, they just- we want all of, all of the time that you can give us.
+
+433
+00:24:41.826 --> 00:24:44.047
+<v chantastic>Exactly. Um, but if it's not discouraged,
+
+434
+00:24:44.047 --> 00:24:45.862
+<v chantastic>you kind of have to take a little bit of a
+
+435
+00:24:45.862 --> 00:24:48.510
+<v chantastic>risk and push the boundaries where you can.
+
+436
+00:24:48.750 --> 00:24:51.930
+<v Swizec Teller>Yeah, it's like you just- oftentimes if you just go for it,
+
+437
+00:24:52.010 --> 00:24:54.190
+<v Swizec Teller>nobody is actually gonna say anything.
+
+438
+00:24:54.390 --> 00:24:56.510
+<v Swizec Teller>If you ask for permission, they're gonna say no.
+
+439
+00:24:57.040 --> 00:25:00.020
+<v Swizec Teller>But if you just do it, they're like, oh well, you did it.
+
+440
+00:25:00.240 --> 00:25:03.298
+<v Swizec Teller>And maybe maybe in the beginning they're not even
+
+441
+00:25:03.298 --> 00:25:04.890
+<v Swizec Teller>gonna notice that you're doing these things.
+
+442
+00:25:05.300 --> 00:25:09.669
+<v chantastic>That is, that is, that's definitely one thing that has has struck me is
+
+443
+00:25:09.669 --> 00:25:14.130
+<v chantastic>is that it seems like a lot of us kind of assume the attention part.
+
+444
+00:25:14.130 --> 00:25:17.990
+<v chantastic>Like we assume that people are gonna care a lot if we just start doing something.
+
+445
+00:25:18.290 --> 00:25:20.320
+<v chantastic>And for people who are actually doing stuff,
+
+446
+00:25:20.420 --> 00:25:22.930
+<v chantastic>you realize like the attention is the hardest part to get.
+
+447
+00:25:22.930 --> 00:25:26.450
+<v chantastic>And like if your company even notices that you have a livestream, Like,
+
+448
+00:25:26.620 --> 00:25:27.577
+<v Swizec Teller>yeah, exactly.
+
+449
+00:25:27.577 --> 00:25:29.110
+<v chantastic>You're further along than most.
+
+450
+00:25:29.480 --> 00:25:31.600
+<v Swizec Teller>Yeah, it's- there's a, there's a famous quote,
+
+451
+00:25:31.600 --> 00:25:34.730
+<v Swizec Teller>I can't remember who it's from, but it's- it goes something like,
+
+452
+00:25:35.120 --> 00:25:37.105
+<v Swizec Teller>you would be a lot less worried what people
+
+453
+00:25:37.130 --> 00:25:39.850
+<v Swizec Teller>think about you if you knew how little they do.
+
+454
+00:25:41.200 --> 00:25:43.050
+<v chantastic>Oh man, ain't that the truth?
+
+455
+00:25:43.300 --> 00:25:45.832
+<v Swizec Teller>Yeah, like, getting noticed is the hard part.
+
+456
+00:25:45.832 --> 00:25:49.290
+<v Swizec Teller>Um, and like, then it depends if you're in a small startup,
+
+457
+00:25:49.480 --> 00:25:54.805
+<v Swizec Teller>it's obviously a lot more obvious if you are in like a 6-person company,
+
+458
+00:25:54.805 --> 00:25:58.523
+<v Swizec Teller>everyone's gonna know, hey, this guy has a side hustle that
+
+459
+00:25:58.523 --> 00:26:01.010
+<v Swizec Teller>we don't really think that's cool, but fine, whatever.
+
+460
+00:26:01.940 --> 00:26:06.830
+<v Swizec Teller>Versus if you're at, I don't know, PayPal or Google, they're gonna be like, who?
+
+461
+00:26:07.410 --> 00:26:13.710
+<v chantastic>Yeah. Have you had any, uh, any victories, I guess, from that network?
+
+462
+00:26:14.100 --> 00:26:16.760
+<v chantastic>And have you been able to kind of point to those and be like,
+
+463
+00:26:16.760 --> 00:26:19.550
+<v chantastic>see, like, this is, this is actually a benefit to you as well?
+
+464
+00:26:19.740 --> 00:26:21.530
+<v Swizec Teller>Uh, that's a really good question.
+
+465
+00:26:22.400 --> 00:26:27.160
+<v Swizec Teller>We did have a an intern once who came in and he was like, "What?
+
+466
+00:26:27.280 --> 00:26:28.455
+<v Swizec Teller>Is that Swizec?"
+
+467
+00:26:28.455 --> 00:26:30.200
+<v Swizec Teller>I just- what?
+
+468
+00:26:30.830 --> 00:26:32.890
+<v Swizec Teller>That that was a very weird experience.
+
+469
+00:26:33.380 --> 00:26:36.235
+<v Swizec Teller>But other than that, we haven't really- um,
+
+470
+00:26:36.235 --> 00:26:39.259
+<v Swizec Teller>I so I work at a like uh relatively early stage startup,
+
+471
+00:26:39.259 --> 00:26:42.240
+<v Swizec Teller>so we haven't really hit our growth scale yet.
+
+472
+00:26:42.260 --> 00:26:47.450
+<v Swizec Teller>So I haven't had the chance to really use my network or anything to say, hey,
+
+473
+00:26:47.780 --> 00:26:52.270
+<v Swizec Teller>come work for me, but I have been able to use a lot of the learnings from this.
+
+474
+00:26:52.270 --> 00:26:55.726
+<v Swizec Teller>Or yeah, what actually- one way I have been able to use
+
+475
+00:26:55.726 --> 00:26:59.000
+<v Swizec Teller>my network is getting stuck on a problem at work and
+
+476
+00:26:59.000 --> 00:27:04.030
+<v Swizec Teller>being able to just tweet like Kent C. Dodds or Dan Abramov and be like,
+
+477
+00:27:04.360 --> 00:27:06.140
+<v Swizec Teller>hey, this doesn't work, what can we do?
+
+478
+00:27:06.140 --> 00:27:06.550
+<v chantastic>Yeah.
+
+479
+00:27:06.700 --> 00:27:09.590
+<v Swizec Teller>And people, people answer on Twitter, which is really cool.
+
+480
+00:27:09.900 --> 00:27:13.350
+<v chantastic>Yeah, yeah, that is- I mean, that is definitely a thing.
+
+481
+00:27:13.350 --> 00:27:15.110
+<v chantastic>I mean, being able to save, you know,
+
+482
+00:27:15.630 --> 00:27:18.172
+<v chantastic>a couple days or a week worth of time just by tweeting
+
+483
+00:27:18.172 --> 00:27:20.013
+<v chantastic>someone that you have a relationship with is-
+
+484
+00:27:20.013 --> 00:27:20.920
+<v Swizec Teller>yeah, exactly,
+
+485
+00:27:20.920 --> 00:27:21.600
+<v chantastic>amazing.
+
+486
+00:27:23.350 --> 00:27:26.531
+<v Swizec Teller>Or yeah, like that kind of stuff really helps.
+
+487
+00:27:26.531 --> 00:27:29.434
+<v Swizec Teller>Or just being in the loop and knowing where
+
+488
+00:27:29.434 --> 00:27:32.413
+<v Swizec Teller>to look for certain questions that you have,
+
+489
+00:27:32.413 --> 00:27:36.737
+<v Swizec Teller>or like where to go on GitHub, which blogs to read, stuff like that.
+
+490
+00:27:36.780 --> 00:27:39.088
+<v Swizec Teller>It's, it's like, it's hard to measure,
+
+491
+00:27:39.088 --> 00:27:42.220
+<v Swizec Teller>but there's just this sort of general benefit.
+
+492
+00:27:42.640 --> 00:27:45.130
+<v chantastic>Yeah, there's a lot of, a lot of intangibles there.
+
+493
+00:27:45.930 --> 00:27:51.010
+<v chantastic>Now, you've always been super open about like your salary and your
+
+494
+00:27:51.010 --> 00:27:54.970
+<v chantastic>income from hustle and kind of like talking about how those things, uh,
+
+495
+00:27:55.210 --> 00:27:58.059
+<v chantastic>how those things map out and kind of being
+
+496
+00:27:58.059 --> 00:28:00.760
+<v chantastic>able to like show growth on those things and
+
+497
+00:28:00.960 --> 00:28:05.950
+<v chantastic>kind of even demonstrate the decisions that you're making because of those changes.
+
+498
+00:28:06.470 --> 00:28:09.620
+<v chantastic>Um, has that always been like kind of like a natural course for you?
+
+499
+00:28:09.620 --> 00:28:11.110
+<v chantastic>That's a very, uh, I think,
+
+500
+00:28:11.590 --> 00:28:15.501
+<v chantastic>taboo or like off-limit thing a lot of times to talk about money.
+
+501
+00:28:15.501 --> 00:28:15.987
+<v Swizec Teller>Yeah.
+
+502
+00:28:15.987 --> 00:28:17.760
+<v chantastic>Um, but like, has it felt natural for you?
+
+503
+00:28:18.040 --> 00:28:21.520
+<v Swizec Teller>Um, so I'm kind of a rebel in that, and it might,
+
+504
+00:28:21.676 --> 00:28:23.240
+<v Swizec Teller>it might be because of where I grew up,
+
+505
+00:28:23.480 --> 00:28:27.978
+<v Swizec Teller>because I grew up in a post-socialist country
+
+506
+00:28:27.978 --> 00:28:31.613
+<v Swizec Teller>in Europe where everyone talks about salary.
+
+507
+00:28:31.613 --> 00:28:35.247
+<v Swizec Teller>It's like the first thing you talk about is how much everyone makes
+
+508
+00:28:35.260 --> 00:28:39.410
+<v Swizec Teller>because it's usually pretty pegged based on your education and stuff.
+
+509
+00:28:39.410 --> 00:28:43.045
+<v Swizec Teller>So it was kind of always known if you're at such
+
+510
+00:28:43.045 --> 00:28:44.910
+<v Swizec Teller>and such company in this and this position,
+
+511
+00:28:45.270 --> 00:28:47.693
+<v Swizec Teller>we can usually just look up your salary online
+
+512
+00:28:47.693 --> 00:28:49.470
+<v Swizec Teller>and we will know pretty much how much you make.
+
+513
+00:28:50.000 --> 00:28:53.210
+<v Swizec Teller>Um, so it's never been that taboo for me, and I've kind of,
+
+514
+00:28:53.830 --> 00:28:56.806
+<v Swizec Teller>kind of the opinion of the opinion that in
+
+515
+00:28:56.806 --> 00:28:58.560
+<v Swizec Teller>terms of if you're- if you want to look at,
+
+516
+00:28:58.790 --> 00:29:02.902
+<v Swizec Teller>at it from a class warfare perspective the biggest victory of capital
+
+517
+00:29:02.902 --> 00:29:07.110
+<v Swizec Teller>has been convincing us peasants that talking about money is taboo.
+
+518
+00:29:07.590 --> 00:29:09.518
+<v Swizec Teller>Because like, think about it,
+
+519
+00:29:09.518 --> 00:29:13.910
+<v Swizec Teller>who who benefits from employees not talking to each other about salary?
+
+520
+00:29:13.980 --> 00:29:15.950
+<v Swizec Teller>It's not the employees, it's the employer.
+
+521
+00:29:15.950 --> 00:29:16.110
+<v chantastic>Yeah.
+
+522
+00:29:16.540 --> 00:29:23.330
+<v Swizec Teller>Um, so, and I personally, whenever I saw somebody on the internet talk- like,
+
+523
+00:29:23.480 --> 00:29:28.132
+<v Swizec Teller>people say they don't want to talk about salary because it makes them feel bad,
+
+524
+00:29:28.132 --> 00:29:31.220
+<v Swizec Teller>or they're like, what if I don't make as much as the others?
+
+525
+00:29:31.220 --> 00:29:34.110
+<v Swizec Teller>Or what if I make so much more I make other people feel bad?
+
+526
+00:29:34.170 --> 00:29:38.372
+<v Swizec Teller>And I think that's kind of stupid, because if you make somebody feel bad because
+
+527
+00:29:38.372 --> 00:29:42.540
+<v Swizec Teller>you make so much more money than they do when you're in a similar position,
+
+528
+00:29:43.070 --> 00:29:47.286
+<v Swizec Teller>they should use that as encouragement to go and try to make more money.
+
+529
+00:29:47.730 --> 00:29:51.118
+<v Swizec Teller>And I've always- when I- I've always appreciated when people
+
+530
+00:29:51.118 --> 00:29:55.681
+<v Swizec Teller>share numbers online because it makes me know what's possible.
+
+531
+00:29:55.681 --> 00:30:00.870
+<v Swizec Teller>It's like, um, it's like they talk about this a lot in sports or,
+
+532
+00:30:01.490 --> 00:30:05.470
+<v Swizec Teller>uh, stuff like that where they- or sports movies,
+
+533
+00:30:05.470 --> 00:30:08.222
+<v Swizec Teller>things like that, where they say that having
+
+534
+00:30:08.222 --> 00:30:11.030
+<v Swizec Teller>role models is important or having examples.
+
+535
+00:30:11.420 --> 00:30:13.950
+<v Swizec Teller>So I think it's important to show that, hey,
+
+536
+00:30:13.950 --> 00:30:18.283
+<v Swizec Teller>you can do this kind of work and reach this sort of level.
+
+537
+00:30:18.283 --> 00:30:20.550
+<v Swizec Teller>I got that, I got there, you can get there too.
+
+538
+00:30:20.950 --> 00:30:22.060
+<v Swizec Teller>Here's how you can do it.
+
+539
+00:30:22.480 --> 00:30:25.020
+<v Swizec Teller>And I think it's important to encourage others,
+
+540
+00:30:25.450 --> 00:30:27.830
+<v Swizec Teller>because if everyone hides how much they're making,
+
+541
+00:30:28.570 --> 00:30:31.550
+<v Swizec Teller>it's not- people can't compare, people don't know.
+
+542
+00:30:31.550 --> 00:30:35.030
+<v Swizec Teller>So then somebody can be super happy at whatever level they are,
+
+543
+00:30:35.550 --> 00:30:39.450
+<v Swizec Teller>but they- the person sitting right next to them at the same job could be
+
+544
+00:30:39.450 --> 00:30:41.418
+<v Swizec Teller>making twice as much and they don't- and they
+
+545
+00:30:41.418 --> 00:30:42.958
+<v Swizec Teller>aren't just because they didn't think to ask,
+
+546
+00:30:42.958 --> 00:30:44.870
+<v Swizec Teller>because they were like, I'm already happy.
+
+547
+00:30:46.220 --> 00:30:50.390
+<v chantastic>Yeah, I like that idea, like the the responsibility of sharing
+
+548
+00:30:50.790 --> 00:30:54.023
+<v chantastic>and giving people an understanding of like where they're at.
+
+549
+00:30:54.023 --> 00:30:56.250
+<v chantastic>Because like you said, if you are doing similar work,
+
+550
+00:30:56.400 --> 00:30:59.636
+<v chantastic>like, that should be- it should be inspiring, right?
+
+551
+00:30:59.636 --> 00:31:00.860
+<v chantastic>I mean, yeah, exactly.
+
+552
+00:31:00.860 --> 00:31:03.243
+<v chantastic>A lot of times, like, you know, depending on the company culture,
+
+553
+00:31:03.243 --> 00:31:05.463
+<v chantastic>like, they- that's just- that's just a bridge burned.
+
+554
+00:31:05.463 --> 00:31:08.082
+<v chantastic>But maybe it inspires them to go out and get what
+
+555
+00:31:08.082 --> 00:31:10.330
+<v chantastic>they're worth somewhere else, which is also good.
+
+556
+00:31:10.540 --> 00:31:14.040
+<v Swizec Teller>Yeah, I mean, it can also be- it doesn't have to be the same company.
+
+557
+00:31:14.080 --> 00:31:16.330
+<v Swizec Teller>You can also encourage people at other companies.
+
+558
+00:31:16.400 --> 00:31:20.841
+<v Swizec Teller>And that's part of the- like, part of why I share these numbers publicly is
+
+559
+00:31:20.841 --> 00:31:26.216
+<v Swizec Teller>because I personally got a lot of growth out of just seeing what's possible,
+
+560
+00:31:26.216 --> 00:31:29.278
+<v Swizec Teller>like knowing- like going on Hacker News and
+
+561
+00:31:29.278 --> 00:31:34.361
+<v Swizec Teller>seeing people bicker about making 200K or 250K,
+
+562
+00:31:34.361 --> 00:31:37.260
+<v Swizec Teller>and I was in Europe making 30K doing the same work.
+
+563
+00:31:37.260 --> 00:31:38.880
+<v Swizec Teller>I was like, this is dumb.
+
+564
+00:31:39.260 --> 00:31:41.470
+<v Swizec Teller>Why why am I why am I putting up with this?
+
+565
+00:31:41.470 --> 00:31:43.910
+<v Swizec Teller>I'm putting the same value out, I'm doing the same work.
+
+566
+00:31:44.700 --> 00:31:46.302
+<v Swizec Teller>I want to make 250K.
+
+567
+00:31:46.302 --> 00:31:47.720
+<v Swizec Teller>I don't want to stay at 30.
+
+568
+00:31:48.370 --> 00:31:50.760
+<v Swizec Teller>So, and because, because that helped me,
+
+569
+00:31:50.760 --> 00:31:54.769
+<v Swizec Teller>I wanna- it's basically like my way of paying it forward
+
+570
+00:31:54.769 --> 00:31:58.513
+<v Swizec Teller>is giving people this example that it is possible.
+
+571
+00:31:58.513 --> 00:31:59.600
+<v Swizec Teller>You can do these things.
+
+572
+00:32:00.100 --> 00:32:02.536
+<v Swizec Teller>I'm not saying I'm super successful at it,
+
+573
+00:32:02.536 --> 00:32:07.120
+<v Swizec Teller>but I feel like I'm- I think it's important to share those kind of stories.
+
+574
+00:32:07.500 --> 00:32:10.480
+<v chantastic>Yeah. I mean, if it's something that you've been inspired by,
+
+575
+00:32:10.950 --> 00:32:14.560
+<v chantastic>then it's gonna be inspiring for someone else as well to see those numbers.
+
+576
+00:32:14.790 --> 00:32:15.440
+<v Swizec Teller>Yeah, exactly.
+
+577
+00:32:15.990 --> 00:32:21.491
+<v chantastic>On that same vein, like, what inspired you to do some of your side hustle,
+
+578
+00:32:21.491 --> 00:32:24.330
+<v chantastic>some of your more public work sharing in that way,
+
+579
+00:32:24.700 --> 00:32:28.570
+<v chantastic>um, when you've kind of like achieved a certain level in your career already?
+
+580
+00:32:28.810 --> 00:32:30.866
+<v Swizec Teller>So that's actually a really good question.
+
+581
+00:32:30.866 --> 00:32:35.910
+<v Swizec Teller>I'm kind of, um, I think it kind of ties back to the FIRE movement,
+
+582
+00:32:36.130 --> 00:32:38.730
+<v Swizec Teller>uh, financial independence, retire early.
+
+583
+00:32:38.980 --> 00:32:42.870
+<v Swizec Teller>But I was never really about the whole Uh,
+
+584
+00:32:42.870 --> 00:32:46.486
+<v Swizec Teller>Mr. Money Mustache might be familiar, or people like that.
+
+585
+00:32:46.486 --> 00:32:48.910
+<v Swizec Teller>I don't, I don't like penny-pinching,
+
+586
+00:32:49.570 --> 00:32:53.400
+<v Swizec Teller>but I do like the idea of detaching my,
+
+587
+00:32:53.500 --> 00:32:56.830
+<v Swizec Teller>um, my income from my time.
+
+588
+00:32:56.950 --> 00:33:00.139
+<v Swizec Teller>So I, I'm always, I'm always looking for how to scale.
+
+589
+00:33:00.139 --> 00:33:03.066
+<v Swizec Teller>So I started back when I started my career,
+
+590
+00:33:03.066 --> 00:33:07.710
+<v Swizec Teller>I was working as a PHP coder for like $7 an hour.
+
+591
+00:33:08.380 --> 00:33:12.390
+<v Swizec Teller>Which, which was great, and I could make more money by just working more.
+
+592
+00:33:12.980 --> 00:33:16.427
+<v Swizec Teller>And it got- at some point it got very tiring, and I hit a sort of ceiling,
+
+593
+00:33:16.427 --> 00:33:17.980
+<v Swizec Teller>and I was like, okay, well, this isn't working.
+
+594
+00:33:18.440 --> 00:33:22.751
+<v Swizec Teller>I am having a hard time to keep growing at the same level,
+
+595
+00:33:22.751 --> 00:33:24.620
+<v Swizec Teller>so what if I try freelancing instead?
+
+596
+00:33:25.050 --> 00:33:27.900
+<v Swizec Teller>And with freelancing, I could immediately jump to much higher revenue,
+
+597
+00:33:28.330 --> 00:33:30.620
+<v Swizec Teller>and that works really well for a while. And then I realized, well,
+
+598
+00:33:30.930 --> 00:33:33.924
+<v Swizec Teller>I'm just kind of burning myself out and working and working, working,
+
+599
+00:33:33.924 --> 00:33:37.664
+<v Swizec Teller>and there's only so much I can scale my hourly rate
+
+600
+00:33:37.664 --> 00:33:40.420
+<v Swizec Teller>doing normal freelance work, not consulting work.
+
+601
+00:33:41.090 --> 00:33:45.660
+<v Swizec Teller>So what if I try instead getting a job so that I have a steady- well,
+
+602
+00:33:46.370 --> 00:33:47.487
+<v Swizec Teller>first of all, I moved to the US.
+
+603
+00:33:47.487 --> 00:33:49.100
+<v Swizec Teller>That immediately gave me a bump.
+
+604
+00:33:49.560 --> 00:33:54.708
+<v Swizec Teller>But then also I got a job and I started focusing on the side hustle because the side
+
+605
+00:33:54.708 --> 00:33:58.580
+<v Swizec Teller>hustle can- when you're selling products, you can sell those when you're asleep.
+
+606
+00:33:59.270 --> 00:34:02.870
+<v Swizec Teller>So in theory if you- if everything works well,
+
+607
+00:34:03.420 --> 00:34:08.230
+<v Swizec Teller>your revenue per hour grows the longer that your product is out there.
+
+608
+00:34:08.680 --> 00:34:12.310
+<v Swizec Teller>So if you spend 200 hours creating something, uh,
+
+609
+00:34:12.610 --> 00:34:14.550
+<v Swizec Teller>you launch it the first time and you make,
+
+610
+00:34:15.330 --> 00:34:18.950
+<v Swizec Teller>let's say, $2,000, your revenue is $10 per hour.
+
+611
+00:34:19.500 --> 00:34:21.950
+<v Swizec Teller>But then you launch it a second time and you make $5,000,
+
+612
+00:34:21.950 --> 00:34:24.950
+<v Swizec Teller>and a second time and you make- I've now made,
+
+613
+00:34:25.270 --> 00:34:30.640
+<v Swizec Teller>I think, about $150,000 in 5 years selling info products.
+
+614
+00:34:30.810 --> 00:34:31.000
+<v chantastic>Wow.
+
+615
+00:34:31.240 --> 00:34:34.400
+<v Swizec Teller>Which I- like, it depends on who you ask.
+
+616
+00:34:34.410 --> 00:34:36.440
+<v Swizec Teller>Some people say that's a lot, some people say it's not.
+
+617
+00:34:36.970 --> 00:34:39.443
+<v Swizec Teller>It's definitely not enough to live on in San Francisco.
+
+618
+00:34:39.443 --> 00:34:39.880
+<v chantastic>Sure.
+
+619
+00:34:39.940 --> 00:34:43.490
+<v Swizec Teller>But, but my hourly- my effective hourly rate
+
+620
+00:34:43.490 --> 00:34:46.020
+<v Swizec Teller>has been going up steadily on my side hustle.
+
+621
+00:34:46.020 --> 00:34:49.717
+<v Swizec Teller>So from that perspective, info products scale really well.
+
+622
+00:34:49.717 --> 00:34:54.054
+<v Swizec Teller>And info products are also a good way to It's an easy way to get started
+
+623
+00:34:54.054 --> 00:34:58.216
+<v Swizec Teller>with products and selling and working on learning how to market,
+
+624
+00:34:58.216 --> 00:34:59.669
+<v Swizec Teller>learning how to build an audience,
+
+625
+00:34:59.669 --> 00:35:02.938
+<v Swizec Teller>because you already have these- all of this expertise.
+
+626
+00:35:02.938 --> 00:35:07.343
+<v Swizec Teller>You already know how to do these things because you're most likely a thought worker.
+
+627
+00:35:07.343 --> 00:35:08.840
+<v Swizec Teller>You work with your mind.
+
+628
+00:35:09.290 --> 00:35:11.810
+<v Swizec Teller>So if you teach other people how to work with their mind,
+
+629
+00:35:12.400 --> 00:35:15.490
+<v Swizec Teller>you can- you essentially have a higher leverage on your time,
+
+630
+00:35:15.650 --> 00:35:16.800
+<v Swizec Teller>is the way I think about it.
+
+631
+00:35:17.280 --> 00:35:22.300
+<v Swizec Teller>It's like Uh, like, uh, I think Patio calls it a force multiplier.
+
+632
+00:35:22.830 --> 00:35:28.390
+<v Swizec Teller>If you put an hour of coding, you get out an hour of coding result.
+
+633
+00:35:28.490 --> 00:35:33.850
+<v Swizec Teller>But if you put in an hour of teaching and you teach for 1 hour 100 people,
+
+634
+00:35:34.120 --> 00:35:35.980
+<v Swizec Teller>you get 100 hours of coding out.
+
+635
+00:35:36.790 --> 00:35:39.210
+<v Swizec Teller>So even if you're not capturing all of that value,
+
+636
+00:35:39.210 --> 00:35:41.310
+<v Swizec Teller>you are contributing more value to the world.
+
+637
+00:35:41.840 --> 00:35:45.730
+<v Swizec Teller>And the way our society has decided to measure value is dollars.
+
+638
+00:35:46.160 --> 00:35:47.910
+<v Swizec Teller>So the more value you create for others,
+
+639
+00:35:47.920 --> 00:35:49.809
+<v Swizec Teller>the more dollars you make and the better it is for you.
+
+640
+00:35:49.809 --> 00:35:51.297
+<v Swizec Teller>Yeah, that's kind of the theory.
+
+641
+00:35:51.297 --> 00:35:54.740
+<v Swizec Teller>And then it's all about how you find ways to scale that.
+
+642
+00:35:55.000 --> 00:35:59.150
+<v chantastic>Yeah, it seems like there's a really nice- you're diversifying in a way too.
+
+643
+00:35:59.370 --> 00:35:59.540
+<v Swizec Teller>Yeah.
+
+644
+00:36:00.180 --> 00:36:02.211
+<v chantastic>Because, you know, when you go to a- go to a job,
+
+645
+00:36:02.211 --> 00:36:05.990
+<v chantastic>you get paid for the time that you put in and you're creating a way to,
+
+646
+00:36:05.990 --> 00:36:08.030
+<v chantastic>as you said, make money while you sleep.
+
+647
+00:36:08.310 --> 00:36:08.990
+<v Swizec Teller>Yeah, exactly.
+
+648
+00:36:09.240 --> 00:36:11.024
+<v chantastic>Do you worry about burnout?
+
+649
+00:36:11.470 --> 00:36:14.000
+<v chantastic>As you have a full day at work and then, you know,
+
+650
+00:36:14.320 --> 00:36:18.120
+<v chantastic>working out and relationships and uh building products?
+
+651
+00:36:18.850 --> 00:36:23.240
+<v Swizec Teller>I've- I actually, I used to worry about burnout a lot more.
+
+652
+00:36:23.690 --> 00:36:28.481
+<v Swizec Teller>Uh, I actually, I even wrote a book that was inspired by burnout and never finished.
+
+653
+00:36:28.481 --> 00:36:30.296
+<v Swizec Teller>It was called Why Programmers Work at Night.
+
+654
+00:36:30.360 --> 00:36:34.500
+<v Swizec Teller>Yeah, it was like one of my first products that I put out. That was a lot of fun.
+
+655
+00:36:34.500 --> 00:36:39.500
+<v Swizec Teller>I did a lot of research on burnout and sleep and what works and what doesn't.
+
+656
+00:36:40.150 --> 00:36:43.850
+<v Swizec Teller>What I learned recently, it's, um, what's it called,
+
+657
+00:36:44.340 --> 00:36:48.590
+<v Swizec Teller>the book you should read about that is, I think it's called Peak Performance.
+
+658
+00:36:49.310 --> 00:36:53.086
+<v Swizec Teller>And what it says is that burnout isn't- burnout
+
+659
+00:36:53.086 --> 00:36:54.930
+<v Swizec Teller>doesn't happen because you work too much.
+
+660
+00:36:55.041 --> 00:36:59.990
+<v Swizec Teller>Burnout happens when you work more than-
+
+661
+00:37:00.310 --> 00:37:02.610
+<v Swizec Teller>when you work too much without a reward.
+
+662
+00:37:02.770 --> 00:37:06.759
+<v Swizec Teller>So if you feel stuck in a rut and you just keep pressing and keep pushing and
+
+663
+00:37:06.760 --> 00:37:10.929
+<v Swizec Teller>keep working and you you're not seeing any progress, that's what burns you out.
+
+664
+00:37:11.550 --> 00:37:14.876
+<v Swizec Teller>Whereas if you keep if you make sure that whatever you're working
+
+665
+00:37:14.876 --> 00:37:18.400
+<v Swizec Teller>on is showing some signs of progress that are exciting enough,
+
+666
+00:37:19.080 --> 00:37:22.504
+<v Swizec Teller>and if you make sure that you balance periods
+
+667
+00:37:22.504 --> 00:37:26.130
+<v Swizec Teller>of super hard work with periods of relaxation,
+
+668
+00:37:26.218 --> 00:37:30.298
+<v Swizec Teller>you can kind of keep- you're essentially like, uh it's like throttling.
+
+669
+00:37:30.298 --> 00:37:34.477
+<v Swizec Teller>You if you run at just under the limit, you will be fine.
+
+670
+00:37:34.477 --> 00:37:36.640
+<v Swizec Teller>You're gonna be tired, but you're not gonna burn out.
+
+671
+00:37:36.680 --> 00:37:41.620
+<v Swizec Teller>And then I personally haven't really found that just yet.
+
+672
+00:37:42.130 --> 00:37:45.290
+<v Swizec Teller>So I kind of periodically feel like I'm burned out,
+
+673
+00:37:45.300 --> 00:37:47.787
+<v Swizec Teller>and then I take a couple of days easy and I'm back.
+
+674
+00:37:47.800 --> 00:37:50.757
+<v Swizec Teller>And it's like, it's very- it's kind of always
+
+675
+00:37:50.757 --> 00:37:52.490
+<v Swizec Teller>running on the edge of burnout, I guess.
+
+676
+00:37:52.640 --> 00:37:56.650
+<v chantastic>Yeah. Now you seem to have a lot of- of like,
+
+677
+00:37:56.650 --> 00:37:59.300
+<v chantastic>when I think of you, you have like a very styled life.
+
+678
+00:37:59.540 --> 00:38:02.295
+<v chantastic>So you live in San Francisco, you've, uh, you've,
+
+679
+00:38:02.850 --> 00:38:06.541
+<v chantastic>you have kind of incorporated hats into your brand,
+
+680
+00:38:06.541 --> 00:38:09.191
+<v chantastic>which is, uh, which is a unique thing.
+
+681
+00:38:09.191 --> 00:38:12.568
+<v chantastic>Um, and then I said parrot earlier, but I, I know I got the bird wrong.
+
+682
+00:38:12.568 --> 00:38:13.171
+<v chantastic>What kind of bird?
+
+683
+00:38:13.530 --> 00:38:18.580
+<v Swizec Teller>I have a Sun Conure, and he's- I think he's like 5 years old now.
+
+684
+00:38:18.710 --> 00:38:19.060
+<v chantastic>Wow.
+
+685
+00:38:19.340 --> 00:38:23.300
+<v Swizec Teller>Yeah, the, this, the crazy part is that when we got him,
+
+686
+00:38:23.770 --> 00:38:30.140
+<v Swizec Teller>he was a baby And then after we got him, we found out that they live 35 years. So
+
+687
+00:38:30.530 --> 00:38:33.034
+<v chantastic>that's like turtles. My son really wants a tortoise.
+
+688
+00:38:33.034 --> 00:38:33.503
+<v Swizec Teller>Really?
+
+689
+00:38:33.503 --> 00:38:35.320
+<v chantastic>And we're like, oh yeah, sure, we can do a tortoise.
+
+690
+00:38:35.440 --> 00:38:36.804
+<v chantastic>And then we're like, they live- like,
+
+691
+00:38:36.840 --> 00:38:40.860
+<v chantastic>they're gonna outlive like both of us and maybe the grandchildren.
+
+692
+00:38:41.190 --> 00:38:42.940
+<v Swizec Teller>Yeah, that's- it's pretty crazy.
+
+693
+00:38:43.380 --> 00:38:44.702
+<v Swizec Teller>But no, parrots are a lot of fun.
+
+694
+00:38:44.702 --> 00:38:46.153
+<v Swizec Teller>They're- they're a really fun pet.
+
+695
+00:38:46.153 --> 00:38:49.180
+<v Swizec Teller>They're much- I used to have cat- have a cat,
+
+696
+00:38:49.440 --> 00:38:51.340
+<v Swizec Teller>and honestly, parrots are a little better.
+
+697
+00:38:51.460 --> 00:38:55.980
+<v chantastic>Yeah. So yeah, I think I like- when I think of you, I think of all of these,
+
+698
+00:38:56.020 --> 00:38:58.873
+<v chantastic>these, these things, uh, like even motorcycles, right?
+
+699
+00:38:58.873 --> 00:39:02.700
+<v chantastic>Like you've incorporated a lot of these things into your, uh, your persona.
+
+700
+00:39:03.210 --> 00:39:05.840
+<v chantastic>Is that just like an extension of you living,
+
+701
+00:39:05.840 --> 00:39:07.948
+<v chantastic>or is there kind of like something that you're like trying
+
+702
+00:39:07.948 --> 00:39:11.420
+<v chantastic>to work toward in- towards- in terms of your own persona?
+
+703
+00:39:11.570 --> 00:39:13.566
+<v Swizec Teller>You know, I think, I think it's mostly just
+
+704
+00:39:13.566 --> 00:39:16.860
+<v Swizec Teller>an extension of me doing my stuff, and I,
+
+705
+00:39:17.210 --> 00:39:22.350
+<v Swizec Teller>I've always liked sharing what I do and kind of being very open about my life.
+
+706
+00:39:22.350 --> 00:39:25.250
+<v Swizec Teller>So that's kind of- that's worked out really well in that way.
+
+707
+00:39:25.250 --> 00:39:29.176
+<v Swizec Teller>There were- if I'm excited about something, I want to tell everyone.
+
+708
+00:39:29.176 --> 00:39:31.741
+<v Swizec Teller>So when I get a new motorcycle, you're gonna see it.
+
+709
+00:39:31.741 --> 00:39:33.600
+<v Swizec Teller>It's gonna be literally everywhere.
+
+710
+00:39:33.740 --> 00:39:35.660
+<v Swizec Teller>I've kind of always been like that.
+
+711
+00:39:35.660 --> 00:39:39.187
+<v Swizec Teller>So yeah, I think it's really just an extension of me.
+
+712
+00:39:39.187 --> 00:39:43.743
+<v Swizec Teller>I never- I'm not very good at intentional brand building or anything like that,
+
+713
+00:39:43.743 --> 00:39:47.047
+<v Swizec Teller>but I'm pretty good at just sharing whatever I'm already working on. Yeah.
+
+714
+00:39:47.160 --> 00:39:49.295
+<v chantastic>Yeah. Well, one of your favorite uh projects,
+
+715
+00:39:49.320 --> 00:39:52.270
+<v chantastic>and I'd love to talk, uh showcase some of your projects.
+
+716
+00:39:52.660 --> 00:39:56.360
+<v chantastic>Uh one of my favorite ones that I got to witness was uh Learn While You Poop.
+
+717
+00:39:56.490 --> 00:39:57.400
+<v Swizec Teller>Oh yeah, that was fun.
+
+718
+00:39:58.750 --> 00:40:02.820
+<v chantastic>And I thought that that was very much a- it was unique in that it
+
+719
+00:40:02.820 --> 00:40:05.209
+<v chantastic>had a lot of character that like I'm not used to seeing, right?
+
+720
+00:40:05.220 --> 00:40:08.440
+<v chantastic>Like you see a lot about the technology or like, you know,
+
+721
+00:40:08.440 --> 00:40:12.560
+<v chantastic>what you're gonna learn and like very little that's a little bit subversive and,
+
+722
+00:40:12.560 --> 00:40:13.800
+<v chantastic>you know, like kind of funny.
+
+723
+00:40:14.010 --> 00:40:16.510
+<v chantastic>And like the whole shtick where you're like just
+
+724
+00:40:16.590 --> 00:40:20.040
+<v chantastic>doing stuff in the bathroom was like really amazing.
+
+725
+00:40:20.150 --> 00:40:22.857
+<v chantastic>Uh how did that come to you and what were some
+
+726
+00:40:22.857 --> 00:40:25.080
+<v chantastic>of the interesting parts of doing that project?
+
+727
+00:40:25.320 --> 00:40:28.760
+<v Swizec Teller>So Learn While You Poop was an interesting project.
+
+728
+00:40:28.760 --> 00:40:32.000
+<v Swizec Teller>I think I ended up doing it for maybe 2 months and then I couldn't keep it up.
+
+729
+00:40:32.890 --> 00:40:38.080
+<v Swizec Teller>My idea was basically I used to vlog and a couple of people told
+
+730
+00:40:38.080 --> 00:40:42.490
+<v Swizec Teller>me that they watch my vlogs while they're pooping because it's,
+
+731
+00:40:42.980 --> 00:40:46.890
+<v Swizec Teller>it's on Facebook, it's entertaining, and it's just short enough that they can,
+
+732
+00:40:47.090 --> 00:40:50.520
+<v Swizec Teller>you know, do their thing while they, while they watch my video.
+
+733
+00:40:50.520 --> 00:40:54.839
+<v Swizec Teller>And I've actually even had a lot of people way back when tell me that they read my
+
+734
+00:40:54.839 --> 00:40:58.030
+<v Swizec Teller>blogs while they're pooping because I guess that's when people are on social media.
+
+735
+00:40:58.530 --> 00:40:58.790
+<v Swizec Teller>So
+
+736
+00:40:58.970 --> 00:41:01.310
+<v chantastic>it makes you never want to borrow someone's phone.
+
+737
+00:41:01.370 --> 00:41:04.130
+<v Swizec Teller>Yeah, like I was thinking, well,
+
+738
+00:41:04.860 --> 00:41:10.006
+<v Swizec Teller>I I'm noticing a lot of people say that they don't have time to really
+
+739
+00:41:10.006 --> 00:41:13.500
+<v Swizec Teller>consume content that's 10 or 20 minutes or even an
+
+740
+00:41:13.500 --> 00:41:15.940
+<v Swizec Teller>hour long because that just takes too much time.
+
+741
+00:41:16.440 --> 00:41:23.230
+<v Swizec Teller>So I thought, what if I could make it perfect to be really short and to work to
+
+742
+00:41:23.230 --> 00:41:26.560
+<v Swizec Teller>learn just a little bit of something while you're pooping or doing whatever?
+
+743
+00:41:26.930 --> 00:41:28.980
+<v Swizec Teller>So the short, bite-sized, and then the,
+
+744
+00:41:29.450 --> 00:41:33.455
+<v Swizec Teller>the actual length of 2 minutes 20 seconds per video came
+
+745
+00:41:33.455 --> 00:41:36.250
+<v Swizec Teller>because that's the longest video you can embed in a tweet.
+
+746
+00:41:36.940 --> 00:41:40.606
+<v Swizec Teller>And I wanted people to be able to consume them directly from Twitter,
+
+747
+00:41:40.606 --> 00:41:41.886
+<v Swizec Teller>not have to go anywhere,
+
+748
+00:41:41.886 --> 00:41:45.430
+<v Swizec Teller>because as it turns out, people no longer click on links on anything.
+
+749
+00:41:46.140 --> 00:41:50.681
+<v Swizec Teller>Um, like, there's so many people I follow on Twitter who apparently have a blog,
+
+750
+00:41:50.681 --> 00:41:53.863
+<v Swizec Teller>and I've just never ever actually clicked on their blog.
+
+751
+00:41:53.863 --> 00:41:56.087
+<v Swizec Teller>I just consume their tweets and I talk to them,
+
+752
+00:41:56.100 --> 00:41:59.480
+<v Swizec Teller>and they share a- share a blog on Twitter. I do that as well.
+
+753
+00:41:59.480 --> 00:42:00.880
+<v Swizec Teller>Everyone shares their blog on Twitter,
+
+754
+00:42:01.300 --> 00:42:03.920
+<v Swizec Teller>but- and I have entire conversations about those blogs
+
+755
+00:42:04.230 --> 00:42:06.400
+<v Swizec Teller>just from reading the title and description on Twitter,
+
+756
+00:42:06.540 --> 00:42:07.640
+<v Swizec Teller>Twitter, and never clicking through.
+
+757
+00:42:08.280 --> 00:42:10.540
+<v Swizec Teller>It's like- and I think everyone does that to an extent.
+
+758
+00:42:10.580 --> 00:42:14.080
+<v chantastic>Yeah, yeah, you kind of just read the title and assume the content.
+
+759
+00:42:14.530 --> 00:42:15.200
+<v Swizec Teller>Yeah, exactly.
+
+760
+00:42:15.650 --> 00:42:19.440
+<v Swizec Teller>And so I wanted to make it really easy to consume directly on Twitter.
+
+761
+00:42:19.890 --> 00:42:24.131
+<v Swizec Teller>And then one of the things that I learned pretty early
+
+762
+00:42:24.131 --> 00:42:27.660
+<v Swizec Teller>on about marketing is that you need to have a hook.
+
+763
+00:42:28.130 --> 00:42:33.580
+<v Swizec Teller>So, "Learn while you poop," if it's designed to be on the on the pooper,
+
+764
+00:42:34.040 --> 00:42:38.460
+<v Swizec Teller>and if it looks like I'm just casually chatting with you in the bathroom,
+
+765
+00:42:39.100 --> 00:42:41.774
+<v Swizec Teller>then that's going to be a perfect hook to actually get you
+
+766
+00:42:41.774 --> 00:42:45.420
+<v Swizec Teller>interested in this and get shares, make it potentially go viral.
+
+767
+00:42:45.930 --> 00:42:47.033
+<v Swizec Teller>And I think it worked pretty well.
+
+768
+00:42:47.033 --> 00:42:51.820
+<v Swizec Teller>I got- those were some of my most watched uh videos on Twitter.
+
+769
+00:42:52.280 --> 00:42:55.650
+<v Swizec Teller>It just ended up being too much work to keep doing it every day, unfortunately.
+
+770
+00:42:55.890 --> 00:42:56.437
+<v chantastic>Well, I loved it.
+
+771
+00:42:56.437 --> 00:43:00.280
+<v chantastic>I mean, as an isolated project, I thought that it was- I thought it was great.
+
+772
+00:43:00.310 --> 00:43:01.999
+<v chantastic>It was definitely a thing.
+
+773
+00:43:01.999 --> 00:43:04.706
+<v chantastic>Do you think that you may have like a, you know,
+
+774
+00:43:04.706 --> 00:43:08.130
+<v chantastic>see- I think you did 2 seasons and like, would you do a season 3 at some point?
+
+775
+00:43:08.500 --> 00:43:10.770
+<v Swizec Teller>I, I've been thinking of doing a season 3.
+
+776
+00:43:10.770 --> 00:43:15.870
+<v Swizec Teller>I think I, I need to- I need to get better at explaining things because
+
+777
+00:43:16.450 --> 00:43:20.140
+<v Swizec Teller>those 2-minute videos would take me Once I got relatively good at it,
+
+778
+00:43:20.630 --> 00:43:23.130
+<v Swizec Teller>I could record the video in like 10 minutes,
+
+779
+00:43:23.620 --> 00:43:26.378
+<v Swizec Teller>but then editing it to actually fit into 2 minutes
+
+780
+00:43:26.378 --> 00:43:29.610
+<v Swizec Teller>and 20 seconds took me like an hour, hour and a half.
+
+781
+00:43:30.080 --> 00:43:33.009
+<v Swizec Teller>Um, because what you end- I,
+
+782
+00:43:33.009 --> 00:43:38.250
+<v Swizec Teller>I can't speak as fast or as clearly as somebody who is doing an auction,
+
+783
+00:43:38.690 --> 00:43:42.010
+<v Swizec Teller>so I have to- I speak like a normal person mostly,
+
+784
+00:43:42.440 --> 00:43:45.280
+<v Swizec Teller>and I have to do a bunch of takes because I don't like writing scripts.
+
+785
+00:43:45.510 --> 00:43:49.510
+<v Swizec Teller>And then editing was just cutting out all of the tiny pauses between words,
+
+786
+00:43:49.510 --> 00:43:53.920
+<v Swizec Teller>and it kind of made the video look a little bit unnatural and kind of sped up.
+
+787
+00:43:54.500 --> 00:43:56.200
+<v Swizec Teller>But it also just takes a lot of time to do that.
+
+788
+00:43:56.360 --> 00:43:56.748
+<v chantastic>Yeah.
+
+789
+00:43:56.748 --> 00:43:59.190
+<v Swizec Teller>So I- and that's primarily why I stopped.
+
+790
+00:43:59.430 --> 00:43:59.640
+<v chantastic>Yeah.
+
+791
+00:43:59.910 --> 00:44:00.760
+<v Swizec Teller>But it was a lot of fun.
+
+792
+00:44:01.120 --> 00:44:03.152
+<v chantastic>You have a bunch of other content too.
+
+793
+00:44:03.152 --> 00:44:05.673
+<v chantastic>Um, tell me a little bit about, about writing.
+
+794
+00:44:05.673 --> 00:44:07.960
+<v chantastic>You'd mentioned the, the book about, uh,
+
+795
+00:44:08.110 --> 00:44:11.400
+<v chantastic>I think the Night Owls book is the domain, the nightowls.com.
+
+796
+00:44:11.570 --> 00:44:11.722
+<v Swizec Teller>Yeah.
+
+797
+00:44:11.722 --> 00:44:12.033
+<v chantastic>Is that right?
+
+798
+00:44:12.290 --> 00:44:14.410
+<v Swizec Teller>Yeah, I think it's nightowlsbook.com.
+
+799
+00:44:14.430 --> 00:44:16.100
+<v chantastic>Oh, nightowlsbook.com. Sorry about that.
+
+800
+00:44:16.720 --> 00:44:21.683
+<v chantastic>Um, and then you have, um, I think, two resources on, like,
+
+801
+00:44:21.683 --> 00:44:26.300
+<v chantastic>one on just D3 and then one on, uh, the intersection of React and D3.
+
+802
+00:44:26.386 --> 00:44:28.260
+<v chantastic>How has your experience been writing?
+
+803
+00:44:28.810 --> 00:44:33.400
+<v Swizec Teller>My experience with writing has been- I really enjoy writing. It's a lot of fun.
+
+804
+00:44:33.470 --> 00:44:39.996
+<v Swizec Teller>It's pretty- for me, producing written content is relatively easy.
+
+805
+00:44:39.996 --> 00:44:44.040
+<v Swizec Teller>I like explaining things through writing and I think the coolest,
+
+806
+00:44:44.086 --> 00:44:47.000
+<v Swizec Teller>the coolest side effect of writing a lot has been that
+
+807
+00:44:47.550 --> 00:44:50.600
+<v Swizec Teller>I've become better at also just expressing myself clearly.
+
+808
+00:44:50.730 --> 00:44:54.560
+<v Swizec Teller>Yeah, I don't need to think for a long time to- like,
+
+809
+00:44:55.300 --> 00:44:59.737
+<v Swizec Teller>I can sometimes give something like a talk and just ad-lib it on the spot,
+
+810
+00:44:59.737 --> 00:45:02.987
+<v Swizec Teller>and people think I prepared because I got so used
+
+811
+00:45:03.000 --> 00:45:06.360
+<v Swizec Teller>to structuring my thoughts based on out of writing.
+
+812
+00:45:07.110 --> 00:45:13.800
+<v Swizec Teller>But I did- one of my bigger writing projects was a D3 book for Packt,
+
+813
+00:45:14.590 --> 00:45:16.910
+<v Swizec Teller>and that was an interesting project because
+
+814
+00:45:16.910 --> 00:45:19.953
+<v Swizec Teller>I ended up writing the whole book about 3
+
+815
+00:45:19.953 --> 00:45:22.128
+<v Swizec Teller>times because they wanted so many edits that
+
+816
+00:45:22.128 --> 00:45:23.738
+<v Swizec Teller>I had to essentially rewrite the whole thing.
+
+817
+00:45:24.720 --> 00:45:27.047
+<v Swizec Teller>Yeah, it did make the, the, the final book better,
+
+818
+00:45:27.047 --> 00:45:30.397
+<v Swizec Teller>and I think technically based on Packt,
+
+819
+00:45:30.397 --> 00:45:34.580
+<v Swizec Teller>um, Packt standards, it was what they would call a bestseller.
+
+820
+00:45:34.834 --> 00:45:37.117
+<v Swizec Teller>I think it sold like 3,000 copies or something,
+
+821
+00:45:37.117 --> 00:45:39.050
+<v Swizec Teller>which is enough to be a Packt bestseller.
+
+822
+00:45:39.420 --> 00:45:41.822
+<v Swizec Teller>But the pro- the problem with working with publishers
+
+823
+00:45:41.822 --> 00:45:44.110
+<v Swizec Teller>is that you don't get a lot of that revenue.
+
+824
+00:45:44.780 --> 00:45:48.580
+<v Swizec Teller>So I found self-publishing things to be a lot more interesting,
+
+825
+00:45:48.590 --> 00:45:53.710
+<v Swizec Teller>and it's just- it's better bang for buck when you're- better ROI, I guess.
+
+826
+00:45:54.260 --> 00:45:56.190
+<v Swizec Teller>And it's also more interesting because you can
+
+827
+00:45:56.880 --> 00:45:58.950
+<v Swizec Teller>experiment directly with the audience better.
+
+828
+00:45:58.950 --> 00:46:03.154
+<v Swizec Teller>You can respond to what they're doing, what they're- what they're- what's hitting,
+
+829
+00:46:03.154 --> 00:46:05.310
+<v Swizec Teller>what isn't hitting, and kind of iterate faster.
+
+830
+00:46:05.720 --> 00:46:10.130
+<v Swizec Teller>But the downside is that I think people these days, everyone just wants video.
+
+831
+00:46:10.520 --> 00:46:12.210
+<v Swizec Teller>Nobody actually wants to read anymore.
+
+832
+00:46:12.550 --> 00:46:13.456
+<v chantastic>That's interesting.
+
+833
+00:46:13.456 --> 00:46:18.368
+<v chantastic>So I I I was gonna ask about like the the the publishing versus self-publishing,
+
+834
+00:46:18.368 --> 00:46:20.370
+<v chantastic>and it seems like you prefer prefer the second.
+
+835
+00:46:20.790 --> 00:46:24.930
+<v chantastic>Um, but it seems then that video is is maybe above all.
+
+836
+00:46:25.270 --> 00:46:31.010
+<v Swizec Teller>Yeah, I think video- I personally learn better from reading about something.
+
+837
+00:46:31.830 --> 00:46:37.064
+<v Swizec Teller>But with video, you're more likely to get people to actually pay attention to
+
+838
+00:46:37.064 --> 00:46:41.100
+<v Swizec Teller>the whole content because it's very hard to scroll through a video, right?
+
+839
+00:46:41.530 --> 00:46:47.274
+<v Swizec Teller>You can kind of scan through a blog post or even a book and you will miss 90% of
+
+840
+00:46:47.274 --> 00:46:50.640
+<v Swizec Teller>the content and think you got everything and then complain when it isn't working.
+
+841
+00:46:51.130 --> 00:46:55.270
+<v Swizec Teller>Whereas video kind of forces you to sit there and actually go through everything.
+
+842
+00:46:55.750 --> 00:46:57.972
+<v Swizec Teller>And I think especially with beginners,
+
+843
+00:46:57.972 --> 00:47:01.430
+<v Swizec Teller>what I've noticed is when it's when something is just written down,
+
+844
+00:47:02.110 --> 00:47:05.640
+<v Swizec Teller>they complain that they can't they don't have enough
+
+845
+00:47:05.650 --> 00:47:07.750
+<v Swizec Teller>context to know how everything fits together.
+
+846
+00:47:08.540 --> 00:47:12.818
+<v Swizec Teller>It's very hard to say, edit this file and then that file and then that file and
+
+847
+00:47:12.818 --> 00:47:16.460
+<v Swizec Teller>then add a line there and a line over there and you're gonna have a working thing.
+
+848
+00:47:16.960 --> 00:47:20.069
+<v Swizec Teller>Whereas if you if you can like if you actually
+
+849
+00:47:20.069 --> 00:47:22.310
+<v Swizec Teller>describe all of those transitions and all of those,
+
+850
+00:47:22.720 --> 00:47:23.880
+<v Swizec Teller>now click here, click there,
+
+851
+00:47:23.900 --> 00:47:28.070
+<v Swizec Teller>you're gonna have an extremely dry piece of text that nobody's going to read.
+
+852
+00:47:28.610 --> 00:47:30.810
+<v Swizec Teller>And it's going to be just confusing.
+
+853
+00:47:31.100 --> 00:47:34.400
+<v Swizec Teller>But if you outsource all of that small stuff to video,
+
+854
+00:47:34.810 --> 00:47:36.815
+<v Swizec Teller>where you're just show- where they can see what
+
+855
+00:47:36.815 --> 00:47:38.590
+<v Swizec Teller>you're doing and you're explaining the gist,
+
+856
+00:47:39.340 --> 00:47:42.323
+<v Swizec Teller>that makes it- it basically gives you a two-layer
+
+857
+00:47:42.323 --> 00:47:46.440
+<v Swizec Teller>medium where the video is showing the nuts and
+
+858
+00:47:46.440 --> 00:47:49.729
+<v Swizec Teller>bolts and the basics that aren't interesting to
+
+859
+00:47:49.729 --> 00:47:52.400
+<v Swizec Teller>write about but are still useful for people to see,
+
+860
+00:47:52.810 --> 00:47:58.250
+<v Swizec Teller>especially if they're new to the field or new to VS Code or whatever,
+
+861
+00:47:58.890 --> 00:48:01.950
+<v Swizec Teller>and then use the audio and the explanation to just
+
+862
+00:48:02.000 --> 00:48:04.517
+<v Swizec Teller>talk about why you're doing what you're doing.
+
+863
+00:48:04.517 --> 00:48:07.707
+<v Swizec Teller>So that, that's what you would want to write in the blog post,
+
+864
+00:48:07.710 --> 00:48:09.707
+<v Swizec Teller>but it's hard to make that stand on its own.
+
+865
+00:48:09.707 --> 00:48:10.500
+<v chantastic>Yeah, yeah, that
+
+866
+00:48:10.510 --> 00:48:10.650
+<v Swizec Teller>makes
+
+867
+00:48:10.650 --> 00:48:13.110
+<v chantastic>sense. You're able to see a lot more of those transitions,
+
+868
+00:48:13.560 --> 00:48:15.990
+<v chantastic>uh, which are very confusing to write about.
+
+869
+00:48:16.120 --> 00:48:20.770
+<v Swizec Teller>Yeah, so you can listen to the audio to get the, the why and the how,
+
+870
+00:48:20.770 --> 00:48:25.214
+<v Swizec Teller>and the why and the, and the purpose and how everything fits together.
+
+871
+00:48:25.214 --> 00:48:27.295
+<v Swizec Teller>And then you can see the nuts and bolts in the actual
+
+872
+00:48:27.295 --> 00:48:30.835
+<v Swizec Teller>video so that it's like a- it's a, it's a richer medium.
+
+873
+00:48:30.880 --> 00:48:31.145
+<v chantastic>Yeah.
+
+874
+00:48:31.180 --> 00:48:32.840
+<v Swizec Teller>And that, I guess, that's why it works.
+
+875
+00:48:33.080 --> 00:48:36.468
+<v chantastic>Interesting. Now, what are your favorite platforms then for like selling video?
+
+876
+00:48:36.500 --> 00:48:38.533
+<v chantastic>So if you're making a video product, uh,
+
+877
+00:48:38.533 --> 00:48:41.800
+<v chantastic>what are good ways to actually like, you know, sell that to people?
+
+878
+00:48:42.050 --> 00:48:46.151
+<v Swizec Teller>So far I found Gumroad to be the best way to actually sell, uh,
+
+879
+00:48:46.151 --> 00:48:49.524
+<v Swizec Teller>because they have a very They have a super simple integration.
+
+880
+00:48:49.524 --> 00:48:52.850
+<v Swizec Teller>You can just put up a product description and add a-
+
+881
+00:48:53.140 --> 00:48:55.410
+<v Swizec Teller>have a buy button that so people can give you money.
+
+882
+00:48:55.960 --> 00:48:59.412
+<v Swizec Teller>But then for the actual distribution of video content,
+
+883
+00:48:59.412 --> 00:49:01.950
+<v Swizec Teller>I usually- I've been using Teachable so far. Okay.
+
+884
+00:49:02.370 --> 00:49:04.710
+<v Swizec Teller>And Teachable's editor kind of sucks.
+
+885
+00:49:04.710 --> 00:49:10.195
+<v Swizec Teller>And I actually had a freelancer build me a- I'm
+
+886
+00:49:10.195 --> 00:49:12.680
+<v Swizec Teller>essentially using Teachable to host my content,
+
+887
+00:49:13.210 --> 00:49:18.460
+<v Swizec Teller>but it's loading just a JavaScript script that then loads,
+
+888
+00:49:18.620 --> 00:49:23.411
+<v Swizec Teller>loads Markdown from a, from a CDN and puts it and injects it into
+
+889
+00:49:23.411 --> 00:49:26.800
+<v Swizec Teller>the page so that I don't have to deal with Teachable's editor.
+
+890
+00:49:27.830 --> 00:49:30.720
+<v chantastic>That's a little bit of a bummer, but I, I appreciate the tip.
+
+891
+00:49:31.150 --> 00:49:33.360
+<v Swizec Teller>I mean, it's like, at the end of the day,
+
+892
+00:49:34.310 --> 00:49:37.107
+<v Swizec Teller>the last thing you want to do is build your own software.
+
+893
+00:49:37.107 --> 00:49:40.080
+<v Swizec Teller>Just use something that already exists because
+
+894
+00:49:40.280 --> 00:49:42.567
+<v Swizec Teller>there's enough video course software out there.
+
+895
+00:49:42.567 --> 00:49:44.680
+<v Swizec Teller>I think Uh, Teachable is good.
+
+896
+00:49:45.110 --> 00:49:49.080
+<v Swizec Teller>Podia, I've heard- I've used Podia as a consumer and it's really good.
+
+897
+00:49:49.480 --> 00:49:52.495
+<v Swizec Teller>Gumroad can do video as well, it's just not as polished.
+
+898
+00:49:52.495 --> 00:49:56.280
+<v Swizec Teller>It's kind of, sure, here are all the files and there's no structure, no UI.
+
+899
+00:49:56.890 --> 00:50:03.530
+<v Swizec Teller>And honestly, even YouTube these days lets you do, uh, protected private,
+
+900
+00:50:03.630 --> 00:50:06.659
+<v Swizec Teller>uh, playlists so that only people who buy something can use them.
+
+901
+00:50:06.690 --> 00:50:08.120
+<v chantastic>Interesting, interesting.
+
+902
+00:50:08.190 --> 00:50:09.510
+<v chantastic>Well, those are a bunch of good options.
+
+903
+00:50:10.050 --> 00:50:12.056
+<v chantastic>Uh, what projects do you have that are kind of like coming
+
+904
+00:50:12.056 --> 00:50:14.200
+<v chantastic>down the pipe that you're really, really excited about?
+
+905
+00:50:14.550 --> 00:50:18.394
+<v Swizec Teller>Yeah, so I'm, I'm thinking of- well, not thinking,
+
+906
+00:50:18.394 --> 00:50:21.960
+<v Swizec Teller>I'm gonna launch a serverless handbook later this year.
+
+907
+00:50:21.960 --> 00:50:23.440
+<v Swizec Teller>I'm kind of working on it right now.
+
+908
+00:50:23.830 --> 00:50:27.820
+<v Swizec Teller>And the idea was there was that for the past year I've been doing a
+
+909
+00:50:27.820 --> 00:50:30.811
+<v Swizec Teller>lot- I've been working a lot with serverless as a front-end engineer,
+
+910
+00:50:30.811 --> 00:50:34.050
+<v Swizec Teller>and it's very confusing and it's very difficult.
+
+911
+00:50:34.660 --> 00:50:37.410
+<v Swizec Teller>There just aren't that many resources out there. No.
+
+912
+00:50:37.660 --> 00:50:40.350
+<v Swizec Teller>It's- I was really hard to piece everything together.
+
+913
+00:50:40.350 --> 00:50:44.933
+<v Swizec Teller>So, and I've been thinking, how do I write a cohesive story out of this?
+
+914
+00:50:44.933 --> 00:50:49.006
+<v Swizec Teller>How do I make- because if it's a blog post or a tutorial,
+
+915
+00:50:49.006 --> 00:50:50.310
+<v Swizec Teller>it needs to have a narrative.
+
+916
+00:50:50.980 --> 00:50:52.894
+<v Swizec Teller>But it's- there's just so many different pieces
+
+917
+00:50:52.894 --> 00:50:54.610
+<v Swizec Teller>that I don't know how to make a narrative.
+
+918
+00:50:54.610 --> 00:50:56.990
+<v Swizec Teller>So I'm going to instead create a handbook,
+
+919
+00:50:57.340 --> 00:50:59.510
+<v Swizec Teller>which is going to be like a collection of recipes.
+
+920
+00:50:59.890 --> 00:51:03.940
+<v Swizec Teller>How do you deal with nice AWS Lambdas talking to each other?
+
+921
+00:51:03.940 --> 00:51:05.270
+<v Swizec Teller>How do you deal with basic setup?
+
+922
+00:51:05.710 --> 00:51:09.005
+<v Swizec Teller>What do you do when you have a database that has a limited amount
+
+923
+00:51:09.005 --> 00:51:13.100
+<v Swizec Teller>of connections and you have to deal with that in your Lambdas? Stuff like that.
+
+924
+00:51:13.100 --> 00:51:15.060
+<v Swizec Teller>So it's going to be essentially a collection
+
+925
+00:51:15.060 --> 00:51:17.717
+<v Swizec Teller>of- I'm gonna call it a handbook because
+
+926
+00:51:17.717 --> 00:51:22.219
+<v Swizec Teller>it's going to be ideally something that you reference throughout working with stuff.
+
+927
+00:51:22.730 --> 00:51:25.460
+<v Swizec Teller>I don't want it to be something that you read from start to finish.
+
+928
+00:51:25.770 --> 00:51:28.580
+<v Swizec Teller>I want it to be like a resource that you can use continuously.
+
+929
+00:51:29.170 --> 00:51:32.460
+<v Swizec Teller>And I'm gonna make it free or pay what you want,
+
+930
+00:51:32.460 --> 00:51:35.580
+<v Swizec Teller>so it's going to be out there online and you'll be able to just get it.
+
+931
+00:51:36.460 --> 00:51:38.040
+<v Swizec Teller>And use it whenever you need to.
+
+932
+00:51:38.410 --> 00:51:40.628
+<v chantastic>I love that idea. I know as a front-end developer,
+
+933
+00:51:40.628 --> 00:51:44.347
+<v chantastic>like a lot of those technologies are making things easier,
+
+934
+00:51:44.347 --> 00:51:47.472
+<v chantastic>but if you're not already in the ops side of things,
+
+935
+00:51:47.472 --> 00:51:51.800
+<v chantastic>like you don't already know all of the AWS stuff and like have certificates there,
+
+936
+00:51:51.850 --> 00:51:53.800
+<v chantastic>the documentation is not for you.
+
+937
+00:51:54.320 --> 00:51:55.560
+<v chantastic>It's just not friendly.
+
+938
+00:51:55.730 --> 00:51:58.700
+<v Swizec Teller>No, it's really not. It's really designed for other engineers.
+
+939
+00:51:58.700 --> 00:52:00.770
+<v Swizec Teller>And even when it's in JavaScript,
+
+940
+00:52:00.860 --> 00:52:05.150
+<v Swizec Teller>it's basically done for Java people who are
+
+941
+00:52:05.150 --> 00:52:07.390
+<v Swizec Teller>for some strange reason writing JavaScript.
+
+942
+00:52:07.790 --> 00:52:10.716
+<v Swizec Teller>Um, yeah, like the documentation assumes you already know everything.
+
+943
+00:52:10.716 --> 00:52:15.030
+<v Swizec Teller>And I remember a lot of the times when I was figuring this stuff out,
+
+944
+00:52:15.070 --> 00:52:16.430
+<v Swizec Teller>I- there weren't even blog posts,
+
+945
+00:52:16.480 --> 00:52:18.910
+<v Swizec Teller>there were GitHub issues that I was digging
+
+946
+00:52:18.910 --> 00:52:20.750
+<v Swizec Teller>through to figure out how to do something.
+
+947
+00:52:21.570 --> 00:52:24.590
+<v Swizec Teller>And like, you know, we can do better than that. It's, it's-
+
+948
+00:52:24.880 --> 00:52:25.150
+<v chantastic>yeah,
+
+949
+00:52:25.430 --> 00:52:29.310
+<v Swizec Teller>especially not like- I think JAMstack is really becoming a thing and everyone,
+
+950
+00:52:29.630 --> 00:52:30.889
+<v Swizec Teller>more and more people are moving there.
+
+951
+00:52:30.889 --> 00:52:33.870
+<v Swizec Teller>And I think it's really exciting that frontend engineers
+
+952
+00:52:33.870 --> 00:52:37.140
+<v Swizec Teller>are empowered to own everything from start to finish.
+
+953
+00:52:37.340 --> 00:52:37.430
+<v chantastic>Yeah,
+
+954
+00:52:37.950 --> 00:52:41.240
+<v Swizec Teller>but it's just- I think it can be easier for them to get started.
+
+955
+00:52:41.730 --> 00:52:43.710
+<v Swizec Teller>So that's why I'm gonna make Serverless Handbook.
+
+956
+00:52:44.140 --> 00:52:45.777
+<v chantastic>I'm really excited about that personally,
+
+957
+00:52:45.777 --> 00:52:48.381
+<v chantastic>as someone who has a lot of frontend experience, uh,
+
+958
+00:52:48.381 --> 00:52:50.337
+<v chantastic>because it does feel like- I don't know,
+
+959
+00:52:50.337 --> 00:52:54.110
+<v chantastic>those lines of like frontend, full stack, ops, you know.
+
+960
+00:52:54.110 --> 00:52:56.910
+<v chantastic>Yeah, all those kind of- those lines are always shifting,
+
+961
+00:52:57.060 --> 00:52:59.222
+<v chantastic>and it really does feel like you know,
+
+962
+00:52:59.870 --> 00:53:04.061
+<v chantastic>we're at the beginning of a time where with a lot of these tools,
+
+963
+00:53:04.061 --> 00:53:08.100
+<v chantastic>a lot of these serverless tools, you can take what you know and actually like
+
+964
+00:53:08.460 --> 00:53:12.300
+<v chantastic>become a full-stack developer with like a handful of extra pieces of knowledge.
+
+965
+00:53:12.530 --> 00:53:15.820
+<v Swizec Teller>Exactly. Yeah, because especially with serverless functions,
+
+966
+00:53:16.130 --> 00:53:18.380
+<v Swizec Teller>you already know how to write a JavaScript function,
+
+967
+00:53:18.940 --> 00:53:20.909
+<v Swizec Teller>and now you can- instead of running it in the browser,
+
+968
+00:53:20.909 --> 00:53:23.500
+<v Swizec Teller>you can run it in a server, and it works pretty much the same.
+
+969
+00:53:23.760 --> 00:53:24.030
+<v chantastic>Yeah,
+
+970
+00:53:24.260 --> 00:53:27.440
+<v Swizec Teller>but It's just different enough that it's hard to figure out sometimes.
+
+971
+00:53:28.220 --> 00:53:31.310
+<v chantastic>Absolutely. Well, this has been an absolute pleasure.
+
+972
+00:53:31.310 --> 00:53:33.770
+<v chantastic>Is there anything else that you'd like to pitch that's coming up,
+
+973
+00:53:33.820 --> 00:53:35.020
+<v chantastic>um, let people know about?
+
+974
+00:53:35.410 --> 00:53:38.197
+<v Swizec Teller>Yeah, the main thing that's coming up is the Serverless Handbook,
+
+975
+00:53:38.220 --> 00:53:42.670
+<v Swizec Teller>and probably in January I'm going to launch my full-stack
+
+976
+00:53:42.710 --> 00:53:46.180
+<v Swizec Teller>React JAMstack workshop as a self-paced course.
+
+977
+00:53:46.200 --> 00:53:48.230
+<v Swizec Teller>Oh cool, that's gonna be coming up as well.
+
+978
+00:53:48.840 --> 00:53:51.980
+<v Swizec Teller>It's not quite ready yet, but Those are the plans right now.
+
+979
+00:53:52.370 --> 00:53:55.500
+<v chantastic>Awesome. Well, if people want to learn more about that,
+
+980
+00:53:55.980 --> 00:53:57.860
+<v chantastic>uh where do they join your newsletter?
+
+981
+00:53:57.860 --> 00:54:01.180
+<v chantastic>Where can they follow you on Twitter and uh be in the know?
+
+982
+00:54:01.450 --> 00:54:06.402
+<v Swizec Teller>Yeah, if you go on swizec.com, there should be a newsletter signup form.
+
+983
+00:54:06.402 --> 00:54:08.750
+<v Swizec Teller>That's always the best way to find out about
+
+984
+00:54:09.390 --> 00:54:11.740
+<v Swizec Teller>products I'm making and things I'm thinking about.
+
+985
+00:54:12.210 --> 00:54:14.780
+<v Swizec Teller>Otherwise, I'm @swizec on Twitter.
+
+986
+00:54:15.170 --> 00:54:17.370
+<v Swizec Teller>And pretty much if you just type Swizec with
+
+987
+00:54:17.380 --> 00:54:20.480
+<v Swizec Teller>a W into the internet, you will find me.
+
+988
+00:54:21.030 --> 00:54:24.880
+<v chantastic>Awesome. Awesome. Well, hey, thanks so much for your time. I really appreciate it.
+
+989
+00:54:25.160 --> 00:54:27.120
+<v chantastic>Uh, I'm glad that we could finally meet, uh,
+
+990
+00:54:27.350 --> 00:54:29.690
+<v chantastic>I guess not in person, but as close as possible.
+
+991
+00:54:29.770 --> 00:54:31.816
+<v Swizec Teller>Yeah, it's pretty much in person. Yeah.
+
+992
+00:54:31.850 --> 00:54:33.200
+<v Swizec Teller>Thanks for having me.
+
+993
+00:54:33.350 --> 00:54:35.220
+<v chantastic>Thanks, Swizec, for joining us this week.
+
+994
+00:54:35.230 --> 00:54:40.337
+<v chantastic>You've inspired me to identify the most important things that I absolutely
+
+995
+00:54:40.337 --> 00:54:44.880
+<v chantastic>want in my life and let the rest just kind of fill in the gaps.
+
+996
+00:54:45.040 --> 00:54:48.360
+<v chantastic>To find links to anything that was mentioned in today's episode,
+
+997
+00:54:48.400 --> 00:54:52.090
+<v chantastic>visit reactpodcast.com/67.
+
+998
+00:54:52.880 --> 00:54:56.610
+<v chantastic>A big thanks to our sponsors, Toptal and Infinite Red.
+
+999
+00:54:56.610 --> 00:54:59.490
+<v chantastic>Do you want to accelerate your career and plug into
+
+1000
+00:54:59.490 --> 00:55:03.150
+<v chantastic>jobs with top Silicon Valley and Fortune 500 clients?
+
+1001
+00:55:03.180 --> 00:55:08.250
+<v chantastic>Do you have what it takes to join the world's top 3% of freelance developers?
+
+1002
+00:55:08.400 --> 00:55:10.054
+<v chantastic>Get started today with Toptal.
+
+1003
+00:55:10.054 --> 00:55:14.840
+<v chantastic>Go to toptal.com/react Visit toptaljobs.com and take back control of your career.
+
+1004
+00:55:14.840 --> 00:55:18.610
+<v chantastic>Do you need help bringing your ideas to life in React Native?
+
+1005
+00:55:18.650 --> 00:55:22.000
+<v chantastic>Hire the industry experts at Infinite Red.
+
+1006
+00:55:22.000 --> 00:55:26.540
+<v chantastic>Visit reactpodcast.infinite.red and get 2
+
+1007
+00:55:26.540 --> 00:55:29.460
+<v chantastic>tickets to next year's Chain React Conf.
+
+1008
+00:55:29.460 --> 00:55:32.180
+<v chantastic>Meet the team and see why they're the ones
+
+1009
+00:55:32.180 --> 00:55:35.122
+<v chantastic>to take your React Native app the distance.
+
+1010
+00:55:35.122 --> 00:55:39.630
+<v chantastic>Build a beautiful functional React Native app with Infinite Red.
+
+1011
+00:55:39.750 --> 00:55:44.290
+<v chantastic>This episode of React Podcast was edited by Mikael Delport.
+
+1012
+00:55:44.320 --> 00:55:47.780
+<v chantastic>It was produced by Mikael Delport and Sarah Jackson.
+
+1013
+00:55:47.830 --> 00:55:50.318
+<v chantastic>You can find React Podcast on Spec,
+
+1014
+00:55:50.318 --> 00:55:53.493
+<v chantastic>a network to help designers and developers level up.
+
+1015
+00:55:53.493 --> 00:55:58.094
+<v chantastic>Visit spec.fm to find other shows that will take you further in your career.
+
+1016
+00:55:58.094 --> 00:56:00.590
+<v chantastic>Help us out by reviewing this show on iTunes.
+
+1017
+00:56:00.590 --> 00:56:03.846
+<v chantastic>Your reviews help the show grow and help us ensure
+
+1018
+00:56:03.846 --> 00:56:07.223
+<v chantastic>great guests and awesome content week to week.
+
+1019
+00:56:07.223 --> 00:56:08.369
+<v chantastic>To join the discussion,
+
+1020
+00:56:08.369 --> 00:56:14.530
+<v chantastic>visit reactpodcast.com/chat or follow us on Twitter @reactpodcast.
+
+1021
+00:56:14.530 --> 00:56:15.810
+<v chantastic>I'm @chantastic.
+
+1022
+00:56:15.810 --> 00:56:18.023
+<v chantastic>To stay out of the discussion but get updates,
+
+1023
+00:56:18.060 --> 00:56:22.290
+<v chantastic>visit reactpodcast.com/news and sign up for emails.
+
+1024
+00:56:22.380 --> 00:56:24.413
+<v chantastic>Thanks so much for giving us your attention.
+
+1025
+00:56:24.413 --> 00:56:27.210
+<v chantastic>We'll be in your ears again next week.

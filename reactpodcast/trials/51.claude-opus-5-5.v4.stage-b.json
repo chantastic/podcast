@@ -1,0 +1,482 @@
+{
+ "stage": "B",
+ "slug": "51",
+ "version": 3,
+ "stageA": {
+  "providerId": "1febd389-5c17-4ce4-88d6-c05d7f77199b",
+  "fingerprint": "b6932c92fe548e2fa73acddd10d781f5879267b2dc7ded7ebb09299bed25553a",
+  "r2": "reactpodcast/transcripts/versions/51/3.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "b83a82f2bad0235c71b7746b9ff6de2a75fe80a7ab692601d9bf1f9bcfd66d46",
+ "seeds": [
+  "Chantastic",
+  "Michael Chan",
+  "Michel Weststrate",
+  "MobX",
+  "Dojo",
+  "Immer",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Mendix",
+  "Reactive Conf"
+ ],
+ "evidence": "Title: 51: Michel Weststrate Wants You To Stop Writing State Reducers\n\nEpisode notes:\nHow many times have you written a state reducer?\n100 times?\n100 times a month?\nTruth is, it's tricky for human brains to write performant state mutations in immutable terms.\nMaybe you're whip smart and you've got the theory on lock but the resulting \"spread hell\" is hard to read and edit long term.\nMichel Weststrate wants you to stop writing state updates with immutable APIs like spread, concat, and slice and take a second look at mutable APIs like property assignment, forEach, and push.\nHe's made it really easy\nAnd the React Team finds this idea very interesting.\nWe talk with Michel about this wild of idea of state producers (not reducers) in Immer, why they're in the spirit of React, his MobX fame, and why — even in 2019 — it's not a good idea to roll your own state management library.\nListen cautiously though.\nAfter this episode, you may never write a state reducer again...\nFeaturing\nMichel Weststrate — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReact, transparent reactive programming and mutable data structures | Reactive 2015 Michel's first conference talk, introducing MobX\nMobX — Simple, scalable state management\nDojo\nReact Conf recap: Hooks, Suspense, and Concurrent Rendering — Suspense, Hooks, and ConcurrentMode announcement\nImmer — Create the next immutable state by mutating the current one\nMichel Weststrate - Immer, Immutability and the Wonderful World of Proxies | ReactNext 2018 — Introduction to Immer and \"spread hell\"\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nHow many times have you written a state reducer?\n100 times?\n100 times a month?\nTruth is, it's tricky for human brains to write performant state mutations in immutable terms.\nMaybe you're whip smart and you've got the theory on lock but the resulting \"spread hell\" is hard to read and edit long term.\nMichel Weststrate wants you to stop writing state updates with immutable APIs like spread, concat, and slice and take a second look at mutable APIs like property assignment, forEach, and push.\nHe's made it really easy\nAnd the React Team finds this idea very interesting.\nWe talk with Michel about this wild of idea of state producers (not reducers) in Immer, why they're in the spirit of React, his MobX fame, and why — even in 2019 — it's not a good idea to roll your own state management library.\nListen cautiously though.\nAfter this episode, you may never write a state reducer again...\n\nAdded notes (fixes):\n- Immer is built on copy-on-write collections",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25303,
+  "outputTokens": 2512,
+  "usd": 0.1515,
+  "basis": "observed (6 runs)"
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "runMs": 3192,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "1cf57248-0b12-43a1-9e2b-9723f7d1849b",
+   "ms": 12378,
+   "usage": {
+    "input": 7877,
+    "output": 896,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "32c63205-dc2f-4c32-b455-e1acbe76c570",
+   "ms": 9260,
+   "usage": {
+    "input": 8254,
+    "output": 660,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "aba53430-3c14-4796-a443-26c3c431bf1d",
+   "ms": 8563,
+   "usage": {
+    "input": 7571,
+    "output": 590,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 4
+  },
+  {
+   "chunk": 3,
+   "requestId": "f500afa5-5b2c-463f-bc98-f5a87f22efe6",
+   "ms": 5595,
+   "usage": {
+    "input": 7899,
+    "output": 312,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "34cb6a02-4ac2-4c66-8c6d-d0a88be25b9f",
+   "ms": 1797,
+   "usage": {
+    "input": 3533,
+    "output": 62,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 45,
+   "ms": 634131,
+   "speaker": "Michel Weststrate",
+   "old": "C# sharp",
+   "new": "C#",
+   "source": "model-knowledge",
+   "reason": "The recogniser doubled the language name C#.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 143,
+   "replaced": [
+    "C#",
+    "sharp"
+   ],
+   "tokens": [
+    "C#"
+   ],
+   "segmentBefore": "Wow, that's a fast forward of a few years. So at the company where I work, uh Mendix, we have, we have this, um, application development studio. Um, nowadays they're called, uh, low-code platforms. Um, but anyway, the idea is that you have like, like you have a Microsoft Access or something, you have a studio where you design applications And that was- that is a uh desktop application written in C#. And at some point we figured we wanted to have a uh light edition of that, uh web-based. And so at that point you discover that like all the architecture that does make sense in desktop application doesn't make sense in uh web applications. Uh how you load assets, uh how you update the screen, uh etc. And so most importantly, we noticed that like what we did in the uh C# sharp codebase is just if something changes, we re-render the whole uh UI. And totally doesn't matter because it like performs like crazy. But when you use the DOM, you totally can't do that because it's like horribly slow to just-",
+   "overCorrection": {
+    "oldWords": [
+     "C#"
+    ],
+    "newWords": [
+     "C#"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 50,
+   "ms": 736810,
+   "speaker": "chantastic",
+   "old": "C# sharp",
+   "new": "C#",
+   "source": "model-knowledge",
+   "reason": "The recogniser doubled the language name C#.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 43,
+   "replaced": [
+    "C#",
+    "sharp"
+   ],
+   "tokens": [
+    "C#"
+   ],
+   "segmentBefore": "So you mentioned working in C#. Was, was your experience in React- was that the first JavaScript experience that you had? Or, um, and then also, how was it kind of coming from C# into JavaScript? Because I know that a lot of C# sharp is a pretty beloved language. It has a lot of like really nice uh language features that um that don't exist in in JavaScript at all.",
+   "overCorrection": {
+    "oldWords": [
+     "C#"
+    ],
+    "newWords": [
+     "C#"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 54,
+   "ms": 787760,
+   "speaker": "chantastic",
+   "old": "C# sharp",
+   "new": "C#",
+   "source": "model-knowledge",
+   "reason": "The recogniser doubled the language name C#.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 29,
+   "replaced": [
+    "C#",
+    "sharp"
+   ],
+   "tokens": [
+    "C#"
+   ],
+   "segmentBefore": "Nice. You you'd mentioned uh MobX and trying to solve the problem of an external state tree. Is there something similar in the tooling that you were using in C# sharp that you borrowed those ideas from?",
+   "overCorrection": {
+    "oldWords": [
+     "C#"
+    ],
+    "newWords": [
+     "C#"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 215780,
+   "speaker": "Michel Weststrate",
+   "old": "React Next",
+   "new": "ReactNext",
+   "source": "notes",
+   "reason": "The conference name ReactNext appears in the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "React",
+    "Next"
+   ],
+   "tokens": [
+    "ReactNext"
+   ],
+   "segmentBefore": "Yeah, yeah, mostly, uh, Europe. Okay, 2 weeks ago I was at, uh, React Next and Reactive Conf, uh, and also did a meetup at, uh, Wix.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 110,
+   "ms": 1641279,
+   "speaker": "chantastic",
+   "old": "Sebastien Marc Boguet.",
+   "new": "Sebastian Markbåge.",
+   "source": "model-knowledge",
+   "reason": "The React team member who tweeted about Immer is Sebastian Markbåge; the recogniser split and misspelled his name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 23,
+   "replaced": [
+    "Sebastien",
+    "Marc",
+    "Boguet."
+   ],
+   "tokens": [
+    "Sebastian",
+    "Markbåge."
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Okay. Cool. Yeah, so, one of the one of the most interesting tweets that I've seen on Immer is um is by uh Sebastien Marc Boguet. He says, uh if you like MobX, I highly recommend following along M. Westrata's work on Immer. While MobX is is pretty far removed from the vision for where we're going in React, Immer is dead on. Which is really interesting because I think that there has been a lot of- MobX has kind of filled a part of the React component that has been really hard to deal with. That idea of like asynchronous um set states and and whatnot. So, something that's kind of— it kind of solved the problem from a totally different idea of like where the default React component model is. Um, but it is really interesting that they see Immer as being like dead on with the vision for React. So, can you tell me a little bit about what Immer does and why you think that it might be more aligned with the vision of React?",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien",
+     "Marc",
+     "Boguet."
+    ],
+    "newWords": [
+     "Sebastian",
+     "Markbåge."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 110,
+   "ms": 1647552,
+   "speaker": "chantastic",
+   "old": "Westrata's",
+   "new": "Weststrate's",
+   "source": "seed",
+   "reason": "Misrecognition of the guest's surname, Weststrate.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 38,
+   "replaced": [
+    "Westrata's"
+   ],
+   "tokens": [
+    "Weststrate's"
+   ],
+   "segmentBefore": "Okay. Cool. Yeah, so, one of the one of the most interesting tweets that I've seen on Immer is um is by uh Sebastian Markbåge. He says, uh if you like MobX, I highly recommend following along M. Westrata's work on Immer. While MobX is is pretty far removed from the vision for where we're going in React, Immer is dead on. Which is really interesting because I think that there has been a lot of- MobX has kind of filled a part of the React component that has been really hard to deal with. That idea of like asynchronous um set states and and whatnot. So, something that's kind of— it kind of solved the problem from a totally different idea of like where the default React component model is. Um, but it is really interesting that they see Immer as being like dead on with the vision for React. So, can you tell me a little bit about what Immer does and why you think that it might be more aligned with the vision of React?",
+   "overCorrection": {
+    "oldWords": [
+     "Westrata's"
+    ],
+    "newWords": [
+     "Weststrate's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 139,
+   "ms": 2239900,
+   "speaker": "Michel Weststrate",
+   "old": "low-dash",
+   "new": "Lodash",
+   "source": "model-knowledge",
+   "reason": "Lodash is the well-known JavaScript utility library being referred to.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 82,
+   "replaced": [
+    "low-dash"
+   ],
+   "tokens": [
+    "Lodash"
+   ],
+   "segmentBefore": "Yeah, so so the big difference is that Immer, besides that produce function in which you wrap your logic, basically doesn't have an object API. It's using just normal JavaScript objects and JavaScript arrays. And it doesn't have any own data structures. So that means that not only like library is uh can stay small, uh but more importantly, that's the API is familiar because everything you can use uh for normal JavaScript object generation, you can use in Immer. Um being low-dash functions, being maybe object methods you monkey patch into your browser, I don't know. They would still all work the same because they're It's all your normal JavaScript primitives uh that are used under the hood. And that has two benefits. Um not only that you don't have to learn a new API, or that you don't have to convert your objects back and forth whenever you need them uh as normal JavaScript data structures. But for me personally, uh maybe the most interesting thing about this, it's it's very easy to uh type with TypeScript or Flow. Because those languages perfectly understand normal objects and uh arrays. So they also perfectly uh understand Immer functions. I I think the nice thing of that is that you're basically done with what you see in some immutable uh libraries, this string queries where you write kind of query language to update objects, um which is almost impossible to statically type. In any way weird to adopt.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 55,
+   "ms": 790610,
+   "speaker": "Michel Weststrate",
+   "old": "C#, sharp,",
+   "new": "C#,",
+   "source": "model-knowledge",
+   "reason": "The recogniser doubled the language name C#.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 0,
+   "segment": 21,
+   "ms": 316250,
+   "speaker": "Michel Weststrate",
+   "old": "Observable,",
+   "new": "Mobservable,",
+   "source": "model-knowledge",
+   "reason": "MobX was originally named Mobservable.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 169,
+   "ms": 3163900,
+   "speaker": "Michel Weststrate",
+   "old": "copyright",
+   "new": "copy-on-write",
+   "source": "notes",
+   "reason": "",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "2665176985",
+   "segment": 49,
+   "ms": 654740,
+   "time": "00:10:54",
+   "speaker": "Michel Weststrate",
+   "words": "update the directory",
+   "note": "Possibly 'update the React tree' or similar; unclear from text.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "987f0b446c",
+   "segment": 59,
+   "ms": 806910,
+   "time": "00:13:26",
+   "speaker": "Michel Weststrate",
+   "words": "objection that MobX makes",
+   "note": "Possibly 'abstraction'; not marked low-confidence, so left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ed5b5fd88d",
+   "segment": 63,
+   "ms": 938081,
+   "time": "00:15:38",
+   "speaker": "Michel Weststrate",
+   "words": "That's, that's fine about this.",
+   "note": "Possibly 'that's the fun about this' or 'funny about this'; low-confidence words, so not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6fb09a9716",
+   "segment": 77,
+   "ms": 1111602,
+   "time": "00:18:31",
+   "speaker": "Michel Weststrate",
+   "words": "spin-off or a framework",
+   "note": "Unclear phrase; may have been a framework name that was misheard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5f0a725c4a",
+   "segment": 129,
+   "ms": 1969296,
+   "time": "00:32:49",
+   "speaker": "Michel Weststrate",
+   "words": "useMemization",
+   "note": "Likely 'memoization' (or 'useMemo/memoization'); unclear what was said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a76d6b388c",
+   "segment": 131,
+   "ms": 2012807,
+   "time": "00:33:32",
+   "speaker": "Michel Weststrate",
+   "words": "objection arrays",
+   "note": "Probably 'objects and arrays' but word count differs; verify audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "25b2fbd830",
+   "segment": 121,
+   "ms": 1802230,
+   "time": "00:30:02",
+   "speaker": "Michel Weststrate",
+   "words": "still uh a modified",
+   "note": "Likely 'unmodified'; check audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3c5f3d9af0",
+   "segment": 145,
+   "ms": 2438110,
+   "time": "00:40:38",
+   "speaker": "Michel Weststrate",
+   "words": "a usable world",
+   "note": "Possibly 'a mutable world'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1e1ac84f90",
+   "segment": 180,
+   "ms": 3566281,
+   "time": "00:59:26",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; spelling unverified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T15:56:04.941Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "7da63ae47bb75e169d0ade3aa129d40a9d9fa85d23f9ccbf709b633771b2e36f",
+  "from": "proposals",
+  "originalCostUsd": 0.1909,
+  "originalCreatedAt": "2026-11-30T15:36:40.824Z"
+ }
+}

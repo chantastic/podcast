@@ -1,0 +1,243 @@
+{
+ "stage": "B",
+ "slug": "2",
+ "version": 1,
+ "stageA": {
+  "providerId": "dcbb1fd3-7a1b-4a83-87ef-2918e5261afe",
+  "fingerprint": "387efaa7813b674592c830ad1c5020fa5e68ffb91e905d7a9f799f2077c4b82a",
+  "r2": "reactpodcast/transcripts/versions/2/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0144558b53c7fd0934102fd3d6bdfd8cf2cae560667560d6dfa7a00c765bd4bf",
+ "seeds": [
+  "Michael Jackson",
+  "Jared Palmer",
+  "Razzle",
+  "React Router",
+  "Formik",
+  "Reason ML",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 2: Razzle, After.js, and Formik with Jared Palmer\n\nEpisode notes:\nIn this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.\nFeaturing\nJared Palmer — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nLinks\nRazzle - Create server-rendered universal JavaScript applications with no configuration ✨\nafter.js - If Next.js and React Router had a baby...\nFormik - Build forms in React, without the tears 😭\nReason ML\n\nDescription:\nIn this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 14796,
+  "outputTokens": 1662,
+  "usd": 0.0924,
+  "basis": "observed (7 runs)"
+ },
+ "usage": {
+  "input": 21553,
+  "output": 1119,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1086,
+ "runMs": 26314,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "79c1f532-a36c-43a1-ab58-68056bccea60",
+   "ms": 7811,
+   "usage": {
+    "input": 8499,
+    "output": 455,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "a3f75b32-884a-4601-a7f4-f1d89c06c36a",
+   "ms": 7602,
+   "usage": {
+    "input": 8529,
+    "output": 554,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 4
+  },
+  {
+   "chunk": 2,
+   "requestId": "94b65464-85fe-4991-80c3-0ea187810e08",
+   "ms": 3750,
+   "usage": {
+    "input": 4525,
+    "output": 110,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 10,
+   "ms": 186670,
+   "speaker": "Jared Palmer",
+   "old": "Kit",
+   "new": "kyt",
+   "source": "model-knowledge",
+   "reason": "The New York Times' universal app toolkit is kyt, as the speaker spells out K-Y-T.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 191,
+   "replaced": [
+    "Kit"
+   ],
+   "tokens": [
+    "kyt"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. Yeah. So Razzle was— it's a build system, so it's basically a thin layer over webpack. And what's cool about it is that it actually is, as you mentioned, completely framework agnostic. And what I mean by that is you can use it with anything you can use webpack with. So uh the the common thread there being JavaScript. But if you wanted to use it with Vue or you wanted to even work on some— uh even add like Elm to it, or if you wanted to do stuff with Reason, you can do that as well. Uh the default is React. Um and the the reason I sort of built it was I had uh I was like a really early adopter of a of a project called Next.js. And I probably like jumped on and I was using it for a pretty big project and there's just like a lot of churn and now it's come, you know, it's it's miles ahead of where it was back even just that like a year and a half ago or so. And then I moved to this project called Kit by the New York Times, K-Y-T, and that's their like webpack setup for isomorphic universal apps for server-side rendering and and stuff. And that was cool, but it was still pretty opinionated and I wasn't really in control a project, but I like this idea uh that um Kent Dodds and and Dan Abramov have been uh championing, which is like build a toolkit, don't build a boilerplate. And I had this like boilerplate actually that was pretty popular called like React uh Production Starter. I don't know why I decided to call it that, but it was, it was pretty popular. Um and I was like, I need really need to upgrade this and it seems like it's probably a good time to just to do that. And so what I did was I uh I built a toolkit much like Create React App, actually, but with um server-side rendering kind of like ready to go. And by the time I was done, I was like, wait a minute, React's not actually what I've sort of like- this is not dependent on React at all. Um this could be used for a whole host of stuff.",
+   "overCorrection": {
+    "oldWords": [
+     "Kit"
+    ],
+    "newWords": [
+     "kyt"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 42,
+   "ms": 739450,
+   "speaker": "Jared Palmer",
+   "old": "Lodable,",
+   "new": "Loadable,",
+   "source": "model-knowledge",
+   "reason": "The popular code-splitting library that needs a Babel plugin is React Loadable.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 77,
+   "replaced": [
+    "Lodable,"
+   ],
+   "tokens": [
+    "Loadable,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Uh, that's a great question. One of the things that in the initial project guidelines was that it must work well with TypeScript, and we use TypeScript all the time. I like TypeScript a lot. I'm excited to see where this Babel 7 plugin for TypeScript um or preset goes. That would help a lot. But for the moment, like we're still using regular TypeScript compiler. And what that means is certain libraries such as uh React Lodable, which is uh really, really popular for code splitting, requires a Babel plugin. But for After, I wanted to make it so that it would work with code splitting but not require a Babel plugin per se. So it would be compatible with our infrastructure. And that means basically that I used um perhaps not as a- I used the Airbnb method basically is what I like to call it. Uh there's a great article on Medium uh about how Airbnb does code splitting now.",
+   "overCorrection": {
+    "oldWords": [
+     "Lodable,"
+    ],
+    "newWords": [
+     "Loadable,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "2191a647a5",
+   "segment": 0,
+   "ms": 6260,
+   "time": "00:00:06",
+   "speaker": "Michael Jackson",
+   "words": "",
+   "note": "",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ce524c023e",
+   "segment": 55,
+   "ms": 905162,
+   "time": "00:15:05",
+   "speaker": "Speaker B",
+   "words": "Vijay",
+   "note": "Low-confidence name credited with coining 'developer experience'; could not verify the intended person.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b358630a94",
+   "segment": 80,
+   "ms": 1197740,
+   "time": "00:19:57",
+   "speaker": "Jared Palmer",
+   "words": "Vite",
+   "note": "Low-confidence word; probably 'It' ('It was just like kind of working'), but the intended word is not certain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2af520ea22",
+   "segment": 86,
+   "ms": 1254540,
+   "time": "00:20:54",
+   "speaker": "Jared Palmer",
+   "words": "Like",
+   "note": "Low-confidence word in 'Formik to be the Like for every single form'; the intended word is unclear (possibly 'solution' or 'library').",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "525ed7840b",
+   "segment": 99,
+   "ms": 1438940,
+   "time": "00:23:58",
+   "speaker": "Speaker B",
+   "words": "React Functions",
+   "note": "Jared's library is named react-fns; check whether the speaker said 'React Fns' or 'React Functions'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f730d8b63a",
+   "segment": 132,
+   "ms": 2100500,
+   "time": "00:35:00",
+   "speaker": "Jared Palmer",
+   "words": "Took",
+   "note": "Likely 'you took' — possibly a dropped word; not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3c82d2ee0f",
+   "segment": 121,
+   "ms": 1728786,
+   "time": "00:28:48",
+   "speaker": "Speaker B",
+   "words": "React broadcast API",
+   "note": "Likely refers to Michael Jackson's 'react-broadcast' library; casing fine as is.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:27:57.203Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}

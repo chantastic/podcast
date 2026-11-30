@@ -1,0 +1,426 @@
+{
+ "stage": "B",
+ "slug": "7",
+ "version": 1,
+ "stageA": {
+  "providerId": "9485a49e-c9ca-4093-bf20-a3045a40c7db",
+  "fingerprint": "08bb8b385ab185d00497f062d443ad75aa66742ee9343728f1cc4e199a2f7ca8",
+  "r2": "reactpodcast/transcripts/versions/7/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "e90b2d9acd386e273468a41cd8c15ca571b30173bf39f523f299ecb37c0bd03a",
+ "seeds": [
+  "Michael Jackson",
+  "chantastic",
+  "Michael Chan",
+  "James Long",
+  "Jed Watson",
+  "Electron",
+  "Sentry",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 7: React and Electron with James Long\n\nEpisode notes:\nJames Long is a prolific blogger and the author of several open source libraries including Prettier. He has recently started developing Actual, a budgeting app built in React and Electron. In this episode we talk about James' approach to business, as well as take a peek behind the scenes at how he works with React.\nFeaturing\nJames Long — Twitter , GitHub , Website\nJed Watson — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nActual Budget\nElectron\nError Handling in React 16\nSentry\nreact-testing-library\n\nDescription:\nJames Long is a prolific blogger and the author of several open source libraries including Prettier. He has recently started developing Actual, a budgeting app built in React and Electron. In this episode we talk about James' approach to business, as well as take a peek behind the scenes at how he works with React.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 29035,
+  "outputTokens": 3149,
+  "usd": 0.1791,
+  "basis": "observed (12 runs)"
+ },
+ "usage": {
+  "input": 38226,
+  "output": 2675,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2064,
+ "runMs": 45296,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "a8a2d4b2-c15a-4650-ac7f-5193abcf80ee",
+   "ms": 5574,
+   "usage": {
+    "input": 7930,
+    "output": 374,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "dfeee28f-79de-4462-b8f4-9b67a26db673",
+   "ms": 12021,
+   "usage": {
+    "input": 9039,
+    "output": 883,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "cbe818be-e5c4-4325-a94b-5a09a43abb50",
+   "ms": 15998,
+   "usage": {
+    "input": 9040,
+    "output": 1272,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 9,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "b2e4e7da-a92f-4cac-b3cd-47525d441cba",
+   "ms": 2997,
+   "usage": {
+    "input": 9102,
+    "output": 130,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 4,
+   "requestId": "954080c7-de3c-4fb2-ba5e-63fca4aad862",
+   "ms": 1399,
+   "usage": {
+    "input": 3115,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 33,
+   "ms": 809470,
+   "speaker": "Speaker B",
+   "old": "in in actual,",
+   "new": "in in Actual,",
+   "source": "notes",
+   "reason": "Refers to the app name Actual.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "in",
+    "in",
+    "actual,"
+   ],
+   "tokens": [
+    "in",
+    "in",
+    "Actual,"
+   ],
+   "segmentBefore": "Yeah. And um so in in actual, the way that that manifested, um at some point throughout this process, I learned about this thing called like zero-based budgeting or envelope budgeting. That's what people call it. Um and that's like, I thought it was like too complicated at first, but there is a way to do it, which which really um resonated with me, which is like, basically you have all these accounts, you have $5,000 distributed amongst those accounts, but you still have $5,000. That's the cash you have right now. The envelope-based budgeting- and you can do this like in an app, you don't have to use cash envelopes, which is how it actually started- you distribute those money into those categories and it it it basically represents cash that you have right now. And that's what answers the question. You have this money right now. You can have other money coming in somewhere else and represent that somewhere else in the app, but when you see that fund in the category, that means you actually literally have that cash to spend. You can go into the budget and change the number and see how it propagates out right into the next month because it actually rolls over. Um, so that's how it manifested itself into the app. And I I do want to say one last thing. Different people budget differently. It's it's it's so funny to me how many ways different people budget. I mean, I don't know if every single person budgets the same way, even if they use the same app, they use it differently. Um, so if you're not into zero-based budgeting, I don't think that's a bad thing. I'm not trying to say like you're a bad- your budget's, you know, bad if you, if you do it somewhere, that's totally cool. But uh it's something that, that at least resonated with me and I know resonates with a lot of other people.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 37,
+   "ms": 1045770,
+   "speaker": "Speaker B",
+   "old": "actual.",
+   "new": "Actual.",
+   "source": "notes",
+   "reason": "Refers to the app name Actual.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 44,
+   "replaced": [
+    "actual."
+   ],
+   "tokens": [
+    "Actual."
+   ],
+   "segmentBefore": "They, they bash the memory usage and the, the, the download. Like, it's like 170 megs to download my app, which is, which is ridiculous because like there's probably a ton of stuff in Chromium, like video. I don't have any videos on in actual. There's probably like 10 megs of code, you know, for videos, um, which is- I, I would love to see more, more work towards that. But like, yeah, I mean, seriously, it's really not that much to download. And it, um, if you're careful with RAM, it's not that It's not that bad. Uh, but I like, I pointed, um, Electron, I think it's builder or packager. There's actually two of them. Um, I pointed it to my app and I like told it to sign my app, told it to, um, make the right parts so that it, so that it can auto-update. And then I like threw up an auto-update server and you've got an app that's signed, um, can auto-update instantly. And I mean, it's just amazing. I did that in like 4 hours.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 69,
+   "ms": 2050320,
+   "speaker": "Michael Jackson",
+   "old": "Kai,",
+   "new": "Kye,",
+   "source": "model-knowledge",
+   "reason": "Emotion's creator is Kye Hohenberger.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 6,
+   "replaced": [
+    "Kai,"
+   ],
+   "tokens": [
+    "Kye,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "You know, we're actually gonna have Kai, uh the creator of Emotion, on the show in a couple weeks. I'm glad you mentioned that because I've heard good things about it as well and from from Sunil as well. Yeah.",
+   "overCorrection": {
+    "oldWords": [
+     "Kai,"
+    ],
+    "newWords": [
+     "Kye,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 70,
+   "ms": 2064806,
+   "speaker": "Speaker D",
+   "old": "select",
+   "new": "Select",
+   "source": "model-knowledge",
+   "reason": "React Select is Jed Watson's library.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "select"
+   ],
+   "tokens": [
+    "Select"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I'm a massive fan. I actually just switched, um I've got a PR that I opened last night for React select switching from glam to emotion. Cause I've been using it on everything and I love it. It's so good.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 21,
+   "ms": 327130,
+   "speaker": "Michael Jackson",
+   "old": "Think Mill.",
+   "new": "Thinkmill.",
+   "source": "model-knowledge",
+   "reason": "Jed Watson's Sydney consultancy is Thinkmill, split by the recogniser.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 1,
+   "segment": 54,
+   "ms": 1474060,
+   "speaker": "Speaker D",
+   "old": "6 to 5",
+   "new": "6to5",
+   "source": "model-knowledge",
+   "reason": "6to5 was Babel's original name; the recogniser split it.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1995830,
+   "speaker": "Speaker B",
+   "old": "Glamour for this",
+   "new": "glamor for this",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1995830,
+   "speaker": "Speaker B",
+   "old": "3.1,",
+   "new": "threepointone,",
+   "source": "model-knowledge",
+   "reason": "Sunil Pai, glamor's creator, goes by the handle threepointone.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1995830,
+   "speaker": "Speaker B",
+   "old": "of Glamour says",
+   "new": "of glamor says",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 75,
+   "ms": 2314250,
+   "speaker": "Speaker B",
+   "old": "Glamour, I",
+   "new": "glamor, I",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 76,
+   "ms": 2320790,
+   "speaker": "Speaker D",
+   "old": "Glamour was",
+   "new": "glamor was",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 78,
+   "ms": 2348470,
+   "speaker": "Speaker D",
+   "old": "to Glamour,",
+   "new": "to glamor,",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 2375790,
+   "speaker": "Speaker B",
+   "old": "use Glamour for",
+   "new": "use glamor for",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "9d18e8cb91",
+   "segment": 55,
+   "ms": 1581417,
+   "time": "00:26:21",
+   "speaker": "Michael Jackson",
+   "words": "componentDidMount",
+   "note": "The error-handling context suggests componentDidCatch (React 16 error boundaries). Check whether the speaker misspoke or the recogniser misheard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e84dff1d2b",
+   "segment": 56,
+   "ms": 1621210,
+   "time": "00:27:01",
+   "speaker": "Speaker B",
+   "words": "I do use componentDidMount",
+   "note": "Likely componentDidCatch, given the top-level error boundary. Verify the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1c904676e8",
+   "segment": 45,
+   "ms": 1237450,
+   "time": "00:20:37",
+   "speaker": "Speaker B",
+   "words": "JWL scripts",
+   "note": "Possibly James Long's custom react-scripts fork (e.g. a jlongster-named package). Confirm the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "30bf11b778",
+   "segment": 78,
+   "ms": 2354153,
+   "time": "00:39:14",
+   "speaker": "Speaker D",
+   "words": "Emotion Next",
+   "note": "Unclear project name; it could be a specific repo name.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "94e904e483",
+   "segment": 89,
+   "ms": 2941220,
+   "time": "00:49:01",
+   "speaker": "Speaker B",
+   "words": "BetterSqlite",
+   "note": "Likely the npm library better-sqlite3; confirm the spoken name before changing the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "458540cd8f",
+   "segment": 100,
+   "ms": 3356042,
+   "time": "00:55:56",
+   "speaker": "Speaker D",
+   "words": "bolt-pkg.com",
+   "note": "Bolt monorepo tool domain; verify that the spoken domain is correct (bolt-pkg).",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:33:42.206Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}

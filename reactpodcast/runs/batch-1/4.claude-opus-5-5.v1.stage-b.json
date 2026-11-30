@@ -1,0 +1,263 @@
+{
+ "stage": "B",
+ "slug": "4",
+ "version": 1,
+ "stageA": {
+  "providerId": "66d077d6-b133-4b43-a6a4-3d921e679f1b",
+  "fingerprint": "4c5699d97f5eb74c4c44f5380dd0ee6dc3eb0c7f9862efedabfe63b056f827e1",
+  "r2": "reactpodcast/transcripts/versions/4/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "e9fbccf17e9e01f35025a4bb86bdb373a8b34c9bee5315c4d6e0c8d63dfba0f7",
+ "seeds": [
+  "Michael Jackson",
+  "Henry Zhu",
+  "Babel",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 4: Babel and open source sustainability with Henry Zhu\n\nEpisode notes:\nIn this episode Michael Jackson talks with Henry Zhu, maintainer of the hugely popular Babel project, about open source sustainability and what's coming next for the Babel project.\nFeaturing\nHenry Zhu — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nLinks\nBabel is a JavaScript compiler\nSupport the development of Babel on Henry's Patreon page\n\nDescription:\nIn this episode Michael Jackson talks with Henry Zhu, maintainer of the hugely popular Babel project, about open source sustainability and what's coming next for the Babel project.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19785,
+  "outputTokens": 2116,
+  "usd": 0.1215,
+  "basis": "observed (9 runs)"
+ },
+ "usage": {
+  "input": 28221,
+  "output": 1844,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1498,
+ "runMs": 35827,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "70c968c8-e1a8-44dc-8f7e-1dbbc7da689b",
+   "ms": 7543,
+   "usage": {
+    "input": 8310,
+    "output": 434,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "7cef4797-78ca-482a-8c52-57a73b2b21b2",
+   "ms": 7114,
+   "usage": {
+    "input": 8339,
+    "output": 435,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "541ee438-8166-4f2c-8832-1be6f814988e",
+   "ms": 12478,
+   "usage": {
+    "input": 8185,
+    "output": 959,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "ea473fc1-df8f-4795-9392-252a895f0036",
+   "ms": 1444,
+   "usage": {
+    "input": 3387,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 116,
+   "ms": 2256424,
+   "speaker": "Michael Jackson",
+   "old": "is Babel, right? Or Babel.",
+   "new": "is Babili, right? Or Babili.",
+   "source": "model-knowledge",
+   "reason": "The old name of the Babel minifier was Babili, and the next segment confirms an old name was said.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 59,
+   "replaced": [
+    "is",
+    "Babel,",
+    "right?",
+    "Or",
+    "Babel."
+   ],
+   "tokens": [
+    "is",
+    "Babili,",
+    "right?",
+    "Or",
+    "Babili."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "yeah, that's- I definitely want to have uh an episode. I've already talked to Dominic about it. He's just I mean, he's super busy with it, but, but anyway, so there's, there's, there are a couple of projects that are built on top of Babel that are, that are kind of exciting. There's also, um, the Babel minifier, which is Babel, right? Or Babel.",
+   "overCorrection": {
+    "oldWords": [
+     "Babel,",
+     "Babel."
+    ],
+    "newWords": [
+     "Babili,",
+     "Babili."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": -1,
+   "ms": null,
+   "speaker": null,
+   "old": "DUMMY",
+   "new": "",
+   "source": "seed",
+   "reason": "",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "unknown segment"
+  },
+  {
+   "chunk": 2,
+   "segment": 102,
+   "ms": 1911426,
+   "speaker": "Michael Jackson",
+   "old": "SixtoFive",
+   "new": "6to5",
+   "source": "model-knowledge",
+   "reason": "Babel's original name was 6to5; the low-confidence token is a misrecognition of it.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.85)"
+  },
+  {
+   "chunk": 2,
+   "segment": 123,
+   "ms": 2279110,
+   "speaker": "Henry Zhu",
+   "old": "Bupathi",
+   "new": "Boopathi",
+   "source": "model-knowledge",
+   "reason": "The Babel minify maintainer's name is Boopathi (Boopathi Rajaa).",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 2,
+   "segment": 107,
+   "ms": 2106150,
+   "speaker": "Henry Zhu",
+   "old": "prepack,",
+   "new": "Prepack,",
+   "source": "model-knowledge",
+   "reason": "Prepack is the product name; corrected casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 115,
+   "ms": 2230581,
+   "speaker": "Henry Zhu",
+   "old": "prepack",
+   "new": "Prepack",
+   "source": "model-knowledge",
+   "reason": "Prepack is the product name; corrected casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "7951e5c210",
+   "segment": 65,
+   "ms": 1075950,
+   "time": "00:17:55",
+   "speaker": "Henry Zhu",
+   "words": "whole like quiet and stuff",
+   "note": "Low-confidence 'quiet'; in context of TC39 drama this may be 'smoosh' (SmooshGate), but it is unclear from the text alone.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8761c89319",
+   "segment": 81,
+   "ms": 1424144,
+   "time": "00:23:44",
+   "speaker": "Henry Zhu",
+   "words": "the community's members to do it",
+   "note": "Low-confidence 'community's'; possibly 'committee's' (TC39 committee members), since 'community' was already mentioned earlier in the same list.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ab55b88cee",
+   "segment": 125,
+   "ms": 2357318,
+   "time": "00:39:17",
+   "speaker": "Henry Zhu",
+   "words": "Unrest",
+   "note": "Likely 'Amjad' (who went on to Repl.it), since the speaker is referring to Amjad and Kangax; uncertain.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:30:04.659Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}

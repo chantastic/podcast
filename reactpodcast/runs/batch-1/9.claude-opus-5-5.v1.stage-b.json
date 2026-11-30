@@ -1,0 +1,642 @@
+{
+ "stage": "B",
+ "slug": "9",
+ "version": 1,
+ "stageA": {
+  "providerId": "ff7d3980-add0-4301-8a9c-67f174e48f7d",
+  "fingerprint": "e1eaec543bb06a11eb0fc94d02e30c7fd083b6432cf844eec515fea6b6cb940b",
+  "r2": "reactpodcast/transcripts/versions/9/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "70661917da887f9d651124f3e9790822755d07aa16165e0d66346eb5441f3097",
+ "seeds": [
+  "Michael Jackson",
+  "Kye Hohenberger",
+  "Emotion",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 9: Emotion with Kye Hohenberger\n\nEpisode notes:\nKye Hohenberger is the author of the Emotion JavaScript library, a popular choice among React developers who prefer using CSS-in-JS to traditional CSS stylesheets. In this episode we discuss his work on Emotion including where he got the initial inspiration for the project and his motivation for creating it. We also discuss the future of the project and what may be in store for the future of CSS-in-JS.\nFeaturing\nKye Hohenberger — Twitter , GitHub\nMichael Jackson — Twitter , GitHub , Website\nLinks\nEmotion\nEmotion \"next\" (experimental)\nglam\nstylis.js\n\nDescription:\nKye Hohenberger is the author of the Emotion JavaScript library, a popular choice among React developers who prefer using CSS-in-JS to traditional CSS stylesheets. In this episode we discuss his work on Emotion including where he got the initial inspiration for the project and his motivation for creating it. We also discuss the future of the project and what may be in store for the future of CSS-in-JS.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23197,
+  "outputTokens": 2583,
+  "usd": 0.1444,
+  "basis": "observed (14 runs)"
+ },
+ "usage": {
+  "input": 31533,
+  "output": 3667,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1995,
+ "runMs": 56324,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "03fce8ca-6a31-4535-8ac7-dc800edadbc2",
+   "ms": 12748,
+   "usage": {
+    "input": 7652,
+    "output": 983,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 9,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "bdbca0da-814a-41eb-8ce4-a9f347591cce",
+   "ms": 18971,
+   "usage": {
+    "input": 8446,
+    "output": 1501,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 12,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "d1857b7a-54ac-456e-99b3-3ffb142a35c9",
+   "ms": 10336,
+   "usage": {
+    "input": 7837,
+    "output": 757,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "a24a712e-bd42-406b-a857-1585bd66c7e9",
+   "ms": 7241,
+   "usage": {
+    "input": 7598,
+    "output": 426,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 3,
+   "ms": 89758,
+   "speaker": "Kye Hohenberger",
+   "old": "⟦side⟧ ⟦way.⟧",
+   "new": "Sideway.",
+   "source": "model-knowledge",
+   "reason": "Company name Sideway split by recogniser; same name used later in the segment.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "side",
+    "way."
+   ],
+   "tokens": [
+    "Sideway."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "It started— uh I was doing a side way. With uh Aaron Hammer called Sideway, and uh a startup. And uh we decided to go with React, and I just built the whole front end. I was the only front end developer, so I had to learn React and use it on uh and learn uh trial by fire. And I ended up using it, and uh I was using Sass or LESS with it originally, and I got tired of uh compiling the Sass. And so I was like, I'm using Aphrodite. I'm just tired of waiting all the time for the build and all this stuff. I started using Aphrodite, and it was uh one of the original CSS-in-JS libraries, and I kind of just fell in love. And from there, I was using that, and I used it up until we shut Sideway down. And after that, I got into a contracting gig with uh healthline.com, and they were going to rebuild their front end using modern React, uh server-side rendering, and all this new stuff. And so uh we set that all up, and I got it all going. We were using Next.js and we were using Glamorous. Um, it looked really great. I liked object styles. But as we were using it, we were noticing performance regressions and things that we figured out we couldn't really control because of the way the caching works with CSS-in-JS, especially with object styles and Glamour. Um, using a styled component, you just can't cache it. So every time it's It's just an expensive operation at a scale of hundreds and hundreds of components. So I took a step back. I tried to uh put some PRs in for Glamorous, and we we we got some performance improvements. Um we were making progress, but it just wasn't enough. And I saw that Sunil, uh he goes by 3.1 on Twitter, he had created this library called Glam. It was very interesting to me because it was very, very fast. So uh I got digging into it, and after a while I started contributing on it and contributing and cleaning it up. And uh I I like to describe it as almost like a hot rod. It was just- there was no edge cases covered, it was just performance, and it just worked, and it was great. But we started to use it on this, on this big project called Healthline, and he gave me his blessing, and I started Emotion as a fork of that. And we just kept iterating and covering corner cases and things that uh it just didn't cover. And we added a lot of features as we went along, and that's where we are now.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 3,
+   "ms": 91131,
+   "speaker": "Kye Hohenberger",
+   "old": "Aaron Hammer",
+   "new": "Eran Hammer",
+   "source": "model-knowledge",
+   "reason": "The OAuth author and Sideway founder is Eran Hammer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "Aaron",
+    "Hammer"
+   ],
+   "tokens": [
+    "Eran",
+    "Hammer"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "It started— uh I was doing a Sideway. With uh Aaron Hammer called Sideway, and uh a startup. And uh we decided to go with React, and I just built the whole front end. I was the only front end developer, so I had to learn React and use it on uh and learn uh trial by fire. And I ended up using it, and uh I was using Sass or LESS with it originally, and I got tired of uh compiling the Sass. And so I was like, I'm using Aphrodite. I'm just tired of waiting all the time for the build and all this stuff. I started using Aphrodite, and it was uh one of the original CSS-in-JS libraries, and I kind of just fell in love. And from there, I was using that, and I used it up until we shut Sideway down. And after that, I got into a contracting gig with uh healthline.com, and they were going to rebuild their front end using modern React, uh server-side rendering, and all this new stuff. And so uh we set that all up, and I got it all going. We were using Next.js and we were using Glamorous. Um, it looked really great. I liked object styles. But as we were using it, we were noticing performance regressions and things that we figured out we couldn't really control because of the way the caching works with CSS-in-JS, especially with object styles and Glamour. Um, using a styled component, you just can't cache it. So every time it's It's just an expensive operation at a scale of hundreds and hundreds of components. So I took a step back. I tried to uh put some PRs in for Glamorous, and we we we got some performance improvements. Um we were making progress, but it just wasn't enough. And I saw that Sunil, uh he goes by 3.1 on Twitter, he had created this library called Glam. It was very interesting to me because it was very, very fast. So uh I got digging into it, and after a while I started contributing on it and contributing and cleaning it up. And uh I I like to describe it as almost like a hot rod. It was just- there was no edge cases covered, it was just performance, and it just worked, and it was great. But we started to use it on this, on this big project called Healthline, and he gave me his blessing, and I started Emotion as a fork of that. And we just kept iterating and covering corner cases and things that uh it just didn't cover. And we added a lot of features as we went along, and that's where we are now.",
+   "overCorrection": {
+    "oldWords": [
+     "Aaron"
+    ],
+    "newWords": [
+     "Eran"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 266343,
+   "speaker": "Michael Jackson",
+   "old": "with Aaron Hammer",
+   "new": "with Eran Hammer",
+   "source": "model-knowledge",
+   "reason": "The OAuth author and Sideway founder is Eran Hammer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 104,
+   "replaced": [
+    "with",
+    "Aaron",
+    "Hammer"
+   ],
+   "tokens": [
+    "with",
+    "Eran",
+    "Hammer"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I love the tagline for Glam. It says, \"Glam is a work in progress. It's like giving a glass of ice water to somebody in hell.\" That that must have been kind of how you felt, right? I mean, you you you were you were dealing with some pretty tough issues. You said you were you were trying to make uh some uh some some performance improvements to uh Glamorous. Uh, and then you and then you came across this thing. What was so nice about uh Glamm that— uh so so so let me just be clear. Uh you said you were working with Aaron Hammer uh at Sideway. This is the same Aaron Hammer that, uh you know, OAuth Aaron Hammer? I",
+   "overCorrection": {
+    "oldWords": [
+     "Aaron"
+    ],
+    "newWords": [
+     "Eran"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 269588,
+   "speaker": "Michael Jackson",
+   "old": "same Aaron Hammer",
+   "new": "same Eran Hammer",
+   "source": "model-knowledge",
+   "reason": "The OAuth author is Eran Hammer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 113,
+   "replaced": [
+    "same",
+    "Aaron",
+    "Hammer"
+   ],
+   "tokens": [
+    "same",
+    "Eran",
+    "Hammer"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I love the tagline for Glam. It says, \"Glam is a work in progress. It's like giving a glass of ice water to somebody in hell.\" That that must have been kind of how you felt, right? I mean, you you you were you were dealing with some pretty tough issues. You said you were you were trying to make uh some uh some some performance improvements to uh Glamorous. Uh, and then you and then you came across this thing. What was so nice about uh Glamm that— uh so so so let me just be clear. Uh you said you were working with Eran Hammer uh at Sideway. This is the same Aaron Hammer that, uh you know, OAuth Aaron Hammer? I",
+   "overCorrection": {
+    "oldWords": [
+     "Aaron"
+    ],
+    "newWords": [
+     "Eran"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 271675,
+   "speaker": "Michael Jackson",
+   "old": "OAuth Aaron Hammer?",
+   "new": "OAuth Eran Hammer?",
+   "source": "model-knowledge",
+   "reason": "The OAuth author is Eran Hammer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 120,
+   "replaced": [
+    "OAuth",
+    "Aaron",
+    "Hammer?"
+   ],
+   "tokens": [
+    "OAuth",
+    "Eran",
+    "Hammer?"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I love the tagline for Glam. It says, \"Glam is a work in progress. It's like giving a glass of ice water to somebody in hell.\" That that must have been kind of how you felt, right? I mean, you you you were you were dealing with some pretty tough issues. You said you were you were trying to make uh some uh some some performance improvements to uh Glamorous. Uh, and then you and then you came across this thing. What was so nice about uh Glamm that— uh so so so let me just be clear. Uh you said you were working with Eran Hammer uh at Sideway. This is the same Eran Hammer that, uh you know, OAuth Aaron Hammer? I",
+   "overCorrection": {
+    "oldWords": [
+     "Aaron"
+    ],
+    "newWords": [
+     "Eran"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 401450,
+   "speaker": "Kye Hohenberger",
+   "old": "⟦health⟧ ⟦line⟧",
+   "new": "Healthline",
+   "source": "model-knowledge",
+   "reason": "Company name Healthline was split by the recogniser.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 182,
+   "replaced": [
+    "health",
+    "line"
+   ],
+   "tokens": [
+    "Healthline"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "This is kind of an interesting story because Sideway was built as a chat app that was very live. Um, all the data updates were live, so renders were very expensive and they would happen a lot. So you had to like really be- it's all about performance at a- as the app is live updating. When I got to Healthline, I had to change my mentality completely because our goal was to get 100 million viewers a month on a Next application. We started at a very small percentage And I just realized it wasn't gonna work. What we were doing wasn't gonna work. Uh, we just needed this new scale and this new way to doing things. Part of it is going from live updating components and having dynamically changing things as as the the live updates come in. And then you go to this other problem of you got to do this at scale. And so you can't really use— uh any minor performance problem just exacerbates itself. When you're running it that hard uh at these massive like health line scale. Does that make sense?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 12,
+   "ms": 408794,
+   "speaker": "Michael Jackson",
+   "old": "Nicholas Gallagher,",
+   "new": "Nicolas Gallagher,",
+   "source": "model-knowledge",
+   "reason": "The React Native Web author spells his name Nicolas Gallagher.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "Nicholas",
+    "Gallagher,"
+   ],
+   "tokens": [
+    "Nicolas",
+    "Gallagher,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Absolutely. Yeah, I've heard a very similar uh kind of story from uh Nicholas Gallagher, uh who was a a guest on our show just a couple weeks back. He built uh React Native Web, and uh and and he's he's kind of hinted that uh that they ran into to similar issues. Um you mentioned that you were using Next, though. Next has Oh, what is it called? It's not it's not JSX style. I think it's called styled JSX, right? Where you put these sort of styles in between backticks in your— or like right there in your JSX. Have you have you ever-",
+   "overCorrection": {
+    "oldWords": [
+     "Nicholas"
+    ],
+    "newWords": [
+     "Nicolas"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 51,
+   "ms": 1428658,
+   "speaker": "Kye Hohenberger",
+   "old": "Thysulten",
+   "new": "thysultan",
+   "source": "model-knowledge",
+   "reason": "Stylis author's handle is thysultan.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "Thysulten"
+   ],
+   "tokens": [
+    "thysultan"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "What's funny about this is, uh, in the last few months I was like, I gotta be able to do this. I can do this myself. And ended up trying to write this, and it's on CodeSandbox, and I ended up in the same exact place that, uh, Thysulten is at. I'm like, oh, I guess he- this is the fastest way to do it. Or the, um, the hard- the very hard problem is unnesting media queries. Um, uh, it's just a- it's, it's kind of a difficult problem and requires a little bit of code.",
+   "overCorrection": {
+    "oldWords": [
+     "Thysulten"
+    ],
+    "newWords": [
+     "thysultan"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 95,
+   "ms": 2617000,
+   "speaker": "Kye Hohenberger",
+   "old": "now in motion.",
+   "new": "now in Emotion.",
+   "source": "seed",
+   "reason": "In context the buttons were converted to the Emotion library.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 255,
+   "replaced": [
+    "now",
+    "in",
+    "motion."
+   ],
+   "tokens": [
+    "now",
+    "in",
+    "Emotion."
+   ],
+   "segmentBefore": "So I just started at Gremlin about a month and a half ago. I wanted to go obviously over to Emotion, uh, but they had a lot of their code was in Sass and it was all working, it's in production. So we can't just like go and change it all. I mean, that's just not realistic. That's- I don't want to be that guy. But we can do is you can start, uh, I'm sure you use like the Class Names, um, uh, library that mixes class names. The first thing you can do is you can go and you could switch that import for Emotion's cx import or export. And that has the same exact API. Um, it works exactly the same, except it recognizes Emotion classes and treats them special. So it can like it'll automatically separate what Emotion is and what your your legacy class names and put them next to each other. And it knows the difference. Um. And so what you can use that for is you can slowly start to move- once you switch that import, you can slowly start to move these like, um, conditionals, and you'll start to see where inline styles work, or maybe some styled component would work better there, and you can use some props. Uh, there's no- there's no rule that says you can't use them at the same time. Uh, my- what we've been doing is just slowly, like, we um change the button over, right? So all the buttons are now in motion. We change the inputs over, so now all the inputs are- and so you can kind of start in either direction and work your way. And as you touch things, you can uh update styles as they need to. Sometimes stuff doesn't even need to be touched, uh like resets or globals or um general styles that you like. Those are perfectly fine to load in with the CSS file And uh when I was converting uh Sideway over from uh Sass to Aphrodite, I ended up having uh an import that I just kept because there's there's like I said, there's no rule. You can still have these legacy styles that are generally global, but you can work your way through and kind of as you're looking at these components, you can see, oh, this is just a styled component. Oh, this is just a collection of 3 styles. I can just do this inline real quick. And, um, basically my strategy is I just start- I just put them side by side and move them over, look at them, and delete as I go. Uh, that's about it. Uh, it's like I said, the cx- the cx utility that we export is very handy for this, uh, because, because it can mix for you.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 233590,
+   "speaker": "Michael Jackson",
+   "old": "Glamm",
+   "new": "Glam",
+   "source": "notes",
+   "reason": "The library is Glam, as listed in the episode links.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 0,
+   "segment": 3,
+   "ms": 88190,
+   "speaker": "Kye Hohenberger",
+   "old": "3.1",
+   "new": "threepointone",
+   "source": "model-knowledge",
+   "reason": "Sunil Pai's Twitter handle is threepointone.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1194100,
+   "speaker": "Kye Hohenberger",
+   "old": "through Stylus at",
+   "new": "through Stylis at",
+   "source": "notes",
+   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1194100,
+   "speaker": "Kye Hohenberger",
+   "old": "time, Stylus can't",
+   "new": "time, Stylis can't",
+   "source": "notes",
+   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1194100,
+   "speaker": "Kye Hohenberger",
+   "old": "to Stylus. Stylus can",
+   "new": "to Stylis. Stylis can",
+   "source": "notes",
+   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1194100,
+   "speaker": "Kye Hohenberger",
+   "old": "use Stylus, which",
+   "new": "use Stylis, which",
+   "source": "notes",
+   "reason": "Stylis is the parser used by styled-components.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 44,
+   "ms": 1342550,
+   "speaker": "Michael Jackson",
+   "old": "Stylus's",
+   "new": "Stylis's",
+   "source": "notes",
+   "reason": "Stylis is the lightweight CSS preprocessor.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 48,
+   "ms": 1387180,
+   "speaker": "Michael Jackson",
+   "old": "Stylus is",
+   "new": "Stylis is",
+   "source": "notes",
+   "reason": "Refers to the stylis.js parser.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 50,
+   "ms": 1396570,
+   "speaker": "Michael Jackson",
+   "old": "this Stylus thing",
+   "new": "this Stylis thing",
+   "source": "notes",
+   "reason": "Refers to the stylis.js parser.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 55,
+   "ms": 1484820,
+   "speaker": "Kye Hohenberger",
+   "old": "for Stylus, and you can use Stylus plugins",
+   "new": "for Stylis, and you can use Stylis plugins",
+   "source": "notes",
+   "reason": "Refers to stylis.js plugins.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 58,
+   "ms": 1523560,
+   "speaker": "Michael Jackson",
+   "old": "as Stylus gets",
+   "new": "as Stylis gets",
+   "source": "notes",
+   "reason": "Refers to stylis.js.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 54,
+   "ms": 1451360,
+   "speaker": "Michael Jackson",
+   "old": "Fai Sultan,",
+   "new": "thysultan,",
+   "source": "model-knowledge",
+   "reason": "Split rendering of the Stylis author's handle thysultan.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 1,
+   "segment": 57,
+   "ms": 1509190,
+   "speaker": "Kye Hohenberger",
+   "old": "Dysault,",
+   "new": "thysultan,",
+   "source": "model-knowledge",
+   "reason": "Misheard handle of the Stylis author, thysultan.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 2,
+   "segment": 88,
+   "ms": 2138420,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN project is unpkg, misheard as 'Unpackage'.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 2,
+   "segment": 95,
+   "ms": 2533390,
+   "speaker": "Kye Hohenberger",
+   "old": "Class Names,",
+   "new": "classnames,",
+   "source": "model-knowledge",
+   "reason": "The library that mixes class names is the npm package classnames, split by the recogniser.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 3,
+   "segment": 0,
+   "ms": 6260,
+   "speaker": "Michael Jackson",
+   "old": "",
+   "new": "",
+   "source": "seed",
+   "reason": "x",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "segment not in this chunk"
+  }
+ ],
+ "listens": [
+  {
+   "id": "8703b46ecc",
+   "segment": 30,
+   "ms": 948576,
+   "time": "00:15:48",
+   "speaker": "Michael Jackson",
+   "words": "Emotion.js-next",
+   "note": "The 'next' repo was likely emotion-js/next; unclear how the speaker phrased it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e0f8d087f7",
+   "segment": 79,
+   "ms": 1829120,
+   "time": "00:30:29",
+   "speaker": "Kye Hohenberger",
+   "words": "uglify2c",
+   "note": "Possibly 'Uglify to see' or a reference to UglifyJS pure annotations; unclear.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:36:24.574Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "stage": "B",
+ "slug": "8",
+ "version": 1,
+ "stageA": {
+  "providerId": "6f058a57-a618-4628-82a7-8a2e71d57fb1",
+  "fingerprint": "6892578c57973ecd8e219c71c0f6e0c62bfc46866f424bc86bddecc7ae0f5465",
+  "r2": "reactpodcast/transcripts/versions/8/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6445d92b85b79750962fc168875cf63f2e0cb4581e9d1b807352ba777bdfec76",
+ "seeds": [
+  "Michael Jackson",
+  "Nitin Tulswani",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 8: React Perf Devtool with Nitin Tulswani\n\nEpisode notes:\nNitin Tulswani is a prolific developer and the creator of react-perf-devtool, a library that helps with profiling the performance of your React components since react-addons-perf was deprecated in React 16. In this episode we discuss Nitin's approach to writing code and the motivation behind several of his open source projects.\nFeaturing\nNitin Tulswani — Twitter , GitHub\nMichael Jackson — Twitter , GitHub , Website\nLinks\nreact-perf-devtool\nredocx, A docx renderer for React\nterminal-in-react\n\nDescription:\nNitin Tulswani is a prolific developer and the creator of react-perf-devtool, a library that helps with profiling the performance of your React components since react-addons-perf was deprecated in React 16. In this episode we discuss Nitin's approach to writing code and the motivation behind several of his open source projects.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 15214,
+  "outputTokens": 1645,
+  "usd": 0.0938,
+  "basis": "observed (13 runs)"
+ },
+ "usage": {
+  "input": 21103,
+  "output": 2364,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1317,
+ "runMs": 38466,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "8a7d4727-a356-49aa-8817-748a7eda0c9d",
+   "ms": 14419,
+   "usage": {
+    "input": 7575,
+    "output": 1127,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 4
+  },
+  {
+   "chunk": 1,
+   "requestId": "079a932a-dab1-45c3-8c29-10e0e4fbd459",
+   "ms": 6166,
+   "usage": {
+    "input": 7216,
+    "output": 431,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "7f0ffc81-c821-4b62-9454-9ff523981ee2",
+   "ms": 11067,
+   "usage": {
+    "input": 6312,
+    "output": 806,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 4
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 214018,
+   "speaker": "Nitin Tulswani",
+   "old": "Ken",
+   "new": "Kent",
+   "source": "model-knowledge",
+   "reason": "Kent C. Dodds is the well-known open source course author; 'Ken' is a low-confidence mishearing.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 105,
+   "replaced": [
+    "Ken"
+   ],
+   "tokens": [
+    "Kent"
+   ],
+   "segmentBefore": "To learn what is React and how to configure build tools in order to use React. So I started creating some basic web applications to learn the fundamentals and to develop the mental model. I felt that the experience with React was awesome and it was more easy to catch when compared to other frameworks. No, no offense. At that time, the experience was obnoxious with other other frameworks, not with React. So during my sophomore year in college, I was introduced to open source by one of my friends. I learned the basics of Git and version control through this. I had courses by Ken C. Dodds on how to do open source. It was awesome, by the way, and it helped me a lot. Then I jumped directly to the train and submitted my first PR to actually a very cool library by Socratic, which is a company based in New York. Uh, the library is called MathSteps. It's it's it's a library, so you can like give an input equation and it will give you a series of steps to solve an equation. So yeah, uh, I then started working on demo for their library. The overall experience was good, maybe due to the maintainer. It was a boost for me. So yeah, it was a cool experience. Afterwards, I started looking at some issues and then eventually that led me to contribute to Glamorous by PayPal, if you know. Glimmer.",
+   "overCorrection": {
+    "oldWords": [
+     "Ken"
+    ],
+    "newWords": [
+     "Kent"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 21,
+   "ms": 367433,
+   "speaker": "Nitin Tulswani",
+   "old": "Stoeber,",
+   "new": "Stoiber,",
+   "source": "model-knowledge",
+   "reason": "The styled-components maintainer's name is Max Stoiber.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 25,
+   "replaced": [
+    "Stoeber,"
+   ],
+   "tokens": [
+    "Stoiber,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Challenges, maybe, um, performance issues with objects, maybe. Uh, I, uh, I don't know much about CSS-in-JS. Um, uh, I saw this tweet by Max Stoeber, uh, that styled-components now has support for React primitives. So it was interesting because it was something new in CSS-in-JS world. So I started exploring and learned React Primitives, what it's using behind the scene. And and and I came to know that it was using React Native Web. And uh yeah, then I started, yeah, porting porting the styled-components version of React Primitives to the Glamorous version.",
+   "overCorrection": {
+    "oldWords": [
+     "Stoeber,"
+    ],
+    "newWords": [
+     "Stoiber,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 34,
+   "ms": 739897,
+   "speaker": "Michael Jackson",
+   "old": "react-add-ons-pref",
+   "new": "react-addons-perf",
+   "source": "notes",
+   "reason": "The episode notes name the deprecated package as react-addons-perf.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "react-add-ons-pref"
+   ],
+   "tokens": [
+    "react-addons-perf"
+   ],
+   "segmentBefore": "Oh, that's so nice. I have to admit that when I saw that react-add-ons-pref was deprecated, I was kind of sad because I liked you know, you you could you could you could use that perf module to do that kind of stuff that you're talking about, right?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 2254901,
+   "speaker": "Nitin Tulswani",
+   "old": "Kestripal.",
+   "new": "Kshetrapal.",
+   "source": "model-knowledge",
+   "reason": "Siddharth Kshetrapal is the Auth0 developer behind cost-of-modules.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "Kestripal."
+   ],
+   "tokens": [
+    "Kshetrapal."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Um, on the show? Yeah, Siddharth, I guess. Siddharth Kestripal.",
+   "overCorrection": {
+    "oldWords": [
+     "Kestripal."
+    ],
+    "newWords": [
+     "Kshetrapal."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 319687,
+   "speaker": "Nitin Tulswani",
+   "old": "WASM",
+   "new": "vast",
+   "source": "model-knowledge",
+   "reason": "Low-confidence 'WASM' in 'the ecosystem is ... and Reach' is clearly the ordinary word 'vast'.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 1,
+   "segment": 61,
+   "ms": 1392130,
+   "speaker": "Nitin Tulswani",
+   "old": "Xiting.",
+   "new": "Zeit.",
+   "source": "model-knowledge",
+   "reason": "Hyper is the terminal by Zeit, named in the previous segment; 'Xiting' is a mishearing.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.8)"
+  },
+  {
+   "chunk": 2,
+   "segment": 70,
+   "ms": 1976110,
+   "speaker": "Michael Jackson",
+   "old": "N. Tulswani",
+   "new": "NTulswani",
+   "source": "model-knowledge",
+   "reason": "Nitin's Twitter handle is NTulswani.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "e021c32854",
+   "segment": 19,
+   "ms": 319687,
+   "time": "00:05:19",
+   "speaker": "Nitin Tulswani",
+   "words": "Reach",
+   "note": "Likely 'rich' ('vast and rich'), but it is not marked low-confidence, so it was left unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "01a2f00727",
+   "segment": 11,
+   "ms": 260520,
+   "time": "00:04:20",
+   "speaker": "Nitin Tulswani",
+   "words": "Glimmer.",
+   "note": "This may be the speaker re-saying 'Glamorous' or a mishearing of it; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ea5d2a8730",
+   "segment": 13,
+   "ms": 262080,
+   "time": "00:04:22",
+   "speaker": "Nitin Tulswani",
+   "words": "the Glimmer",
+   "note": "Probably refers to Glamorous; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "01ea8ed35a",
+   "segment": 27,
+   "ms": 471740,
+   "time": "00:07:51",
+   "speaker": "Nitin Tulswani",
+   "words": "Will Chin",
+   "note": "The spelling of the Chrome team member's name is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "95c611e627",
+   "segment": 63,
+   "ms": 1571166,
+   "time": "00:26:11",
+   "speaker": "Nitin Tulswani",
+   "words": "Jonathan.",
+   "note": "Low-confidence name of the file system plugin author; please confirm the name.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5467cef795",
+   "segment": 66,
+   "ms": 1775100,
+   "time": "00:29:35",
+   "speaker": "Michael Jackson",
+   "words": "React Docx",
+   "note": "Could be the project name Redocx spoken differently; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "454870b904",
+   "segment": 66,
+   "ms": 1815671,
+   "time": "00:30:15",
+   "speaker": "Michael Jackson",
+   "words": "react-docx",
+   "note": "The project in the notes is redocx; check whether the speaker said redocx.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8e53558bd2",
+   "segment": 71,
+   "ms": 2081082,
+   "time": "00:34:41",
+   "speaker": "Nitin Tulswani",
+   "words": "creating Redux?",
+   "note": "Could be Redocx, his project, rather than Redux.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ab0d280a69",
+   "segment": 71,
+   "ms": 2018360,
+   "time": "00:33:38",
+   "speaker": "Nitin Tulswani",
+   "words": "React ⟦Aya?⟧",
+   "note": "Low-confidence name of one of Nitin's projects; unclear which.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:34:53.554Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}

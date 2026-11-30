@@ -1,0 +1,606 @@
+{
+ "stage": "B",
+ "slug": "10",
+ "version": 1,
+ "stageA": {
+  "providerId": "a3fde341-7a6d-4406-b4bd-fb3e4d7bbcef",
+  "fingerprint": "a2d1f75660194aa6318e05ae1f54de8aead17dc6eba2095226745b572fc1f7e6",
+  "r2": "reactpodcast/transcripts/versions/10/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "36c2ca7ae85423e0c68aa4653f975ef9dea195cb8a432542e2ebbbc9b65201f9",
+ "seeds": [
+  "Michael Jackson",
+  "Ives van Hoorne",
+  "CodeSandbox",
+  "Cerebral",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 10: Codesandbox with Ives van Hoorne\n\nEpisode notes:\nIves van Hoorne is the creator of CodeSandbox; an online code editor written completely in React. Although CodeSandbox is written in React, it can be used to build applications for any front-end framework.\nFeaturing\nIves van Hoorne — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nLinks\nCodeSandbox\ncodesandbox-client\nCerebral\n\nDescription:\nIves van Hoorne is the creator of CodeSandbox; an online code editor written completely in React. Although CodeSandbox is written in React, it can be used to build applications for any front-end framework.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 13781,
+  "outputTokens": 1600,
+  "usd": 0.0871,
+  "basis": "observed (15 runs)"
+ },
+ "usage": {
+  "input": 19091,
+  "output": 2660,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1296,
+ "runMs": 40998,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "1c97c037-94cb-4d86-aa99-668cc3d4635d",
+   "ms": 16992,
+   "usage": {
+    "input": 6771,
+    "output": 1436,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 14,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "5401bde1-045b-4011-a809-232770dcd27e",
+   "ms": 8982,
+   "usage": {
+    "input": 8160,
+    "output": 655,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "f440a70b-4295-440d-bd38-d5d07e5fc86a",
+   "ms": 7637,
+   "usage": {
+    "input": 4160,
+    "output": 569,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 3,
+   "ms": 115289,
+   "speaker": "Ives van Hoorne",
+   "old": "called Katowice.",
+   "new": "called Catawiki.",
+   "source": "model-knowledge",
+   "reason": "Ives worked at the Dutch auction company Catawiki, which the speaker names later in the transcript.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 15,
+   "replaced": [
+    "called",
+    "Katowice."
+   ],
+   "tokens": [
+    "called",
+    "Catawiki."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, that's true. When I finished high school, I immediately started working for a company called Katowice. Um, I built a portfolio and just applied there. And I worked there full-time for a year, but then I had to go to university. Katowice just said to me, you have to go. So, I went. Yeah, and it's pretty cool that they did that, because most people that start working uh don't want to stop working, and they just want to continue what they do. But they actually forced me to go to university in a sense. Um, so, I learned a lot in that year about Ruby on Rails and later about React. And then I started going to university. And when I started university, that was, I think, 2 years, about 1.5 years ago, uh I started going to parties and doing student things and drinking beer, but I didn't build anything anymore. And that's when I started thinking, okay, let's let's do something again, let's start being more productive. And that's when CodeSandbox came along.",
+   "overCorrection": {
+    "oldWords": [
+     "Katowice."
+    ],
+    "newWords": [
+     "Catawiki."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 3,
+   "ms": 126190,
+   "speaker": "Ives van Hoorne",
+   "old": "Katowice just",
+   "new": "Catawiki just",
+   "source": "model-knowledge",
+   "reason": "Ives worked at the Dutch auction company Catawiki, which the speaker names later in the transcript.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 42,
+   "replaced": [
+    "Katowice",
+    "just"
+   ],
+   "tokens": [
+    "Catawiki",
+    "just"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, that's true. When I finished high school, I immediately started working for a company called Catawiki. Um, I built a portfolio and just applied there. And I worked there full-time for a year, but then I had to go to university. Katowice just said to me, you have to go. So, I went. Yeah, and it's pretty cool that they did that, because most people that start working uh don't want to stop working, and they just want to continue what they do. But they actually forced me to go to university in a sense. Um, so, I learned a lot in that year about Ruby on Rails and later about React. And then I started going to university. And when I started university, that was, I think, 2 years, about 1.5 years ago, uh I started going to parties and doing student things and drinking beer, but I didn't build anything anymore. And that's when I started thinking, okay, let's let's do something again, let's start being more productive. And that's when CodeSandbox came along.",
+   "overCorrection": {
+    "oldWords": [
+     "Katowice"
+    ],
+    "newWords": [
+     "Catawiki"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 14,
+   "ms": 711260,
+   "speaker": "Michael Jackson",
+   "old": "js-next/main",
+   "new": "jsnext:main",
+   "source": "model-knowledge",
+   "reason": "This is the package.json field name jsnext:main.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 41,
+   "replaced": [
+    "js-next/main"
+   ],
+   "tokens": [
+    "jsnext:main"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "The uh that meta feature is super handy, and and in particular, figuring out all of the nuances and how Node resolves things, especially like based on the package.json. Now there are like, there's like main and there's module and there's js-next/main and uh there are there are a lot a lot of things in there. So anyway, that's that's cool. So our work is overlapped in in some areas. That's really awesome. Um all right, so I I I you know, this is a React podcast, gosh darn it. So let's talk about some let's talk about some React. I have a tendency to like talk about all this stuff that isn't actually React on this podcast. I need to I need to figure out- hopefully it's still interesting to people who are who are still interested in React. So um so okay, so so CodeSandbox, so you've got this really cool way to uh include npm modules. Uh you're resolving them uh sort of dynamically in the browser, using unpackaged to uh fetch the files that are missing. Um and uh and so, you know, you've you've built this thing, and uh from what I can see, it's going pretty well. It seems like you guys are getting quite a bit of traffic at CodeSandbox these days.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 23,
+   "ms": 978859,
+   "speaker": "Ives van Hoorne",
+   "old": "⟦KeterWiki,⟧",
+   "new": "Catawiki,",
+   "source": "model-knowledge",
+   "reason": "Ives previously worked at Catawiki, a Dutch online auction website, which matches the 'auction website' context.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "KeterWiki,"
+   ],
+   "tokens": [
+    "Catawiki,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, when we- when I was building for KeterWiki, it was far less prone to attacks, I think. When you when you build something when you build something on an auction website, you still have many different sites on which you can be attacked, but on CodeSandbox, you have so many ways for people to input code and fork, and I think it's it's a tricky thing to build code on. And at the beginning, I I didn't really want to release CodeSandbox with the fear that things like this would happen.",
+   "overCorrection": {
+    "oldWords": [
+     "KeterWiki,"
+    ],
+    "newWords": [
+     "Catawiki,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 31,
+   "ms": 1183134,
+   "speaker": "Ives van Hoorne",
+   "old": "At CatoWiki,",
+   "new": "At Catawiki,",
+   "source": "model-knowledge",
+   "reason": "The company name is Catawiki, Ives's former employer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 0,
+   "replaced": [
+    "At",
+    "CatoWiki,"
+   ],
+   "tokens": [
+    "At",
+    "Catawiki,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "At CatoWiki, we started moving stuff to React, and that was mostly because my boss, the CTO of CatoWiki, he said to me- I was super interested in Angular, and he said to me, \"Oh, you should take a look at React.\" So I used my whole summer vacation to learn like React and all these different Flux libraries because they were were like 8 of them at the time.",
+   "overCorrection": {
+    "oldWords": [
+     "CatoWiki,"
+    ],
+    "newWords": [
+     "Catawiki,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 31,
+   "ms": 1189691,
+   "speaker": "Ives van Hoorne",
+   "old": "of CatoWiki,",
+   "new": "of Catawiki,",
+   "source": "model-knowledge",
+   "reason": "The company name is Catawiki, Ives's former employer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "of",
+    "CatoWiki,"
+   ],
+   "tokens": [
+    "of",
+    "Catawiki,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "At Catawiki, we started moving stuff to React, and that was mostly because my boss, the CTO of CatoWiki, he said to me- I was super interested in Angular, and he said to me, \"Oh, you should take a look at React.\" So I used my whole summer vacation to learn like React and all these different Flux libraries because they were were like 8 of them at the time.",
+   "overCorrection": {
+    "oldWords": [
+     "CatoWiki,"
+    ],
+    "newWords": [
+     "Catawiki,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 58,
+   "ms": 1724580,
+   "speaker": "Michael Jackson",
+   "old": "Spike Brem,",
+   "new": "Spike Brehm,",
+   "source": "model-knowledge",
+   "reason": "Spike Brehm was a well-known Airbnb engineer.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 61,
+   "replaced": [
+    "Spike",
+    "Brem,"
+   ],
+   "tokens": [
+    "Spike",
+    "Brehm,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, that, that's, that's the struggle of, I feel like, in our, in our industry, like the, the successful entrepreneur engineer, like sooner or later they don't have time to write code anymore, which is why they got into it for the, in the first place, you know. I just saw, I just saw a tweet from one of my friends, Spike Brem, who was an engineer at Airbnb for a long time, and He said something like, yeah, you know, I'm, I'm, it was, it was something similar. Like I don't really get to be in my editor very much anymore, which I was kind of like, oh yeah, I've, you know, I've felt that too in my, in my company as well. Like a lot of, a lot of the work that I do these days is like email and meetings and stuff. And, but it always feels good to get back into the editor because it's like you have like a finite problem space and you've got your tools and it's like, I'm just gonna go to work and I'm gonna solve this thing. And there aren't so many like variables or unknowns or things out of your control, you know. Like, you can either fix it or, or you might need to learn something before you can fix it, but you can usually get there, you know what I'm saying.",
+   "overCorrection": {
+    "oldWords": [
+     "Brem,"
+    ],
+    "newWords": [
+     "Brehm,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 65,
+   "ms": 1920572,
+   "speaker": "Ives van Hoorne",
+   "old": "Christina",
+   "new": "Christian",
+   "source": "model-knowledge",
+   "reason": "Christian Alfoni, author of Cerebral, is named correctly earlier in the same segment.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 128,
+   "replaced": [
+    "Christina"
+   ],
+   "tokens": [
+    "Christian"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, okay. So when I started building CodeSandbox- when we deployed CodeSandbox, I met up with Christian Alfoni, and he's the author of Cerebral and of webpack-bind. Um, we started working together, and he's now one of the biggest contributors to CodeSandbox because he rewrote our whole state management from Redux to Cerebral in combination with MobX. And it's so much better because, well, it's it's also partly my fault because I set up Redux in a very inefficient way for CodeSandbox. But we now have, when you for example have one property changing, only the components that use that property update. And it does that for free, there is no configuration at all. And that's super cool. So I would like to give a shout out to Christina Alfoni and Cerebral.",
+   "overCorrection": {
+    "oldWords": [
+     "Christina"
+    ],
+    "newWords": [
+     "Christian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1978985,
+   "speaker": "Michael Jackson",
+   "old": "Evas",
+   "new": "Ives",
+   "source": "seed",
+   "reason": "Refers to the guest, Ives, who built CodeSandbox.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 180,
+   "replaced": [
+    "Evas"
+   ],
+   "tokens": [
+    "Ives"
+   ],
+   "segmentBefore": "There was like, yeah, there's something called Cortex. Anyway, in English, Cerebral and Cortex. Well, I don't know, maybe they don't have the same, maybe they don't have this. They both have something to do with your brain, right? And, uh, But anyway, they, uh, they, uh, anyway, his library kind of reminded me of that, but it was, it was kind of a central kind of like, this is the brain for your app. But anyway, I gotta, I gotta, I gotta check out Cerebral, uh, a little bit, a little bit more, and maybe I'll ping Christian and we'll see if he wants to come on the show and talk to us about it. I think that would be really cool. All right. Well, Hayes, thank you so much again for, uh, coming on the show. I'm definitely gonna have to, uh, have to look into a couple of these things you've been talking to me about. Um, I actually, I've been creating a little to-do list over here, which basically is like, do everything on Unpackage that Evas has been doing with CodeSandbox.",
+   "overCorrection": {
+    "oldWords": [
+     "Evas"
+    ],
+    "newWords": [
+     "Ives"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 6,
+   "ms": 305510,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage,",
+   "new": "unpkg,",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson built the CDN unpkg.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 10,
+   "ms": 562580,
+   "speaker": "Michael Jackson",
+   "old": "for Unpackage.",
+   "new": "for unpkg.",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 10,
+   "ms": 562580,
+   "speaker": "Michael Jackson",
+   "old": "of Unpackage,",
+   "new": "of unpkg,",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 594410,
+   "speaker": "Ives van Hoorne",
+   "old": "Unpackage.",
+   "new": "unpkg.",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 663730,
+   "speaker": "Ives van Hoorne",
+   "old": "using Unpackage",
+   "new": "using unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 663730,
+   "speaker": "Ives van Hoorne",
+   "old": "from Unpackage",
+   "new": "from unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 14,
+   "ms": 697110,
+   "speaker": "Michael Jackson",
+   "old": "unpackaged",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.85)"
+  },
+  {
+   "chunk": 0,
+   "segment": 20,
+   "ms": 826970,
+   "speaker": "Michael Jackson",
+   "old": "about Unpackage",
+   "new": "about unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 20,
+   "ms": 826970,
+   "speaker": "Michael Jackson",
+   "old": "for Unpackage are",
+   "new": "for unpkg are",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 41920,
+   "speaker": "Michael Jackson",
+   "old": "twitter.com/compuives",
+   "new": "twitter.com/CompuIves",
+   "source": "model-knowledge",
+   "reason": "Ives's handle is spelled CompuIves.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 41920,
+   "speaker": "Michael Jackson",
+   "old": "github.com/compuives.",
+   "new": "github.com/CompuIves.",
+   "source": "model-knowledge",
+   "reason": "Ives's handle is spelled CompuIves.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 65,
+   "ms": 1871890,
+   "speaker": "Ives van Hoorne",
+   "old": "webpack-bind.",
+   "new": "WebpackBin.",
+   "source": "model-knowledge",
+   "reason": "Christian Alfoni created WebpackBin.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1934157,
+   "speaker": "Michael Jackson",
+   "old": "Hayes,",
+   "new": "Ives,",
+   "source": "seed",
+   "reason": "The host is addressing the guest, Ives van Hoorne.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.85) that does not sound like the original"
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1934157,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's project is unpkg.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "c3c25f85ed",
+   "segment": 5,
+   "ms": 212360,
+   "time": "00:03:32",
+   "speaker": "Ives van Hoorne",
+   "words": "Sint Ives",
+   "note": "Likely St Ives (the town in Cornwall). Check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "11a5a17f99",
+   "segment": 41,
+   "ms": 1375843,
+   "time": "00:22:55",
+   "speaker": "Ives van Hoorne",
+   "words": "Prettify",
+   "note": "Possibly 'Prettier', the code formatter that CodeSandbox lazy-loads; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:37:37.851Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}

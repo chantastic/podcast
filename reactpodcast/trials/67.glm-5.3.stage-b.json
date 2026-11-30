@@ -1,0 +1,163 @@
+{
+ "stage": "B",
+ "slug": "67",
+ "version": 3,
+ "stageA": {
+  "providerId": "4e21fd43-c6f7-417a-aef2-4f6962f34192",
+  "fingerprint": "5a1ab0d802a5fa3659c7c3f6c918b1f5237b7593ce7a499668d271ca7e4eb82c",
+  "r2": "reactpodcast/transcripts/versions/67/3.json"
+ },
+ "model": "glm-5.3",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6e2adc4df76aa26c403a818d8c0e9280baad95efa8e640ae753a0704aeaeb50d",
+ "seeds": [
+  "Chantastic",
+  "Michael Chan",
+  "Swizec Teller",
+  "React+d3.js",
+  "Serverless Handbook",
+  "Ethel Barrett",
+  "Mr. Money Mustache",
+  "Peak Performance",
+  "Sun Conure",
+  "Teachable",
+  "JAMStack",
+  "Infinite Red",
+  "Toptal",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack"
+ ],
+ "evidence": "Title: 67: Swizec Teller on Hustle and Focus\n\nEpisode notes:\nThis week we sit with Swizec Teller and learn how to get more done in every day.\nSwizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3.\nHow does he do all that and keep a full-time job at a startup?\nToday, we try to find out what his secret is and how to mimic that focus.\nFeaturing\nSwizec Teller — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nSwizec's projects\nes6cheatsheet.com\nNightowls book — Why programmers work at night\nlearnwhileyoupoop — No pressure learning at 2 minutes per day. Start with the basics, become a React 16.3\nData Visualization with d3.js — Mold your data into beautiful visualizations with d3.js\nReact+d3.js — Build data visualizations with React and d3.js\nServerless Handbook — Serverless for frontend engineers\nOther links\nRocks, Pebbles, Sand Story — on YouTube\n\"We would worry less about what others think of us if we realized how seldom they do.\" — Ethel Barrett\nCandid @swizec tweets on \"income\"\nFIRE movement — on Wikipedia\nMr. Money Mustache\nPeak Performance — by Brad Stulberg and Steve Magness\nSun Conure\nTeachable — Create and sell beautiful online courses\npodia — The easiest way to turn your passion into income\nForce multiplication\nJAMStack\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nToptal\nJoin Toptal's network of top freelance developers and work with leading companies, however and wherever you like. toptal.com/freelance/jobs\n\nDescription:\nThis week we sit with Swizec Teller and learn how to get more done in every day.\nSwizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3.\nHow does he do all that and keep a full-time job at a startup?\nToday, we try to find out what his secret is and how to mimic that focus.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23668,
+  "outputTokens": 16000,
+  "usd": 0.0769
+ },
+ "usage": {
+  "input": 21400,
+  "output": 34854,
+  "cacheRead": 2304
+ },
+ "costUsd": 0.1371,
+ "runMs": 149728,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "7cb5cd1f-22d0-4c39-8f6e-394202aab15b",
+   "ms": 34725,
+   "usage": {
+    "input": 4954,
+    "output": 9103,
+    "cacheRead": 0
+   },
+   "finish": "stop",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "ce017260-a07f-4280-b0ee-9228cab92419",
+   "ms": 22421,
+   "usage": {
+    "input": 5600,
+    "output": 5751,
+    "cacheRead": 1152
+   },
+   "finish": "stop",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "2f913651-988f-424e-a10f-b0141fa80a7c",
+   "ms": 44498,
+   "usage": {
+    "input": 5624,
+    "output": 10000,
+    "cacheRead": 0
+   },
+   "finish": "length",
+   "error": "unparseable output: Unexpected end of JSON input"
+  },
+  {
+   "chunk": 3,
+   "requestId": "b13bf4bb-fb46-42a1-ab3b-c3472b4e0792",
+   "ms": 48080,
+   "usage": {
+    "input": 5222,
+    "output": 10000,
+    "cacheRead": 1152
+   },
+   "finish": "length",
+   "error": "unparseable output: Unexpected end of JSON input"
+  }
+ ],
+ "applied": [],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 35,
+   "ms": 749640,
+   "speaker": "Swizec Teller",
+   "old": "enjoy do",
+   "new": "enjoy doing",
+   "source": "model-knowledge",
+   "reason": "The low-confidence 'do' is ungrammatical here; the sentence clearly intends 'whatever way you enjoy doing it'.",
+   "confidence": 0.65,
+   "model": "glm-5.3",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "40a9f57ec0",
+   "segment": 0,
+   "ms": 190624,
+   "time": "00:03:10",
+   "speaker": "Michael Chan",
+   "words": "toptaljobs.com",
+   "note": "toptaljobs.com appears three times in this segment, but the episode notes list the Toptal link as toptal.com/freelance/jobs, so the spoken vanity URL may have been misrecognised; verify against audio before changing.",
+   "model": "glm-5.3"
+  },
+  {
+   "id": "4722699694",
+   "segment": 37,
+   "ms": 844520,
+   "time": "00:14:04",
+   "speaker": "Swizec Teller",
+   "words": "will would people like this",
+   "note": "[37] 'will would people like this?' — both words low-confidence; could be a stuttered 'would people like this?' or an ASR doubling of will/would. Ambiguous, so left unchanged.",
+   "model": "glm-5.3"
+  },
+  {
+   "id": "61be8b633a",
+   "segment": 68,
+   "ms": 1671010,
+   "time": "00:27:51",
+   "speaker": "Michael Chan",
+   "words": "income from hustle",
+   "note": "[68] 'your income from ⟦hustle⟧' — 'hustle' is low-confidence but fits the episode theme; if the speaker actually said 'side hustle' the dropped word cannot be restored without adding a token, so left unchanged.",
+   "model": "glm-5.3"
+  }
+ ],
+ "createdAt": "2026-11-30T12:00:33.275Z"
+}

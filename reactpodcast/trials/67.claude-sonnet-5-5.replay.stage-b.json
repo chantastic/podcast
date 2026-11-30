@@ -1,0 +1,215 @@
+{
+ "stage": "B",
+ "slug": "67",
+ "version": 3,
+ "stageA": {
+  "providerId": "4e21fd43-c6f7-417a-aef2-4f6962f34192",
+  "fingerprint": "5a1ab0d802a5fa3659c7c3f6c918b1f5237b7593ce7a499668d271ca7e4eb82c",
+  "r2": "reactpodcast/transcripts/versions/67/3.json"
+ },
+ "model": "claude-sonnet-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0296e89719e5694538865523b7a291fb60c8d293c5a5355e327601b58b877e9b",
+ "seeds": [
+  "Chantastic",
+  "Michael Chan",
+  "Swizec Teller",
+  "React+d3.js",
+  "Serverless Handbook",
+  "Ethel Barrett",
+  "Mr. Money Mustache",
+  "Peak Performance",
+  "Sun Conure",
+  "Teachable",
+  "JAMStack",
+  "Infinite Red",
+  "Toptal",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack"
+ ],
+ "evidence": "Title: 67: Swizec Teller on Hustle and Focus\n\nEpisode notes:\nThis week we sit with Swizec Teller and learn how to get more done in every day.\nSwizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3.\nHow does he do all that and keep a full-time job at a startup?\nToday, we try to find out what his secret is and how to mimic that focus.\nFeaturing\nSwizec Teller — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nSwizec's projects\nes6cheatsheet.com\nNightowls book — Why programmers work at night\nlearnwhileyoupoop — No pressure learning at 2 minutes per day. Start with the basics, become a React 16.3\nData Visualization with d3.js — Mold your data into beautiful visualizations with d3.js\nReact+d3.js — Build data visualizations with React and d3.js\nServerless Handbook — Serverless for frontend engineers\nOther links\nRocks, Pebbles, Sand Story — on YouTube\n\"We would worry less about what others think of us if we realized how seldom they do.\" — Ethel Barrett\nCandid @swizec tweets on \"income\"\nFIRE movement — on Wikipedia\nMr. Money Mustache\nPeak Performance — by Brad Stulberg and Steve Magness\nSun Conure\nTeachable — Create and sell beautiful online courses\npodia — The easiest way to turn your passion into income\nForce multiplication\nJAMStack\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nToptal\nJoin Toptal's network of top freelance developers and work with leading companies, however and wherever you like. toptal.com/freelance/jobs\n\nDescription:\nThis week we sit with Swizec Teller and learn how to get more done in every day.\nSwizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3.\nHow does he do all that and keep a full-time job at a startup?\nToday, we try to find out what his secret is and how to mimic that focus.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23621,
+  "outputTokens": 16000,
+  "usd": 0.2072
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "runMs": 3686,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "7296ad32-17ea-429a-a62a-242c90352a5b",
+   "ms": 932,
+   "usage": {
+    "input": 7465,
+    "output": 15,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "cc0510c5-b0ea-40f7-8d08-513475cd9016",
+   "ms": 1815,
+   "usage": {
+    "input": 8239,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "ee94f3fc-85d5-41f2-974b-66719049fad0",
+   "ms": 5838,
+   "usage": {
+    "input": 8316,
+    "output": 455,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "3a346a8e-0c45-4291-83e7-e5afddfae6de",
+   "ms": 5355,
+   "usage": {
+    "input": 7947,
+    "output": 392,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 137,
+   "ms": 3146591,
+   "speaker": "Swizec Teller",
+   "old": "JAMstack",
+   "new": "JAMStack",
+   "source": "seed",
+   "reason": "Seed term JAMStack; casing corrected in the sponsor-adjacent mention.",
+   "confidence": 0.5,
+   "model": "claude-sonnet-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "JAMstack"
+   ],
+   "tokens": [
+    "JAMStack"
+   ],
+   "segmentBefore": "especially not like- I think JAMstack is really becoming a thing and everyone, more and more people are moving there. And I think it's really exciting that frontend engineers are empowered to own everything from start to finish.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 83,
+   "ms": 2079940,
+   "speaker": "Swizec Teller",
+   "old": "Patio",
+   "new": "patio11",
+   "source": "model-knowledge",
+   "reason": "The speaker is likely citing Patrick McKenzie's handle, patio11, which the recogniser heard as 'Patio'. This is a low-confidence word, and 'force multiplier' is a phrase he is known for.",
+   "confidence": 0.65,
+   "model": "claude-sonnet-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 3,
+   "segment": 147,
+   "ms": 3241450,
+   "speaker": "Swizec Teller",
+   "old": "swizzets.com,",
+   "new": "swizzets.com,",
+   "source": "model-knowledge",
+   "reason": "Swizec's handle and domain is swizec.com, not 'swizzets'; the host says it spelled with a W, though, so this is uncertain.",
+   "confidence": 0,
+   "model": "claude-sonnet-5-5",
+   "status": "rejected",
+   "why": "no change",
+   "noop": true
+  }
+ ],
+ "listens": [
+  {
+   "id": "594ac1ba66",
+   "segment": 147,
+   "ms": 3241450,
+   "time": "00:54:01",
+   "speaker": "Swizec Teller",
+   "words": "swizzets.com / @swizzets",
+   "note": "Handle may be spelled differently (Swizec's actual handle is @swizec); speaker says 'Swizzets with a W', so left unchanged.",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "ae95a5537d",
+   "segment": 150,
+   "ms": 3273350,
+   "time": "00:54:33",
+   "speaker": "chantastic",
+   "words": "Swizzitz",
+   "note": "Host's pronunciation of Swizec; left unchanged because it may be an intentional nickname.",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "f9309e79c5",
+   "segment": 150,
+   "ms": 3310120,
+   "time": "00:55:10",
+   "speaker": "chantastic",
+   "words": "toptal.com/react Visit toptaljobs.com",
+   "note": "Low-confidence sponsor URL text; the read-out appears garbled, but the intended URL is unclear.",
+   "model": "claude-sonnet-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T12:23:08.385Z",
+ "validation": {
+  "validator": "v3",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 93
+ },
+ "replay": {
+  "proposalKey": "e9b261f9a565ae2dd56041a47c58f2455683e707e20b32704868d4e8ed32e2c2",
+  "from": "record",
+  "originalCostUsd": 0.0727,
+  "originalCreatedAt": "2026-11-30T11:35:27.189Z"
+ }
+}

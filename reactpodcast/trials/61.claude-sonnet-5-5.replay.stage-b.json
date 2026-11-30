@@ -1,0 +1,355 @@
+{
+ "stage": "B",
+ "slug": "61",
+ "version": 1,
+ "stageA": {
+  "providerId": "7325cdab-39eb-4c5a-b50d-e1a9c4ca3b6c",
+  "fingerprint": "5a60e34fc2355ce150093e88bae041dba8d5bca54792c005ca13735548e2f380",
+  "r2": "reactpodcast/transcripts/versions/61/1.json"
+ },
+ "model": "claude-sonnet-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "8df8183b572f7ea3c90fe23bd4c9bf29c023b8bee0d369a9414fafa97dfae285",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "chan.dev",
+  "Phani Raju",
+  "phanatic.github.io",
+  "G2i",
+  "g2i.co",
+  "React",
+  "React Native",
+  "React Hooks",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "Node.js",
+  "npm",
+  "Yarn",
+  "webpack",
+  "Babel",
+  "ESLint",
+  "Prettier",
+  "Jest",
+  "Cypress",
+  "Storybook",
+  "Redux",
+  "MobX",
+  "GraphQL",
+  "Apollo",
+  "Relay",
+  "Next.js",
+  "Gatsby",
+  "Remix",
+  "Vercel",
+  "Netlify",
+  "CodeSandbox",
+  "egghead",
+  "styled-components",
+  "CSS-in-JS",
+  "Suspense",
+  "Concurrent Mode",
+  "Vue",
+  "Svelte",
+  "Angular",
+  "Ember",
+  "Elm",
+  "ReasonML",
+  "Flow",
+  "Deno",
+  "JAMstack",
+  "React Podcast",
+  "React Router",
+  "Reach Router",
+  "Michael Jackson",
+  "Introducing GitHub Package Registry",
+  "GitHub Releases",
+  "Announcing Git Large File Storage (LFS)",
+  "Dear GitHub",
+  "Maintainer security advisories",
+  "The GitHub Blog"
+ ],
+ "evidence": "Title: 61: Phani Raju on the GitHub Package Registry\n\nEpisode notes:\nThis week we sit down with Phani Raju.\nHe's a Staff Engineer at GitHub and lead on the GitHub Package Registry.\nHe tells us what package registries are and why GitHub is uniquely suited to take them to the next step in security, trust, and user experience.\nThis is an awesome chat if you'd like to learn more about where your packages may be coming from in the future.\nIt's also a fantastic lens into the great engineering and design thinking that is alive and well at GitHub — and how the Dear GitHub letter sparked a new wave of innovation.\nFeaturing\nPhani Raju — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nIntroducing GitHub Package Registry\nGitHub Releases on the GitHub blog\nAnnouncing Git Large File Storage (LFS) on The GitHub Blog\nSupply chain attack on Wikipedia\nThe Problem of Package Manager Trust by Phil Haack\nDear GitHub — 📨 An open letter to GitHub from the maintainers of open source projects\nMaintainer security advisories on The GitHub Blog\nFixed vs. Growth: The Two Basic Mindsets That Shape Our Lives on brainpickings\nThe GitHub Blog\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nThis week we sit down with Phani Raju.\nHe's a Staff Engineer at GitHub and lead on the GitHub Package Registry.\nHe tells us what package registries are and why GitHub is uniquely suited to take them to the next step in security, trust, and user experience.\nThis is an awesome chat if you'd like to learn more about where your packages may be coming from in the future.\nIt's also a fantastic lens into the great engineering and design thinking that is alive and well at GitHub — and how the Dear GitHub letter sparked a new wave of innovation.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23251,
+  "outputTokens": 16000,
+  "usd": 0.2065
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "runMs": 4205,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "7e1d5818-9e89-4c42-b1f8-3aaf526781b3",
+   "ms": 9204,
+   "usage": {
+    "input": 8074,
+    "output": 861,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "30fbd48c-43d1-4d98-8b4f-4d895ae1f561",
+   "ms": 7432,
+   "usage": {
+    "input": 8539,
+    "output": 646,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "3b661c4f-e663-4285-a9a0-ea6528e3c181",
+   "ms": 10968,
+   "usage": {
+    "input": 10284,
+    "output": 892,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "18997cdb-3455-4606-b80f-0b39743ad7b2",
+   "ms": 9387,
+   "usage": {
+    "input": 4222,
+    "output": 891,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1950,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-sonnet-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week we sit down with Phani Raju. He is a Staff Engineer at GitHub and lead on the GitHub Package Registry. He tells us what package registries are and why GitHub is uniquely suited to take them the next step in security, trust, and experience. This is an awesome chat if you'd like to learn more about where your packages may be coming from in the future, uh but it's also a fantastic lens into the great engineering and design thinking that is alive and well at GitHub and how the Dear GitHub letter sparked a new wave of innovation. Our sponsor this week is G2i. G2i is a platform built to help you do exactly that. It's made exclusively for React and React Native developers looking for remote contracts. I know personally what it's like to design a complicated life. My daughter was in and out of hospitals for her first 3 years of life, and work was one of the most stressful things to figure out during that time. Remote work made it possible for me to work, make my contributions, and stay productive, all while caring for her. And the ability to specialize meant that I could jump into projects with confidence, make a change and move on. You don't quite get that when you're unsure whether or not today's card will have you in Rails, PHP, or Node, or some other framework that you haven't even heard of. And all of this is why G2i could be perfect for you. You get to work with the tools you know and in an environment that you control, or at least whatever environment that you find yourself in that week, month, or year. If you're not quite happy with your current level of work-life integration, G2i could be your next step. Visit g2i.co today, click the for developers link, and find opportunities that are tailor-made for you. G2i. We vet, you hire. It's that simple. Phani, welcome to the show.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 146660,
+   "speaker": "chantastic",
+   "old": "GitHub package registry,",
+   "new": "GitHub Package Registry,",
+   "source": "notes",
+   "reason": "Product name casing: GitHub Package Registry.",
+   "confidence": 0.7,
+   "model": "claude-sonnet-5-5",
+   "status": "applied",
+   "at": 22,
+   "replaced": [
+    "GitHub",
+    "package",
+    "registry,"
+   ],
+   "tokens": [
+    "GitHub",
+    "Package",
+    "Registry,"
+   ],
+   "segmentBefore": "I am super excited to have you on. Um, I was talking with Emily and right after you guys announced the uh GitHub package registry, I was like, hey, maybe you could put a good word in for me because uh I'd love to, I'd love to try this thing out. And she sends me a screenshot and, uh and she's like, hey, uh you know, this guy's a super like GitHub fanboy. I'm sure that you'd be able to talk about uh GitHub package registry on his, uh on his podcast if you give him access. And I was like, yes, 100%. I would trade, I'll trade podcast. For, uh, for access. Um, so tell me a little bit about you, what you're doing at GitHub, and, uh, why you're excited to be on the show today talking to all these React heads.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 102,
+   "ms": 2776050,
+   "speaker": "chantastic",
+   "old": "phanatic.io.",
+   "new": "phanatic.github.io.",
+   "source": "seed",
+   "reason": "Host repeating the domain given in the previous segment; the seed list has phanatic.github.io.",
+   "confidence": 0.9,
+   "model": "claude-sonnet-5-5",
+   "status": "applied",
+   "at": 0,
+   "replaced": [
+    "phanatic.io."
+   ],
+   "tokens": [
+    "phanatic.github.io."
+   ],
+   "segmentBefore": "phanatic.io. Uh, I love— I, I have to say, when I was, um, when we were, we were chatting, I was like, I was like, I love this Phaniatic thing because I'm, I'm chantastic on like a bunch of things. I was like, Phaniatic, I love this. I love this idea of taking your name and then just kind of like moving it into, uh, some like kind of really excited version of your name.",
+   "overCorrection": {
+    "oldWords": [
+     "phanatic.io."
+    ],
+    "newWords": [
+     "phanatic.github.io."
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 106,
+   "ms": 2872120,
+   "speaker": "chantastic",
+   "old": "Speck,",
+   "new": "Spec,",
+   "source": "model-knowledge",
+   "reason": "The network is Spec, matching the spec.fm domain mentioned right after.",
+   "confidence": 0.7,
+   "model": "claude-sonnet-5-5",
+   "status": "applied",
+   "at": 118,
+   "replaced": [
+    "Speck,"
+   ],
+   "tokens": [
+    "Spec,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Thank you so much for listening to this episode of React Podcast. I definitely got more than I expected with this one. Thank you, Phani, for your terrific insights about software design. I'm still mulling over the ideas of facts and opinions and how to see the customer as part of the product team. Thanks to G2i for supporting this show. They would love nothing more than an opportunity to support you personally on your journey as a React developer. Go to g2i.co today and find remote career opportunities handpicked for your experience. This episode of React Podcast was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson. You can find React Podcast on Speck, a network to help designers and developers level up. Visit spec.fm to find other shows that will take you further in your career. Help us out by reviewing this show on iTunes. Your reviews help the show grow and help us ensure great guests and awesome content week to week. To join the discussion, visit reactpodcast.com/chat or follow us on Twitter @reactpodcast. I'm @chantastic. To stay out of the discussion but get updates, visit reactpodcast.com/news and sign up for emails. Thanks so much for giving us your attention. We'll be in your ears again next week.",
+   "overCorrection": {
+    "oldWords": [
+     "Speck,"
+    ],
+    "newWords": [
+     "Spec,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 138390,
+   "speaker": "chantastic",
+   "old": "GitHub package registry on",
+   "new": "GitHub Package Registry",
+   "source": "notes",
+   "reason": "Product name casing: GitHub Package Registry.",
+   "confidence": 0.7,
+   "model": "claude-sonnet-5-5",
+   "status": "rejected",
+   "why": "changes the word count (4 -> 3) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 0,
+   "ms": 30,
+   "speaker": "chantastic",
+   "old": "",
+   "new": "",
+   "source": "model-knowledge",
+   "reason": "",
+   "confidence": 0,
+   "model": "claude-sonnet-5-5",
+   "status": "rejected",
+   "why": "segment not in this chunk"
+  }
+ ],
+ "listens": [
+  {
+   "id": "2a1c67c4d9",
+   "segment": 43,
+   "ms": 1121643,
+   "time": "00:18:41",
+   "speaker": "Phani Raju",
+   "words": "SS-Deep/Context-Triggered-Piecewise-Hashing",
+   "note": "The tool is probably spelled 'ssdeep' (context triggered piecewise hashing). Check the spelling against the audio.",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "5f25d8f9df",
+   "segment": 43,
+   "ms": 1167294,
+   "time": "00:19:27",
+   "speaker": "Phani Raju",
+   "words": "Eventstream",
+   "note": "Likely the npm package 'event-stream'. This is a style or hyphenation choice, so it was not edited.",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "0e5737d2d0",
+   "segment": 38,
+   "ms": 1025784,
+   "time": "00:17:05",
+   "speaker": "chantastic",
+   "words": "Leftpad",
+   "note": "The npm package is usually written 'left-pad'. Left unchanged because the current spelling is acceptable.",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "36b3f6efae",
+   "segment": 101,
+   "ms": 2769077,
+   "time": "00:46:09",
+   "speaker": "Phani Raju",
+   "words": "@phana. N-I-R-A-J-U-Y-N.",
+   "note": "The Twitter handle and its spelled-out letters look garbled. It is probably a handle like @phanatic, but the correct spelling cannot be confirmed.",
+   "model": "claude-sonnet-5-5"
+  },
+  {
+   "id": "5532b06f6d",
+   "segment": 102,
+   "ms": 2783671,
+   "time": "00:46:23",
+   "speaker": "chantastic",
+   "words": "Phaniatic",
+   "note": "The spelling 'Phaniatic' may be meant as 'Phanatic', matching the domain and the wordplay with 'fanatical'. This is uncertain, so it was not changed.",
+   "model": "claude-sonnet-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T12:19:21.022Z",
+ "validation": {
+  "validator": "v3",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 93
+ },
+ "replay": {
+  "proposalKey": "176ba6e1de741c5506ac331648277492ed29631168e9d26ab5255acda196c3ce",
+  "from": "record",
+  "originalCostUsd": 0.0951,
+  "originalCreatedAt": "2026-11-30T11:33:21.267Z"
+ }
+}

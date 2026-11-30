@@ -1,0 +1,480 @@
+{
+ "stage": "B",
+ "slug": "1",
+ "version": 1,
+ "stageA": {
+  "providerId": "546bd99c-0458-4f6d-96bf-3ef31e1def25",
+  "fingerprint": "44f89763c4bf8f1cc31085933a594abdfe9dcc705c6f45b899f90eaf31827fc9",
+  "r2": "reactpodcast/transcripts/versions/1/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "994f3171e8b4cb2e1808a8b42407bebd149ada02a8925bc63d6e9ec8d7f42dca",
+ "seeds": [
+  "Michael Jackson",
+  "Nicolas Gallagher",
+  "Flipkart",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 1: React Native for web with Nicolas Gallagher\n\nEpisode notes:\nWelcome to the inaugural episode of The React Podcast. In this episode Michael Jackson talks with Nicolas Gallagher about his project React Native for Web, the React Native API, how Twitter's new mobile website is powered by React Native for Web, and more.\nFeaturing\nNicolas Gallagher — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nLinks\nReact Native for Web\nReact Native for Web is used by — Twitter ,\nMajor League Soccer ,\nFlipkart , Playstation, Uber, The\nTimes , React Native's\ndocumentation\nReact Native - Components and APIs\nTwitter Lite, React Native, and Progressive Web Apps by Nicolas Gallagher at ReactRally\n\nDescription:\nWelcome to the inaugural episode of The React Podcast. In this episode Michael Jackson talks with Nicolas Gallagher about his project React Native for Web, the React Native API, how Twitter's new mobile website is powered by React Native for Web, and more.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 15434,
+  "outputTokens": 1533,
+  "usd": 0.0924,
+  "basis": "observed (6 runs)"
+ },
+ "usage": {
+  "input": 20983,
+  "output": 3255,
+  "cacheRead": 0
+ },
+ "costUsd": 0.149,
+ "runMs": 50065,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "f08ac926-66f0-46c2-9d04-52d7544b0d59",
+   "ms": 9763,
+   "usage": {
+    "input": 7565,
+    "output": 643,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "f8bfb676-6a4b-40ad-b2b0-d75106d83142",
+   "ms": 20477,
+   "usage": {
+    "input": 8147,
+    "output": 1624,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 10,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "18c9196b-31f5-4df8-b62c-607a6fd8d84a",
+   "ms": 13033,
+   "usage": {
+    "input": 5271,
+    "output": 988,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 201481,
+   "speaker": "Nicolas Gallagher",
+   "old": "Twiddle",
+   "new": "Twitter",
+   "source": "notes",
+   "reason": "Misrecognition of the product name Twitter Lite, mentioned in the notes.",
+   "confidence": 0.92,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "Twiddle"
+   ],
+   "tokens": [
+    "Twitter"
+   ],
+   "segmentBefore": "Well, it was um it was still quite early on in the process of building what became Twiddle Lite. So we we were and then maybe a few months into uh rewriting everything in React again. And uh and so understanding that you have common UI patterns that you want to implement. So when you're building like literally hundreds of components in quick succession, you start to see the things that you're doing over and over again and relying on Flexbox, predominantly relying on uh columns in Flexbox rather than rows, which is the default on the web. Um wanting to do more at runtime in terms of dynamic adjustments to styles or to components and not using something like media queries, but rather like understanding, um, what does this component look like on the screen, you know, whether it's dimensions, what's currently going on. And in response to that, you might make some changes like, oh, I understand that my component is is beyond this certain width, and so now I know that my design should be adjusted to change the layout or introduce a new piece of, a new piece of UI to that component. And so kind of coming across all these problems, as soon as I saw React Native, um I was like, oh, this is, uh these are kind of abstractions that solve those problems. So I was experiencing a lot of, of, um yeah, problems or thinking, oh, why am I kind of redoing this work over and over? And when I saw React Native, just because I was in a similar problem space of effectively how do you build, um, high-performance, like, uh great web apps, how do you make it so that way any developer on the team can kind of build like a good touch interaction, for example. When I saw React Native, I was like, oh, they've already they've already done all this work. Um and even now I'm still constantly um surprised or impressed, perhaps is a better word, with the way that um things fall out of the React Native API. Um in particular, StyleSheet, I'm just constantly kind of going back to it and thinking, wow, this it really is well-designed um abstraction uh in terms of the people who worked on it. They understood in my opinion, they understood very well a lot of the problems that you experience as a as a UI engineering team. Um and it's no surprise, obviously, because Facebook has some exceptional people working on these problems. But but yeah, I'm just still— uh and like the the the forethought and the uh clarity of understanding about how uh web and the issues with styling around web go. Um yeah, constantly still impressed with that. So I think",
+   "overCorrection": {
+    "oldWords": [
+     "Twiddle"
+    ],
+    "newWords": [
+     "Twitter"
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 17,
+   "ms": 817539,
+   "speaker": "Nicolas Gallagher",
+   "old": "of Twilio,",
+   "new": "of Twitter,",
+   "source": "notes",
+   "reason": "Speaker works at Twitter and describes the Twitter DM app; 'Twilio' is a misrecognition.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 28,
+   "replaced": [
+    "of",
+    "Twilio,"
+   ],
+   "tokens": [
+    "of",
+    "Twitter,"
+   ],
+   "segmentBefore": "yeah, we, we did some prototypes with that, um, maybe like a year, year and a half ago. Um, someone on the team took, uh, the DM section of Twilio, and, uh, at the time it was built with, uh, still styled with CSS modules, but all of our primitives were Vue and Text. So they ported the styles over and, uh, and made an iOS app that was basically like a DM app. Twitter DM app for iOS using React Native. So, um, so yeah, the step, the bridge between the two is relatively small.",
+   "overCorrection": {
+    "oldWords": [
+     "Twilio,"
+    ],
+    "newWords": [
+     "Twitter,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 17,
+   "ms": 824910,
+   "speaker": "Nicolas Gallagher",
+   "old": "Vue",
+   "new": "View",
+   "source": "model-knowledge",
+   "reason": "React Native primitives are View and Text, not the Vue framework.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 51,
+   "replaced": [
+    "Vue"
+   ],
+   "tokens": [
+    "View"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "yeah, we, we did some prototypes with that, um, maybe like a year, year and a half ago. Um, someone on the team took, uh, the DM section of Twitter, and, uh, at the time it was built with, uh, still styled with CSS modules, but all of our primitives were Vue and Text. So they ported the styles over and, uh, and made an iOS app that was basically like a DM app. Twitter DM app for iOS using React Native. So, um, so yeah, the step, the bridge between the two is relatively small.",
+   "overCorrection": {
+    "oldWords": [
+     "Vue"
+    ],
+    "newWords": [
+     "View"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 40,
+   "ms": 1963560,
+   "speaker": "Michael Jackson",
+   "old": "Nicholas?",
+   "new": "Nicolas?",
+   "source": "notes",
+   "reason": "The guest's name is spelled Nicolas.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 134,
+   "replaced": [
+    "Nicholas?"
+   ],
+   "tokens": [
+    "Nicolas?"
+   ],
+   "segmentBefore": "Awesome. Well, thank you uh so much for for taking the time to to you know be on the on the uh podcast today. Um I don't I don't want to take too much of your time. You are um I think you are dead on with a lot of the stuff you've been uh we've been you know saying both today and both in in conference talks and things that I've heard you give in the past. Um I think the the React Native web project is is super, super interesting. I think you're you know you're thinking about all the right things. Um so I would encourage you know anybody who's listening, Uh, who wants to give it a shot? Um, what is it, just on your personal GitHub, is that right, Nicholas?",
+   "overCorrection": {
+    "oldWords": [
+     "Nicholas?"
+    ],
+    "newWords": [
+     "Nicolas?"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 42,
+   "ms": 1977217,
+   "speaker": "Michael Jackson",
+   "old": "Vue,",
+   "new": "View,",
+   "source": "model-knowledge",
+   "reason": "React Native exports a View component, not Vue.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 34,
+   "replaced": [
+    "Vue,"
+   ],
+   "tokens": [
+    "View,"
+   ],
+   "segmentBefore": "Yep, so Nicholas, uh, React Native Web, go ahead and give it a shot. I believe it's actually in, uh, in create-react-app, isn't it? So I could import something from React, I could import Vue, for example, from React Native and get React Native Web, right?",
+   "overCorrection": {
+    "oldWords": [
+     "Vue,"
+    ],
+    "newWords": [
+     "View,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "Glamour. I said",
+   "new": "Glamor. I said",
+   "source": "model-knowledge",
+   "reason": "Sunil Pai's CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "old text does not match the segment exactly"
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "when is Glamour gonna",
+   "new": "when is Glamor gonna",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour project and",
+   "new": "the Glamor project and",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour project, you",
+   "new": "the Glamor project, you",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour uh API",
+   "new": "the Glamor uh API",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour API.",
+   "new": "the Glamor API.",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "make Glamour the",
+   "new": "make Glamor the",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1280120,
+   "speaker": "Michael Jackson",
+   "old": "use Glamour,",
+   "new": "use Glamor,",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 35,
+   "ms": 1569334,
+   "speaker": "Nicolas Gallagher",
+   "old": "Glamour",
+   "new": "Glamor",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 1401800,
+   "speaker": "Nicolas Gallagher",
+   "old": "the styled prop,",
+   "new": "the style prop,",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; context is consistently about the style prop.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 39,
+   "ms": 1695930,
+   "speaker": "Nicolas Gallagher",
+   "old": "React ⟦XP⟧",
+   "new": "ReactXP",
+   "source": "model-knowledge",
+   "reason": "Microsoft's cross-platform library is named ReactXP.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 42,
+   "ms": 1966360,
+   "speaker": "Michael Jackson",
+   "old": "Nicholas,",
+   "new": "necolas,",
+   "source": "model-knowledge",
+   "reason": "The repo path is likely necolas/react-native-web, the guest's GitHub handle.",
+   "confidence": 0.55,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.55)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "33ac71abe5",
+   "segment": 0,
+   "ms": 57090,
+   "time": "00:00:57",
+   "speaker": "Michael Jackson",
+   "words": "React Native And so",
+   "note": "Likely 'React Native Web.' but low confidence; check audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e9d0905745",
+   "segment": 4,
+   "ms": 86276,
+   "time": "00:01:26",
+   "speaker": "Michael Jackson",
+   "words": "about a and a half",
+   "note": "Probably 'a year and a half'; a word may be missing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "86c7d37d2e",
+   "segment": 19,
+   "ms": 962993,
+   "time": "00:16:02",
+   "speaker": "Nicolas Gallagher",
+   "words": "getBoundedClientRect",
+   "note": "DOM API is getBoundingClientRect; unclear if misrecognised or misspoken.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fb89435bd6",
+   "segment": 39,
+   "ms": 1695930,
+   "time": "00:28:15",
+   "speaker": "Nicolas Gallagher",
+   "words": "React Native and Svelte ⟦create⟧",
+   "note": "May be 'React Native's StyleSheet.create' rather than Svelte; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d0d2791136",
+   "segment": 39,
+   "ms": 1695930,
+   "time": "00:28:15",
+   "speaker": "Nicolas Gallagher",
+   "words": "full ⟦opaqueness⟧ ⟦with⟧ CSS",
+   "note": "Probably 'full expressiveness of CSS', echoing the earlier phrase; low confidence.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:26:58.614Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}

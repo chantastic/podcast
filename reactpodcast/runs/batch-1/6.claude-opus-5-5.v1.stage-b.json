@@ -1,0 +1,606 @@
+{
+ "stage": "B",
+ "slug": "6",
+ "version": 1,
+ "stageA": {
+  "providerId": "6a5e5771-f06d-4063-9bd9-593e84dda523",
+  "fingerprint": "4965e59c49cf4d79562fb5ec4261e0dc46f57ac770997ee93d04a754038632df",
+  "r2": "reactpodcast/transcripts/versions/6/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "821586a8218bedcb62350ab7b69b73a7264707c922790016c00b2d0b9ce58fe2",
+ "seeds": [
+  "Michael Jackson",
+  "Andrew Clark",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 6: Async React with Andrew Clark\n\nEpisode notes:\nAndrew Clark is a developer on the React core team at Facebook who has been working on asynchronous rendering. In this episode we do a deep dive on some of the decisions behind the implementation of async mode in React 16 as well as talk about how applications can benefit from using it.\nFeaturing\nAndrew Clark — Twitter , GitHub\nMichael Jackson — Twitter , GitHub , Website\nLinks\nPreview of Async Features in React 16\nreact-basic - core concepts of React\nUpdate on Async Rendering in React\n\nDescription:\nAndrew Clark is a developer on the React core team at Facebook who has been working on asynchronous rendering. In this episode we do a deep dive on some of the decisions behind the implementation of async mode in React 16 as well as talk about how applications can benefit from using it.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19840,
+  "outputTokens": 2092,
+  "usd": 0.1212,
+  "basis": "observed (11 runs)"
+ },
+ "usage": {
+  "input": 27126,
+  "output": 2574,
+  "cacheRead": 0
+ },
+ "costUsd": 0.16,
+ "runMs": 42128,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "27f8d86d-dc13-4e28-b563-4cee1f090aff",
+   "ms": 5991,
+   "usage": {
+    "input": 7943,
+    "output": 415,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "41c867bd-c17f-4930-8fd2-6b75b5fbfe1b",
+   "ms": 4729,
+   "usage": {
+    "input": 7845,
+    "output": 282,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "37d5f6f0-5516-4db3-8971-1679a9b21906",
+   "ms": 11514,
+   "usage": {
+    "input": 8176,
+    "output": 810,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "e8a222e9-a6fa-449d-9d9b-57b7c4b2ecae",
+   "ms": 13525,
+   "usage": {
+    "input": 3162,
+    "output": 1067,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 8,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 8,
+   "ms": 96180,
+   "speaker": "Michael Jackson",
+   "old": "Flarny,",
+   "new": "Flarnie,",
+   "source": "model-knowledge",
+   "reason": "React team member Flarnie Marchan.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Flarny,"
+   ],
+   "tokens": [
+    "Flarnie,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "7 people. Let me see if I can name them all. There's you, there's Sophie, there's Brian, there's Sebastian, there's Flarny, um, there's Dan, and there's Dom.",
+   "overCorrection": {
+    "oldWords": [
+     "Flarny,"
+    ],
+    "newWords": [
+     "Flarnie,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 39,
+   "ms": 567183,
+   "speaker": "Andrew Clark",
+   "old": "Sebastien just",
+   "new": "Sebastian just",
+   "source": "model-knowledge",
+   "reason": "Sebastian Markbåge, spelled Sebastian elsewhere in the transcript.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 121,
+   "replaced": [
+    "Sebastien",
+    "just"
+   ],
+   "tokens": [
+    "Sebastian",
+    "just"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Uh, well, I've learned to not to never like out of hand dismiss anything. Um, so my initial reaction, usually when this when we're, so it wasn't just like out of the blue one day we're like, hey, what if we threw a promise? It's like all of the criticisms that people, uh, or all the alternative APIs that we get people suggesting on Twitter or like on GitHub when when they're thinking about Suspense, uh, I haven't seen one that we didn't already consider. Uh, so, uh, throwing the promise thing was not like the first thing we considered. There's like a bunch of other ideas that we had, they all had various problems, and then eventually, um, you know, Sebastien just has the thought, well, what if we just throw? Like, maybe that will solve all of our problems. So then you sit there and you think, okay, I have a visceral reaction that that's bad because of all of these years of best practices and dogma that we have like built up, which are like those, you know, best practices are useful, like you want those, uh, and they're valuable to have, but, um, in a moment like this, you have to learn how to separate or how to figure out and critically evaluate like why that best practice exists and maybe the trade-off of uh abandoning that and going with and uh yeah, abandoning that best practice is is worth it in the end. Because like, you know, throwing throwing in the render- uh I feel like maybe we're losing some context. So uh for people who don't know what Suspense is, hopefully if you haven't like watched Dan's um presentation, just like hit pause on this uh podcast and maybe go like go watch it.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 41,
+   "ms": 730107,
+   "speaker": "Andrew Clark",
+   "old": "Sebastien talked",
+   "new": "Sebastian talked",
+   "source": "model-knowledge",
+   "reason": "Sebastian Markbåge, spelled Sebastian elsewhere in the transcript.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 132,
+   "replaced": [
+    "Sebastien",
+    "talked"
+   ],
+   "tokens": [
+    "Sebastian",
+    "talked"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "I would really recommend anyone who hasn't seen Dan's presentation to go and watch it uh and then maybe come back to this conversation because um I found when I as I've like explained this to other people and uh like here at Facebook even, uh that the abstract explanation, like even if the pieces, like you can follow along to each of the pieces, you really need to see the actual thing and ideally like even play with the with the actual code to really get a grasp for it. Uh I know we we haven't like published this for real yet. Um the reason I was really excited about Dan's presentation is we were finally able to take something we've really been talking about for like over a year, like Sebastien talked about all of these ideas behind Suspense. He talked about the like the motivations for it at the last React Conf. Um so really, Dan's presentation wasn't revealing anything totally new necessarily in terms of like what we were working on. It was just showing a more realized um like example of how it can look in practice.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 65,
+   "ms": 2218852,
+   "speaker": "Andrew Clark",
+   "old": "⟦walk,⟧",
+   "new": "Walke,",
+   "source": "model-knowledge",
+   "reason": "React's creator is Jordan Walke; the surname was misheard as 'walk'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 368,
+   "replaced": [
+    "walk,"
+   ],
+   "tokens": [
+    "Walke,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Uh well, so uh I guess what I want to say is um you don't necessarily need async for Suspense, it's just async makes it a lot nicer, right? And you don't necessarily need Fiber for asynchronous rendering. There are like other React-like frameworks out there that use different, slightly different models for how to do async, like um uh Litho on Android uses kind of like a- it has async. A lot of these like native frameworks that do async- because the native frameworks are just inherently, I guess, have always been better at async because they have a little more freedom because they have different threads and they have different constraints than the web does, where everything is basically just on one big thread. So like these other React clones for Android and iOS have had different async models for a while. React Native uh which is React, right, it has a completely different threading model than React DOM does, for instance. Um, so anyway, the the point is uh just that there's not only there's not just one way to do async. Like Fiber is probably very heavily uh in uh influenced by the constraints of the DOM and the fact that we kind of need cooperative multitasking uh and in order to uh achieve uh in order to get anything done on the DOM uh and do async rendering on the DOM today. Um so but uh yeah, so to answer to go back to actually answer your question, uh Fiber, the whole point of Fiber was to do async rendering and to uh solve the problem, um originally to solve the problem of like too much CPU work. Uh if you have like a bunch of CPU work, you don't want it to block the main thread, uh and you get some concurrency so that like uh if you have a a large React, low priority React update, it doesn't end up blocking um some higher priority thing. So basically the first part of Dan's presentation where he showed the like the little radar thing. That that was kind of the original main problem space that we were focusing on. But Jordan Jordan walk, who created React, um his uh Fiber was based very heavily on a demo that Jordan created um called uh React Metal. And it wasn't it was totally just like experimental. It wasn't uh written with the intent of like replacing React. Uh it was like written in, I think it was written in like OCaml or something and it was Like it didn't even use the DOM and it like it was like uh yeah, it was like it was very like low uh I think it rendered to GL or something. Um but uh he he built a prototype that was very similar in a lot of ways to what it would eventually become Fiber. And the whole idea was like uh was to solve this CPU-bound work case. Um but Jordan, at the time, he had this intuition that like if you solved all these problems for CPU, for the CPU-bound case, they would probably also end up translating to the I/O-bound case. So that's why Dan in his presentation had this uh had that slide where he's saying like, you know, these are really all the same problem. If you solve it for one, uh you can map the same solution onto the other. Um so uh we had this idea for some what would eventually become Suspense. We had this abstract idea of of kind of how it should work like, you know, a year and a half ago. We didn't know all the details, but we knew something that like we want to be able to block React from committing until like everything is resolved. Um there were a ton of like unanswered questions, um and it wasn't really until last like December that the last piece kind of snapped into place. Um but we had the general idea of how it should work. Uh and then you know uh we got to a point in the last few months where we had enough uh of a full story that we could show it off. So that's uh and we're get I think we're getting pretty close to being able to, now that 16.3 is out, to getting some version of this out to you know uh products developers and library authors and people at Facebook and people externally.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 61,
+   "ms": 1851559,
+   "speaker": "Andrew Clark",
+   "old": "Sebastien has",
+   "new": "Sebastian has",
+   "source": "model-knowledge",
+   "reason": "React core team member Sebastian Markbåge spells his name 'Sebastian'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 1,
+   "replaced": [
+    "Sebastien",
+    "has"
+   ],
+   "tokens": [
+    "Sebastian",
+    "has"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, Sebastien has this really cool repo that he made, I think it was like 2016, like right around the time he was starting like the first commits on what became React Fiber. He has this repo called React Basic, I believe. And uh I think it's a cool document for anyone to read. Uh and what it is, is it's uh in Sebastien's own words, like a description of the conceptual model of React, um as at least as Sebastien saw it at the time. Uh I've read it recently and it still seems to hold up pretty well. Um and uh I remember reading that and I didn't understand everything. Completely the first time. But um I think it's really useful to have like a conceptual model that is stripped from any implementation implementation details or code that you can go back to over and over again, because it helps you clarify like what things are inherent to what the problem you're trying to solve and what things just like kind of accidentally happened over the years as you like uh made this mistake or added this edge case or-",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 61,
+   "ms": 1871810,
+   "speaker": "Andrew Clark",
+   "old": "Sebastien's",
+   "new": "Sebastian's",
+   "source": "model-knowledge",
+   "reason": "React core team member Sebastian Markbåge spells his name 'Sebastian'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 63,
+   "replaced": [
+    "Sebastien's"
+   ],
+   "tokens": [
+    "Sebastian's"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, Sebastian has this really cool repo that he made, I think it was like 2016, like right around the time he was starting like the first commits on what became React Fiber. He has this repo called React Basic, I believe. And uh I think it's a cool document for anyone to read. Uh and what it is, is it's uh in Sebastien's own words, like a description of the conceptual model of React, um as at least as Sebastien saw it at the time. Uh I've read it recently and it still seems to hold up pretty well. Um and uh I remember reading that and I didn't understand everything. Completely the first time. But um I think it's really useful to have like a conceptual model that is stripped from any implementation implementation details or code that you can go back to over and over again, because it helps you clarify like what things are inherent to what the problem you're trying to solve and what things just like kind of accidentally happened over the years as you like uh made this mistake or added this edge case or-",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien's"
+    ],
+    "newWords": [
+     "Sebastian's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 61,
+   "ms": 1880282,
+   "speaker": "Andrew Clark",
+   "old": "Sebastien saw",
+   "new": "Sebastian saw",
+   "source": "model-knowledge",
+   "reason": "React core team member Sebastian Markbåge spells his name 'Sebastian'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 80,
+   "replaced": [
+    "Sebastien",
+    "saw"
+   ],
+   "tokens": [
+    "Sebastian",
+    "saw"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, Sebastian has this really cool repo that he made, I think it was like 2016, like right around the time he was starting like the first commits on what became React Fiber. He has this repo called React Basic, I believe. And uh I think it's a cool document for anyone to read. Uh and what it is, is it's uh in Sebastian's own words, like a description of the conceptual model of React, um as at least as Sebastien saw it at the time. Uh I've read it recently and it still seems to hold up pretty well. Um and uh I remember reading that and I didn't understand everything. Completely the first time. But um I think it's really useful to have like a conceptual model that is stripped from any implementation implementation details or code that you can go back to over and over again, because it helps you clarify like what things are inherent to what the problem you're trying to solve and what things just like kind of accidentally happened over the years as you like uh made this mistake or added this edge case or-",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 79,
+   "ms": 2624328,
+   "speaker": "Andrew Clark",
+   "old": "uh Flarnia. I",
+   "new": "uh Flarnie. I",
+   "source": "model-knowledge",
+   "reason": "React team member Flarnie Marchan misrecognised.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 28,
+   "replaced": [
+    "uh",
+    "Flarnia.",
+    "I"
+   ],
+   "tokens": [
+    "uh",
+    "Flarnie.",
+    "I"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Uh well, I think that it'd be cool if you just, you know, went through the whole React team. That would be cool. Um especially, uh I think uh Flarnia. I think it'd be cool to get Flarnia. I haven't asked her yet, but",
+   "overCorrection": {
+    "oldWords": [
+     "Flarnia."
+    ],
+    "newWords": [
+     "Flarnie."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 79,
+   "ms": 2625732,
+   "speaker": "Andrew Clark",
+   "old": "get Flarnia.",
+   "new": "get Flarnie.",
+   "source": "model-knowledge",
+   "reason": "React team member Flarnie Marchan misrecognised.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 36,
+   "replaced": [
+    "get",
+    "Flarnia."
+   ],
+   "tokens": [
+    "get",
+    "Flarnie."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Uh well, I think that it'd be cool if you just, you know, went through the whole React team. That would be cool. Um especially, uh I think uh Flarnie. I think it'd be cool to get Flarnia. I haven't asked her yet, but",
+   "overCorrection": {
+    "oldWords": [
+     "Flarnia."
+    ],
+    "newWords": [
+     "Flarnie."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 81,
+   "ms": 2666444,
+   "speaker": "Andrew Clark",
+   "old": "Flarni would",
+   "new": "Flarnie would",
+   "source": "model-knowledge",
+   "reason": "React team member Flarnie Marchan misspelled.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 85,
+   "replaced": [
+    "Flarni",
+    "would"
+   ],
+   "tokens": [
+    "Flarnie",
+    "would"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, there are also some, you know, we're kind of busy. So yeah, I've resisted being on any podcast for a while just because I wanted to like ship this stuff first. Um so like I haven't done any conference talks or anything in in months. But uh yeah, but like we're getting close enough and people, you know, cat's already out of the bag with Dan's presentation. So, you know, yeah, let's just talk about it. It'd be fun. Um but yeah, I think Flarni would be a good one. She she does. A lot of work on React, um, but it isn't quite as like visible all the time, you know. There's a lot of people here at Facebook and on the React team that do doing some really cool work, and not all of it gets like into the tweets and the blog posts and the, and the, uh, you know, the public-facing stuff. So I think it'd be cool to have Flarni on.",
+   "overCorrection": {
+    "oldWords": [
+     "Flarni"
+    ],
+    "newWords": [
+     "Flarnie"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 81,
+   "ms": 2684018,
+   "speaker": "Andrew Clark",
+   "old": "have Flarni on.",
+   "new": "have Flarnie on.",
+   "source": "model-knowledge",
+   "reason": "React team member Flarnie Marchan misspelled.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 164,
+   "replaced": [
+    "have",
+    "Flarni",
+    "on."
+   ],
+   "tokens": [
+    "have",
+    "Flarnie",
+    "on."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, there are also some, you know, we're kind of busy. So yeah, I've resisted being on any podcast for a while just because I wanted to like ship this stuff first. Um so like I haven't done any conference talks or anything in in months. But uh yeah, but like we're getting close enough and people, you know, cat's already out of the bag with Dan's presentation. So, you know, yeah, let's just talk about it. It'd be fun. Um but yeah, I think Flarnie would be a good one. She she does. A lot of work on React, um, but it isn't quite as like visible all the time, you know. There's a lot of people here at Facebook and on the React team that do doing some really cool work, and not all of it gets like into the tweets and the blog posts and the, and the, uh, you know, the public-facing stuff. So I think it'd be cool to have Flarni on.",
+   "overCorrection": {
+    "oldWords": [
+     "Flarni"
+    ],
+    "newWords": [
+     "Flarnie"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 82,
+   "ms": 2684730,
+   "speaker": "Michael Jackson",
+   "old": "Flarni,",
+   "new": "Flarnie,",
+   "source": "model-knowledge",
+   "reason": "React team member Flarnie Marchan misspelled.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 0,
+   "replaced": [
+    "Flarni,"
+   ],
+   "tokens": [
+    "Flarnie,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Flarni, actually, didn't she head up the, um, the rewrite of reactjs.org? Or the, the— not rewrite, but the—",
+   "overCorrection": {
+    "oldWords": [
+     "Flarni,"
+    ],
+    "newWords": [
+     "Flarnie,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 84,
+   "ms": 2722903,
+   "speaker": "Michael Jackson",
+   "old": "@acdlight.",
+   "new": "@acdlite.",
+   "source": "model-knowledge",
+   "reason": "Andrew Clark's handle is @acdlite.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "@acdlight."
+   ],
+   "tokens": [
+    "@acdlite."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, thank you so much, everybody. Andrew Clark, ACDL. Light on Twitter and, and on GitHub, I believe. @acdlight. Um, and thank you so much for joining us today, and I'm sure I will see you around soon.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 83,
+   "ms": 2691848,
+   "speaker": "Andrew Clark",
+   "old": "Flan is",
+   "new": "Flarnie is",
+   "source": "model-knowledge",
+   "reason": "Refers to Flarnie, discussed as working on Relay integration.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 3,
+   "segment": 84,
+   "ms": 2715655,
+   "speaker": "Michael Jackson",
+   "old": "ACDL. Light",
+   "new": "@acdlite",
+   "source": "model-knowledge",
+   "reason": "Andrew Clark's handle @acdlite split by recogniser.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  }
+ ],
+ "listens": [
+  {
+   "id": "22ba106063",
+   "segment": 55,
+   "ms": 1393284,
+   "time": "00:23:13",
+   "speaker": "Andrew Clark",
+   "words": "AirHandling,",
+   "note": "Likely 'error handling'. Not edited because the fix would change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "eb52504cee",
+   "segment": 45,
+   "ms": 964510,
+   "time": "00:16:04",
+   "speaker": "Andrew Clark",
+   "words": "upstates",
+   "note": "Likely 'updates'. Not marked low-confidence, so left unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8411735a0e",
+   "segment": 67,
+   "ms": 2384530,
+   "time": "00:39:44",
+   "speaker": "Andrew Clark",
+   "words": "React Data team",
+   "note": "This may be a misrecognised team name, possibly Relay. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9286cc160f",
+   "segment": 65,
+   "ms": 2095390,
+   "time": "00:34:55",
+   "speaker": "Andrew Clark",
+   "words": "React Metal",
+   "note": "Confirm the name of Jordan Walke's prototype.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5e4c30baed",
+   "segment": 83,
+   "ms": 2700780,
+   "time": "00:45:00",
+   "speaker": "Andrew Clark",
+   "words": "Flan is",
+   "note": "Likely 'Flarnie is' but low confidence audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T16:32:24.043Z",
+ "validation": {
+  "validator": "v5",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ }
+}
