@@ -1,0 +1,238 @@
+{
+ "stage": "B",
+ "slug": "12",
+ "version": 1,
+ "stageA": {
+  "providerId": "0b26993d-803b-4a3f-9deb-be9598138a26",
+  "fingerprint": "49c6789c0270c48e8c3d1967bd64cb47b713cab0de815f8c6b6f1eeea2e2401b",
+  "r2": "reactpodcast/transcripts/versions/12/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "f42fe0878779dc20c8c48a53df7130d4c9b4f1b6217a7197a4101761ec183e9e",
+ "seeds": [
+  "Michael Jackson",
+  "chantastic",
+  "Michael Chan",
+  "Sara Vieira",
+  "Awesome Talks",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 12: Coming to React with Sara Vieira\n\nEpisode notes:\nSara Vieira is easily one of the most entertaining people we've ever had on this show. She has been working with React over the past few years and has recently been traveling around Europe and giving free workshops on React in London and at React Finland.\nFeaturing\nSara Vieira — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nMake Frontend Shit Again\nAwesome Talks\nThe destructured horse!\n\nDescription:\nSara Vieira is easily one of the most entertaining people we've ever had on this show. She has been working with React over the past few years and has recently been traveling around Europe and giving free workshops on React in London and at React Finland.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23532,
+  "outputTokens": 2824,
+  "usd": 0.1506,
+  "basis": "observed (17 runs)"
+ },
+ "usage": {
+  "input": 34426,
+  "output": 1968,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1771,
+ "runMs": 35055,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "c7aa40fe-52fc-42d1-8c1e-1d7bc37a4391",
+   "ms": 7417,
+   "usage": {
+    "input": 8821,
+    "output": 517,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "1d4b6426-80e6-40aa-9f23-3c56752237d5",
+   "ms": 9569,
+   "usage": {
+    "input": 8819,
+    "output": 704,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "8bc7ebb1-4f28-4806-9189-c350e22e15d3",
+   "ms": 4751,
+   "usage": {
+    "input": 8602,
+    "output": 272,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "02851fa5-116a-4d67-b517-d0197938558a",
+   "ms": 7162,
+   "usage": {
+    "input": 8184,
+    "output": 475,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 90,
+   "ms": 851105,
+   "speaker": "chantastic",
+   "old": "TanJS? Was",
+   "new": "CanJS? Was",
+   "source": "model-knowledge",
+   "reason": "CanJS is a real JavaScript framework of that era; 'TanJS' is not.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 90,
+   "ms": 851105,
+   "speaker": "chantastic",
+   "old": "it TanJS?",
+   "new": "it CanJS?",
+   "source": "model-knowledge",
+   "reason": "CanJS is a real JavaScript framework of that era; 'TanJS' is not.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 1,
+   "segment": 164,
+   "ms": 1675360,
+   "speaker": "Sara Vieira",
+   "old": "FreeCodeCamp",
+   "new": "freeCodeCamp",
+   "source": "model-knowledge",
+   "reason": "The organisation officially styles its name as freeCodeCamp.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 3,
+   "segment": 314,
+   "ms": 3276980,
+   "speaker": "Sara Vieira",
+   "old": "and shame.",
+   "new": "in shame.",
+   "source": "model-knowledge",
+   "reason": "Idiom \"hang your head in shame\"; low-confidence \"and\" misheard.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a9db3c526f",
+   "segment": 90,
+   "ms": 851105,
+   "time": "00:14:11",
+   "speaker": "chantastic",
+   "words": "TanJS",
+   "note": "Likely the framework CanJS; confirm by audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d02acc816a",
+   "segment": 105,
+   "ms": 1206380,
+   "time": "00:20:06",
+   "speaker": "Michael Jackson",
+   "words": "React Iceland",
+   "note": "Dan Abramov's async React talk was given at JSConf Iceland. Check whether the speaker said 'JSConf Iceland' or actually said 'React Iceland'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2c181cc5f1",
+   "segment": 104,
+   "ms": 1166668,
+   "time": "00:19:26",
+   "speaker": "Sara Vieira",
+   "words": "GraphiQL",
+   "note": "This could be 'Graphcool', the GraphQL backend service, since she describes creating something and using it on the front end. It could also be 'GraphQL'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "972a09b9b0",
+   "segment": 111,
+   "ms": 1224560,
+   "time": "00:20:24",
+   "speaker": "Michael Jackson",
+   "words": "GraphiQL app",
+   "note": "This is probably 'GraphQL app' or 'Graphcool app'. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7a2558a95a",
+   "segment": 288,
+   "ms": 3132210,
+   "time": "00:52:12",
+   "speaker": "Sara Vieira",
+   "words": "Karl.",
+   "note": "Name of collaborator on speakers list is uncertain; verify spelling/identity.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6c262bf7b2",
+   "segment": 272,
+   "ms": 2984150,
+   "time": "00:49:44",
+   "speaker": "Sara Vieira",
+   "words": "awesometechtalks.party.",
+   "note": "Site is later stated to be AwesomeTalks.party; check whether speaker actually said 'tech' here.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T18:40:42.027Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

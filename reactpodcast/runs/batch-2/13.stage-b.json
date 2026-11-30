@@ -1,0 +1,371 @@
+{
+ "stage": "B",
+ "slug": "13",
+ "version": 1,
+ "stageA": {
+  "providerId": "a5ff4829-d0b2-474d-8d1b-12a2a181d756",
+  "fingerprint": "f820ae02ab7ca3924cdb2c979c4921078f70b52e1d5bf8e6aa43e33e25978a6f",
+  "r2": "reactpodcast/transcripts/versions/13/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "b5d28811921765107702bfb0a9610fb3ff33ae9f616c8ba2a096602cddb262b2",
+ "seeds": [
+  "Michael Jackson",
+  "chantastic",
+  "Michael Chan",
+  "Kurt Kemple",
+  "NODESOURCE",
+  "GraphQL NYC",
+  "Lona",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 13: Gatsby and GraphQL with Kurt Kemple\n\nEpisode notes:\nMichael, Michael, and Kurt talk Gatsby, GraphQL, debugging Node, gaining buy-in on big teams, and the future of Gatsby.\nFeaturing\nKurt Kemple — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nImplementing GraphQL at Major League Soccer\nNODESOURCE\n5 things they don't want you to know about React-Apollo\nGraphQL NYC\nI'm fucking depressed, but it's going to be okay\nUp and Running with Universal Components\nLona Tools for building design systems and using them to generate cross-platform UI code, Sketch files, and other artifacts.\n\nDescription:\nMichael, Michael, and Kurt talk Gatsby, GraphQL, debugging Node, and gaining buy-in on big teams.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19961,
+  "outputTokens": 2348,
+  "usd": 0.1268,
+  "basis": "observed (18 runs)"
+ },
+ "usage": {
+  "input": 28341,
+  "output": 1850,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1504,
+ "runMs": 34046,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "2d9ad3ab-0e8a-4680-872c-c32d8b935748",
+   "ms": 3509,
+   "usage": {
+    "input": 7612,
+    "output": 185,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "3efb5ee7-09c6-4681-9046-2755a79c871f",
+   "ms": 8998,
+   "usage": {
+    "input": 8436,
+    "output": 646,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "9380a3f5-30e2-4dca-b19c-1d854a905a25",
+   "ms": 10242,
+   "usage": {
+    "input": 7983,
+    "output": 702,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "2bf05e7a-ae6c-4e25-943e-7ef1576275be",
+   "ms": 5228,
+   "usage": {
+    "input": 4310,
+    "output": 317,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 965000,
+   "speaker": "Kurt Kemple",
+   "old": "Aaron",
+   "new": "Eran",
+   "source": "model-knowledge",
+   "reason": "Eran Hammer, who led Walmart's move to Node, is meant.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 195,
+   "replaced": [
+    "Aaron"
+   ],
+   "tokens": [
+    "Eran"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, sure. Yeah, so uh this is actually a little more um on the backend, but still an interesting story nonetheless. Um but yeah, after building out that uh API gateway, um I I just learned a lot of neat little patterns. And and like it just really clicked for me, the expressiveness uh of like uh Apollo or other other really GraphQL clients and how they let you uh treat the data management almost essentially as like part of the UI in a way, which is weird and and some people dislike, but I kind of like. Um but not to digress too much, but yeah, so to jump on this, uh um you know, any any technology is new and uh you know, that is new and that you don't have a lot of experience and you have to uh know that uh there could be potential issues, right? And so, like, number one, having an environment where failure is okay and like not looked down on is important. Uh, and then the second thing is just uh being able to quickly work through issues. So I don't know if you're familiar with Aaron Hammer. Um, yeah, absolutely. Yeah. Okay. Yeah, yeah. So yeah, you know, um, responsible for getting Walmart uh onto Node. And as an early adopter, you know, he said something that resonated with me. You know, you know, if you want to like move faster and stuff, you can do that. And this is like paraphrasing, it's not an exact quote. Um, but like to do that, you have to be on the bleeding edge. But if you're on the bleeding edge, you have to understand that like you may hit issues, uh, and you have to either like work through them or like be willing to support the people who can work through them. Uh, and yeah, I successfully hit one of those issues. Uh, so Major League Soccer has uh uh this big event, what they call a tentpole event, uh which is decision day. And on decision day, it's actually two days, oddly enough, not uh not just one. But on the first Sunday, half the teams play each other at one time, and then half the teams in the league, other half, play each other like right after. So say like 3 to 5, and then 5 to 7 PM. Uh so this is our second largest traffic day. The following Sunday is the full decision day where all teams play each other at once. So, this is the most stressful time on the systems at Major League Soccer, uh because literally all teams are there, all the fans are in, like everybody is hitting the system at the same time. All the uh uh stats events are coming through, uh you know, so it's just a lot, a lot of traffic. So, on the first Sunday, uh and we'd done some load testing against GraphQL, uh quite quite a decent amount, but you know, this is like heavy traffic. Uh, so yeah, so long story short, the first Sunday, uh, everything seems fine, and then out of nowhere, the CPUs for our servers that are running GraphQL just start spiking and dropping, spiking and dropping. And then eventually they, they just start spiking so much, uh, once traffic got enough, that they couldn't recover, right? So one would go up and spike and then crash. So we're just like in complete, uh, disaster mode at this point. You know, PagerDuty goes off, uh, you know, uh, the new uh scores and schedule page that uh is being powered by this is unavailable. So it was, needless to say, not a good day. Uh, so what happened was, uh, it was actually a misunderstanding about a tool called Data Loader, uh, which is pretty widely used with GraphQL. Uh, and so it's like I said, you know, it's not quite a bug, it was more of a misunderstanding. So, what DataLoader does under the hood is it actually uh like caches the promises that you use that represent like fetching certain data, right? So, like you choose what actually happens under the hood, but for our case, it was fetching data. So, let's say, uh you know, 10 requests come in for the same match. Because they go through DataLoader, it's just one promise is created while it fetches the data for that match, and then when it resolves, all of those uh you know uh callbacks would be fired, right? So if there's 10 requests, 10 callbacks are fired, and they all process the data. So what I didn't realize is that that is what was happening. It was caching the promise and not the data response. I thought it was like a quick cache where it just cached the data response and returned that, so it wouldn't have to hit the system. So what happened was, because we had such a high traffic volume, a promise would come in and there'd be like you know 100 or 1,000 or more requests waiting on it to resolve. And then it would resolve and then have to call all those callbacks. Uh and because that part was serial, so it would just take forever. Uh and so we would hit those CPU spikes. Uh so we ended up having to like implement our own internal caching that happened behind DataLoader. So then it went like DataLoader to the cache and then to the remote request. Uh but I had to bring down uh the entire API, put up our old system that we still had running uh just in case of emergencies like this. And then I had one week to figure that out, get a caching layer implemented and documented before the actual decision day. Uh so that was a very, very stressful week, very long hours.",
+   "overCorrection": {
+    "oldWords": [
+     "Aaron"
+    ],
+    "newWords": [
+     "Eran"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 1102662,
+   "speaker": "Kurt Kemple",
+   "old": "Data Loader,",
+   "new": "DataLoader,",
+   "source": "model-knowledge",
+   "reason": "Rejoin the split library name DataLoader, used consistently elsewhere.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 638,
+   "replaced": [
+    "Data",
+    "Loader,"
+   ],
+   "tokens": [
+    "DataLoader,"
+   ],
+   "segmentBefore": "Yeah, sure. Yeah, so uh this is actually a little more um on the backend, but still an interesting story nonetheless. Um but yeah, after building out that uh API gateway, um I I just learned a lot of neat little patterns. And and like it just really clicked for me, the expressiveness uh of like uh Apollo or other other really GraphQL clients and how they let you uh treat the data management almost essentially as like part of the UI in a way, which is weird and and some people dislike, but I kind of like. Um but not to digress too much, but yeah, so to jump on this, uh um you know, any any technology is new and uh you know, that is new and that you don't have a lot of experience and you have to uh know that uh there could be potential issues, right? And so, like, number one, having an environment where failure is okay and like not looked down on is important. Uh, and then the second thing is just uh being able to quickly work through issues. So I don't know if you're familiar with Eran Hammer. Um, yeah, absolutely. Yeah. Okay. Yeah, yeah. So yeah, you know, um, responsible for getting Walmart uh onto Node. And as an early adopter, you know, he said something that resonated with me. You know, you know, if you want to like move faster and stuff, you can do that. And this is like paraphrasing, it's not an exact quote. Um, but like to do that, you have to be on the bleeding edge. But if you're on the bleeding edge, you have to understand that like you may hit issues, uh, and you have to either like work through them or like be willing to support the people who can work through them. Uh, and yeah, I successfully hit one of those issues. Uh, so Major League Soccer has uh uh this big event, what they call a tentpole event, uh which is decision day. And on decision day, it's actually two days, oddly enough, not uh not just one. But on the first Sunday, half the teams play each other at one time, and then half the teams in the league, other half, play each other like right after. So say like 3 to 5, and then 5 to 7 PM. Uh so this is our second largest traffic day. The following Sunday is the full decision day where all teams play each other at once. So, this is the most stressful time on the systems at Major League Soccer, uh because literally all teams are there, all the fans are in, like everybody is hitting the system at the same time. All the uh uh stats events are coming through, uh you know, so it's just a lot, a lot of traffic. So, on the first Sunday, uh and we'd done some load testing against GraphQL, uh quite quite a decent amount, but you know, this is like heavy traffic. Uh, so yeah, so long story short, the first Sunday, uh, everything seems fine, and then out of nowhere, the CPUs for our servers that are running GraphQL just start spiking and dropping, spiking and dropping. And then eventually they, they just start spiking so much, uh, once traffic got enough, that they couldn't recover, right? So one would go up and spike and then crash. So we're just like in complete, uh, disaster mode at this point. You know, PagerDuty goes off, uh, you know, uh, the new uh scores and schedule page that uh is being powered by this is unavailable. So it was, needless to say, not a good day. Uh, so what happened was, uh, it was actually a misunderstanding about a tool called Data Loader, uh, which is pretty widely used with GraphQL. Uh, and so it's like I said, you know, it's not quite a bug, it was more of a misunderstanding. So, what DataLoader does under the hood is it actually uh like caches the promises that you use that represent like fetching certain data, right? So, like you choose what actually happens under the hood, but for our case, it was fetching data. So, let's say, uh you know, 10 requests come in for the same match. Because they go through DataLoader, it's just one promise is created while it fetches the data for that match, and then when it resolves, all of those uh you know uh callbacks would be fired, right? So if there's 10 requests, 10 callbacks are fired, and they all process the data. So what I didn't realize is that that is what was happening. It was caching the promise and not the data response. I thought it was like a quick cache where it just cached the data response and returned that, so it wouldn't have to hit the system. So what happened was, because we had such a high traffic volume, a promise would come in and there'd be like you know 100 or 1,000 or more requests waiting on it to resolve. And then it would resolve and then have to call all those callbacks. Uh and because that part was serial, so it would just take forever. Uh and so we would hit those CPU spikes. Uh so we ended up having to like implement our own internal caching that happened behind DataLoader. So then it went like DataLoader to the cache and then to the remote request. Uh but I had to bring down uh the entire API, put up our old system that we still had running uh just in case of emergencies like this. And then I had one week to figure that out, get a caching layer implemented and documented before the actual decision day. Uh so that was a very, very stressful week, very long hours.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 46,
+   "ms": 1435703,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage.",
+   "new": "unpkg.",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN project unpkg is meant.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Unpackage."
+   ],
+   "tokens": [
+    "unpkg."
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "well, I was just gonna say, I, I think I could probably use some of that NodeSource magic on, on Unpackage.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage."
+    ],
+    "newWords": [
+     "unpkg."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 48,
+   "ms": 1481948,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN project unpkg, being moved from Heroku, is meant.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 27,
+   "replaced": [
+    "Unpackage"
+   ],
+   "tokens": [
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "That sounds lovely. I, I, I right now, I have, I have these, um, you know, I have, I, so I'm moving, I'm currently working on moving Unpackage over from, uh, from Heroku over to Google Cloud just so I can like get some more details. And and they have this thing called called Stackdriver, um which is which is up to now up to this point is, you know, I've only used it just a little bit, but it's been pretty cool because it's it's, you know, instead of just having a raw log file, it's actually like parsing the logs and letting me search the logs and everything, which is really nice. Um but uh but I think the next step for me really is, you know, getting in and and and watching that that, you know, like what you're talking about, like watching a request come in, seeing the whole stack, all the all the different functions that are called, seeing where I'm where I'm taking my time. Um because there are a couple of errors that I'm I'm kind of looking at and I'm like, I'm not exactly sure where that comes from. And and at the at when you're at scale, it's it's hard to it's hard to know unless you get good tools. So I think I'm gonna talk to those guys. That's a that's a Good, good plug.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 80,
+   "ms": 2399447,
+   "speaker": "Kurt Kemple",
+   "old": "Happy, Happy.js.",
+   "new": "hapi, hapi.js.",
+   "source": "model-knowledge",
+   "reason": "This refers to the Node framework hapi.js, known for its plugin architecture.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 193,
+   "replaced": [
+    "Happy,",
+    "Happy.js."
+   ],
+   "tokens": [
+    "hapi,",
+    "hapi.js."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "yeah, there's quite a few constraints, and the weirdest part is it's actually honestly a 3-part process. So you have like the the Node part, which is the initial part that's gonna pull in the data, do the data transforms and all that, and you can tie into that. Then you have the server-side rendering part, which is what actually renders the HTML or you know React to HTML uh in a in a Node process, right? So that's the server-side rendering. But then you also have the browser hook-in, because you know once the client loads, it's just a React app and you might also want to control things like injecting scripts you need into the head or things like that, right? Like, um, uh, or the body or wherever you you decide to put them. But yeah, point being that, uh, yes, there's a lot of different places where you need to tie in. Um, and so yeah, yeah, it gets it gets tough. And I agree with you there. I haven't yet to really see a plugin system, um, that, you know, one one that I really don't dislike is Happy, Happy.js. They have a decent, uh, plugin architecture. I really like it. And, uh, Gatsby is nice too, but, you know, honestly, it could use some improvements, which is getting a few of in V2, which is coming soon, by the way. Gatsby V2 coming very soon.",
+   "overCorrection": {
+    "oldWords": [
+     "Happy,",
+     "Happy.js."
+    ],
+    "newWords": [
+     "hapi,",
+     "hapi.js."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 96,
+   "ms": 2717303,
+   "speaker": "Kurt Kemple",
+   "old": "Ramer",
+   "new": "Riemer",
+   "source": "model-knowledge",
+   "reason": "React Native DOM was created by Vincent Riemer.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 24,
+   "replaced": [
+    "Ramer"
+   ],
+   "tokens": [
+    "Riemer"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, absolutely. I think that there's uh two projects that I'm watching super closely right now. Uh the first one is by uh Vincent Ramer and it's React Native DOM. Uh and so this is a really interesting um project that uh is— I I don't want to say competitor, but in the same space as React Native Web. Uh and essentially it's uh a way to use React Native APIs and this time now even the underlying React Native code. And libraries and uh applying that to the web and running it. So it's it's very interesting that it adopts the two-thread model uh and does basically all of the processing in web workers uh and just uses the UI for rendering. Uh and they've been uh he's been able to recreate a ton of the APIs so far. He's been working on this for about a year, but just announced it at React Europe. Uh and I think it's one to watch closely for anybody who's interested in uh multiple platform targeting, universal components, components, uh anything like that. It's definitely uh something to keep an eye on. Uh and the second one is actually by uh Devin Abbott, who is working at Airbnb currently. Uh and it's a project called Lona. Uh and so uh Lona is really a tool for like defining your design system. So it's like a a GUI. Uh I guess you could kind of compare it to like Sketch or uh maybe like xBuilder or something like combined. Uh but essentially you design your components in the design tool and it exports the code, like React code or something like that. Uh, from what I've seen, this one uh uh is by far um what I feel to be the most promising. And having worked with universal components, one of the biggest pain points was getting the components back to the designers, like getting the components we're using into Sketch is a huge pain point. And when you think about it, that's not unidirectional, right? That's like a two-way data flow. But using Lona creates a unidirectional like component flow, right? Like design designs them, but what they're actually designing is the actual component output. So it's very interesting and promising. And it's on GitHub. It's under Airbnb/Lona, L-O-N-A. But yeah, I would definitely check it out. It's very cool. Those are really the two things that are most interesting to me right now.",
+   "overCorrection": {
+    "oldWords": [
+     "Ramer"
+    ],
+    "newWords": [
+     "Riemer"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 2006190,
+   "speaker": "chantastic",
+   "old": "Sixty Five",
+   "new": "6to5",
+   "source": "model-knowledge",
+   "reason": "Babel was originally named 6to5, and the recogniser split it into two words.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.85)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "b85b58d07a",
+   "segment": 7,
+   "ms": 126185,
+   "time": "00:02:06",
+   "speaker": "chantastic",
+   "words": "all related distress",
+   "note": "May be 'all related to stress'; the fix would add a word, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "20990abc0f",
+   "segment": 37,
+   "ms": 1262187,
+   "time": "00:21:02",
+   "speaker": "Kurt Kemple",
+   "words": "Problem uh back in place.",
+   "note": "Low-confidence words; the intended phrase is unclear, possibly 'put the old system back in place'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "44defe7275",
+   "segment": 92,
+   "ms": 2596594,
+   "time": "00:43:16",
+   "speaker": "Kurt Kemple",
+   "words": "Proton",
+   "note": "This may be Proton Native or another React-based desktop runner; check the name.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a5a08968f5",
+   "segment": 74,
+   "ms": 2223230,
+   "time": "00:37:03",
+   "speaker": "Kurt Kemple",
+   "words": "React Custom Scripts",
+   "note": "Check the exact tool name, which may be custom-react-scripts.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2575450d03",
+   "segment": 96,
+   "ms": 2796070,
+   "time": "00:46:36",
+   "speaker": "Kurt Kemple",
+   "words": "xBuilder",
+   "note": "Unclear design tool name; possibly 'Framer X' or another product, so check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T18:41:46.196Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

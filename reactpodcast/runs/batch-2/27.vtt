@@ -1,0 +1,4409 @@
+WEBVTT
+
+1
+00:00:07.780 --> 00:00:09.230
+<v Michael Jackson>The sounds of React.
+
+2
+00:00:10.870 --> 00:00:12.470
+<v Speaker B>This is React Podcast.
+
+3
+00:00:12.470 --> 00:00:14.190
+<v Speaker B>I'm chantastic.
+
+4
+00:00:15.780 --> 00:00:19.386
+<v Speaker B>This year at React Conf 2018, we saw some amazing things.
+
+5
+00:00:19.386 --> 00:00:22.910
+<v Speaker B>We saw Suspense, we got a fresh look at Hooks,
+
+6
+00:00:23.140 --> 00:00:26.430
+<v Speaker B>and now we're gonna sit down with React's core team.
+
+7
+00:00:29.130 --> 00:00:30.660
+<v Speaker B>Michael Jackson's leading this one,
+
+8
+00:00:30.660 --> 00:00:35.380
+<v Speaker B>and he has some amazing questions from your suggestions.
+
+9
+00:00:35.690 --> 00:00:39.780
+<v Speaker B>We'll be talking suspense, hooks, the new profiler,
+
+10
+00:00:39.930 --> 00:00:43.294
+<v Speaker B>what React Fire and React Fusion mean,
+
+11
+00:00:43.294 --> 00:00:47.780
+<v Speaker B>and what React has in store for us now and tomorrow.
+
+12
+00:00:51.210 --> 00:00:53.020
+<v Speaker B>Now I know you didn't come here to listen to me,
+
+13
+00:00:53.020 --> 00:00:56.260
+<v Speaker B>so I'm gonna get out of your way right after this sponsor.
+
+14
+00:01:17.270 --> 00:01:21.107
+<v Speaker B>This episode of React Podcast is brought to you by React Training.
+
+15
+00:01:21.107 --> 00:01:24.189
+<v Speaker B>They provide in-person, hands-on training for
+
+16
+00:01:24.189 --> 00:01:28.160
+<v Speaker B>development teams from community leaders and experts.
+
+17
+00:01:28.870 --> 00:01:33.020
+<v Speaker B>For more information, visit reacttraining.com.
+
+18
+00:01:36.770 --> 00:01:42.500
+<v Speaker C>Hello everybody, and welcome to another exciting episode of the React Podcast.
+
+19
+00:01:42.500 --> 00:01:44.432
+<v Speaker C>We have quite a full house today.
+
+20
+00:01:44.432 --> 00:01:50.047
+<v Speaker C>We are actually here with the entire uh React core team.
+
+21
+00:01:50.047 --> 00:01:52.420
+<v Speaker C>Uh we are at React Conf 2018.
+
+22
+00:01:52.420 --> 00:01:57.020
+<v Speaker C>We're up at the uh Westin uh somewhere in Henderson, Nevada.
+
+23
+00:01:57.740 --> 00:01:59.538
+<v Speaker C>And so we're hanging out here with the React core team.
+
+24
+00:01:59.538 --> 00:02:01.050
+<v Speaker C>I just want to go around the table and introduce
+
+25
+00:02:01.050 --> 00:02:03.410
+<v Speaker C>everybody in case uh in case you don't know.
+
+26
+00:02:03.840 --> 00:02:07.050
+<v Speaker C>So on my left here is Mr. Brian Vaughn.
+
+27
+00:02:07.190 --> 00:02:09.150
+<v Speaker C>Brian has been on the podcast before,
+
+28
+00:02:09.150 --> 00:02:13.383
+<v Speaker C>so uh you know him as the creator of React Window and React Virtualized.
+
+29
+00:02:13.383 --> 00:02:18.010
+<v Speaker C>Also has been doing a lot of work on the uh recent uh DevTools profiler.
+
+30
+00:02:19.190 --> 00:02:22.970
+<v Speaker C>Uh next, sitting next to him is Mr. Andrew Clark.
+
+31
+00:02:23.450 --> 00:02:24.460
+<v Speaker C>Say hi, Andrew.
+
+32
+00:02:24.630 --> 00:02:25.700
+<v Speaker C>What's up?
+
+33
+00:02:26.850 --> 00:02:27.660
+<v Speaker D>I love you, Michael.
+
+34
+00:02:28.210 --> 00:02:31.820
+<v Speaker C>Thank you. I appreciate that. Andrew has also been on the podcast.
+
+35
+00:02:32.020 --> 00:02:34.580
+<v Speaker C>We were talking a lot about Suspense a couple of months ago,
+
+36
+00:02:34.580 --> 00:02:40.367
+<v Speaker C>which finally shipped at this, uh, at this- well, not this conference.
+
+37
+00:02:40.367 --> 00:02:42.694
+<v Speaker C>It was, I guess, the day before we all got here, right?
+
+38
+00:02:42.694 --> 00:02:44.980
+<v Speaker C>Wednesday, shipped in 16.6.
+
+39
+00:02:44.980 --> 00:02:46.167
+<v Speaker D>One of the recent days.
+
+40
+00:02:46.240 --> 00:02:48.628
+<v Speaker C>Yeah. Everything's kind of blurring together at this point.
+
+41
+00:02:48.628 --> 00:02:50.780
+<v Speaker C>I think there have been a lot of releases, a lot of new features.
+
+42
+00:02:50.900 --> 00:02:51.541
+<v Speaker C>We'll get to all of them.
+
+43
+00:02:52.530 --> 00:02:57.570
+<v Speaker C>Um, so Andrew's been doing a ton of work on the uh concurrent mode in React.
+
+44
+00:02:57.770 --> 00:03:02.040
+<v Speaker C>To sitting next to him is Sebastian Markbåge.
+
+45
+00:03:02.460 --> 00:03:03.810
+<v Speaker C>Did I pronounce that right, Sebastian?
+
+46
+00:03:04.220 --> 00:03:05.070
+<v Speaker E>That was pretty close. Yeah.
+
+47
+00:03:05.580 --> 00:03:07.918
+<v Speaker C>Nice. Welcome to the podcast.
+
+48
+00:03:07.918 --> 00:03:11.270
+<v Speaker C>Now, Sebastian, if you're a frequent listener of this podcast,
+
+49
+00:03:11.740 --> 00:03:13.102
+<v Speaker C>will be no stranger to you.
+
+50
+00:03:13.102 --> 00:03:17.690
+<v Speaker C>We have brought up his name, I'd say at least 2 or 3 times every single episode.
+
+51
+00:03:17.930 --> 00:03:20.830
+<v Speaker C>This is, by the way, Sebastian's first time on the podcast.
+
+52
+00:03:21.380 --> 00:03:22.543
+<v Speaker E>It is. Happy to be here.
+
+53
+00:03:23.140 --> 00:03:29.921
+<v Speaker C>Welcome. Across the table from him is Mr. Dan Abramov. How was that?
+
+54
+00:03:29.921 --> 00:03:30.900
+<v Speaker C>How was that? Was that close?
+
+55
+00:03:30.920 --> 00:03:32.590
+<v Michael Jackson>Yeah, that was fun.
+
+56
+00:03:33.360 --> 00:03:34.670
+<v Speaker C>Dan has also been on the podcast.
+
+57
+00:03:34.670 --> 00:03:36.796
+<v Speaker C>Golly, Dan, it seems like you kind of work on everything.
+
+58
+00:03:36.796 --> 00:03:38.630
+<v Speaker C>He's been working on Hooks.
+
+59
+00:03:38.630 --> 00:03:41.530
+<v Michael Jackson>Maybe not on anything at all.
+
+60
+00:03:41.530 --> 00:03:42.414
+<v Speaker C>Not on anything?
+
+61
+00:03:42.414 --> 00:03:44.320
+<v Michael Jackson>Yeah, I I I was actually just struggling.
+
+62
+00:03:44.340 --> 00:03:47.154
+<v Michael Jackson>I was like Okay, when you get to me, what do you say?
+
+63
+00:03:47.154 --> 00:03:49.084
+<v Michael Jackson>Because like, I'm not sure what I've been working on.
+
+64
+00:03:49.084 --> 00:03:50.860
+<v Michael Jackson>I guess I've been writing docs.
+
+65
+00:03:51.450 --> 00:03:52.690
+<v Michael Jackson>Well, there's like-
+
+66
+00:03:52.850 --> 00:03:53.346
+<v Speaker C>there's like-
+
+67
+00:03:53.346 --> 00:03:54.356
+<v Speaker D>that's part of it though.
+
+68
+00:03:54.356 --> 00:03:56.934
+<v Speaker C>Like, docs are huge, man.
+
+69
+00:03:56.934 --> 00:03:58.300
+<v Speaker C>Docs are huge.
+
+70
+00:03:58.510 --> 00:04:02.899
+<v Michael Jackson>Uh, I wanted to correct you though, because it's not the entire React team here.
+
+71
+00:04:02.899 --> 00:04:04.700
+<v Michael Jackson>So Dominic is in London.
+
+72
+00:04:04.930 --> 00:04:06.220
+<v Speaker C>Thank you for the correction.
+
+73
+00:04:06.220 --> 00:04:10.214
+<v Speaker C>I wasn't 100% sure if he was still, uh, on the core team. Yeah.
+
+74
+00:04:10.214 --> 00:04:11.308
+<v Speaker C>Okay, cool, cool, cool.
+
+75
+00:04:12.140 --> 00:04:14.740
+<v Speaker C>Okay, yeah, so thank you for that uh for that correction.
+
+76
+00:04:15.400 --> 00:04:19.245
+<v Speaker C>Um and then sitting next to Dan, we have Sophie Alpert.
+
+77
+00:04:19.245 --> 00:04:20.900
+<v Speaker C>Welcome to the podcast, Sophie.
+
+78
+00:04:21.240 --> 00:04:22.565
+<v Speaker F>Hello, thanks for having us.
+
+79
+00:04:22.565 --> 00:04:24.122
+<v Speaker C>Yeah, thank you for coming on.
+
+80
+00:04:24.122 --> 00:04:28.980
+<v Speaker C>So Sophie also was on uh previous episode this this season,
+
+81
+00:04:28.980 --> 00:04:30.900
+<v Speaker C>so uh happy to have her back.
+
+82
+00:04:31.700 --> 00:04:35.620
+<v Speaker C>And uh Sophie has been working on a lot of different things React.
+
+83
+00:04:35.670 --> 00:04:37.520
+<v Speaker C>Any any particular area of focus?
+
+84
+00:04:38.050 --> 00:04:41.989
+<v Speaker F>No, I mean, I just sort of try to help out with whatever the team's doing.
+
+85
+00:04:41.989 --> 00:04:45.717
+<v Speaker F>And so lately that's been a lot of focus on hooks and Suspense
+
+86
+00:04:45.717 --> 00:04:48.630
+<v Speaker F>since we were uh planning our announcements for the conference.
+
+87
+00:04:48.930 --> 00:04:52.520
+<v Speaker F>But it can be- it can be anything depending on the day.
+
+88
+00:04:52.770 --> 00:04:54.533
+<v Speaker C>Yeah. Cool.
+
+89
+00:04:54.533 --> 00:04:57.469
+<v Speaker C>So thank you uh everybody for coming on to the show today.
+
+90
+00:04:57.469 --> 00:04:59.008
+<v Speaker C>I wanted to just kind of kick off.
+
+91
+00:04:59.020 --> 00:05:01.226
+<v Speaker C>Um, you know, we've got a lot of- we got a
+
+92
+00:05:01.260 --> 00:05:03.180
+<v Speaker C>kind of a lot of features going on right now.
+
+93
+00:05:03.850 --> 00:05:05.540
+<v Speaker C>In React, which is very exciting.
+
+94
+00:05:06.090 --> 00:05:12.467
+<v Speaker C>Some which are already released, others which are kind of uh not yet released,
+
+95
+00:05:12.467 --> 00:05:13.846
+<v Speaker C>but we know that they're coming.
+
+96
+00:05:13.846 --> 00:05:15.860
+<v Speaker C>And then there's still more stuff that's like,
+
+97
+00:05:16.660 --> 00:05:21.460
+<v Speaker C>we've heard about words like Fusion and Fire that sound very exciting,
+
+98
+00:05:21.960 --> 00:05:23.595
+<v Speaker C>that uh but I'm not 100% sure.
+
+99
+00:05:23.595 --> 00:05:25.460
+<v Speaker C>So we're gonna hopefully clarify some of that today.
+
+100
+00:05:26.130 --> 00:05:29.678
+<v Speaker C>I wanted to start out talking about uh Concurrent React,
+
+101
+00:05:29.690 --> 00:05:31.540
+<v Speaker C>some of the stuff that shipped earlier this week.
+
+102
+00:05:32.250 --> 00:05:35.230
+<v Speaker C>Uh, React Suspense, React Lazy.
+
+103
+00:05:35.630 --> 00:05:39.570
+<v Speaker C>Um, we saw some demos early of that, or earlier of that,
+
+104
+00:05:39.570 --> 00:05:42.573
+<v Speaker C>of of doing uh code splitting using React Lazy.
+
+105
+00:05:42.573 --> 00:05:46.830
+<v Speaker C>I saw that in the blog post uh for the for the React uh 16.6 release.
+
+106
+00:05:47.580 --> 00:05:49.042
+<v Speaker C>Um, could you tell us a little bit about
+
+107
+00:05:49.042 --> 00:05:51.910
+<v Speaker C>more about uh kind of what uh what went into
+
+108
+00:05:51.910 --> 00:05:55.337
+<v Speaker C>that and what was um kind of some of the
+
+109
+00:05:55.337 --> 00:05:58.430
+<v Speaker C>motivation be behind the React Suspense API?
+
+110
+00:05:59.140 --> 00:06:03.670
+<v Speaker D>So to be clear, um what went out this week was uh the Suspense component.
+
+111
+00:06:03.790 --> 00:06:05.300
+<v Speaker D>That's React.Suspense. Yep.
+
+112
+00:06:05.540 --> 00:06:09.550
+<v Speaker D>Uh and that's the the component that you wrap around a part of your app,
+
+113
+00:06:09.580 --> 00:06:12.060
+<v Speaker D>and it will capture um any—
+
+114
+00:06:12.070 --> 00:06:15.530
+<v Speaker D>if a component uh further down the tree happens to suspend,
+
+115
+00:06:15.920 --> 00:06:19.790
+<v Speaker D>um that Suspense component will capture that and render a fallback in its place.
+
+116
+00:06:20.430 --> 00:06:23.488
+<v Speaker D>Um so that shipped, and also an API called lazy,
+
+117
+00:06:23.488 --> 00:06:25.150
+<v Speaker D>which allows you to do code splitting.
+
+118
+00:06:25.380 --> 00:06:28.240
+<v Speaker D>Um, but they're neither of them are running in concurrent mode yet.
+
+119
+00:06:28.530 --> 00:06:31.540
+<v Speaker D>Um, concurrent mode itself, the the thing that makes React
+
+120
+00:06:31.540 --> 00:06:33.880
+<v Speaker D>non-blocking and allows us to work at multiple priorities,
+
+121
+00:06:34.120 --> 00:06:37.824
+<v Speaker D>that uh is still behind an unstable flag that will ship in 16.7.
+
+122
+00:06:37.824 --> 00:06:40.400
+<v Speaker D>So we have a 16.7 alpha and it is available in that.
+
+123
+00:06:41.000 --> 00:06:43.960
+<v Speaker D>Um, I know it's a little confusing to keep track of all of these, but um,
+
+124
+00:06:44.190 --> 00:06:45.830
+<v Speaker D>the nice thing though is that you can still
+
+125
+00:06:45.830 --> 00:06:48.907
+<v Speaker D>use Suspense and lazy uh and all of that even
+
+126
+00:06:48.907 --> 00:06:51.812
+<v Speaker D>in synchronous mode uh before you're able to
+
+127
+00:06:51.812 --> 00:06:53.550
+<v Speaker D>upgrade to concurrent mode before it's stable.
+
+128
+00:06:53.750 --> 00:06:55.520
+<v Speaker D>And all the APIs will work exactly the same.
+
+129
+00:06:55.850 --> 00:06:58.935
+<v Speaker D>Um, you just won't get some of the benefits that concurrent mode will unlock,
+
+130
+00:06:58.960 --> 00:07:02.429
+<v Speaker D>which is that we can uh React can pause for a little bit later or a little bit
+
+131
+00:07:02.429 --> 00:07:07.440
+<v Speaker D>longer uh up to a threshold to avoid showing unnecessary spinners and causing jank.
+
+132
+00:07:07.710 --> 00:07:08.880
+<v Speaker C>Thanks for the clarification.
+
+133
+00:07:09.030 --> 00:07:12.067
+<v Speaker E>And then another clarification there is that we don't support
+
+134
+00:07:12.067 --> 00:07:15.159
+<v Speaker E>Suspense and lazy on the server rendering aspect yet.
+
+135
+00:07:15.360 --> 00:07:20.020
+<v Speaker E>So if you're currently doing universal rendering or server rendering,
+
+136
+00:07:20.510 --> 00:07:25.770
+<v Speaker E>then you still have to wait for a newer version that we'll hopefully get out soon.
+
+137
+00:07:25.811 --> 00:07:28.100
+<v Speaker F>That seems to be our top feature request right now.
+
+138
+00:07:28.660 --> 00:07:29.070
+<v Speaker D>Yeah.
+
+139
+00:07:29.330 --> 00:07:32.820
+<v Michael Jackson>Yeah. I think it's good to clarify that, like,
+
+140
+00:07:32.820 --> 00:07:36.660
+<v Michael Jackson>some people commented that maybe it's because we don't care about server rendering,
+
+141
+00:07:37.250 --> 00:07:41.540
+<v Michael Jackson>but it's just because it can't fit into the current server render architecture,
+
+142
+00:07:41.870 --> 00:07:45.957
+<v Michael Jackson>and revamping that architecture is actually like a large piece
+
+143
+00:07:45.957 --> 00:07:49.190
+<v Michael Jackson>of work that we're going to be doing in the next months.
+
+144
+00:07:49.450 --> 00:07:52.550
+<v Speaker C>Are dynamic imports even a thing in Node?
+
+145
+00:07:52.620 --> 00:07:54.510
+<v Speaker C>I mean, are people doing that?
+
+146
+00:07:55.580 --> 00:07:57.561
+<v Speaker E>They are in various environments.
+
+147
+00:07:57.561 --> 00:08:04.241
+<v Speaker E>So you could either transpile it to existing frameworks like CommonJS,
+
+148
+00:08:04.290 --> 00:08:06.310
+<v Speaker E>but also Node 10 has it built in.
+
+149
+00:08:06.940 --> 00:08:09.134
+<v Speaker E>So you can actually use it directly in Node 10.
+
+150
+00:08:09.134 --> 00:08:11.927
+<v Speaker E>It's behind an ex- it's not behind a- yeah,
+
+151
+00:08:11.927 --> 00:08:14.630
+<v Speaker E>it's behind a flag with an experimental warning.
+
+152
+00:08:15.270 --> 00:08:18.720
+<v Speaker E>But hopefully it will be in stable pretty soon.
+
+153
+00:08:19.060 --> 00:08:21.467
+<v Speaker C>Um, yeah, I can imagine there's a lot of work there to do,
+
+154
+00:08:21.467 --> 00:08:25.440
+<v Speaker C>especially with uh streaming work that went in last year.
+
+155
+00:08:25.760 --> 00:08:27.457
+<v Speaker C>Uh, I know Sasha did a lot with that,
+
+156
+00:08:27.457 --> 00:08:29.558
+<v Speaker C>and so there's probably a lot of work to do there.
+
+157
+00:08:30.310 --> 00:08:35.040
+<v Speaker C>Um, next, so so that is not what we would call concurrent React, right?
+
+158
+00:08:35.330 --> 00:08:37.000
+<v Speaker C>The Suspense and the lazy stuff,
+
+159
+00:08:37.000 --> 00:08:38.357
+<v Speaker C>that's not what you're that's not what you
+
+160
+00:08:38.357 --> 00:08:39.839
+<v Speaker C>mean when you talk about concurrent React.
+
+161
+00:08:39.839 --> 00:08:42.509
+<v Speaker D>Uh, they complement each other, but they're not exactly the same thing.
+
+162
+00:08:42.509 --> 00:08:47.950
+<v Speaker D>So Suspense, the the reason we call it suspend is uh well multiple reasons,
+
+163
+00:08:47.960 --> 00:08:51.050
+<v Speaker D>but the one most people think of is it allows us to pause
+
+164
+00:08:51.050 --> 00:08:54.330
+<v Speaker D>the render without immediately having to show a fallback.
+
+165
+00:08:54.560 --> 00:08:57.757
+<v Speaker D>So in synchronous mode, not in concurrent mode,
+
+166
+00:08:57.757 --> 00:08:59.509
+<v Speaker D>what's gonna happen if you try and suspend is
+
+167
+00:08:59.509 --> 00:09:01.070
+<v Speaker D>it's going to immediately show the fallback.
+
+168
+00:09:01.100 --> 00:09:03.177
+<v Speaker D>It's not gonna do the thing where you pause for a bit.
+
+169
+00:09:03.177 --> 00:09:06.018
+<v Speaker D>Um that is only unlocked if you use—
+
+170
+00:09:06.018 --> 00:09:08.530
+<v Speaker D>uh once you are able to upgrade to concurrent mode.
+
+171
+00:09:08.530 --> 00:09:12.335
+<v Speaker D>So they're separate things, but they complement each other really well.
+
+172
+00:09:12.880 --> 00:09:14.380
+<v Speaker D>And they they work best together.
+
+173
+00:09:14.640 --> 00:09:17.197
+<v Speaker C>Let's talk a little bit about concurrent mode.
+
+174
+00:09:17.197 --> 00:09:23.210
+<v Speaker C>So uh in 16.7, in the alpha that was shipped yesterday,
+
+175
+00:09:23.280 --> 00:09:24.510
+<v Speaker C>I think, at the conference.
+
+176
+00:09:24.640 --> 00:09:25.450
+<v Speaker F>Yesterday morning.
+
+177
+00:09:25.770 --> 00:09:29.551
+<v Speaker C>Yesterday morning. Who was shipping that? Who pushed the button?
+
+178
+00:09:29.551 --> 00:09:31.410
+<v Speaker D>I think uh Brian shipped pushed the button.
+
+179
+00:09:32.050 --> 00:09:33.541
+<v Speaker C>Brian, you're the you're the button pusher.
+
+180
+00:09:33.541 --> 00:09:37.850
+<v Speaker G>I pushed the button and crossed my fingers that the conference Wi-Fi would hold up.
+
+181
+00:09:39.260 --> 00:09:41.061
+<v Speaker C>I recently read through, actually,
+
+182
+00:09:41.061 --> 00:09:44.250
+<v Speaker C>the- so I was working on the build process for React Router.
+
+183
+00:09:44.530 --> 00:09:46.390
+<v Speaker C>So I was like, how does React do their build?
+
+184
+00:09:46.950 --> 00:09:50.290
+<v Speaker C>And boy, did I discover some steps.
+
+185
+00:09:51.730 --> 00:09:52.797
+<v Speaker C>It's pretty involved.
+
+186
+00:09:52.797 --> 00:09:55.648
+<v Speaker C>Like I went into the scripts folder in the React repo and there was like,
+
+187
+00:09:56.060 --> 00:10:00.310
+<v Speaker C>in order to do a release of React, first, stand up and turn around 20 times.
+
+188
+00:10:00.650 --> 00:10:04.730
+<v Speaker C>Then- like it was there was like this list of like 100 things that you had to do.
+
+189
+00:10:04.850 --> 00:10:07.420
+<v Speaker C>It's it's fairly is it fairly involved? Were you doing all that stuff?
+
+190
+00:10:07.570 --> 00:10:09.989
+<v Speaker G>It's fairly involved. We used to do a lot of that stuff manually.
+
+191
+00:10:09.989 --> 00:10:12.952
+<v Speaker G>And I know that over a course of several months, really,
+
+192
+00:10:12.952 --> 00:10:15.559
+<v Speaker G>like several of us put a chunk of time
+
+193
+00:10:15.559 --> 00:10:20.093
+<v Speaker G>into either making better fixtures or um
+
+194
+00:10:20.093 --> 00:10:23.240
+<v Speaker G>like running tests against the build bundle to make sure we didn't
+
+195
+00:10:23.440 --> 00:10:25.680
+<v Speaker G>start with source that worked and then build something that broke.
+
+196
+00:10:25.760 --> 00:10:28.616
+<v Speaker G>Um automating a lot of the things that we used to do manually.
+
+197
+00:10:28.616 --> 00:10:31.991
+<v Speaker G>So our release used to take like a day.
+
+198
+00:10:31.991 --> 00:10:33.170
+<v Speaker G>I remember when we did the 15,
+
+199
+00:10:33.170 --> 00:10:36.570
+<v Speaker G>the last 15x release in London, and it was like a nightmare.
+
+200
+00:10:37.050 --> 00:10:41.437
+<v Speaker D>Well, I also remember, I don't, the timeline is fuzzy, but when I joined the team,
+
+201
+00:10:41.437 --> 00:10:44.051
+<v Speaker D>it was even crazier because we had the cherry picking system.
+
+202
+00:10:44.051 --> 00:10:45.765
+<v Michael Jackson>Yeah, it was like 3 hours.
+
+203
+00:10:45.765 --> 00:10:46.711
+<v Speaker D>Yeah, so we used to-
+
+204
+00:10:46.711 --> 00:10:48.050
+<v Michael Jackson>if you didn't want to mess it up.
+
+205
+00:10:48.480 --> 00:10:51.186
+<v Speaker D>Yeah, we, we nowadays we cut everything with
+
+206
+00:10:51.186 --> 00:10:52.950
+<v Speaker D>Master and we have this really nice script.
+
+207
+00:10:52.950 --> 00:10:55.797
+<v Speaker D>We used to have just a manual script, like a run, what's it called,
+
+208
+00:10:55.797 --> 00:10:57.560
+<v Speaker D>a runbook or whatever of of steps,
+
+209
+00:10:57.560 --> 00:11:00.960
+<v Speaker D>and that was a huge improvement over what it previously was.
+
+210
+00:11:01.160 --> 00:11:03.400
+<v Speaker D>Even before that, we we weren't cutting from master.
+
+211
+00:11:03.400 --> 00:11:06.800
+<v Speaker D>We were doing this cherry picking system where we pick onto a release branch.
+
+212
+00:11:06.950 --> 00:11:11.450
+<v Speaker F>So you're correct that it's sort of complicated, but it used to be a lot worse.
+
+213
+00:11:11.450 --> 00:11:14.220
+<v Speaker F>And so, you know, and I think it's also useful
+
+214
+00:11:14.220 --> 00:11:15.714
+<v Speaker F>to look at the reason that it's complicated,
+
+215
+00:11:15.714 --> 00:11:18.370
+<v Speaker F>and that's that we need to support a lot of different things.
+
+216
+00:11:18.370 --> 00:11:22.687
+<v Speaker F>In particular, we build a different version of React depending
+
+217
+00:11:22.687 --> 00:11:25.600
+<v Speaker F>on whether it's for React for the web or for React Native.
+
+218
+00:11:26.410 --> 00:11:30.496
+<v Speaker F>And we have a separate uh reconciler package if you want to build your own renderer.
+
+219
+00:11:30.496 --> 00:11:33.415
+<v Speaker F>We have a test renderer. Um all of that adds a lot of complexity.
+
+220
+00:11:33.415 --> 00:11:37.413
+<v Speaker F>Sometimes we turn on certain features for specific build
+
+221
+00:11:37.470 --> 00:11:39.960
+<v Speaker F>targets uh while still leaving them off for others.
+
+222
+00:11:40.360 --> 00:11:43.980
+<v Speaker F>We also try to do the best compiler time optimizations
+
+223
+00:11:44.000 --> 00:11:46.280
+<v Speaker F>we can even before shipping it to npm so that
+
+224
+00:11:46.280 --> 00:11:49.030
+<v Speaker F>even if you're not using the best minifier in your app,
+
+225
+00:11:49.120 --> 00:11:51.260
+<v Speaker F>you still get a pretty small bundle in the end.
+
+226
+00:11:51.600 --> 00:11:55.434
+<v Speaker F>And we run the the unit tests against the built bundles.
+
+227
+00:11:55.440 --> 00:11:57.352
+<v Speaker F>And so we have some infrastructure for that as well,
+
+228
+00:11:57.352 --> 00:12:03.330
+<v Speaker F>where we actually compile all of our code into the exact bits that we send to
+
+229
+00:12:03.560 --> 00:12:07.913
+<v Speaker F>npm or to the CDN and run our tests against those to make sure
+
+230
+00:12:07.913 --> 00:12:10.568
+<v Speaker F>that nothing in our build process is introducing an error either.
+
+231
+00:12:11.120 --> 00:12:13.770
+<v Speaker G>Yeah. I'm also really excited about GitHub's new actions
+
+232
+00:12:13.770 --> 00:12:16.087
+<v Speaker G>because I think we can potentially do some of
+
+233
+00:12:16.087 --> 00:12:18.730
+<v Speaker G>this uh in response to changes to the master
+
+234
+00:12:18.730 --> 00:12:21.820
+<v Speaker G>branch or maybe do a daily release of a a canary.
+
+235
+00:12:22.440 --> 00:12:25.354
+<v Speaker G>Um, so like getting- yeah, it used to be really long,
+
+236
+00:12:25.354 --> 00:12:27.260
+<v Speaker G>but getting it faster would be great.
+
+237
+00:12:27.480 --> 00:12:27.792
+<v Speaker C>Yeah,
+
+238
+00:12:27.792 --> 00:12:29.220
+<v Speaker F>basically it's one command now.
+
+239
+00:12:29.870 --> 00:12:33.997
+<v Speaker C>Nice. Automating releases is a huge chunk of work.
+
+240
+00:12:33.997 --> 00:12:37.159
+<v Speaker C>I've, I've found, at least in the mono-repo architecture
+
+241
+00:12:37.159 --> 00:12:39.020
+<v Speaker C>that's becoming kind of popular these days.
+
+242
+00:12:39.140 --> 00:12:41.179
+<v Speaker C>I definitely piggybacked on a lot of the work that I
+
+243
+00:12:41.179 --> 00:12:44.073
+<v Speaker C>saw in the scripts directory and the, the React repo.
+
+244
+00:12:44.073 --> 00:12:46.590
+<v Speaker C>So thank you all for, uh, for making that so clean.
+
+245
+00:12:47.100 --> 00:12:51.350
+<v Speaker C>Um, okay, so we cut 16.7, y'all cut 16.7 yesterday morning.
+
+246
+00:12:51.910 --> 00:12:54.210
+<v Speaker C>16.7 is where we get Concurrent Mode,
+
+247
+00:12:54.210 --> 00:12:57.590
+<v Speaker C>specifically the Concurrent Mode component class,
+
+248
+00:12:58.240 --> 00:13:01.815
+<v Speaker C>and then also uh the createRoot function,
+
+249
+00:13:01.815 --> 00:13:05.014
+<v Speaker C>which is on the the kind of React core object. Those are both-
+
+250
+00:13:05.014 --> 00:13:06.310
+<v Speaker D>Yes, on ReactDOM.
+
+251
+00:13:06.650 --> 00:13:07.200
+<v Speaker C>Yeah, that's right.
+
+252
+00:13:07.680 --> 00:13:11.310
+<v Speaker C>And uh so both of those are the ways that you enable Concurrent Mode.
+
+253
+00:13:11.930 --> 00:13:15.110
+<v Speaker D>Yeah, so uh it's a little confusing, I will admit.
+
+254
+00:13:15.160 --> 00:13:19.634
+<v Speaker D>Um, it's on the ReactDOM package because it's an alternative to react-dom.render,
+
+255
+00:13:19.634 --> 00:13:22.850
+<v Speaker D>but the the basic story is that uh if you want to upgrade—
+
+256
+00:13:23.060 --> 00:13:24.357
+<v Speaker D>there well I guess there's two stories.
+
+257
+00:13:24.357 --> 00:13:25.970
+<v Speaker D>If you want to upgrade an existing app,
+
+258
+00:13:26.330 --> 00:13:28.530
+<v Speaker D>the first thing you'll probably do is you'll go and you'll wrap
+
+259
+00:13:28.670 --> 00:13:30.979
+<v Speaker D>uh certain parts of your tree that you think are ready
+
+260
+00:13:30.979 --> 00:13:33.090
+<v Speaker D>to upgrade in this component called Strict Mode.
+
+261
+00:13:33.230 --> 00:13:37.560
+<v Speaker D>Brian and Dan wrote a really long article, um really thorough article I should say,
+
+262
+00:13:37.560 --> 00:13:40.450
+<v Speaker D>uh earlier this summer that details all about Strict Mode.
+
+263
+00:13:40.460 --> 00:13:43.096
+<v Speaker D>It's really just to help prepare you for Concurrent
+
+264
+00:13:43.096 --> 00:13:45.987
+<v Speaker D>Mode by giving you some extra warnings at dev time.
+
+265
+00:13:45.987 --> 00:13:49.030
+<v Speaker D>It has no no changes in prod, so you can just wrap it around anything you want.
+
+266
+00:13:49.200 --> 00:13:51.218
+<v Speaker D>Without fear of breaking something.
+
+267
+00:13:51.218 --> 00:13:54.240
+<v Speaker D>Uh it'll also do— uh it'll double invoke lifecycle methods
+
+268
+00:13:54.430 --> 00:13:57.235
+<v Speaker D>or certain methods and user functions in development
+
+269
+00:13:57.235 --> 00:13:59.220
+<v Speaker D>mode to kind of flush out any side effects that you
+
+270
+00:13:59.220 --> 00:14:01.040
+<v Speaker D>might accidentally be performing in the wrong place.
+
+271
+00:14:01.940 --> 00:14:06.714
+<v Speaker D>Um and so once you uh wrap uh your components or your parts
+
+272
+00:14:06.714 --> 00:14:09.080
+<v Speaker D>of your app in this strict mode and you fix all the warnings,
+
+273
+00:14:09.080 --> 00:14:10.880
+<v Speaker D>then you can upgrade to concurrent mode.
+
+274
+00:14:11.150 --> 00:14:13.480
+<v Speaker D>And this is the thing that actually will opt you into concurrent mode.
+
+275
+00:14:14.110 --> 00:14:16.936
+<v Speaker D>Um but it'll only opt in that subtree and any
+
+276
+00:14:16.936 --> 00:14:19.840
+<v Speaker D>updates that originate from inside that subtree. Into concurrent mode.
+
+277
+00:14:20.380 --> 00:14:23.960
+<v Speaker D>So if any update originates from like a parent or from the very root,
+
+278
+00:14:24.400 --> 00:14:28.071
+<v Speaker D>um those are outside the the uh concurrent mode subtree,
+
+279
+00:14:28.071 --> 00:14:29.960
+<v Speaker D>so those will still be synchronous.
+
+280
+00:14:30.190 --> 00:14:31.980
+<v Speaker D>So if you want to opt the entire root,
+
+281
+00:14:32.010 --> 00:14:35.320
+<v Speaker D>and including the initial mount, into concurrent mode,
+
+282
+00:14:35.470 --> 00:14:39.020
+<v Speaker D>then that's when instead of using the uh the special component,
+
+283
+00:14:39.270 --> 00:14:43.787
+<v Speaker D>uh you swap out the top-level root call, which today is ReactDOM.render.
+
+284
+00:14:43.820 --> 00:14:46.910
+<v Speaker D>Instead, you call this API called ReactDOM.createRoot.
+
+285
+00:14:47.080 --> 00:14:50.854
+<v Speaker D>And then on that root object, you call render and you pass some children.
+
+286
+00:14:50.854 --> 00:14:53.157
+<v Speaker D>And that is the thing that opts you into concurrent mode.
+
+287
+00:14:53.157 --> 00:14:56.682
+<v Speaker D>So I know this is a little bit of a- as I'm speaking,
+
+288
+00:14:56.682 --> 00:15:00.570
+<v Speaker D>it sounds a little bit insane, but uh I promise we will document this very well.
+
+289
+00:15:00.570 --> 00:15:02.960
+<v Speaker D>And uh I think I don't think it'll be that confusing.
+
+290
+00:15:02.980 --> 00:15:04.130
+<v Speaker C>No, I think that's very clean.
+
+291
+00:15:04.130 --> 00:15:06.100
+<v Speaker C>I think that's- I don't think that's very bad at all.
+
+292
+00:15:06.440 --> 00:15:07.530
+<v Speaker C>So concurrent mode.
+
+293
+00:15:07.530 --> 00:15:09.330
+<v Speaker C>So you mentioned strict mode recently.
+
+294
+00:15:09.600 --> 00:15:12.161
+<v Speaker C>As a as a library author, I I I wanted to make everything
+
+295
+00:15:12.161 --> 00:15:15.236
+<v Speaker C>uh in React Router compatible with uh with concurrent mode.
+
+296
+00:15:15.270 --> 00:15:17.540
+<v Speaker C>And so I actually just went and wrapped all of our tests
+
+297
+00:15:17.760 --> 00:15:20.180
+<v Speaker C>in strict mode just to suss out all of the warnings.
+
+298
+00:15:20.530 --> 00:15:22.522
+<v Speaker C>So any library authors who are listening,
+
+299
+00:15:22.522 --> 00:15:24.905
+<v Speaker C>that might be something that you want to do to get ready for concurrent mode.
+
+300
+00:15:24.905 --> 00:15:27.765
+<v Speaker C>Just wrap everything in strict mode, see where you're, you know,
+
+301
+00:15:27.765 --> 00:15:30.254
+<v Speaker C>using old lifecycles or the old context API or something
+
+302
+00:15:30.254 --> 00:15:32.340
+<v Speaker C>like that to get things ready for concurrent mode.
+
+303
+00:15:32.450 --> 00:15:34.260
+<v Speaker C>Let's talk a little bit about testing,
+
+304
+00:15:34.380 --> 00:15:37.393
+<v Speaker C>because typically concurrency kind of makes things difficult to test, right?
+
+305
+00:15:37.393 --> 00:15:39.585
+<v Speaker C>Like one of the things that's most that I
+
+306
+00:15:39.585 --> 00:15:41.233
+<v Speaker C>think is so nice about these React components.
+
+307
+00:15:41.233 --> 00:15:43.242
+<v Speaker C>I can just plug in some props and and maybe
+
+308
+00:15:43.242 --> 00:15:45.110
+<v Speaker C>simulate some user behavior and then I'm done.
+
+309
+00:15:45.660 --> 00:15:49.434
+<v Speaker C>Um concurrency sounds like it could make that a little bit trickier.
+
+310
+00:15:49.434 --> 00:15:51.890
+<v Speaker C>Are there any problems that you've seen or that you're
+
+311
+00:15:51.970 --> 00:15:54.390
+<v Speaker C>sort of anticipating with concurrent mode and testing?
+
+312
+00:15:55.170 --> 00:15:57.090
+<v Speaker F>So we have some good news and some good news.
+
+313
+00:15:57.090 --> 00:16:02.220
+<v Speaker F>The first good news is that uh React generally works pretty well.
+
+314
+00:16:02.290 --> 00:16:06.240
+<v Speaker F>And so for the most part, you can trust that React is gonna do its
+
+315
+00:16:06.240 --> 00:16:08.730
+<v Speaker F>job and it's gonna render your components with the right props.
+
+316
+00:16:08.730 --> 00:16:13.809
+<v Speaker F>And so in many cases, it's actually totally fine to test your components in
+
+317
+00:16:13.809 --> 00:16:17.880
+<v Speaker F>synchronous mode in your test the exact same way that you have been doing today.
+
+318
+00:16:17.880 --> 00:16:20.896
+<v Speaker F>And you can trust that, you know, React's not gonna get the props mixed up.
+
+319
+00:16:20.896 --> 00:16:24.960
+<v Speaker F>It's not gonna- you know, one of the things we do with concurrent
+
+320
+00:16:24.960 --> 00:16:30.730
+<v Speaker F>mode is we never allow the user to see any inconsistent state.
+
+321
+00:16:30.800 --> 00:16:33.110
+<v Speaker F>So we always do everything at once.
+
+322
+00:16:33.130 --> 00:16:36.460
+<v Speaker F>So we'll calculate it behind the scenes and try to get everything ready,
+
+323
+00:16:36.500 --> 00:16:39.020
+<v Speaker F>but then once we're actually making changes to the DOM,
+
+324
+00:16:39.090 --> 00:16:41.125
+<v Speaker F>all of that happens at the exact same time.
+
+325
+00:16:41.125 --> 00:16:43.780
+<v Speaker F>So the user always has a consistent picture of your tree.
+
+326
+00:16:44.350 --> 00:16:47.620
+<v Speaker F>And so you can always trust that that's going to work.
+
+327
+00:16:47.700 --> 00:16:49.700
+<v Speaker F>Your job isn't to test React, that's our job.
+
+328
+00:16:50.680 --> 00:16:54.610
+<v Speaker F>Uh, but that said, uh, the second piece of good news I have is that for the
+
+329
+00:16:54.900 --> 00:16:59.970
+<v Speaker F>cases when you do actually want to test specific concurrent things in your app.
+
+330
+00:16:59.980 --> 00:17:04.164
+<v Speaker F>Maybe you're working on uh a data library and you you want to
+
+331
+00:17:04.190 --> 00:17:06.610
+<v Speaker F>make sure that the right things get rendered at the right time.
+
+332
+00:17:06.610 --> 00:17:09.176
+<v Speaker F>We're working on some test helpers that you'll be able to use for that.
+
+333
+00:17:09.176 --> 00:17:11.030
+<v Speaker F>Those are gonna be part of the React Test Renderer.
+
+334
+00:17:11.330 --> 00:17:14.435
+<v Speaker F>Uh we're also looking at adding some helpers
+
+335
+00:17:14.460 --> 00:17:17.330
+<v Speaker F>to make it easier in like Jest or another test
+
+336
+00:17:17.410 --> 00:17:20.320
+<v Speaker F>runner to uh expect that exactly the right
+
+337
+00:17:20.360 --> 00:17:21.686
+<v Speaker F>things have been rendered at the right time.
+
+338
+00:17:21.686 --> 00:17:23.630
+<v Speaker F>And we're gonna try to make it possible to do that
+
+339
+00:17:23.690 --> 00:17:25.950
+<v Speaker F>so that basically you can mock out time completely.
+
+340
+00:17:26.180 --> 00:17:30.710
+<v Speaker F>And you can say, OK, let's say that React starts rendering it and it gets this far.
+
+341
+00:17:30.710 --> 00:17:33.574
+<v Speaker F>And then it gets interrupted and some other work happens.
+
+342
+00:17:33.610 --> 00:17:36.710
+<v Speaker F>And you can specify exactly the order that things happen so that
+
+343
+00:17:37.120 --> 00:17:39.030
+<v Speaker F>you can make sure you're testing the same thing every time.
+
+344
+00:17:39.380 --> 00:17:41.735
+<v Speaker G>We actually published an alpha of the react-jest
+
+345
+00:17:41.735 --> 00:17:46.350
+<v Speaker G>package with those custom expect to blah helpers.
+
+346
+00:17:46.350 --> 00:17:48.971
+<v Speaker G>But they're prefixed with unstable because they might change a little bit.
+
+347
+00:17:48.971 --> 00:17:52.700
+<v Speaker D>It's also the exact same- strategy we use to test React itself.
+
+348
+00:17:52.700 --> 00:17:55.671
+<v Speaker D>So if it's good enough for us, it's probably good enough for any
+
+349
+00:17:55.671 --> 00:17:59.833
+<v Speaker D>advanced use cases that a like a data framework might want to test.
+
+350
+00:17:59.833 --> 00:18:01.860
+<v Speaker D>So we're dogfooding it.
+
+351
+00:18:02.610 --> 00:18:07.660
+<v Speaker C>Awesome, thank you. Another one of the packages that uh that was talked about today—
+
+352
+00:18:07.900 --> 00:18:10.020
+<v Speaker C>um well, there are two other packages specifically.
+
+353
+00:18:10.020 --> 00:18:14.220
+<v Speaker C>There's the Scheduler package and the React Cache package.
+
+354
+00:18:14.380 --> 00:18:17.980
+<v Speaker C>Um the Scheduler package, from my understanding,
+
+355
+00:18:17.980 --> 00:18:20.584
+<v Speaker C>uh and it's a pretty shallow understanding,
+
+356
+00:18:20.584 --> 00:18:25.350
+<v Speaker C>is uh is basically something that is not meant to be specific to React.
+
+357
+00:18:25.800 --> 00:18:28.310
+<v Speaker C>It's maybe just kind of filling in some—
+
+358
+00:18:28.910 --> 00:18:31.290
+<v Speaker C>uh maybe just some holes or some things that you
+
+359
+00:18:31.290 --> 00:18:34.070
+<v Speaker C>would like to see in the native browser APIs.
+
+360
+00:18:34.460 --> 00:18:37.097
+<v Speaker C>I was reading through the source and there was a comment
+
+361
+00:18:37.097 --> 00:18:40.260
+<v Speaker C>about about how you couldn't use requestIdleCallback,
+
+362
+00:18:40.270 --> 00:18:43.910
+<v Speaker C>and there was kind of a postMessage hack that was kind of in there.
+
+363
+00:18:44.440 --> 00:18:48.024
+<v Speaker C>Uh, with re- with regards to the stuff that you're doing in the scheduler package,
+
+364
+00:18:48.024 --> 00:18:49.480
+<v Speaker C>it's my understanding basically that that
+
+365
+00:18:49.480 --> 00:18:51.400
+<v Speaker C>you'd like that stuff to be sort of built in.
+
+366
+00:18:51.400 --> 00:18:54.870
+<v Speaker C>Can anybody sort of talk to that, or what what's going on in the scheduler
+
+367
+00:18:54.870 --> 00:18:57.317
+<v Speaker C>package and and who you've been working with and how's it going?
+
+368
+00:18:58.030 --> 00:19:01.040
+<v Speaker E>Right, so the scheduler package is uh really
+
+369
+00:19:01.150 --> 00:19:04.870
+<v Speaker E>providing a priority queue for your whole platform.
+
+370
+00:19:05.400 --> 00:19:10.660
+<v Speaker E>So it's about getting certain uh work to have higher priority than other work.
+
+371
+00:19:11.360 --> 00:19:14.407
+<v Speaker E>And one thing that is problematic with a
+
+372
+00:19:14.407 --> 00:19:17.060
+<v Speaker E>priority queue is to have two different ones.
+
+373
+00:19:17.730 --> 00:19:19.634
+<v Speaker E>So if you have two different priority queues,
+
+374
+00:19:19.634 --> 00:19:23.397
+<v Speaker E>you can only work- you can only pick everything from
+
+375
+00:19:23.397 --> 00:19:25.180
+<v Speaker E>one and then pick everything from the other one.
+
+376
+00:19:25.830 --> 00:19:29.351
+<v Speaker E>It's hard to say whether high priority in your priority queue
+
+377
+00:19:29.351 --> 00:19:32.040
+<v Speaker E>is higher priority than high priority in my priority queue.
+
+378
+00:19:33.220 --> 00:19:34.940
+<v Speaker E>So which one do you take?
+
+379
+00:19:35.530 --> 00:19:39.270
+<v Speaker E>So that's kind of a fundamental coordination problem,
+
+380
+00:19:39.270 --> 00:19:43.630
+<v Speaker E>because you only have one resource, which is the CPU in this case.
+
+381
+00:19:44.340 --> 00:19:48.434
+<v Speaker E>And if we have many different ones- so at Facebook, for example,
+
+382
+00:19:48.434 --> 00:19:51.950
+<v Speaker E>we've noticed that when React tries to have its own scheduler,
+
+383
+00:19:52.980 --> 00:19:58.110
+<v Speaker E>it's hard to coordinate with other libraries and systems within our our website,
+
+384
+00:19:58.360 --> 00:20:02.190
+<v Speaker E>because they will take precedence, or or we'll take precedence.
+
+385
+00:20:02.820 --> 00:20:08.150
+<v Speaker E>And uh Ultimately, I think that we want to be able to,
+
+386
+00:20:09.020 --> 00:20:13.439
+<v Speaker E>as the first step, share this with multiple libraries and and various frameworks.
+
+387
+00:20:13.439 --> 00:20:16.450
+<v Speaker E>And that's why we kind of broke our scheduler
+
+388
+00:20:16.450 --> 00:20:19.300
+<v Speaker E>out into this general scheduler package,
+
+389
+00:20:19.660 --> 00:20:23.581
+<v Speaker E>which allows us to iterate on this and and perhaps uh collaborate with
+
+390
+00:20:23.581 --> 00:20:27.910
+<v Speaker E>more libraries and frameworks to um see if there's overlap there.
+
+391
+00:20:28.540 --> 00:20:33.382
+<v Speaker E>But Ultimately, this is something that needs to go deeper.
+
+392
+00:20:33.420 --> 00:20:37.427
+<v Speaker E>Because even if we are able to coordinate everything
+
+393
+00:20:37.427 --> 00:20:39.600
+<v Speaker E>in the JavaScript community and on your website,
+
+394
+00:20:40.750 --> 00:20:44.160
+<v Speaker E>we're still not coordinating with the work that happens inside of the browser.
+
+395
+00:20:44.920 --> 00:20:49.590
+<v Speaker E>And the only way we're gonna get there is by adding scheduling into the browser.
+
+396
+00:20:50.060 --> 00:20:52.400
+<v Speaker E>So that's kind of where the ultimate goal here is,
+
+397
+00:20:52.710 --> 00:20:55.840
+<v Speaker E>is to actually push this all the way into the platform.
+
+398
+00:20:55.970 --> 00:20:58.610
+<v Speaker E>And that's why we're collaborating, for example,
+
+399
+00:20:58.610 --> 00:21:03.290
+<v Speaker E>with the Chrome team to look at what this might look like in a more standard form.
+
+400
+00:21:03.570 --> 00:21:07.020
+<v Speaker C>So basically, maybe a native API to say, hey,
+
+401
+00:21:07.260 --> 00:21:09.540
+<v Speaker C>this this work here has a certain priority,
+
+402
+00:21:09.540 --> 00:21:11.820
+<v Speaker C>this other work here has less of a priority.
+
+403
+00:21:12.480 --> 00:21:15.180
+<v Speaker E>Yeah, but also make it convenient so that if
+
+404
+00:21:15.180 --> 00:21:17.340
+<v Speaker E>I'm currently working at a high priority,
+
+405
+00:21:17.810 --> 00:21:21.100
+<v Speaker E>then subsequent work that I spawn will also have that priority.
+
+406
+00:21:21.690 --> 00:21:23.830
+<v Speaker E>Or if I'm currently working at low priority,
+
+407
+00:21:24.060 --> 00:21:29.958
+<v Speaker E>I don't want uh my next scheduled work to be high priority by default.
+
+408
+00:21:29.958 --> 00:21:31.640
+<v Speaker E>You want it to be low priority by default.
+
+409
+00:21:31.700 --> 00:21:34.560
+<v Speaker E>So you can it's it's all about coordinating between
+
+410
+00:21:34.560 --> 00:21:36.870
+<v Speaker E>different systems in a very convenient way as well.
+
+411
+00:21:37.340 --> 00:21:40.328
+<v Speaker C>Are there any heuristics you can use to sort of automatically
+
+412
+00:21:40.328 --> 00:21:43.601
+<v Speaker C>determine what sorts of work deserve high priority and low priority?
+
+413
+00:21:43.601 --> 00:21:46.730
+<v Speaker C>For example, keyboard and mouse input, stuff like that?
+
+414
+00:21:47.890 --> 00:21:53.440
+<v Speaker E>Yeah, so there's uh certain things that actually requires still to be synchronous.
+
+415
+00:21:53.970 --> 00:21:57.550
+<v Speaker E>And that's because of the legacy APIs that you work with.
+
+416
+00:21:57.550 --> 00:22:01.062
+<v Speaker E>And and a lot of these APIs, such as text input,
+
+417
+00:22:01.062 --> 00:22:04.000
+<v Speaker E>have have deep consequences into the operating systems.
+
+418
+00:22:04.540 --> 00:22:08.720
+<v Speaker E>And so for those things, we tend to do it synchronously by default.
+
+419
+00:22:09.470 --> 00:22:15.108
+<v Speaker E>Um, there are certain events that we've observed are needs to be serial,
+
+420
+00:22:15.108 --> 00:22:18.918
+<v Speaker E>because they always happen in a predictable order.
+
+421
+00:22:18.918 --> 00:22:25.277
+<v Speaker E>So if I tap things once or twice, um, and tap A and then B,
+
+422
+00:22:25.277 --> 00:22:30.970
+<v Speaker E>it has to happen in the order A and B. Um, and also they are discrete.
+
+423
+00:22:30.980 --> 00:22:34.580
+<v Speaker E>So like if I click click um A and B,
+
+424
+00:22:35.240 --> 00:22:38.820
+<v Speaker E>I can't batch them up into maybe like an AB event.
+
+425
+00:22:39.150 --> 00:22:41.250
+<v Speaker E>I can't have like an A/B click necessarily.
+
+426
+00:22:41.900 --> 00:22:46.176
+<v Speaker E>Whereas with things like mouse moves, you can typically batch them up.
+
+427
+00:22:46.220 --> 00:22:49.227
+<v Speaker E>You can do things like throttling and stuff like that.
+
+428
+00:22:49.227 --> 00:22:55.295
+<v Speaker E>So throttling is something that typically- where you would use throttling
+
+429
+00:22:55.295 --> 00:22:59.640
+<v Speaker E>today is where you typically can have low priority by default tomorrow.
+
+430
+00:23:00.270 --> 00:23:01.720
+<v Speaker C>That makes a lot of sense. Thank you.
+
+431
+00:23:02.810 --> 00:23:04.910
+<v Speaker C>One more question about the uh the scheduler.
+
+432
+00:23:05.160 --> 00:23:07.083
+<v Speaker C>Is that something that people sort of opt
+
+433
+00:23:07.083 --> 00:23:10.475
+<v Speaker C>into when they use createRoot/concurrentMode,
+
+434
+00:23:10.475 --> 00:23:14.380
+<v Speaker C>or is that something that's sort of- how do you sort of opt into that in 16.7?
+
+435
+00:23:14.960 --> 00:23:18.322
+<v Speaker D>So React will use it when you're concurrently rendering with React.
+
+436
+00:23:18.322 --> 00:23:19.533
+<v Speaker D>It'll be part of the framework,
+
+437
+00:23:19.533 --> 00:23:23.660
+<v Speaker D>so the user won't have any uh interaction with that package.
+
+438
+00:23:23.820 --> 00:23:26.783
+<v Speaker D>Um and I think in general, most most instances of this
+
+439
+00:23:26.783 --> 00:23:29.620
+<v Speaker D>scheduler package will probably come at the framework level.
+
+440
+00:23:29.620 --> 00:23:32.380
+<v Speaker D>So for instance, a very common one will be a router.
+
+441
+00:23:32.890 --> 00:23:38.460
+<v Speaker D>Or every time a user clicks on a link, um the router can automatically uh set
+
+442
+00:23:38.460 --> 00:23:43.060
+<v Speaker D>the priority of updates that are triggered as a result of that um navigation.
+
+443
+00:23:43.380 --> 00:23:46.466
+<v Speaker D>Uh and so the user will automatically get the correct priority,
+
+444
+00:23:46.466 --> 00:23:50.260
+<v Speaker D>which is you know just normal non-blocking priority for that navigation,
+
+445
+00:23:50.490 --> 00:23:52.180
+<v Speaker D>um without having to do anything extra.
+
+446
+00:23:52.720 --> 00:23:55.634
+<v Speaker D>Um but there will occasionally probably be some times when,
+
+447
+00:23:55.634 --> 00:23:57.660
+<v Speaker D>uh as in the example perhaps that I showed- well,
+
+448
+00:23:57.980 --> 00:24:00.277
+<v Speaker D>actually the example I showed in my talk today was an example where
+
+449
+00:24:00.277 --> 00:24:03.378
+<v Speaker D>the router probably would just handle the the tab being deferred.
+
+450
+00:24:03.378 --> 00:24:06.301
+<v Speaker D>But um there probably are some cases where the user might want to
+
+451
+00:24:06.301 --> 00:24:09.634
+<v Speaker D>import the package themselves and and schedule at a certain priority.
+
+452
+00:24:09.634 --> 00:24:12.830
+<v Speaker D>But I think, I don't know, I'm guessing it'll probably be pretty rare and
+
+453
+00:24:12.830 --> 00:24:17.420
+<v Speaker D>the frameworks will uh give a a good experience just kind of by default.
+
+454
+00:24:18.170 --> 00:24:23.649
+<v Michael Jackson>We've started trying to avoid saying uh low and like high priority
+
+455
+00:24:23.649 --> 00:24:28.360
+<v Michael Jackson>because what we've observed is that people start thinking that oh,
+
+456
+00:24:28.360 --> 00:24:31.160
+<v Michael Jackson>my stuff is important, so like it has to be high.
+
+457
+00:24:31.700 --> 00:24:33.721
+<v Michael Jackson>And then if like every priority is high,
+
+458
+00:24:33.721 --> 00:24:35.880
+<v Michael Jackson>then this doesn't actually help us with anything.
+
+459
+00:24:36.460 --> 00:24:41.062
+<v Michael Jackson>Uh, so instead, we uh we started using normal priority
+
+460
+00:24:41.062 --> 00:24:44.200
+<v Michael Jackson>for just like normal uh events like router change.
+
+461
+00:24:44.750 --> 00:24:49.177
+<v Michael Jackson>And then user blocking priority for things that have to happen right now,
+
+462
+00:24:49.177 --> 00:24:50.680
+<v Michael Jackson>such as, for example, hover.
+
+463
+00:24:51.370 --> 00:24:56.160
+<v Michael Jackson>And uh so that they interrupt uh things at the normal priority.
+
+464
+00:24:57.390 --> 00:25:00.575
+<v Speaker C>You know, I I like to run all of my code at high priority.
+
+465
+00:25:00.575 --> 00:25:03.840
+<v Speaker C>That's why I always use componentWillMount instead of componentDidMount.
+
+466
+00:25:04.640 --> 00:25:06.400
+<v Speaker C>That's that's how I can make sure it runs fast.
+
+467
+00:25:06.690 --> 00:25:07.560
+<v Speaker F>That's why we got rid of it.
+
+468
+00:25:09.770 --> 00:25:11.240
+<v Speaker C>You're just trolling me. All right.
+
+469
+00:25:12.030 --> 00:25:18.424
+<v Speaker C>Um there was also another API in uh in 16.7 uh from the React Cache package.
+
+470
+00:25:18.424 --> 00:25:20.960
+<v Speaker C>Now, I was talking to Andrew about this a little earlier.
+
+471
+00:25:21.130 --> 00:25:23.053
+<v Speaker C>It's uh called CreateResource.
+
+472
+00:25:23.080 --> 00:25:26.398
+<v Speaker C>And you said, you know, maybe this is just sort of a reference implementation
+
+473
+00:25:26.398 --> 00:25:29.926
+<v Speaker C>just to kind of give people an idea of how this could be used.
+
+474
+00:25:29.926 --> 00:25:33.460
+<v Speaker C>Um, it used to be called the SimpleCacheProvider, if I'm not mistaken.
+
+475
+00:25:33.770 --> 00:25:35.588
+<v Speaker D>Yeah. So we've gone back and forth on this package.
+
+476
+00:25:35.588 --> 00:25:37.460
+<v Speaker D>It's had many different names.
+
+477
+00:25:38.030 --> 00:25:40.780
+<v Speaker D>Uh, I think the original name maybe is pretty apt.
+
+478
+00:25:40.810 --> 00:25:43.890
+<v Speaker D>Our current thinking is that, um, realistically,
+
+479
+00:25:43.890 --> 00:25:47.404
+<v Speaker D>the way most people will probably end up using this caching
+
+480
+00:25:47.404 --> 00:25:50.050
+<v Speaker D>strategy that we've described in conjunction with Suspense
+
+481
+00:25:50.450 --> 00:25:53.950
+<v Speaker D>is via one of the data frameworks like Relay or Apollo,
+
+482
+00:25:54.980 --> 00:25:58.356
+<v Speaker D>which is uh pretty good because if you're already using one of those frameworks,
+
+483
+00:25:58.356 --> 00:26:02.127
+<v Speaker D>then hopefully uh you'll just get a lot of this behavior just for free
+
+484
+00:26:02.127 --> 00:26:05.310
+<v Speaker D>out of the box without having to do that much to your to your code.
+
+485
+00:26:05.470 --> 00:26:08.645
+<v Speaker D>Um but we wanted— uh you know in the initial
+
+486
+00:26:08.645 --> 00:26:10.897
+<v Speaker D>few weeks and months of the Suspense release,
+
+487
+00:26:10.897 --> 00:26:15.218
+<v Speaker D>we wanted people to have a way to try this out um and get a sense for
+
+488
+00:26:15.218 --> 00:26:18.063
+<v Speaker D>what Suspense is like even before all of their frameworks might update.
+
+489
+00:26:18.063 --> 00:26:20.734
+<v Speaker D>Plus there's always gonna be these smaller things
+
+490
+00:26:20.734 --> 00:26:24.188
+<v Speaker D>like perhaps images or uh you know one-off
+
+491
+00:26:24.210 --> 00:26:25.711
+<v Speaker D>things that you get from the server that don't
+
+492
+00:26:25.711 --> 00:26:28.228
+<v Speaker D>necessarily need a full-blown solution like Apollo.
+
+493
+00:26:28.228 --> 00:26:32.043
+<v Speaker D>And perhaps React Cache or something like it will be useful for those cases.
+
+494
+00:26:32.043 --> 00:26:34.020
+<v Speaker D>I would say it serves about two purposes.
+
+495
+00:26:34.220 --> 00:26:37.450
+<v Speaker D>One is as a reference implementation perhaps for
+
+496
+00:26:37.450 --> 00:26:39.510
+<v Speaker D>these other libraries like Apollo and Relay.
+
+497
+00:26:39.670 --> 00:26:43.670
+<v Speaker D>Uh and the other is um just for these basic one-off use cases.
+
+498
+00:26:44.510 --> 00:26:49.180
+<v Speaker C>Awesome, thank you. Uh, I want to talk about uh the profiler.
+
+499
+00:26:49.400 --> 00:26:52.524
+<v Speaker C>So, there's a a new profiler that shipped with,
+
+500
+00:26:52.524 --> 00:26:56.036
+<v Speaker C>I believe, React 16.5, uh the DevTools profiler.
+
+501
+00:26:56.036 --> 00:26:57.717
+<v Speaker C>So, if you've got the React DevTools installed,
+
+502
+00:26:57.717 --> 00:27:01.500
+<v Speaker C>you'll now have a profiler tab, assuming you're running 16.5 or later.
+
+503
+00:27:02.090 --> 00:27:05.220
+<v Speaker C>Um, and the profiler lets you kind of take a look at
+
+504
+00:27:05.220 --> 00:27:07.913
+<v Speaker C>how- I don't want to say this the wrong way, right?
+
+505
+00:27:07.913 --> 00:27:11.710
+<v Speaker C>Because it the approach is it lets you see how long a certain commit took.
+
+506
+00:27:12.110 --> 00:27:14.800
+<v Speaker C>We're not actually talking about like wall time here.
+
+507
+00:27:14.800 --> 00:27:18.182
+<v Speaker C>We're talking about time that React took to take the work,
+
+508
+00:27:18.182 --> 00:27:20.251
+<v Speaker C>which I think is significant in the context of all
+
+509
+00:27:20.251 --> 00:27:22.375
+<v Speaker C>of this concurrent stuff that we're talking about,
+
+510
+00:27:22.375 --> 00:27:25.880
+<v Speaker C>because React could, you know, start doing some work, start rendering a tree.
+
+511
+00:27:25.880 --> 00:27:28.510
+<v Speaker C>Oh, there's a fetch. Okay, now we've gotten back from the fetch.
+
+512
+00:27:28.510 --> 00:27:29.560
+<v Speaker C>Now we're doing more work.
+
+513
+00:27:30.050 --> 00:27:33.440
+<v Speaker C>I bet that was kind of tricky to put all together, right?
+
+514
+00:27:33.860 --> 00:27:38.173
+<v Speaker G>Yeah, it was. It was tricky, um, in part because I I wasn't familiar
+
+515
+00:27:38.173 --> 00:27:40.003
+<v Speaker G>with some of the code that I had to work with.
+
+516
+00:27:40.003 --> 00:27:43.290
+<v Speaker G>And Sebastian and Andrew were super helpful uh getting me ramped up on it.
+
+517
+00:27:43.730 --> 00:27:48.800
+<v Speaker G>Um, the profiler shows you um time spent rendering your components,
+
+518
+00:27:49.290 --> 00:27:51.840
+<v Speaker G>but it shows you that time grouped by commit.
+
+519
+00:27:52.250 --> 00:27:54.860
+<v Speaker G>And when I say commit, I mean when React committed
+
+520
+00:27:54.860 --> 00:27:56.560
+<v Speaker G>changes to the DOM or to the NativeView.
+
+521
+00:27:57.030 --> 00:28:02.400
+<v Speaker G>Um, you can see the wall time, it's it's actually there in some form,
+
+522
+00:28:02.770 --> 00:28:05.920
+<v Speaker G>but it's more about the duration spent on the components.
+
+523
+00:28:06.180 --> 00:28:08.230
+<v Speaker G>And this is um this is really important
+
+524
+00:28:08.230 --> 00:28:11.638
+<v Speaker G>because ever since we added error boundaries,
+
+525
+00:28:11.638 --> 00:28:13.930
+<v Speaker G>but even more so with concurrent mode, um,
+
+526
+00:28:14.480 --> 00:28:19.586
+<v Speaker G>the the time React spends rendering your components is- it might be a little
+
+527
+00:28:19.586 --> 00:28:23.470
+<v Speaker G>difficult to like parse with the traditional browser profiling tools.
+
+528
+00:28:23.470 --> 00:28:28.090
+<v Speaker G>And we wanted to give the user sort of a nice, clear, succinct picture of that.
+
+529
+00:28:28.230 --> 00:28:31.394
+<v Speaker G>Whereas if you look in like the profiling tab and you see the time slicing,
+
+530
+00:28:31.394 --> 00:28:34.170
+<v Speaker G>it's actually kind of spread out and kind of hard to stitch together.
+
+531
+00:28:34.810 --> 00:28:37.380
+<v Speaker C>Well, and with all the other stuff that the browser's doing anyway too,
+
+532
+00:28:37.380 --> 00:28:40.660
+<v Speaker C>you get, you know, you like some, you know,
+
+533
+00:28:40.790 --> 00:28:45.059
+<v Speaker C>you render a list of 1,000 items and one item took 3 milliseconds and the rest
+
+534
+00:28:45.059 --> 00:28:48.972
+<v Speaker C>of them were super quick and you look at that one and think, what was that? GC?
+
+535
+00:28:48.972 --> 00:28:50.179
+<v Speaker C>You know, like what was going on?
+
+536
+00:28:50.179 --> 00:28:54.420
+<v Speaker C>So it's, I I I like the approach that you took of uh basing it on on commits.
+
+537
+00:28:54.540 --> 00:28:58.848
+<v Speaker G>We also tried to make this more actionable because it doesn't really show you the
+
+538
+00:28:58.848 --> 00:29:02.149
+<v Speaker G>time React may have spent doing something, which is not something you can improve.
+
+539
+00:29:02.149 --> 00:29:05.000
+<v Speaker G>It shows you more or less the time spent inside
+
+540
+00:29:05.000 --> 00:29:07.160
+<v Speaker G>render functions and life cycles that you control.
+
+541
+00:29:07.740 --> 00:29:12.120
+<v Speaker G>And we tried to make it beginner-friendly with like the coloring and the sizing.
+
+542
+00:29:12.670 --> 00:29:14.680
+<v Speaker G>Beginner-friendly is not a great word, um,
+
+543
+00:29:14.890 --> 00:29:16.440
+<v Speaker G>because it's helpful even to like people who
+
+544
+00:29:16.440 --> 00:29:18.240
+<v Speaker G>are really familiar with the profiler, like me.
+
+545
+00:29:18.240 --> 00:29:19.416
+<v Speaker G>Like I use it all the time,
+
+546
+00:29:19.416 --> 00:29:23.960
+<v Speaker G>and the colors where it just makes something pop is really helpful because,
+
+547
+00:29:24.500 --> 00:29:29.080
+<v Speaker G>um, with a traditional, uh, flame graph, you, um,
+
+548
+00:29:29.870 --> 00:29:33.297
+<v Speaker G>you might spend sort of more time scanning and looking for the delta
+
+549
+00:29:33.297 --> 00:29:36.990
+<v Speaker G>between each level in the tree or in the graph, whereas with this,
+
+550
+00:29:36.990 --> 00:29:39.620
+<v Speaker G>we just- hopefully the colors sort of pop and give you like
+
+551
+00:29:39.620 --> 00:29:43.160
+<v Speaker G>really quick um hints of where you should focus initially.
+
+552
+00:29:43.540 --> 00:29:45.711
+<v Speaker G>Um and it and it works in a way that sort of hopefully
+
+553
+00:29:45.711 --> 00:29:48.530
+<v Speaker G>hides the some of the inherent complexity of concurrent.
+
+554
+00:29:49.310 --> 00:29:51.590
+<v Speaker C>Uh you actually showed me, Brian,
+
+555
+00:29:51.600 --> 00:29:55.278
+<v Speaker C>a uh piece of the Facebook ads interface yesterday that
+
+556
+00:29:55.278 --> 00:29:57.010
+<v Speaker C>and we ran the profiler on a little bit of
+
+557
+00:29:57.010 --> 00:29:59.220
+<v Speaker C>it and there was a this giant flame graph,
+
+558
+00:29:59.220 --> 00:30:02.153
+<v Speaker C>which was really interesting, but it was really hard for me to sort
+
+559
+00:30:02.153 --> 00:30:05.260
+<v Speaker C>of wrap my head around and figure out how to read the flame graph.
+
+560
+00:30:05.610 --> 00:30:09.480
+<v Speaker C>I guess I just need to search and be like, how to how to read a flame graph.
+
+561
+00:30:09.520 --> 00:30:13.160
+<v Speaker C>Is there any any way that you uh learned how or things that you found useful?
+
+562
+00:30:13.230 --> 00:30:15.647
+<v Speaker G>Uh, yeah, um, maybe.
+
+563
+00:30:15.647 --> 00:30:19.180
+<v Speaker G>I think, I hope our DevTools flame graph is a little more um
+
+564
+00:30:20.000 --> 00:30:23.060
+<v Speaker G>digestible than sort of the traditional browser flame graph.
+
+565
+00:30:23.490 --> 00:30:27.472
+<v Speaker G>Um, it basically shows you sort of two pieces of info- well,
+
+566
+00:30:27.472 --> 00:30:28.738
+<v Speaker G>I guess three pieces of information.
+
+567
+00:30:28.738 --> 00:30:30.040
+<v Speaker G>It shows you the name of your component.
+
+568
+00:30:30.650 --> 00:30:34.704
+<v Speaker G>Um, the Ads Manager that we saw was a production- I think it was like a minified,
+
+569
+00:30:34.704 --> 00:30:37.264
+<v Speaker G>so the names were all single letters, which is not super helpful.
+
+570
+00:30:37.264 --> 00:30:40.827
+<v Speaker G>But normally in dev mode, at least, it'll be the name of your React components,
+
+571
+00:30:40.827 --> 00:30:43.467
+<v Speaker G>which if you're working on an app, you're probably familiar with that.
+
+572
+00:30:43.467 --> 00:30:46.600
+<v Speaker G>You're probably somewhat familiar with your tree, so it's a little easier to scan.
+
+573
+00:30:47.310 --> 00:30:48.575
+<v Speaker G>And then it shows you a number,
+
+574
+00:30:48.575 --> 00:30:51.860
+<v Speaker G>which is the amount of time in milliseconds that we spent rendering that component.
+
+575
+00:30:51.860 --> 00:30:53.080
+<v Speaker G>And then it shows you a color.
+
+576
+00:30:53.590 --> 00:30:56.027
+<v Speaker G>And the color is really where the important information is.
+
+577
+00:30:56.027 --> 00:30:59.790
+<v Speaker G>So it's a- it's gray if it didn't render at all because it was a
+
+578
+00:30:59.970 --> 00:31:02.790
+<v Speaker G>pure component or just it wasn't part of the tree that updated.
+
+579
+00:31:03.180 --> 00:31:05.950
+<v Speaker G>And then it's a gradient of sort of cool blue
+
+580
+00:31:05.950 --> 00:31:09.350
+<v Speaker G>for fast to like bright yellow for slow.
+
+581
+00:31:09.890 --> 00:31:13.364
+<v Speaker G>And so ideally you just look at the graph and if anything is bright yellow,
+
+582
+00:31:13.364 --> 00:31:15.990
+<v Speaker G>you know like that's the most expensive thing.
+
+583
+00:31:16.300 --> 00:31:18.014
+<v Speaker G>And then you look at the number and you see, oh,
+
+584
+00:31:18.014 --> 00:31:20.403
+<v Speaker G>but that was only a tenth of a millisecond, I don't care.
+
+585
+00:31:20.403 --> 00:31:23.130
+<v Speaker G>Or you see like, oh, that was 300 milliseconds, I do care.
+
+586
+00:31:23.720 --> 00:31:25.970
+<v Speaker G>Um, and then you have to sort of use your human brain to
+
+587
+00:31:25.970 --> 00:31:28.690
+<v Speaker G>decide whether it's something you want to optimize from there.
+
+588
+00:31:28.980 --> 00:31:29.730
+<v Speaker D>My human brain?
+
+589
+00:31:30.360 --> 00:31:31.708
+<v Speaker C>A non-human brain?
+
+590
+00:31:31.708 --> 00:31:33.476
+<v Speaker C>What would a non-human brain think of this?
+
+591
+00:31:33.476 --> 00:31:36.130
+<v Speaker G>Sorry, that's a term I picked up from a long time ago.
+
+592
+00:31:36.360 --> 00:31:39.176
+<v Speaker G>I meant to say, so I mean to say, um, intuitively you might say,
+
+593
+00:31:39.176 --> 00:31:41.490
+<v Speaker G>well, why don't you just tell me what needs to be better?
+
+594
+00:31:41.830 --> 00:31:43.358
+<v Speaker G>Like, why don't you have some heuristics?
+
+595
+00:31:43.358 --> 00:31:45.610
+<v Speaker G>And it's a little tricky because as developers,
+
+596
+00:31:45.610 --> 00:31:47.330
+<v Speaker G>we're often using really fast laptops.
+
+597
+00:31:47.520 --> 00:31:50.659
+<v Speaker G>And so something might be fast for us, but doesn't mean it's fast for everyone.
+
+598
+00:31:50.659 --> 00:31:53.499
+<v Speaker G>And also, we use our apps so often,
+
+599
+00:31:53.499 --> 00:31:56.270
+<v Speaker G>we sort of fall into patterns that are maybe more efficient.
+
+600
+00:31:56.740 --> 00:31:58.390
+<v Speaker G>So I was helping someone, I don't remember who,
+
+601
+00:31:58.780 --> 00:32:01.710
+<v Speaker G>but we were profiling a dropdown typeahead component the other day.
+
+602
+00:32:02.230 --> 00:32:06.833
+<v Speaker G>And they had a debounced input, and it, after some small delay,
+
+603
+00:32:06.833 --> 00:32:08.460
+<v Speaker G>would filter a really big list of items.
+
+604
+00:32:08.460 --> 00:32:11.950
+<v Speaker G>And we saw in the profiler that that filter took about 100 milliseconds.
+
+605
+00:32:12.580 --> 00:32:13.630
+<v Speaker G>But it only ran once.
+
+606
+00:32:14.770 --> 00:32:17.967
+<v Speaker G>But I I thought, well, yeah, but that's because you typed really fast.
+
+607
+00:32:17.967 --> 00:32:19.806
+<v Speaker G>And so the filter function only ran once.
+
+608
+00:32:19.830 --> 00:32:21.230
+<v Speaker G>But I've seen people type.
+
+609
+00:32:21.690 --> 00:32:24.400
+<v Speaker G>And like they're often like tick, tick, tick.
+
+610
+00:32:24.510 --> 00:32:26.184
+<v Speaker G>And the filter function might run a couple of times.
+
+611
+00:32:26.184 --> 00:32:28.236
+<v Speaker G>So it's important to remember that like what the profiler
+
+612
+00:32:28.236 --> 00:32:30.870
+<v Speaker G>shows us might not be how the users experience the app.
+
+613
+00:32:31.330 --> 00:32:33.606
+<v Speaker G>And so this is why we tried to give you sort of
+
+614
+00:32:33.606 --> 00:32:36.930
+<v Speaker G>the the raw information in a like digestible way.
+
+615
+00:32:36.930 --> 00:32:39.910
+<v Speaker G>And then we let you sort of decide what to act on. Got it.
+
+616
+00:32:40.320 --> 00:32:42.910
+<v Speaker D>Uh, and there's also, of course, the Trace API,
+
+617
+00:32:42.910 --> 00:32:46.430
+<v Speaker D>which um is uh is just kind of the way to say,
+
+618
+00:32:46.430 --> 00:32:50.574
+<v Speaker D>hey, uh I wanna I wanna output something to the profiler here.
+
+619
+00:32:50.574 --> 00:32:52.996
+<v Speaker D>I wanna send the message uh send a message to the profiler.
+
+620
+00:32:52.996 --> 00:32:54.232
+<v Speaker D>Here's the date and the timestamp.
+
+621
+00:32:54.232 --> 00:32:57.641
+<v Speaker D>I thought that was so that kind of completes the the package about profiling.
+
+622
+00:32:57.641 --> 00:32:58.550
+<v Speaker D>Super excited to use that.
+
+623
+00:32:58.870 --> 00:32:59.630
+<v Speaker G>Yeah, really quick note.
+
+624
+00:32:59.740 --> 00:33:03.447
+<v Speaker G>I will say that you can use Trace in a programmatic way as well.
+
+625
+00:33:03.447 --> 00:33:07.807
+<v Speaker G>And the idea is that maybe you You use a profiler around the root of
+
+626
+00:33:07.807 --> 00:33:11.580
+<v Speaker G>your app or a couple of small parts of your app to track data over time.
+
+627
+00:33:11.970 --> 00:33:16.170
+<v Speaker G>And then maybe you see, oh, well, this part of my app became slow around this date.
+
+628
+00:33:16.270 --> 00:33:20.120
+<v Speaker G>I don't know why. That's when you can go in and use Trace to add some
+
+629
+00:33:20.120 --> 00:33:22.060
+<v Speaker G>labels to things you think might be the cause.
+
+630
+00:33:22.410 --> 00:33:26.363
+<v Speaker G>And then the profiling API, just like the DevTools, will tell you like, hey,
+
+631
+00:33:26.363 --> 00:33:27.980
+<v Speaker G>this was a commit, it took this long,
+
+632
+00:33:28.290 --> 00:33:31.313
+<v Speaker G>and this was the label or labels that was associated.
+
+633
+00:33:31.313 --> 00:33:33.115
+<v Speaker G>So it can also be like a nice way for you to
+
+634
+00:33:33.115 --> 00:33:34.930
+<v Speaker G>sort of dig in and find the cause of something.
+
+635
+00:33:35.500 --> 00:33:37.123
+<v Speaker G>Even if you can't reproduce it locally,
+
+636
+00:33:37.123 --> 00:33:41.170
+<v Speaker G>maybe you just sort of gather data from users with that.
+
+637
+00:33:41.550 --> 00:33:44.938
+<v Speaker C>So would you would you uh envision somebody sort of like taking
+
+638
+00:33:44.938 --> 00:33:48.090
+<v Speaker C>snapshots of that data and then tracking performance over time?
+
+639
+00:33:48.090 --> 00:33:50.560
+<v Speaker C>Or maybe just checking out two different commits of the app and-
+
+640
+00:33:50.560 --> 00:33:55.264
+<v Speaker G>Either. So we're we're using um uh inter- the the tracing—
+
+641
+00:33:55.264 --> 00:33:59.610
+<v Speaker G>uh we're using Trace uh a little bit and the profiler a little bit at Facebook,
+
+642
+00:33:59.610 --> 00:34:01.170
+<v Speaker G>um within New Clyde, for example.
+
+643
+00:34:01.640 --> 00:34:05.110
+<v Speaker G>To gather metrics for our users to see if there's regressions over time.
+
+644
+00:34:05.510 --> 00:34:07.320
+<v Speaker G>I don't know if they've found anything yet,
+
+645
+00:34:07.320 --> 00:34:09.802
+<v Speaker G>but they the data they said has been like coming
+
+646
+00:34:09.802 --> 00:34:11.320
+<v Speaker G>in and looking and looking like it will be
+
+647
+00:34:11.320 --> 00:34:13.360
+<v Speaker G>helpful in the future if there's a regression. So,
+
+648
+00:34:14.010 --> 00:34:19.470
+<v Speaker C>okay, let's talk about the— uh let's talk about the big one here. Hooks.
+
+649
+00:34:19.950 --> 00:34:21.080
+<v Speaker F>What are hooks?
+
+650
+00:34:21.310 --> 00:34:25.220
+<v Speaker C>Uh also known as fixins, smushins.
+
+651
+00:34:26.050 --> 00:34:27.940
+<v Speaker C>Uh what other names do we have?
+
+652
+00:34:28.169 --> 00:34:29.279
+<v Speaker C>For the hooks?
+
+653
+00:34:29.939 --> 00:34:30.938
+<v Michael Jackson>Attachments.
+
+654
+00:34:30.938 --> 00:34:32.069
+<v Speaker C>Attachments.
+
+655
+00:34:32.069 --> 00:34:32.679
+<v Speaker F>Pins.
+
+656
+00:34:33.129 --> 00:34:35.347
+<v Speaker D>I think we considered effects at one point.
+
+657
+00:34:35.347 --> 00:34:37.556
+<v Speaker D>Not that seriously, but that would- I remember
+
+658
+00:34:37.556 --> 00:34:40.877
+<v Speaker D>seeing the list and I was surprised by the effects. It seems weird now.
+
+659
+00:34:40.877 --> 00:34:44.619
+<v Speaker C>You could have shortened it to the letters FX. And
+
+660
+00:34:44.619 --> 00:34:47.263
+<v Speaker F>that must have been before we decided on the name useEffect.
+
+661
+00:34:47.263 --> 00:34:48.069
+<v Speaker D>Oh yeah, it was. Yeah.
+
+662
+00:34:49.609 --> 00:34:51.059
+<v Speaker F>Originally it was useLifecycle.
+
+663
+00:34:51.899 --> 00:34:55.120
+<v Speaker C>Ah, useLifecycle. Huh.
+
+664
+00:34:56.210 --> 00:34:57.270
+<v Speaker C>Yeah, I like that.
+
+665
+00:34:57.760 --> 00:35:00.902
+<v Speaker F>Well, we decided useEffect was better, so don't get too attached.
+
+666
+00:35:00.902 --> 00:35:02.890
+<v Speaker C>Yeah, no, right. Yeah, no, useEffect is way better.
+
+667
+00:35:03.360 --> 00:35:05.510
+<v Michael Jackson>Do we want to reveal the original name?
+
+668
+00:35:06.560 --> 00:35:08.980
+<v Speaker F>I've told a couple of people at this conference already.
+
+669
+00:35:09.142 --> 00:35:10.594
+<v Speaker D>It was bad. We shouldn't.
+
+670
+00:35:10.594 --> 00:35:11.448
+<v Michael Jackson>Sebastian,
+
+671
+00:35:11.448 --> 00:35:13.700
+<v Speaker E>it will always be Augmenters to me.
+
+672
+00:35:14.650 --> 00:35:18.806
+<v Speaker C>Augmenters? Like A-U-G- But
+
+673
+00:35:18.806 --> 00:35:20.650
+<v Speaker G>then no one could spell it, including-
+
+674
+00:35:21.360 --> 00:35:23.530
+<v Michael Jackson>Even Sebastian wrote Augmenters.
+
+675
+00:35:23.970 --> 00:35:27.450
+<v Michael Jackson>Like ors, or, E-R-S.
+
+676
+00:35:28.320 --> 00:35:30.947
+<v Speaker D>That should be the name. It should be exactly that verbatim. No,
+
+677
+00:35:30.947 --> 00:35:33.190
+<v Speaker C>but I mean, React is very helpful when I misspell things.
+
+678
+00:35:33.190 --> 00:35:36.698
+<v Speaker C>If I misspell component will receive props, it tells me, right?
+
+679
+00:35:36.698 --> 00:35:38.686
+<v Speaker D>If you misspell hooks, we should have a nice method.
+
+680
+00:35:38.686 --> 00:35:39.326
+<v Speaker C>Yeah, yeah, yeah.
+
+681
+00:35:39.326 --> 00:35:40.042
+<v Speaker D>Message for that.
+
+682
+00:35:40.042 --> 00:35:40.920
+<v Speaker C>We could have, we could have.
+
+683
+00:35:40.990 --> 00:35:43.412
+<v Speaker F>But you never typed the word hook in your source code.
+
+684
+00:35:43.412 --> 00:35:46.010
+<v Speaker D>Oh, that's true, yeah. If you misspell use.
+
+685
+00:35:47.400 --> 00:35:48.249
+<v Speaker C>That's right, that's right.
+
+686
+00:35:48.249 --> 00:35:50.730
+<v Speaker F>Y-O-U-S-E.
+
+687
+00:35:50.880 --> 00:35:52.010
+<v Speaker C>So let's talk about that.
+
+688
+00:35:52.010 --> 00:35:54.135
+<v Speaker C>Let's talk about the the spelling because there are
+
+689
+00:35:54.135 --> 00:35:55.430
+<v Speaker C>a couple of things that are kind of significant.
+
+690
+00:35:55.820 --> 00:35:57.030
+<v Speaker C>About the hooks API.
+
+691
+00:35:57.660 --> 00:36:00.110
+<v Speaker C>Um, I'm gonna go through these.
+
+692
+00:36:00.110 --> 00:36:02.704
+<v Speaker C>There are a couple of things that, um, that you know,
+
+693
+00:36:02.704 --> 00:36:07.927
+<v Speaker C>that that I personally consider to be non-issues. But uh some people-
+
+694
+00:36:07.927 --> 00:36:08.968
+<v Speaker D>You don't have to apologize.
+
+695
+00:36:08.968 --> 00:36:10.950
+<v Speaker D>We know your friend doesn't like it.
+
+696
+00:36:11.180 --> 00:36:14.177
+<v Speaker C>My my friend. Let's back up. Let's back up.
+
+697
+00:36:14.560 --> 00:36:16.790
+<v Speaker C>I want to first of all talk about what these these hooks are.
+
+698
+00:36:17.000 --> 00:36:20.710
+<v Speaker C>They are ways to add stateful logic,
+
+699
+00:36:20.710 --> 00:36:27.040
+<v Speaker C>basically encapsulate some stateful logic and add those to functional components,
+
+700
+00:36:27.060 --> 00:36:29.230
+<v Speaker C>which, you know, historically have just been a
+
+701
+00:36:29.230 --> 00:36:31.760
+<v Speaker C>function of their props and maybe uh context.
+
+702
+00:36:32.200 --> 00:36:36.920
+<v Speaker C>They now have the ability to use state and also to have side effects like in,
+
+703
+00:36:37.110 --> 00:36:41.000
+<v Speaker C>you know, uh class components can do in componentDidMount, componentDidUpdate, etc.
+
+704
+00:36:41.760 --> 00:36:42.710
+<v Speaker C>So this is awesome, right?
+
+705
+00:36:42.710 --> 00:36:46.410
+<v Speaker C>And and and the the the benefits I think are are pretty huge, right?
+
+706
+00:36:46.520 --> 00:36:51.230
+<v Speaker C>Um, we've seen a couple of people uh using um using the hooks in their talks.
+
+707
+00:36:51.700 --> 00:36:56.030
+<v Speaker C>Uh Ryan showed a talk where he just- there was way, way, way less code.
+
+708
+00:36:56.080 --> 00:36:59.141
+<v Speaker C>Um and so that's always a huge win whenever you can
+
+709
+00:36:59.141 --> 00:37:01.140
+<v Speaker C>cut down on just the amount of code that's written.
+
+710
+00:37:01.430 --> 00:37:04.740
+<v Speaker C>So I I teach React a lot for for my job,
+
+711
+00:37:05.230 --> 00:37:08.353
+<v Speaker C>and I love the fact that there is no more this
+
+712
+00:37:08.353 --> 00:37:11.020
+<v Speaker C>or function binding um that we have to worry
+
+713
+00:37:11.020 --> 00:37:13.140
+<v Speaker C>about like we do in the in the class API.
+
+714
+00:37:13.530 --> 00:37:19.250
+<v Speaker C>Sophie pointed out in her talk that hooks are more human and machine-friendly.
+
+715
+00:37:19.800 --> 00:37:20.290
+<v Speaker F>Hopefully.
+
+716
+00:37:20.710 --> 00:37:22.080
+<v Speaker C>Yeah, no, I I totally agree.
+
+717
+00:37:22.080 --> 00:37:24.860
+<v Speaker C>The the well, so the the human-friendly, I think,
+
+718
+00:37:25.120 --> 00:37:27.610
+<v Speaker C>uh makes sense with the first 2 points that we've made.
+
+719
+00:37:27.610 --> 00:37:30.110
+<v Speaker C>Less code, uh you know, none of the binding and things.
+
+720
+00:37:30.370 --> 00:37:32.346
+<v Speaker C>I want to talk about the machine-friendly a little bit
+
+721
+00:37:32.346 --> 00:37:35.330
+<v Speaker C>because I I think that's actually really significant, right?
+
+722
+00:37:35.880 --> 00:37:39.423
+<v Speaker C>It seems like a a purely functional approach to creating
+
+723
+00:37:39.423 --> 00:37:42.450
+<v Speaker C>components is much more friendly for a minifier,
+
+724
+00:37:42.750 --> 00:37:46.896
+<v Speaker C>um because you can actually munge the function names and variable
+
+725
+00:37:46.896 --> 00:37:50.850
+<v Speaker C>names a lot easier than you can munge uh prototype method names.
+
+726
+00:37:51.080 --> 00:37:52.690
+<v Speaker C>Um I was talking to Tomo.
+
+727
+00:37:53.170 --> 00:37:54.866
+<v Speaker C>He he actually brought up a really good point.
+
+728
+00:37:54.866 --> 00:38:00.050
+<v Speaker C>He's like, he goes, people will be able to like copy and paste a lot more code now.
+
+729
+00:38:00.380 --> 00:38:01.570
+<v Speaker C>I thought that was an interesting thing.
+
+730
+00:38:01.970 --> 00:38:05.800
+<v Michael Jackson>So I remember moving from Backbone to React at some point.
+
+731
+00:38:06.360 --> 00:38:08.810
+<v Michael Jackson>And one thing that really impressed me about
+
+732
+00:38:08.810 --> 00:38:11.370
+<v Michael Jackson>React is that I could just like cut some
+
+733
+00:38:11.380 --> 00:38:14.556
+<v Michael Jackson>code from a from a component and move it into
+
+734
+00:38:14.556 --> 00:38:17.040
+<v Michael Jackson>another component and it would not crash.
+
+735
+00:38:17.640 --> 00:38:21.070
+<v Michael Jackson>So like maybe like I need to also move event handlers for it to work,
+
+736
+00:38:21.270 --> 00:38:24.400
+<v Michael Jackson>but it did not crash like it usually did crash in Backbone.
+
+737
+00:38:25.270 --> 00:38:27.440
+<v Michael Jackson>But that only worked with the render method.
+
+738
+00:38:28.200 --> 00:38:31.592
+<v Michael Jackson>So like it's if I needed to move some life cycles,
+
+739
+00:38:31.592 --> 00:38:34.865
+<v Michael Jackson>then I need to think, okay, what is the order of those things?
+
+740
+00:38:34.865 --> 00:38:36.670
+<v Michael Jackson>How do I merge them together?
+
+741
+00:38:36.750 --> 00:38:40.300
+<v Michael Jackson>And like usually I would need to fiddle quite a bit before I could do it.
+
+742
+00:38:40.810 --> 00:38:44.930
+<v Michael Jackson>But it's interesting that with uh with hooks, you can actually like copy and paste.
+
+743
+00:38:45.430 --> 00:38:49.810
+<v Michael Jackson>Um so some IDEs uh let you extract the function.
+
+744
+00:38:50.320 --> 00:38:52.510
+<v Michael Jackson>And that's kind of like extract extracting a
+
+745
+00:38:52.510 --> 00:38:54.500
+<v Michael Jackson>custom hook is just extracting the function.
+
+746
+00:38:54.960 --> 00:38:57.690
+<v Michael Jackson>And it's also easier to copy and paste some rendering code
+
+747
+00:38:57.880 --> 00:39:00.559
+<v Michael Jackson>together with like the effects and the state it uses.
+
+748
+00:39:00.559 --> 00:39:02.570
+<v Michael Jackson>And it should just work in another component.
+
+749
+00:39:03.140 --> 00:39:05.680
+<v Speaker D>One of the things we're uh we have plans to build,
+
+750
+00:39:05.680 --> 00:39:07.755
+<v Speaker D>but we haven't yet for our website,
+
+751
+00:39:07.755 --> 00:39:11.080
+<v Speaker D>for our docs, is like a collection of what we're calling recipes.
+
+752
+00:39:11.080 --> 00:39:13.920
+<v Speaker D>I think it's very highly inspired by the React Router- I
+
+753
+00:39:13.920 --> 00:39:18.063
+<v Speaker D>think you call them recipes maybe in your docs- where perhaps
+
+754
+00:39:18.063 --> 00:39:22.190
+<v Speaker D>we'll even literally have a copy button next to these recipes
+
+755
+00:39:22.190 --> 00:39:25.950
+<v Speaker D>for very like practical use cases to encourage people like,
+
+756
+00:39:26.070 --> 00:39:29.510
+<v Speaker D>hey, you don't necessarily need to- yeah, well, first of all,
+
+757
+00:39:29.510 --> 00:39:30.757
+<v Speaker D>you don't have to think of these solutions
+
+758
+00:39:30.757 --> 00:39:32.081
+<v Speaker D>yourself because we've given you some help,
+
+759
+00:39:32.090 --> 00:39:33.790
+<v Speaker D>but you also don't necessarily need to,
+
+760
+00:39:34.140 --> 00:39:36.637
+<v Speaker D>you know, go to npm and install this pattern.
+
+761
+00:39:36.637 --> 00:39:39.718
+<v Speaker D>You can just copy it from our from our uh nice recipes
+
+762
+00:39:39.718 --> 00:39:41.720
+<v Speaker D>collection and paste it into your app and see how it works.
+
+763
+00:39:42.210 --> 00:39:46.490
+<v Speaker C>Is there a DOM API for copy to clipboard, or do you still have to use Flash?
+
+764
+00:39:46.490 --> 00:39:49.743
+<v Speaker D>I think there is one now. I think it's-
+
+765
+00:39:49.743 --> 00:39:52.710
+<v Speaker C>That would be awesome if we used Flash on the React website.
+
+766
+00:39:52.710 --> 00:39:54.990
+<v Michael Jackson>You can probably use a hook for that.
+
+767
+00:39:56.631 --> 00:39:59.864
+<v Speaker D>It might only work in Chrome, but I think there is one.
+
+768
+00:39:59.864 --> 00:40:01.160
+<v Speaker C>We have come full circle.
+
+769
+00:40:02.110 --> 00:40:04.780
+<v Speaker C>When uh Dan first showed me hooks,
+
+770
+00:40:04.780 --> 00:40:07.360
+<v Speaker C>the thing that really stood out to me- so you know,
+
+771
+00:40:07.360 --> 00:40:09.700
+<v Speaker C>he showed me some- here's some useState, here's some useContext.
+
+772
+00:40:10.640 --> 00:40:12.807
+<v Speaker C>And then he said, and now look at this.
+
+773
+00:40:12.807 --> 00:40:16.780
+<v Speaker C>We can wrap up all of these, you know, useEffect, useState,
+
+774
+00:40:16.780 --> 00:40:18.967
+<v Speaker C>whatever needs to happen into another
+
+775
+00:40:18.980 --> 00:40:24.020
+<v Speaker C>function called useWidget or whatever, right?
+
+776
+00:40:24.020 --> 00:40:30.083
+<v Speaker C>Use whatever name you want, um, as opposed to spreading out the logic for, you know,
+
+777
+00:40:30.083 --> 00:40:34.980
+<v Speaker C>one behavior across componentDidMount, componentWillUnmount, componentDidUpdate.
+
+778
+00:40:35.490 --> 00:40:38.756
+<v Speaker C>We can now more easily group logic together in chunks.
+
+779
+00:40:38.756 --> 00:40:42.356
+<v Speaker C>That to me was such a huge win. Such a huge win.
+
+780
+00:40:42.356 --> 00:40:46.666
+<v Speaker C>Because uh I mean that we're talking about copying and pasting.
+
+781
+00:40:46.666 --> 00:40:51.410
+<v Speaker C>Like that really makes these bits even easier to sort of move around.
+
+782
+00:40:51.600 --> 00:40:53.980
+<v Speaker F>That's definitely the thing we're most excited about, I think.
+
+783
+00:40:54.080 --> 00:40:57.170
+<v Speaker F>And one of the reasons that we really love this design.
+
+784
+00:40:57.270 --> 00:41:02.191
+<v Speaker F>Um we posted the RFC yesterday, which is our proposal for the design
+
+785
+00:41:02.191 --> 00:41:05.002
+<v Speaker F>we currently have uh for Hooks, and we're open to changing it.
+
+786
+00:41:05.002 --> 00:41:09.770
+<v Speaker F>But one thing I noticed is that several of the comments we got were,
+
+787
+00:41:09.810 --> 00:41:11.840
+<v Speaker F>oh, can we instead do it this way,
+
+788
+00:41:11.840 --> 00:41:15.840
+<v Speaker F>which, you know, might have some slight advantages or be nicer in certain ways.
+
+789
+00:41:16.030 --> 00:41:20.990
+<v Speaker F>But I noticed that all of the alternative proposals that people posted
+
+790
+00:41:21.360 --> 00:41:24.890
+<v Speaker F>did not allow you to extract this sort of logic in the same way.
+
+791
+00:41:24.890 --> 00:41:27.490
+<v Speaker F>They don't really support this custom Hooks model.
+
+792
+00:41:27.960 --> 00:41:31.130
+<v Speaker F>And that's really the thing that I think we love the most about it because
+
+793
+00:41:31.640 --> 00:41:36.210
+<v Speaker F>it really has the potential to help you simplify a lot of your code and to,
+
+794
+00:41:37.000 --> 00:41:39.200
+<v Speaker F>you know, as Dan and I were saying in our talks,
+
+795
+00:41:39.520 --> 00:41:42.650
+<v Speaker F>share logic between two components in a simpler way.
+
+796
+00:41:43.000 --> 00:41:46.850
+<v Speaker F>You know, I was just talking earlier about what it takes to make a useReducer hook,
+
+797
+00:41:47.280 --> 00:41:51.130
+<v Speaker F>uh which could potentially be a replacement for Redux Connect right now.
+
+798
+00:41:51.610 --> 00:41:54.180
+<v Speaker F>Um I was talking to the maintainer of React Redux about that.
+
+799
+00:41:55.020 --> 00:41:59.900
+<v Speaker F>And I think it just opens up a lot of possibilities for simpler APIs.
+
+800
+00:42:00.210 --> 00:42:02.791
+<v Speaker C>I heard somebody describe this useReducer
+
+801
+00:42:02.791 --> 00:42:05.660
+<v Speaker C>specifically as like Dan and Andrew's plan to,
+
+802
+00:42:06.370 --> 00:42:09.194
+<v Speaker C>I guess, integrate Redux into-
+
+803
+00:42:09.194 --> 00:42:11.740
+<v Speaker D>There's also my other great sin, which is recompose.
+
+804
+00:42:13.180 --> 00:42:14.566
+<v Speaker F>Which has now been deprecated.
+
+805
+00:42:14.566 --> 00:42:15.940
+<v Speaker D>Which I deprecated, yes.
+
+806
+00:42:15.970 --> 00:42:18.760
+<v Speaker C>Hey, you did the you did the responsible thing there, Andrew.
+
+807
+00:42:18.860 --> 00:42:20.780
+<v Speaker D>I did, yeah. I agree.
+
+808
+00:42:22.450 --> 00:42:24.120
+<v Speaker D>No one's yelled at me yet. I think it's fine.
+
+809
+00:42:24.180 --> 00:42:25.225
+<v Speaker C>You're good. You're good.
+
+810
+00:42:25.225 --> 00:42:26.926
+<v Speaker D>I haven't even pushed a change in like 2 years,
+
+811
+00:42:26.926 --> 00:42:28.100
+<v Speaker D>so I don't know what they would complain about.
+
+812
+00:42:28.770 --> 00:42:32.300
+<v Speaker C>Um, not not that I think it needs defending,
+
+813
+00:42:32.300 --> 00:42:36.996
+<v Speaker C>but I think there were a lot of common objections to the uh the Hooks API.
+
+814
+00:42:36.996 --> 00:42:39.180
+<v Speaker C>Uh you know, we've talked about some of the benefits.
+
+815
+00:42:39.600 --> 00:42:45.100
+<v Speaker C>Um, some of the kind of, you know, it's it's I think Dan described it as unusual.
+
+816
+00:42:45.500 --> 00:42:47.510
+<v Speaker C>You know, calling hooks is not conditional.
+
+817
+00:42:48.320 --> 00:42:50.809
+<v Speaker C>Uh, we should always name hooks beginning
+
+818
+00:42:50.809 --> 00:42:54.220
+<v Speaker C>with the letters U-S-E, use this, use that.
+
+819
+00:42:54.660 --> 00:42:58.847
+<v Speaker C>Um, so that way it's easy for the linter to find, okay,
+
+820
+00:42:58.847 --> 00:43:01.389
+<v Speaker C>where we're using hooks and make sure that we're not doing things like,
+
+821
+00:43:01.389 --> 00:43:03.270
+<v Speaker C>uh, you know, hiding them behind an if statement.
+
+822
+00:43:04.150 --> 00:43:07.560
+<v Speaker C>Um, also the, um, you know,
+
+823
+00:43:07.560 --> 00:43:12.613
+<v Speaker C>the the order in which we call the hooks uh matters, um, which Honestly,
+
+824
+00:43:12.613 --> 00:43:15.650
+<v Speaker C>when I'm writing code and I'm calling functions,
+
+825
+00:43:15.650 --> 00:43:18.440
+<v Speaker C>it always matters the order that I call those functions in.
+
+826
+00:43:18.440 --> 00:43:20.680
+<v Speaker C>So I think that's kind of a non-issue.
+
+827
+00:43:20.900 --> 00:43:25.640
+<v Speaker C>Um, the main the main challenge that I saw and that I'm a little
+
+828
+00:43:25.860 --> 00:43:29.720
+<v Speaker C>concerned about is that darn second argument to useEffect.
+
+829
+00:43:30.910 --> 00:43:37.330
+<v Speaker C>I mean, I get it, but I think it might pose a, I don't know,
+
+830
+00:43:37.380 --> 00:43:39.830
+<v Speaker C>kind of a little bit of a learning curve for some people.
+
+831
+00:43:39.890 --> 00:43:43.670
+<v Speaker C>So for example, I saw um the Kitze this morning playing around with hooks.
+
+832
+00:43:43.750 --> 00:43:47.468
+<v Speaker C>Yesterday. Obviously, JavaScript developer, he's uh very proficient at it.
+
+833
+00:43:47.468 --> 00:43:49.900
+<v Speaker C>And he he made this thing called React Hanger.
+
+834
+00:43:49.900 --> 00:43:52.220
+<v Speaker C>He he was just playing around with hooks, getting used to them.
+
+835
+00:43:53.000 --> 00:43:55.620
+<v Speaker C>He posted something called useLifecycle,
+
+836
+00:43:56.150 --> 00:43:59.839
+<v Speaker C>and uh and it had like a method onMount and onUnmount, I think.
+
+837
+00:43:59.839 --> 00:44:02.200
+<v Speaker C>And and Dan said, hey, hey, hey, hold up.
+
+838
+00:44:02.650 --> 00:44:04.980
+<v Speaker C>100% of the time, you know,
+
+839
+00:44:04.980 --> 00:44:09.410
+<v Speaker C>this API is going to have uh stale values in these callbacks,
+
+840
+00:44:09.450 --> 00:44:14.424
+<v Speaker C>which wasn't something that was kind of immediately obvious to either him or me,
+
+841
+00:44:14.424 --> 00:44:15.760
+<v Speaker C>honestly, on first glance.
+
+842
+00:44:15.760 --> 00:44:18.025
+<v Speaker C>And then the more I thought about it, I thought, oh yeah,
+
+843
+00:44:18.025 --> 00:44:21.486
+<v Speaker C>because he's probably passing an empty array as the second callback,
+
+844
+00:44:21.486 --> 00:44:23.420
+<v Speaker C>which means it's only gonna get run once.
+
+845
+00:44:23.550 --> 00:44:25.613
+<v Speaker C>Um, any thoughts about that?
+
+846
+00:44:25.613 --> 00:44:31.610
+<v Speaker C>Or, I mean, it's, it's kind of a necessary part of, of how the API works, right?
+
+847
+00:44:32.150 --> 00:44:35.704
+<v Speaker E>The mental model that I always have about these second arguments is that
+
+848
+00:44:35.790 --> 00:44:40.170
+<v Speaker E>they're You shouldn't necessarily have to think about them as necessary.
+
+849
+00:44:40.880 --> 00:44:43.325
+<v Speaker E>They're more like performance optimizations.
+
+850
+00:44:43.325 --> 00:44:45.164
+<v Speaker E>And that performance can be detrimental.
+
+851
+00:44:45.164 --> 00:44:50.010
+<v Speaker E>It can be that it's really just the application is unusable unless you do this.
+
+852
+00:44:50.280 --> 00:44:51.050
+<v Speaker E>It can be that bad.
+
+853
+00:44:51.440 --> 00:44:56.274
+<v Speaker E>But the key is that you're forced to think about how does React handle this?
+
+854
+00:44:56.300 --> 00:44:58.141
+<v Speaker E>Because React only thinks about one thing.
+
+855
+00:44:58.141 --> 00:45:01.421
+<v Speaker E>It thinks about the render function over time. It doesn't have mount.
+
+856
+00:45:01.421 --> 00:45:04.720
+<v Speaker E>It doesn't have update. It doesn't It doesn't have uh these separate things.
+
+857
+00:45:04.720 --> 00:45:08.050
+<v Speaker E>It doesn't have go from A to B as a separate thing.
+
+858
+00:45:08.050 --> 00:45:11.591
+<v Speaker E>It's only gonna get some props, and it's gonna do whatever it does with it.
+
+859
+00:45:11.850 --> 00:45:16.370
+<v Speaker E>And as a result, when you're dealing with an environment outside of React,
+
+860
+00:45:16.440 --> 00:45:18.020
+<v Speaker E>which is what useEffect is for,
+
+861
+00:45:18.760 --> 00:45:22.870
+<v Speaker E>you have to translate React's language into that world.
+
+862
+00:45:23.660 --> 00:45:27.460
+<v Speaker E>If you just exclude the second argument, you're generally fine.
+
+863
+00:45:28.190 --> 00:45:32.030
+<v Speaker E>And then you add it to optimize performance.
+
+864
+00:45:33.150 --> 00:45:36.630
+<v Speaker E>But the key is that you can get also get help.
+
+865
+00:45:36.950 --> 00:45:39.601
+<v Speaker E>So it's possible to build lint rules.
+
+866
+00:45:39.601 --> 00:45:43.453
+<v Speaker E>So we're looking at this where you can kind of track- it's possible for
+
+867
+00:45:43.453 --> 00:45:48.100
+<v Speaker E>type systems to track if you've included everything uh in your list.
+
+868
+00:45:48.380 --> 00:45:52.990
+<v Speaker E>You could potentially even automate this with like simple Babel plugins. Um.
+
+869
+00:45:53.840 --> 00:45:56.600
+<v Speaker E>So it's possible that you can make that easier,
+
+870
+00:45:57.110 --> 00:45:59.400
+<v Speaker E>but I think the first step is to have the right mental model.
+
+871
+00:45:59.850 --> 00:46:03.000
+<v Speaker E>That you're doing something in a declarative way,
+
+872
+00:46:03.000 --> 00:46:05.310
+<v Speaker E>and that you have to translate into an imperative way,
+
+873
+00:46:05.470 --> 00:46:07.920
+<v Speaker E>which means that you have to handle all cases,
+
+874
+00:46:07.920 --> 00:46:10.550
+<v Speaker E>not just the ones that you happen to think about right now.
+
+875
+00:46:11.230 --> 00:46:15.640
+<v Michael Jackson>I also wanted to add that I think with this API,
+
+876
+00:46:15.640 --> 00:46:19.000
+<v Michael Jackson>it's it's pretty noticeable when it goes wrong.
+
+877
+00:46:19.800 --> 00:46:25.070
+<v Michael Jackson>But I think what's less noticeable is like when you compare it to a classic example,
+
+878
+00:46:25.660 --> 00:46:29.553
+<v Michael Jackson>you probably usually compare it to like um to a classic example,
+
+879
+00:46:29.553 --> 00:46:31.710
+<v Michael Jackson>just componentDidMount and componentWillUnmount.
+
+880
+00:46:33.020 --> 00:46:36.847
+<v Michael Jackson>And these are actually insufficient in many cases.
+
+881
+00:46:36.847 --> 00:46:42.180
+<v Michael Jackson>So if you open our documentation for the hooks proposal and
+
+882
+00:46:42.210 --> 00:46:46.520
+<v Michael Jackson>read the whole page uh called Using This uh the effect hook.
+
+883
+00:46:46.990 --> 00:46:50.530
+<v Michael Jackson>It compares the uh the example with a class and with a hook.
+
+884
+00:46:50.910 --> 00:46:53.932
+<v Michael Jackson>And then it points out that the example using the class
+
+885
+00:46:53.932 --> 00:46:57.573
+<v Michael Jackson>is actually subtly broken because in the example,
+
+886
+00:46:57.573 --> 00:47:04.120
+<v Michael Jackson>it subscribes to userById and inMount and unsubscribes in componentWillUnmount.
+
+887
+00:47:04.900 --> 00:47:09.480
+<v Michael Jackson>And this is like uh representative of a lot of React components, how they do things.
+
+888
+00:47:10.230 --> 00:47:14.964
+<v Michael Jackson>But if the ID changes midway, you actually need to remember to
+
+889
+00:47:14.964 --> 00:47:18.980
+<v Michael Jackson>unsubscribe from the previous ID and subscribe to the next one.
+
+890
+00:47:19.420 --> 00:47:22.591
+<v Michael Jackson>Otherwise, you're gonna have like a memory leak and potentially
+
+891
+00:47:22.591 --> 00:47:25.300
+<v Michael Jackson>a bug because you unsubscribe from the wrong one later.
+
+892
+00:47:25.960 --> 00:47:31.380
+<v Michael Jackson>And so hooks kind of force you to confront all these things a bit earlier.
+
+893
+00:47:31.880 --> 00:47:35.747
+<v Michael Jackson>And so it seems like they make they make it a bit steeper
+
+894
+00:47:35.790 --> 00:47:38.680
+<v Michael Jackson>climb because you have have to like think about them.
+
+895
+00:47:39.120 --> 00:47:40.470
+<v Michael Jackson>But then once you get it right,
+
+896
+00:47:40.580 --> 00:47:45.480
+<v Michael Jackson>it's probably more correct than what you would have written in a class.
+
+897
+00:47:46.110 --> 00:47:47.320
+<v Speaker C>I totally agree, right?
+
+898
+00:47:47.320 --> 00:47:49.630
+<v Speaker C>You in that case, you would say, okay,
+
+899
+00:47:50.060 --> 00:47:56.370
+<v Speaker C>this effect is dependent on the ID of the user, right? And so-
+
+900
+00:47:57.230 --> 00:48:00.391
+<v Michael Jackson>So you you would start by not like by not specifying
+
+901
+00:48:00.391 --> 00:48:02.960
+<v Michael Jackson>anything and just resubscribing every time.
+
+902
+00:48:03.270 --> 00:48:05.160
+<v Michael Jackson>And so it's consistent by default.
+
+903
+00:48:05.390 --> 00:48:09.680
+<v Michael Jackson>And like if your API is just reassigning the reference, then it doesn't even matter.
+
+904
+00:48:09.680 --> 00:48:11.400
+<v Michael Jackson>Like it's not a performance problem.
+
+905
+00:48:11.680 --> 00:48:15.350
+<v Michael Jackson>But if it is, then this is where you say, okay, it depends on ID.
+
+906
+00:48:15.860 --> 00:48:18.190
+<v Michael Jackson>And in this case, you can optimize it like this.
+
+907
+00:48:18.770 --> 00:48:22.070
+<v Speaker C>Awesome. Um, okay, there's just one, uh, well,
+
+908
+00:48:22.390 --> 00:48:26.386
+<v Speaker C>two last kind of things that I wanted to cover in this uh podcast.
+
+909
+00:48:26.386 --> 00:48:29.070
+<v Speaker C>So thank you all for for all of your input on hooks,
+
+910
+00:48:29.070 --> 00:48:32.710
+<v Speaker C>profiling, uh concurrent mode, uh Suspense.
+
+911
+00:48:33.600 --> 00:48:34.710
+<v Speaker C>We've covered a lot of ground.
+
+912
+00:48:35.250 --> 00:48:39.222
+<v Speaker C>Uh the last thing I wanted to talk about is kind of how React uh
+
+913
+00:48:39.222 --> 00:48:43.490
+<v Speaker C>feels like it's becoming more of like a framework these days.
+
+914
+00:48:43.750 --> 00:48:45.240
+<v Speaker C>For example, React.lazy.
+
+915
+00:48:45.280 --> 00:48:50.690
+<v Speaker C>It's a it's an approach for uh loading code, possibly other asynchronous things.
+
+916
+00:48:50.940 --> 00:48:55.610
+<v Speaker C>We had uh some API for that, like in the early React Router days,
+
+917
+00:48:55.610 --> 00:48:57.274
+<v Speaker C>we had our getComponent API.
+
+918
+00:48:57.274 --> 00:49:00.049
+<v Speaker C>So it was basically like, if you go to this route and
+
+919
+00:49:00.049 --> 00:49:02.623
+<v Speaker C>you have a getComponent uh function on that route,
+
+920
+00:49:02.623 --> 00:49:04.026
+<v Speaker C>then we're gonna go and call that function.
+
+921
+00:49:04.026 --> 00:49:07.360
+<v Speaker C>It could return a promise or a call or call the callback when it's done.
+
+922
+00:49:07.620 --> 00:49:09.150
+<v Speaker C>But that would be, you know, where,
+
+923
+00:49:09.190 --> 00:49:12.270
+<v Speaker C>where a lot of people did a lot of webpack uh code splitting.
+
+924
+00:49:12.840 --> 00:49:14.573
+<v Speaker C>And we still get a lot of feedback from people
+
+925
+00:49:14.573 --> 00:49:16.225
+<v Speaker C>who are still on those versions that are like,
+
+926
+00:49:16.225 --> 00:49:17.830
+<v Speaker C>yeah, we, we really found that useful.
+
+927
+00:49:17.830 --> 00:49:21.270
+<v Speaker C>We were doing a lot of code splitting using that getComponent hook.
+
+928
+00:49:21.940 --> 00:49:25.452
+<v Speaker C>We removed it because we didn't want to be in that business of being a framework.
+
+929
+00:49:25.452 --> 00:49:27.070
+<v Speaker C>We just wanted to be another React library.
+
+930
+00:49:27.620 --> 00:49:30.350
+<v Speaker C>Uh I was actually really happy to see it integrated into the core library
+
+931
+00:49:30.360 --> 00:49:36.890
+<v Speaker C>because now uh I can tell people who are on v2 and v3 to say, Hey, you know,
+
+932
+00:49:36.910 --> 00:49:41.730
+<v Speaker C>if you can upgrade to React 16.6, you can do your code loading with React,
+
+933
+00:49:41.730 --> 00:49:43.250
+<v Speaker C>which is where I think it belongs,
+
+934
+00:49:44.040 --> 00:49:46.370
+<v Speaker C>and then the router will just do the routing for you.
+
+935
+00:49:47.370 --> 00:49:49.970
+<v Speaker C>But it definitely does feel in that regard like,
+
+936
+00:49:50.260 --> 00:49:52.900
+<v Speaker C>you know, if if we're going into framework territory,
+
+937
+00:49:53.280 --> 00:49:58.050
+<v Speaker C>you know, it it feels like in some ways like it's not just JavaScript anymore.
+
+938
+00:49:58.680 --> 00:50:00.960
+<v Speaker C>It it behaves a little bit differently if it's
+
+939
+00:50:00.980 --> 00:50:03.210
+<v Speaker C>in a render than if it's not in a render.
+
+940
+00:50:03.210 --> 00:50:04.580
+<v Speaker C>Does that make sense?
+
+941
+00:50:05.320 --> 00:50:07.910
+<v Speaker F>Yeah, so I think when we first released React,
+
+942
+00:50:08.180 --> 00:50:11.280
+<v Speaker F>we started with the simplest possible thing that we could,
+
+943
+00:50:11.440 --> 00:50:13.530
+<v Speaker F>and we wanted to really nail that and do that
+
+944
+00:50:13.610 --> 00:50:16.350
+<v Speaker F>perfectly before looking at how we could expand.
+
+945
+00:50:16.860 --> 00:50:20.190
+<v Speaker F>And I think we actually did a really good job at that overall.
+
+946
+00:50:20.500 --> 00:50:23.390
+<v Speaker F>You know, many people use React, most people seem to be happy with it.
+
+947
+00:50:24.260 --> 00:50:26.110
+<v Speaker F>Then we took a step back and said,
+
+948
+00:50:26.330 --> 00:50:29.550
+<v Speaker F>what are the things that people have the most trouble with in their React apps?
+
+949
+00:50:30.290 --> 00:50:31.890
+<v Speaker F>And we found a couple of things.
+
+950
+00:50:31.900 --> 00:50:35.550
+<v Speaker F>You know, we found that data fetching and code splitting are really
+
+951
+00:50:35.780 --> 00:50:39.310
+<v Speaker F>common tasks that basically everybody using React has to do.
+
+952
+00:50:39.800 --> 00:50:45.401
+<v Speaker F>And more importantly, there are things that they can't build as good a
+
+953
+00:50:45.401 --> 00:50:49.380
+<v Speaker F>solution for in user land as we can build into the framework itself.
+
+954
+00:50:49.460 --> 00:50:51.950
+<v Speaker F>And so you can look at, for example,
+
+955
+00:50:51.950 --> 00:50:55.710
+<v Speaker F>Jamie Kyle released this library React Loadable,
+
+956
+00:50:55.710 --> 00:50:57.500
+<v Speaker F>which tries to make code splitting easier.
+
+957
+00:50:57.530 --> 00:50:59.310
+<v Speaker F>And it does a great job at that,
+
+958
+00:50:59.730 --> 00:51:06.240
+<v Speaker F>but it's also not as powerful as what we can build into the library itself.
+
+959
+00:51:06.300 --> 00:51:11.180
+<v Speaker F>It's not as flexible and as easy to use as react.lazy because
+
+960
+00:51:11.940 --> 00:51:15.180
+<v Speaker F>we didn't really have that capability there in React.
+
+961
+00:51:15.700 --> 00:51:18.676
+<v Speaker F>And so that's one of the reasons that we decided to build it in.
+
+962
+00:51:18.676 --> 00:51:22.700
+<v Speaker F>The other reason is that for certain things like code splitting,
+
+963
+00:51:22.990 --> 00:51:27.127
+<v Speaker F>that's the sort of thing where not only are your components lazy,
+
+964
+00:51:27.127 --> 00:51:28.390
+<v Speaker F>but humans are lazy too.
+
+965
+00:51:28.580 --> 00:51:33.650
+<v Speaker F>And if you don't have to code split your component in order to make it work,
+
+966
+00:51:34.340 --> 00:51:36.716
+<v Speaker F>a lot of people are gonna forget to do that and are gonna
+
+967
+00:51:36.730 --> 00:51:38.790
+<v Speaker F>be lazy and are gonna just put everything in one bundle.
+
+968
+00:51:39.300 --> 00:51:41.391
+<v Speaker F>And ultimately, if everybody using React does that,
+
+969
+00:51:41.391 --> 00:51:43.926
+<v Speaker F>then it's going to lead to, you know, worse outputs.
+
+970
+00:51:43.926 --> 00:51:45.970
+<v Speaker F>People are gonna build worse apps in React if
+
+971
+00:51:45.980 --> 00:51:47.303
+<v Speaker F>they're not splitting their code properly,
+
+972
+00:51:47.303 --> 00:51:49.800
+<v Speaker F>and that's gonna lead to the web being worse for everyone.
+
+973
+00:51:49.850 --> 00:51:53.400
+<v Speaker F>And so we said, okay, if we can build in code splitting into React,
+
+974
+00:51:53.670 --> 00:51:55.800
+<v Speaker F>then that means that more people are actually going to
+
+975
+00:51:55.980 --> 00:51:58.600
+<v Speaker F>split their code because we're making it easier to do.
+
+976
+00:51:58.740 --> 00:52:01.950
+<v Speaker F>And that's really important to us as well.
+
+977
+00:52:02.510 --> 00:52:05.620
+<v Speaker F>The other thing I would mention in response to your like,
+
+978
+00:52:05.720 --> 00:52:08.540
+<v Speaker F>oh, is React adding more ceremony to do these things?
+
+979
+00:52:08.760 --> 00:52:12.176
+<v Speaker F>Before you would just call into XML HTTP requests or
+
+980
+00:52:12.176 --> 00:52:15.630
+<v Speaker F>whatever built-in method in order to do certain tasks.
+
+981
+00:52:16.620 --> 00:52:22.203
+<v Speaker F>I would say yes, we are adding a few cases where there's
+
+982
+00:52:22.203 --> 00:52:24.240
+<v Speaker F>a little bit more that's React-specific about it,
+
+983
+00:52:24.260 --> 00:52:27.176
+<v Speaker F>where now the way that you fetch data is slightly
+
+984
+00:52:27.176 --> 00:52:30.430
+<v Speaker F>different from how you might do it outside a React app.
+
+985
+00:52:30.860 --> 00:52:36.438
+<v Speaker F>But what we've seen is that the new methods that we have for how
+
+986
+00:52:36.438 --> 00:52:40.038
+<v Speaker F>to do these tasks tend to be a lot less error-prone and a lot
+
+987
+00:52:40.038 --> 00:52:44.320
+<v Speaker F>simpler for people And so ultimately it's going to be easier for
+
+988
+00:52:44.320 --> 00:52:47.400
+<v Speaker F>people using React and hopefully you end up with a better result.
+
+989
+00:52:47.410 --> 00:52:52.840
+<v Michael Jackson>Uh, I wanted to address the "it's not just JavaScript" specifically,
+
+990
+00:52:53.360 --> 00:52:55.132
+<v Michael Jackson>which is, I think it comes up a lot,
+
+991
+00:52:55.132 --> 00:52:59.914
+<v Michael Jackson>especially uh with regards to the hooks design and the its
+
+992
+00:52:59.914 --> 00:53:04.280
+<v Michael Jackson>dependence on the call order and the unconditional uh thing.
+
+993
+00:53:04.930 --> 00:53:09.420
+<v Michael Jackson>Um, and I think that um People
+
+994
+00:53:09.420 --> 00:53:12.675
+<v Michael Jackson>feel uh people feel that it's
+
+995
+00:53:12.675 --> 00:53:16.580
+<v Michael Jackson>surprising that we add a limitation on what you can do.
+
+996
+00:53:17.210 --> 00:53:22.817
+<v Michael Jackson>But if you think about it, uh there is already plenty of limitations.
+
+997
+00:53:22.817 --> 00:53:26.860
+<v Michael Jackson>So if you, for example, your your render function,
+
+998
+00:53:26.860 --> 00:53:30.260
+<v Michael Jackson>even in a class, is supposed to be pure.
+
+999
+00:53:31.120 --> 00:53:33.950
+<v Michael Jackson>So you can't just like put setTimeout in it.
+
+1000
+00:53:34.670 --> 00:53:39.160
+<v Michael Jackson>So does it mean that it's not JavaScript because you can't setTimeout it?
+
+1001
+00:53:39.730 --> 00:53:41.341
+<v Michael Jackson>Um, probably not.
+
+1002
+00:53:41.341 --> 00:53:43.440
+<v Michael Jackson>It just means that we constrain it because we
+
+1003
+00:53:43.440 --> 00:53:46.360
+<v Michael Jackson>know that we can benefit from these constraints.
+
+1004
+00:53:46.360 --> 00:53:48.040
+<v Michael Jackson>Because now that it's pure,
+
+1005
+00:53:48.390 --> 00:53:52.965
+<v Michael Jackson>uh we can uh render it piece by piece uh without worrying
+
+1006
+00:53:52.965 --> 00:53:56.107
+<v Michael Jackson>about like showing intermediate uh uh results
+
+1007
+00:53:56.107 --> 00:53:58.360
+<v Michael Jackson>to the user and then commit it all together.
+
+1008
+00:53:58.910 --> 00:54:01.530
+<v Michael Jackson>And so React takes advantage of that purity.
+
+1009
+00:54:02.100 --> 00:54:07.050
+<v Michael Jackson>And it seems that uh with hooks uh is also limiting you,
+
+1010
+00:54:07.050 --> 00:54:09.610
+<v Michael Jackson>but it also gives you the benefit in return,
+
+1011
+00:54:09.960 --> 00:54:13.290
+<v Michael Jackson>which is that uh you can create these stateful abstractions
+
+1012
+00:54:13.400 --> 00:54:16.730
+<v Michael Jackson>like custom hooks uh that can compose with each other.
+
+1013
+00:54:16.730 --> 00:54:19.420
+<v Michael Jackson>And you can use one hook multiple times.
+
+1014
+00:54:19.420 --> 00:54:21.050
+<v Michael Jackson>You can pass data between them.
+
+1015
+00:54:21.280 --> 00:54:25.930
+<v Michael Jackson>And this is what is enabled by that uh unconditional uh rule.
+
+1016
+00:54:26.290 --> 00:54:28.527
+<v Michael Jackson>And if you think about it, even in a class,
+
+1017
+00:54:28.527 --> 00:54:32.360
+<v Michael Jackson>uh you don't try to define your state conditionally,
+
+1018
+00:54:32.690 --> 00:54:35.690
+<v Michael Jackson>and you don't define your life cycles conditionally.
+
+1019
+00:54:36.200 --> 00:54:37.660
+<v Michael Jackson>So it's a bit of a mind shift,
+
+1020
+00:54:37.800 --> 00:54:41.930
+<v Michael Jackson>but I I think I disagree with saying uh it's not JavaScript.
+
+1021
+00:54:42.080 --> 00:54:44.970
+<v Michael Jackson>I think it is a useful subset of JavaScript.
+
+1022
+00:54:45.700 --> 00:54:48.410
+<v Speaker F>I think componentDidMount, people feel that it's very simple
+
+1023
+00:54:48.570 --> 00:54:51.680
+<v Speaker F>because I I just say componentDidMount and people are like,
+
+1024
+00:54:51.760 --> 00:54:53.690
+<v Speaker F>okay, that runs once when the component mounts.
+
+1025
+00:54:53.890 --> 00:54:56.370
+<v Speaker F>And you'd think from hearing that that it's actually very
+
+1026
+00:54:56.370 --> 00:54:59.370
+<v Speaker F>easy to be able to implement that and do the right thing.
+
+1027
+00:54:59.680 --> 00:55:03.407
+<v Speaker F>And it turns out that it's not easy because there are a lot of
+
+1028
+00:55:03.407 --> 00:55:06.410
+<v Speaker F>nuances that you need to understand to be able to do that properly.
+
+1029
+00:55:07.090 --> 00:55:10.237
+<v Speaker F>And so we're trying to move from an API that
+
+1030
+00:55:10.237 --> 00:55:13.067
+<v Speaker F>looks easy but is actually hard to an API
+
+1031
+00:55:13.067 --> 00:55:14.790
+<v Speaker F>that looks a little bit harder when you first
+
+1032
+00:55:14.790 --> 00:55:17.410
+<v Speaker F>see it but ultimately has fewer pitfalls.
+
+1033
+00:55:17.890 --> 00:55:20.581
+<v Speaker D>I I don't know about y'all, but when I first saw the lifecycles,
+
+1034
+00:55:20.581 --> 00:55:21.857
+<v Speaker D>I did not think they looked easy.
+
+1035
+00:55:21.857 --> 00:55:24.270
+<v Speaker D>I had no clue what the difference between any of them were.
+
+1036
+00:55:24.270 --> 00:55:25.994
+<v Speaker D>I didn't know where it which what the difference
+
+1037
+00:55:25.994 --> 00:55:28.024
+<v Speaker D>between will receive props was and didMount.
+
+1038
+00:55:28.024 --> 00:55:31.772
+<v Speaker D>I had no clue where I was supposed to fetch things or call setState.
+
+1039
+00:55:31.772 --> 00:55:34.751
+<v Speaker D>So I'm curious, like, if we could go back in time and put
+
+1040
+00:55:34.751 --> 00:55:38.273
+<v Speaker D>people in a vacuum and like show them both proposals for this
+
+1041
+00:55:38.273 --> 00:55:42.740
+<v Speaker D>is how React in the A group works and this is how React in the B group works,
+
+1042
+00:55:42.850 --> 00:55:44.654
+<v Speaker D>what the uh comparative reactions would be.
+
+1043
+00:55:44.654 --> 00:55:46.820
+<v Speaker D>I assume a lot of people would still like classes because
+
+1044
+00:55:47.030 --> 00:55:49.540
+<v Speaker D>they're classes and there there's a familiarity there. But um
+
+1045
+00:55:49.720 --> 00:55:52.560
+<v Speaker F>you know there exists people who don't know React yet.
+
+1046
+00:55:52.670 --> 00:55:55.630
+<v Speaker D>That's true. We could do this actual study. That's true.
+
+1047
+00:55:55.630 --> 00:55:58.070
+<v Speaker D>We'd have to go to the far reaches of Antarctica.
+
+1048
+00:55:58.340 --> 00:55:59.439
+<v Speaker C>I'll volunteer.
+
+1049
+00:55:59.439 --> 00:56:00.690
+<v Speaker C>Wipe my brain.
+
+1050
+00:56:00.890 --> 00:56:02.390
+<v Speaker C>Do the Men in Black thing.
+
+1051
+00:56:02.790 --> 00:56:04.440
+<v Speaker C>I'll come to React like I don't know it.
+
+1052
+00:56:04.700 --> 00:56:08.062
+<v Speaker C>And we'll do an experiment. Okay.
+
+1053
+00:56:08.062 --> 00:56:10.550
+<v Speaker C>I don't I really don't want to take any uh more of your time.
+
+1054
+00:56:10.730 --> 00:56:13.830
+<v Speaker C>There is one one last question. One last question.
+
+1055
+00:56:14.940 --> 00:56:16.920
+<v Speaker C>So, we all know what React Fire is.
+
+1056
+00:56:18.250 --> 00:56:20.680
+<v Speaker F>Uh, did you say React Fiber?
+
+1057
+00:56:20.760 --> 00:56:22.240
+<v Speaker C>Fire. Fire.
+
+1058
+00:56:22.280 --> 00:56:24.888
+<v Speaker D>Isn't it such a coincidence that they both start with F?
+
+1059
+00:56:24.888 --> 00:56:27.720
+<v Speaker C>Well, you wrote a blog post about React Fire.
+
+1060
+00:56:27.940 --> 00:56:33.080
+<v Speaker C>Um, there's this other word that I hear floating around, React Fusion,
+
+1061
+00:56:33.960 --> 00:56:37.960
+<v Speaker C>which sounds- I mean, it sounds very exciting, to be to be quite honest.
+
+1062
+00:56:38.330 --> 00:56:41.840
+<v Speaker C>Um, Sebastian, what can you tell me about React Fusion?
+
+1063
+00:56:42.190 --> 00:56:47.243
+<v Speaker E>So React Fusion is this uh kind of meta name for or exploration
+
+1064
+00:56:47.243 --> 00:56:50.840
+<v Speaker E>of of uh ahead-of-time compilers of React components.
+
+1065
+00:56:51.300 --> 00:56:57.558
+<v Speaker E>So it's a little bit in the style of what Glimmer has been doing with bytecode,
+
+1066
+00:56:57.558 --> 00:57:00.910
+<v Speaker E>or what Svelte has been doing with ahead-of-time branching.
+
+1067
+00:57:01.480 --> 00:57:05.060
+<v Speaker E>And it's kind of focusing on, if we take a React app,
+
+1068
+00:57:05.990 --> 00:57:10.910
+<v Speaker E>um what are the practical benefits we could get out of of static optimizations?
+
+1069
+00:57:11.810 --> 00:57:17.000
+<v Speaker E>Um, and it's a very interesting space, but it's also a very difficult space,
+
+1070
+00:57:17.130 --> 00:57:22.120
+<v Speaker E>because uh static analysis of JavaScript in general is just a very difficult space.
+
+1071
+00:57:22.120 --> 00:57:26.160
+<v Speaker E>And it's particularly when you're talking about uh space that
+
+1072
+00:57:26.590 --> 00:57:31.600
+<v Speaker E>hasn't had a lot of exploration in academia or or other places.
+
+1073
+00:57:31.600 --> 00:57:36.312
+<v Speaker E>Um, but the the first kind of step so to
+
+1074
+00:57:36.312 --> 00:57:39.103
+<v Speaker E>towards this is using the Prepack project,
+
+1075
+00:57:39.170 --> 00:57:41.150
+<v Speaker E>which is a project we open-sourced a couple of years ago.
+
+1076
+00:57:41.460 --> 00:57:43.150
+<v Speaker E>It's still very, very early.
+
+1077
+00:57:43.150 --> 00:57:46.458
+<v Speaker E>And we are we have some experiment in production,
+
+1078
+00:57:46.458 --> 00:57:50.430
+<v Speaker E>but that doesn't mean it's necessarily production-ready for anyone to use.
+
+1079
+00:57:51.050 --> 00:57:54.932
+<v Speaker E>Um, but it's it's really feeding into this kind of research project.
+
+1080
+00:57:54.950 --> 00:57:55.978
+<v Speaker E>And we're we're but right now,
+
+1081
+00:57:55.978 --> 00:58:01.910
+<v Speaker E>we're trying to see what data we got from that research and see if we can figure
+
+1082
+00:58:01.910 --> 00:58:05.807
+<v Speaker E>out a way to productionize it and maybe even use make
+
+1083
+00:58:05.807 --> 00:58:08.590
+<v Speaker E>it palatable for open source tooling to to absorb.
+
+1084
+00:58:08.770 --> 00:58:10.860
+<v Speaker E>But it's gonna take a while. It's very early still.
+
+1085
+00:58:11.550 --> 00:58:15.280
+<v Speaker C>All right. Well, we'll try not to drum up too much hype around that then.
+
+1086
+00:58:15.320 --> 00:58:16.899
+<v Speaker C>But it it does sound really cool.
+
+1087
+00:58:16.899 --> 00:58:22.207
+<v Speaker C>Uh, we actually did uh episode uh earlier this year with Nikolai Tillmann,
+
+1088
+00:58:22.207 --> 00:58:23.750
+<v Speaker C>who from the Prepack project,
+
+1089
+00:58:23.770 --> 00:58:26.218
+<v Speaker C>and he had some really interesting things to say about it.
+
+1090
+00:58:26.218 --> 00:58:29.798
+<v Speaker C>So, we're we're looking forward to hearing more about that. All right.
+
+1091
+00:58:29.798 --> 00:58:31.740
+<v Speaker C>Well, thank you all for being here.
+
+1092
+00:58:31.790 --> 00:58:33.849
+<v Speaker C>Uh, with us today at React Conf.
+
+1093
+00:58:33.849 --> 00:58:37.580
+<v Speaker C>And we will see y'all next week on the React Podcast.
+
+1094
+00:58:41.890 --> 00:58:44.895
+<v Speaker B>Thanks so much for listening to this episode of React Podcast.
+
+1095
+00:58:44.895 --> 00:58:49.740
+<v Speaker B>Shownotes are available at reactpodcast.com/27.
+
+1096
+00:58:52.690 --> 00:58:58.080
+<v Speaker B>A very special thanks to the React Core team who, after a very long conference,
+
+1097
+00:58:58.470 --> 00:59:02.080
+<v Speaker B>gave their time to sit with us and answer your questions.
+
+1098
+00:59:02.470 --> 00:59:06.600
+<v Speaker B>If you enjoy the show and want to partner with us in producing future episodes,
+
+1099
+00:59:06.600 --> 00:59:10.767
+<v Speaker B>please visit reactpodcast.com/partner.
+
+1100
+00:59:10.767 --> 00:59:14.720
+<v Speaker B>Your help goes a long way in producing this weekly show.
+
+1101
+00:59:14.870 --> 00:59:15.942
+<v Speaker B>Thanks so much for listening.
+
+1102
+00:59:15.942 --> 00:59:18.640
+<v Speaker B>We'll be in your ears again next week.

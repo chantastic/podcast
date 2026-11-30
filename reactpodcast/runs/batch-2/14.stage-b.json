@@ -1,0 +1,322 @@
+{
+ "stage": "B",
+ "slug": "14",
+ "version": 1,
+ "stageA": {
+  "providerId": "639be7ec-ca5d-4437-aae8-3a443ede806b",
+  "fingerprint": "0d8a78408f5ed71438a0a10a080dcfa3f5130587b484d659df3c17d7785af332",
+  "r2": "reactpodcast/transcripts/versions/14/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "995efa8318f2443e47555de1722beec7eada4aa821fde4a8e85a0c540f7af9b4",
+ "seeds": [
+  "Michael Jackson",
+  "chantastic",
+  "Michael Chan",
+  "Harrison Shoff",
+  "ReasonML",
+  "React Sketch.app",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 14: VX and D3 Charting with Harrison Shoff\n\nEpisode notes:\nMichael, Michael, and Harrison talk VX, Charting with D3, Airbnb engineering, and designing unopinionated component in React.\nFeaturing\nHarrison Shoff — Twitter , GitHub , Medium\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nvx | visualization components\nMy Airbnb story\nReasonML\nReact Sketch.app\nreact-dates\n\nDescription:\nMichael, Michael, and Harrison talk VX, Charting with D3, Airbnb engineering, and designing unopinionated component APIs in React.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 14612,
+  "outputTokens": 1703,
+  "usd": 0.0925,
+  "basis": "observed (19 runs)"
+ },
+ "usage": {
+  "input": 20163,
+  "output": 1710,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1149,
+ "runMs": 31013,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "a2453be5-33b7-4bfd-9aeb-f78542738b2c",
+   "ms": 7573,
+   "usage": {
+    "input": 7454,
+    "output": 522,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  },
+  {
+   "chunk": 1,
+   "requestId": "bfd526a8-533e-48b9-83df-cb48a98b26f9",
+   "ms": 8755,
+   "usage": {
+    "input": 8419,
+    "output": 570,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "450f6376-f3cd-41b9-8052-cdc3fafd36b0",
+   "ms": 8653,
+   "usage": {
+    "input": 4290,
+    "output": 618,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 84118,
+   "speaker": "Michael Jackson",
+   "old": "called Vx.",
+   "new": "called VX.",
+   "source": "notes",
+   "reason": "Library name is styled VX in the episode notes and elsewhere in the transcript.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 117,
+   "replaced": [
+    "called",
+    "Vx."
+   ],
+   "tokens": [
+    "called",
+    "VX."
+   ],
+   "segmentBefore": "Sorry, I should have made it more clear that you were supposed to say something at that point, but you did marvelously. Harrison is joining us from uh the Airbnb offices in San Francisco. He's normally hanging out in New York City, though. He's just out uh visiting us out here in California for a little bit. And uh he has been at Airbnb for the last 8 years doing front-end development. Uh the reason we have Harrison on- well, obviously, a ton of React going on at Airbnb. Uh the reason we invited Harrison onto the show today is because he is working and has been working for the last couple of years on a library called Vx. V as in Victor, X. Uh which is a set of D3 bindings essentially for React, but uh it gives you kind of a React-y, you know, component-based interface uh for building things uh for building things on top of D3. So uh so we're very pleased that you could uh be with us on the show today, Harrison. Harrison, by the way, has uh kind of an interesting background. Before we get into VX too much, I kind of wanted to uh talk a little bit about his background. Went to the University of Washington and studied electrical engineering.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 55,
+   "ms": 1696232,
+   "speaker": "Michael Jackson",
+   "old": "Vx",
+   "new": "VX",
+   "source": "notes",
+   "reason": "The library is written as VX in the episode notes and elsewhere in the transcript.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 169,
+   "replaced": [
+    "Vx"
+   ],
+   "tokens": [
+    "VX"
+   ],
+   "segmentBefore": "Well, and I've thought for a while now that, like, there are- like, if you really boiled it down, there are, like, probably, like, 4 or 5, not maybe not very many more kind of basic kinds of apps, um, that you would build for- for- for- I mean, obviously ignoring like custom apps because you can do anything you want, obviously, right? But, you know, out-of-the-box kind of controllers that UIKit gives you on iOS or whatever people are using on Android. I've never done a native app on Android, so I don't know, but there, there aren't, there aren't very many of them, right? You've got like a master-detail view, you've got like a modal you've got like a, you know, pull to refresh that everybody uses. There are like a couple of things that like if you just sort of had kind of out of the box that everybody would be able to use. Anyway, I'm talking about my own thing now. I'm not talking about Vx anymore. Sorry.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 66,
+   "ms": 1826563,
+   "speaker": "Speaker B",
+   "old": "John Gold",
+   "new": "Jon Gold",
+   "source": "model-knowledge",
+   "reason": "React Sketch.app was created by Jon Gold at Airbnb.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 64,
+   "replaced": [
+    "John",
+    "Gold"
+   ],
+   "tokens": [
+    "Jon",
+    "Gold"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "I gotta say, I'm really excited about ReasonML. I know it's really early and, you know, we're not using it anywhere at Airbnb, but, uh, I think it's just really exciting, the things it can do with Reason React. And uh the way it's approaching things. I think it's really cool. Uh as well as, if you if you haven't seen React Sketch.app by John Gold at Airbnb, he um he's doing some cool stuff where you can render uh your components in Sketch or go from Sketch, yeah, render your React code into Sketch, which is kind of cool for building out style guides within, you know, your favorite uh Sketch app kind of thing, which is cool. And then the other project I think, you know, the hardest component I think that I've had to remake or use someone else's since the beginning of time, it feels like, is a date picker. Well, uh, my favorite React date picker is uh by Maya uh W here at Airbnb, and uh it's open source at Airbnb React-dates, and it's the one we use, you know, everywhere. And um, it's just, it's so much fun to use. Like, you know, hats off to Maya. She did a great job.",
+   "overCorrection": {
+    "oldWords": [
+     "John"
+    ],
+    "newWords": [
+     "Jon"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 66,
+   "ms": 1860110,
+   "speaker": "Speaker B",
+   "old": "React-dates,",
+   "new": "react-dates,",
+   "source": "notes",
+   "reason": "The library is named react-dates in the episode notes.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 177,
+   "replaced": [
+    "React-dates,"
+   ],
+   "tokens": [
+    "react-dates,"
+   ],
+   "segmentBefore": "I gotta say, I'm really excited about ReasonML. I know it's really early and, you know, we're not using it anywhere at Airbnb, but, uh, I think it's just really exciting, the things it can do with Reason React. And uh the way it's approaching things. I think it's really cool. Uh as well as, if you if you haven't seen React Sketch.app by Jon Gold at Airbnb, he um he's doing some cool stuff where you can render uh your components in Sketch or go from Sketch, yeah, render your React code into Sketch, which is kind of cool for building out style guides within, you know, your favorite uh Sketch app kind of thing, which is cool. And then the other project I think, you know, the hardest component I think that I've had to remake or use someone else's since the beginning of time, it feels like, is a date picker. Well, uh, my favorite React date picker is uh by Maya uh W here at Airbnb, and uh it's open source at Airbnb React-dates, and it's the one we use, you know, everywhere. And um, it's just, it's so much fun to use. Like, you know, hats off to Maya. She did a great job.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 73,
+   "ms": 1972358,
+   "speaker": "Michael Jackson",
+   "old": "Lu",
+   "new": "Lou",
+   "source": "model-knowledge",
+   "reason": "Cheng Lou is a well-known ReasonML contributor.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 57,
+   "replaced": [
+    "Lu"
+   ],
+   "tokens": [
+    "Lou"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, cool. You've given us some great ideas. I definitely want to get Maya on here to talk about that. And uh and we should probably we should probably get somebody on here to talk about Reason too. I know I know I know quite a few people who are working with it. We could get Cheng Lu or Jared Forsyth or somebody on here. That'd be awesome. Well, Harrison Shoff, thank you so much for joining us today here on the React Podcast. And thank you for listening to the podcast. Uh wherever you are. We will be back with another episode next week. And uh thanks again for listening.",
+   "overCorrection": {
+    "oldWords": [
+     "Lu"
+    ],
+    "newWords": [
+     "Lou"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "dd4825ef26",
+   "segment": 29,
+   "ms": 534196,
+   "time": "00:08:54",
+   "speaker": "Speaker B",
+   "words": "some other Rails services",
+   "note": "Low-confidence word; the speaker may have said a different language or framework here (e.g. Ruby).",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8075cfca71",
+   "segment": 14,
+   "ms": 287040,
+   "time": "00:04:47",
+   "speaker": "Michael Jackson",
+   "words": "did you imagine you kind of-",
+   "note": "The low-confidence words don't make sense in context; the speaker may have said something else.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7ac1ceb1a5",
+   "segment": 23,
+   "ms": 447258,
+   "time": "00:07:27",
+   "speaker": "Speaker B",
+   "words": "a local DB",
+   "note": "Possibly misheard (e.g. 'relational DB'); check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "151c0f4114",
+   "segment": 36,
+   "ms": 938740,
+   "time": "00:15:38",
+   "speaker": "Michael Jackson",
+   "words": "examples on the D3 site",
+   "note": "The speaker may have said 'VX site', since he goes on to describe VX examples.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "955b55f39a",
+   "segment": 46,
+   "ms": 1259280,
+   "time": "00:20:59",
+   "speaker": "Speaker B",
+   "words": "Jason Jason Brown",
+   "note": "Check whether the name is doubled or is a stutter; the person is likely Jason Brown.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b2f78fe595",
+   "segment": 35,
+   "ms": 851330,
+   "time": "00:14:11",
+   "speaker": "Speaker B",
+   "words": "D3 in the DOM",
+   "note": "The low-confidence word 'in' may be 'and'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6341763c4d",
+   "segment": 66,
+   "ms": 1855470,
+   "time": "00:30:55",
+   "speaker": "Speaker B",
+   "words": "Maya uh W here",
+   "note": "Likely Maja Wichrowska, the author of react-dates. The surname seems garbled; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e6804436a0",
+   "segment": 72,
+   "ms": 1940010,
+   "time": "00:32:20",
+   "speaker": "Speaker B",
+   "words": "faux-query,",
+   "note": "Unclear name for an internal date picker. Check how it is pronounced.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T18:42:45.118Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

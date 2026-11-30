@@ -1,0 +1,417 @@
+{
+ "stage": "B",
+ "slug": "15",
+ "version": 1,
+ "stageA": {
+  "providerId": "b81c2ad9-51cf-42bc-9bc6-6470a99da083",
+  "fingerprint": "3993f166392a942d287aa4d015a6cd69e6316d06592e781100f3c5c1ed1d0169",
+  "r2": "reactpodcast/transcripts/versions/15/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "550590fe65e5f2694e4802b6c8b92c159b98edba47a0f7bf9a241adb1b9418aa",
+ "seeds": [
+  "Michael Jackson",
+  "chantastic",
+  "Michael Chan",
+  "Shirley Wu",
+  "Elijah Meeks",
+  "RJ Andrews",
+  "Matt DesLauriers",
+  "teamLab",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 15: Data Visualization with Shirley Wu\n\nEpisode notes:\nMichael Jackson, Michael Chan talk with Shirley Wu about D3 and React, creative data visualization, her freelance work, and how she's helping React developers love D3.\nFeaturing\nShirley Wu — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\ndata sketch|es A Nadieh & Shirley collaboration.\nAn Interactive Visualization of Every Line in Hamilton Analyzing 21,000 words for relational and thematic insights.\nFilm Flowers Top summer blockbusters reimagined as flowers.\nIntroduction to Data Visualization with d3.js v4 Video Course on Frontend Masters.\nSemiotic for Data Visualization by Elijah Meeks .\ninfo we trust. by RJ Andrews .\nMatt DesLauriers — generative artist.\nteamLab — Interactive projection mapping museum experiences.\n\nDescription:\nMichael Jackson, Michael Chan talk with Shirley Wu about D3 and React, creative data visualizations, freelance work, and how she's helping React developers love D3.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 14044,
+  "outputTokens": 1643,
+  "usd": 0.089,
+  "basis": "observed (20 runs)"
+ },
+ "usage": {
+  "input": 19730,
+  "output": 1714,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1132,
+ "runMs": 29148,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "d006717b-89d7-4f0a-b718-582e2bd74a10",
+   "ms": 5782,
+   "usage": {
+    "input": 6585,
+    "output": 378,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "91fa82fd-f7bd-40af-b332-2b35e53e4fc5",
+   "ms": 6134,
+   "usage": {
+    "input": 7179,
+    "output": 455,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "8bf250c4-488c-4b80-9a89-e2ff61e97e28",
+   "ms": 11398,
+   "usage": {
+    "input": 5966,
+    "output": 881,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 53,
+   "ms": 1441023,
+   "speaker": "Michael Jackson",
+   "old": "unpackaged.com.",
+   "new": "unpkg.com.",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson runs the unpkg CDN; the recogniser misheard its domain.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 54,
+   "replaced": [
+    "unpackaged.com."
+   ],
+   "tokens": [
+    "unpkg.com."
+   ],
+   "segmentBefore": "I totally agree. I've I've actually been thinking for a very, very, very long time about some uh about some visualizations that I would like to do. Um, there, you know, I should probably just I should probably just do some really basic like lines or bars, but um for for for statistics on unpackaged.com. So it's this CDN uh website that I that I run that gets, uh you know, gets a lot of traffic coming through there. And so I I'm thinking about, okay, so what are the kinds of of, um, you know, what are the- first of all, what's interesting about this data, right? Like, what are the- because, because there's a mountain of data, so what's- what are the interesting pieces of it? And then what's the best, uh, the best way to display it? Like I said, I should probably just use some really basic lines or, or bars or something, but I, I keep wanting to do something more, something more interesting, I guess, something prettier.",
+   "overCorrection": {
+    "oldWords": [
+     "unpackaged.com."
+    ],
+    "newWords": [
+     "unpkg.com."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 54,
+   "ms": 1481120,
+   "speaker": "Shirley Wu",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN that Michael Jackson runs.",
+   "confidence": 0.88,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 11,
+   "replaced": [
+    "Unpackage"
+   ],
+   "tokens": [
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "So, um, well, first of all, thank you so much for Unpackage because, um, I use it all all the time. It's so great.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 60,
+   "ms": 1523150,
+   "speaker": "Shirley Wu",
+   "old": "Unpackage,",
+   "new": "unpkg,",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN that Michael Jackson runs.",
+   "confidence": 0.88,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 55,
+   "replaced": [
+    "Unpackage,"
+   ],
+   "tokens": [
+    "unpkg,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "But second of all, um, when you have a lot of data, um, and you don't quite know where to start, um, it's always always really great to kind of just- first of all, it helps me a lot when I list out the uh the metadata, the attributes of the data. So like for Unpackage, I would imagine you have a lot of information about um you know traffic, about um when people are visiting, um maybe you have some information about where they're visiting from, which or like where where they're coming from and what packages they're requesting, et cetera. So kind of like, first of all, writing out all of the facets of the data that you have. And and once you have see that in front of you, um it it it starts to spark some questions and then and then you kind of can and can ask yourself, well, what's the thing that I want to know the most about? Like what's the most helpful for me? And maybe for you that's like um knowing when people come like are are requesting the most so that you can, I don't know, um, like do-",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 71,
+   "ms": 1725676,
+   "speaker": "Michael Jackson",
+   "old": "from Unpackage versus,",
+   "new": "from unpkg versus,",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN is unpkg, misheard as 'Unpackage'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 62,
+   "replaced": [
+    "from",
+    "Unpackage",
+    "versus,"
+   ],
+   "tokens": [
+    "from",
+    "unpkg",
+    "versus,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "cute. Yeah, no, it was totally cute. It was totally cute. Um, and, uh, but what was funny with regard- as it relates to this discussion is, uh, I had, I had a few people from the React team asking me about like stats, you know, like it was just funny because they were like, well, how many times is React downloaded from Unpackage versus, versus Vue? And like, where are the downloads coming from? And I- oh my God, that's a mess. I'm such a disorganized like mess that I was like I don't even know. So I I need to get my act together with uh with Unpackage stats and like figure out how to present all this information. So there might there might be— all of this just to say there may be uh an interesting collaboration in the future.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 71,
+   "ms": 1742782,
+   "speaker": "Michael Jackson",
+   "old": "with Unpackage stats",
+   "new": "with unpkg stats",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN is unpkg, misheard as 'Unpackage'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 108,
+   "replaced": [
+    "with",
+    "Unpackage",
+    "stats"
+   ],
+   "tokens": [
+    "with",
+    "unpkg",
+    "stats"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "cute. Yeah, no, it was totally cute. It was totally cute. Um, and, uh, but what was funny with regard- as it relates to this discussion is, uh, I had, I had a few people from the React team asking me about like stats, you know, like it was just funny because they were like, well, how many times is React downloaded from unpkg versus, versus Vue? And like, where are the downloads coming from? And I- oh my God, that's a mess. I'm such a disorganized like mess that I was like I don't even know. So I I need to get my act together with uh with Unpackage stats and like figure out how to present all this information. So there might there might be— all of this just to say there may be uh an interesting collaboration in the future.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 73,
+   "ms": 1835306,
+   "speaker": "Shirley Wu",
+   "old": "Nadia",
+   "new": "Nadieh",
+   "source": "notes",
+   "reason": "Shirley's data sketches collaborator is Nadieh, per the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 146,
+   "replaced": [
+    "Nadia"
+   ],
+   "tokens": [
+    "Nadieh"
+   ],
+   "segmentBefore": "Oh yeah, so I'm I'm independent. I'm currently independent and I'm I'm I'm self-employed and I work with— um actually, I work with a lot of different companies across a lot of different industries, which is— I sometimes I wake up and I'm like, wow, I'm fucking lucky. Um because when I first quit my full-time job to do um to be to go independent, um my one of my goals was that I wanted to um try out projects from a lot of different industries with a lot of different problems and to see kind of like what meshes with me the best. So um yeah, so I get to work with like a lot of journalism media companies, cuz they they they oftentimes want to want to do data storytelling. I have a really cool project right now um that I'm working on with Nadia actually for a uh satellite imaging company and kind of telling the story about how they have the biggest collection of yeah satellite images in the world. Um that's such a super interesting— uh yeah, super interesting dataset. Yeah, they're so cool. Um and then I'm finishing up something for SFMOMA. And that one's more data art. Um, so that's how I feed myself.",
+   "overCorrection": {
+    "oldWords": [
+     "Nadia"
+    ],
+    "newWords": [
+     "Nadieh"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 78,
+   "ms": 1993866,
+   "speaker": "Shirley Wu",
+   "old": "called Semiotics.",
+   "new": "called Semiotic.",
+   "source": "notes",
+   "reason": "Elijah Meeks' library is Semiotic, per the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 66,
+   "replaced": [
+    "called",
+    "Semiotics."
+   ],
+   "tokens": [
+    "called",
+    "Semiotic."
+   ],
+   "segmentBefore": "Yeah, of course. Um, so uh there's so many people and so many projects. And um so I'll start with the most relevant and go um increasingly least relevant. Um, so the most relevant is obviously um in the realm of React and with D3. And so I mentioned earlier offline about Elijah Meeks. Um and And um the uh library he put out last year called Semiotics. And that one is— um I talk a lot about using just raw React and raw D3 together and building out custom visualizations um uh myself. But um the thing that uh I really, really like about Semiotics— and disclaimer, I still haven't really used it, but I've I've kind of read up on the philosophy behind it— um is is kind of a an approach that makes uh rapid prototyping a lot easier in um more enterprise companies where um they're trying to solve uh questions like— um so Elijah works at Netflix, so they're trying to kind of solve questions about you know where are their um customers coming from, what kind of things are they watching, etc. And then um being able to create kind of dashboardy explorations of the data, but being able to rapidly prototype the visualizations to kind of arrive at a um at a dashboard that works for their consumers. Um and so that one is a little bit, it's it's kind of a little bit on the opposite spectrum of what I do. I do a lot more of the kind of data storytelling, whereas they do a lot more of like interfacing with a client that has has specific questions, exploratory questions, um and they want to explore it themselves. And so how do you build out visualizations for that? Um so um Elijah and um and his teammate Susie Liu over at Netflix, um I really love the work that they're doing. Um and so that's the that's the kind of visualizations for product. Um and then on the more kind of data storytelling side, I actually was talking to my friend RJ Andrews earlier. He's @infowetrust on Twitter, and he's been writing this book that kind of takes a step back and takes a look at what does data visualizations mean, what does storytelling mean, what are we trying to do with visualizations and What we're trying to do is inform people about certain datasets and elevate their understanding about certain data and and essentially about the world. So he's been working on this book that I kind of got to talk to him about earlier, and I'm really excited about that.",
+   "overCorrection": {
+    "oldWords": [
+     "Semiotics."
+    ],
+    "newWords": [
+     "Semiotic."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 78,
+   "ms": 2010300,
+   "speaker": "Shirley Wu",
+   "old": "about Semiotics—",
+   "new": "about Semiotic—",
+   "source": "notes",
+   "reason": "Elijah Meeks' library is Semiotic, per the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 104,
+   "replaced": [
+    "about",
+    "Semiotics—"
+   ],
+   "tokens": [
+    "about",
+    "Semiotic—"
+   ],
+   "segmentBefore": "Yeah, of course. Um, so uh there's so many people and so many projects. And um so I'll start with the most relevant and go um increasingly least relevant. Um, so the most relevant is obviously um in the realm of React and with D3. And so I mentioned earlier offline about Elijah Meeks. Um and And um the uh library he put out last year called Semiotic. And that one is— um I talk a lot about using just raw React and raw D3 together and building out custom visualizations um uh myself. But um the thing that uh I really, really like about Semiotics— and disclaimer, I still haven't really used it, but I've I've kind of read up on the philosophy behind it— um is is kind of a an approach that makes uh rapid prototyping a lot easier in um more enterprise companies where um they're trying to solve uh questions like— um so Elijah works at Netflix, so they're trying to kind of solve questions about you know where are their um customers coming from, what kind of things are they watching, etc. And then um being able to create kind of dashboardy explorations of the data, but being able to rapidly prototype the visualizations to kind of arrive at a um at a dashboard that works for their consumers. Um and so that one is a little bit, it's it's kind of a little bit on the opposite spectrum of what I do. I do a lot more of the kind of data storytelling, whereas they do a lot more of like interfacing with a client that has has specific questions, exploratory questions, um and they want to explore it themselves. And so how do you build out visualizations for that? Um so um Elijah and um and his teammate Susie Liu over at Netflix, um I really love the work that they're doing. Um and so that's the that's the kind of visualizations for product. Um and then on the more kind of data storytelling side, I actually was talking to my friend RJ Andrews earlier. He's @infowetrust on Twitter, and he's been writing this book that kind of takes a step back and takes a look at what does data visualizations mean, what does storytelling mean, what are we trying to do with visualizations and What we're trying to do is inform people about certain datasets and elevate their understanding about certain data and and essentially about the world. So he's been working on this book that I kind of got to talk to him about earlier, and I'm really excited about that.",
+   "overCorrection": {
+    "oldWords": [
+     "Semiotics—"
+    ],
+    "newWords": [
+     "Semiotic—"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 26,
+   "ms": 176960,
+   "speaker": "Michael Jackson",
+   "old": "datas sketch.es,",
+   "new": "datasketch.es,",
+   "source": "notes",
+   "reason": "The recogniser split the project's domain, datasketch.es (listed in the notes as 'data sketch|es'), so it is rejoined.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 2,
+   "segment": 78,
+   "ms": 1969360,
+   "speaker": "Shirley Wu",
+   "old": "Liu",
+   "new": "Lu",
+   "source": "model-knowledge",
+   "reason": "Elijah Meeks' Netflix teammate is Susie Lu.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a379c775bf",
+   "segment": 26,
+   "ms": 190990,
+   "time": "00:03:10",
+   "speaker": "Michael Jackson",
+   "words": "datas sketch.es,",
+   "note": "Confirm the speaker is saying the domain datasketch.es.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a231985894",
+   "segment": 82,
+   "ms": 2186317,
+   "time": "00:36:26",
+   "speaker": "Shirley Wu",
+   "words": "Matt DesL on Twitter, Matt D-E-S-L",
+   "note": "Matt DesLauriers' handle is mattdesl; check how it should be rendered.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T18:43:42.519Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

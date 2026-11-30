@@ -1,0 +1,305 @@
+{
+ "stage": "B",
+ "slug": "27",
+ "version": 1,
+ "stageA": {
+  "providerId": "f5d784c2-bb69-4b98-a627-bca8c77f3256",
+  "fingerprint": "4fa1d18960b2a3ec176d500e1d289270ec45ee6d418ab0a91a19a42c391c6e89",
+  "r2": "reactpodcast/transcripts/versions/27/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "543aae8613ca1d35d334369a609920f22e2c45083006ff87126fb0d74b540336",
+ "seeds": [
+  "Michael Jackson",
+  "Sebastian Markbåge",
+  "Sophie Alpert",
+  "Dan Abramov",
+  "Andrew Clark",
+  "Brian Vaughn",
+  "React Hooks",
+  "React Dev Tools",
+  "React Fire",
+  "Prepack",
+  "chantastic",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 27: React Today and Tomorrow with the React Core Team\n\nEpisode notes:\nThe React core team sits down with Michael Jackson to discuss React today and tomorrow. They talk Concurrent Mode, Suspense, Hooks, the new profiler tab, scheduling in the browser, React Fire, React Fusion, becoming more framework-y, appearing less JavaScript-y, and why you shouldn’t worry about the second argument of useEffect.\nFeaturing\nSebastian Markbåge — Twitter , GitHub , Medium\nSophie Alpert — Twitter , GitHub , Website\nDan Abramov — Twitter , GitHub , Medium\nAndrew Clark — Twitter , GitHub\nBrian Vaughn — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nLinks\nReact v16.6.0: lazy, memo and contextType\nReact Hooks\nReact Dev Tools\nReact Fire\nPrepack\n\nDescription:\nThe React core team sits down with Michael Jackson to discuss React today and tomorrow. They talk Concurrent Mode, Suspense, Hooks, the new profiler tab, scheduling in the browser, React Fire, React Fusion, becoming more framework-y, appearing less JavaScript-y, and why you shouldn’t worry about the second argument of useEffect.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 24625,
+  "outputTokens": 2831,
+  "usd": 0.1551,
+  "basis": "observed (22 runs)"
+ },
+ "usage": {
+  "input": 33434,
+  "output": 1967,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1731,
+ "runMs": 38127,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "87049e1f-d659-4445-99f0-0ebebad30fbe",
+   "ms": 6765,
+   "usage": {
+    "input": 8290,
+    "output": 352,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "e8c1d171-6eab-42e9-bd7e-2bc2366b1dc7",
+   "ms": 6622,
+   "usage": {
+    "input": 8119,
+    "output": 361,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "001c1f94-036b-4e18-8be5-da5556a13499",
+   "ms": 8414,
+   "usage": {
+    "input": 9322,
+    "output": 566,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "5543fa41-2929-409a-a278-adf41fdeb2f2",
+   "ms": 9560,
+   "usage": {
+    "input": 7703,
+    "output": 688,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 140,
+   "ms": 2621690,
+   "speaker": "Speaker C",
+   "old": "kitsa",
+   "new": "Kitze",
+   "source": "model-knowledge",
+   "reason": "React Hanger was created by the developer Kitze.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 212,
+   "replaced": [
+    "kitsa"
+   ],
+   "tokens": [
+    "Kitze"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Um, not not that I think it needs defending, but I think there were a lot of common objections to the uh the Hooks API. Uh you know, we've talked about some of the benefits. Um, some of the kind of, you know, it's it's I think Dan described it as unusual. You know, calling hooks is not conditional. Uh, we should always name hooks beginning with the letters U-S-E, use this, use that. Um, so that way it's easy for the linter to find, okay, where we're using hooks and make sure that we're not doing things like, uh, you know, hiding them behind an if statement. Um, also the, um, you know, the the order in which we call the hooks uh matters, um, which Honestly, when I'm writing code and I'm calling functions, it always matters the order that I call those functions in. So I think that's kind of a non-issue. Um, the main the main challenge that I saw and that I'm a little concerned about is that darn second argument to useEffect. I mean, I get it, but I think it might pose a, I don't know, kind of a little bit of a learning curve for some people. So for example, I saw um the kitsa this morning playing around with hooks. Yesterday. Obviously, JavaScript developer, he's uh very proficient at it. And he he made this thing called React Hanger. He he was just playing around with hooks, getting used to them. He posted something called useLifecycle, and uh and it had like a method onMount and onUnmount, I think. And and Dan said, hey, hey, hey, hold up. 100% of the time, you know, this API is going to have uh stale values in these callbacks, which wasn't something that was kind of immediately obvious to either him or me, honestly, on first glance. And then the more I thought about it, I thought, oh yeah, because he's probably passing an empty array as the second callback, which means it's only gonna get run once. Um, any thoughts about that? Or, I mean, it's, it's kind of a necessary part of, of how the API works, right?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 146,
+   "ms": 3055250,
+   "speaker": "Speaker F",
+   "old": "Lovable,",
+   "new": "Loadable,",
+   "source": "model-knowledge",
+   "reason": "Jamie Kyle's code-splitting library is React Loadable.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 156,
+   "replaced": [
+    "Lovable,"
+   ],
+   "tokens": [
+    "Loadable,"
+   ],
+   "segmentBefore": "Yeah, so I think when we first released React, we started with the simplest possible thing that we could, and we wanted to really nail that and do that perfectly before looking at how we could expand. And I think we actually did a really good job at that overall. You know, many people use React, most people seem to be happy with it. Then we took a step back and said, what are the things that people have the most trouble with in their React apps? And we found a couple of things. You know, we found that data fetching and code splitting are really common tasks that basically everybody using React has to do. And more importantly, there are things that they can't build as good a solution for in user land as we can build into the framework itself. And so you can look at, for example, Jamie Kyle released this library React Lovable, which tries to make code splitting easier. And it does a great job at that, but it's also not as powerful as what we can build into the library itself. It's not as flexible and as easy to use as react.lazy because we didn't really have that capability there in React. And so that's one of the reasons that we decided to build it in. The other reason is that for certain things like code splitting, that's the sort of thing where not only are your components lazy, but humans are lazy too. And if you don't have to code split your component in order to make it work, a lot of people are gonna forget to do that and are gonna be lazy and are gonna just put everything in one bundle. And ultimately, if everybody using React does that, then it's going to lead to, you know, worse outputs. People are gonna build worse apps in React if they're not splitting their code properly, and that's gonna lead to the web being worse for everyone. And so we said, okay, if we can build in code splitting into React, then that means that more people are actually going to split their code because we're making it easier to do. And that's really important to us as well. The other thing I would mention in response to your like, oh, is React adding more ceremony to do these things? Before you would just call into XML HTTP requests or whatever built-in method in order to do certain tasks. I would say yes, we are adding a few cases where there's a little bit more that's React-specific about it, where now the way that you fetch data is slightly different from how you might do it outside a React app. But what we've seen is that the new methods that we have for how to do these tasks tend to be a lot less error-prone and a lot simpler for people And so ultimately it's going to be easier for people using React and hopefully you end up with a better result.",
+   "overCorrection": {
+    "oldWords": [
+     "Lovable,"
+    ],
+    "newWords": [
+     "Loadable,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 158,
+   "ms": 3500960,
+   "speaker": "Speaker C",
+   "old": "Nikolaj Tilman,",
+   "new": "Nikolai Tillmann,",
+   "source": "model-knowledge",
+   "reason": "Prepack engineer is Nikolai Tillmann.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 33,
+   "replaced": [
+    "Nikolaj",
+    "Tilman,"
+   ],
+   "tokens": [
+    "Nikolai",
+    "Tillmann,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "All right. Well, we'll try not to drum up too much hype around that then. But it it does sound really cool. Uh, we actually did uh episode uh earlier this year with Nikolaj Tilman, who from the Prepack project, and he had some really interesting things to say about it. So, we're we're looking forward to hearing more about that. All right. Well, thank you all for being here. Uh, with us today at React Conf. And we will see y'all next week on the React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "Nikolaj",
+     "Tilman,"
+    ],
+    "newWords": [
+     "Nikolai",
+     "Tillmann,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 85,
+   "ms": 2030560,
+   "speaker": "Speaker G",
+   "old": "New Clyde,",
+   "new": "Nuclide,",
+   "source": "model-knowledge",
+   "reason": "Facebook's Atom-based IDE is Nuclide; the recogniser split the name.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 3,
+   "segment": 146,
+   "ms": 3005320,
+   "speaker": "Speaker F",
+   "old": "react.lazy",
+   "new": "React.lazy",
+   "source": "model-knowledge",
+   "reason": "API name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "280d12cb70",
+   "segment": 47,
+   "ms": 650434,
+   "time": "00:10:50",
+   "speaker": "Speaker D",
+   "words": "cut everything with Master",
+   "note": "Low-confidence words; later the speaker says 'cutting from master', so this may be 'from master'. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2959158d12",
+   "segment": 58,
+   "ms": 1061010,
+   "time": "00:17:41",
+   "speaker": "Speaker G",
+   "words": "react-jest package",
+   "note": "The package with the unstable expect helpers is published as 'jest-react'; check whether the speaker said 'jest-react' or the recogniser swapped the order.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5148729f12",
+   "segment": 74,
+   "ms": 1653860,
+   "time": "00:27:33",
+   "speaker": "Speaker G",
+   "words": "ever since we added error boundaries",
+   "note": "Low-confidence 'ever'; check that the phrase is heard correctly in context.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "240f40d36b",
+   "segment": 122,
+   "ms": 2240710,
+   "time": "00:37:20",
+   "speaker": "Speaker C",
+   "words": "Tomo",
+   "note": "Name of the person the speaker was talking to; unclear spelling or identity.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e292daedc6",
+   "segment": 140,
+   "ms": 2548770,
+   "time": "00:42:28",
+   "speaker": "Speaker C",
+   "words": "the kitsa",
+   "note": "Probably Kitze (the author of React Hanger). Check whether the speaker says 'Kitze'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "165ad58214",
+   "segment": 142,
+   "ms": 2818736,
+   "time": "00:46:58",
+   "speaker": "Michael Jackson",
+   "words": "userById and inMount",
+   "note": "Likely 'in componentDidMount' or 'in didMount'; unclear from text.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T18:45:50.443Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

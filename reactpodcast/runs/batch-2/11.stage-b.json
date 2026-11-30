@@ -1,0 +1,232 @@
+{
+ "stage": "B",
+ "slug": "11",
+ "version": 1,
+ "stageA": {
+  "providerId": "6e67fd81-af7b-4ae9-b21d-788896476ee9",
+  "fingerprint": "212f0c9cc788e64054f23770d29309456d2471a2ba30d93f5e87c397c8485172",
+  "r2": "reactpodcast/transcripts/versions/11/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "74602eba33bf733ecefd1dd0e192feb4fda3c9b8d47e46476fc1cc595b396ce6",
+ "seeds": [
+  "Michael Jackson",
+  "chantastic",
+  "Michael Chan",
+  "Sophie Alpert",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 11: Inside React with Sophie Alpert\n\nEpisode notes:\nSophie Alpert is a core contributor to React and is currently the engineering manager for the React team at Facebook. She has been contributing to React for over 3 years now, making her first contributions while she was working as an engineer at Khan Academy.\nFeaturing\nSophie Alpert — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReact v16.0\nReact 16 rewrite\nImproving the React repo infrastructure\nHi, I'm trans.\n\nDescription:\nSophie Alpert is a core contributor to React and is currently the engineering manager for the React team at Facebook. She has been contributing to React for over 3 years now, making her first contributions while she was working as an engineer at Khan Academy.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 15400,
+  "outputTokens": 1849,
+  "usd": 0.0986,
+  "basis": "observed (16 runs)"
+ },
+ "usage": {
+  "input": 20310,
+  "output": 1598,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1132,
+ "runMs": 30007,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "873ac296-0164-4405-87ca-dd8c57bbff5a",
+   "ms": 8264,
+   "usage": {
+    "input": 7228,
+    "output": 564,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "2d542594-af2f-45d9-bfcd-1341e08fc0d6",
+   "ms": 9636,
+   "usage": {
+    "input": 6968,
+    "output": 720,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "945f39d4-23ec-48fb-8b71-0dcde330814a",
+   "ms": 6187,
+   "usage": {
+    "input": 6114,
+    "output": 314,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 14,
+   "ms": 165030,
+   "speaker": "Michael Jackson",
+   "old": "Sophie Bits",
+   "new": "sophiebits",
+   "source": "model-knowledge",
+   "reason": "Sophie's handle is sophiebits, matching her site sophiebits.com mentioned in the same sentence; the recogniser split it into two words.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 25,
+   "replaced": [
+    "Sophie",
+    "Bits"
+   ],
+   "tokens": [
+    "sophiebits"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, that's that's awesome. You know, I saw on your um I saw on your on your website, sophiebits.com— by the way, uh Sophie is Sophie Bits on pretty much anywhere you go, on Twitter, GitHub, um and and she also has this website, sophiebits.com. She says, \"I'm a software engineer. I build things to help people.\" Uh, and I thought that was a pretty cool way to describe uh what you do. You haven't always been at Facebook, Sophie. You used to be at Khan Academy. And in fact, that's when I first met you. Um, in fact, when I first got into React, uh, you were already there. And you had been there for a long time. Can you tell us a little bit about uh when you first kind of started working with with React and when you first discovered it?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 51,
+   "ms": 1450937,
+   "speaker": "chantastic",
+   "old": "Sebastien",
+   "new": "Sebastian",
+   "source": "model-knowledge",
+   "reason": "Sebastian Markbåge designed the React Fiber architecture.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 38,
+   "replaced": [
+    "Sebastien"
+   ],
+   "tokens": [
+    "Sebastian"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, I mean, I I wrote quite a bit about it in my post that you you mentioned on the Facebook Code blog, but Basically, um, you know, I have to give a lot of the credit to Sebastien on our team. He, the rewrite was really his idea and he he planned out the architecture that we ended up with. But, um, once we had an idea of what we were aiming for, it was basically just trying to build it up piece by piece and then and then try to make as many of the tests pass as possible as we were as we were doing that. And so, you know, we started out and I'm sure it was like 2 out of 700 test files passing or something like that. And then, uh, and then it was just more, more and more over time. We started out with the, the data structures and then supporting very, very limited use cases. You know, at first I think it did some semblance of an init- of an initial render, but it didn't support setState, it didn't support anything like that. And, uh, just, just gradually added all the features back. I,",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 44,
+   "ms": 1004670,
+   "speaker": "Michael Jackson",
+   "old": "Christophe",
+   "new": "Christoph",
+   "source": "model-knowledge",
+   "reason": "Christoph Pojer, author of Facebook's codemod tooling (jscodeshift), spells his name Christoph.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 1,
+   "segment": 44,
+   "ms": 1004670,
+   "speaker": "Michael Jackson",
+   "old": "code mods",
+   "new": "codemods",
+   "source": "model-knowledge",
+   "reason": "Rejoins the split term 'codemods'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "32e69e4f2a",
+   "segment": 23,
+   "ms": 488500,
+   "time": "00:08:08",
+   "speaker": "Sophie Alpert",
+   "words": "@ACDexplained?",
+   "note": "This is a Twitter handle explaining Andrew (acdlite) jokes. The exact handle, possibly @acdlite_explained, is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3e2684aa40",
+   "segment": 26,
+   "ms": 516190,
+   "time": "00:08:36",
+   "speaker": "chantastic",
+   "words": "acd-explained",
+   "note": "Same handle as in segments 23–24. Check the spelling against the actual account.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3b6a3c8746",
+   "segment": 52,
+   "ms": 1507686,
+   "time": "00:25:07",
+   "speaker": "Michael Jackson",
+   "words": "isfiberreadyyet.com Tom",
+   "note": "Low-confidence word; likely 'thing', 'site' or 'page', but the intended word is not clear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "379b49b636",
+   "segment": 75,
+   "ms": 2342523,
+   "time": "00:39:02",
+   "speaker": "Sophie Alpert",
+   "words": "Rock",
+   "note": "Low-confidence name of the host's child; could be misheard. Verify against the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T18:39:37.135Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
