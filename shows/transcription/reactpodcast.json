@@ -1,5 +1,5 @@
 {
-  "_comment": "Transcript workflow (src/transcription, src/jobs/transcribe.js, scripts/transcribe.mjs). Show-specific settings only; the code is show-agnostic. Stage A = AssemblyAI with lean key terms (no prompt); stage B = LLM correction through one gateway; stage C = pinned corrections + render. pricing is USD from the providers' public pages/APIs (re-check before a full run); caps cover A and B together and stop a run before anything over them is sent.",
+  "_comment": "Transcript workflow (src/transcription, src/jobs/transcribe.js, scripts/transcribe.mjs). Show-specific settings only; the code is show-agnostic. Stage A = AssemblyAI with lean key terms (no prompt); stage B = LLM correction through one gateway; stage C = pinned corrections + render. pricing is USD from the providers' public pages/APIs (re-check before a full run); caps cover A, Speaker Identification, and B together and stop a run before anything over them is sent.",
   "provider": "assemblyai",
   "speechModel": "assemblyai-stt-3-7",
   "speakerLabels": true,
@@ -24,12 +24,14 @@
   },
   "pricing": {
     "source": "https://www.assemblyai.com/pricing",
-    "asOf": "2026-11-29",
+    "asOf": "2026-11-30",
     "usdPerHour": {
       "model": 0.21,
       "speakerLabels": 0.02,
-      "keyterms": 0.05
-    }
+      "keyterms": 0.05,
+      "speakerIdUsdPerHour": 0.02
+    },
+    "speakerIdUsdPerHour": 0.02
   },
   "seedLimit": 35,
   "_dictionaryNote": "Spelling dictionary for this show: its own names plus the terms of its field (React and web development), added to the small shared list in src/transcription/dictionary.js. Never sent to the recogniser. ambiguous: also an ordinary word, so only the correction model may write it.",

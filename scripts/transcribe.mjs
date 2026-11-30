@@ -23,6 +23,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { cliIo } from './transcribe-io.mjs';
 import { buildSeeds, estimateUsd } from '../src/transcription/seeds.js';
+import { isGroupEpisode } from '../src/transcription/speaker-id.js';
 import { inputsFromData, loadInputsD1 } from '../src/transcription/inputs.js';
 import { submitRun, syncRun } from '../src/transcription/run.js';
 import * as store from '../src/transcription/store.js';
@@ -101,12 +102,14 @@ async function estimate(args) {
   const rows = inputs.map((i) => {
     const s = Number(provider.get(i.episode.slug) || i.episode.durationSeconds);
     const seed = buildSeeds({ config: ctx.config, ...i, notesFromEntities: ctx.show.notesFromEntities === true });
-    const c = estimateUsd(s, ctx.config.pricing, { keyterms: seed.keyterms.length > 0, prompt: false, speakerLabels: ctx.config.speakerLabels });
+    const speakerId = !!(ctx.config.speakerLabels && isGroupEpisode(i.people));
+    const c = estimateUsd(s, ctx.config.pricing, { keyterms: seed.keyterms.length > 0, prompt: false, speakerLabels: ctx.config.speakerLabels, speakerId });
     seconds += s; usd += c;
-    return { number: i.episode.number, seconds: s, usd: c };
+    return { number: i.episode.number, seconds: s, usd: c, speakerId: speakerId || undefined };
   });
   const r = ctx.config.pricing.usdPerHour;
-  console.log(JSON.stringify({ episodes: rows.length, hours: Math.round((seconds / 3600) * 100) / 100, usdPerHour: { ...r, total: Math.round((r.model + r.speakerLabels + r.keyterms) * 100) / 100 }, totalUsd: Math.round(usd * 100) / 100, pricing: { source: ctx.config.pricing.source, asOf: ctx.config.pricing.asOf }, durationsFrom: args.from === 'd1' ? 'provider audio_duration (transcripts), else episodes.duration_seconds' : 'episodes.json durationSeconds', longest: rows.sort((a, b) => b.seconds - a.seconds).slice(0, 3) }, null, 1));
+  const base = (r.model || 0) + (r.speakerLabels || 0) + (r.keyterms || 0);
+  console.log(JSON.stringify({ episodes: rows.length, hours: Math.round((seconds / 3600) * 100) / 100, usdPerHour: { ...r, total: Math.round((base) * 100) / 100, groupTotal: Math.round((base + (r.speakerIdUsdPerHour || 0)) * 100) / 100 }, speakerIdUsdPerHour: r.speakerIdUsdPerHour ?? ctx.config.pricing.speakerIdUsdPerHour ?? 0, speakerIdEpisodes: rows.filter((x) => x.speakerId).map((x) => x.number), totalUsd: Math.round(usd * 100) / 100, pricing: { source: ctx.config.pricing.source, asOf: ctx.config.pricing.asOf }, durationsFrom: args.from === 'd1' ? 'provider audio_duration (transcripts), else episodes.duration_seconds' : 'episodes.json durationSeconds', longest: rows.sort((a, b) => b.seconds - a.seconds).slice(0, 3) }, null, 1));
 }
 
 const nums = (args) => args._.slice(1).map(String);

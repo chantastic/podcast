@@ -5,6 +5,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { buildSeeds, fingerprint, canonicalJson, estimateUsd, notesLinks, isProperNoun } from '../src/transcription/seeds.js';
 import { inputsFromData, loadInputsD1 } from '../src/transcription/inputs.js';
 import { requestBody } from '../src/transcription/assemblyai.js';
+import { isGroupEpisode, speakerIdentificationRequest, shouldFollowUpSpeakerId, hasHostIntroduction, voiceCount, applySpeakerIdMapping, identifySpeakers, UNDERSTANDING_URL } from '../src/transcription/speaker-id.js';
 import { submitRun, syncRun } from '../src/transcription/run.js';
 import { nameSpeakers, nameSpeakersFromPeople, toSegments, renderVtt } from '../src/transcription/result.js';
 import { toCues, replaceTokens } from '../src/transcription/cues.js';
@@ -110,11 +111,19 @@ describe('seed terms (lean)', () => {
     assert.equal(estimateUsd(3600, config.pricing), 0.28);
     assert.equal(estimateUsd(3600, config.pricing, { keyterms: false }), 0.23);
     assert.equal(estimateUsd(1800, config.pricing, { keyterms: true, speakerLabels: true }), 0.14);
+    assert.equal(config.pricing.usdPerHour.speakerIdUsdPerHour, 0.02);
+    assert.equal(estimateUsd(3600, config.pricing, { speakerId: true }), 0.30);
+    assert.equal(estimateUsd(1800, config.pricing, { keyterms: true, speakerLabels: true, speakerId: true }), 0.15);
   });
   test('provider request', () => {
     assert.deepEqual(requestBody({ audioUrl: 'https://m/a.mp3', model: 'm1', keyterms: ['A'], prompt: 'P', webhook: { url: 'https://h', headerName: 'x-h', headerValue: 's' } }),
       { audio_url: 'https://m/a.mp3', speech_models: ['m1'], speaker_labels: true, punctuate: true, format_text: true, keyterms_prompt: ['A'], prompt: 'P', webhook_url: 'https://h', webhook_auth_header_name: 'x-h', webhook_auth_header_value: 's' });
     assert.ok(!('keyterms_prompt' in requestBody({ audioUrl: 'u', model: 'm' })));
+    const sid = { request: { speaker_identification: speakerIdentificationRequest([{ name: 'Pat Host', role: 'host' }, { name: 'Ada Lovelace', role: 'guest' }]) } };
+    const withSid = requestBody({ audioUrl: 'u', model: 'm', speechUnderstanding: sid });
+    assert.deepEqual(withSid.speech_understanding, sid);
+    assert.equal(withSid.speech_understanding.request.speaker_identification.effort, 'low');
+    assert.ok(!('speech_understanding' in requestBody({ audioUrl: 'u', model: 'm' })));
   });
 });
 
@@ -140,6 +149,11 @@ function harness({ month = '2026-11' } = {}) {
   let n = 0;
   const fetch = async (url, init = {}) => {
     calls.push({ url, method: init.method || 'GET', body: init.body && JSON.parse(init.body) });
+    if (init.method === 'POST' && String(url).includes('/understanding')) {
+      const req = JSON.parse(init.body);
+      const mapping = results.sidMapping || { A: 'chantastic', B: 'Phani Raju' };
+      return new Response(JSON.stringify({ request_id: 'sid1', speech_understanding: { request: req.speech_understanding?.request, response: { speaker_identification: { status: 'success', effort: 'low', mapping } } }, utterances: results.sidUtterances || [] }));
+    }
     if (init.method === 'POST') { const id = `tx${++n}`; results.set(id, { id, status: 'queued', req: JSON.parse(init.body) }); return new Response(JSON.stringify({ id, status: 'queued' })); }
     const id = url.split('/').pop();
     return new Response(JSON.stringify(results.get(id)));
@@ -792,3 +806,116 @@ describe('stage B/C end to end (fake gateway)', () => {
   });
 });
 const stageBKeyOf = (b) => `reactpodcast/transcripts/versions/61/${b.plan.v.version}/correct/fake-${b.plan.cacheKey.slice(0, 16)}.json`;
+
+describe('speaker identification', () => {
+  const host = { slug: 'michael-jackson', name: 'Michael Jackson', role: 'host' };
+  const chan = { slug: 'chantastic', name: 'chantastic', role: 'host' };
+  const guest = { slug: 'james-long', name: 'James Long', role: 'guest' };
+  const guest2 = { slug: 'jed-watson', name: 'Jed Watson', role: 'guest' };
+  const say = (rows) => rows.map(([speaker, start, text, len]) => ({ speaker, start_ms: start, end_ms: start + len, text }));
+
+  test('group metadata: more than one guest, a panel, or 3+ credited people; single-guest is skipped', () => {
+    assert.equal(isGroupEpisode([host, guest]), false);
+    assert.equal(isGroupEpisode([host, guest, guest2]), true, 'two guests');
+    assert.equal(isGroupEpisode([host, chan, guest]), true, 'host, cohost and a guest');
+    assert.equal(isGroupEpisode([host, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }, { slug: 'sophie-alpert', name: 'Sophie Alpert', role: 'panel' }]), true, 'panel role');
+    assert.equal(isGroupEpisode(inputsFromData(entities, episodes, 1).people), false);
+    assert.equal(isGroupEpisode(inputsFromData(entities, episodes, 7).people), true);
+    assert.equal(isGroupEpisode(inputsFromData(entities, episodes, 11).people), true);
+    assert.equal(isGroupEpisode(inputsFromData(entities, episodes, 14).people), true);
+    assert.equal(isGroupEpisode(inputsFromData(entities, episodes, 27).people), true);
+    assert.equal(isGroupEpisode(inputsFromData(entities, episodes, 61).people), false);
+  });
+
+  test('follow-up only when there are 3+ voices and no host introduction', () => {
+    const intro = say([['A', 0, "I am your host, Michael Jackson. Welcome.", 40000], ['B', 50000, 'Hello everyone.', 40000], ['C', 100000, 'Thanks for having me.', 40000]]);
+    const noIntro = say([['A', 0, 'The sounds of React.', 40000], ['B', 50000, "This is React Podcast. I'm chantastic.", 40000], ['C', 100000, 'Hello everybody, and welcome.', 1200000], ['D', 200000, 'I love you, Michael.', 40000]]);
+    assert.equal(hasHostIntroduction(intro, [host, guest, guest2]), true);
+    assert.equal(shouldFollowUpSpeakerId(intro, [host, guest, guest2], { alreadyRequested: false }), false, 'has a host intro');
+    assert.equal(voiceCount(noIntro) >= 3, true);
+    assert.equal(hasHostIntroduction(noIntro, [host, guest, guest2]), false);
+    assert.equal(shouldFollowUpSpeakerId(noIntro, [host, guest, guest2], { alreadyRequested: false }), true);
+    assert.equal(shouldFollowUpSpeakerId(noIntro, [host, guest, guest2], { alreadyRequested: true }), false, 'already on the original request');
+    const two = say([['A', 0, 'Hello there friends of the show.', 40000], ['B', 50000, 'Thanks for having me.', 40000]]);
+    assert.equal(shouldFollowUpSpeakerId(two, [host, guest], { alreadyRequested: false }), false, 'only two voices');
+  });
+
+  test('mapping fills names; letter labels are kept', () => {
+    const named = { segments: [{ speaker: 'A', speaker_name: 'Speaker A', start_ms: 0, end_ms: 1000, text: 'Hi' }, { speaker: 'C', speaker_name: 'Speaker C', start_ms: 1000, end_ms: 2000, text: 'Hello' }], speakers: [{ label: 'A', name: 'Speaker A', slug: null }, { label: 'C', name: 'Speaker C', slug: null }], speakerMap: { A: 'Speaker A', C: 'Speaker C' }, matches: {}, doubts: [] };
+    const people = [host, { slug: 'dan-abramov', name: 'Dan Abramov', role: 'guest' }];
+    const out = applySpeakerIdMapping(named, { A: 'Dan Abramov', C: 'Michael Jackson' }, people);
+    assert.equal(out.speakerMap.A, 'Dan Abramov');
+    assert.equal(out.speakers.find((s) => s.label === 'A').slug, 'dan-abramov');
+    assert.equal(out.speakerMap.C, 'Michael Jackson');
+    assert.equal(out.speakers.find((s) => s.label === 'C').slug, 'michael-jackson');
+    assert.equal(out.segments[0].speaker, 'A');
+  });
+
+  test('identifySpeakers posts to the Speech Understanding API with effort low and never medium', async () => {
+    let posted;
+    const fetchFn = async (url, init) => {
+      posted = { url, body: JSON.parse(init.body) };
+      return new Response(JSON.stringify({ speech_understanding: { response: { speaker_identification: { status: 'success', effort: 'low', mapping: { A: 'James Long' } } } } }));
+    };
+    const data = await identifySpeakers(fetchFn, 'k', { transcriptId: 'abc', people: [host, guest] });
+    assert.equal(posted.url, UNDERSTANDING_URL);
+    assert.equal(posted.body.transcript_id, 'abc');
+    assert.equal(posted.body.speech_understanding.request.speaker_identification.effort, 'low');
+    assert.deepEqual(posted.body.speech_understanding.request.speaker_identification.speakers.map((s) => s.name), ['Michael Jackson', 'James Long']);
+    assert.equal(data.speech_understanding.response.speaker_identification.mapping.A, 'James Long');
+  });
+
+  test('stage A requests identification on a group episode and not on a single-guest one', async () => {
+    const h = harness();
+    h.db.prepare(`INSERT INTO episodes (show_id, number, guid, title, pub_date, published_at, duration, duration_seconds, audio_key, audio_bytes, audio_type, slug, summary, content_html)
+      VALUES ('reactpodcast', 7, 'g7', '7: React and Electron with James Long', 'x', '2018-01-01T12:00:00Z', '00:59:08', 3548, 'reactpodcast/audio/007.mp3', 1, 'audio/mpeg', '7', 'A panel.', '')`).run();
+    h.db.prepare("INSERT INTO people (slug, name) VALUES ('michael-jackson', 'Michael Jackson'), ('james-long', 'James Long'), ('jed-watson', 'Jed Watson')").run();
+    h.db.prepare("INSERT INTO episode_people (show_id, episode_guid, person_slug, role, position) VALUES ('reactpodcast', 'g7', 'michael-jackson', 'host', 0), ('reactpodcast', 'g7', 'chantastic', 'host', 1), ('reactpodcast', 'g7', 'james-long', 'guest', 2), ('reactpodcast', 'g7', 'jed-watson', 'guest', 3)").run();
+    h.media.set('reactpodcast/audio/007.mp3', { body: 'mp3', etag: 'etag7' });
+    const group = await submitRun(h.io, h.ctx, { episodes: [7], dryRun: true });
+    const single = await submitRun(h.io, h.ctx, { episodes: [61], dryRun: true });
+    assert.equal(single.runUsd, estimateUsd(2914, config.pricing));
+    assert.equal(group.runUsd, estimateUsd(3548, config.pricing, { speakerId: true }));
+    assert.ok(group.runUsd > single.runUsd);
+    const sent = await submitRun(h.io, h.ctx, { episodes: [7] });
+    assert.ok(!sent.episodes[0].skipped);
+    const body = h.calls.find((c) => c.method === 'POST' && !String(c.url).includes('/understanding')).body;
+    const sid = body.speech_understanding.request.speaker_identification;
+    assert.equal(sid.effort, 'low');
+    assert.equal(sid.speaker_type, 'name');
+    assert.deepEqual(sid.speakers.map((s) => s.name).sort(), ['James Long', 'Jed Watson', 'Michael Jackson', 'chantastic']);
+    const solo = await submitRun(h.io, h.ctx, { episodes: [61] });
+    const body61 = h.calls.filter((c) => c.method === 'POST' && !String(c.url).includes('/understanding')).at(-1).body;
+    assert.ok(!('speech_understanding' in body61), 'single-guest episode does not request identification');
+    assert.ok(solo.episodes[0].costUsd < group.episodes[0].costUsd || solo.episodes[0].skipped);
+  });
+
+  test('follow-up runs after stage A when a non-group episode has 3+ voices and no host intro', async () => {
+    const h = harness();
+    const r = await submitRun(h.io, h.ctx, { episodes: [61] });
+    assert.ok(!h.calls[0].body.speech_understanding);
+    // Three long voices, no "I'm chantastic" / "I am your host".
+    h.results.set('tx1', {
+      id: 'tx1', status: 'completed', speech_model_used: 'assemblyai-stt-3-7', audio_duration: 2914,
+      text: 'Clip. Hello. Welcome.',
+      utterances: [
+        { speaker: 'A', start: 0, end: 40000, text: 'The sounds of React.', words: [{ text: 'The', start: 0, end: 400, confidence: 0.9, speaker: 'A' }] },
+        { speaker: 'B', start: 40000, end: 80000, text: 'Hello everybody.', words: [{ text: 'Hello', start: 40000, end: 40400, confidence: 0.9, speaker: 'B' }] },
+        { speaker: 'C', start: 80000, end: 160000, text: 'Welcome to the show today.', words: [{ text: 'Welcome', start: 80000, end: 80400, confidence: 0.9, speaker: 'C' }] },
+      ],
+      words: [],
+    });
+    h.results.sidMapping = { A: 'Phani Raju', B: 'chantastic', C: 'chantastic' };
+    const s = await syncRun(h.io, h.ctx, {});
+    assert.equal(s.results[0].status, 'completed');
+    assert.equal(s.results[0].speakerId, 'follow-up');
+    const understanding = h.calls.filter((c) => String(c.url).includes('/understanding'));
+    assert.equal(understanding.length, 1);
+    assert.equal(understanding[0].body.speech_understanding.request.speaker_identification.effort, 'low');
+    assert.ok(h.media.has('reactpodcast/transcripts/versions/61/1/speaker-id.json'));
+    const v = h.db.prepare("SELECT cost_usd, speaker_map FROM transcript_versions WHERE slug = '61' AND version = 1").get();
+    assert.equal(v.cost_usd, estimateUsd(2914, config.pricing, { speakerId: true }));
+    const map = JSON.parse(v.speaker_map);
+    assert.equal(map.A, 'Phani Raju');
+  });
+});

@@ -240,7 +240,8 @@ edits with reasons, over-correction flags, "needs a listen" notes with their res
 the checklist in `data/<show>/trial-checks.json` (review only, never an input). Promotion is not part of this step.
 
 ## Safety
-- **Caps**: `caps.runUsd`, `caps.monthUsd`, `caps.maxEpisodesPerRun`, plus `--max-usd`. Stage A and stage B are estimated
+- **Speaker Identification**: group episodes (more than one credited guest, a panel, or 3+ credited people) include `speech_understanding.request.speaker_identification` (effort `low`) on the original AssemblyAI transcription request. Single-guest episodes skip it. If stage A then shows 3+ voices and no host introduction, a follow-up request is sent to the Speech Understanding API with the existing `transcript_id` (no re-transcription). Cost is `pricing.usdPerHour.speakerIdUsdPerHour` ($0.02) and counts toward the same run and month caps.
+- **Caps**: `caps.runUsd`, `caps.monthUsd`, `caps.maxEpisodesPerRun`, plus `--max-usd`. Stage A (including Speaker Identification) and stage B are estimated
   before anything is sent and refused over a cap. Month spend = stage A attempts that reached the provider + stage B runs.
 - **Failures** mark the version/correction `failed`; nothing is written to live.
 - Worker jobs (`/_jobs/transcribe`, `/_jobs/transcribe-sync`) run stage A; stage B/C run from the CLI in this step.

@@ -19,7 +19,7 @@ export async function nextVersion(db, showId, slug) {
   return Number(r?.v || 1);
 }
 
-// Spend this calendar month (UTC): transcription (stage A) + LLM correction (stage B), one cap for both.
+// Spend this calendar month (UTC): transcription (stage A, including Speaker Identification when billed on that version) + LLM correction (stage B), one cap for both.
 // Transcription: every attempt that reached the provider, at its actual cost when known; attempts the provider itself
 // failed ('provider: ...', e.g. audio it could not download) are not billed and not counted. Correction: actual token
 // cost, or the estimate while a run is in flight or failed mid-way (conservative).

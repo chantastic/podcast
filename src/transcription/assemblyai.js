@@ -3,10 +3,11 @@
 // keyterms_prompt (<= 1000 terms, <= 6 words each) and prompt (a plain-language description of the episode).
 export const API = 'https://api.assemblyai.com/v2';
 
-export function requestBody({ audioUrl, model, keyterms = [], prompt, speakerLabels = true, webhook }) {
+export function requestBody({ audioUrl, model, keyterms = [], prompt, speakerLabels = true, webhook, speechUnderstanding }) {
   const body = { audio_url: audioUrl, speech_models: [model], speaker_labels: !!speakerLabels, punctuate: true, format_text: true };
   if (keyterms.length) body.keyterms_prompt = keyterms;
   if (prompt) body.prompt = prompt;
+  if (speechUnderstanding) body.speech_understanding = speechUnderstanding;
   if (webhook?.url) {
     body.webhook_url = webhook.url;
     if (webhook.headerName && webhook.headerValue) { body.webhook_auth_header_name = webhook.headerName; body.webhook_auth_header_value = webhook.headerValue; }
