@@ -173,6 +173,15 @@
       "find": "<h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove the same callout in the pre-normalize h3 form (ep 99 raw import)"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "121": [
@@ -202,6 +211,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "14": [
@@ -244,6 +262,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "31": [
@@ -266,6 +293,15 @@
       "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "101": [
@@ -277,6 +313,15 @@
       "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "102": [
@@ -288,6 +333,15 @@
       "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "103": [
@@ -299,6 +353,15 @@
       "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "104": [
@@ -310,6 +373,15 @@
       "find": "<h2>Black Lives Matter</h2><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "105": [
@@ -321,6 +393,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "106": [
@@ -332,6 +413,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "107": [
@@ -343,6 +433,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "108": [
@@ -354,6 +453,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "109": [
@@ -365,6 +473,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "110": [
@@ -376,6 +493,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "111": [
@@ -387,6 +513,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "112": [
@@ -398,6 +533,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "113": [
@@ -409,6 +553,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "114": [
@@ -429,6 +582,15 @@
       "find": "</p>As an Amazon Associate I earn from qualifying Amazon purchases.",
       "replace": "</p>\nAs an Amazon Associate I earn from qualifying Amazon purchases.",
       "why": "after removing the adjacent Get involved block, put the Amazon Associate disclosure on its own line"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "115": [
@@ -440,6 +602,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "116": [
@@ -451,6 +622,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "117": [
@@ -462,6 +642,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "119": [
@@ -473,6 +662,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "120": [
@@ -502,6 +700,15 @@
       "find": "href=\"https://conf2015.reactjs.org/schedule.html\"",
       "replace": "href=\"https://conf2015.reactjs.org\"",
       "why": "conf.react.dev lists the 2015 year archive homepage, matching the other year links in this list"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "122": [
@@ -513,6 +720,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "123": [
@@ -524,6 +740,15 @@
       "find": "<h2>Get involved</h2><h3>Black Lives Matter</h3><p>Please join us in donating to the <a href=\"https://eji.org\">Equal Justice Initiative</a></p>",
       "replace": "",
       "why": "remove Get involved / Black Lives Matter / Equal Justice Initiative donation callout"
+    },
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ],
   "1": [
@@ -690,6 +915,28 @@
       "find": "href=\"https://conf.reactjs.org\"",
       "replace": "href=\"https://conf2019.reactjs.org\"",
       "why": "conf.react.dev lists conf2019.reactjs.org as the 2019 archive; conf.reactjs.org is now the 2021 site"
+    }
+  ],
+  "97": [
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
+    }
+  ],
+  "98": [
+    {
+      "field": [
+        "author",
+        "rssAuthor"
+      ],
+      "find": "Spec",
+      "replace": "Michael Chan",
+      "why": "Chan-approved: credit Michael Chan as episode author instead of Spec"
     }
   ]
 }
