@@ -333,7 +333,7 @@ async function correct(args, { stageCOnly = false } = {}) {
     for (const e of b.doc.applied) bySource[e.source] = (bySource[e.source] || 0) + 1;
     const report = { episode: { number: input.episode.number, slug, title: input.episode.title }, model, gateway: b.doc.gateway, stageA: { version: stageA.version, providerId: stageA.provider_id, seeds: b.plan.seeds.length },
       stageB: { cached: b.cached, cacheKey: b.doc.cacheKey.slice(0, 16), costUsd: b.cached ? 0 : b.doc.costUsd, originalCostUsd: b.doc.costUsd, runMs: b.cached ? 0 : b.doc.runMs, originalRunMs: b.doc.runMs, usage: b.doc.usage, chunks: b.doc.calls.length, chunkErrors: b.doc.calls.filter((k) => k.error) },
-      edits: { applied: b.doc.applied.length, bySource, rejected: b.doc.rejected.filter((e) => !e.noop).length, noops: b.doc.rejected.filter((e) => e.noop).length, modelKnowledge: b.doc.applied.filter((e) => e.source === 'model-knowledge') },
+      edits: { applied: b.doc.applied.length, bySource, byLane: { dictionary: b.doc.applied.filter((e) => e.lane === 'dictionary').length, soundsAlike: b.doc.applied.filter((e) => e.lane === 'sounds-alike').length }, normalised: c.normalised.length, replayed: !!b.doc.replay, rejected: b.doc.rejected.filter((e) => !e.noop).length, noops: b.doc.rejected.filter((e) => e.noop).length, modelKnowledge: b.doc.applied.filter((e) => e.source === 'model-knowledge') },
       applied: b.doc.applied, rejected: b.doc.rejected, overCorrections: { perEdit: b.doc.applied.filter((e) => e.overCorrection), diff: diff.overCorrections.map((k) => ({ ms: k.draftMs, old: k.liveContext, new: k.draftContext, terms: k.overCorrection.terms, oldWords: k.overCorrection.oldWords, soundsAlike: k.overCorrection.soundsAlike })) },
       listens, pins: c.pins, speakers: c.named.speakers, speakerDoubts: c.named.doubts, checks: checkResults,
       files: Object.fromEntries(Object.entries(c.keys).map(([k, v]) => [k, `${ctx.show.environments.production.mediaOrigin}/${v}`])), stageCRunMs: Date.now() - t0 };
@@ -349,7 +349,7 @@ async function correct(args, { stageCOnly = false } = {}) {
 async function cachedStageB(x, ctx, { slug, version, model, input }) {
   const plan = { model, ...(await correctionPlan(x, ctx, { slug, version, model, input })) };
   const row = await store.correctionRun(x.db, { showId: ctx.show.id, slug, version: plan.v.version, model, cacheKey: plan.cacheKey });
-  if (row?.status !== 'completed') throw new Error(`stage B for ${slug} (${model}) is stale or missing; run "correct" (API cost)`);
+  if (row?.status !== 'completed') throw new Error(`stage B for ${slug} (${model}) is stale or missing; run "correct" (free when the model's answer to the same question is already stored)`);
   return { cached: true, doc: JSON.parse(await x.media.get(row.r2_key)), plan };
 }
 const render = (args) => correct(args, { stageCOnly: true });
@@ -358,7 +358,7 @@ export function renderCorrectionReport(r) {
   const t = (ms) => ts(ms);
   const L = [`# ${r.episode.title}: correction pass (${r.model})`, '',
     `Stage A: transcription v${r.stageA.version} (${r.stageA.providerId}), ${r.stageA.seeds} seeds. Stage B: ${r.model} via ${r.gateway}, ${r.stageB.chunks} chunks, ${r.stageB.cached ? `cached (originally $${r.stageB.originalCostUsd}, ${Math.round(r.stageB.originalRunMs / 1000)}s)` : `$${r.stageB.costUsd}, ${Math.round(r.stageB.runMs / 1000)}s`}, tokens in ${r.stageB.usage.input} / out ${r.stageB.usage.output}.`, '',
-    `Edits applied: ${r.edits.applied} (${Object.entries(r.edits.bySource).map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}). Rejected: ${r.edits.rejected}${r.edits.noops ? ` (plus ${r.edits.noops} no-ops: identical old and new text)` : ''}. Over-correction flags: ${r.overCorrections.perEdit.length}. Needs a listen: ${r.listens.length}. Stale pins: ${r.pins.stale.length}.`, '',
+    `Edits applied: ${r.edits.applied} (${Object.entries(r.edits.bySource).map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}). Rejected: ${r.edits.rejected}${r.edits.noops ? ` (plus ${r.edits.noops} no-ops: identical old and new text)` : ''}. Under the confidence floor: ${r.edits.byLane.dictionary} by dictionary, ${r.edits.byLane.soundsAlike} by sound. Dictionary spellings fixed by code: ${r.edits.normalised}.${r.edits.replayed ? ' Replayed from the stored answer (no model call).' : ''} Over-correction flags: ${r.overCorrections.perEdit.length}. Needs a listen: ${r.listens.length}. Stale pins: ${r.pins.stale.length}.`, '',
     `Captions: ${r.files.vtt}`, '', '## Checks', '', '| Item | Status | Evidence |', '|---|---|---|', ...r.checks.map((k) => `| ${k.label} | **${k.status}** | ${String(k.evidence).replace(/\|/g, '\\|')} |`), '',
     '## Applied edits', '', '| Time | Old | New | Source | Conf | Reason | Over-correction |', '|---|---|---|---|---|---|---|',
     ...r.applied.map((e) => `| ${t(e.ms)} | ${e.old} | ${e.new} | ${e.source} | ${e.confidence} | ${String(e.reason).replace(/\|/g, '/')} | ${e.overCorrection ? (e.overCorrection.soundsAlike ? 'flag (sounds alike)' : '**flag (does not sound alike)**') : ''} |`),

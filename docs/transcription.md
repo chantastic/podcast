@@ -69,6 +69,46 @@ Validation details (from the gemma trial on 61, 51 and 67, where correct edits w
 
 Applied edits record `replaced` (the transcript's tokens) and `tokens` (what they became); stage C replays those.
 
+### The confidence floor and its two lanes
+
+A `model-knowledge` edit needs `modelKnowledgeMinConfidence` (0.9). Under that it is applied only when code, not the
+model's label, finds a reason:
+
+| Lane | Needs | Config |
+|---|---|---|
+| `dictionary` | the new words are dictionary terms, they sound like the old words, confidence at least 0.6 | `dictionaryMinConfidence` |
+| `sounds-alike` | the new words sound like the old words, confidence at least 0.75 | `soundsAlikeMinConfidence` |
+
+An edit let through this way carries `lane` in the record and is counted in the report. Unset either config value to
+close that lane. The sound test is `soundsAlike` in `src/transcription/diff.js`; it is deliberately crude
+(`copyright` and `copy-on-write` do not pass).
+
+### Replay: a rule change does not pay the model again
+
+Stage B keeps two things apart:
+
+- **The question** (`proposalKey`): the transcript, seeds, notes, model, prompt and settings. The model's answer is
+  stored once as `<model>-<proposalKey>.proposals.json`.
+- **The judgement** (`cacheKey`): the question plus `VALIDATOR_VERSION`, the lane thresholds and the dictionary.
+
+Change a validator rule, a threshold or the dictionary and `correct` finds the stored answer, judges it again and
+writes a new record with `replay` set, `costUsd` 0 and no gateway call. Change the prompt, seeds, notes or model and
+the question is new, so the model is called. `--force` always calls it. Records from before this split are read back
+from their applied and rejected lists (`replay.from: "record"`).
+
+## Spelling dictionary
+
+`src/transcription/dictionary.js` plus the show's `dictionary` in `shows/transcription/<show>.json`. It says how a term
+is written. It is not the hint list: hints go to the recogniser and stay lean; the dictionary never leaves the code.
+
+- **Unambiguous terms are fixed by code** in stage C, after the model's edits and before pins: `Github` to `GitHub`,
+  `low-dash` to `Lodash`, `Chantastic` to `chantastic`. Listed as `normalised` in the stage C record. Word times kept.
+- **Ambiguous terms** (`ambiguous: true`: React, Flow, Relay, Spec) are also ordinary words. Code never rewrites them.
+  They count as evidence when the correction model proposes them (the `dictionary` lane above).
+- A show entry replaces a shared entry with the same term. `variants` are other spellings that always mean the term.
+
+Add to the shared list only what is true for every show. A name, a network or a sponsor belongs to the show.
+
 Timestamps and speakers are never modified. Speakers are named from the episode's people.
 
 Gateway: AssemblyAI LLM Gateway (same key and balance as transcription; `config.correction.gateway`). The model is a
@@ -92,13 +132,24 @@ Cue times are the real start of the first word and end of the last word. A pin k
 text: words it does not touch keep their times, and the words it writes share the span of the words they replace. Only a
 turn the provider returned without aligned words falls back to times spread by word length (`exact: false` on the cue).
 
+Exporters (`src/transcription/exporters.js`) write the caption files other apps read. Each takes the same cues and
+writes one open format, so the three files always agree:
+
+| File | Format | Read by |
+|---|---|---|
+| `.vtt` | WebVTT with `<v Speaker>` tags | Apple Podcasts, browsers |
+| `.srt` | SubRip, `Speaker: text` | YouTube, video tools |
+| `.podcast.json` | Podcasting 2.0 transcript JSON 1.0.0 (`speaker`, `startTime`, `endTime` in seconds, `body`) | apps that read `<podcast:transcript type="application/json">` |
+
+A new format is one more entry in `EXPORTERS`. Stage C writes all of them next to the md, html and record json.
+
 The stage C json holds both `segments` (turns) and `cues`. The live `/media/.../transcripts/<slug>.vtt` route still
 renders from the turns stored in D1; promotion has to carry the cues across (not built yet).
 
 ## Fixes (inputs)
 ```sh
 node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "company Michel worked at"      # A, B, C (also episode_terms)
-node scripts/transcribe.mjs fix seed - "Chantastic" --scope show --who chan --why "host"          # show-wide
+node scripts/transcribe.mjs fix seed - "chantastic" --scope show --who chan --why "host"          # show-wide
 node scripts/transcribe.mjs fix note 67 "Packt" --who chan --why "publisher named at 45:13"         # B, C
 node scripts/transcribe.mjs fix pin 51 24:59 "is like" "is like with MobX" --who chan --why "listened"   # C only
 node scripts/transcribe.mjs fix listen 51 <listen-id> dismissed --who chan --why "audio is right"

@@ -37,6 +37,22 @@
       }
     },
     "doubts": { "type": "array", "items": { "type": "string" }, "description": "Speaker-assignment doubts from nameSpeakersFromPeople (src/transcription/result.js)." },
+    "normalised": {
+      "type": "array",
+      "description": "Dictionary spellings applied by code (src/transcription/dictionary.js), after the model's edits and before pins.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["segment", "at", "old", "new", "term"],
+        "properties": {
+          "segment": { "type": "integer", "minimum": 0 },
+          "at": { "type": "integer", "minimum": 0 },
+          "old": { "type": "string" },
+          "new": { "type": "string" },
+          "term": { "type": "string" }
+        }
+      }
+    },
     "segments": {
       "type": "array",
       "items": {

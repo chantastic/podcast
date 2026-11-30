@@ -8,6 +8,8 @@ import { requestBody } from '../src/transcription/assemblyai.js';
 import { submitRun, syncRun } from '../src/transcription/run.js';
 import { nameSpeakers, nameSpeakersFromPeople, toSegments, renderVtt } from '../src/transcription/result.js';
 import { toCues, replaceTokens } from '../src/transcription/cues.js';
+import { exportAll, renderPodcastJson, EXPORTERS } from '../src/transcription/exporters.js';
+import { buildDictionary, normaliseSegment } from '../src/transcription/dictionary.js';
 import { validateEdit, evidenceTokens, evidenceText, chunkSegments, wordSegments, applyPins, runStageB, runStageC, budgetFor, parseOutput, tokenCostUsd } from '../src/transcription/correct.js';
 import { runChecks } from '../src/transcription/checks.js';
 import * as store from '../src/transcription/store.js';
@@ -94,7 +96,7 @@ describe('seed terms (lean)', () => {
     assert.ok(!k(51).includes('Reducers') && !k(51).includes('g2i.co'));
     for (const t of ['Swizec Teller', 'Infinite Red', 'Toptal']) assert.ok(k(67).includes(t), t);
     for (const t of ['reactpodcast.infinite.red', 'toptal.com/freelance/jobs', 'toptaljobs.com', 'swizec.com', 'learnwhileyoupoop', 'Hustle']) assert.ok(!k(67).includes(t), t);
-    for (const n of [51, 61, 67]) { assert.ok(k(n).includes('Chantastic') && !k(n).includes('chantastic')); assert.ok(k(n).length <= config.seedLimit, `${n}: ${k(n).length}`); }
+    for (const n of [51, 61, 67]) { assert.ok(k(n).includes('chantastic') && !k(n).includes('Chantastic'), 'the host is lower case'); assert.ok(k(n).length <= config.seedLimit, `${n}: ${k(n).length}`); }
   });
   test('notes links decode entities', () => {
     assert.deepEqual(notesLinks('<a href="https://a.b/?x=1&amp;y=2">Tom &amp; Jerry</a>'), [{ href: 'https://a.b/?x=1&y=2', text: 'Tom & Jerry' }]);
@@ -201,7 +203,7 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     assert.equal(v.provider_id, 'tx1');
     assert.equal(v.r2_json_key, 'reactpodcast/transcripts/versions/61/1.json');
     assert.ok(JSON.parse(v.segments).length === 2 && v.text.includes('phanatic.github.io'), 'chunked columns round-trip');
-    assert.deepEqual(JSON.parse(v.speaker_map), { A: 'Michael Chan', B: 'Phani Raju' });
+    assert.deepEqual(JSON.parse(v.speaker_map), { A: 'chantastic', B: 'Phani Raju' });
     assert.ok(h.media.has('reactpodcast/transcripts/versions/61/1.vtt') && h.media.has('reactpodcast/transcripts/versions/61/1.md'));
     assert.deepEqual(h.liveRow(), before, 'live transcripts row unchanged');
     const again = await submitRun(h.io, h.ctx, { episodes: [61] });
@@ -364,6 +366,54 @@ describe('caption cues (sentence-level, from the word list)', () => {
   });
 });
 
+describe('exporters (vtt, srt, Podcasting 2.0 json from the same cues)', () => {
+  const cues = toCues([turn(0, 'A', 0, 'Welcome to the show. How are you doing today my friend?'), turn(1, 'B', 6000, 'Doing <really> well & happy to be here.')]);
+  test('every exporter writes one entry per cue with the same text, times and speaker', () => {
+    const out = Object.fromEntries(exportAll(cues).map((x) => [x.name, x]));
+    assert.deepEqual(Object.keys(out), ['vtt', 'srt', 'podcast']);
+    assert.equal(out.vtt.body.match(/ --> /g).length, cues.length);
+    assert.equal(out.srt.body.match(/ --> /g).length, cues.length);
+    const pj = JSON.parse(out.podcast.body);
+    assert.equal(pj.version, '1.0.0');
+    assert.deepEqual(pj.segments.map((x) => [x.speaker, x.startTime, x.endTime, x.body]), cues.map((c) => [c.speaker_name, c.start_ms / 1000, c.end_ms / 1000, c.text]));
+    assert.match(out.vtt.body, /00:00:00\.000 --> 00:00:01\.550\n<v Name A>Welcome to the show\./);
+    assert.match(out.srt.body, /1\n00:00:00,000 --> 00:00:01,550\nName A: Welcome to the show\./);
+    assert.deepEqual(pj.segments[0], { speaker: 'Name A', startTime: 0, endTime: 1.55, body: 'Welcome to the show.' });
+  });
+  test('text is escaped for WebVTT only; srt and json carry it as said', () => {
+    const out = Object.fromEntries(exportAll(cues).map((x) => [x.name, x.body]));
+    assert.match(out.vtt, /Doing &lt;really&gt; well &amp; happy/);
+    assert.match(out.srt, /Name B: Doing <really> well & happy/);
+    assert.equal(JSON.parse(out.podcast).segments.at(-1).body, 'Doing <really> well & happy to be here.');
+  });
+  test('file types and an empty transcript', () => {
+    assert.deepEqual(Object.values(EXPORTERS).map((x) => [x.ext, x.type.split(';')[0]]), [['vtt', 'text/vtt'], ['srt', 'application/x-subrip'], ['podcast.json', 'application/json']]);
+    assert.deepEqual(JSON.parse(renderPodcastJson([])), { version: '1.0.0', segments: [] });
+  });
+});
+
+describe('spelling dictionary (applied by code, never sent to the recogniser)', () => {
+  const dict = buildDictionary([{ term: 'chantastic' }, { term: 'Spec', ambiguous: true }]);
+  const fix = (text) => { const s = turn(0, 'A', 0, text); const done = normaliseSegment(s, dict, replaceTokens); return { s, done }; };
+  test('unambiguous terms are rewritten wherever they appear; punctuation and possessives stay', () => {
+    assert.equal(fix("On Github's site, javascript and react native: use NodeJS! I'm Chantastic.").s.text, "On GitHub's site, JavaScript and React Native: use Node.js! I'm chantastic.");
+    assert.equal(fix('we used low-dash. And Webpack, too').s.text, 'we used Lodash. And webpack, too');
+  });
+  test('a term that is also an ordinary word is left for the model', () => {
+    const { s, done } = fix('We react to that flow on spec and relay it.');
+    assert.equal(s.text, 'We react to that flow on spec and relay it.'); assert.equal(done.length, 0);
+  });
+  test('word times are kept, and each change is recorded', () => {
+    const { s, done } = fix('we like Github and javascript');
+    assert.deepEqual(s.words.map((w) => [w.text, w.start]), [['we', 0], ['like', 400], ['GitHub', 800], ['and', 1200], ['JavaScript', 1600]]);
+    assert.deepEqual(done, [{ segment: 0, at: 2, old: 'Github', new: 'GitHub', term: 'GitHub' }, { segment: 0, at: 4, old: 'javascript', new: 'JavaScript', term: 'JavaScript' }]);
+    assert.equal(normaliseSegment(s, dict, replaceTokens).length, 0, 'a second pass changes nothing');
+  });
+  test('a show term replaces a shared one', () => {
+    assert.equal(buildDictionary([{ term: 'Jamstack', variants: ['JAMstack'] }]).terms.filter((t) => t.term.toLowerCase() === 'jamstack').map((t) => t.term).join(), 'Jamstack');
+  });
+});
+
 describe('stage B validation (code applies, model only proposes)', () => {
   const opts = (extra = {}) => ({ segs: SEGS(), chunk: { ids: [0, 1], context: [] }, seedTokens: evidenceTokens(['Mendix', 'MobX']), notesTokens: evidenceTokens(['Packt book']), threshold: 0.6, minModelKnowledge: 0.9, ...extra });
   const v = (e, o) => validateEdit({ confidence: 0.95, reason: 'r', ...e }, opts(o));
@@ -415,6 +465,22 @@ describe('stage B validation (code applies, model only proposes)', () => {
     assert.equal(run('on Twitter, @phana. N-I-R-A-J-U-Y-N. And my site', { old: '@phana. N-I-R-A-J-U-Y-N.', new: '@PhaniRajuyn.', source: 'seed' }).s.text, 'on Twitter, @PhaniRajuyn. And my site');
     assert.match(run('you are on to something here', { old: 'on to something', new: 'onto something', source: 'model-knowledge' }).r.why, /word count \(3 -> 2\) without/);
     assert.match(run('you are on to something here', { old: 'on to', new: 'onto', source: 'notes' }, { notes: ['onto'] }).r.why, /word count \(2 -> 1\) without/);
+  });
+  test('under the 0.9 floor: a dictionary term or a sound-alike gets through, a guess does not (trial cases)', () => {
+    const lanes = (text, e, extra = {}) => {
+      const segs = seg(text, extra.low || []);
+      return validateEdit({ segment: 0, reason: 'r', source: 'model-knowledge', ...e }, { segs, chunk: { ids: [0], context: [] }, seedTokens: evidenceTokens(['Swizec Teller']), notesTokens: evidenceTokens(['notes']),
+        dictTokens: buildDictionary([{ term: 'Spec', ambiguous: true }]).tokens, threshold: 0.6, minModelKnowledge: 0.9, soundsAlikeMin: 0.75, dictionaryMin: 0.6, ...extra.rules });
+    };
+    assert.equal(lanes('we use low-dash for that', { old: 'low-dash', new: 'Lodash', confidence: 0.85 }).lane, 'dictionary');
+    assert.equal(lanes('React Podcast on Speck, a network', { old: 'Speck,', new: 'Spec,', confidence: 0.7 }).lane, 'dictionary');
+    assert.equal(lanes('the announcement at satellite, the event', { old: 'satellite,', new: 'Satellite,', confidence: 0.75 }).lane, 'sounds-alike');
+    assert.match(lanes('the announcement at satellite, the event', { old: 'satellite,', new: 'Satellite,', confidence: 0.7 }).why, /below 0.9/);
+    assert.match(lanes('our DORA engineering team', { old: 'DORA', new: 'DX', confidence: 0.2 }).why, /below 0.9/);
+    assert.match(lanes('ask Patio about pricing', { old: 'Patio', new: 'Stripe', confidence: 0.85 }).why, /below 0.9/, 'confident-sounding swap to an unrelated word');
+    assert.match(lanes('React Podcast on Speck, a network', { old: 'Speck,', new: 'Spec,', confidence: 0.5 }).why, /below 0.9/);
+    assert.equal(lanes('we use low-dash for that', { old: 'low-dash', new: 'Lodash', confidence: 0.95 }).lane, null, 'at or over the floor no lane is needed');
+    assert.match(lanes('we use low-dash for that', { old: 'low-dash', new: 'Lodash', confidence: 0.85 }, { rules: { soundsAlikeMin: null, dictionaryMin: null } }).why, /below 0.9/, 'lanes are off unless configured');
   });
   test('ordinary words change only where marked low-confidence; casing fixes are allowed', () => {
     assert.ok(v({ segment: 1, old: 'bat', new: 'bad', source: 'model-knowledge' }).ok, 'low-confidence word');
@@ -497,9 +563,12 @@ describe('stage B/C end to end (fake gateway)', () => {
     const again = await runStageB(h.io, ctx, { slug: '61', model: 'fake', input });
     assert.equal(again.cached, true); assert.equal(sent.length, 1, 'same inputs: no second call');
     const c = await runStageC(h.io, ctx, { slug: '61', input, stageA: b.plan.v, stageB: b.doc, model: 'fake', title: 'T' });
-    assert.deepEqual(c.segments.map((x) => [x.start_ms, x.end_ms, x.speaker, x.speaker_name, x.text]), [[0, 4000, 'A', 'Michael Chan', 'Welcome Phani Raju.'], [4000, 9000, 'B', 'Phani Raju', 'Thanks, my site is fnatic.github.io.']]);
+    assert.deepEqual(c.segments.map((x) => [x.start_ms, x.end_ms, x.speaker, x.speaker_name, x.text]), [[0, 4000, 'A', 'chantastic', 'Welcome Phani Raju.'], [4000, 9000, 'B', 'Phani Raju', 'Thanks, my site is fnatic.github.io.']]);
     assert.match(String(h.media.get(c.keys.html).body), /<meta name="robots" content="noindex">/);
     assert.match(c.keys.vtt, /^reactpodcast\/transcripts\/versions\/61\/1\.fake\.[0-9a-f]{12}\.vtt$/);
+    for (const k of ['vtt', 'srt', 'podcast']) assert.ok(h.media.has(c.keys[k]), `${k} written`);
+    assert.match(c.keys.podcast, /\.fake\.[0-9a-f]{12}\.podcast\.json$/);
+    assert.equal(JSON.parse(String(h.media.get(c.keys.podcast).body)).segments.map((x) => x.body).join(' '), c.segments.map((x) => x.text).join(' '), 'same words as the page turns');
     assert.deepEqual(h.liveRow(), before, 'live transcript untouched');
     assert.ok((await store.monthSpendUsd(h.io.db, h.io.now())) > estimateUsd(2914, config.pricing), 'month spend includes correction');
     // a pin re-renders stage C only (no gateway call), and a moved-on pin is reported stale
@@ -510,6 +579,32 @@ describe('stage B/C end to end (fake gateway)', () => {
     assert.equal(c2.pins.stale.length, 1);
     assert.notEqual(c2.keys.vtt, c.keys.vtt);
     assert.equal(sent.length, 1);
+  });
+  test('a validator or dictionary change replays the stored answer: no second call to the model, no cost', async () => {
+    const h = harness();
+    const input = await stageA(h);
+    const ctx = ctxWith(h);
+    const sent = gateway(h, { edits: [{ segment: 0, old: 'Funny Raju.', new: 'Phani Raju.', source: 'seed', reason: 'guest name', confidence: 0.98 }, { segment: 1, old: 'site', new: 'Syte', source: 'model-knowledge', reason: 'name', confidence: 0.7 }], listen: [] });
+    const first = await runStageB(h.io, ctx, { slug: '61', model: 'fake', input });
+    assert.equal(sent.length, 1); assert.equal(first.replayed, false); assert.ok(first.doc.costUsd > 0);
+    assert.deepEqual(first.doc.rejected.map((e) => e.why), ['model-knowledge below 0.9 confidence (0.7)']);
+    // the dictionary gains a term: same question to the model, different judgement by code
+    const ctx2 = { ...ctx, config: { ...ctx.config, dictionary: [...(ctx.config.dictionary || []), { term: 'Syte' }] } };
+    const second = await runStageB(h.io, ctx2, { slug: '61', model: 'fake', input });
+    assert.equal(sent.length, 1, 'the model is not called again');
+    assert.equal(second.cached, false); assert.equal(second.replayed, true);
+    assert.notEqual(second.doc.cacheKey, first.doc.cacheKey); assert.equal(second.plan.proposalKey, first.plan.proposalKey);
+    assert.deepEqual([second.doc.costUsd, second.doc.usage.input, second.doc.replay.from, second.doc.replay.originalCostUsd], [0, 0, 'proposals', first.doc.costUsd]);
+    assert.deepEqual(second.doc.applied.map((e) => [e.new, e.lane || null]), [['Phani Raju.', null], ['Syte', 'dictionary']]);
+    // a record from before proposals were stored apart is read back the same way
+    const legacy = harness(); const input2 = await stageA(legacy); const lctx = ctxWith(legacy);
+    const sent2 = gateway(legacy, { edits: [], listen: [] });
+    const plan = (await runStageB(legacy.io, lctx, { slug: '61', model: 'fake', input: input2 })).plan;
+    legacy.media.delete(`reactpodcast/transcripts/versions/61/1/correct/fake-${plan.proposalKey.slice(0, 16)}.proposals.json`);
+    await legacy.io.media.put(`reactpodcast/transcripts/versions/61/1/correct/fake-${plan.proposalKey.slice(0, 16)}.json`, JSON.stringify({ ...first.doc, cacheKey: plan.proposalKey }), 'application/json');
+    const again = await runStageB(legacy.io, { ...lctx, config: { ...lctx.config, dictionary: [{ term: 'Syte' }] } }, { slug: '61', model: 'fake', input: input2 });
+    assert.equal(sent2.length, 1); assert.equal(again.doc.replay.from, 'record');
+    assert.deepEqual(again.doc.applied.map((e) => e.new), ['Phani Raju.', 'Syte']);
   });
   test('a note fix changes the stage B cache key; the run cap refuses before calling', async () => {
     const h = harness();

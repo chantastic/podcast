@@ -4,7 +4,7 @@
   "speechModel": "assemblyai-stt-3-7",
   "speakerLabels": true,
   "glossary": [
-    "Chantastic",
+    "chantastic",
     "React Podcast",
     "spec.fm",
     "React",
@@ -32,9 +32,17 @@
     }
   },
   "seedLimit": 35,
-  "speakerNames": {
-    "chantastic": "Michael Chan"
-  },
+  "_dictionaryNote": "Spelling dictionary for this show, added to the shared one in src/transcription/dictionary.js. Never sent to the recogniser. ambiguous: also an ordinary word, so only the correction model may write it.",
+  "dictionary": [
+    { "term": "chantastic" },
+    { "term": "React Podcast" },
+    { "term": "spec.fm" },
+    { "term": "Spec", "ambiguous": true },
+    { "term": "G2i" },
+    { "term": "Infinite Red" }
+  ],
+  "_speakerNamesNote": "Empty on purpose (Chan, 2026-11-30): the host is \"chantastic\" everywhere, lower case. \"Michael Chan\" appears only where someone says it. A caption name here would override the people record.",
+  "speakerNames": {},
   "correction": {
     "_comment": "Gateway: AssemblyAI LLM Gateway (same API key and balance as transcription; Worker secret ASSEMBLYAI_API_KEY). model = the show's correction model. maxOutputTokens is 10000 so a chunk stays under the Sonnet/GLM 20k tokens-per-minute cap (the gateway reserves max_tokens for the whole request). Prices per million tokens from GET https://llm-gateway.assemblyai.com/v1/models (asOf); regionalIncrease applies when region is not 'global'.",
     "gateway": {
@@ -47,6 +55,8 @@
     "contextSegments": 3,
     "lowConfidence": 0.6,
     "modelKnowledgeMinConfidence": 0.9,
+    "soundsAlikeMinConfidence": 0.75,
+    "dictionaryMinConfidence": 0.6,
     "maxOutputTokens": 10000,
     "estOutputTokensPerChunk": 4000,
     "pricingAsOf": "2026-11-30",
