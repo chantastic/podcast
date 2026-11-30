@@ -26,8 +26,15 @@ header img{width:56px;height:56px;border-radius:8px}header a{color:inherit;text-
 a{color:var(--acc)}h1{line-height:1.2}.meta{color:var(--mut);font-size:.9rem}
 ol.eps{list-style:none;padding:0}ol.eps li{padding:.6rem 0;border-bottom:1px solid #8882}
 audio{width:100%;margin:1rem 0}.notes img{max-width:100%}nav.sub a{margin-right:1rem}
+button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;border:0;border-radius:999px;background:var(--acc);color:var(--bg);cursor:pointer}
+#player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
+#player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
+#player audio{margin:.25rem 0 0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
+<meta name="astro-view-transitions-enabled" content="true">
+<meta name="astro-view-transitions-fallback" content="animate">
+<script type="module" src="/home/runner/work/podcast/podcast/node_modules/astro/components/ClientRouter.astro?astro&type=script&index=0&lang.ts"></script>
 </head>
 <body>
 <header><a href="/"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
@@ -36,6 +43,99 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <p>Thank you to everyone who supported the show.</p>
 <ol class="eps"><li><a href="/sponsors/aws-amplify">AWS Amplify</a><div class="meta">7 episodes · 2020</div></li><li><a href="/sponsors/clubhouse">Clubhouse</a><div class="meta">3 episodes · 2019</div></li><li><a href="/sponsors/g2i">G2i</a><div class="meta">14 episodes · 2019</div></li><li><a href="/sponsors/gitprime">GitPrime</a><div class="meta">6 episodes · 2019</div></li><li><a href="/sponsors/honeybadger">Honeybadger</a><div class="meta">6 episodes · 2020</div></li><li><a href="/sponsors/imgix">imgix</a><div class="meta">3 episodes · 2020</div></li><li><a href="/sponsors/infinite-red">Infinite Red</a><div class="meta">48 episodes · 2019–2020</div></li><li><a href="/sponsors/level-up-tutorials">Level Up Tutorials</a><div class="meta">2 episodes · 2019</div></li><li><a href="/sponsors/linode">Linode</a><div class="meta">13 episodes · 2019</div></li><li><a href="/sponsors/retool">Retool</a><div class="meta">3 episodes · 2020</div></li><li><a href="/sponsors/testcafe">TestCafe</a><div class="meta">3 episodes · 2020</div></li><li><a href="/sponsors/toptal">Toptal</a><div class="meta">3 episodes · 2019</div></li></ol>
 </main>
-<footer><a href="https://podcast-host.chantastic.workers.dev/feed.xml">RSS feed</a> · <a href="https://podcasts.apple.com/us/podcast/react-podcast/id1341969432">Apple Podcasts</a> · All rights reserved</footer>
+<footer><a href="https://podcast-host.chantastic.workers.dev/feed.xml" data-astro-reload>RSS feed</a> · <a href="https://podcasts.apple.com/us/podcast/react-podcast/id1341969432">Apple Podcasts</a> · All rights reserved</footer>
+<div data-astro-transition-persist="player" id="player" data-show="chantastic.fm" data-art="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg" hidden><div><a id="player-title" href="/"></a><audio id="player-audio" controls preload="none"></audio></div></div>
+<script>
+// One player for the whole visit. The #player bar is carried from page to page by the client router
+// (transition:persist), so audio keeps playing while the page around it changes. Pages do not own an <audio> that
+// plays: each has a Play button that tells the bar what to load. Without scripts, the page's own <audio> still works.
+(function () {
+  if (window.__player) return;
+  window.__player = true;
+  var KEY = 'player:v1';
+  var bar = function () { return document.getElementById('player'); };
+  var audio = function () { return document.getElementById('player-audio'); };
+  var current = null; // { src, title, href }
+  function save() {
+    if (!current) return;
+    try { localStorage.setItem(KEY, JSON.stringify({ src: current.src, title: current.title, href: current.href, t: Math.floor(audio().currentTime || 0) })); } catch (e) {}
+  }
+  function seconds(hash) {
+    var m = /^#t=(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(hash || '');
+    return m ? (m[1] ? Number(m[1]) : 0) * 3600 + Number(m[2]) * 60 + Number(m[3]) : null;
+  }
+  function seekTo(s) {
+    var a = audio();
+    var go = function () { try { a.currentTime = s; } catch (e) {} };
+    if (a.readyState >= 1) go(); else { a.addEventListener('loadedmetadata', go, { once: true }); a.load(); }
+  }
+  function load(ep, at) {
+    var a = audio(), b = bar();
+    if (!current || current.src !== ep.src) {
+      current = { src: ep.src, title: ep.title, href: ep.href };
+      a.src = ep.src;
+      var t = document.getElementById('player-title');
+      t.textContent = ep.title; t.href = ep.href;
+      if ('mediaSession' in navigator && window.MediaMetadata) {
+        try { navigator.mediaSession.metadata = new MediaMetadata({ title: ep.title, artist: b.dataset.show, artwork: [{ src: b.dataset.art }] }); } catch (e) {}
+      }
+    }
+    b.hidden = false;
+    if (at != null) seekTo(at);
+  }
+  function fromButton(btn) { return { src: btn.dataset.src, title: btn.dataset.title, href: btn.dataset.href }; }
+  function labels() {
+    var a = audio();
+    document.querySelectorAll('button[data-play]').forEach(function (btn) {
+      var on = current && current.src === btn.dataset.src && !a.paused;
+      btn.textContent = on ? 'Pause' : (btn.dataset.label || 'Play episode');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  // Runs on first load and after every in-site navigation.
+  function enhance() {
+    document.querySelectorAll('button[data-play]').forEach(function (btn) {
+      btn.hidden = false;
+      var own = btn.previousElementSibling;
+      if (own && own.tagName === 'AUDIO') { own.pause(); own.hidden = true; }
+    });
+    labels();
+    var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
+    if (s != null && btn) load(fromButton(btn), s); // a link to a moment in this episode: cue it, do not autoplay
+  }
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('button[data-play]');
+    if (!btn) return;
+    var a = audio(), same = current && current.src === btn.dataset.src;
+    load(fromButton(btn));
+    if (same && !a.paused) a.pause(); else a.play().catch(function () {});
+  });
+  // A timestamp in a transcript: move this episode to that moment and play (the click is the user's gesture).
+  window.addEventListener('hashchange', function () {
+    var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
+    if (s == null || !btn) return;
+    load(fromButton(btn), s);
+    audio().play().catch(function () {});
+  });
+  function wire() {
+    var a = audio();
+    if (!a || a.__wired) return;
+    a.__wired = true;
+    ['play', 'pause', 'ended'].forEach(function (n) { a.addEventListener(n, function () { labels(); save(); }); });
+    var last = 0;
+    a.addEventListener('timeupdate', function () { var now = Date.now(); if (now - last > 5000) { last = now; save(); } });
+    window.addEventListener('pagehide', save);
+  }
+  // After a full reload or a new tab: put back what was loaded, paused, at the saved moment.
+  function restore() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (s && s.src && !current) load(s, s.t || null);
+    } catch (e) {}
+  }
+  document.addEventListener('astro:page-load', function () { wire(); enhance(); });
+  wire(); restore();
+})();
+</script>
 </body>
 </html>

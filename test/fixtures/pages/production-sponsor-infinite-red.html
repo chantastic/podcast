@@ -26,8 +26,15 @@ header img{width:56px;height:56px;border-radius:8px}header a{color:inherit;text-
 a{color:var(--acc)}h1{line-height:1.2}.meta{color:var(--mut);font-size:.9rem}
 ol.eps{list-style:none;padding:0}ol.eps li{padding:.6rem 0;border-bottom:1px solid #8882}
 audio{width:100%;margin:1rem 0}.notes img{max-width:100%}nav.sub a{margin-right:1rem}
+button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;border:0;border-radius:999px;background:var(--acc);color:var(--bg);cursor:pointer}
+#player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
+#player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
+#player audio{margin:.25rem 0 0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
+<meta name="astro-view-transitions-enabled" content="true">
+<meta name="astro-view-transitions-fallback" content="animate">
+<script type="module" src="/home/runner/work/podcast/podcast/node_modules/astro/components/ClientRouter.astro?astro&type=script&index=0&lang.ts"></script>
 </head>
 <body>
 <header><a href="/"><img src="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
@@ -37,6 +44,99 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <ol class="eps"><li><a href="/episodes/122">122: TJ VanToll on Online Events that Work</a><div class="meta">December 10, 2020 · 00:55:08</div></li><li><a href="/episodes/121">121: Tim Neutkens on Next.js 10</a><div class="meta">December 3, 2020 · 01:02:46</div></li><li><a href="/episodes/120">120: Tyler McGinnis on ui.dev and Early React</a><div class="meta">November 26, 2020 · 00:58:26</div></li><li><a href="/episodes/119">119: Henry Zhu on Building Babel</a><div class="meta">November 19, 2020 · 00:57:04</div></li><li><a href="/episodes/118">118: Jenn Creighton on Composition and Architecture</a><div class="meta">November 12, 2020 · 01:01:12</div></li><li><a href="/episodes/117">117: Tom Preston-Werner on RedwoodJS</a><div class="meta">November 5, 2020 · 01:19:54</div></li><li><a href="/episodes/116">116: Marcy Sutton on Accessibility and Fighting for Work You Believe In</a><div class="meta">October 29, 2020 · 00:54:54</div></li><li><a href="/episodes/115">115: Eli White on Principles and React Native</a><div class="meta">October 22, 2020 · 01:10:19</div></li><li><a href="/episodes/114">114: Shawn Swyx Wang on The Coding Career Handbook</a><div class="meta">October 15, 2020 · 01:08:27</div></li><li><a href="/episodes/113">113: Rick Casey on Building DIM (Destiny Item Manager)</a><div class="meta">October 8, 2020 · 01:01:07</div></li><li><a href="/episodes/112">112: Kent C. Dodds on Epic React</a><div class="meta">October 1, 2020 · 00:55:43</div></li><li><a href="/episodes/111">111: Chris Biscardi on Building Online Community</a><div class="meta">September 24, 2020 · 00:42:22</div></li><li><a href="/episodes/110">110: Sam Selikoff on Finding a Full Stack React</a><div class="meta">September 17, 2020 · 01:01:40</div></li><li><a href="/episodes/109">109: Gant Laborde on Machine Learning</a><div class="meta">September 10, 2020 · 00:52:45</div></li><li><a href="/episodes/108">108: Vaidehi Joshi on Building BaseCS</a><div class="meta">September 3, 2020 · 00:50:47</div></li><li><a href="/episodes/107">107: Sara Vieira on The Opinionated Guide to React</a><div class="meta">August 27, 2020 · 01:05:28</div></li><li><a href="/episodes/106">106: Nikolas Burk on Prisma 2</a><div class="meta">August 20, 2020 · 00:58:11</div></li><li><a href="/episodes/105">105: Tom Coleman on Storybook v6</a><div class="meta">August 13, 2020 · 00:54:33</div></li><li><a href="/episodes/104">104: Jani Eväkallio on Foam</a><div class="meta">August 6, 2020 · 00:55:46</div></li><li><a href="/episodes/103">103: Pariss Athena on Black Tech Pipeline</a><div class="meta">July 30, 2020 · 00:46:02</div></li><li><a href="/episodes/102">102: Eve and Alex on Learning React</a><div class="meta">July 23, 2020 · 00:54:18</div></li><li><a href="/episodes/101">101: Chris on Code on Scotch.io and Learning by Building</a><div class="meta">July 16, 2020 · 00:51:48</div></li><li><a href="/episodes/100">100: The Business of Remix with Ryan Florence and Michael Jackson</a><div class="meta">July 9, 2020 · 00:49:51</div></li><li><a href="/episodes/99">99: Michael Jackson and Ryan Florence on Remix</a><div class="meta">July 2, 2020 · 01:09:20</div></li><li><a href="/episodes/98">98: Joel Hooks on Building egghead.io</a><div class="meta">June 25, 2020 · 00:55:11</div></li><li><a href="/episodes/97">97: Tomasz Łakomy on Serverless with AWS</a><div class="meta">June 18, 2020 · 00:51:34</div></li><li><a href="/episodes/96">96: Pete Hunt on Seven Years of Reconsidering Best Practices</a><div class="meta">May 28, 2020 · 00:58:15</div></li><li><a href="/episodes/95">95: Dave Geddes on Mastery Games and the key to learning everything</a><div class="meta">May 21, 2020 · 00:48:42</div></li><li><a href="/episodes/94">94: Matt Perry on Magic Motion and React Performance Anxiety</a><div class="meta">May 14, 2020 · 00:53:54</div></li><li><a href="/episodes/93">93: Domitrius Clark on Building Community and Surviving Code Bootcamp</a><div class="meta">May 7, 2020 · 00:56:51</div></li><li><a href="/episodes/92">92: Chance Strickland on Reach UI and Building Composable Open Source</a><div class="meta">April 30, 2020 · 00:48:32</div></li><li><a href="/episodes/91">91: Dominic Nguyen on Chromatic and Visual Regression Testing</a><div class="meta">April 23, 2020 · 01:00:29</div></li><li><a href="/episodes/90">90: chantastic on Faith, Family, and Finding Your Place</a><div class="meta">April 16, 2020 · 00:56:35</div></li><li><a href="/episodes/89">89: Laurie Barth on Building a Career in Tech</a><div class="meta">April 9, 2020 · 00:55:36</div></li><li><a href="/episodes/88">88: Adam Wathan on Making Your Own Money, Refactoring UI, and tailwindcss</a><div class="meta">April 2, 2020 · 01:02:59</div></li><li><a href="/episodes/87">87: Chris Biscardi on a Post-Webpack Web Development</a><div class="meta">March 26, 2020 · 00:57:58</div></li><li><a href="/episodes/86">86: Maggie Appleton on the Power of Mental Models</a><div class="meta">March 19, 2020 · 00:52:43</div></li><li><a href="/episodes/85">85: Michael Jackson on React Router v6 and Empathy in Open Source</a><div class="meta">March 12, 2020 · 01:31:18</div></li><li><a href="/episodes/76">76: Rachel Nabors on React Community Empowerment</a><div class="meta">December 12, 2019 · 01:00:01</div></li><li><a href="/episodes/75">75: Sunil Pai on The Future of UI Frameworks</a><div class="meta">December 5, 2019 · 00:48:24</div></li><li><a href="/episodes/74">74: Holiday Update with Chantastic (Short. 4 Minutes)</a><div class="meta">November 27, 2019 · 00:03:51</div></li><li><a href="/episodes/73">73: Brian Vaughn on Fast Refresh for Web and Concurrent React Dev Tools</a><div class="meta">November 21, 2019 · 00:59:53</div></li><li><a href="/episodes/69">69: The Suspense is Almost Over — A Pre-ReactConf Concurrent React Rundown with Swyx</a><div class="meta">October 22, 2019 · 01:10:33</div></li><li><a href="/episodes/67">67: Swizec Teller on Hustle and Focus</a><div class="meta">October 10, 2019 · 00:56:31</div></li><li><a href="/episodes/66">66: Jonathan Cutrell on The Future of Work — Part 2</a><div class="meta">October 3, 2019 · 00:50:38</div></li><li><a href="/episodes/48">48: Open Source It with Jon Rohan</a><div class="meta">May 16, 2019 · 00:41:07</div></li><li><a href="/episodes/47">47: Develop Your Career with Kent C. Dodds</a><div class="meta">May 9, 2019 · 00:59:29</div></li><li><a href="/episodes/46">46: Progress with Houssein Djirdeh, on Progressive Web Apps and the Story of Building GitPoint with React Native</a><div class="meta">May 2, 2019 · 00:38:09</div></li></ol>
 <p><a href="/sponsors">All sponsors →</a></p>
 </main>
-<footer><a href="https://chantastic.fm/feed.xml">RSS feed</a> · <a href="https://podcasts.apple.com/us/podcast/react-podcast/id1341969432">Apple Podcasts</a> · All rights reserved</footer>
+<footer><a href="https://chantastic.fm/feed.xml" data-astro-reload>RSS feed</a> · <a href="https://podcasts.apple.com/us/podcast/react-podcast/id1341969432">Apple Podcasts</a> · All rights reserved</footer>
+<div data-astro-transition-persist="player" id="player" data-show="chantastic.fm" data-art="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" hidden><div><a id="player-title" href="/"></a><audio id="player-audio" controls preload="none"></audio></div></div>
+<script>
+// One player for the whole visit. The #player bar is carried from page to page by the client router
+// (transition:persist), so audio keeps playing while the page around it changes. Pages do not own an <audio> that
+// plays: each has a Play button that tells the bar what to load. Without scripts, the page's own <audio> still works.
+(function () {
+  if (window.__player) return;
+  window.__player = true;
+  var KEY = 'player:v1';
+  var bar = function () { return document.getElementById('player'); };
+  var audio = function () { return document.getElementById('player-audio'); };
+  var current = null; // { src, title, href }
+  function save() {
+    if (!current) return;
+    try { localStorage.setItem(KEY, JSON.stringify({ src: current.src, title: current.title, href: current.href, t: Math.floor(audio().currentTime || 0) })); } catch (e) {}
+  }
+  function seconds(hash) {
+    var m = /^#t=(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(hash || '');
+    return m ? (m[1] ? Number(m[1]) : 0) * 3600 + Number(m[2]) * 60 + Number(m[3]) : null;
+  }
+  function seekTo(s) {
+    var a = audio();
+    var go = function () { try { a.currentTime = s; } catch (e) {} };
+    if (a.readyState >= 1) go(); else { a.addEventListener('loadedmetadata', go, { once: true }); a.load(); }
+  }
+  function load(ep, at) {
+    var a = audio(), b = bar();
+    if (!current || current.src !== ep.src) {
+      current = { src: ep.src, title: ep.title, href: ep.href };
+      a.src = ep.src;
+      var t = document.getElementById('player-title');
+      t.textContent = ep.title; t.href = ep.href;
+      if ('mediaSession' in navigator && window.MediaMetadata) {
+        try { navigator.mediaSession.metadata = new MediaMetadata({ title: ep.title, artist: b.dataset.show, artwork: [{ src: b.dataset.art }] }); } catch (e) {}
+      }
+    }
+    b.hidden = false;
+    if (at != null) seekTo(at);
+  }
+  function fromButton(btn) { return { src: btn.dataset.src, title: btn.dataset.title, href: btn.dataset.href }; }
+  function labels() {
+    var a = audio();
+    document.querySelectorAll('button[data-play]').forEach(function (btn) {
+      var on = current && current.src === btn.dataset.src && !a.paused;
+      btn.textContent = on ? 'Pause' : (btn.dataset.label || 'Play episode');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  // Runs on first load and after every in-site navigation.
+  function enhance() {
+    document.querySelectorAll('button[data-play]').forEach(function (btn) {
+      btn.hidden = false;
+      var own = btn.previousElementSibling;
+      if (own && own.tagName === 'AUDIO') { own.pause(); own.hidden = true; }
+    });
+    labels();
+    var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
+    if (s != null && btn) load(fromButton(btn), s); // a link to a moment in this episode: cue it, do not autoplay
+  }
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('button[data-play]');
+    if (!btn) return;
+    var a = audio(), same = current && current.src === btn.dataset.src;
+    load(fromButton(btn));
+    if (same && !a.paused) a.pause(); else a.play().catch(function () {});
+  });
+  // A timestamp in a transcript: move this episode to that moment and play (the click is the user's gesture).
+  window.addEventListener('hashchange', function () {
+    var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
+    if (s == null || !btn) return;
+    load(fromButton(btn), s);
+    audio().play().catch(function () {});
+  });
+  function wire() {
+    var a = audio();
+    if (!a || a.__wired) return;
+    a.__wired = true;
+    ['play', 'pause', 'ended'].forEach(function (n) { a.addEventListener(n, function () { labels(); save(); }); });
+    var last = 0;
+    a.addEventListener('timeupdate', function () { var now = Date.now(); if (now - last > 5000) { last = now; save(); } });
+    window.addEventListener('pagehide', save);
+  }
+  // After a full reload or a new tab: put back what was loaded, paused, at the saved moment.
+  function restore() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (s && s.src && !current) load(s, s.t || null);
+    } catch (e) {}
+  }
+  document.addEventListener('astro:page-load', function () { wire(); enhance(); });
+  wire(); restore();
+})();
+</script>
 </body>
 </html>

@@ -26,8 +26,15 @@ header img{width:56px;height:56px;border-radius:8px}header a{color:inherit;text-
 a{color:var(--acc)}h1{line-height:1.2}.meta{color:var(--mut);font-size:.9rem}
 ol.eps{list-style:none;padding:0}ol.eps li{padding:.6rem 0;border-bottom:1px solid #8882}
 audio{width:100%;margin:1rem 0}.notes img{max-width:100%}nav.sub a{margin-right:1rem}
+button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;border:0;border-radius:999px;background:var(--acc);color:var(--bg);cursor:pointer}
+#player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
+#player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
+#player audio{margin:.25rem 0 0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
+<meta name="astro-view-transitions-enabled" content="true">
+<meta name="astro-view-transitions-fallback" content="animate">
+<script type="module" src="/home/runner/work/podcast/podcast/node_modules/astro/components/ClientRouter.astro?astro&type=script&index=0&lang.ts"></script>
 </head>
 <body>
 <header><a href="/"><img src="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
@@ -38,6 +45,99 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <h2>Guests</h2>
 <ol class="eps"><li><a href="/people/aaron-cannon">Aaron Cannon</a><div class="meta">1 episode</div></li><li><a href="/people/adam-wathan">Adam Wathan</a><div class="meta">1 episode</div></li><li><a href="/people/alex-banks">Alex Banks</a><div class="meta">1 episode</div></li><li><a href="/people/alex-reardon">Alex Reardon</a><div class="meta">1 episode</div></li><li><a href="/people/andrew-clark">Andrew Clark</a><div class="meta">3 episodes</div></li><li><a href="/people/becca-bailey">Becca Bailey</a><div class="meta">1 episode</div></li><li><a href="/people/brad-frost">Brad Frost</a><div class="meta">1 episode</div></li><li><a href="/people/brian-vaughn">Brian Vaughn</a><div class="meta">3 episodes</div></li><li><a href="/people/burke-holland">Burke Holland</a><div class="meta">1 episode</div></li><li><a href="/people/cassidy-williams">Cassidy Williams</a><div class="meta">2 episodes</div></li><li><a href="/people/chance-strickland">Chance Strickland</a><div class="meta">1 episode</div></li><li><a href="/people/chris-biscardi">Chris Biscardi</a><div class="meta">3 episodes</div></li><li><a href="/people/chris-sev">Chris Sev</a><div class="meta">1 episode</div></li><li><a href="/people/chris-toomey">Chris Toomey</a><div class="meta">1 episode</div></li><li><a href="/people/christina-holland">Christina Holland</a><div class="meta">1 episode</div></li><li><a href="/people/dan-abramov">Dan Abramov</a><div class="meta">2 episodes</div></li><li><a href="/people/daria-caraway">Daria Caraway</a><div class="meta">1 episode</div></li><li><a href="/people/dave-geddes">Dave Geddes</a><div class="meta">1 episode</div></li><li><a href="/people/david-khourshid">David Khourshid</a><div class="meta">2 episodes</div></li><li><a href="/people/devon-lindsey">Devon Lindsey</a><div class="meta">1 episode</div></li><li><a href="/people/diana-mounter">Diana Mounter</a><div class="meta">1 episode</div></li><li><a href="/people/dominic-nguyen">Dominic Nguyen</a><div class="meta">1 episode</div></li><li><a href="/people/domitrius-clark">Domitrius Clark</a><div class="meta">1 episode</div></li><li><a href="/people/eli-white">Eli White</a><div class="meta">1 episode</div></li><li><a href="/people/emily-plummer">Emily Plummer</a><div class="meta">1 episode</div></li><li><a href="/people/emma-bostian">Emma Bostian</a><div class="meta">1 episode</div></li><li><a href="/people/erik-rasmussen">Erik Rasmussen</a><div class="meta">1 episode</div></li><li><a href="/people/evan-bacon">Evan Bacon</a><div class="meta">1 episode</div></li><li><a href="/people/eve-porcello">Eve Porcello</a><div class="meta">2 episodes</div></li><li><a href="/people/gant-laborde">Gant Laborde</a><div class="meta">1 episode</div></li><li><a href="/people/harrison-shoff">Harrison Shoff</a><div class="meta">1 episode</div></li><li><a href="/people/henry-zhu">Henry Zhu</a><div class="meta">2 episodes</div></li><li><a href="/people/houssein-djirdeh">Houssein Djirdeh</a><div class="meta">1 episode</div></li><li><a href="/people/ives-van-hoorne">Ives van Hoorne</a><div class="meta">1 episode</div></li><li><a href="/people/james-k-nelson">James K Nelson</a><div class="meta">1 episode</div></li><li><a href="/people/james-long">James Long</a><div class="meta">1 episode</div></li><li><a href="/people/jamison-dance">Jamison Dance</a><div class="meta">1 episode</div></li><li><a href="/people/jamon-holmgren">Jamon Holmgren</a><div class="meta">1 episode</div></li><li><a href="/people/jani-evakallio">Jani Eväkallio</a><div class="meta">1 episode</div></li><li><a href="/people/jared-palmer">Jared Palmer</a><div class="meta">3 episodes</div></li><li><a href="/people/jason-lengstorf">Jason Lengstorf</a><div class="meta">1 episode</div></li><li><a href="/people/jed-watson">Jed Watson</a><div class="meta">1 episode</div></li><li><a href="/people/jen-luker">Jen Luker</a><div class="meta">1 episode</div></li><li><a href="/people/jenn-creighton">Jenn Creighton</a><div class="meta">1 episode</div></li><li><a href="/people/joe-savona">Joe Savona</a><div class="meta">1 episode</div></li><li><a href="/people/joel-hooks">Joel Hooks</a><div class="meta">1 episode</div></li><li><a href="/people/jon-rohan">Jon Rohan</a><div class="meta">1 episode</div></li><li><a href="/people/jonathan-cutrell">Jonathan Cutrell</a><div class="meta">2 episodes</div></li><li><a href="/people/justin-e-samuels">Justin E. Samuels</a><div class="meta">1 episode</div></li><li><a href="/people/ken-wheeler">Ken Wheeler</a><div class="meta">1 episode</div></li><li><a href="/people/kent-c-dodds">Kent C. Dodds</a><div class="meta">3 episodes</div></li><li><a href="/people/kitze">Kitze</a><div class="meta">1 episode</div></li><li><a href="/people/kurt-kemple">Kurt Kemple</a><div class="meta">1 episode</div></li><li><a href="/people/kye-hohenberger">Kye Hohenberger</a><div class="meta">1 episode</div></li><li><a href="/people/kyle-shevlin">Kyle Shevlin</a><div class="meta">2 episodes</div></li><li><a href="/people/lara-schenck">Lara Schenck</a><div class="meta">1 episode</div></li><li><a href="/people/laurie-barth">Laurie Barth</a><div class="meta">1 episode</div></li><li><a href="/people/laurie-voss">Laurie Voss</a><div class="meta">1 episode</div></li><li><a href="/people/lee-byron">Lee Byron</a><div class="meta">1 episode</div></li><li><a href="/people/maggie-appleton">Maggie Appleton</a><div class="meta">1 episode</div></li><li><a href="/people/marcy-sutton">Marcy Sutton</a><div class="meta">1 episode</div></li><li><a href="/people/matt-perry">Matt Perry</a><div class="meta">2 episodes</div></li><li><a href="/people/max-stoiber">Max Stoiber</a><div class="meta">2 episodes</div></li><li><a href="/people/michael-jackson">Michael Jackson</a><div class="meta">5 episodes</div></li><li><a href="/people/michel-weststrate">Michel Weststrate</a><div class="meta">1 episode</div></li><li><a href="/people/nader-dabit">Nader Dabit</a><div class="meta">1 episode</div></li><li><a href="/people/nicolas-gallagher">Nicolas Gallagher</a><div class="meta">1 episode</div></li><li><a href="/people/nikolai-tillmann">Nikolai Tillmann</a><div class="meta">1 episode</div></li><li><a href="/people/nikolas-burk">Nikolas Burk</a><div class="meta">1 episode</div></li><li><a href="/people/nitin-tulswani">Nitin Tulswani</a><div class="meta">1 episode</div></li><li><a href="/people/norma-miller">Norma Miller</a><div class="meta">1 episode</div></li><li><a href="/people/pariss-athena">Pariss Athena</a><div class="meta">1 episode</div></li><li><a href="/people/paul-henschel">Paul Henschel</a><div class="meta">1 episode</div></li><li><a href="/people/pete-hunt">Pete Hunt</a><div class="meta">1 episode</div></li><li><a href="/people/phani-raju">Phani Raju</a><div class="meta">1 episode</div></li><li><a href="/people/rachel-nabors">Rachel Nabors</a><div class="meta">1 episode</div></li><li><a href="/people/rick-casey">Rick Casey</a><div class="meta">1 episode</div></li><li><a href="/people/ryan-florence">Ryan Florence</a><div class="meta">4 episodes</div></li><li><a href="/people/sam-selikoff">Sam Selikoff</a><div class="meta">1 episode</div></li><li><a href="/people/sara-vieira">Sara Vieira</a><div class="meta">3 episodes</div></li><li><a href="/people/saron-yitbarek">Saron Yitbarek</a><div class="meta">1 episode</div></li><li><a href="/people/scott-tolinski">Scott Tolinski</a><div class="meta">1 episode</div></li><li><a href="/people/sebastian-markbage">Sebastian Markbåge</a><div class="meta">1 episode</div></li><li><a href="/people/shirley-wu">Shirley Wu</a><div class="meta">1 episode</div></li><li><a href="/people/sophia-shoemaker">Sophia Shoemaker</a><div class="meta">1 episode</div></li><li><a href="/people/sophie-alpert">Sophie Alpert</a><div class="meta">2 episodes</div></li><li><a href="/people/sunil-pai">Sunil Pai</a><div class="meta">2 episodes</div></li><li><a href="/people/swizec-teller">Swizec Teller</a><div class="meta">1 episode</div></li><li><a href="/people/shawn-wang">swyx</a><div class="meta">3 episodes</div></li><li><a href="/people/tim-neutkens">Tim Neutkens</a><div class="meta">2 episodes</div></li><li><a href="/people/tj-vantoll">TJ VanToll</a><div class="meta">1 episode</div></li><li><a href="/people/tom-coleman">Tom Coleman</a><div class="meta">1 episode</div></li><li><a href="/people/tom-preston-werner">Tom Preston-Werner</a><div class="meta">1 episode</div></li><li><a href="/people/tomasz-lakomy">Tomasz Łakomy</a><div class="meta">1 episode</div></li><li><a href="/people/tyler-mcginnis">Tyler McGinnis</a><div class="meta">1 episode</div></li><li><a href="/people/vaidehi-joshi">Vaidehi Joshi</a><div class="meta">1 episode</div></li><li><a href="/people/val-geisler">Val Geisler</a><div class="meta">1 episode</div></li><li><a href="/people/vincent-riemer">Vincent Riemer</a><div class="meta">1 episode</div></li></ol>
 </main>
-<footer><a href="https://chantastic.fm/feed.xml">RSS feed</a> · <a href="https://podcasts.apple.com/us/podcast/react-podcast/id1341969432">Apple Podcasts</a> · All rights reserved</footer>
+<footer><a href="https://chantastic.fm/feed.xml" data-astro-reload>RSS feed</a> · <a href="https://podcasts.apple.com/us/podcast/react-podcast/id1341969432">Apple Podcasts</a> · All rights reserved</footer>
+<div data-astro-transition-persist="player" id="player" data-show="chantastic.fm" data-art="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" hidden><div><a id="player-title" href="/"></a><audio id="player-audio" controls preload="none"></audio></div></div>
+<script>
+// One player for the whole visit. The #player bar is carried from page to page by the client router
+// (transition:persist), so audio keeps playing while the page around it changes. Pages do not own an <audio> that
+// plays: each has a Play button that tells the bar what to load. Without scripts, the page's own <audio> still works.
+(function () {
+  if (window.__player) return;
+  window.__player = true;
+  var KEY = 'player:v1';
+  var bar = function () { return document.getElementById('player'); };
+  var audio = function () { return document.getElementById('player-audio'); };
+  var current = null; // { src, title, href }
+  function save() {
+    if (!current) return;
+    try { localStorage.setItem(KEY, JSON.stringify({ src: current.src, title: current.title, href: current.href, t: Math.floor(audio().currentTime || 0) })); } catch (e) {}
+  }
+  function seconds(hash) {
+    var m = /^#t=(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(hash || '');
+    return m ? (m[1] ? Number(m[1]) : 0) * 3600 + Number(m[2]) * 60 + Number(m[3]) : null;
+  }
+  function seekTo(s) {
+    var a = audio();
+    var go = function () { try { a.currentTime = s; } catch (e) {} };
+    if (a.readyState >= 1) go(); else { a.addEventListener('loadedmetadata', go, { once: true }); a.load(); }
+  }
+  function load(ep, at) {
+    var a = audio(), b = bar();
+    if (!current || current.src !== ep.src) {
+      current = { src: ep.src, title: ep.title, href: ep.href };
+      a.src = ep.src;
+      var t = document.getElementById('player-title');
+      t.textContent = ep.title; t.href = ep.href;
+      if ('mediaSession' in navigator && window.MediaMetadata) {
+        try { navigator.mediaSession.metadata = new MediaMetadata({ title: ep.title, artist: b.dataset.show, artwork: [{ src: b.dataset.art }] }); } catch (e) {}
+      }
+    }
+    b.hidden = false;
+    if (at != null) seekTo(at);
+  }
+  function fromButton(btn) { return { src: btn.dataset.src, title: btn.dataset.title, href: btn.dataset.href }; }
+  function labels() {
+    var a = audio();
+    document.querySelectorAll('button[data-play]').forEach(function (btn) {
+      var on = current && current.src === btn.dataset.src && !a.paused;
+      btn.textContent = on ? 'Pause' : (btn.dataset.label || 'Play episode');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  // Runs on first load and after every in-site navigation.
+  function enhance() {
+    document.querySelectorAll('button[data-play]').forEach(function (btn) {
+      btn.hidden = false;
+      var own = btn.previousElementSibling;
+      if (own && own.tagName === 'AUDIO') { own.pause(); own.hidden = true; }
+    });
+    labels();
+    var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
+    if (s != null && btn) load(fromButton(btn), s); // a link to a moment in this episode: cue it, do not autoplay
+  }
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('button[data-play]');
+    if (!btn) return;
+    var a = audio(), same = current && current.src === btn.dataset.src;
+    load(fromButton(btn));
+    if (same && !a.paused) a.pause(); else a.play().catch(function () {});
+  });
+  // A timestamp in a transcript: move this episode to that moment and play (the click is the user's gesture).
+  window.addEventListener('hashchange', function () {
+    var s = seconds(location.hash), btn = document.querySelector('button[data-play][data-seek]');
+    if (s == null || !btn) return;
+    load(fromButton(btn), s);
+    audio().play().catch(function () {});
+  });
+  function wire() {
+    var a = audio();
+    if (!a || a.__wired) return;
+    a.__wired = true;
+    ['play', 'pause', 'ended'].forEach(function (n) { a.addEventListener(n, function () { labels(); save(); }); });
+    var last = 0;
+    a.addEventListener('timeupdate', function () { var now = Date.now(); if (now - last > 5000) { last = now; save(); } });
+    window.addEventListener('pagehide', save);
+  }
+  // After a full reload or a new tab: put back what was loaded, paused, at the saved moment.
+  function restore() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (s && s.src && !current) load(s, s.t || null);
+    } catch (e) {}
+  }
+  document.addEventListener('astro:page-load', function () { wire(); enhance(); });
+  wire(); restore();
+})();
+</script>
 </body>
 </html>
