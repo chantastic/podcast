@@ -175,10 +175,11 @@ describe('transcribe job (fake D1/R2/provider)', () => {
   });
   test('caps refuse the whole run before anything is sent', async () => {
     const h = harness();
-    await assert.rejects(submitRun(h.io, h.ctx, { episodes: [61], maxRunUsd: 0.1 }), /over the run cap/);
+    const ctx = { ...h.ctx, config: { ...h.ctx.config, caps: { ...h.ctx.config.caps, maxEpisodesPerRun: 5 } } };
+    await assert.rejects(submitRun(h.io, ctx, { episodes: [61], maxRunUsd: 0.1 }), /over the run cap/);
     h.db.prepare(`INSERT INTO transcript_versions (show_id, slug, version, status, fingerprint, provider_id, params, cost_estimate_usd, created_at, updated_at) VALUES ('reactpodcast', '1', 1, 'completed', 'f', 'old', '{}', 9.9, '2026-11-01T00:00:00Z', 'x')`).run();
-    await assert.rejects(submitRun(h.io, h.ctx, { episodes: [61] }), /over the month cap/);
-    await assert.rejects(submitRun(h.io, h.ctx, { episodes: [1, 2, 3, 4, 5, 6] }), /maxEpisodesPerRun/);
+    await assert.rejects(submitRun(h.io, ctx, { episodes: [61] }), /over the month cap/);
+    await assert.rejects(submitRun(h.io, ctx, { episodes: [1, 2, 3, 4, 5, 6] }), /maxEpisodesPerRun/);
     assert.equal(h.calls.length, 0);
     const next = harness({ month: '2026-12' }); // a new month starts from zero
     next.db.prepare(`INSERT INTO transcript_versions (show_id, slug, version, status, fingerprint, provider_id, params, cost_estimate_usd, created_at, updated_at) VALUES ('reactpodcast', '1', 1, 'completed', 'f', 'old', '{}', 9.9, '2026-11-01T00:00:00Z', 'x')`).run();

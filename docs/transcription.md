@@ -16,7 +16,7 @@ R2 keeps the raw AssemblyAI JSON (`versions/<slug>/<v>.json`), the stage B edit 
 and the stage C files (`versions/<slug>/<v>.<model>.<hash>.{vtt,md,html,json}`). Staged objects under `transcripts/versions/`
 are served with `x-robots-tag: noindex` and `cache-control: no-cache`.
 
-Git copies of those job records, for review in the repo, live on the orphan [`records`](https://github.com/chantastic/podcast/tree/records) branch (never merged into code): `reactpodcast/trials/` and `reactpodcast/runs/batch-N/`.
+Git copies of those job records, for review in the repo, live on the orphan [`records`](https://github.com/chantastic/podcast/tree/records) branch (never merged into code): `reactpodcast/trials/` and `reactpodcast/runs/batch-N/` (`<episode>.stage-b.json`, `<episode>.stage-c.json`, and selected caption files).
 
 ## Record shapes (model-independent)
 
