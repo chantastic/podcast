@@ -7362,6 +7362,7 @@ Shawn is a voracious learner and loves to share what he's learning and believes 
 <li>Andrew Clark — <a href="https://twitter.com/acdlite">Twitter</a>, <a href="https://github.com/acdlite">GitHub</a></li>
 <li>Brian Vaughn — <a href="https://twitter.com/brian_d_vaughn">Twitter</a>, <a href="https://github.com/bvaughn">GitHub</a>, <a href="https://www.briandavidvaughn.com/#/home">Website</a></li>
 <li>Michael Jackson — <a href="https://twitter.com/mjackson">Twitter</a>, <a href="https://github.com/mjackson">GitHub</a>, <a href="https://mjackson.me">Website</a></li>
+<li>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev">Website</a></li>
 </ul>
 <h2>Links</h2>
 <ul>
@@ -7383,6 +7384,7 @@ Shawn is a voracious learner and loves to share what he's learning and believes 
 <li>Andrew Clark — <a href="https://twitter.com/acdlite">Twitter</a>, <a href="https://github.com/acdlite">GitHub</a></li>
 <li>Brian Vaughn — <a href="https://twitter.com/brian_d_vaughn">Twitter</a>, <a href="https://github.com/bvaughn">GitHub</a>, <a href="https://www.briandavidvaughn.com/#/home">Website</a></li>
 <li>Michael Jackson — <a href="https://twitter.com/mjackson">Twitter</a>, <a href="https://github.com/mjackson">GitHub</a>, <a href="https://mjackson.me">Website</a></li>
+<li>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev">Website</a></li>
 </ul>
 <h2>Links</h2>
 <ul>
@@ -7404,6 +7406,7 @@ Shawn is a voracious learner and loves to share what he's learning and believes 
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>27</itunes:episode>
       <podcast:person role="host" href="https://podcast-host.chantastic.workers.dev/people/michael-jackson" img="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
+      <podcast:person role="host" href="https://podcast-host.chantastic.workers.dev/people/chantastic" img="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://podcast-host.chantastic.workers.dev/people/sebastian-markbage" img="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/sebastian-markbage.jpg">Sebastian Markbåge</podcast:person>
       <podcast:person role="guest" href="https://podcast-host.chantastic.workers.dev/people/sophie-alpert" img="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/sophie-alpert.jpg">Sophie Alpert</podcast:person>
       <podcast:person role="guest" href="https://podcast-host.chantastic.workers.dev/people/dan-abramov" img="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/dan-abramov.jpg">Dan Abramov</podcast:person>
