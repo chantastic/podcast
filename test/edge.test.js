@@ -19,8 +19,8 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
     expect(xml).toContain('<itunes:block>yes</itunes:block>');
     expect(res.headers.get('content-length')).toBe(String(new TextEncoder().encode(xml).byteLength));
   });
-  test('robots.txt disallows staging', async () => {
-    expect(await (await edge('/robots.txt')).text()).toBe('User-agent: *\nDisallow: /\n');
+  test('robots.txt allows Anthropic fetchers and disallows everyone else on staging', async () => {
+    expect(await (await edge('/robots.txt')).text()).toBe('User-agent: Claude-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: *\nDisallow: /\n');
   });
   test('sitemap', async () => {
     const res = await edge('/sitemap.xml');
@@ -78,8 +78,8 @@ describe('chantastic.fm (production environment, not indexable until the cutover
     expect(xml).toContain('url="https://chantastic.fm/media/reactpodcast/audio/');
     expect(xml).not.toContain('reactpodcast.com');
   });
-  test('robots.txt disallows everything', async () => {
-    expect(await (await at('https://chantastic.fm/robots.txt')).text()).toBe('User-agent: *\nDisallow: /\n');
+  test('robots.txt allows Anthropic fetchers and disallows everyone else', async () => {
+    expect(await (await at('https://chantastic.fm/robots.txt')).text()).toBe('User-agent: Claude-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: *\nDisallow: /\n');
   });
   test('media outside the show prefix is 404 on chantastic.fm/media', async () => {
     expect((await at('https://chantastic.fm/media/other/a.mp3')).status).toBe(404);

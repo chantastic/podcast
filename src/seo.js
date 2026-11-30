@@ -20,5 +20,21 @@ export function sitemap(show, env, episodes, { people = [], sponsors = [] } = {}
 }
 
 export function robots(show, env) {
-  return env.indexable ? `User-agent: *\nAllow: /\nSitemap: ${env.siteOrigin}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n';
+  if (env.indexable) return `User-agent: *\nAllow: /\nSitemap: ${env.siteOrigin}/sitemap.xml\n`;
+  // Still hidden from search engines and directories (noindex, itunes:block, catch-all Disallow).
+  // Anthropic fetchers are allowed so Claude can read the site.
+  return [
+    'User-agent: Claude-User',
+    'Allow: /',
+    '',
+    'User-agent: ClaudeBot',
+    'Allow: /',
+    '',
+    'User-agent: Claude-SearchBot',
+    'Allow: /',
+    '',
+    'User-agent: *',
+    'Disallow: /',
+    '',
+  ].join('\n');
 }
