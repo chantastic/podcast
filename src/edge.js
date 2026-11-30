@@ -44,8 +44,8 @@ export async function handleEdge(request, bindings, ctx) {
 
   if (p === show.feedPath) {
     const eps = await listEpisodes(bindings.DB, show.id, { full: true });
-    // lastBuildDate / Last-Modified follow the latest D1 or deploy change; ETag stays a hash of the body.
-    const built = feedBuiltAt(show, eps, bindings.CF_VERSION_METADATA?.timestamp);
+    // lastBuildDate / Last-Modified follow the latest content change (never the deploy time); ETag is a hash of the body.
+    const built = feedBuiltAt(show, eps);
     const entities = notesFromEntities(show) ? await notesEntities(bindings.DB, show.id) : undefined;
     const xml = new TextEncoder().encode(buildFeed(show, env, eps, { lastBuildDate: built.rfc2822, entities }));
     const digest = await crypto.subtle.digest('SHA-256', xml);
