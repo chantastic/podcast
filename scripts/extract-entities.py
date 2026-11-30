@@ -242,13 +242,18 @@ for s in sponsors.values():
         # most common link, preferring the shortest (bare homepage) on ties
         s['url'] = sorted(s['urls'].items(), key=lambda kv: (-kv[1], len(kv[0])))[0][0]
     del s['urls']
+# one approved call to action per sponsor (data/<show>/sponsor-ctas.json), shown on every episode it sponsored
+ctas = json.load(open(D / 'sponsor-ctas.json'))['sponsors'] if (D / 'sponsor-ctas.json').exists() else {}
+for slug, s in sponsors.items():
+    if slug in ctas: s['cta'], s['cta_url'] = ctas[slug]['cta'], ctas[slug].get('cta_url')
 for x in ov.get('notSponsors', []):
     review.append({'kind': 'sponsor', 'episode': x['episode'], 'text': f'not recorded as a sponsor: {x["text"]} ({x["why"]})'})
 
 out = {
     'source': {'archive': str(notes_path), 'guests': f'data/{show}/guests.json', 'overrides': f'data/{show}/entities-overrides.json'},
     'people': [{'slug': s, 'name': p['name'], 'aliases': sorted(p['aliases']),
-                'links': {k: v[1] for k, v in sorted(links.get(s, {}).items())}} for s, p in sorted(people.items())],
+                'links': {k: v[1] for k, v in sorted(links.get(s, {}).items())},
+                **({'profileLinks': ov['profileLinks'][s]} if ov.get('profileLinks', {}).get(s) else {})} for s, p in sorted(people.items())],
     'episodePeople': rels,
     'sponsors': sorted(sponsors.values(), key=lambda s: s['slug']),
     'episodeSponsors': srels,

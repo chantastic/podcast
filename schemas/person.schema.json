@@ -48,6 +48,28 @@
           "$ref": "defs.schema.json#/$defs/httpUrl"
         }
       }
+    },
+    "profileLinks": {
+      "type": "array",
+      "description": "Durable personal profiles that are not x/github/website (D1 person_profile_links), with their link text",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "url",
+          "label"
+        ],
+        "properties": {
+          "url": {
+            "$ref": "defs.schema.json#/$defs/httpUrl"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          }
+        }
+      }
     }
   }
 }

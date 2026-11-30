@@ -3,7 +3,7 @@
 // and into entities (docs/entities.md, src/notes.js) would change, episode by episode.
 // usage: node scripts/entities-dry-run.mjs <show> [out.csv]   (default data/<show>/entities-review.csv)
 // Inputs: data/<show>/episodes.json (same notes as D1), entities.json, entities-overrides.json,
-// sponsor-ctas.draft.json. Every row is a change (or a kept exception); unchanged matching links are counted only.
+// sponsor-ctas.json (approved). Every row is a change (or a kept exception); unchanged matching links are counted only.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { h2Sections, sponsorBlocks, matchSponsor, composeNotes, stripEntityBlocks } from '../src/notes.js';
 import { trimFeedHtml, FEED_NOTES_MAX } from '../src/feed.js';
@@ -15,13 +15,13 @@ const show = J(`shows/${showId}.json`);
 const episodes = J(`data/${showId}/episodes.json`);
 const ent = J(`data/${showId}/entities.json`);
 const ov = J(`data/${showId}/entities-overrides.json`);
-const ctas = J(`data/${showId}/sponsor-ctas.draft.json`).sponsors;
+const ctas = J(`data/${showId}/sponsor-ctas.json`).sponsors; // approved Nov 29, 2026; also in entities.json
 
 // Decisions Chan approved for the migration (Nov 29, 2026). Applied in PR B, listed here so the CSV shows them.
 const DECIDED = 'Chan 2026-11-29';
 const PROFILE_LABELS = new Set(['medium', 'egghead', 'youtube', 'instagram', 'codepen', 'dribbble', 'newsletter', 'writing']);
 const COMPANY_LABELS = new Set(['consultancy', 'fix my churn', 'accessible360', 'fullstack react']);
-const ROLE_CHANGES = [{ episode: 27, slug: 'michael-jackson', from: 'guest', to: 'host' }];
+const ROLE_CHANGES = []; // ep 27 Michael Jackson -> host applied in PR B (entities-overrides roleOverrides)
 const NOT_SPONSORS = { 31: 'GoFundMe for Gabe (Reactiflux)', 44: 'Manning discount code podreact19', 66: 'React Day Berlin discount code SpecFM' };
 
 const fold = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
@@ -112,14 +112,14 @@ for (const e of [...episodes].sort((a, b) => Number(a.number) - Number(b.number)
     if (!spHere.some((x) => x.slug === s.slug)) { if (b.inSection) row({ episode: n, record: 'sponsor', name: s.name, slug: s.slug, action: 'not_related', needs_chan: 'yes' }); continue; }
     stats.sponsorBlocks++; found.add(s.slug);
     const url = s.cta_url || s.url;
-    row({ episode: n, record: 'sponsor', name: s.name, slug: s.slug, field: 'cta', before: text(bh).replace(new RegExp(`^${s.name}\\s*`, 'i'), '').slice(0, 400), after: `${s.cta} ${url}`, action: 'cta_replaces_read', needs_chan: 'yes', note: `${b.inSection ? '' : 'read has no Sponsors heading; '}draft CTA pending approval (docs/sponsor-ctas-review.md)` });
+    row({ episode: n, record: 'sponsor', name: s.name, slug: s.slug, field: 'cta', before: text(bh).replace(new RegExp(`^${s.name}\\s*`, 'i'), '').slice(0, 400), after: `${s.cta} ${url}`, action: 'cta_replaces_read', decided_by: DECIDED, note: `${b.inSection ? '' : 'read has no Sponsors heading (PR C must strip it); '}approved CTA (docs/sponsor-ctas-review.md)` });
   }
   for (const s of spHere) if (!found.has(s.slug)) row({ episode: n, record: 'sponsor', name: s.name, slug: s.slug, before: '(no read in notes)', after: `${s.cta} ${s.cta_url || s.url}`, action: 'cta_added', needs_chan: 'yes' });
   for (const [k, v] of Object.entries(NOT_SPONSORS)) if (Number(k) === n && !rows.some((r) => r.episode === n && r.action === 'keep_in_notes')) row({ episode: n, record: 'sponsor', name: v, action: 'keep_in_notes', decided_by: DECIDED, note: 'not a sponsor; stays as episode text' });
 
-  // Simulated composition (flag on, entities + draft CTAs): everything that is not a credit or sponsor block is untouched.
+  // Simulated composition (flag on, entities + approved CTAs): everything that is not a credit or sponsor block is untouched.
   const ctx = {
-    people: [...relHere].sort((a, b) => a.position - b.position).map((r) => ({ ...people.get(r.person), role: r.role, profileLinks: [] })),
+    people: [...relHere].sort((a, b) => a.position - b.position).map((r) => ({ ...people.get(r.person), role: r.role, profileLinks: people.get(r.person).profileLinks || [] })),
     sponsors: spHere,
   };
   const composed = composeNotes({ ...show, notesFromEntities: true }, html, ctx);

@@ -13,11 +13,12 @@ const show = J('shows/reactpodcast.json');
 const env = show.environments.production;
 const eps = J('data/reactpodcast/episodes.json').map((e) => ({ ...e, number: Number(e.number), audioBytes: Number(e.audioBytes), guidIsPermaLink: e.guidIsPermaLink === 'True' || e.guidIsPermaLink === true }));
 const ent = J('data/reactpodcast/entities.json');
-const ctas = J('data/reactpodcast/sponsor-ctas.draft.json').sponsors;
+const ctas = J('data/reactpodcast/sponsor-ctas.json').sponsors;
 const people = new Map(ent.people.map((p) => [p.slug, p]));
+const noCta = ({ cta, cta_url, ...s }) => s;
 const ctx = (e, withCtas = true) => ({
-  people: ent.episodePeople.filter((r) => r.guid === e.guid).sort((a, b) => a.position - b.position).map((r) => ({ ...people.get(r.person), role: r.role, profileLinks: [] })),
-  sponsors: ent.episodeSponsors.filter((r) => r.guid === e.guid).map((r) => ({ ...ent.sponsors.find((s) => s.slug === r.sponsor), ...(withCtas ? ctas[r.sponsor] : {}) })),
+  people: ent.episodePeople.filter((r) => r.guid === e.guid).sort((a, b) => a.position - b.position).map((r) => ({ ...people.get(r.person), role: r.role, profileLinks: people.get(r.person).profileLinks || [] })),
+  sponsors: ent.episodeSponsors.filter((r) => r.guid === e.guid).map((r) => { const s = ent.sponsors.find((x) => x.slug === r.sponsor); return withCtas ? s : noCta(s); }),
 });
 const on = { ...show, notesFromEntities: true };
 const byNum = (n) => eps.find((e) => e.number === n);
@@ -94,11 +95,18 @@ test('creditsHtml escapes names and links', () => {
 // ---- migration 0005 ----
 const migrations = readdirSync(new URL('migrations/', root)).filter((f) => f.endsWith('.sql')).sort();
 const sql0005 = readFileSync(new URL('migrations/0005_entity_notes.sql', root), 'utf8');
+const seed = (s) => execFileSync('python3', [`scripts/${s}`, 'reactpodcast'], { cwd: new URL('.', root), encoding: 'utf8', maxBuffer: 1 << 28 });
 function db(upTo) {
   const d = new DatabaseSync(':memory:');
   d.exec('PRAGMA foreign_keys = ON;');
   for (const f of migrations.filter((f) => f <= upTo)) d.exec(readFileSync(new URL(`migrations/${f}`, root), 'utf8'));
-  for (const s of ['seed-entities.py', 'seed-d1.py']) d.exec(execFileSync('python3', [`scripts/${s}`, 'reactpodcast'], { cwd: new URL('.', root), encoding: 'utf8', maxBuffer: 1 << 28 }));
+  if (upTo >= '0005') d.exec(seed('seed-entities.py'));
+  else {
+    // A pre-0005 database: today's entities minus what only exists from 0005 on (profile links, sponsor CTAs).
+    d.exec(seed('seed-entities.py').split('\n').filter((l) => !l.startsWith('INSERT INTO person_profile_links'))
+      .map((l) => l.replace(/^INSERT INTO sponsors \(slug, name, url, cta, cta_url\) VALUES \(('(?:[^']|'')*'), ('(?:[^']|'')*'), ('(?:[^']|'')*'|NULL), .*$/, 'INSERT INTO sponsors (slug, name, url) VALUES ($1, $2, $3);')).join('\n'));
+  }
+  d.exec(seed('seed-d1.py'));
   return d;
 }
 const dump = (d, tables) => Object.fromEntries(tables.map((t) => [t, JSON.stringify(d.prepare(`SELECT * FROM ${t}`).all().map((r) => JSON.stringify(r)).sort())]));
