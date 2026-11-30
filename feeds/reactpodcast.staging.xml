@@ -696,13 +696,13 @@ This week, they dive into the technical challenges of building a React framework
     <item>
       <guid isPermaLink="false">26ac6fb5-e3ae-45a4-a108-e902fc869258</guid>
       <title>98: Joel Hooks on Building egghead.io</title>
-      <description><![CDATA[<p>Joel Hooks shares the story of <a href="https://egghead.io/s/1gc8y">egghead.io</a>.</p><p>Joel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss...</p><h2>Featuring</h2><p>Joel Hooks — <a href="https://twitter.com/jhooks">Twitter</a>, <a href="https://github.com/joelhooks">GitHub</a>, <a href="https://joelhooks.com">Website</a></p><p>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev/blog">Website</a></p><h2>Links</h2><ul><li><a href="https://amzn.to/2y9yz25">Rich Dad Poor Dad</a></li><li><a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a></li><li><a href="https://amzn.to/3d9bzia">So Good They Can’t Ignore You</a> book by Cal Newport</li><li><a href="https://chicago.suntimes.com/bulls/2020/4/17/21223951/michael-jordan-takes-final-shots-at-hall-of-fame-induction">Michael Jordan takes final shots at Hall of Fame induction</a></li><li><a href="https://30x500.com/academy/">30x500</a> product framework by <a href="https://twitter.com/amyhoy">Amy Hoy</a> and <a href="https://twitter.com/alexhillman">Alex Hillman</a></li><li><a href="https://twitter.com/brennandunn">Brennan Dunn</a></li><li><a href="https://twitter.com/nathanbarry">Nathan Berry</a></li><li><a href="https://twitter.com/patio11">Patrick McKenzie</a></li><li><a href="https://www.adobe.com/devnet/actionscript/articles/intro-robotlegs-pt1.html">Introduction to Robotlegs</a> by Joel</li><li><a href="https://angularjs.org">AngularJS</a> — Superheroic JavaScript MVW Framework</li><li><a href="https://baconbiz.com">BaconBiz</a></li><li><a href="https://gumroad.com/l/baconbiz2013sketchnotes">BaconBizConf 2013 Sketchnotes</a> by Joel</li><li><a href="https://gumroad.com/l/consultancyclass">Brennan Dunn’s Consultancy Masterclass Sketchnotes</a> by Joel</li><li><a href="https://twitter.com/johnlindquist">John Lindquist</a></li><li><a href="https://www.railstutorial.org">Rails Tutorial</a></li><li><a href="https://github.com/heartcombo/devise">Devise</a> — Flexible authentication solution for Rails with Warden</li><li>Egghead Instructors</li><li><a href="https://amzn.to/3aZa7xn">Stumbling on Happiness</a> book by Daniel Gilbert</li><li><a href="https://twitter.com/cpytel">Chad Pytel</a> — <a href="https://thoughtbot.com">thoughtbot</a> CEO</li><li><a href="https://www.urbandictionary.com/define.php?term=JFDI">JFDI</a> on Urbn Dictionary — “Just fucking do it”</li><li><a href="https://stackingthebricks.com/how-i-increased-conversion-2-4x-with-better-copywriting/">How I increased conversion 2.4x with better copywriting</a> article by Amy Hoy on the Pain, Dream, Fix writing framework</li><li><a href="https://twitter.com/wesbos/status/1055157684855549952">Wes Bos as a Service</a> tweet by <a href="https://twitter.com/wesbos">Wes Bos</a></li><li><a href="https://twitter.com/chrisbiscardi">Chris Biscardi</a></li><li><a href="https://twitter.com/kentcdodds">Kent C Dodds</a></li><li><a href="https://twitter.com/vjthlk">Vojta Holik</a></li><li><a href="https://store.egghead.io">Egghead Swag Store</a><ul><li><a href="https://store.egghead.io/product/party-corgi-tank-top">Party Corgi Tank Top</a></li><li><a href="https://store.egghead.io/product/knit-beanie">Egghead Knit Beanie</a></li></ul></li><li><a href="https://twitter.com/TheLarkInn">Sean Larkin</a></li><li><a href="https://app.convertkit.com/referrals/l/d1832c9f-f4a0-40f6-94a8-e87e7e9f95f6">ConvertKit</a> — Connect with your audience. Make a living doing work you love</li><li><a href="https://justjavascript.com">Just JavaScript</a> — A course by Dan Abramov and Maggie Appleton</li><li><a href="https://www.buildingasecondbrain.com">Building a Second Brain</a> by <a href="https://twitter.com/fortelabs">Tiago Forte</a></li><li><a href="https://roamresearch.com">Roam Research</a></li><li><a href="https://joelhooks.com">My blog is a digital garden, not a blog</a> on joelhooks.com</li></ul><h2>Sponsors</h2><p>Build a beautiful functional React or React Native app with <a href="https://reactpodcast.infinite.red">Infinite Red</a>.</p><p>Get two tickets to the 2021 Chain React conference when you start or refer a new project.</p><p>Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> for details.</p>
-]]></description>
+      <description><![CDATA[<p>Joel Hooks shares the story of <a href="https://egghead.io/s/1gc8y">egghead.io</a>.</p><p>Joel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss...</p><h2>Featuring</h2><p>Joel Hooks — <a href="https://twitter.com/jhooks">Twitter</a>, <a href="https://github.com/joelhooks">GitHub</a>, <a href="https://joelhooks.com">Website</a></p><p>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev/blog">Website</a></p><h2>Links</h2><ul><li><a href="https://amzn.to/2y9yz25">Rich Dad Poor Dad</a></li><li><a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a></li><li><a href="https://amzn.to/3d9bzia">So Good They Can’t Ignore You</a> book by Cal Newport</li><li><a href="https://chicago.suntimes.com/bulls/2020/4/17/21223951/michael-jordan-takes-final-shots-at-hall-of-fame-induction">Michael Jordan takes final shots at Hall of Fame induction</a></li><li><a href="https://30x500.com/academy/">30x500</a> product framework by <a href="https://twitter.com/amyhoy">Amy Hoy</a> and <a href="https://twitter.com/alexhillman">Alex Hillman</a></li><li><a href="https://twitter.com/brennandunn">Brennan Dunn</a></li><li><a href="https://twitter.com/nathanbarry">Nathan Berry</a></li><li><a href="https://twitter.com/patio11">Patrick McKenzie</a></li><li><a href="https://www.adobe.com/devnet/actionscript/articles/intro-robotlegs-pt1.html">Introduction to Robotlegs</a> by Joel</li><li><a href="https://angularjs.org">AngularJS</a> — Superheroic JavaScript MVW Framework</li><li><a href="https://baconbiz.com">BaconBiz</a></li><li><a href="https://gumroad.com/l/baconbiz2013sketchnotes">BaconBizConf 2013 Sketchnotes</a> by Joel</li><li><a href="https://gumroad.com/l/consultancyclass">Brennan Dunn’s Consultancy Masterclass Sketchnotes</a> by Joel</li><li><a href="https://twitter.com/johnlindquist">John Lindquist</a></li><li><a href="https://www.railstutorial.org">Rails Tutorial</a></li><li><a href="https://github.com/heartcombo/devise">Devise</a> — Flexible authentication solution for Rails with Warden</li><li>Egghead Instructors</li><li><a href="https://amzn.to/3aZa7xn">Stumbling on Happiness</a> book by Daniel Gilbert</li><li><a href="https://twitter.com/cpytel">Chad Pytel</a> — <a href="https://thoughtbot.com">thoughtbot</a> CEO</li><li><a href="https://www.urbandictionary.com/define.php?term=JFDI">JFDI</a> on Urbn Dictionary — “Just fucking do it”</li><li><a href="https://stackingthebricks.com/how-i-increased-conversion-2-4x-with-better-copywriting/">How I increased conversion 2.4x with better copywriting</a> article by Amy Hoy on the Pain, Dream, Fix writing framework</li><li><a href="https://twitter.com/wesbos/status/1055157684855549952">Wes Bos as a Service</a> tweet by <a href="https://twitter.com/wesbos">Wes Bos</a></li><li><a href="https://twitter.com/chrisbiscardi">Chris Biscardi</a></li><li><a href="https://twitter.com/kentcdodds">Kent C Dodds</a></li><li><a href="https://twitter.com/vjthlk">Vojta Holik</a></li><li><a href="https://store.egghead.io">Egghead Swag Store</a><ul><li><a href="https://store.egghead.io/product/party-corgi-tank-top">Party Corgi Tank Top</a></li><li><a href="https://store.egghead.io/product/knit-beanie">Egghead Knit Beanie</a></li></ul></li><li><a href="https://twitter.com/TheLarkInn">Sean Larkin</a></li><li><a href="https://app.convertkit.com/referrals/l/d1832c9f-f4a0-40f6-94a8-e87e7e9f95f6">ConvertKit</a> — Connect with your audience. Make a living doing work you love</li><li><a href="https://justjavascript.com">Just JavaScript</a> — A course by Dan Abramov and Maggie Appleton</li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/98">https://podcast-host.chantastic.workers.dev/episodes/98</a></p>]]></description>
       <pubDate>Thu, 25 Jun 2020 12:00:01 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/98</link>
-      <content:encoded><![CDATA[<p>Joel Hooks shares the story of <a href="https://egghead.io/s/1gc8y">egghead.io</a>.</p><p>Joel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss...</p><h2>Featuring</h2><p>Joel Hooks — <a href="https://twitter.com/jhooks">Twitter</a>, <a href="https://github.com/joelhooks">GitHub</a>, <a href="https://joelhooks.com">Website</a></p><p>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev/blog">Website</a></p><h2>Links</h2><ul><li><a href="https://amzn.to/2y9yz25">Rich Dad Poor Dad</a></li><li><a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a></li><li><a href="https://amzn.to/3d9bzia">So Good They Can’t Ignore You</a> book by Cal Newport</li><li><a href="https://chicago.suntimes.com/bulls/2020/4/17/21223951/michael-jordan-takes-final-shots-at-hall-of-fame-induction">Michael Jordan takes final shots at Hall of Fame induction</a></li><li><a href="https://30x500.com/academy/">30x500</a> product framework by <a href="https://twitter.com/amyhoy">Amy Hoy</a> and <a href="https://twitter.com/alexhillman">Alex Hillman</a></li><li><a href="https://twitter.com/brennandunn">Brennan Dunn</a></li><li><a href="https://twitter.com/nathanbarry">Nathan Berry</a></li><li><a href="https://twitter.com/patio11">Patrick McKenzie</a></li><li><a href="https://www.adobe.com/devnet/actionscript/articles/intro-robotlegs-pt1.html">Introduction to Robotlegs</a> by Joel</li><li><a href="https://angularjs.org">AngularJS</a> — Superheroic JavaScript MVW Framework</li><li><a href="https://baconbiz.com">BaconBiz</a></li><li><a href="https://gumroad.com/l/baconbiz2013sketchnotes">BaconBizConf 2013 Sketchnotes</a> by Joel</li><li><a href="https://gumroad.com/l/consultancyclass">Brennan Dunn’s Consultancy Masterclass Sketchnotes</a> by Joel</li><li><a href="https://twitter.com/johnlindquist">John Lindquist</a></li><li><a href="https://www.railstutorial.org">Rails Tutorial</a></li><li><a href="https://github.com/heartcombo/devise">Devise</a> — Flexible authentication solution for Rails with Warden</li><li>Egghead Instructors</li><li><a href="https://amzn.to/3aZa7xn">Stumbling on Happiness</a> book by Daniel Gilbert</li><li><a href="https://twitter.com/cpytel">Chad Pytel</a> — <a href="https://thoughtbot.com">thoughtbot</a> CEO</li><li><a href="https://www.urbandictionary.com/define.php?term=JFDI">JFDI</a> on Urbn Dictionary — “Just fucking do it”</li><li><a href="https://stackingthebricks.com/how-i-increased-conversion-2-4x-with-better-copywriting/">How I increased conversion 2.4x with better copywriting</a> article by Amy Hoy on the Pain, Dream, Fix writing framework</li><li><a href="https://twitter.com/wesbos/status/1055157684855549952">Wes Bos as a Service</a> tweet by <a href="https://twitter.com/wesbos">Wes Bos</a></li><li><a href="https://twitter.com/chrisbiscardi">Chris Biscardi</a></li><li><a href="https://twitter.com/kentcdodds">Kent C Dodds</a></li><li><a href="https://twitter.com/vjthlk">Vojta Holik</a></li><li><a href="https://store.egghead.io">Egghead Swag Store</a><ul><li><a href="https://store.egghead.io/product/party-corgi-tank-top">Party Corgi Tank Top</a></li><li><a href="https://store.egghead.io/product/knit-beanie">Egghead Knit Beanie</a></li></ul></li><li><a href="https://twitter.com/TheLarkInn">Sean Larkin</a></li><li><a href="https://app.convertkit.com/referrals/l/d1832c9f-f4a0-40f6-94a8-e87e7e9f95f6">ConvertKit</a> — Connect with your audience. Make a living doing work you love</li><li><a href="https://justjavascript.com">Just JavaScript</a> — A course by Dan Abramov and Maggie Appleton</li><li><a href="https://www.buildingasecondbrain.com">Building a Second Brain</a> by <a href="https://twitter.com/fortelabs">Tiago Forte</a></li><li><a href="https://roamresearch.com">Roam Research</a></li><li><a href="https://joelhooks.com">My blog is a digital garden, not a blog</a> on joelhooks.com</li></ul><h2>Sponsors</h2><p>Build a beautiful functional React or React Native app with <a href="https://reactpodcast.infinite.red">Infinite Red</a>.</p><p>Get two tickets to the 2021 Chain React conference when you start or refer a new project.</p><p>Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> for details.</p>
-]]></content:encoded>
+      <content:encoded><![CDATA[<p>Joel Hooks shares the story of <a href="https://egghead.io/s/1gc8y">egghead.io</a>.</p><p>Joel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss...</p><h2>Featuring</h2><p>Joel Hooks — <a href="https://twitter.com/jhooks">Twitter</a>, <a href="https://github.com/joelhooks">GitHub</a>, <a href="https://joelhooks.com">Website</a></p><p>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev/blog">Website</a></p><h2>Links</h2><ul><li><a href="https://amzn.to/2y9yz25">Rich Dad Poor Dad</a></li><li><a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a></li><li><a href="https://amzn.to/3d9bzia">So Good They Can’t Ignore You</a> book by Cal Newport</li><li><a href="https://chicago.suntimes.com/bulls/2020/4/17/21223951/michael-jordan-takes-final-shots-at-hall-of-fame-induction">Michael Jordan takes final shots at Hall of Fame induction</a></li><li><a href="https://30x500.com/academy/">30x500</a> product framework by <a href="https://twitter.com/amyhoy">Amy Hoy</a> and <a href="https://twitter.com/alexhillman">Alex Hillman</a></li><li><a href="https://twitter.com/brennandunn">Brennan Dunn</a></li><li><a href="https://twitter.com/nathanbarry">Nathan Berry</a></li><li><a href="https://twitter.com/patio11">Patrick McKenzie</a></li><li><a href="https://www.adobe.com/devnet/actionscript/articles/intro-robotlegs-pt1.html">Introduction to Robotlegs</a> by Joel</li><li><a href="https://angularjs.org">AngularJS</a> — Superheroic JavaScript MVW Framework</li><li><a href="https://baconbiz.com">BaconBiz</a></li><li><a href="https://gumroad.com/l/baconbiz2013sketchnotes">BaconBizConf 2013 Sketchnotes</a> by Joel</li><li><a href="https://gumroad.com/l/consultancyclass">Brennan Dunn’s Consultancy Masterclass Sketchnotes</a> by Joel</li><li><a href="https://twitter.com/johnlindquist">John Lindquist</a></li><li><a href="https://www.railstutorial.org">Rails Tutorial</a></li><li><a href="https://github.com/heartcombo/devise">Devise</a> — Flexible authentication solution for Rails with Warden</li><li>Egghead Instructors</li><li><a href="https://amzn.to/3aZa7xn">Stumbling on Happiness</a> book by Daniel Gilbert</li><li><a href="https://twitter.com/cpytel">Chad Pytel</a> — <a href="https://thoughtbot.com">thoughtbot</a> CEO</li><li><a href="https://www.urbandictionary.com/define.php?term=JFDI">JFDI</a> on Urbn Dictionary — “Just fucking do it”</li><li><a href="https://stackingthebricks.com/how-i-increased-conversion-2-4x-with-better-copywriting/">How I increased conversion 2.4x with better copywriting</a> article by Amy Hoy on the Pain, Dream, Fix writing framework</li><li><a href="https://twitter.com/wesbos/status/1055157684855549952">Wes Bos as a Service</a> tweet by <a href="https://twitter.com/wesbos">Wes Bos</a></li><li><a href="https://twitter.com/chrisbiscardi">Chris Biscardi</a></li><li><a href="https://twitter.com/kentcdodds">Kent C Dodds</a></li><li><a href="https://twitter.com/vjthlk">Vojta Holik</a></li><li><a href="https://store.egghead.io">Egghead Swag Store</a><ul><li><a href="https://store.egghead.io/product/party-corgi-tank-top">Party Corgi Tank Top</a></li><li><a href="https://store.egghead.io/product/knit-beanie">Egghead Knit Beanie</a></li></ul></li><li><a href="https://twitter.com/TheLarkInn">Sean Larkin</a></li><li><a href="https://app.convertkit.com/referrals/l/d1832c9f-f4a0-40f6-94a8-e87e7e9f95f6">ConvertKit</a> — Connect with your audience. Make a living doing work you love</li><li><a href="https://justjavascript.com">Just JavaScript</a> — A course by Dan Abramov and Maggie Appleton</li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/98">https://podcast-host.chantastic.workers.dev/episodes/98</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/098.mp3" length="53300241" type="audio/mpeg"/>
       <itunes:title>98: Joel Hooks on Building egghead.io</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -1668,25 +1668,8 @@ He shares a look into what it took to make Refactoring UI and Tailwind CSS smash
 <li><a href="https://romejs.dev">Rome</a> — an experimental JavaScript toolchain by the creator of Babel. A compiler,<br />
 linter, formatter, bundler, testing framework and more</li>
 <li><a href="https://www.rust-lang.org">Rust</a> — A language empowering everyone to build reliable and efficient software</li>
-<li><a href="https://rubyonrails.org">Rails</a> — everything you need to build fantastic applications</li>
-<li><a href="https://babeljs.io">Babel</a> — created by <a href="https://twitter.com/sebmck">Sebastian McKenzie</a> and maintained by <a href="https://twitter.com/left_pad">Henry Zhu</a></li>
-<li><a href="https://api.rubyonrails.org/v6.0.2.1/classes/ActionDispatch/Routing/Mapper/Resources.html">Rails Resource verbage</a></li>
-<li><a href="https://graphql.org">GraphQL</a> — A query language for your API</li>
-<li><a href="https://redwoodjs.com">RedwoodJS</a> — Bringing full-stack to the JAMstack</li>
-<li><a href="https://en.wikipedia.org/wiki/GRPC">gRPC</a> on Wikipedia</li>
-<li><a href="https://azure.microsoft.com/en-us/">Azure</a> — more than 100 services to build, deploy, and manage applications—in the cloud, on-premises, and at the edge</li>
-<li><a href="https://aws.amazon.com/snowmobile/">AWS Snowmobile</a> — Migrate or transport exabyte-scale data sets into and out of AWS</li>
-<li><a href="https://twitter.com/hashtag/staythefuckhome">#staythefuckhome</a> on Twitter</li>
-<li><a href="https://refactoringui.com">Refactoring UI</a> — Learn how to design awesome UIs by yourself using specific tactics explained from a developer’s point-of-view</li>
-<li><a href="https://twitter.com/ossia/status/1242840785265004545">freeCodeCamp post COVID-19</a> on Twitter</li>
-<li><a href="https://twitter.com/amyhoy/status/1240376125152309248">“be an investment, not an expense 💰”</a> — Amy Hoy on Twitter</li>
-<li><a href="https://discordapp.com/invite/S9Gdagv">:party-corgi: chat</a> on Discord</li>
-</ul>
-<h2>Sponsors</h2>
-<p>Build a beautiful functional React or React Native app with <a href="https://reactpodcast.infinite.red">Infinite Red</a>.<br />
-Get two tickets to the 2021 Chain React conference when you start or refer a new project.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> for details.</p>
-]]></description>
+<li><a href="https://rubyonrails.org">Rails</a> — everything you need to build fantastic applications</li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/87">https://podcast-host.chantastic.workers.dev/episodes/87</a></p>]]></description>
       <pubDate>Thu, 26 Mar 2020 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/87</link>
@@ -1725,25 +1708,8 @@ Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> 
 <li><a href="https://romejs.dev">Rome</a> — an experimental JavaScript toolchain by the creator of Babel. A compiler,<br />
 linter, formatter, bundler, testing framework and more</li>
 <li><a href="https://www.rust-lang.org">Rust</a> — A language empowering everyone to build reliable and efficient software</li>
-<li><a href="https://rubyonrails.org">Rails</a> — everything you need to build fantastic applications</li>
-<li><a href="https://babeljs.io">Babel</a> — created by <a href="https://twitter.com/sebmck">Sebastian McKenzie</a> and maintained by <a href="https://twitter.com/left_pad">Henry Zhu</a></li>
-<li><a href="https://api.rubyonrails.org/v6.0.2.1/classes/ActionDispatch/Routing/Mapper/Resources.html">Rails Resource verbage</a></li>
-<li><a href="https://graphql.org">GraphQL</a> — A query language for your API</li>
-<li><a href="https://redwoodjs.com">RedwoodJS</a> — Bringing full-stack to the JAMstack</li>
-<li><a href="https://en.wikipedia.org/wiki/GRPC">gRPC</a> on Wikipedia</li>
-<li><a href="https://azure.microsoft.com/en-us/">Azure</a> — more than 100 services to build, deploy, and manage applications—in the cloud, on-premises, and at the edge</li>
-<li><a href="https://aws.amazon.com/snowmobile/">AWS Snowmobile</a> — Migrate or transport exabyte-scale data sets into and out of AWS</li>
-<li><a href="https://twitter.com/hashtag/staythefuckhome">#staythefuckhome</a> on Twitter</li>
-<li><a href="https://refactoringui.com">Refactoring UI</a> — Learn how to design awesome UIs by yourself using specific tactics explained from a developer’s point-of-view</li>
-<li><a href="https://twitter.com/ossia/status/1242840785265004545">freeCodeCamp post COVID-19</a> on Twitter</li>
-<li><a href="https://twitter.com/amyhoy/status/1240376125152309248">“be an investment, not an expense 💰”</a> — Amy Hoy on Twitter</li>
-<li><a href="https://discordapp.com/invite/S9Gdagv">:party-corgi: chat</a> on Discord</li>
-</ul>
-<h2>Sponsors</h2>
-<p>Build a beautiful functional React or React Native app with <a href="https://reactpodcast.infinite.red">Infinite Red</a>.<br />
-Get two tickets to the 2021 Chain React conference when you start or refer a new project.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> for details.</p>
-]]></content:encoded>
+<li><a href="https://rubyonrails.org">Rails</a> — everything you need to build fantastic applications</li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/87">https://podcast-host.chantastic.workers.dev/episodes/87</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/087.mp3" length="55972713" type="audio/mpeg"/>
       <itunes:title>87: Chris Biscardi on a Post-Webpack Web Development</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -1932,16 +1898,8 @@ Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> 
 <li><a href="https://rollupjs.org/guide/en/">Rollup</a></li>
 <li><a href="https://github.com/babel/preset-modules">@babel/preset-modules</a> by <a href="https://twitter.com/_developit">Jason Miller</a></li>
 <li><a href="https://github.com/jaredpalmer/tsdx">tsdx</a> by <a href="https://twitter.com/jaredpalmer/">Jared Palmer</a></li>
-<li><a href="https://github.com/developit/microbundle">microbundle</a> by <a href="https://twitter.com/_developit">Jason Miller</a></li>
-<li><a href="https://lerna.js.org">Lerna</a> — A tool for managing JavaScript projects with multiple packages</li>
-<li><a href="https://twitter.com/brian_d_vaughn">Brian Vaughn</a></li>
-<li><a href="https://reacttraining.com/workshops/">React Training Workshops and Instructors</a></li>
-</ul>
-<h2>Sponsors</h2>
-<p>Build a beautiful functional React or React Native app with <a href="https://reactpodcast.infinite.red">Infinite Red</a>.<br />
-Get two tickets to the 2021 Chain React conference when you start or refer a new project.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> for details.</p>
-]]></description>
+<li><a href="https://github.com/developit/microbundle">microbundle</a> by <a href="https://twitter.com/_developit">Jason Miller</a></li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/85">https://podcast-host.chantastic.workers.dev/episodes/85</a></p>]]></description>
       <pubDate>Thu, 12 Mar 2020 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/85</link>
@@ -1988,16 +1946,8 @@ Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> 
 <li><a href="https://rollupjs.org/guide/en/">Rollup</a></li>
 <li><a href="https://github.com/babel/preset-modules">@babel/preset-modules</a> by <a href="https://twitter.com/_developit">Jason Miller</a></li>
 <li><a href="https://github.com/jaredpalmer/tsdx">tsdx</a> by <a href="https://twitter.com/jaredpalmer/">Jared Palmer</a></li>
-<li><a href="https://github.com/developit/microbundle">microbundle</a> by <a href="https://twitter.com/_developit">Jason Miller</a></li>
-<li><a href="https://lerna.js.org">Lerna</a> — A tool for managing JavaScript projects with multiple packages</li>
-<li><a href="https://twitter.com/brian_d_vaughn">Brian Vaughn</a></li>
-<li><a href="https://reacttraining.com/workshops/">React Training Workshops and Instructors</a></li>
-</ul>
-<h2>Sponsors</h2>
-<p>Build a beautiful functional React or React Native app with <a href="https://reactpodcast.infinite.red">Infinite Red</a>.<br />
-Get two tickets to the 2021 Chain React conference when you start or refer a new project.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a> for details.</p>
-]]></content:encoded>
+<li><a href="https://github.com/developit/microbundle">microbundle</a> by <a href="https://twitter.com/_developit">Jason Miller</a></li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/85">https://podcast-host.chantastic.workers.dev/episodes/85</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/085.mp3" length="87962058" type="audio/mpeg"/>
       <itunes:title>85: Michael Jackson on React Router v6 and Empathy in Open Source</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -2162,31 +2112,8 @@ Get a ticket at reactathon.com.</p>
 </li>
 <li><a href="https://www.youtube.com/watch?v=tpNmPKjPSFQ">Write Fewer Tests! From Automation to Autogeneration</a> — David's announcement of Xstate/test at React Rally 2019
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Model-based_testing">Model-based testing</a></li>
-<li><a href="https://github.com/davidkpiano/xstate/tree/master/packages/xstate-test">@xstate/test</a></li>
-<li><a href="https://github.com/davidkpiano/xstate-test-demo">xstate-test-demo</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Given-When-Then">Given-When-Then</a> on Wikipedia</li>
-<li><a href="https://en.wikipedia.org/wiki/Cucumber_(software)#Syntax">Cucumber syntax</a> on Wikipedia</li>
-</ul>
-</li>
-<li><a href="https://www.adobe.com/products/xd.html">Adobe Xd</a></li>
-<li><a href="https://www.sketch.com">Sketch</a></li>
-<li><a href="https://twitter.com/threepointone">Sunil Pai</a> on Twitter</li>
-<li><a href="https://www.invisionapp.com">inVision</a></li>
-<li><a href="https://www.framer.com">Framer</a></li>
-<li><a href="https://sketch.systems">Sketch.systems</a></li>
-<li><a href="https://subformapp.com">Subform</a></li>
-<li><a href="https://storybook.js.org">Storybook</a></li>
-<li><a href="https://reactjs.org/docs/hooks-state.html">useState</a></li>
-<li><a href="https://reactjs.org/docs/hooks-reference.html#usereducer">useReducer</a></li>
-<li><a href="https://xstate.js.org/docs/packages/xstate-react/">useMachine</a> from @xstate/react</li>
-<li><a href="https://www.youtube.com/channel/UCtmYk7H-NNYLEe_LgBRYomA">keyframers</a>
-<ul>
-<li><a href="https://twitter.com/shshaw">@shshaw</a></li>
-</ul>
-</li>
-</ul>
-]]></description>
+<li><a href="https://en.wikipedia.org/wiki/Model-based_testing">Model-based testing</a></li></ul></li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/83">https://podcast-host.chantastic.workers.dev/episodes/83</a></p>]]></description>
       <pubDate>Thu, 27 Feb 2020 13:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/83</link>
@@ -2237,31 +2164,8 @@ Get a ticket at reactathon.com.</p>
 </li>
 <li><a href="https://www.youtube.com/watch?v=tpNmPKjPSFQ">Write Fewer Tests! From Automation to Autogeneration</a> — David's announcement of Xstate/test at React Rally 2019
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Model-based_testing">Model-based testing</a></li>
-<li><a href="https://github.com/davidkpiano/xstate/tree/master/packages/xstate-test">@xstate/test</a></li>
-<li><a href="https://github.com/davidkpiano/xstate-test-demo">xstate-test-demo</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Given-When-Then">Given-When-Then</a> on Wikipedia</li>
-<li><a href="https://en.wikipedia.org/wiki/Cucumber_(software)#Syntax">Cucumber syntax</a> on Wikipedia</li>
-</ul>
-</li>
-<li><a href="https://www.adobe.com/products/xd.html">Adobe Xd</a></li>
-<li><a href="https://www.sketch.com">Sketch</a></li>
-<li><a href="https://twitter.com/threepointone">Sunil Pai</a> on Twitter</li>
-<li><a href="https://www.invisionapp.com">inVision</a></li>
-<li><a href="https://www.framer.com">Framer</a></li>
-<li><a href="https://sketch.systems">Sketch.systems</a></li>
-<li><a href="https://subformapp.com">Subform</a></li>
-<li><a href="https://storybook.js.org">Storybook</a></li>
-<li><a href="https://reactjs.org/docs/hooks-state.html">useState</a></li>
-<li><a href="https://reactjs.org/docs/hooks-reference.html#usereducer">useReducer</a></li>
-<li><a href="https://xstate.js.org/docs/packages/xstate-react/">useMachine</a> from @xstate/react</li>
-<li><a href="https://www.youtube.com/channel/UCtmYk7H-NNYLEe_LgBRYomA">keyframers</a>
-<ul>
-<li><a href="https://twitter.com/shshaw">@shshaw</a></li>
-</ul>
-</li>
-</ul>
-]]></content:encoded>
+<li><a href="https://en.wikipedia.org/wiki/Model-based_testing">Model-based testing</a></li></ul></li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/83">https://podcast-host.chantastic.workers.dev/episodes/83</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/083.mp3" length="24084310" type="audio/mpeg"/>
       <itunes:title>83: David Khourshid on XState, Statecharts, and the Future of Designer—Coder Collaboration</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -2951,12 +2855,7 @@ And connects the dots between PHP and…</itunes:subtitle>
 <h3>Linode</h3>
 <p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
 Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>Infinite Red</h3>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a></p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/76">https://podcast-host.chantastic.workers.dev/episodes/76</a></p>]]></description>
       <pubDate>Thu, 12 Dec 2019 13:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/76</link>
@@ -3006,12 +2905,7 @@ Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a><
 <h3>Linode</h3>
 <p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
 Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>Infinite Red</h3>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a></p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/76">https://podcast-host.chantastic.workers.dev/episodes/76</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/076.mp3" length="29129973" type="audio/mpeg"/>
       <itunes:title>76: Rachel Nabors on React Community Empowerment</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -3068,12 +2962,7 @@ We talk about her journey to React, the Woman at the Heart of React zine (from�
 <h3>Linode</h3>
 <p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
 Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>Infinite Red</h3>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a></p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/75">https://podcast-host.chantastic.workers.dev/episodes/75</a></p>]]></description>
       <pubDate>Thu, 5 Dec 2019 13:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/75</link>
@@ -3115,12 +3004,7 @@ Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a><
 <h3>Linode</h3>
 <p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
 Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>Infinite Red</h3>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a></p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/75">https://podcast-host.chantastic.workers.dev/episodes/75</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/075.mp3" length="46785200" type="audio/mpeg"/>
       <itunes:title>75: Sunil Pai on The Future of UI Frameworks</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -3451,16 +3335,7 @@ He's here for our 2nd of 6 React Conf 2019 interviews to talk about data-fetchin
 <li><a href="https://twitter.com/yuzhiz">Yuzhi Zheng</a> — Manager of React and Relay teams</li>
 <li><a href="https://hacklang.org">Hack</a> — Programming Productivity Without Breaking Things</li>
 </ul>
-<h2>Sponsors</h2>
-<h3>Linode</h3>
-<p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
-Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>Clubhouse</h3>
-<p>Clubhouse is project management that brings everyone, on every team, together.<br />
-They've made all core features completely free for teams with up to 10 users.<br />
-React Podcast listeners get 2 months free on any paid plan.<br />
-Get your project back on track at <a href="https://clubhouse.io/react">clubhouse.io/react</a>.</p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/71">https://podcast-host.chantastic.workers.dev/episodes/71</a></p>]]></description>
       <pubDate>Thu, 7 Nov 2019 13:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/71</link>
@@ -3515,16 +3390,7 @@ He's here for our 2nd of 6 React Conf 2019 interviews to talk about data-fetchin
 <li><a href="https://twitter.com/yuzhiz">Yuzhi Zheng</a> — Manager of React and Relay teams</li>
 <li><a href="https://hacklang.org">Hack</a> — Programming Productivity Without Breaking Things</li>
 </ul>
-<h2>Sponsors</h2>
-<h3>Linode</h3>
-<p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
-Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>Clubhouse</h3>
-<p>Clubhouse is project management that brings everyone, on every team, together.<br />
-They've made all core features completely free for teams with up to 10 users.<br />
-React Podcast listeners get 2 months free on any paid plan.<br />
-Get your project back on track at <a href="https://clubhouse.io/react">clubhouse.io/react</a>.</p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/71">https://podcast-host.chantastic.workers.dev/episodes/71</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/071.mp3" length="59913642" type="audio/mpeg"/>
       <itunes:title>71: Joe Savona on Relay and Data Fetching with Suspense</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -3599,12 +3465,7 @@ He's a core team member who cut his React teeth on the fiber re-write and he's b
 <p>G2i is a hiring platform for remote developers devoted exclusively to React and React Native.<br />
 Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> at G2i.co and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
 <p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-<h3>Clubhouse</h3>
-<p>Clubhouse is project management that brings everyone, on every team, together.<br />
-They've made all core features completely free for teams with up to 10 users.<br />
-React Podcast listeners get 2 months free on any paid plan.<br />
-Get your project back on track at <a href="https://clubhouse.io/react">clubhouse.io/react</a>.</p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/70">https://podcast-host.chantastic.workers.dev/episodes/70</a></p>]]></description>
       <pubDate>Thu, 31 Oct 2019 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/70</link>
@@ -3652,12 +3513,7 @@ He's a core team member who cut his React teeth on the fiber re-write and he's b
 <p>G2i is a hiring platform for remote developers devoted exclusively to React and React Native.<br />
 Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> at G2i.co and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
 <p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-<h3>Clubhouse</h3>
-<p>Clubhouse is project management that brings everyone, on every team, together.<br />
-They've made all core features completely free for teams with up to 10 users.<br />
-React Podcast listeners get 2 months free on any paid plan.<br />
-Get your project back on track at <a href="https://clubhouse.io/react">clubhouse.io/react</a>.</p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/70">https://podcast-host.chantastic.workers.dev/episodes/70</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/070.mp3" length="60887908" type="audio/mpeg"/>
       <itunes:title>70: Andrew Clark on Concurrent Mode</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -3708,26 +3564,8 @@ Create fast and secure sites and dynamic apps with JavaScript, APIs, and prerend
 <li><a href="https://formidable.com/open-source/urql/">URQL</a> — Universal React Query Library is a blazing-fast GraphQL client, exposed as a set of ReactJS components</li>
 <li><a href="https://www.swyx.io/speaking/react-hooks/">Getting Closure on Hooks</a> — Swyx demonstrating a simple mental model for hooks at JSConf.Asia 2019</li>
 <li><a href="https://github.com/facebook/react/issues/15257">[Umbrello]React Flare</a> — GitHub issue for tracking the React DOM implementation of the experimental React Events API</li>
-<li><a href="https://github.com/facebook/react/issues/13525">React Fire: Modernizing React DOM</a> — GitHub issue for tracking React DOM modernization</li>
-<li><a href="https://github.com/necolas/react-native-web">React Native for Web</a> — Run React Native components and APIs on the web using React DOM. A library by <a href="https://twitter.com/necolas">Nicholas Gallagher</a></li>
-<li><a href="https://twitter.com/trueadm">Dominic Gannaway</a> — React Core team member working on React Flare and React Fire</li>
-<li><a href="https://www.swyx.io/writing/react-native-web-singularity/">The Case for React Native Web Singularity</a> A post by Swyx on React Native for Web as a template for a future React developer experience</li>
-<li><a href="https://svelte.dev">SVELTE</a> — Cybernetically enhanced web apps</li>
-<li><a href="https://glimmerjs.com">glimmer</a> — Fast and light-weight UI components for the web<br />
-With the attention to detail you've come to expect from Ember</li>
-<li><a href="https://blog.angularindepth.com/all-you-need-to-know-about-ivy-the-new-angular-engine-9cde471f42cf">All you need to know about Ivy, The new Angular engine!</a> — An article that seems to suggest it has everything you need to know about a thing I know nothing about</li>
-</ul>
-<h2>Sponsors</h2>
-<h3>Infinite Red</h3>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a></p>
-<h3>G2i</h3>
-<p>G2i is a hiring platform for remote developers devoted exclusively to React and React Native.<br />
-Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> at G2i.co and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-]]></description>
+<li><a href="https://github.com/facebook/react/issues/13525">React Fire: Modernizing React DOM</a> — GitHub issue for tracking React DOM modernization</li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/69">https://podcast-host.chantastic.workers.dev/episodes/69</a></p>]]></description>
       <pubDate>Tue, 22 Oct 2019 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/69</link>
@@ -3759,26 +3597,8 @@ Create fast and secure sites and dynamic apps with JavaScript, APIs, and prerend
 <li><a href="https://formidable.com/open-source/urql/">URQL</a> — Universal React Query Library is a blazing-fast GraphQL client, exposed as a set of ReactJS components</li>
 <li><a href="https://www.swyx.io/speaking/react-hooks/">Getting Closure on Hooks</a> — Swyx demonstrating a simple mental model for hooks at JSConf.Asia 2019</li>
 <li><a href="https://github.com/facebook/react/issues/15257">[Umbrello]React Flare</a> — GitHub issue for tracking the React DOM implementation of the experimental React Events API</li>
-<li><a href="https://github.com/facebook/react/issues/13525">React Fire: Modernizing React DOM</a> — GitHub issue for tracking React DOM modernization</li>
-<li><a href="https://github.com/necolas/react-native-web">React Native for Web</a> — Run React Native components and APIs on the web using React DOM. A library by <a href="https://twitter.com/necolas">Nicholas Gallagher</a></li>
-<li><a href="https://twitter.com/trueadm">Dominic Gannaway</a> — React Core team member working on React Flare and React Fire</li>
-<li><a href="https://www.swyx.io/writing/react-native-web-singularity/">The Case for React Native Web Singularity</a> A post by Swyx on React Native for Web as a template for a future React developer experience</li>
-<li><a href="https://svelte.dev">SVELTE</a> — Cybernetically enhanced web apps</li>
-<li><a href="https://glimmerjs.com">glimmer</a> — Fast and light-weight UI components for the web<br />
-With the attention to detail you've come to expect from Ember</li>
-<li><a href="https://blog.angularindepth.com/all-you-need-to-know-about-ivy-the-new-angular-engine-9cde471f42cf">All you need to know about Ivy, The new Angular engine!</a> — An article that seems to suggest it has everything you need to know about a thing I know nothing about</li>
-</ul>
-<h2>Sponsors</h2>
-<h3>Infinite Red</h3>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.<br />
-Visit <a href="https://reactpodcast.infinite.red">reactpodcast.infinite.red</a></p>
-<h3>G2i</h3>
-<p>G2i is a hiring platform for remote developers devoted exclusively to React and React Native.<br />
-Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> at G2i.co and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-]]></content:encoded>
+<li><a href="https://github.com/facebook/react/issues/13525">React Fire: Modernizing React DOM</a> — GitHub issue for tracking React DOM modernization</li></ul>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/69">https://podcast-host.chantastic.workers.dev/episodes/69</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/069.mp3" length="68051639" type="audio/mpeg"/>
       <itunes:title>69: The Suspense is Almost Over — A Pre-ReactConf Concurrent React Rundown with Swyx</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -3839,11 +3659,7 @@ It's — hands down — my favorite talk of 2019.</p>
 <h3>Linode</h3>
 <p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
 Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>G2i</h3>
-<p>G2i is a hiring platform for remote developers devoted exclusively to React and React Native.<br />
-Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> at G2i.co and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/68">https://podcast-host.chantastic.workers.dev/episodes/68</a></p>]]></description>
       <pubDate>Thu, 17 Oct 2019 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/68</link>
@@ -3884,11 +3700,7 @@ It's — hands down — my favorite talk of 2019.</p>
 <h3>Linode</h3>
 <p>Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.<br />
 Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>G2i</h3>
-<p>G2i is a hiring platform for remote developers devoted exclusively to React and React Native.<br />
-Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> at G2i.co and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/68">https://podcast-host.chantastic.workers.dev/episodes/68</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/068.mp3" length="55683480" type="audio/mpeg"/>
       <itunes:title>68: Lara Schenck on CSS Algorithms and Turd-Driven Development</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -4274,10 +4086,7 @@ Let's just listen close and make sure your hands are the right ones.</p>
 <h3>Linode</h3>
 <p><a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">Linode</a> : Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.</p>
 <p>Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>G2i</h3>
-<p>Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> today and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p>Visit <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> today and click the &quot;for developers&quot; link to find opportunities.</p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/64">https://podcast-host.chantastic.workers.dev/episodes/64</a></p>]]></description>
       <pubDate>Thu, 19 Sep 2019 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/64</link>
@@ -4317,10 +4126,7 @@ Let's just listen close and make sure your hands are the right ones.</p>
 <h3>Linode</h3>
 <p><a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">Linode</a> : Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.</p>
 <p>Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-<h3>G2i</h3>
-<p>Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> today and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p>Visit <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> today and click the &quot;for developers&quot; link to find opportunities.</p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/64">https://podcast-host.chantastic.workers.dev/episodes/64</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/064.mp3" length="51102231" type="audio/mpeg"/>
       <itunes:title>64: Chris Toomey on TypeScript, GraphQL, and Product Thinking</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -4478,9 +4284,7 @@ you are…</itunes:subtitle>
 <h3>G2i</h3>
 <p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> is a hiring platform for remote developers devoted exclusively to React and React Native.</p>
 <p>Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i.co</a> today and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p>Visit <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i.co</a> today and click the &quot;<strong>for developers</strong>&quot; link to find opportunities.</p>
-<p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/62">https://podcast-host.chantastic.workers.dev/episodes/62</a></p>]]></description>
       <pubDate>Thu, 5 Sep 2019 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/62</link>
@@ -4518,9 +4322,7 @@ you are…</itunes:subtitle>
 <h3>G2i</h3>
 <p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a> is a hiring platform for remote developers devoted exclusively to React and React Native.</p>
 <p>Check out <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i.co</a> today and get matched with React &amp; React Native roles that are fully remote at companies who are serious about quality engineering.</p>
-<p>Visit <a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i.co</a> today and click the &quot;<strong>for developers</strong>&quot; link to find opportunities.</p>
-<p><a href="https://www.g2i.co/?utm_source=React_radio_podcast&amp;utm_medium=Podcast%20Link">G2i</a>: We Vet, You Get Hired, It's that Simple.</p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/62">https://podcast-host.chantastic.workers.dev/episodes/62</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/062.mp3" length="54705459" type="audio/mpeg"/>
       <itunes:title>62: Chris Biscardi on Gatsby Themes and Developing a Content Pipeline</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -5846,16 +5648,7 @@ He created the world best iPhone and Android app for GitHub — GitPoint.</p>
 <li><a href="https://developers.google.com/web/updates/2019/01/lighthouse-platform-packs">Prototyping Lighthouse Stack Packs</a></li>
 <li><a href="https://developers.google.com">developers.google.com</a> — Build anything with Google</li>
 </ul>
-<h2>Sponsors</h2>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.</p>
-<p><a href="https://infinite.red/contact">infinite.red/contact</a></p>
-<p>They're also a passionate advocate of remote work.<br />
-They believe you can build a thriving remote company without sacrificing culture.<br />
-Read the handbook on how to travel the road less commuted.</p>
-<p>Get The Remote Work handbook at <a href="https://remote.infinite.red">remote.infinite.red</a>.</p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/46">https://podcast-host.chantastic.workers.dev/episodes/46</a></p>]]></description>
       <pubDate>Thu, 2 May 2019 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/46</link>
@@ -5889,16 +5682,7 @@ He created the world best iPhone and Android app for GitHub — GitPoint.</p>
 <li><a href="https://developers.google.com/web/updates/2019/01/lighthouse-platform-packs">Prototyping Lighthouse Stack Packs</a></li>
 <li><a href="https://developers.google.com">developers.google.com</a> — Build anything with Google</li>
 </ul>
-<h2>Sponsors</h2>
-<p>Infinite Red has been designing, shipping and building web and mobile apps for 10 years.<br />
-They're experts in React Native and host North America's only React Native conference, Chain React, educating thousands of developers all over the world.<br />
-Start a new project with them, mention this show, and get two free tickets to the Chain React in Portland.</p>
-<p><a href="https://infinite.red/contact">infinite.red/contact</a></p>
-<p>They're also a passionate advocate of remote work.<br />
-They believe you can build a thriving remote company without sacrificing culture.<br />
-Read the handbook on how to travel the road less commuted.</p>
-<p>Get The Remote Work handbook at <a href="https://remote.infinite.red">remote.infinite.red</a>.</p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/46">https://podcast-host.chantastic.workers.dev/episodes/46</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/046.mp3" length="36945541" type="audio/mpeg"/>
       <itunes:title>46: Progress with Houssein Djirdeh, on Progressive Web Apps and the Story of Building GitPoint with React Native</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
@@ -6292,10 +6076,7 @@ They discuss the joys and pains of Typescript in 2019 and how it compares to lan
 <li><a href="https://github.com/palantir?language=typescript">Palantir Technologies</a> — All the TypeScript projects</li>
 <li><a href="https://polaris.shopify.com">Shopify Polaris</a> — Our design system helps us work together to build a great experience for all of Shopify’s merchants.</li>
 </ul>
-<h2>Sponsors</h2>
-<p><a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">Linode</a> : Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.</p>
-<p>Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-]]></description>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/41">https://podcast-host.chantastic.workers.dev/episodes/41</a></p>]]></description>
       <pubDate>Thu, 28 Mar 2019 12:00:00 +0000</pubDate>
       <author>hi+podcast@chan.dev (Michael Chan)</author>
       <link>https://podcast-host.chantastic.workers.dev/episodes/41</link>
@@ -6335,10 +6116,7 @@ They discuss the joys and pains of Typescript in 2019 and how it compares to lan
 <li><a href="https://github.com/palantir?language=typescript">Palantir Technologies</a> — All the TypeScript projects</li>
 <li><a href="https://polaris.shopify.com">Shopify Polaris</a> — Our design system helps us work together to build a great experience for all of Shopify’s merchants.</li>
 </ul>
-<h2>Sponsors</h2>
-<p><a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">Linode</a> : Instantly deploy and manage an SSD server in the Linode Cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location.</p>
-<p>Get a $20 credit when you visit: <a href="https://linode.com/react/?utm_source=react&amp;utm_medium=podcast&amp;utm_content=20%20dollar&amp;utm_campaign=react20">linode.com/react</a> and use promo code: <strong>react2019</strong> at checkout</p>
-]]></content:encoded>
+<p>Full show notes: <a href="https://podcast-host.chantastic.workers.dev/episodes/41">https://podcast-host.chantastic.workers.dev/episodes/41</a></p>]]></content:encoded>
       <enclosure url="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/041.mp3" length="59425501" type="audio/mpeg"/>
       <itunes:title>41: Be Super with TypeScript and Jared Palmer. On the when, where, what, why, and how much of TypeScript in React.</itunes:title>
       <itunes:author>Michael Chan</itunes:author>
