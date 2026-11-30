@@ -69,6 +69,7 @@ people row in D1 (otherwise the old URL still renders).
 python3 scripts/normalize-episode-data.py reactpodcast   # after import; typo/link/heading cleanup (never titles, GUIDs, dates, or durations)
 python3 scripts/extract-entities.py reactpodcast data/reactpodcast/episodes.json   # writes entities.json from the cleaned notes
 python3 scripts/seed-entities.py reactpodcast > entities.sql            # adds missing rows; edits made in D1 win
+node scripts/add-entities.mjs reactpodcast --apply                      # production: the above + photos for new people
 python3 scripts/seed-entities.py reactpodcast --replace > entities.sql  # JSON wins; rewrites this show's relations
 npx wrangler d1 execute podcast-host --remote --file entities.sql
 ```
@@ -78,3 +79,32 @@ heading, from an `<h3>` naming a known sponsor whose block links to it (flagged 
 `data/<show>/entities-overrides.json` (aliases, canonical names, organisations that are not people, bad links,
 sponsor patterns, promos that are not sponsors). Existing slugs in entities.json are kept on regeneration.
 Everything the script could not decide is listed under `review` in entities.json.
+
+## Person photos and `podcast:person` (PR D)
+
+Every feed item lists its people as Podcasting 2.0 `<podcast:person role="host|guest" href="https://chantastic.fm/people/<slug>" img="…">Name</podcast:person>`, hosts first, after the transcript tags. Episode pages' JSON-LD Person nodes carry `sameAs` (website, X, GitHub; plus profile links on person pages) and `image`.
+
+**Every photo is our own R2 copy** (`reactpodcast-media`, key `reactpodcast/people/<slug>.jpg`, 400×400 JPEG), served from `/media/…`; nothing is hotlinked. Sources, from the person's own linked profiles only, never by search:
+
+1. **X first** (avatars there change more often), unless it is the default/blank avatar, the account is gone, or a human excluded it (e.g. a reused handle).
+2. **GitHub fallback**, unless it is an organisation or a generated identicon.
+3. Otherwise no photo, and the tag has no `img`.
+
+Data: `data/reactpodcast/person-photos.json` → `{ key, source, exclude? }` per person → `extract-entities.py` copies it into `entities.json` as `person.image` (`key`, `source`) and `person.photoExclude` → `seed-entities.py` → D1 `people.image_key`, `image_source`, `image_exclude` (`migrations/0006_person_images.sql`).
+
+**Choosing / reviewing photos** (new people, or a full re-check): look up the X profiles (X API users lookup, saved as JSON) and run
+
+```
+python3 scripts/fetch-person-photos.py reactpodcast /workspace/reactpodcast-archive/people-photos \
+  --x-profiles /workspace/reactpodcast-archive/people-photos/x-profiles-<date>.json [--exclude <slug>:x ...] [--print-upload]
+python3 /workspace/reactpodcast-archive/people-photos/contact-sheet.py
+python3 scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/episodes.json
+```
+
+It is re-runnable: it rewrites `person-photos.json`, keeps earlier `exclude` decisions, writes the 400px copies and a manifest with flags (X/GitHub name mismatch, X account created after the person's last episode = possible reused handle, low resolution, duplicates). Without `--x-profiles` it uses unavatar.io (free tier: 25 lookups/day). Review the contact sheet, then upload (`--print-upload` prints the `wrangler r2 object put` commands) and seed D1.
+
+**New guests and refreshes**: the `person-photos` job (`src/jobs/person-photos.js`, `docs/jobs.md`) runs on demand, never on a schedule. `scripts/add-entities.mjs <show> --apply` is the step that adds people to production: it seeds D1 (`seed-entities.py` → `wrangler d1 execute --remote`), then runs the job for people without a photo (`{"missing": true}`) and writes the new photos into `person-photos.json`; re-run `extract-entities.py` and commit. Without `--apply` it only prints the plan. Refresh one person or everyone with `node scripts/run-job.mjs person-photos --slug <slug>` / `--all`.
+
+Deploy order: upload the R2 copies → back up D1 → apply 0006 → seed the image columns → merge and deploy.
+
+`extract-entities.py` reads credit links from the pre-PR-C notes (stored notes no longer hold them): `scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/episodes.json`. It refuses stripped notes.

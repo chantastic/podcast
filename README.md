@@ -58,6 +58,7 @@ for `scripts/seed-entities.py reactpodcast > entities.sql`. Tests build the same
 1. `shows/<id>.json` (copy reactpodcast.json; set `environments.*.hostnames`, `r2Prefix`, `podcastGuid`).
 2. Import it in `shows/index.js`.
 3. Upload media to R2 under `<r2Prefix>`, import episodes, `scripts/seed-d1.py <id> | wrangler d1 execute podcast-host --remote --file -`.
+   Then credits/people: `JOBS_TOKEN=... node scripts/add-entities.mjs <id> --apply` (seeds entities and fetches photos for new people; docs/jobs.md).
 No page code changes: the Astro pages read the show from the hostname.
 
 ## Rules

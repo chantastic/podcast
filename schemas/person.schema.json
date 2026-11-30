@@ -70,6 +70,36 @@
           }
         }
       }
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "source"
+      ],
+      "description": "The person's photo: key = our R2 copy in the show's media (400x400 JPEG; no hotlinking), source = the linked profile (X first, GitHub fallback) it came from.",
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+/people/[a-z0-9-]+\\.jpg$"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^https://(x\\.com|github\\.com)/[A-Za-z0-9_-]+$"
+        }
+      }
+    },
+    "photoExclude": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "x",
+          "github"
+        ]
+      },
+      "description": "Linked profiles a human ruled out as photo sources (e.g. a reused X handle); the refresh job skips them."
     }
   }
 }

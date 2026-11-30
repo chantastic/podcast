@@ -1,6 +1,6 @@
 {
   "source": {
-    "archive": "data/reactpodcast/episodes.json",
+    "archive": "git:a95f085:data/reactpodcast/episodes.json",
     "guests": "data/reactpodcast/guests.json",
     "overrides": "data/reactpodcast/entities-overrides.json"
   },
@@ -28,7 +28,11 @@
           "url": "https://egghead.io/instructors/adam-wathan?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/adam-wathan.jpg",
+        "source": "https://x.com/adamwathan"
+      }
     },
     {
       "slug": "alex-banks",
@@ -40,6 +44,10 @@
         "github": "https://github.com/moontahoe",
         "website": "https://moonhighway.com",
         "x": "https://twitter.com/moontahoe"
+      },
+      "image": {
+        "key": "reactpodcast/people/alex-banks.jpg",
+        "source": "https://x.com/moontahoe"
       }
     },
     {
@@ -50,6 +58,10 @@
         "github": "https://github.com/alexreardon",
         "website": "https://medium.com/@alexandereardon",
         "x": "https://twitter.com/alexandereardon"
+      },
+      "image": {
+        "key": "reactpodcast/people/alex-reardon.jpg",
+        "source": "https://x.com/alexandereardon"
       }
     },
     {
@@ -59,6 +71,10 @@
       "links": {
         "github": "https://github.com/acdlite",
         "x": "https://twitter.com/acdlite"
+      },
+      "image": {
+        "key": "reactpodcast/people/andrew-clark.jpg",
+        "source": "https://x.com/acdlite"
       }
     },
     {
@@ -69,7 +85,14 @@
         "github": "https://github.com/beccanelson",
         "website": "https://becca.is",
         "x": "https://twitter.com/beccaliz"
-      }
+      },
+      "image": {
+        "key": "reactpodcast/people/becca-bailey.jpg",
+        "source": "https://github.com/beccanelson"
+      },
+      "photoExclude": [
+        "x"
+      ]
     },
     {
       "slug": "brad-frost",
@@ -79,6 +102,10 @@
         "github": "https://github.com/bradfrost",
         "website": "https://bradfrost.com",
         "x": "https://twitter.com/brad_frost"
+      },
+      "image": {
+        "key": "reactpodcast/people/brad-frost.jpg",
+        "source": "https://x.com/brad_frost"
       }
     },
     {
@@ -89,6 +116,10 @@
         "github": "https://github.com/bvaughn",
         "website": "https://www.briandavidvaughn.com/#/home",
         "x": "https://twitter.com/brian_d_vaughn"
+      },
+      "image": {
+        "key": "reactpodcast/people/brian-vaughn.jpg",
+        "source": "https://x.com/brian_d_vaughn"
       }
     },
     {
@@ -98,6 +129,10 @@
       "links": {
         "website": "https://burkeknowswords.com/",
         "x": "https://twitter.com/burkeholland"
+      },
+      "image": {
+        "key": "reactpodcast/people/burke-holland.jpg",
+        "source": "https://x.com/burkeholland"
       }
     },
     {
@@ -108,6 +143,10 @@
         "github": "https://github.com/cassidoo",
         "website": "https://cassidoo.co",
         "x": "https://twitter.com/cassidoo"
+      },
+      "image": {
+        "key": "reactpodcast/people/cassidy-williams.jpg",
+        "source": "https://x.com/cassidoo"
       }
     },
     {
@@ -118,6 +157,10 @@
         "github": "https://github.com/chancestrickland",
         "website": "https://chances.dev",
         "x": "https://twitter.com/chancethedev"
+      },
+      "image": {
+        "key": "reactpodcast/people/chance-strickland.jpg",
+        "source": "https://x.com/chancethedev"
       }
     },
     {
@@ -137,7 +180,11 @@
           "url": "https://egghead.io/instructors/michael-chan?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/chantastic.jpg",
+        "source": "https://x.com/chantastic"
+      }
     },
     {
       "slug": "chris-biscardi",
@@ -153,7 +200,11 @@
           "url": "https://egghead.io/instructors/chris-biscardi?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/chris-biscardi.jpg",
+        "source": "https://x.com/chrisbiscardi"
+      }
     },
     {
       "slug": "chris-sev",
@@ -165,7 +216,10 @@
         "github": "https://github.com/chris-on-code",
         "website": "https://learn.chrisoncode.io",
         "x": "https://twitter.com/chrisoncode"
-      }
+      },
+      "photoExclude": [
+        "x"
+      ]
     },
     {
       "slug": "chris-toomey",
@@ -175,6 +229,10 @@
         "github": "https://github.com/christoomey",
         "website": "https://ctoomey.com",
         "x": "https://twitter.com/christoomey"
+      },
+      "image": {
+        "key": "reactpodcast/people/chris-toomey.jpg",
+        "source": "https://x.com/christoomey"
       }
     },
     {
@@ -190,7 +248,11 @@
           "url": "http://www.cracked.com/blog/author/Mortal+Wombat/",
           "label": "Writing"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/christina-holland.jpg",
+        "source": "https://x.com/americanwombat"
+      }
     },
     {
       "slug": "dan-abramov",
@@ -200,6 +262,10 @@
         "github": "https://github.com/gaearon",
         "website": "https://medium.com/@dan_abramov",
         "x": "https://twitter.com/dan_abramov"
+      },
+      "image": {
+        "key": "reactpodcast/people/dan-abramov.jpg",
+        "source": "https://github.com/gaearon"
       }
     },
     {
@@ -209,6 +275,10 @@
       "links": {
         "website": "https://www.dariacaraway.com/",
         "x": "https://twitter.com/dariacaraway"
+      },
+      "image": {
+        "key": "reactpodcast/people/daria-caraway.jpg",
+        "source": "https://x.com/dariacaraway"
       }
     },
     {
@@ -219,6 +289,10 @@
         "github": "https://github.com/geddski",
         "website": "https://mastery.games",
         "x": "https://twitter.com/geddski"
+      },
+      "image": {
+        "key": "reactpodcast/people/dave-geddes.jpg",
+        "source": "https://x.com/geddski"
       }
     },
     {
@@ -229,6 +303,10 @@
         "github": "https://github.com/davidkpiano",
         "website": "https://codepen.io/davidkpiano/",
         "x": "https://twitter.com/davidkpiano"
+      },
+      "image": {
+        "key": "reactpodcast/people/david-khourshid.jpg",
+        "source": "https://x.com/davidkpiano"
       }
     },
     {
@@ -239,6 +317,10 @@
         "github": "https://github.com/devonbl",
         "website": "https://devonbrookelindsey.com",
         "x": "https://twitter.com/devonbl"
+      },
+      "image": {
+        "key": "reactpodcast/people/devon-lindsey.jpg",
+        "source": "https://x.com/devonbl"
       }
     },
     {
@@ -249,6 +331,10 @@
         "github": "https://github.com/broccolini",
         "website": "https://broccolini.net",
         "x": "https://twitter.com/broccolini"
+      },
+      "image": {
+        "key": "reactpodcast/people/diana-mounter.jpg",
+        "source": "https://x.com/broccolini"
       }
     },
     {
@@ -258,6 +344,10 @@
       "links": {
         "github": "https://github.com/domyen",
         "x": "https://twitter.com/domyen"
+      },
+      "image": {
+        "key": "reactpodcast/people/dominic-nguyen.jpg",
+        "source": "https://x.com/domyen"
       }
     },
     {
@@ -273,7 +363,11 @@
           "url": "https://egghead.io/instructors/domitrius-clark?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/domitrius-clark.jpg",
+        "source": "https://x.com/domitriusclark"
+      }
     },
     {
       "slug": "eli-white",
@@ -283,6 +377,10 @@
         "github": "https://github.com/TheSavior",
         "website": "https://www.eli-white.com",
         "x": "https://twitter.com/eli_white"
+      },
+      "image": {
+        "key": "reactpodcast/people/eli-white.jpg",
+        "source": "https://x.com/eli_white"
       }
     },
     {
@@ -292,7 +390,14 @@
       "links": {
         "github": "https://github.com/emplums",
         "x": "https://twitter.com/emplums"
-      }
+      },
+      "image": {
+        "key": "reactpodcast/people/emily-plummer.jpg",
+        "source": "https://github.com/emplums"
+      },
+      "photoExclude": [
+        "x"
+      ]
     },
     {
       "slug": "emma-bostian",
@@ -313,6 +418,10 @@
       "links": {
         "github": "https://github.com/erikras",
         "x": "https://twitter.com/erikras"
+      },
+      "image": {
+        "key": "reactpodcast/people/erik-rasmussen.jpg",
+        "source": "https://x.com/erikras"
       }
     },
     {
@@ -328,7 +437,11 @@
           "url": "https://www.youtube.com/user/Baconbrix",
           "label": "YouTube"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/evan-bacon.jpg",
+        "source": "https://x.com/Baconbrix"
+      }
     },
     {
       "slug": "eve-porcello",
@@ -338,6 +451,10 @@
         "github": "https://github.com/eveporcello",
         "website": "https://moonhighway.com",
         "x": "https://twitter.com/eveporcello"
+      },
+      "image": {
+        "key": "reactpodcast/people/eve-porcello.jpg",
+        "source": "https://x.com/eveporcello"
       }
     },
     {
@@ -348,6 +465,10 @@
         "github": "https://github.com/GantMan",
         "website": "https://gantlaborde.com",
         "x": "https://twitter.com/gantlaborde"
+      },
+      "image": {
+        "key": "reactpodcast/people/gant-laborde.jpg",
+        "source": "https://x.com/gantlaborde"
       }
     },
     {
@@ -358,6 +479,10 @@
         "github": "https://github.com/hshoff",
         "website": "https://medium.com/@hshoff",
         "x": "https://twitter.com/hshoff"
+      },
+      "image": {
+        "key": "reactpodcast/people/harrison-shoff.jpg",
+        "source": "https://x.com/hshoff"
       }
     },
     {
@@ -368,6 +493,10 @@
         "github": "https://github.com/hzoo",
         "website": "https://www.henryzoo.com",
         "x": "https://twitter.com/left_pad"
+      },
+      "image": {
+        "key": "reactpodcast/people/henry-zhu.jpg",
+        "source": "https://x.com/left_pad"
       }
     },
     {
@@ -378,6 +507,10 @@
         "github": "https://github.com/housseindjirdeh",
         "website": "https://houssein.me",
         "x": "https://twitter.com/hdjirdeh"
+      },
+      "image": {
+        "key": "reactpodcast/people/houssein-djirdeh.jpg",
+        "source": "https://x.com/hdjirdeh"
       }
     },
     {
@@ -388,6 +521,10 @@
         "github": "https://github.com/CompuIves",
         "website": "https://ivesvh.com",
         "x": "https://twitter.com/compuives"
+      },
+      "image": {
+        "key": "reactpodcast/people/ives-van-hoorne.jpg",
+        "source": "https://x.com/compuives"
       }
     },
     {
@@ -398,6 +535,10 @@
         "github": "https://github.com/jamesknelson",
         "website": "https://jamesknelson.com/",
         "x": "https://twitter.com/james_k_nelson"
+      },
+      "image": {
+        "key": "reactpodcast/people/james-k-nelson.jpg",
+        "source": "https://x.com/james_k_nelson"
       }
     },
     {
@@ -408,6 +549,10 @@
         "github": "https://github.com/jlongster",
         "website": "https://jlongster.com",
         "x": "https://twitter.com/jlongster"
+      },
+      "image": {
+        "key": "reactpodcast/people/james-long.jpg",
+        "source": "https://x.com/jlongster"
       }
     },
     {
@@ -418,6 +563,10 @@
         "github": "https://github.com/jergason",
         "website": "https://jamison.dance",
         "x": "https://twitter.com/jamison_dance"
+      },
+      "image": {
+        "key": "reactpodcast/people/jamison-dance.jpg",
+        "source": "https://x.com/jamison_dance"
       }
     },
     {
@@ -428,6 +577,10 @@
         "github": "https://github.com/jamonholmgren",
         "website": "https://jamonholmgren.com",
         "x": "https://twitter.com/jamonholmgren"
+      },
+      "image": {
+        "key": "reactpodcast/people/jamon-holmgren.jpg",
+        "source": "https://x.com/jamonholmgren"
       }
     },
     {
@@ -438,6 +591,10 @@
         "github": "https://github.com/jevakallio",
         "website": "https://jevakallio.dev",
         "x": "https://twitter.com/jevakallio"
+      },
+      "image": {
+        "key": "reactpodcast/people/jani-evakallio.jpg",
+        "source": "https://x.com/jevakallio"
       }
     },
     {
@@ -448,6 +605,10 @@
         "github": "https://github.com/jaredpalmer",
         "website": "https://jaredpalmer.com",
         "x": "https://twitter.com/jaredpalmer"
+      },
+      "image": {
+        "key": "reactpodcast/people/jared-palmer.jpg",
+        "source": "https://x.com/jaredpalmer"
       }
     },
     {
@@ -458,6 +619,10 @@
         "github": "https://github.com/jlengstorf",
         "website": "https://lengstorf.com",
         "x": "https://twitter.com/jlengstorf"
+      },
+      "image": {
+        "key": "reactpodcast/people/jason-lengstorf.jpg",
+        "source": "https://x.com/jlengstorf"
       }
     },
     {
@@ -468,6 +633,10 @@
         "github": "https://github.com/JedWatson",
         "website": "https://www.thinkmill.com.au",
         "x": "https://twitter.com/jedwatson"
+      },
+      "image": {
+        "key": "reactpodcast/people/jed-watson.jpg",
+        "source": "https://x.com/jedwatson"
       }
     },
     {
@@ -478,6 +647,10 @@
         "github": "https://github.com/knitcodemonkey",
         "website": "https://www.jenluker.com/",
         "x": "https://twitter.com/knitcodemonkey"
+      },
+      "image": {
+        "key": "reactpodcast/people/jen-luker.jpg",
+        "source": "https://x.com/knitcodemonkey"
       }
     },
     {
@@ -488,6 +661,10 @@
         "github": "https://github.com/jcreighton",
         "website": "https://noti.st",
         "x": "https://twitter.com/gurlcode"
+      },
+      "image": {
+        "key": "reactpodcast/people/jenn-creighton.jpg",
+        "source": "https://x.com/gurlcode"
       }
     },
     {
@@ -497,6 +674,10 @@
       "links": {
         "github": "https://github.com/josephsavona",
         "x": "https://twitter.com/en_js"
+      },
+      "image": {
+        "key": "reactpodcast/people/joe-savona.jpg",
+        "source": "https://x.com/en_js"
       }
     },
     {
@@ -507,6 +688,10 @@
         "github": "https://github.com/joelhooks",
         "website": "https://joelhooks.com",
         "x": "https://twitter.com/jhooks"
+      },
+      "image": {
+        "key": "reactpodcast/people/joel-hooks.jpg",
+        "source": "https://github.com/joelhooks"
       }
     },
     {
@@ -517,6 +702,10 @@
         "github": "https://github.com/jonrohan",
         "website": "https://jonrohan.codes",
         "x": "https://twitter.com/jonrohan"
+      },
+      "image": {
+        "key": "reactpodcast/people/jon-rohan.jpg",
+        "source": "https://x.com/jonrohan"
       }
     },
     {
@@ -527,7 +716,14 @@
         "github": "https://github.com/jcutrell",
         "website": "https://jonathancutrell.com",
         "x": "https://twitter.com/jcutrell"
-      }
+      },
+      "image": {
+        "key": "reactpodcast/people/jonathan-cutrell.jpg",
+        "source": "https://github.com/jcutrell"
+      },
+      "photoExclude": [
+        "x"
+      ]
     },
     {
       "slug": "justin-e-samuels",
@@ -542,7 +738,11 @@
           "url": "https://www.instagram.com/thugdebugger/",
           "label": "Instagram"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/justin-e-samuels.jpg",
+        "source": "https://x.com/ThugDebugger"
+      }
     },
     {
       "slug": "ken-wheeler",
@@ -552,6 +752,10 @@
         "github": "https://github.com/kenwheeler",
         "website": "https://kenwheeler.github.io",
         "x": "https://twitter.com/ken_wheeler"
+      },
+      "image": {
+        "key": "reactpodcast/people/ken-wheeler.jpg",
+        "source": "https://github.com/kenwheeler"
       }
     },
     {
@@ -562,6 +766,10 @@
         "github": "https://github.com/kentcdodds",
         "website": "https://kentcdodds.com",
         "x": "https://twitter.com/kentcdodds"
+      },
+      "image": {
+        "key": "reactpodcast/people/kent-c-dodds.jpg",
+        "source": "https://x.com/kentcdodds"
       }
     },
     {
@@ -572,6 +780,10 @@
         "github": "https://github.com/kitze",
         "website": "https://kitze.io",
         "x": "https://twitter.com/thekitze"
+      },
+      "image": {
+        "key": "reactpodcast/people/kitze.jpg",
+        "source": "https://x.com/thekitze"
       }
     },
     {
@@ -582,6 +794,10 @@
         "github": "https://github.com/kkemple",
         "website": "https://kurtiskemple.com",
         "x": "https://twitter.com/kurtiskemple"
+      },
+      "image": {
+        "key": "reactpodcast/people/kurt-kemple.jpg",
+        "source": "https://github.com/kkemple"
       }
     },
     {
@@ -591,6 +807,10 @@
       "links": {
         "github": "https://github.com/tkh44",
         "x": "https://twitter.com/tkh44"
+      },
+      "image": {
+        "key": "reactpodcast/people/kye-hohenberger.jpg",
+        "source": "https://github.com/tkh44"
       }
     },
     {
@@ -601,6 +821,10 @@
         "github": "https://github.com/kyleshevlin",
         "website": "https://kyleshevlin.com/",
         "x": "https://twitter.com/kyleshevlin"
+      },
+      "image": {
+        "key": "reactpodcast/people/kyle-shevlin.jpg",
+        "source": "https://x.com/kyleshevlin"
       }
     },
     {
@@ -613,6 +837,10 @@
         "github": "https://github.com/laras126",
         "website": "https://notlaura.com",
         "x": "https://twitter.com/laras126"
+      },
+      "image": {
+        "key": "reactpodcast/people/lara-schenck.jpg",
+        "source": "https://x.com/laras126"
       }
     },
     {
@@ -629,7 +857,11 @@
           "url": "https://egghead.io/instructors/laurie-barth?af=1x80ad",
           "label": "egghead"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/laurie-barth.jpg",
+        "source": "https://x.com/laurieontech"
+      }
     },
     {
       "slug": "laurie-voss",
@@ -639,6 +871,10 @@
         "github": "https://github.com/seldo",
         "website": "https://seldo.com",
         "x": "https://twitter.com/seldo"
+      },
+      "image": {
+        "key": "reactpodcast/people/laurie-voss.jpg",
+        "source": "https://x.com/seldo"
       }
     },
     {
@@ -649,6 +885,10 @@
         "github": "https://github.com/leebyron",
         "website": "https://leebyron.com",
         "x": "https://twitter.com/leeb"
+      },
+      "image": {
+        "key": "reactpodcast/people/lee-byron.jpg",
+        "source": "https://x.com/leeb"
       }
     },
     {
@@ -664,7 +904,11 @@
           "url": "https://dribbble.com/mappleton",
           "label": "Dribbble"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/maggie-appleton.jpg",
+        "source": "https://x.com/mappletons"
+      }
     },
     {
       "slug": "marcy-sutton",
@@ -674,6 +918,10 @@
         "github": "https://github.com/marcysutton",
         "website": "https://marcysutton.com",
         "x": "https://twitter.com/marcysutton"
+      },
+      "image": {
+        "key": "reactpodcast/people/marcy-sutton.jpg",
+        "source": "https://x.com/marcysutton"
       }
     },
     {
@@ -684,6 +932,10 @@
         "github": "https://github.com/InventingWithMonster",
         "website": "https://inventingwithmonster.io",
         "x": "https://twitter.com/mattgperry"
+      },
+      "image": {
+        "key": "reactpodcast/people/matt-perry.jpg",
+        "source": "https://x.com/mattgperry"
       }
     },
     {
@@ -694,6 +946,10 @@
         "github": "https://github.com/mxstbr",
         "website": "https://mxstbr.com",
         "x": "https://twitter.com/mxstbr"
+      },
+      "image": {
+        "key": "reactpodcast/people/max-stoiber.jpg",
+        "source": "https://x.com/mxstbr"
       }
     },
     {
@@ -704,6 +960,10 @@
         "github": "https://github.com/mjackson",
         "website": "https://mjackson.me",
         "x": "https://twitter.com/mjackson"
+      },
+      "image": {
+        "key": "reactpodcast/people/michael-jackson.jpg",
+        "source": "https://x.com/mjackson"
       }
     },
     {
@@ -716,6 +976,10 @@
         "github": "https://github.com/mweststrate",
         "website": "https://michel.codes",
         "x": "https://twitter.com/mweststrate"
+      },
+      "image": {
+        "key": "reactpodcast/people/michel-weststrate.jpg",
+        "source": "https://x.com/mweststrate"
       }
     },
     {
@@ -726,6 +990,10 @@
         "github": "https://github.com/dabit3",
         "website": "https://medium.com/@dabit3",
         "x": "https://twitter.com/dabit3"
+      },
+      "image": {
+        "key": "reactpodcast/people/nader-dabit.jpg",
+        "source": "https://x.com/dabit3"
       }
     },
     {
@@ -736,6 +1004,10 @@
         "github": "https://github.com/necolas",
         "website": "https://nicolasgallagher.com",
         "x": "https://twitter.com/necolas"
+      },
+      "image": {
+        "key": "reactpodcast/people/nicolas-gallagher.jpg",
+        "source": "https://x.com/necolas"
       }
     },
     {
@@ -745,6 +1017,10 @@
       "links": {
         "github": "https://github.com/NTillmann",
         "x": "https://twitter.com/nikolaitillmann"
+      },
+      "image": {
+        "key": "reactpodcast/people/nikolai-tillmann.jpg",
+        "source": "https://x.com/nikolaitillmann"
       }
     },
     {
@@ -754,6 +1030,10 @@
       "links": {
         "github": "https://github.com/nikolasburk",
         "x": "https://twitter.com/nikolasburk"
+      },
+      "image": {
+        "key": "reactpodcast/people/nikolas-burk.jpg",
+        "source": "https://x.com/nikolasburk"
       }
     },
     {
@@ -763,6 +1043,10 @@
       "links": {
         "github": "https://github.com/nitin42",
         "x": "https://twitter.com/NTulswani"
+      },
+      "image": {
+        "key": "reactpodcast/people/nitin-tulswani.jpg",
+        "source": "https://github.com/nitin42"
       }
     },
     {
@@ -781,6 +1065,10 @@
       "links": {
         "website": "https://blacktechpipeline.substack.com/p/coming-soon",
         "x": "https://twitter.com/ParissAthena"
+      },
+      "image": {
+        "key": "reactpodcast/people/pariss-athena.jpg",
+        "source": "https://x.com/ParissAthena"
       }
     },
     {
@@ -790,6 +1078,10 @@
       "links": {
         "github": "https://github.com/drcmda",
         "x": "https://twitter.com/0xca0a"
+      },
+      "image": {
+        "key": "reactpodcast/people/paul-henschel.jpg",
+        "source": "https://x.com/0xca0a"
       }
     },
     {
@@ -799,6 +1091,10 @@
       "links": {
         "github": "https://github.com/petehunt",
         "x": "https://twitter.com/floydophone"
+      },
+      "image": {
+        "key": "reactpodcast/people/pete-hunt.jpg",
+        "source": "https://x.com/floydophone"
       }
     },
     {
@@ -811,6 +1107,10 @@
         "github": "https://github.com/phanatic",
         "website": "https://phanatic.github.io",
         "x": "https://twitter.com/PhaniRajuyn"
+      },
+      "image": {
+        "key": "reactpodcast/people/phani-raju.jpg",
+        "source": "https://github.com/phanatic"
       }
     },
     {
@@ -821,6 +1121,10 @@
         "github": "https://github.com/rachelnabors",
         "website": "http://rachelnabors.com",
         "x": "https://twitter.com/rachelnabors"
+      },
+      "image": {
+        "key": "reactpodcast/people/rachel-nabors.jpg",
+        "source": "https://x.com/rachelnabors"
       }
     },
     {
@@ -831,6 +1135,10 @@
         "github": "https://github.com/SunburnedGoose",
         "website": "https://controlactual.io",
         "x": "https://twitter.com/RickCasey"
+      },
+      "image": {
+        "key": "reactpodcast/people/rick-casey.jpg",
+        "source": "https://x.com/RickCasey"
       }
     },
     {
@@ -841,6 +1149,10 @@
         "github": "https://github.com/ryanflorence",
         "website": "https://ryanflorence.com",
         "x": "https://twitter.com/ryanflorence"
+      },
+      "image": {
+        "key": "reactpodcast/people/ryan-florence.jpg",
+        "source": "https://x.com/ryanflorence"
       }
     },
     {
@@ -851,6 +1163,10 @@
         "github": "https://github.com/samselikoff",
         "website": "https://samselikoff.com",
         "x": "https://twitter.com/samselikoff"
+      },
+      "image": {
+        "key": "reactpodcast/people/sam-selikoff.jpg",
+        "source": "https://x.com/samselikoff"
       }
     },
     {
@@ -861,6 +1177,10 @@
         "github": "https://github.com/SaraVieira",
         "website": "https://sara.fail",
         "x": "https://twitter.com/nikkitaftw"
+      },
+      "image": {
+        "key": "reactpodcast/people/sara-vieira.jpg",
+        "source": "https://x.com/nikkitaftw"
       }
     },
     {
@@ -870,6 +1190,10 @@
       "links": {
         "website": "https://saron.io",
         "x": "https://twitter.com/saronyitbarek"
+      },
+      "image": {
+        "key": "reactpodcast/people/saron-yitbarek.jpg",
+        "source": "https://x.com/saronyitbarek"
       }
     },
     {
@@ -880,6 +1204,10 @@
         "github": "https://github.com/stolinski",
         "website": "https://www.scotttolinski.com",
         "x": "https://twitter.com/stolinski"
+      },
+      "image": {
+        "key": "reactpodcast/people/scott-tolinski.jpg",
+        "source": "https://x.com/stolinski"
       }
     },
     {
@@ -890,6 +1218,10 @@
         "github": "https://github.com/sebmarkbage",
         "website": "https://medium.com/@sebmarkbage",
         "x": "https://twitter.com/sebmarkbage"
+      },
+      "image": {
+        "key": "reactpodcast/people/sebastian-markbage.jpg",
+        "source": "https://x.com/sebmarkbage"
       }
     },
     {
@@ -904,6 +1236,10 @@
         "github": "https://github.com/sw-yx",
         "website": "https://www.swyx.io",
         "x": "https://twitter.com/swyx"
+      },
+      "image": {
+        "key": "reactpodcast/people/shawn-wang.jpg",
+        "source": "https://x.com/swyx"
       }
     },
     {
@@ -914,6 +1250,10 @@
         "github": "https://github.com/sxywu",
         "website": "https://sxywu.com",
         "x": "https://twitter.com/sxywu"
+      },
+      "image": {
+        "key": "reactpodcast/people/shirley-wu.jpg",
+        "source": "https://x.com/sxywu"
       }
     },
     {
@@ -928,7 +1268,11 @@
           "url": "http://newsletter.fullstackreact.com/",
           "label": "Newsletter"
         }
-      ]
+      ],
+      "image": {
+        "key": "reactpodcast/people/sophia-shoemaker.jpg",
+        "source": "https://x.com/wisecobbler"
+      }
     },
     {
       "slug": "sophie-alpert",
@@ -938,6 +1282,10 @@
         "github": "https://github.com/sophiebits",
         "website": "https://sophiebits.com",
         "x": "https://twitter.com/sophiebits"
+      },
+      "image": {
+        "key": "reactpodcast/people/sophie-alpert.jpg",
+        "source": "https://x.com/sophiebits"
       }
     },
     {
@@ -947,6 +1295,10 @@
       "links": {
         "github": "https://github.com/threepointone",
         "x": "https://twitter.com/threepointone"
+      },
+      "image": {
+        "key": "reactpodcast/people/sunil-pai.jpg",
+        "source": "https://x.com/threepointone"
       }
     },
     {
@@ -957,6 +1309,10 @@
         "github": "https://github.com/Swizec",
         "website": "https://swizec.com",
         "x": "https://twitter.com/swizec"
+      },
+      "image": {
+        "key": "reactpodcast/people/swizec-teller.jpg",
+        "source": "https://x.com/swizec"
       }
     },
     {
@@ -967,6 +1323,10 @@
         "github": "https://github.com/timneutkens",
         "website": "https://timn.tech",
         "x": "https://twitter.com/timneutkens"
+      },
+      "image": {
+        "key": "reactpodcast/people/tim-neutkens.jpg",
+        "source": "https://x.com/timneutkens"
       }
     },
     {
@@ -977,6 +1337,10 @@
         "github": "https://github.com/tjvantoll",
         "website": "https://www.tjvantoll.com",
         "x": "https://twitter.com/tjvantoll"
+      },
+      "image": {
+        "key": "reactpodcast/people/tj-vantoll.jpg",
+        "source": "https://x.com/tjvantoll"
       }
     },
     {
@@ -987,6 +1351,10 @@
         "github": "https://github.com/tmeasday",
         "website": "http://tom.thesnail.org",
         "x": "https://twitter.com/tmeasday"
+      },
+      "image": {
+        "key": "reactpodcast/people/tom-coleman.jpg",
+        "source": "https://x.com/tmeasday"
       }
     },
     {
@@ -997,6 +1365,10 @@
         "github": "https://github.com/mojombo",
         "website": "https://tom.preston-werner.com",
         "x": "https://twitter.com/mojombo"
+      },
+      "image": {
+        "key": "reactpodcast/people/tom-preston-werner.jpg",
+        "source": "https://x.com/mojombo"
       }
     },
     {
@@ -1007,6 +1379,10 @@
         "github": "https://github.com/tlakomy",
         "website": "https://djquery.com",
         "x": "https://twitter.com/tlakomy"
+      },
+      "image": {
+        "key": "reactpodcast/people/tomasz-lakomy.jpg",
+        "source": "https://x.com/tlakomy"
       }
     },
     {
@@ -1017,6 +1393,10 @@
         "github": "https://github.com/tylermcginnis",
         "website": "https://ui.dev",
         "x": "https://twitter.com/tylermcginnis"
+      },
+      "image": {
+        "key": "reactpodcast/people/tyler-mcginnis.jpg",
+        "source": "https://x.com/tylermcginnis"
       }
     },
     {
@@ -1027,6 +1407,10 @@
         "github": "https://github.com/vaidehijoshi",
         "website": "https://vaidehi.com",
         "x": "https://twitter.com/vaidehijoshi"
+      },
+      "image": {
+        "key": "reactpodcast/people/vaidehi-joshi.jpg",
+        "source": "https://x.com/vaidehijoshi"
       }
     },
     {
@@ -1036,6 +1420,10 @@
       "links": {
         "website": "https://www.valgeisler.com",
         "x": "https://twitter.com/lovevalgeisler"
+      },
+      "image": {
+        "key": "reactpodcast/people/val-geisler.jpg",
+        "source": "https://x.com/lovevalgeisler"
       }
     },
     {
@@ -1046,6 +1434,10 @@
         "github": "https://github.com/vincentriemer",
         "website": "https://vincentriemer.com",
         "x": "https://twitter.com/vincentriemer"
+      },
+      "image": {
+        "key": "reactpodcast/people/vincent-riemer.jpg",
+        "source": "https://x.com/vincentriemer"
       }
     }
   ],

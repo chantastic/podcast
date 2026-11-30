@@ -147,10 +147,11 @@ function db(upTo) {
   const d = new DatabaseSync(':memory:');
   d.exec('PRAGMA foreign_keys = ON;');
   for (const f of migrations.filter((f) => f <= upTo)) d.exec(readFileSync(new URL(`migrations/${f}`, root), 'utf8'));
-  if (upTo >= '0005') d.exec(seed('seed-entities.py'));
+  const entitiesSql = seed('seed-entities.py').split('\n').filter((l) => upTo >= '0006' || !l.startsWith('UPDATE people SET image_')).join('\n');
+  if (upTo >= '0005') d.exec(entitiesSql);
   else {
     // A pre-0005 database: today's entities minus what only exists from 0005 on (profile links, sponsor CTAs).
-    d.exec(seed('seed-entities.py').split('\n').filter((l) => !l.startsWith('INSERT INTO person_profile_links'))
+    d.exec(entitiesSql.split('\n').filter((l) => !l.startsWith('INSERT INTO person_profile_links'))
       .map((l) => l.replace(/^INSERT INTO sponsors \(slug, name, url, cta, cta_url\) VALUES \(('(?:[^']|'')*'), ('(?:[^']|'')*'), ('(?:[^']|'')*'|NULL), .*$/, 'INSERT INTO sponsors (slug, name, url) VALUES ($1, $2, $3);')).join('\n'));
   }
   d.exec(seed('seed-d1.py'));
@@ -210,4 +211,10 @@ test('0005 triggers move episodes.updated_at only for episodes that render the c
   assert.deepEqual(touched(), [74]); reset();
   d.prepare("UPDATE people SET name = 'Nobody' WHERE slug = 'kent-c-dodds'").run();
   assert.equal(d.prepare("SELECT COUNT(*) n FROM episodes WHERE number = 74 AND updated_at <> ?").get(stamp).n, 0);
+});
+
+test('0006 only adds nullable people.image_* columns', () => {
+  const sql = readFileSync(new URL('migrations/0006_person_images.sql', root), 'utf8').replace(/--.*$/gm, '');
+  const stmts = sql.split(';').map((x) => x.trim()).filter(Boolean);
+  assert.deepEqual(stmts, ['ALTER TABLE people ADD COLUMN image_key TEXT', 'ALTER TABLE people ADD COLUMN image_source TEXT', 'ALTER TABLE people ADD COLUMN image_exclude TEXT']);
 });
