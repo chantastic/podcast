@@ -55,16 +55,30 @@ export async function deactivateFix(db, { showId, id }) {
 const STAGE_ORDER = { A: 0, B: 1, C: 2 };
 export async function markStale(db, showId, slug, stage, now) {
   const [cur] = await db.all('SELECT reason FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
-  if (cur && STAGE_ORDER[cur.reason] <= STAGE_ORDER[stage]) return; // an earlier stage already has to re-run
+  // An earlier stage already has to re-run: keep that stage, but move `since` forward, so a transcription submitted
+  // before this fix is not taken to cover it (stageADone).
+  if (cur && STAGE_ORDER[cur.reason] <= STAGE_ORDER[stage]) return void await db.run('UPDATE transcript_stale SET since = ? WHERE show_id = ? AND slug = ?', [iso(now), showId, slug]);
   await db.run('INSERT INTO transcript_stale (show_id, slug, since, reason) VALUES (?, ?, ?, ?) ON CONFLICT (show_id, slug) DO UPDATE SET reason = excluded.reason', [showId, slug, iso(now), stage]);
 }
 export const stale = (db, showId) => db.all('SELECT slug, since, reason FROM transcript_stale WHERE show_id = ? ORDER BY CAST(slug AS INTEGER)', [showId]);
 export const clearStale = (db, showId, slug) => db.run('DELETE FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
+// A transcription (stage A) finished. If the episode was waiting on stage A and this version was submitted after the
+// flag was last raised, stage A is done: the episode now waits on stage B. Without this the flag stayed at A for good
+// and the next run paid to transcribe the episode again.
+export async function stageADone(db, showId, slug, versionCreatedAt) {
+  const [cur] = await db.all('SELECT reason, since FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
+  if (!cur || cur.reason !== 'A' || !versionCreatedAt || String(versionCreatedAt) < String(cur.since)) return false;
+  await db.run("UPDATE transcript_stale SET reason = 'B' WHERE show_id = ? AND slug = ?", [showId, slug]);
+  return true;
+}
 // Only clear a stale flag if this run actually covered that stage (running B+C must not drop a pending A re-run).
-export async function clearStaleIfSatisfied(db, showId, slug, ranFrom) {
-  const [cur] = await db.all('SELECT reason FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
+// `stageACreatedAt`: when the transcription this run used was submitted. A flag waiting on stage A is also satisfied
+// by a run from stage B on a transcription submitted after the flag was raised.
+export async function clearStaleIfSatisfied(db, showId, slug, ranFrom, stageACreatedAt = null) {
+  const [cur] = await db.all('SELECT reason, since FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
   if (!cur) return false;
-  if (STAGE_ORDER[ranFrom] <= STAGE_ORDER[cur.reason]) {
+  const covered = cur.reason === 'A' && ranFrom === 'B' && stageACreatedAt && String(stageACreatedAt) >= String(cur.since);
+  if (covered || STAGE_ORDER[ranFrom] <= STAGE_ORDER[cur.reason]) {
     await clearStale(db, showId, slug);
     return true;
   }

@@ -18,7 +18,9 @@ export const TECH = [
   { term: 'MobX' }, { term: 'XState' }, { term: 'Redux' }, { term: 'RxJS' }, { term: 'jQuery' }, { term: 'JSX' }, { term: 'ESLint' },
   { term: 'CodeSandbox' }, { term: 'CodePen' }, { term: 'Popmotion' }, { term: 'RedwoodJS' }, { term: 'Webflow' }, { term: 'Firefox' },
   { term: 'macOS' }, { term: 'iOS' }, { term: 'YouTube' }, { term: 'LinkedIn' }, { term: 'WordPress' }, { term: 'DevTools' },
-  { term: 'npm' }, { term: 'webpack' }, { term: 'JAMstack' },
+  { term: 'npm' }, { term: 'webpack' }, { term: 'JAMstack' }, { term: 'left-pad', variants: ['leftpad'] },
+  // The recogniser writes the symbol and then says it again.
+  { term: 'C#', variants: ['C# sharp'] }, { term: 'F#', variants: ['F# sharp'] },
   { term: 'Lodash', variants: ['low-dash', 'lo-dash', 'lowdash'] },
   { term: 'Node.js', variants: ['NodeJS'] }, { term: 'Next.js', variants: ['NextJS'] }, { term: 'Vue.js', variants: ['VueJS'] },
   { term: 'React Native' }, { term: 'React Router' }, { term: 'Create React App' }, { term: 'Visual Studio Code' }, { term: 'VS Code', variants: ['VSCode'] },
@@ -32,7 +34,8 @@ const coreOf = (w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}#+]+$/gu, '');
 const fold = (s) => s.toLowerCase();
 
 // Shared terms plus the show's. A show entry with the same term (any casing) replaces the shared one.
-export function buildDictionary(showTerms = []) {
+// `names`: full names known for this episode (its seeds). "M. Weststrate" is then written out as "Michel Weststrate".
+export function buildDictionary(showTerms = [], { names = [] } = {}) {
   const byKey = new Map();
   for (const t of [...TECH, ...showTerms]) { const e = typeof t === 'string' ? { term: t } : t; byKey.set(fold(e.term), { term: e.term, ambiguous: !!e.ambiguous, variants: e.variants || [] }); }
   const terms = [...byKey.values()];
@@ -41,6 +44,11 @@ export function buildDictionary(showTerms = []) {
     if (t.ambiguous) continue;
     const canon = t.term.split(/\s+/);
     for (const form of [t.term, ...t.variants]) rules.push({ from: form.split(/\s+/).map(fold), to: canon, term: t.term });
+  }
+  for (const name of names) {
+    const parts = String(name).trim().split(/\s+/);
+    if (parts.length < 2 || !parts.every((p) => /^\p{Lu}[\p{L}'’-]+$/u.test(p))) continue;
+    rules.push({ from: [fold(parts[0][0]), ...parts.slice(1).map(fold)], to: parts, term: name, initial: true });
   }
   rules.sort((a, b) => b.from.length - a.from.length);
   return { terms, rules, tokens: new Set(terms.flatMap((t) => t.term.split(/\s+/).map(coreOf)).filter(Boolean)), key: terms.map((t) => [t.term, t.ambiguous, t.variants]) };
@@ -57,8 +65,10 @@ export function normaliseSegment(seg, dict, replace) {
       const span = tokens.slice(i, i + r.from.length);
       const parts = span.map((w) => { const c = coreOf(w), k = c ? w.indexOf(c) : w.length; const poss = /['’]s$/u.exec(c)?.[0] || ''; return { pre: w.slice(0, k), core: poss ? c.slice(0, -poss.length) : c, poss, post: w.slice(k + c.length) }; });
       if (!parts.every((p, j) => fold(p.core) === r.from[j])) continue;
+      if (r.initial) { if (!/^\.?$/.test(parts[0].post) || parts[0].poss) continue; parts[0].post = ''; }
       // Inner punctuation would be lost when the word count changes ("lo, dash"); leave those alone.
-      if (r.to.length !== r.from.length && parts.some((p, j) => (j > 0 && p.pre) || (j < parts.length - 1 && (p.post || p.poss)))) continue;
+      // A comma inside a doubled term goes with the dropped word ("C#, sharp," -> "C#,").
+      if (r.to.length !== r.from.length && parts.some((p, j) => (j > 0 && p.pre) || (j < parts.length - 1 && (p.poss || (p.post && !(r.to.length < r.from.length && p.post === ','))))))  continue;
       const last = parts.length - 1;
       const out = r.to.length === r.from.length ? r.to.map((t, j) => parts[j].pre + t + parts[j].poss + parts[j].post)
         : r.to.map((t, j) => (j === 0 ? parts[0].pre : '') + t + (j === r.to.length - 1 ? parts[last].poss + parts[last].post : ''));
