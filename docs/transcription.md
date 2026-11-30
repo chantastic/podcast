@@ -80,6 +80,18 @@ model's label, finds a reason:
 | `evidence` | the new words are in the seeds or notes (found by code, whatever source the model wrote), they sound like the old words, confidence at least 0.6 | `dictionaryMinConfidence` |
 | `sounds-alike` | the new words sound like the old words, confidence at least 0.75 | `soundsAlikeMinConfidence` |
 
+Evidence also includes **everyone the show has credited on any episode** (`store.showPeople`). A past guest is often
+mentioned later, and their name is in no hint list or notes for that episode. All the new words must come from one
+person's name. This list is never sent to the recogniser or shown to the model; it only decides whether a name the
+model proposed on its own may be applied. From the trial: `Saranya Barak` to `Saron Yitbarek` (guest of episode 50,
+mentioned in 61) and `Sebastien Marc Boguet` to `Sebastian Markbåge` (guest of 27, mentioned in 51).
+
+A name nobody has written down anywhere stays refused. Verify it, add a note on that episode, and run `correct` again.
+
+**Cost estimates** use what the model really wrote per input token on completed runs, plus half again, once three paid
+runs exist for that model (`estimate.basis: "observed (N runs)"`). Before that they use `estOutputTokensPerChunk`,
+which put Opus at about three times its real cost.
+
 A `seed` or `notes` edit under 0.9 is held to the same test: it must sound like the old words and reach 0.6. In the
 trial a mis-cased seed got `JAMstack` changed to `JAMStack` at 0.5.
 

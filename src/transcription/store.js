@@ -86,6 +86,14 @@ export async function clearStaleIfSatisfied(db, showId, slug, ranFrom, stageACre
 }
 
 // ---- stage B runs ----
+// Everyone credited on any episode of the show. Evidence for the correction step on every episode (a past guest is
+// often mentioned later); never sent to the recogniser.
+export const showPeople = async (db, showId) => (await db.all('SELECT DISTINCT p.name FROM people p JOIN episode_people ep ON ep.person_slug = p.slug WHERE ep.show_id = ? ORDER BY p.name', [showId])).map((r) => r.name);
+// What completed, paid corrections with this model actually used. For estimates.
+export async function correctionUsage(db, showId, model) {
+  const [r] = await db.all("SELECT COUNT(*) AS n, SUM(input_tokens) AS input, SUM(output_tokens) AS output FROM transcript_corrections WHERE show_id = ? AND model = ? AND status = 'completed' AND output_tokens > 0 AND input_tokens > 0", [showId, model]);
+  return { n: r?.n || 0, input: r?.input || 0, output: r?.output || 0 };
+}
 export async function correctionRun(db, k) {
   const [r] = await db.all('SELECT * FROM transcript_corrections WHERE show_id = ? AND slug = ? AND version = ? AND model = ? AND cache_key = ?', [k.showId, k.slug, k.version, k.model, k.cacheKey]);
   return r || null;

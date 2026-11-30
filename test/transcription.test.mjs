@@ -10,7 +10,7 @@ import { nameSpeakers, nameSpeakersFromPeople, toSegments, renderVtt } from '../
 import { toCues, replaceTokens } from '../src/transcription/cues.js';
 import { exportAll, renderPodcastJson, EXPORTERS } from '../src/transcription/exporters.js';
 import { buildDictionary, normaliseSegment } from '../src/transcription/dictionary.js';
-import { validateEdit, evidenceTokens, evidenceText, chunkSegments, wordSegments, applyPins, runStageB, runStageC, budgetFor, parseOutput, tokenCostUsd } from '../src/transcription/correct.js';
+import { validateEdit, evidenceTokens, evidenceText, chunkSegments, wordSegments, applyPins, runStageB, runStageC, budgetFor, parseOutput, tokenCostUsd, correctionPlan, estimateCorrection } from '../src/transcription/correct.js';
 import { runChecks } from '../src/transcription/checks.js';
 import * as store from '../src/transcription/store.js';
 import { compare, align, findTerm, draftTokens } from '../src/transcription/diff.js';
@@ -488,6 +488,18 @@ describe('stage B validation (code applies, model only proposes)', () => {
     assert.match(lanes('ask Patio about pricing', { old: 'Patio', new: 'Stripe', confidence: 0.85 }).why, /below 0.9/, 'confident-sounding swap to an unrelated word');
     assert.match(lanes('React Podcast on Speck, a network', { old: 'Speck,', new: 'Spec,', confidence: 0.5 }).why, /below 0.9/);
     assert.equal(lanes('we use low-dash for that', { old: 'low-dash', new: 'Lodash', confidence: 0.95 }).lane, null, 'at or over the floor no lane is needed');
+    // anyone the show has credited is evidence on every episode; all the new words must be one person's name
+    const people = ['Saron Yitbarek', 'Sebastian Markbåge', 'Sophie Alpert'].map((n) => evidenceTokens([n]));
+    assert.equal(lanes('Um, Saranya Barak, we talked a couple episodes ago', { old: 'Saranya Barak,', new: 'Saron Yitbarek,', confidence: 0.65 }, { rules: { people } }).lane, 'evidence');
+    const m = lanes('is by uh Sebastien Marc Boguet. He says', { old: 'Sebastien Marc Boguet.', new: 'Sebastian Markbåge.', confidence: 0.85 }, { rules: { people } });
+    assert.deepEqual([m.ok, m.lane, m.tokens.join(' ')], [true, 'evidence', 'Sebastian Markbåge.']);
+    assert.match(lanes('Um, Saranya Barak, we talked', { old: 'Saranya Barak,', new: 'Saron Yitbarek,', confidence: 0.65 }).why, /below 0.9/, 'not without the people list');
+    assert.match(lanes('Um, Saranya Barak, we talked', { old: 'Saranya Barak,', new: 'Sophie Yitbarek,', confidence: 0.65 }, { rules: { people } }).why, /below 0.9/, 'two people mixed into one name is not evidence');
+    assert.match(lanes('For example, uh, Steve Reichert slash Laser', { old: 'Reichert', new: 'Richert', confidence: 0.6 }, { rules: { people } }).why, /below 0.9/, 'a name nobody has written down still waits for a note');
+    // the sound test knows silent letters: a notes-backed term that sounds like what was heard
+    assert.equal(lanes('the whole field of copyright collections, that is', { old: 'copyright', new: 'copy-on-write', source: 'notes', confidence: 0.7 }, { rules: { notesTokens: evidenceTokens(['Immer is built on copy-on-write collections']) } }).ok, true);
+    assert.match(lanes('the whole field of copyright collections, that is', { old: 'copyright', new: 'copy-on-write', source: 'notes', confidence: 0 }, { rules: { notesTokens: evidenceTokens(['copy-on-write']) } }).why, /under the evidence bar/, 'the model said 0: it stays out');
+    assert.match(lanes('we talked to Mendix about it', { old: 'Mendix', new: 'MobX', confidence: 0.85 }).why, /below 0.9/, 'Mendix and MobX still do not sound alike');
     // evidence is what code finds, not the model's label: Swizec is a seed, the model called it model-knowledge
     assert.equal(lanes('thanks to Swizzitz, see you', { old: 'Swizzitz,', new: 'Swizec,', confidence: 0.65 }).lane, 'evidence');
     // and a seed label does not excuse a low-confidence swap that does not sound like what was said
@@ -620,6 +632,23 @@ describe('stage B/C end to end (fake gateway)', () => {
     const again = await runStageB(legacy.io, { ...lctx, config: { ...lctx.config, dictionary: [{ term: 'Syte' }] } }, { slug: '61', model: 'fake', input: input2 });
     assert.equal(sent2.length, 1); assert.equal(again.doc.replay.from, 'record');
     assert.deepEqual(again.doc.applied.map((e) => e.new), ['Phani Raju.', 'Syte']);
+  });
+  test('the cost estimate uses what the model really wrote, once three runs exist', async () => {
+    const h = harness(); const input = await stageA(h); const ctx = ctxWith(h);
+    const plan = { model: 'fake', ...(await correctionPlan(h.io, ctx, { slug: '61', model: 'fake', input })) };
+    const segs = wordSegments(JSON.parse(await h.io.media.get(plan.v.r2_json_key)));
+    const before = await estimateCorrection(h.io, ctx, plan, segs);
+    assert.equal(before.basis, 'configured'); assert.equal(before.outputTokens, 4000);
+    for (const slug of ['a', 'b', 'c']) {
+      const k = { showId: 'reactpodcast', slug, version: 1, model: 'fake', cacheKey: 'k' };
+      await store.startCorrection(h.io.db, k, 0, h.io.now());
+      await store.finishCorrection(h.io.db, k, { status: 'completed', costUsd: 0.1, inputTokens: 20000, outputTokens: 1000, runMs: 1, applied: 0, rejected: 0, listens: 0, r2Key: 'x' }, h.io.now());
+    }
+    const after = await estimateCorrection(h.io, ctx, plan, segs);
+    assert.equal(after.basis, 'observed (3 runs)');
+    assert.equal(after.outputTokens, Math.ceil(after.inputTokens * 0.05 * 1.5));
+    assert.ok(after.usd < before.usd);
+    assert.deepEqual([...plan.people].sort(), ['Phani Raju', 'chantastic']);
   });
   test('a note fix changes the stage B cache key; the run cap refuses before calling', async () => {
     const h = harness();

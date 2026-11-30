@@ -46,7 +46,8 @@
         "chunks": { "type": "integer" },
         "inputTokens": { "type": "number" },
         "outputTokens": { "type": "number" },
-        "usd": { "type": "number" }
+        "usd": { "type": "number" },
+        "basis": { "type": "string", "description": "Where the output-token figure came from: observed usage of this model, or the configured guess." }
       }
     },
     "usage": { "$ref": "#/$defs/usage" },
@@ -92,7 +93,8 @@
         "validator": { "type": "string" },
         "soundsAlikeMin": { "type": ["number", "null"] },
         "dictionaryMin": { "type": ["number", "null"] },
-        "dictionaryTerms": { "type": "integer", "minimum": 0 }
+        "dictionaryTerms": { "type": "integer", "minimum": 0 },
+        "showPeople": { "type": "integer", "minimum": 0, "description": "How many credited people of the show counted as evidence." }
       }
     },
     "replay": {
