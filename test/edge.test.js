@@ -142,6 +142,18 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
     expect(srtBody).toContain('00:00:06,660 --> 00:00:20,510');
     expect(srtBody).toContain('Sponsor: This episode of React Podcast is brought to you by ReactTraining.com.');
   });
+  test('staged transcript drafts (transcripts/versions/...) send X-Robots-Tag: noindex and are not edge-cached', async () => {
+    const res = await edge('/media/reactpodcast/transcripts/versions/51/2.vtt');
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('text/vtt; charset=utf-8');
+    expect(res.headers.get('x-robots-tag')).toBe('noindex');
+    expect(res.headers.get('cache-control')).toBe('no-cache');
+    expect(await res.text()).toMatch(/^WEBVTT/);
+    const head = await edge('/media/reactpodcast/transcripts/versions/51/2.vtt', { method: 'HEAD' });
+    expect([head.status, head.headers.get('x-robots-tag')]).toEqual([200, 'noindex']);
+    const missing = await edge('/media/reactpodcast/transcripts/versions/51/9.vtt');
+    expect([missing.status, missing.headers.get('x-robots-tag')]).toEqual([404, 'noindex']);
+  });
   test('old transcript HTML paths 301 to the episode anchor', async () => {
     const res = await edge('/episodes/18/transcript');
     expect([res.status, res.headers.get('location')]).toEqual([301, '/episodes/18#transcript']);

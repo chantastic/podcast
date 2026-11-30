@@ -8,6 +8,7 @@ const ROW = (r) => ({
   hasTranscript: !!(r.has_transcript ?? r.transcript_html ?? r.transcript_vtt_key),
   transcriptVttKey: r.transcript_vtt_key ?? null,
   updatedAt: r.updated_at ?? null,
+  transcriptUpdatedAt: r.transcript_updated_at ?? null,
 });
 const LIST_COLS = `e.number, e.guid, e.title, e.pub_date, e.published_at, e.duration, e.duration_seconds, e.slug, e.audio_key, e.audio_type,
   (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript,
@@ -15,7 +16,8 @@ const LIST_COLS = `e.number, e.guid, e.title, e.pub_date, e.published_at, e.dura
 
 export async function listEpisodes(db, showId, { full = false } = {}) {
   const sql = full
-    ? `SELECT e.*, (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript, t.r2_vtt_key AS transcript_vtt_key
+    ? `SELECT e.*, (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript, t.r2_vtt_key AS transcript_vtt_key,
+         t.updated_at AS transcript_updated_at
        FROM episodes e
        LEFT JOIN transcripts t ON t.show_id = e.show_id AND t.slug = e.slug
        WHERE e.show_id = ? ORDER BY e.published_at DESC`

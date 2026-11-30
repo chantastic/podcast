@@ -15,7 +15,7 @@
   "images": { "binding": "IMAGES" },
   // Jobs (src/jobs/) run on demand via POST /_jobs/<name> (secret JOBS_TOKEN). A job that sets a cron must be listed in
   // "triggers": { "crons": [...] } here; none does today.
-  // Deploy timestamp is folded into feed lastBuildDate / Last-Modified (with D1 updated_at).
+  // Version metadata (deploy id/time) is available for logs only; the feed's dates come from content (src/feed.js).
   "version_metadata": { "binding": "CF_VERSION_METADATA" },
   // Persist invocation logs (UA, path, status, conditional request headers) so feed rechecks can be audited.
   "observability": {
