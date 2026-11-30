@@ -4,6 +4,7 @@ import Credits from './Credits.astro';
 import { episodePath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks, metaDescription } from '../site.js';
 import { renderTranscriptHtml, withSeekableTimestamps, hasTranscript } from '../transcripts.js';
 import * as LD from '../structured-data.js';
+import { composeNotes } from '../notes.js';
 const { show, env, e, people = [], sponsors = [], transcript = null } = Astro.props;
 const path = episodePath(e);
 const audio = mediaUrl(env, e.audioKey);
@@ -19,7 +20,7 @@ const transcriptInner = transcript
 <Credits people={people} sponsors={sponsors} />
 <audio id="episode-audio" controls preload="none" src={audio}></audio>
 <p class="meta"><a href={audio} download>Download MP3</a>{showTranscript && <Fragment> · <a href="#transcript">Jump to transcript</a></Fragment>}</p>
-<div class="notes" set:html={canonicalizeLinks(show, e.contentHtml || e.descriptionHtml || '')}></div>
+<div class="notes" set:html={canonicalizeLinks(show, composeNotes(show, e.contentHtml || e.descriptionHtml || '', { people, sponsors }))}></div>
 {showTranscript && <Fragment>
 <h2 id="transcript">Transcript</h2>
 <div set:html={transcriptInner}></div>

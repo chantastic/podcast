@@ -65,3 +65,28 @@ export async function getSponsor(db, showId, slug) {
   if (!results.length) return null;
   return { ...s, episodes: results };
 }
+
+// Map guid -> { people: [{ slug, name, role, links, profileLinks }], sponsors: [{ slug, name, url, cta, cta_url }] }
+// for rendering notes from entities (src/notes.js). One episode when `guid` is given, else the whole show (feed).
+export async function notesEntities(db, showId, guid = null) {
+  const where = guid ? 'AND ep.episode_guid = ?' : '';
+  const args = guid ? [showId, guid] : [showId];
+  const [{ results: rel }, { results: links }, { results: prof }, { results: spons }] = await Promise.all([
+    db.prepare(`SELECT ep.episode_guid AS guid, p.slug, p.name, ep.role FROM episode_people ep JOIN people p ON p.slug = ep.person_slug
+      WHERE ep.show_id = ? ${where} ORDER BY ep.episode_guid, ep.position, p.name`).bind(...args).all(),
+    db.prepare(`SELECT l.person_slug, l.kind, l.url FROM person_links l WHERE l.person_slug IN
+      (SELECT ep.person_slug FROM episode_people ep WHERE ep.show_id = ? ${where})`).bind(...args).all(),
+    db.prepare(`SELECT l.person_slug, l.url, l.label FROM person_profile_links l WHERE l.person_slug IN
+      (SELECT ep.person_slug FROM episode_people ep WHERE ep.show_id = ? ${where}) ORDER BY l.person_slug, l.position, l.label`).bind(...args).all(),
+    db.prepare(`SELECT es.episode_guid AS guid, s.slug, s.name, s.url, s.cta, s.cta_url FROM episode_sponsors es JOIN sponsors s ON s.slug = es.sponsor_slug
+      WHERE es.show_id = ? ${where.replace('ep.', 'es.')} ORDER BY es.episode_guid, es.position, s.name`).bind(...args).all(),
+  ]);
+  const linkMap = {}, profMap = {};
+  for (const l of links) (linkMap[l.person_slug] ||= {})[l.kind] = l.url;
+  for (const l of prof) (profMap[l.person_slug] ||= []).push({ url: l.url, label: l.label });
+  const out = new Map();
+  const at = (g) => out.get(g) || out.set(g, { people: [], sponsors: [] }).get(g);
+  for (const r of rel) at(r.guid).people.push({ slug: r.slug, name: r.name, role: r.role, links: linkMap[r.slug] || {}, profileLinks: profMap[r.slug] || [] });
+  for (const s of spons) { const { guid: g, ...rest } = s; at(g).sponsors.push(rest); }
+  return out;
+}
