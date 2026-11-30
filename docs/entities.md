@@ -81,18 +81,29 @@ Everything the script could not decide is listed under `review` in entities.json
 
 ## Person photos and `podcast:person` (PR D)
 
-Every feed item lists its people as Podcasting 2.0 `<podcast:person role="host|guest" href="https://chantastic.fm/people/<slug>" img="…">Name</podcast:person>`, hosts first, after the transcript tags. Episode pages' JSON-LD Person nodes carry `sameAs` (the person's website, X and GitHub links, plus profile links on person pages) and `image`.
+Every feed item lists its people as Podcasting 2.0 `<podcast:person role="host|guest" href="https://chantastic.fm/people/<slug>" img="…">Name</podcast:person>`, hosts first, after the transcript tags. Episode pages' JSON-LD Person nodes carry `sameAs` (website, X, GitHub; plus profile links on person pages) and `image`.
 
-Photos live in `data/reactpodcast/person-photos.json` and are copied into `entities.json` as `person.image` by `scripts/extract-entities.py`:
+**Every photo is our own R2 copy** (`reactpodcast-media`, key `reactpodcast/people/<slug>.jpg`, 400×400 JPEG), served from `/media/…`; nothing is hotlinked. Sources, from the person's own linked profiles only, never by search:
 
-- **GitHub linked** → hotlinked: `https://avatars.githubusercontent.com/u/<id>?v=4` (keyed by account id, so it survives renames). Never copied to R2.
-- **No usable GitHub** (gone, org account, or identicon) → the X avatar via `https://unavatar.io/x/<handle>?fallback=false`, resized to 400×400 JPEG and stored in R2 `reactpodcast-media` at `reactpodcast/people/<slug>.jpg` (`image.key`).
-- **Nothing reliable** → no `image`; the tag has no `img`. Photos are never guessed.
+1. **X first** (avatars there change more often), unless it is the default/blank avatar, the account is gone, or a human excluded it (e.g. a reused handle).
+2. **GitHub fallback**, unless it is an organisation or a generated identicon.
+3. Otherwise no photo, and the tag has no `img`.
 
-`scripts/fetch-person-photos.py` builds the candidates, a manifest with flags (name mismatches, identicons, duplicates), and the 400px copies; a contact sheet is reviewed by Chan before anything ships.
+Data: `data/reactpodcast/person-photos.json` → `{ key, source, exclude? }` per person → `extract-entities.py` copies it into `entities.json` as `person.image` (`key`, `source`) and `person.photoExclude` → `seed-entities.py` → D1 `people.image_key`, `image_source`, `image_exclude` (`migrations/0006_person_images.sql`).
 
-D1: `migrations/0006_person_images.sql` adds nullable `people.image_url`, `image_key`, `image_source`; `scripts/seed-entities.py` fills them (only where empty unless `--replace`).
+**Choosing / reviewing photos** (new people, or a full re-check): look up the X profiles (X API users lookup, saved as JSON) and run
 
-Deploy order: upload the R2 copies → apply 0006 → seed the image columns → merge and deploy.
+```
+python3 scripts/fetch-person-photos.py reactpodcast /workspace/reactpodcast-archive/people-photos \
+  --x-profiles /workspace/reactpodcast-archive/people-photos/x-profiles-<date>.json [--exclude <slug>:x ...] [--print-upload]
+python3 /workspace/reactpodcast-archive/people-photos/contact-sheet.py
+python3 scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/episodes.json
+```
 
-`extract-entities.py` now reads credit links from the pre-PR-C notes (stored notes no longer hold them): `scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/episodes.json`. It refuses stripped notes.
+It is re-runnable: it rewrites `person-photos.json`, keeps earlier `exclude` decisions, writes the 400px copies and a manifest with flags (X/GitHub name mismatch, X account created after the person's last episode = possible reused handle, low resolution, duplicates). Without `--x-profiles` it uses unavatar.io (free tier: 25 lookups/day). Review the contact sheet, then upload (`--print-upload` prints the `wrangler r2 object put` commands) and seed D1.
+
+**Keeping photos fresh**: the `person-photos` scheduled job (`src/jobs/person-photos.js`, see `docs/jobs.md`) re-fetches every reviewed photo with the same rules and never replaces a photo with a blank one. It writes only R2 (never D1, so feed dates don't move).
+
+Deploy order: upload the R2 copies → back up D1 → apply 0006 → seed the image columns → merge and deploy.
+
+`extract-entities.py` reads credit links from the pre-PR-C notes (stored notes no longer hold them): `scripts/extract-entities.py reactpodcast git:a95f085:data/reactpodcast/episodes.json`. It refuses stripped notes.

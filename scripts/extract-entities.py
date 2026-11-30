@@ -258,14 +258,16 @@ for slug, s in sponsors.items():
 for x in ov.get('notSponsors', []):
     review.append({'kind': 'sponsor', 'episode': x['episode'], 'text': f'not recorded as a sponsor: {x["text"]} ({x["why"]})'})
 
-# person photos (data/<show>/person-photos.json): { url } hotlinked or { key } in the show's R2 media, + source
+# person photos (data/<show>/person-photos.json): { key } of the R2 copy in the show's media + source profile;
+# exclude = linked profiles a human ruled out as photo sources (e.g. a reused X handle), honoured by the refresh job
 photos = json.load(open(D / 'person-photos.json'))['people'] if (D / 'person-photos.json').exists() else {}
 out = {
     'source': {'archive': str(notes_path), 'guests': f'data/{show}/guests.json', 'overrides': f'data/{show}/entities-overrides.json'},
     'people': [{'slug': s, 'name': p['name'], 'aliases': sorted(p['aliases']),
                 'links': {k: v[1] for k, v in sorted(links.get(s, {}).items())},
                 **({'profileLinks': ov['profileLinks'][s]} if ov.get('profileLinks', {}).get(s) else {}),
-                **({'image': photos[s]} if s in photos else {})} for s, p in sorted(people.items())],
+                **({'image': {k: photos[s][k] for k in ('key', 'source')}} if photos.get(s, {}).get('key') else {}),
+                **({'photoExclude': photos[s]['exclude']} if photos.get(s, {}).get('exclude') else {})} for s, p in sorted(people.items())],
     'episodePeople': rels,
     'sponsors': sorted(sponsors.values(), key=lambda s: s['slug']),
     'episodeSponsors': srels,

@@ -101,15 +101,15 @@ describe('page shapes', () => {
     expect(node(b, 'Person')).toEqual({
       '@type': 'Person', '@id': `${O}/people/chantastic#person`, name: 'chantastic', url: `${O}/people/chantastic`,
       sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic', 'https://egghead.io/instructors/michael-chan?af=1x80ad'],
-      image: 'https://avatars.githubusercontent.com/u/658360?v=4', mainEntityOfPage: { '@id': `${O}/people/chantastic` },
+      image: 'https://chantastic.fm/media/reactpodcast/people/chantastic.jpg', mainEntityOfPage: { '@id': `${O}/people/chantastic` },
     });
     expect(node(b, 'ProfilePage')).toMatchObject({ mainEntity: { '@id': `${O}/people/chantastic#person` } });
   });
 
-  test('episode: each credited person carries sameAs and their photo (hotlinked GitHub, or our R2 copy)', async () => {
+  test('episode: each credited person carries sameAs and their photo (always our R2 copy)', async () => {
     const g = (await ld(EpisodePage, '/episodes/52'))['@graph'].filter((n) => n['@type'] === 'Person');
     expect(g.find((p) => p.name === 'chantastic')).toEqual({ '@type': 'Person', '@id': `${O}/people/chantastic#person`, name: 'chantastic', url: `${O}/people/chantastic`,
-      sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic'], image: 'https://avatars.githubusercontent.com/u/658360?v=4' });
+      sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic'], image: 'https://chantastic.fm/media/reactpodcast/people/chantastic.jpg' });
     expect(g.find((p) => p.name === 'Sophia Shoemaker')).toMatchObject({ sameAs: ['https://twitter.com/wisecobbler'], image: 'https://chantastic.fm/media/reactpodcast/people/sophia-shoemaker.jpg' });
     const none = (await ld(EpisodePage, '/episodes/54'))['@graph'].find((n) => n.name === 'Aaron Cannon');
     expect(none.image).toBeUndefined();

@@ -75,24 +75,31 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
+        "key",
         "source"
       ],
-      "description": "Photo from the person's own linked profile (PR D): url = hotlinked GitHub avatar, or key = R2 copy in the show's media (people without GitHub). source = the profile it came from. Exactly one of url / key.",
+      "description": "The person's photo: key = our R2 copy in the show's media (400x400 JPEG; no hotlinking), source = the linked profile (X first, GitHub fallback) it came from.",
       "properties": {
-        "url": {
-          "type": "string",
-          "pattern": "^https://avatars\\.githubusercontent\\.com/u/[0-9]+\\?v=4$"
-        },
         "key": {
           "type": "string",
           "pattern": "^[a-z0-9-]+/people/[a-z0-9-]+\\.jpg$"
         },
         "source": {
-          "$ref": "defs.schema.json#/$defs/httpsUrl"
+          "type": "string",
+          "pattern": "^https://(x\\.com|github\\.com)/[A-Za-z0-9_-]+$"
         }
+      }
+    },
+    "photoExclude": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "x",
+          "github"
+        ]
       },
-      "minProperties": 2,
-      "maxProperties": 2
+      "description": "Linked profiles a human ruled out as photo sources (e.g. a reused X handle); the refresh job skips them."
     }
   }
 }

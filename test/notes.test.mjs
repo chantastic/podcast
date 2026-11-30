@@ -216,5 +216,5 @@ test('0005 triggers move episodes.updated_at only for episodes that render the c
 test('0006 only adds nullable people.image_* columns', () => {
   const sql = readFileSync(new URL('migrations/0006_person_images.sql', root), 'utf8').replace(/--.*$/gm, '');
   const stmts = sql.split(';').map((x) => x.trim()).filter(Boolean);
-  assert.deepEqual(stmts, ['ALTER TABLE people ADD COLUMN image_url TEXT', 'ALTER TABLE people ADD COLUMN image_key TEXT', 'ALTER TABLE people ADD COLUMN image_source TEXT']);
+  assert.deepEqual(stmts, ['ALTER TABLE people ADD COLUMN image_key TEXT', 'ALTER TABLE people ADD COLUMN image_source TEXT', 'ALTER TABLE people ADD COLUMN image_exclude TEXT']);
 });

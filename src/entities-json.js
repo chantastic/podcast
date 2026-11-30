@@ -1,5 +1,5 @@
 // Same shape as notesEntities (src/entities.js), built from data/<show>/entities.json instead of D1:
-// Map guid -> { people: [{ slug, name, role, links, imageUrl, imageKey }], sponsors: [{ slug, name, url, cta, cta_url }] }.
+// Map guid -> { people: [{ slug, name, role, links, imageKey }], sponsors: [{ slug, name, url, cta, cta_url }] }.
 // For offline feed builds (scripts/build-feed.mjs) and tests.
 export function entitiesFromJson(ent) {
   const people = new Map(ent.people.map((p) => [p.slug, p]));
@@ -8,7 +8,7 @@ export function entitiesFromJson(ent) {
   const at = (g) => out.get(g) || out.set(g, { people: [], sponsors: [] }).get(g);
   for (const r of [...ent.episodePeople].sort((a, b) => a.position - b.position)) {
     const p = people.get(r.person);
-    at(r.guid).people.push({ slug: p.slug, name: p.name, role: r.role, links: p.links || {}, imageUrl: p.image?.url ?? null, imageKey: p.image?.key ?? null });
+    at(r.guid).people.push({ slug: p.slug, name: p.name, role: r.role, links: p.links || {}, imageKey: p.image?.key ?? null });
   }
   for (const r of [...ent.episodeSponsors].sort((a, b) => a.position - b.position)) {
     const s = sponsors.get(r.sponsor);

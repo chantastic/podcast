@@ -3,8 +3,8 @@ export const mediaUrl = (env, key) => `${env.mediaOrigin}/${key.split('/').map(e
 export const episodePath = (ep) => `/episodes/${ep.slug}`;
 export const episodeUrl = (env, ep) => `${env.siteOrigin}${episodePath(ep)}`;
 export const feedUrl = (show, env) => `${env.siteOrigin}${show.feedPath}`;
-// A person's photo: hotlinked (image_url, their GitHub avatar) or our R2 copy (image_key). null when none.
-export const personImageUrl = (env, p) => p?.imageUrl || (p?.imageKey ? mediaUrl(env, p.imageKey) : null);
+// A person's photo: always our R2 copy (image_key, refreshed by src/jobs/person-photos.js). null when none.
+export const personImageUrl = (env, p) => (p?.imageKey ? mediaUrl(env, p.imageKey) : null);
 export const imageUrl = (show, env, ep) => mediaUrl(env, (ep && ep.imageKey) || show.image.key);
 // Absolute links to a show's old hostnames (show.legacyHosts) inside show notes point at the canonical
 // production origin instead. Paths are kept, so legacy paths resolve through the redirect table.

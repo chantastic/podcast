@@ -228,12 +228,13 @@ test('every item credits its people as podcast:person (hosts, then guests) with 
   for (const it of items) assert.ok(it.includes('<podcast:person '), 'each item has person tags');
   const ep1 = items.find((it) => it.includes('<itunes:episode>1</itunes:episode>'));
   assert.deepEqual([...ep1.matchAll(/<podcast:person [^\n]*/g)].map((m) => m[0]), [
-    '<podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://avatars.githubusercontent.com/u/92839?v=4">Michael Jackson</podcast:person>',
-    '<podcast:person role="guest" href="https://chantastic.fm/people/nicolas-gallagher" img="https://avatars.githubusercontent.com/u/239676?v=4">Nicolas Gallagher</podcast:person>',
+    '<podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>',
+    '<podcast:person role="guest" href="https://chantastic.fm/people/nicolas-gallagher" img="https://chantastic.fm/media/reactpodcast/people/nicolas-gallagher.jpg">Nicolas Gallagher</podcast:person>',
   ]);
   const ep54 = items.find((it) => it.includes('<itunes:episode>54</itunes:episode>'));
   assert.match(ep54, /<podcast:person role="guest" href="https:\/\/chantastic\.fm\/people\/aaron-cannon">Aaron Cannon<\/podcast:person>/, 'no photo, no img');
   const ep52 = items.find((it) => it.includes('<itunes:episode>52</itunes:episode>'));
   assert.match(ep52, /img="https:\/\/chantastic\.fm\/media\/reactpodcast\/people\/sophia-shoemaker\.jpg">Sophia Shoemaker</);
   for (const m of xml.matchAll(/<podcast:person role="([^"]+)"/g)) assert.ok(['host', 'guest'].includes(m[1]));
+  for (const m of xml.matchAll(/<podcast:person [^>]*img="([^"]+)"/g)) assert.match(m[1], /^https:\/\/chantastic\.fm\/media\/reactpodcast\/people\/[a-z0-9-]+\.jpg$/, 'every photo is our R2 copy, never hotlinked');
 });
