@@ -1,0 +1,355 @@
+{
+ "stage": "B",
+ "slug": "123",
+ "version": 1,
+ "stageA": {
+  "providerId": "7ea8aa9b-2bfd-484d-9b1c-a8e9acbfdc4c",
+  "fingerprint": "a21c548e98d8b535bbfb8ce3dad9716ccf4de7c71374738cbf961b6446bbd91b",
+  "r2": "reactpodcast/transcripts/versions/123/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "955edf2aac2ffb962d17e5037f906994a78ec0d60eb66e91abe9c6c830c8e965",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Cassidy Williams",
+  "Cassidy's Newsletter",
+  "Remotely Interesting Podcast",
+  "Jamstack Explorers",
+  "Retool",
+  "Honeybadger",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 123: Cassidy Williams on Dreams and Disasters in 2020\n\nEpisode notes:\nFeaturing\nCassidy Williams — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nDiscord\nJoin the discussion in Discord 🎉🎊🥳\nListeners of React Podcast are chatting on Discord!\nJoin us Thursday at 10am CT for a friendly chat with Cassidy Williams.\nIt's fun, interactive and all are welcome!\nLinks\nCassidy's Newsletter\n40: Lift as you Climb with Cassidy Williams\nGo: On the Go! — A travel-sized, handmade Go set for Make 100!\nRemotely Interesting Podcast by Netlify 008: Pandemic Pair and Mob Programming\nJamstack Explorers learning platform\nSponsors\nRetool\nBuild internal tools, remarkably fast, with Retool. Connect to anything with an API, drag and drop React components, and write JS anywhere. retool.com/reactpodcast\nHoneybadger\nWhen errors make it all the way to a user, you want Honeybadger monitoring at your back. honeybadger.io\n\nDescription:\nThey say hindsight is 2020. And at the end of the year 2020, it sure feels hard to disagree.\nCassidy Williams opens up about her grand visions for 2020, the challenges she encountered this year, and how the effect they had on her job and Make 100 Kickstarter project Go on the Go. She shares what skills and habits were important in navigating these surprises and how to share your reach with others.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25780,
+  "outputTokens": 2927,
+  "usd": 0.1617,
+  "basis": "observed (23 runs)"
+ },
+ "usage": {
+  "input": 35330,
+  "output": 1832,
+  "cacheRead": 0
+ },
+ "costUsd": 0.178,
+ "runMs": 34046,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "6071e81d-b2f3-4adc-b5af-bb9558a4a6de",
+   "ms": 5971,
+   "usage": {
+    "input": 7534,
+    "output": 394,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "7636d2ff-b481-424d-9204-8d8bdf2b7a59",
+   "ms": 4564,
+   "usage": {
+    "input": 7738,
+    "output": 279,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "1bf2afe9-58d9-4dab-96a8-36f11e12e78c",
+   "ms": 4320,
+   "usage": {
+    "input": 8488,
+    "output": 264,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "84611560-e88b-4d7a-83c3-93f44a753291",
+   "ms": 7308,
+   "usage": {
+    "input": 8716,
+    "output": 526,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "28409538-c6b4-44d8-b5b6-97ca3ce21471",
+   "ms": 6003,
+   "usage": {
+    "input": 2854,
+    "output": 369,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 57380,
+   "speaker": "chantastic",
+   "old": "Maker",
+   "new": "Make",
+   "source": "notes",
+   "reason": "The episode notes name the Kickstarter project as Make 100.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 116,
+   "replaced": [
+    "Maker"
+   ],
+   "tokens": [
+    "Make"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic, and you're invited to my one-time-a-year event, React Holiday. Yes, it's already the middle of December, but it's not too late. You can still get all 25 React-related tips into your inbox. This year's focus is non-React skills that support great React development, JavaScript, JSX, and even HTML. Sign up for the daily newsletter to get all 25 tips at react.holiday. That's react.holiday. Now, cue the music. They say hindsight is 20/20, and at the end of 2020, it feels hard to disagree. Today, the incomparable, inimitable Cassidy Williams opens up about her grand visions for 2020, the challenges she found, and the effect they had on her job and Maker 100 Kickstarter project, Go on the Go. She shares what skills and habits were most important in navigating these surprises and how to share your reach with others. Thanks to our sponsors this week, Retool and Honeybadger. Retool helps you build internal tools remarkably fast. If you wanna know how fast, go right now to retool.com/reactpodcast. Now, you probably have experience with internal tools, and I'm guessing that experience very bad. Polished internal tools don't seem like a high priority, which is a real shame because internal tools are where you fix business problems, delight customers with fantastic support, and avoid those pesky requests to just change this field in the database. Your internal tools don't have to win awards, but they should be good, complete, reliable, and fast to build. This is where Retool comes in. With Retool, you get all of this. Retool is a drag-and-drop interface creator for engineers. It empowers you to build the internal tools you need in hours, not days, and gets you back to diligently obsessing over public customer-facing features. Connect Retool directly to an API or database, then drag the resulting elements right onto the canvas. You can use SQL to set up queries, and JavaScript works just about anywhere. It's brilliant. To get started, visit retool.com/reactpodcast. Retool is the fastest way to build internal tools. Now let's talk about bugs. You ship code with bugs and errors all the time. Don't worry, I do it too. Oftentimes errors get caught by automations or QA tests, but sometimes they don't. When you push code with errors and those errors make it all the way to the user, you want Honeybadger at your back. Honeybadger monitors and sends alerts in real time, providing the context you need to quickly identify and eradicate errors in your day-to-day deployments. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, and cron monitoring into a single, easy-to-use platform. And Honeybadger doesn't just have your back, it also alerts you when external services fall over or background jobs fail. Get 30% off of Honeybadger for 6 months by mentioning React Podcast at signup. There's no credit card required, just visit honeybadger.io. And while you're there, you'll find the story of Star, Josh, and Ben, the bootstrappers behind Honeybadger, and why Self-funding means your interests are always number one. Check them out at honeybadger.io. Cassidy Williams, welcome back to React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "Maker"
+    ],
+    "newWords": [
+     "Make"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 51,
+   "ms": 1491420,
+   "speaker": "Cassidy Williams",
+   "old": "Skully",
+   "new": "Scully",
+   "source": "model-knowledge",
+   "reason": "Scully is the well-known static site generator for Angular.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "Skully"
+   ],
+   "tokens": [
+    "Scully"
+   ],
+   "segmentBefore": "Um the yeah, the Skully team, which is a static site generator for Angular, basically go from the ground up because of her work directly. And and and my coworker Phil, he's amazing at case studies. Like, everybody has all of these different things that they're really, really good at, and uh the team trusts you to do your best work. And and granted, there are some team assignments where we have to do them, and it's not all parties all the time. It's it's stressful sometimes. Um, but with that level of trust, everything has seemed natural because we're doing what interests us and what we think is the best for the team and for the company.",
+   "overCorrection": {
+    "oldWords": [
+     "Skully"
+    ],
+    "newWords": [
+     "Scully"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 133,
+   "ms": 3293951,
+   "speaker": "Cassidy Williams",
+   "old": "@cassido",
+   "new": "@cassidoo",
+   "source": "model-knowledge",
+   "reason": "Cassidy Williams' well-known handle is cassidoo.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 1,
+   "replaced": [
+    "@cassido"
+   ],
+   "tokens": [
+    "@cassidoo"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, @cassido is my handle for everything. C-A-S-S-I-D-O. You can Google Cassidy Williams and you'll see both myself and a Scooby-Doo character, and I am not the Scooby-Doo character. So you can you can look that up. Um and my website is cassiedew.co, which links to pretty much everything. I'm it's I'm in one of those phases now where I'm deciding if I should redo my whole website. You know, those that last like several months and then you change a font and that's it. But anyway, I'm I'm currently in one of those those phases. So maybe more will be coming soon. But anyway, that's that's how you find me.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 133,
+   "ms": 3309311,
+   "speaker": "Cassidy Williams",
+   "old": "cassiedew.co,",
+   "new": "cassidoo.co,",
+   "source": "model-knowledge",
+   "reason": "Her website domain is cassidoo.co.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 42,
+   "replaced": [
+    "cassiedew.co,"
+   ],
+   "tokens": [
+    "cassidoo.co,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, @cassidoo is my handle for everything. C-A-S-S-I-D-O. You can Google Cassidy Williams and you'll see both myself and a Scooby-Doo character, and I am not the Scooby-Doo character. So you can you can look that up. Um and my website is cassiedew.co, which links to pretty much everything. I'm it's I'm in one of those phases now where I'm deciding if I should redo my whole website. You know, those that last like several months and then you change a font and that's it. But anyway, I'm I'm currently in one of those those phases. So maybe more will be coming soon. But anyway, that's that's how you find me.",
+   "overCorrection": {
+    "oldWords": [
+     "cassiedew.co,"
+    ],
+    "newWords": [
+     "cassidoo.co,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 144,
+   "ms": 3461338,
+   "speaker": "chantastic",
+   "old": "with Chantastic",
+   "new": "with chantastic",
+   "source": "seed",
+   "reason": "Host name is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 59,
+   "replaced": [
+    "with",
+    "Chantastic"
+   ],
+   "tokens": [
+    "with",
+    "chantastic"
+   ],
+   "segmentBefore": "Before you go, join us in Discord. Each week we have a new episode party and listen all the way through the episode together. It's super fun and our guests often stop by for a chat. Find a link to our Discord in the description of this episode or Twitter account. This has been episode 123 of React Podcast with Chantastic and Cassidy Williams. You can find a transcript, links, and show notes at reactpodcast.com/123. Thanks to our sponsors Retool and Honeybadger. Build internal tools remarkably fast with Retool. Visit retool.com/reactpodcast to see just how much time you could be saving, how much more support tickets you could say yes to if you just used Retool to do it. Visit retool.com/reactpodcast to get started. Retool is the fastest way to build internal tools. When your deployments go sideways, you want Honeybadger at your back. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, cron monitoring, external service, and job monitoring all into a single, easy-to-use platform. Give Honeybadger a try today. Visit honeybadger.io, mention React Podcast at signup, and get 30% off for 6 months. Again, that's honeybadger.io. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right, and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 60,
+   "speaker": "chantastic",
+   "old": "Star,",
+   "new": "Starr,",
+   "source": "model-knowledge",
+   "reason": "Honeybadger co-founder Starr Horne spells his name Starr.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 3,
+   "segment": 133,
+   "ms": 3293760,
+   "speaker": "Cassidy Williams",
+   "old": "C-A-S-S-I-D-O.",
+   "new": "C-A-S-S-I-D-O-O.",
+   "source": "model-knowledge",
+   "reason": "Spelling of her handle cassidoo has two O's at the end.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "d22f9ceebf",
+   "segment": 96,
+   "ms": 2339110,
+   "time": "00:38:59",
+   "speaker": "chantastic",
+   "words": "Michael Kneprath",
+   "note": "Listener name from Discord; spelling not confirmed by notes or seeds.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "53f370a256",
+   "segment": 76,
+   "ms": 1994436,
+   "time": "00:33:14",
+   "speaker": "chantastic",
+   "words": "ThatAndyBrown",
+   "note": "Listener handle; check the spelling and casing against the recording.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6207d7cc77",
+   "segment": 104,
+   "ms": 2613460,
+   "time": "00:43:33",
+   "speaker": "chantastic",
+   "words": "AJC Web Dev",
+   "note": "Likely the handle ajcwebdev; left as spoken.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d4d9b80b08",
+   "segment": 144,
+   "ms": 3508322,
+   "time": "00:58:28",
+   "speaker": "chantastic",
+   "words": "external service,",
+   "note": "Low-confidence word in Honeybadger ad read; the intended phrase is unclear, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d30edbd880",
+   "segment": 144,
+   "ms": 3550630,
+   "time": "00:59:10",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:10:48.960Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

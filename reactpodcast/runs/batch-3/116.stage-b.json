@@ -1,0 +1,292 @@
+{
+ "stage": "B",
+ "slug": "116",
+ "version": 1,
+ "stageA": {
+  "providerId": "281ce351-3c08-4b41-861d-a2b5abf8d1df",
+  "fingerprint": "14962be1613456aad71fef78da764500a5f79389b00e4d65339602b59d403e49",
+  "r2": "reactpodcast/transcripts/versions/116/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "cc67706155f49fac968df5cbd87fd2851357693a7a9cdf0d20ba05bb3a393b54",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Marcy Sutton",
+  "Front-End Accessibility Masterclass",
+  "Fable",
+  "AWS Amplify",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 116: Marcy Sutton on Accessibility and Fighting for Work You Believe In\n\nEpisode notes:\nNews!\nMarcy's doing a workshop!\nDon't miss Front-End Accessibility Masterclass November 6th with Smashing.\nDiscord\nJoin the discussion Discord 🎉🎊🥳\nListeners of React Podcast are chatting on Discord!\nJoin us Thursdays at 10am CT for a friendly chat thru the latest episode.\nIt's fun, interactive and all are welcome!\nFeaturing\nMarcy Sutton — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nFront-End Accessibility Masterclass with Marcy Sutton on November 6th with Smashing\nWeb Accessibility resources — curated list of Marcy's favorite accessibility tools, books, and resources\nFable — Test accessibility with real people, online\nAccessWorks by Knowbility — Connect businesses to users with disabilities\n#ally , #accessibility hashtags on Twitter\nSponsors\nAWS Amplify\nAWS Amplify is the fastest, easiest way to build web and mobile apps that scale. aws.amazon.com/amplify\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nMarcy Sutton cares about the humans trying to use your site.\nIn this episode Marcy illuminates the value of accessibility on the web, her favorite tools and services, and the necessity to \"shift left\" — ensuring that accessibility becomes a discussion at the planning phase instead of on \"nice to have\" at the development phase.\nMarcy shares killer strategies for doing work you believe in, even when your job makes it hard.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21949,
+  "outputTokens": 2269,
+  "usd": 0.1332,
+  "basis": "observed (29 runs)"
+ },
+ "usage": {
+  "input": 29075,
+  "output": 1575,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1478,
+ "runMs": 30390,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "8c82b481-ab96-4238-9e0b-c5258df1b13f",
+   "ms": 7131,
+   "usage": {
+    "input": 6949,
+    "output": 476,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "ddc0621e-1b32-431b-80d3-592ea0082509",
+   "ms": 4071,
+   "usage": {
+    "input": 8244,
+    "output": 228,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "2b3bd0aa-2211-4ec8-bec1-cd3c5268a33e",
+   "ms": 6691,
+   "usage": {
+    "input": 7119,
+    "output": 464,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "342ae095-10c7-48b4-a4a2-0eb8b57b9ce2",
+   "ms": 6530,
+   "usage": {
+    "input": 6763,
+    "output": 407,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 425922,
+   "speaker": "Marcy Sutton",
+   "old": "Mack",
+   "new": "Mac",
+   "source": "model-knowledge",
+   "reason": "The designer who redesigned a11yproject.com is Tatiana Mac.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "Mack"
+   ],
+   "tokens": [
+    "Mac"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. I wish there were more examples. Um, I catalog them on my blog, Accessibility Wins. Uh, sort of have fits and starts of finding content to go on there. But, um, the Accessibility Project, or a11yproject.com, I think is probably my most recent shining example. Um, Tatiana Mack worked to design it, and they they redid it all, and it's like bold design and gorgeous and accessible. And so that's a good example. Um, I really liked, in terms of, you know, intricate mechanics and JavaScript heavier, stuff. There was a an application called Learn from Blackboard, like a higher education site. I haven't seen it in the last 2 years, maybe. I I did work on it for a little bit, and that was really cool to see how they handled focus management. And it had all these layers that would come in, which- I mean, all right, that design decision had been made. How can we make it the most accessible? Um, I thought they actually did it pretty well, and I got to take something that was already had quite a bit of accessibility and then add things and take it to that next level. So I want to see more applications like that. Like, yes, simplifying is great. Like, it's easier to get accessibility right. But not every site is going to be a simple content site. Like, there are going to be interactive web applications that need to be accessible. And so that's really where my passion is, is like showing up to this space, like knowing it's- JavaScript's not going away. So, how can we make this the best it can be? And I think that's kind of the tension that I'm always- my internal battle is like this drive to simplify. But then, I don't know, we want to make the complex experiences accessible too. Um, so, yeah, that's really where what I'm trying to do is get that message heard by developers who are creating these interactive, you know, complex web applications. That's the stuff I really want to see. Become more accessible.",
+   "overCorrection": {
+    "oldWords": [
+     "Mack"
+    ],
+    "newWords": [
+     "Mac"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 27,
+   "ms": 1524810,
+   "speaker": "Marcy Sutton",
+   "old": "Access Works",
+   "new": "AccessWorks",
+   "source": "notes",
+   "reason": "The episode notes name the service 'AccessWorks by Knowbility', so the recogniser split this name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 144,
+   "replaced": [
+    "Access",
+    "Works"
+   ],
+   "tokens": [
+    "AccessWorks"
+   ],
+   "segmentBefore": "But like, that's not the real world. That's not how people use the thing and watching someone with a disability struggle to use it, like, ah, I mean, I don't know who that wouldn't affect. So I think if you're really struggling to get buy-in, um, finding feedback from people who are struggling to use it, uh, especially like video of someone trying to use a screen reader, have someone come into the office. I mean, maybe, you know, not around COVID time, but actually exposing team members to the reality of what that experience is like. That's probably the the most transformative thing that you could do. Um, and there's groups that you can work with. Like uh there's a startup out of Toronto called Fable. I worked with them to do some research on client-side routing and accessibility. There's another group called Access Works from Knowbility. And there might be something local to, you know, to your area. But those are groups that you can engage with to to pay for user tests. Like, you know, users testing your product or, you know, prototypes, designs, like they can review all kinds of things. And you get video assets out of it that you could then share with leadership and other team members. And that could potentially move the needle. Like, especially the- I've hit some really big egos where they're like, well, my vision's fine, you know. I-",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 56,
+   "ms": 1851570,
+   "speaker": "chantastic",
+   "old": "Fabled",
+   "new": "Fable",
+   "source": "seed",
+   "reason": "The organisation Marcy mentioned is Fable, which runs accessibility testing with real people.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 51,
+   "replaced": [
+    "Fabled"
+   ],
+   "tokens": [
+    "Fable"
+   ],
+   "segmentBefore": "And I find that like a really interesting strategy because I think that, you know, I guess even in terms of visibility, like this is often a problem that is not visible to abled people and making that visible and kind of finding opportunities, working with organizations like you'd mentioned, um, Fabled or um, Access Works from Knowbility. Um, to actually bring those stories into the product work is so important and kind of making that, that problem and that challenge bigger than just, oh, a bunch of, you know, invisible people to this organization, you know, may or may not have a problem.",
+   "overCorrection": {
+    "oldWords": [
+     "Fabled"
+    ],
+    "newWords": [
+     "Fable"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 56,
+   "ms": 1853570,
+   "speaker": "chantastic",
+   "old": "Access Works",
+   "new": "AccessWorks",
+   "source": "notes",
+   "reason": "The Knowbility service is named AccessWorks, so the split name is rejoined.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 54,
+   "replaced": [
+    "Access",
+    "Works"
+   ],
+   "tokens": [
+    "AccessWorks"
+   ],
+   "segmentBefore": "And I find that like a really interesting strategy because I think that, you know, I guess even in terms of visibility, like this is often a problem that is not visible to abled people and making that visible and kind of finding opportunities, working with organizations like you'd mentioned, um, Fable or um, Access Works from Knowbility. Um, to actually bring those stories into the product work is so important and kind of making that, that problem and that challenge bigger than just, oh, a bunch of, you know, invisible people to this organization, you know, may or may not have a problem.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 87,
+   "ms": 3098730,
+   "speaker": "Marcy Sutton",
+   "old": "marcsutton.com.",
+   "new": "marcysutton.com.",
+   "source": "model-knowledge",
+   "reason": "Marcy Sutton's website domain is marcysutton.com, matching her @MarcySutton handle.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "marcsutton.com."
+   ],
+   "tokens": [
+    "marcysutton.com."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yes. So, you can follow me on Twitter. It's @MarcySutton. And my website is marcsutton.com. I've started writing more regularly, which is exciting now that I have a bit more time on my hands. So, yeah, there will be lots of topics coming there. Um, I'm also in talks with Egghead to be producing producing some more learning uh resources for testing and accessibility. So, I have lots of stuff coming. Um, I also just added a mailing list on my website. Um, you can, you know, subscribe for updates if that's the kind of thing that keeps you informed. Um, I'll have lots of new articles and and learning things coming out over the coming months.",
+   "overCorrection": {
+    "oldWords": [
+     "marcsutton.com."
+    ],
+    "newWords": [
+     "marcysutton.com."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "c608c26552",
+   "segment": 3,
+   "ms": 260640,
+   "time": "00:04:20",
+   "speaker": "Marcy Sutton",
+   "words": "Steve Sossen",
+   "note": "Likely the blind accessibility expert Steve Sawczyn, who worked on Target's accessibility. Check the spelling against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2b63814d0c",
+   "segment": 65,
+   "ms": 2134706,
+   "time": "00:35:34",
+   "speaker": "Marcy Sutton",
+   "words": "I wanna be a ski area manager. Ski bum part-time.",
+   "note": "These words are low-confidence and may be a false start or misrecognition, possibly 'I wanna be a ski bum part-time'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "09ed898bf0",
+   "segment": 90,
+   "ms": 3264900,
+   "time": "00:54:24",
+   "speaker": "chantastic",
+   "words": "for all All episodes",
+   "note": "Possibly a misrecognised or doubled word (e.g. 'all of our episodes'); check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:19:10.362Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

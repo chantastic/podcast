@@ -1,0 +1,217 @@
+{
+ "stage": "B",
+ "slug": "119",
+ "version": 1,
+ "stageA": {
+  "providerId": "df5e5a97-fe91-4cd0-8a3f-6300de8625c0",
+  "fingerprint": "04bc62b97c7710a708eca39d39d461989738c3bc2500966be207b8ef5e3a9e86",
+  "r2": "reactpodcast/transcripts/versions/119/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "583a23a1129c7443cb802f6df1c7f797e0d38a3a4fe5a39dd45c2e8269939507",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Henry Zhu",
+  "Babel",
+  "Nadia Eghbal",
+  "AWS Amplify",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 119: Henry Zhu on Building Babel\n\nEpisode notes:\nFeaturing\nHenry Zhu — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nDiscord\nJoin the discussion Discord 🎉🎊🥳\nListeners of React Podcast are chatting on Discord!\nJoin us Thursdays at 10am CT for a friendly chat thru the latest episode.\nIt's fun, interactive and all are welcome!\nDiscord invite\nLinks\nBabel Babel on Open Collective\nBabel on GitHub Sponsors\nSource with Nadia Eghbal\nWorking in Public: The Making and Maintenance of Open Source Software by Nadia Eghbal\n11: City as Liturgy (Bonus) episode on Source\nThe Death and Life of Great American Cities on Amazon (Affiliate Link)\nSponsors\nAWS Amplify\nAWS Amplify is the fastest, easiest way to build web and mobile apps that scale. aws.amazon.com/amplify\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nHenry Zhu opens up about building Babel and the challenges in maintaining communities that maintain open source.\nHe shares what he's learned from other open source projects and vibrant communities throughout history.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 22462,
+  "outputTokens": 2362,
+  "usd": 0.1371,
+  "basis": "observed (27 runs)"
+ },
+ "usage": {
+  "input": 30443,
+  "output": 1414,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1501,
+ "runMs": 46790,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "5d2227bd-1aad-4d2b-bd24-0a608d91ddf1",
+   "ms": 2307,
+   "usage": {
+    "input": 7438,
+    "output": 60,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "7f68585a-33a9-4857-8377-aea26fb1bc37",
+   "ms": 5676,
+   "usage": {
+    "input": 7129,
+    "output": 329,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "22a47d2a-ae84-4144-9855-ce6755b0a77d",
+   "ms": 8136,
+   "usage": {
+    "input": 7859,
+    "output": 395,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "89479485-37fc-4481-9717-10464c27dce3",
+   "ms": 10211,
+   "usage": {
+    "input": 8017,
+    "output": 630,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 96,
+   "ms": 3302311,
+   "speaker": "chantastic",
+   "old": "Chantastic",
+   "new": "chantastic",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase as 'chantastic'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "Chantastic"
+   ],
+   "tokens": [
+    "chantastic"
+   ],
+   "segmentBefore": "This has been episode 119 of React Podcast with Chantastic and guest Henry Zhu. A transcript for this episode has been sponsored by me and will be available soon. If you'd like to support the show by ordering a transcript and have your name read into React Podcast, send me a DM on Twitter @chantastic or @reactpodcast. You can find transcript links and show notes at reactpodcast.com/119. Thanks to our sponsors, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps at scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST API, serverless functions, and more at awsamplify.info/react. Infinite Red is your friendly expert resource for React and React Native. They've worked with developers and entrepreneurs like you to design, build, and ship quality apps And they've been doing it for over 10 years. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 84,
+   "ms": 3103724,
+   "speaker": "chantastic",
+   "old": "Hensel,",
+   "new": "Henschel,",
+   "source": "model-knowledge",
+   "reason": "Likely Paul Henschel (react-three-fiber), a past React Podcast guest; the recogniser seems to have misheard the surname.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 54,
+   "replaced": [
+    "Hensel,"
+   ],
+   "tokens": [
+    "Henschel,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Right. I, I, I, I, I heard I think Dan Abramov tweeted something about, you know, to the effect of, you know, do you believe in, you know, free will? Um, which is, I mean, bound to get like everybody like coming, coming to that, that, that Twitter thread. Um, but I remember Paul Hensel, who we've had on the show before, um, who's, who's a really great thinker, um, said something about something to the effect of like, mind is body. And we forget sometimes that like it's all integrated. Like we can't ignore just one piece and like have that mean something, um, or like be fine without that one org- like, yeah, they're separated, but that doesn't mean that they aren't integrated and like all required to work together in some way to, to keep us healthful and happy and, you know, working and thinking correctly.",
+   "overCorrection": {
+    "oldWords": [
+     "Hensel,"
+    ],
+    "newWords": [
+     "Henschel,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "e389f9a9d9",
+   "segment": 25,
+   "ms": 758838,
+   "time": "00:12:38",
+   "speaker": "Henry Zhu",
+   "words": "Hacktoberfest",
+   "note": "Event name not in seeds; spelling appears correct but verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f14b2a5fe8",
+   "segment": 46,
+   "ms": 1594110,
+   "time": "00:26:34",
+   "speaker": "chantastic",
+   "words": "React Reality",
+   "note": "The conference name may be misheard (for example React Rally or React Alicante). I'm not confident which conference hosted Henry's 2018 talk, so this needs a listen.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e11177f040",
+   "segment": 65,
+   "ms": 2215870,
+   "time": "00:36:55",
+   "speaker": "Henry Zhu",
+   "words": "Nadia in her book",
+   "note": "The low-confidence 'in' may be 'and' ('I mentioned Nadia and her book'), but it is ambiguous, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "775f3e92a4",
+   "segment": 96,
+   "ms": 3402277,
+   "time": "00:56:42",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name spelling could not be verified from the seeds or episode notes.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:15:35.844Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

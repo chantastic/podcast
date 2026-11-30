@@ -1,0 +1,427 @@
+{
+ "stage": "B",
+ "slug": "120",
+ "version": 1,
+ "stageA": {
+  "providerId": "986151ec-c1ea-43d6-84e9-fda66d376cf9",
+  "fingerprint": "b1e108a9b6b50dad0cb8979eb74212d1998b35233223392bd1cce7a232c5abda",
+  "r2": "reactpodcast/transcripts/versions/120/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "a273f493e9222146d9c2be34d7084655e86c33c4e5f6cb75ba7debf6cfa0bd67",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Tyler McGinnis",
+  "ui.dev",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "Honeybadger",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 120: Tyler McGinnis on ui.dev and Early React\n\nEpisode notes:\nFeaturing\nTyler McGinnis — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nDiscord\nJoin the discussion Discord 🎉🎊🥳\nListeners of React Podcast are chatting on Discord!\nJoin us Friday at 10am CT for a friendly chat thru the latest episode with Tyler McGinnis.\nIt's fun, interactive and all are welcome!\nDiscord invite\nLinks\nGet 25% off ui.dev this Black Friday!\nui.dev — Master the JavaScript Ecosystem\nMy silly collection of React stickers\nReact Conf 2015 , 2016 , 2017 , and 2018\nSponsors\nHoneybadger\nWhen errors make it all the way to a user, you want Honeybadger monitoring at your back. honeybadger.io\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nTyler McGinnis takes it back to the first few years of React and the birth of the modern JavaScript ecosystem.\nHe shares what he's doing at ui.dev to help new developers get a foothold in modern web development, and how put in the daily work of reaching a goal.\nThis episode has been edited from its original release on November 26th.\nIn the original version, I made insensitive comments about someone I deeply respect.\nIt was far too casual a comment for this show and steeped in envy.\nI've reached out to those that my biases most directly harmed.\nWith their guidance and permission — we have edited both the audio and description of this episode for the benefit of future listeners.\nI am ashamed that my words caused harm to friends, colleges, and listeners of this show.\nI am committed to learning from this mistake and continuing to work toward the welcoming show listeners and guests deserve.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 27057,
+  "outputTokens": 2852,
+  "usd": 0.1653,
+  "basis": "observed (26 runs)"
+ },
+ "usage": {
+  "input": 38239,
+  "output": 2564,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2042,
+ "runMs": 44448,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "a0b9bf7b-0165-403c-8d8a-1cd14703ded8",
+   "ms": 7174,
+   "usage": {
+    "input": 9156,
+    "output": 481,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "8a357f23-5e2b-4de8-a36a-ef9208606e5c",
+   "ms": 9625,
+   "usage": {
+    "input": 10153,
+    "output": 575,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "5b761ce7-8b84-4338-873c-9d9b8c909bee",
+   "ms": 9652,
+   "usage": {
+    "input": 9515,
+    "output": 650,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 3
+  },
+  {
+   "chunk": 3,
+   "requestId": "c29015c2-fab2-4f9c-ac97-5a0bbb3cbb91",
+   "ms": 11840,
+   "usage": {
+    "input": 9415,
+    "output": 858,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 41,
+   "ms": 536432,
+   "speaker": "Tyler McGinnis",
+   "old": "Rescript",
+   "new": "ReScript",
+   "source": "model-knowledge",
+   "reason": "The language Reason pivoted to is officially styled ReScript.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 49,
+   "replaced": [
+    "Rescript"
+   ],
+   "tokens": [
+    "ReScript"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "My wife's name's Mackenzie, but it's spelled a little bit weird. So I have her first name .com, reasonml.io. I can't believe we're doing this right now. I can't believe you suckered me into reading, uh, which isn't even a thing now. Like they pivoted. They like, it's, it's Rescript or whatever. It's like that one's worthless now.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 42,
+   "ms": 543959,
+   "speaker": "chantastic",
+   "old": "Rescript.",
+   "new": "ReScript.",
+   "source": "model-knowledge",
+   "reason": "The language Reason pivoted to is officially styled ReScript.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "Rescript."
+   ],
+   "tokens": [
+    "ReScript."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Oh man, I have to get rid of, I need to offload my, uh, Reason domains then too. I totally forgot that they changed it to Rescript.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 141,
+   "ms": 1491920,
+   "speaker": "Tyler McGinnis",
+   "old": "Boss,",
+   "new": "Bos,",
+   "source": "model-knowledge",
+   "reason": "The Canadian JavaScript teacher is Wes Bos.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 54,
+   "replaced": [
+    "Boss,"
+   ],
+   "tokens": [
+    "Bos,"
+   ],
+   "segmentBefore": "So let's go down this route because no one's ever- no one's ever talked about this. At least like I haven't heard anyone go- it's always been something in the back of my mind. Like, this is so interesting. Uh, Ryan Florence, Kent Dodds, Michael Jackson, Brian Holt, Me- Wes is the exception. Wes Boss, Canadian. I don't think he served a Mormon mission, right? So, so basically what happens, uh, we don't get obviously too religious here, but when you're 19, I think it's 18 now, um, you go on- you basically like tell the church, the Mormon Church, uh, Church of Jesus Christ of Latter-day Saints is the long term. You want to go on a mission and basically talk about Jesus for 2 years. A bunch of guys get together, old guys, And they say, okay, he's gonna go to this place. I uh all my friends got called, you know, uh cool places, Brazil, uh like South America. I got called to San Fernando Valley, California.",
+   "overCorrection": {
+    "oldWords": [
+     "Boss,"
+    ],
+    "newWords": [
+     "Bos,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 91,
+   "ms": 1002736,
+   "speaker": "Tyler McGinnis",
+   "old": "Lu",
+   "new": "Lou",
+   "source": "model-knowledge",
+   "reason": "Cheng Lou gave the animation talk at React Europe 2015.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Lu"
+   ],
+   "tokens": [
+    "Lou"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Probably. Yeah. Yeah, probably. Cheng Lu gave his really cool- I think that was his name- gave his really interesting talk.",
+   "overCorrection": {
+    "oldWords": [
+     "Lu"
+    ],
+    "newWords": [
+     "Lou"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 158,
+   "ms": 1785810,
+   "speaker": "chantastic",
+   "old": "UI.dev",
+   "new": "ui.dev",
+   "source": "seed",
+   "reason": "Product/domain name should match the seed casing.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 62,
+   "replaced": [
+    "UI.dev"
+   ],
+   "tokens": [
+    "ui.dev"
+   ],
+   "segmentBefore": "Interesting. Interesting. So now I know that uh the the secondary effects of that have, you know, what's really interesting because, you know, like I have noticed that like that just being like that drive, that like being a machine, like being able to just like put in the work. I'm curious how those other things have impacted your ability to create UI.dev and, you know, really continue to like sell and convince people and like push that forward from like a branding and marketing perspective?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 243,
+   "ms": 3123220,
+   "speaker": "Tyler McGinnis",
+   "old": "UI.dev",
+   "new": "ui.dev",
+   "source": "seed",
+   "reason": "Brand is written in lowercase as ui.dev.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 278,
+   "replaced": [
+    "UI.dev"
+   ],
+   "tokens": [
+    "ui.dev"
+   ],
+   "segmentBefore": "So there's that aspect to it, uh, which is really cool. Then one thing we're launching, I think when this podcast comes out, it'll be live, is an entire community, uh, kind of around- what's interesting is like the vibe of this podcast about like growing and building and like, uh, overcoming resistance. Like that's essentially the community we're trying to build with developers. So we're launching a brand new community. We've been working on it for 6 months, focused on obviously supplementing the courses. So if you have questions about the courses, um, it'll help those. But, but really just, we want a bunch of people who are interested in growing and being their best developer self, even though that sounds cheesy. I think there's not a lot of- if you look at the landscape of developer communities, there's, there's a bunch of really interesting ones you have, like kind of the toxic-y ones, which is like Hacker News, Reddit. You have the very welcoming, but also kind of beginner-friendly ones in dev.to. And what we're trying to just build is a space for people kind of in between that, um, which is just to go, if you have questions, ask questions, but more just like, we're interested in in your career and your development, regardless of what, uh, what, where you're at in your career. Right. So that's, that's, that's the vibe. That's what we've been working on. And so really the way I look at the company is we have courses, we have events, and we have community and all of those things, um, combine to be like what you get access to as a UI.dev subscriber.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 274,
+   "ms": 3369605,
+   "speaker": "chantastic",
+   "old": "with Chantastic and",
+   "new": "with chantastic and",
+   "source": "seed",
+   "reason": "Host's name is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "with",
+    "Chantastic",
+    "and"
+   ],
+   "tokens": [
+    "with",
+    "chantastic",
+    "and"
+   ],
+   "segmentBefore": "This has been episode 120 of React Podcast with Chantastic and guest Tyler McGinnis. A transcript for this episode has been sponsored by me and will be available soon. If you'd like to support the show by ordering a transcript and have your name read into an episode of React Podcast, send me a DM on Twitter @chantastic or @reactpodcast. You can find the transcript Links and show notes at reactpodcast.com/120. Thanks to our sponsors, Honeybadger and Infinite Red. When your deployments go sideways, you want Honeybadger at your back. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, cron monitoring, external service and job monitoring, all into a single, easy-to-use platform. One service. You go there, you know if your app's up or not. Give Honeybadger a try today. Visit honeybadger.io, mention React Podcast at signup and get 30% off for 6 months. Again, that's honeybadger.io. Infinite Red is your friendly expert resource for React and React Native. They've worked with developers and entrepreneurs like you to design, build, and ship quality apps. And they've been doing it for over 10 years. If you want some of that Infinite Red juice on your app or a friend's app, call them and they will give you $750 for the referral. Get expert React and React Native help at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you and to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm. For other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 274,
+   "ms": 3496672,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "Host's name is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 336,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 120 of React Podcast with chantastic and guest Tyler McGinnis. A transcript for this episode has been sponsored by me and will be available soon. If you'd like to support the show by ordering a transcript and have your name read into an episode of React Podcast, send me a DM on Twitter @chantastic or @reactpodcast. You can find the transcript Links and show notes at reactpodcast.com/120. Thanks to our sponsors, Honeybadger and Infinite Red. When your deployments go sideways, you want Honeybadger at your back. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, cron monitoring, external service and job monitoring, all into a single, easy-to-use platform. One service. You go there, you know if your app's up or not. Give Honeybadger a try today. Visit honeybadger.io, mention React Podcast at signup and get 30% off for 6 months. Again, that's honeybadger.io. Infinite Red is your friendly expert resource for React and React Native. They've worked with developers and entrepreneurs like you to design, build, and ship quality apps. And they've been doing it for over 10 years. If you want some of that Infinite Red juice on your app or a friend's app, call them and they will give you $750 for the referral. Get expert React and React Native help at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you and to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm. For other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 167,
+   "ms": 1896080,
+   "speaker": "Tyler McGinnis",
+   "old": "war of art.",
+   "new": "War of Art.",
+   "source": "model-knowledge",
+   "reason": "This is the book title The War of Art by Steven Pressfield, so it takes title casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 257,
+   "ms": 3259720,
+   "speaker": "Tyler McGinnis",
+   "old": "@TylerMcGuinness.",
+   "new": "@TylerMcGinnis.",
+   "source": "notes",
+   "reason": "Guest's Twitter handle matches his name, Tyler McGinnis.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "c5388e28ab",
+   "segment": 35,
+   "ms": 480300,
+   "time": "00:08:00",
+   "speaker": "Tyler McGinnis",
+   "words": "My son's name, codercombat.com.",
+   "note": "Unclear whether the domain is codercombat.com or codecombat.com, and whether 'My son's name' belongs to a separate item.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9219e3b44f",
+   "segment": 115,
+   "ms": 1133270,
+   "time": "00:18:53",
+   "speaker": "Tyler McGinnis",
+   "words": "React Router with Michael Ryan",
+   "note": "Possibly meant 'Michael and Ryan' (Michael Jackson and Ryan Florence); check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "75b2006286",
+   "segment": 206,
+   "ms": 2610388,
+   "time": "00:43:30",
+   "speaker": "chantastic",
+   "words": "Hugh Fort",
+   "note": "The friend's name is uncertain and may be misrecognised.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dc8e2db185",
+   "segment": 182,
+   "ms": 2145899,
+   "time": "00:35:45",
+   "speaker": "chantastic",
+   "words": "⟦the⟧ Seth Godin ⟦review⟧ podcast.",
+   "note": "The low-confidence words are unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fae6f2fdda",
+   "segment": 167,
+   "ms": 1896080,
+   "time": "00:31:36",
+   "speaker": "Tyler McGinnis",
+   "words": "resistance ⟦as⟧ a war of art",
+   "note": "This may be \"resistance is a War of Art\" or \"resistance, as in War of Art\".",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "62d0bf3477",
+   "segment": 228,
+   "ms": 2886780,
+   "time": "00:48:06",
+   "speaker": "chantastic",
+   "words": "Sean S- Wang",
+   "note": "Likely Shawn \"swyx\" Wang, the learning-in-public advocate; first name may be misspelled. Confirm the audio before changing it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c899bd776a",
+   "segment": 274,
+   "ms": 3483994,
+   "time": "00:58:03",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling could not be verified from the seeds or notes.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:13:56.353Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

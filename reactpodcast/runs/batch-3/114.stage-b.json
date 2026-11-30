@@ -1,0 +1,335 @@
+{
+ "stage": "B",
+ "slug": "114",
+ "version": 1,
+ "stageA": {
+  "providerId": "4dad60ca-9cce-46b5-bef3-8430ee9f7591",
+  "fingerprint": "ae901f95b8e48cb532daff4c62fc505e7899ef8dab282a3de73ff5a849b5bcff",
+  "r2": "reactpodcast/transcripts/versions/114/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "a42b31b961eae4656795d4cc06798969be0a9e585f2fee14331713614f4e56ff",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "swyx",
+  "Shawn Swyx Wang",
+  "Shawn Wang",
+  "CSS4",
+  "Lindy Effect",
+  "Big L Notation",
+  "Julia Evans",
+  "Code Cartoons",
+  "Lin Clark",
+  "Atomic Habits",
+  "AWS Amplify",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 114: Shawn Swyx Wang on The Coding Career Handbook\n\nEpisode notes:\nNews!\nWe have a YouTube channel for React Podcast 🥳\nWatch the livestream of this chat with Swyx and Subscribe for future chats!\nFeaturing\nswyx — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nThe Coding Career Handbook — The Missing Manual\nFor Junior To Senior Devs\nr/react on reddit\nCSS4 on css-tricks\nLindy Effect on Wikipedia\n\"Life punishes the vague wish and rewards the specific ask.\" — Tim Ferriss, Tribe of Mentors\nBig L Notation on swyx.io\nwizard zines — by Julia Evans\nCode Cartoons by Lin Clark\nAtomic Habits on Amazon\nSponsors\nAWS Amplify\nAWS Amplify is the fastest, easiest way to build web and mobile apps that scale. aws.amazon.com/amplify\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nAs an Amazon Associate I earn from qualifying Amazon purchases.\n\nDescription:\nShawn Swyx Wang opens up about his new book The Coding Career Handbook: Guides, Principles, Strategies, and Tactics from Code Newbie to Senior Dev.\nHis book shines a spotlight on career patterns and practices that many had to learn the hard way — you know, up hill in the snow both ways 🧓\nchantastic asks about his favorite lessons in the book but there are so many more that they don't cover.\nIf you have an appetite for more, get your copy of The Coding Career Handbook at learninpublic.org.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 33552,
+  "outputTokens": 3349,
+  "usd": 0.2012,
+  "basis": "observed (31 runs)"
+ },
+ "usage": {
+  "input": 45012,
+  "output": 2121,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2225,
+ "runMs": 40338,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0cf625b3-d9ce-4bb2-880c-c179b38b35cd",
+   "ms": 7823,
+   "usage": {
+    "input": 7901,
+    "output": 543,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "b3e9c1b9-db89-4597-bb74-703c8a12cc5a",
+   "ms": 6652,
+   "usage": {
+    "input": 10925,
+    "output": 370,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "71b0a8b0-c13b-4d49-96b1-07302bcb67a1",
+   "ms": 3548,
+   "usage": {
+    "input": 8178,
+    "output": 120,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "8708dca3-9f9a-4502-b88c-78de82a8f30c",
+   "ms": 8238,
+   "usage": {
+    "input": 9544,
+    "output": 559,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "e7a32977-4ec8-4ce2-beb3-8e292ec9c8c4",
+   "ms": 7831,
+   "usage": {
+    "input": 8464,
+    "output": 529,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 45048,
+   "speaker": "chantastic",
+   "old": "learninginpublic.org.",
+   "new": "learninpublic.org.",
+   "source": "notes",
+   "reason": "The episode description gives the book's domain as learninpublic.org.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 105,
+   "replaced": [
+    "learninginpublic.org."
+   ],
+   "tokens": [
+    "learninpublic.org."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. In this episode of React Podcast, Shawn Swyx Wang opens up about his new book, The Coding Career Handbook: Guides, Principles, Strategies, and Tactics from Code Newbie to Senior Dev. His book shines a spotlight on career patterns and practices that many of us had to learn the hard way. You know, uphill in the snow both ways. We talk about a few of my favorite lessons in this book, but there are so many that I recommend you just get it. So if you have an appetite for more, get your copy of The Coding Career Handbook at learninginpublic.org. This episode is sponsored by AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. I bet that you're already using at least one AWS service to support customers today. So you're already familiar with the limitless offerings of composable services available on AWS, but sometimes all that capability can be overwhelming. You just want one thing that's intentionally designed to make modern full-stack development easy. AWS Amplify is for you. AWS Amplify takes the power and scale of AWS and tailors it to your needs as a cloud-based web and mobile app developer. Use it to spin up hosting, storage, authentication, managed GraphQL or REST APIs, serverless functions, and so much more. You can start using AWS Amplify for free with their generous free tier. It's great for you tinkerers, entrepreneurs, and bootstrappers. As you scale, you only pay for additional services you use. It's pretty great. Visit awsamplify.info/react to find a quick tutorial for React developers like us. That's awsamplify.info/react. Infinite Red is your go-to resource as a React and React Native developer. They know React and React Native inside and out. Whether your company is Fortune 500 or fighting fortune for an open coworking desk, Infinite Red can help you design, build, and ship quality apps. They've been doing it for over 10 years, and listeners of this show absolutely love having them as a friendly expert resource. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help at reactpodcast.infinite.red. Swyx, welcome back to React Podcast. Woo!",
+   "overCorrection": {
+    "oldWords": [
+     "learninginpublic.org."
+    ],
+    "newWords": [
+     "learninpublic.org."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 284139,
+   "speaker": "swyx",
+   "old": "Kinkara",
+   "new": "Concurrent",
+   "source": "model-knowledge",
+   "reason": "Misrecognition of React's Concurrent Mode, which is also mentioned in segment 8.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 65,
+   "replaced": [
+    "Kinkara"
+   ],
+   "tokens": [
+    "Concurrent"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I, I suspect they're actually gonna drop it on the 3rd birthday just, just to go like, yeah, like, it's not, it's not, it's not take this too long. Uh, it's pretty funny because like Sebastian has, has gone on the record saying that they need to, you know, break things faster. So yeah, um, uh, but I think, you know, this last stretch for Kinkara Mode has been a pretty challenging one, so yeah, I don't blame them. You know, we got more better things to do than bump version numbers. So",
+   "overCorrection": {
+    "oldWords": [
+     "Kinkara"
+    ],
+    "newWords": [
+     "Concurrent"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 73,
+   "ms": 3087798,
+   "speaker": "swyx",
+   "old": "Sarah",
+   "new": "Sara",
+   "source": "model-knowledge",
+   "reason": "The developer known for learning Blender is Sara Vieira, spelled without an h.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 88,
+   "replaced": [
+    "Sarah"
+   ],
+   "tokens": [
+    "Sara"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Uh, Samantha Ming, uh, anyone with a modicum of like artistic ability, which rules me out. Um, yeah. If you, if you can sort of make tech, you know, we're so used to like just really dry and boring technical stuff. So if you can actually make it more accessible, uh, by drawing or or illustration of some sort, then you really, really stand out. Um. So yeah, I think that's a superpower. I'm actually keen on learning that just to, just to try. Like, I wanna- like, Sarah Vieira has been learning Blender. I think you talked about it in your podcast, but I'm not sure.",
+   "overCorrection": {
+    "oldWords": [
+     "Sarah"
+    ],
+    "newWords": [
+     "Sara"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 105,
+   "ms": 3946140,
+   "speaker": "swyx",
+   "old": "learningpublic.org",
+   "new": "learninpublic.org",
+   "source": "notes",
+   "reason": "The book's domain is learninpublic.org, as given in the episode description and earlier in the same segment.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 169,
+   "replaced": [
+    "learningpublic.org"
+   ],
+   "tokens": [
+    "learninpublic.org"
+   ],
+   "segmentBefore": "Sure. Uh, it's at learninpublic.org, which is the domain name. Uh, I had a- so it was originally called Cracking the Coding Career. And then Gayle McDowell, who wrote Cracking the Coding Interview, uh threatened legal action. So I had to rename it. Um, so it's so it's Coding Career Handbook. It's, it's more generic. I don't, I don't love it, but anyway, uh, I named it after the original .org, uh, and the vision is to eventually develop into this into a nonprofit. Uh, I've given away a quarter of the, the, the money that I've made to freeCodeCamp. So, uh, you know, uh, so far I've given them about $10,000, but I, I will be giving them more. Um, and then, uh, for listeners who made it all the way, all the way through the end, I always like to give a little, uh, something for people who, you know, follow through because people don't often don't follow through. So, uh, uh, create a coupon. So it's learningpublic.org and then query c=reactpod40 and they'll give you 40% off everything. Um, and I",
+   "overCorrection": {
+    "oldWords": [
+     "learningpublic.org"
+    ],
+    "newWords": [
+     "learninpublic.org"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 46,
+   "ms": 1612692,
+   "speaker": "chantastic",
+   "old": "Hamil,",
+   "new": "Haml,",
+   "source": "model-knowledge",
+   "reason": "Haml is the legacy Ruby templating language being referred to.\",\"confidence\":0.7}",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 67,
+   "ms": 2812100,
+   "speaker": "swyx",
+   "old": "Hao",
+   "new": "Hau",
+   "source": "model-knowledge",
+   "reason": "The community member who became a Svelte maintainer via codebase TODOs is Tan Li Hau.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "677efdf406",
+   "segment": 11,
+   "ms": 267449,
+   "time": "00:04:27",
+   "speaker": "swyx",
+   "words": "it's not ⟦take⟧ this too long",
+   "note": "Low-confidence word that does not make sense here; could be 'taking'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1b5d8914de",
+   "segment": 47,
+   "ms": 1616380,
+   "time": "00:26:56",
+   "speaker": "swyx",
+   "words": "bike shit",
+   "note": "Likely 'bikeshed'; not low-confidence so left unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "833e1735b2",
+   "segment": 67,
+   "ms": 2814789,
+   "time": "00:46:54",
+   "speaker": "swyx",
+   "words": "Li Hao",
+   "note": "Likely Tan Li Hau (Svelte maintainer); confirm the name as spoken.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8f910315e0",
+   "segment": 112,
+   "ms": 4085255,
+   "time": "01:08:05",
+   "speaker": "chantastic",
+   "words": "Michael Delport",
+   "note": "Check the spelling of the editor/producer's surname; the first 'Michael' was low-confidence.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:21:19.759Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

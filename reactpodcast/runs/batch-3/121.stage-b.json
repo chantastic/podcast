@@ -1,0 +1,268 @@
+{
+ "stage": "B",
+ "slug": "121",
+ "version": 1,
+ "stageA": {
+  "providerId": "e83737d1-c860-4a90-b32c-0e509d3ff20d",
+  "fingerprint": "f82b6d8f6f3c07f355e4cdfe67a3d87abf155afb6dce18c442e67008561f57cf",
+  "r2": "reactpodcast/transcripts/versions/121/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "3e9d49293a2a6ce67455e0b12130b69ebb7f82d00a3927891495d785cf2530df",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Tim Neutkens",
+  "Next.js Analytics",
+  "Next Tutorial",
+  "Honeybadger",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 121: Tim Neutkens on Next.js 10\n\nEpisode notes:\nFeaturing\nTim Neutkens — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nDiscord\nJoin the discussion Discord 🎉🎊🥳\nListeners of React Podcast are chatting on Discord!\nJoin us Friday at 10am CT for a friendly chat thru the latest episode.\nIt's fun, interactive and all are welcome!\nLinks\nNext.js 10 announcement\nNext.js Conf 2020 Keynote\nNext.js Analytics\n53:Embrace the PHP with Next.js, Featuring Tim Neutkens — our previous episode with Tim\nNext Tutorial\nSponsors\nHoneybadger\nWhen errors make it all the way to a user, you want Honeybadger monitoring at your back. honeybadger.io\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nTim Neutkens details the new tech in Next.js 10!\nAt this year's NextJS conf, Vercel announced killer new performance features that came from their partnerships with Google and the React Core team. Tim shares shares what these improvements mean for users and developers alike.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25590,
+  "outputTokens": 2764,
+  "usd": 0.1576,
+  "basis": "observed (25 runs)"
+ },
+ "usage": {
+  "input": 34227,
+  "output": 1195,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1608,
+ "runMs": 27849,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "21a5ffe1-3205-429b-a045-3591b30d6f87",
+   "ms": 3727,
+   "usage": {
+    "input": 7097,
+    "output": 152,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "1ae6880f-ab12-495b-b2a7-c51db70c11ff",
+   "ms": 2691,
+   "usage": {
+    "input": 6692,
+    "output": 117,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "d51509ad-8d6b-4f5c-a753-5ecda6982268",
+   "ms": 3718,
+   "usage": {
+    "input": 7531,
+    "output": 191,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "03f60401-38b3-43bc-b5f8-3b8f98df70c9",
+   "ms": 1610,
+   "usage": {
+    "input": 5604,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "adc02916-8450-4ed5-8b4c-c3c9c2f63c43",
+   "ms": 10329,
+   "usage": {
+    "input": 7303,
+    "output": 719,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 4,
+   "segment": 57,
+   "ms": 3337062,
+   "speaker": "Tim Neutkens",
+   "old": "Webpack 5",
+   "new": "webpack 5",
+   "source": "seed",
+   "reason": "The seed list spells webpack in lowercase.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 452,
+   "replaced": [
+    "Webpack",
+    "5"
+   ],
+   "tokens": [
+    "webpack",
+    "5"
+   ],
+   "segmentBefore": "Yeah, definitely. So, um, like we, we collaborate very closely with, uh, both of those teams, um, like the Google Chrome team. There's a team inside of the Chrome team uh that is working full-time on Next. Uh so they're they're basically helping uh like provide these like really large performance uh improvements like the the image component. Um and they're basically like the reason that they they do that work is that like obviously like you can uh introduce a lot of um like new standards and like try to push people towards these new standards uh and all that. Uh, but people are still building like React applications or um like applications in different frameworks. So, uh basically like inside of the Chrome team, they they decided like, okay, like maybe we we need to like continue our like um uh like the the standardization process, right? Like that that's working out great. But uh like that team is really big. Uh the Chrome team. So they were basically like, okay, maybe we also need to spend some resources on like the framework ecosystem where um like we can actually push like some of these really large sites that are, for example, built on top of Next.js, um to uh implement all these like improvements that are um like affecting the whole ecosystem. Like, an example of that is, can you improve what webpack gives you out of the box, right? So an example of that is, um, in Next.js 9.2, we introduced better uh code splitting. Um, so like, we made the uh webpack chunks algorithm smarter through uh many, many uh hours of testing and figuring out lab data and and all that. Uh like someone on the Chrome team did that. Um and eventually they found like, okay, if we change these settings inside of the webpack config, uh it's going to reduce um the amount of JavaScript being loaded by like 30 to 70%, depending on your application. Uh which is massive, right? Like on a a large application with no code changes at all, it's a large uh improvement. Uh, so like all they had, like all the Next.js users had to do was like upgrade their application. And then they would get this like improvement in uh performance for their application without doing like any work. Um, so then it's like, okay, that's a nice uh improvement on Next itself, right? But like, how does the rest of the ecosystem uh like improve based on this? Uh, so like they also worked with other frameworks to introduce this improvement, uh, so like Angular and and others. Um, and they also, uh, like the new Webpack 5 chunks algorithm is actually like more so based on, uh, what was built into Next, uh, like 1.5 years ago or so. So interesting, like there's a really like big like ecosystem factor into uh doing these types of improvements, uh like um like figuring out like what is a good improvement. Uh like the Image component, we're seeing some like really big performance improvements for uh like either small apps uh but also like really large apps that have a lot of images. Uh because they like even if they had like many images, it could be that the uh like developers didn't think about like, okay, maybe we have to lazy load them all. Um or like maybe we don't have to lazy load the top row, right? Like maybe you want to display like all these images like really fast because they are critical for uh the experience. Like I don't know if I go to IKEA and uh I've I've been spending a lot of time on the IKEA website because I'm moving. Um and uh you you basically see like these really large images like in the initial viewport. And I'm generally waiting for those images to load because I want to see what's on them, right? Um, and then I'm going to go into the website. So the faster those images load, the like faster I'm going to the website. Um, and that's just one example, right? Like there's many different layouts and many different uh ways that images are being used. So, um, yeah, that's that's basically like something that that we're seeing that is just like Okay, we can actually make a really big impact. And then also because Next.js is being used in uh like such large applications, like uh like the the largest news website in China, um like uh many very large websites in the US, uh like all over Europe. Uh we're even seeing like uh government corona dashboards. Uh, like a fun one was the the Dutch government. Like I live in the Netherlands, uh, I'm Dutch. Like the the Dutch government is using Next.js to uh show the like corona uh statistics.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 498510,
+   "speaker": "Tim Neutkens",
+   "old": "Next Head,",
+   "new": "next/head,",
+   "source": "model-knowledge",
+   "reason": "Speaker refers to Next.js Head component; casing fine, but keep. Actually no change needed.",
+   "confidence": 0.1,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.1)"
+  },
+  {
+   "chunk": 4,
+   "segment": 68,
+   "ms": 3623360,
+   "speaker": "chantastic",
+   "old": "BenMeyers.dev.",
+   "new": "BenMyers.dev.",
+   "source": "model-knowledge",
+   "reason": "Ben Myers' site is benmyers.dev, matching the name spelled earlier in the same segment.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 4,
+   "segment": 68,
+   "ms": 3623360,
+   "speaker": "chantastic",
+   "old": "with Chantastic and",
+   "new": "with chantastic and",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase in the seed list.",
+   "confidence": 0.5,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.5) that is under the evidence bar"
+  },
+  {
+   "chunk": 4,
+   "segment": 68,
+   "ms": 3623360,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase in the seed list.",
+   "confidence": 0.5,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.5) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "b01028d4f4",
+   "segment": 0,
+   "ms": 60,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "⟦Absolutely⟧ love",
+   "note": "Low-confidence word; possibly 'absolutely' is correct, verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "429b66d65e",
+   "segment": 27,
+   "ms": 1153483,
+   "time": "00:19:13",
+   "speaker": "Tim Neutkens",
+   "words": "Next Link",
+   "note": "Possibly \"Next Link\"/\"next/link\" component name; casing ambiguous, left as is.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "39862d86e1",
+   "segment": 35,
+   "ms": 1567779,
+   "time": "00:26:07",
+   "speaker": "Tim Neutkens",
+   "words": "next-image",
+   "note": "Speaker may have said \"next/image\" (the module name); unclear from text.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3dd688985e",
+   "segment": 38,
+   "ms": 1915000,
+   "time": "00:31:55",
+   "speaker": "chantastic",
+   "words": "small i component",
+   "note": "Likely refers to the lowercase HTML 'img' element vs the 'Image' component; low-confidence 'i' unclear, so check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "deecf26d37",
+   "segment": 68,
+   "ms": 3744389,
+   "time": "01:02:24",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's name spelling is unverified; it may be 'Mykal Delport'.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:12:40.904Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

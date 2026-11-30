@@ -1,0 +1,583 @@
+{
+ "stage": "B",
+ "slug": "117",
+ "version": 1,
+ "stageA": {
+  "providerId": "056c1560-6887-40c8-ae1d-ffdc64f8caa3",
+  "fingerprint": "3eed01534f9c0fe408cabf2575e2c7e1423f67ebe27057c2d49f059d3d2fb8e2",
+  "r2": "reactpodcast/transcripts/versions/117/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "f4b422e5bc3176f3c0c6d2b0e2af6aa28a8798fb2def515bd254c2c5e795d667",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Tom Preston-Werner",
+  "Discord",
+  "Netlify Functions",
+  "Fauna",
+  "Meteor",
+  "Yarn Workspaces",
+  "Apollo 3.0",
+  "Apollo Server",
+  "Prisma",
+  "Jest",
+  "Storybook",
+  "AWS Fargate",
+  "AWS Amplify",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 117: Tom Preston-Werner on RedwoodJS\n\nEpisode notes:\nFeaturing\nTom Preston-Werner — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nDiscord\nJoin the discussion Discord 🎉🎊🥳\nListeners of React Podcast are chatting on Discord!\nJoin us Thursdays at 10am CT for a friendly chat thru the latest episode.\nIt's fun, interactive and all are welcome!\nDiscord invite\nLinks\nRedwoodJS GitHub\nTwitter\nCommunity\nDiscord\nrepeater.dev — Background job processing for the Jamstack\nNetlify Functions\nFauna\nMeteor\nYarn Workspaces\nApollo 3.0\nApollo Server\nPrisma\nJest\nStorybook\nChris Wanstrath\nRob Cameron\nDavid Price\nRedwoodJS Authentication in 5 minutes by Tom on YouTube\nRedwood deploy targets\nAWS Fargate\nSponsors\nAWS Amplify\nAWS Amplify is the fastest, easiest way to build web and mobile apps that scale. aws.amazon.com/amplify\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nTom Preston-Werner is building a full-stack framework for React and GraphQL developers.\nIn this episode we talk about RedwoodJS, a framework that's bringing full-stack to Jamstack.\nTom is a co-founder of GitHub, creator of Jekyll (the OG static site generator), TOML, and Semantic Versioning.\nIf you've been hunting for a full-stack React and GraphQL solution, and envy the integration of frameworks like Rails and Laravel, listen up, because RedwoodJS might just be for for you.",
+ "estimate": {
+  "chunks": 6,
+  "inputTokens": 36261,
+  "outputTokens": 3764,
+  "usd": 0.2203,
+  "basis": "observed (28 runs)"
+ },
+ "usage": {
+  "input": 48908,
+  "output": 3121,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2581,
+ "runMs": 54121,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "254a099b-7f6e-4ca0-b68c-cff4196c4b05",
+   "ms": 6414,
+   "usage": {
+    "input": 7967,
+    "output": 394,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "40a07aa1-1386-445a-a0e0-8d13cd66b8a1",
+   "ms": 5133,
+   "usage": {
+    "input": 8756,
+    "output": 302,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "e447b09c-d4fa-480d-9e66-79f682f96db6",
+   "ms": 10003,
+   "usage": {
+    "input": 8289,
+    "output": 723,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "4cd81413-ab78-4c00-af81-b56955f7b3a8",
+   "ms": 8156,
+   "usage": {
+    "input": 8124,
+    "output": 553,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 4,
+   "requestId": "54d86ce1-8d35-4874-aabc-57024b82b5e3",
+   "ms": 5998,
+   "usage": {
+    "input": 9892,
+    "output": 374,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 5,
+   "requestId": "782cae52-a798-4409-9ec0-59c228d05313",
+   "ms": 11414,
+   "usage": {
+    "input": 5880,
+    "output": 775,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 2110,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Tom Preston-Werner is building a full-stack framework for React and GraphQL developers. In this episode, we talk about RedwoodJS, a framework that's bringing full-stack to Jamstack. Tom is a co-founder of GitHub, creator of Jekyll, the OG static site generator, TOML, and semantic versioning. If you've been on the hunt for a full-stack React and GraphQL solution and envy the integration of frameworks like Rails and Laravel, listen up, 'cause RedwoodJS might just be the framework for you. This episode is sponsored by AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. I'd bet that you're already using at least one AWS service today to support customers, so you're already familiar with the limitless composability of AWS services. But sometimes all that capability can be overwhelming. You just want one thing that's intentionally designed to make modern full-stack development easy. Well, Amplify is for you. AWS Amplify takes the power and scale of AWS and tailors it to your needs as a cloud-based web and mobile app developer. Use it to spin up hosting, storage, authentication, manage GraphQL or REST APIs, serverless functions, and so much more. You can start using AWS Amplify for free with their generous free tier, and as your business scales, you only pay for additional services and resources that you use. It's pretty great. Visit awsamplify.info/react to find a quick tutorial for React developers like us. That's awsamplify.info/react. Infinite Red is your go-to resource as a React and React Native developer. They know these frameworks inside and out, whether your company is Fortune 500 or fighting fortune for an open coworking desk, Infinite Red can help you design, build, and ship quality apps. They've been doing so for over 10 years, and listeners of the show absolutely love having them as a friendly expert resource. Infinite Red will give you $750 when you start or refer a new project. So get expert React and React Native help at reactpodcast.infinite.red. Tom Preston-Werner. Welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 38,
+   "ms": 1085595,
+   "speaker": "chantastic",
+   "old": "Friend First",
+   "new": "Frontend First",
+   "source": "model-knowledge",
+   "reason": "Sam Selikoff and Ryan Toronto host the podcast Frontend First.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "Friend",
+    "First"
+   ],
+   "tokens": [
+    "Frontend",
+    "First"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, yeah, yeah. Well, I I know and I listened to uh an episode um of uh Friend First uh where you talked with um Sam Selikoff and Ryan Toronto. And you were talking about how how it can be really difficult in a long-lived Rails app or like a Ruby app, you know, to be more honest, um where things kind of happen at levels that you don't really understand. And you can insert a, I guess, a a preference at a level that's really hard to find. And I'm kind of curious how JavaScript solves that. Like does JavaScript solve it by being like a a a a less um like metaprogrammable language? Um or is that something that you guard as kind of the designers of the framework?",
+   "overCorrection": {
+    "oldWords": [
+     "Friend"
+    ],
+    "newWords": [
+     "Frontend"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 69,
+   "ms": 2058420,
+   "speaker": "Tom Preston-Werner",
+   "old": "Wonnstrauch,",
+   "new": "Wanstrath,",
+   "source": "notes",
+   "reason": "Chris Wanstrath, GitHub co-founder, is listed in the episode notes.",
+   "confidence": 0.93,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 534,
+   "replaced": [
+    "Wonnstrauch,"
+   ],
+   "tokens": [
+    "Wanstrath,"
+   ],
+   "segmentBefore": "And and so, you build your GraphQL API. But you don't even you don't even you're not even thinking about Apollo. Like there's nothing there that's Apollo-specific. Like we could swap that out with something else if we wanted. Because you're not you're not doing anything Apollo-specific in the backend. Um and so, in there, if you want to connect to a database, if you want a full-stack application, which is probably why you're using Redwood in the first place, you're gonna use a database. And so we use Prisma, which is a query builder, or it's like an ORM. They don't want to call it an ORM. It's kind of an ORM, but it's not. But really, it's, it's just delivering you back like a, like a data structure. Like, it doesn't, you know, in the ActiveRecord way, it's like, here's a model and it's like everything and you call stuff on it. In Prisma, it's literally just like here's some JSON basically. That's the- it's just an object. It's just a plain JavaScript object with some data fields on it that represents what you got back from your data query. And then you have to modify it, right? Separately. And it's- you do it in a- in Redwood, you do it in a functional way. We're not big on classes. We're- we think more in, in packages and functions than we do in classes. It's not a very- we don't use a lot of the class-based stuff in JavaScript. So those are the fundamental pieces that are at runtime. So also at dev time, we've integrated testing with Jest and Storybook with Storybook. So so those two things are integrated and part of the the dream of the development flow, which maybe initially you're not using Storybook as much and you know, none of us write as many tests as we should, as responsibly as we should, but you know, you always want to feel like, you know, you can. And so, um, but where these things really shine is when you start getting a little further. And a dream that I've always had for like 10 years since the GitHub days, like one big problem that we always had was you have a a some some piece of a page that's like deep inside your site that's behind auth. And it's it's only it's only comes up in certain circumstances and you're trying to work on it. And you're like, ah, like I gotta get my database into a state where it's gonna show this page and then I gotta log in as this kind of user that has these characteristics. And you spend like a half an hour just like setting up the data to get you there. And then you're like, ah, finally I can like see my code and like write it. And and my dream has always been to be able to write web frontend code without it being in my application. Right? And this is this is actually, if you are familiar with um Mustache or Friends. That actually- that that was a concept that I stumbled- I didn't write Mustache, but Chris did, um Chris Wonnstrauch, co-founder. And that came from a conversation that we had in a bar, um where I had come across this library that Google had called CTags, I think. And it was this logicless templating language, right? And I saw it and and I I thought, What, like, this would be really cool because it would allow you to build all your HTML and stuff. And you'd have just your, your data bits that would be sort of templatized in there. A little bit of, you know, like it's logicless, but you can do like if that, you know, Boolean stuff in there. And then you could develop it in isolation.",
+   "overCorrection": {
+    "oldWords": [
+     "Wonnstrauch,"
+    ],
+    "newWords": [
+     "Wanstrath,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 2350788,
+   "speaker": "Tom Preston-Werner",
+   "old": "using Sells,",
+   "new": "using Cells,",
+   "source": "model-knowledge",
+   "reason": "Redwood's data-fetching feature is called Cells.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 259,
+   "replaced": [
+    "using",
+    "Sells,"
+   ],
+   "tokens": [
+    "using",
+    "Cells,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I know, I know. It's so beautiful, right? Like, and that's what React really is to me. That that modularized, parameterized, like take this data in and show this thing, right? And you can just- you can consider that thing totally isolated. I mean, in practice, it's often not. But like, you know, for the most part, it's this encapsulated thing. You know, you got to fiddle with stuff that comes in via context, which is kind of like the crappiest part. But there's things in Storybook that we're- that we- that help you deal with that. Or the part where it gets really hard is when you start doing data fetching in your components. Because you're like, I would like my my components themselves to do data fetching so that they can load, you know, asynchronously and separately. And now you're screwed in Storybook because now you're like, well, crap, my thing's gonna try to go talk to a GraphQL database or a GraphQL API somewhere. And like, now, now what am I gonna do? Now, how do I- well, guess what? We solved that in Redwood with the mocking. We use mock service worker and it's, and it's beautiful. You just create a file called whatever.mock.js or .ts, and it represents what data you would want returned in your Storybook. And it'll just as long as you hook it up, right? And it's like super easy. Then it'll just pull that data and it'll use that data to show you your, your thing, right? So if you're using Sells, the data fetching stuff in Redwood, you can easily in Storybook work on your Sells by using the mocking.",
+   "overCorrection": {
+    "oldWords": [
+     "Sells,"
+    ],
+    "newWords": [
+     "Cells,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 2356035,
+   "speaker": "Tom Preston-Werner",
+   "old": "your Sells",
+   "new": "your Cells",
+   "source": "model-knowledge",
+   "reason": "Redwood's data-fetching feature is called Cells.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 274,
+   "replaced": [
+    "your",
+    "Sells"
+   ],
+   "tokens": [
+    "your",
+    "Cells"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I know, I know. It's so beautiful, right? Like, and that's what React really is to me. That that modularized, parameterized, like take this data in and show this thing, right? And you can just- you can consider that thing totally isolated. I mean, in practice, it's often not. But like, you know, for the most part, it's this encapsulated thing. You know, you got to fiddle with stuff that comes in via context, which is kind of like the crappiest part. But there's things in Storybook that we're- that we- that help you deal with that. Or the part where it gets really hard is when you start doing data fetching in your components. Because you're like, I would like my my components themselves to do data fetching so that they can load, you know, asynchronously and separately. And now you're screwed in Storybook because now you're like, well, crap, my thing's gonna try to go talk to a GraphQL database or a GraphQL API somewhere. And like, now, now what am I gonna do? Now, how do I- well, guess what? We solved that in Redwood with the mocking. We use mock service worker and it's, and it's beautiful. You just create a file called whatever.mock.js or .ts, and it represents what data you would want returned in your Storybook. And it'll just as long as you hook it up, right? And it's like super easy. Then it'll just pull that data and it'll use that data to show you your, your thing, right? So if you're using Cells, the data fetching stuff in Redwood, you can easily in Storybook work on your Sells by using the mocking.",
+   "overCorrection": {
+    "oldWords": [
+     "Sells"
+    ],
+    "newWords": [
+     "Cells"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 82,
+   "ms": 2390565,
+   "speaker": "chantastic",
+   "old": "Sells",
+   "new": "Cells",
+   "source": "model-knowledge",
+   "reason": "Redwood's data-fetching feature is called Cells.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 71,
+   "replaced": [
+    "Sells"
+   ],
+   "tokens": [
+    "Cells"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "And you see, you see a lot of this trying to go into design tools, right? Like, you know, so you have, you know, Figma maybe has some integration where you can connect to your, you know, your GraphQL server and get data like that. But this is actually happening in the product. You know, it's not like some separate phase. It's like you can actually do that same thing utilizing Sells and uh and Stories. That's amazing.",
+   "overCorrection": {
+    "oldWords": [
+     "Sells"
+    ],
+    "newWords": [
+     "Cells"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 91,
+   "ms": 2729666,
+   "speaker": "Tom Preston-Werner",
+   "old": "Sells",
+   "new": "Cells",
+   "source": "model-knowledge",
+   "reason": "Redwood 'cells' is the feature being described, misheard as 'Sells'.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 77,
+   "replaced": [
+    "Sells"
+   ],
+   "tokens": [
+    "Cells"
+   ],
+   "segmentBefore": "And so you now you you have to wait, right? And then and then it finishes and then it passes down to the children because it's just the way that React renders. Um and so in the future, we might be able to optimize the way that GraphQL runs to parallelize things or wrap combine things up or do whatever we want to do because we're in there. We have control over that process. So that's what Sells are.",
+   "overCorrection": {
+    "oldWords": [
+     "Sells"
+    ],
+    "newWords": [
+     "Cells"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 94,
+   "ms": 2794470,
+   "speaker": "chantastic",
+   "old": "Sells.",
+   "new": "Cells.",
+   "source": "model-knowledge",
+   "reason": "Refers to Redwood cells, the abstraction just discussed.",
+   "confidence": 0.88,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "Sells."
+   ],
+   "tokens": [
+    "Cells."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I love that. Love that. So, that's Sells. And I think that's a really great little abstraction around around those those concepts. Because I mean, we've all seen components like this. They all look the same. They all look really gross. And um it's really nice the way that you've organized that so these components can be very clear and declarative. Um now, before we jump into services, let's talk about sides. This is a really interesting um construct that you have. Um and the two that Redwood ships with when you build a new Redwood app are gonna be web and API. Um but tell me, kind of what is the notion of a of a side, kind of the abstract notion of a side?",
+   "overCorrection": {
+    "oldWords": [
+     "Sells."
+    ],
+    "newWords": [
+     "Cells."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 5,
+   "segment": 153,
+   "ms": 4618230,
+   "speaker": "Tom Preston-Werner",
+   "old": "@mojambo",
+   "new": "@mojombo",
+   "source": "model-knowledge",
+   "reason": "Tom Preston-Werner's well-known handle is mojombo.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "@mojambo"
+   ],
+   "tokens": [
+    "@mojombo"
+   ],
+   "segmentBefore": "Um my handle is @mojambo on Twitter. And if you just— you can search for me on the internet and you'll find me in in the various places and how to email me. So I'm easy to find. And uh @redwoodjs on Twitter. Give us a follow. Give us a star on GitHub. That helps us a lot. If you want to see GitHub become more um more used and and continue development, a star on GitHub is really valuable. It's a signal for others that there's interest there and that it's gonna be a long-lived product. So those are- that's how you find us.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 5,
+   "segment": 156,
+   "ms": 4671455,
+   "speaker": "chantastic",
+   "old": "with Chantastic and",
+   "new": "with chantastic and",
+   "source": "seed",
+   "reason": "The host's name is styled lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "with",
+    "Chantastic",
+    "and"
+   ],
+   "tokens": [
+    "with",
+    "chantastic",
+    "and"
+   ],
+   "segmentBefore": "This has been episode 117 of React Podcast with Chantastic and guest Tom Preston-Werner. A transcript for this episode has been sponsored by me. If you'd like to support the show by sponsoring a transcript and have your name read into an episode of React Podcast, send me a DM on Twitter @chantastic or @reactpodcast. You can find transcripts, links, and show notes at react podcast.com/117. Thanks to our sponsors, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST API, serverless functions, and more. Check out awsamplify.info/react. Infinite Red is your friendly expert resource for React and React Native. They've worked with developers and entrepreneurs like you to design, build, and ship quality apps, and they've been doing it for over 10 years. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Michael Delport. It was produced by Michael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 5,
+   "segment": 156,
+   "ms": 4784442,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "The host's name is styled lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 290,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 117 of React Podcast with chantastic and guest Tom Preston-Werner. A transcript for this episode has been sponsored by me. If you'd like to support the show by sponsoring a transcript and have your name read into an episode of React Podcast, send me a DM on Twitter @chantastic or @reactpodcast. You can find transcripts, links, and show notes at react podcast.com/117. Thanks to our sponsors, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST API, serverless functions, and more. Check out awsamplify.info/react. Infinite Red is your friendly expert resource for React and React Native. They've worked with developers and entrepreneurs like you to design, build, and ship quality apps, and they've been doing it for over 10 years. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Michael Delport. It was produced by Michael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 69,
+   "ms": 1903670,
+   "speaker": "Tom Preston-Werner",
+   "old": "CTags,",
+   "new": "CTemplate,",
+   "source": "model-knowledge",
+   "reason": "Google's logicless templating library that inspired Mustache is CTemplate.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 5,
+   "segment": 156,
+   "ms": 4667840,
+   "speaker": "chantastic",
+   "old": "react podcast.com/117.",
+   "new": "reactpodcast.com/117.",
+   "source": "notes",
+   "reason": "The show's domain was split by the recogniser.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "c7b6f98cdd",
+   "segment": 4,
+   "ms": 222760,
+   "time": "00:03:42",
+   "speaker": "chantastic",
+   "words": "a funny year on site",
+   "note": "Phrase unclear; possibly 'on all sides' or similar. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "14217286a9",
+   "segment": 45,
+   "ms": 1367840,
+   "time": "00:22:47",
+   "speaker": "Tom Preston-Werner",
+   "words": "for the website, we've chosen React",
+   "note": "Likely 'web side' (Redwood term) rather than 'website'; check audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3b70deef1c",
+   "segment": 95,
+   "ms": 2831600,
+   "time": "00:47:11",
+   "speaker": "Tom Preston-Werner",
+   "words": "the website and the API side",
+   "note": "Likely 'web side' (Redwood side), but changing would alter word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0108a453ff",
+   "segment": 103,
+   "ms": 3031314,
+   "time": "00:50:31",
+   "speaker": "Tom Preston-Werner",
+   "words": "a website",
+   "note": "Likely 'web side' referring to the Redwood web side; check audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "aca4dbcb4d",
+   "segment": 131,
+   "ms": 3859580,
+   "time": "01:04:19",
+   "speaker": "Tom Preston-Werner",
+   "words": "MagicLinks.",
+   "note": "Probably the Magic.link auth provider; check the audio to confirm the name and how to write it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0a5ec61a45",
+   "segment": 134,
+   "ms": 3873897,
+   "time": "01:04:33",
+   "speaker": "chantastic",
+   "words": "awesome options",
+   "note": "'awesome' was recognised with low confidence; the intended word is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "283d568e5f",
+   "segment": 153,
+   "ms": 4632750,
+   "time": "01:17:12",
+   "speaker": "Tom Preston-Werner",
+   "words": "see GitHub become more um more used",
+   "note": "The speaker likely meant Redwood rather than GitHub. Check the audio, but don't edit without confirmation.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7a51d8963a",
+   "segment": 156,
+   "ms": 4667840,
+   "time": "01:17:47",
+   "speaker": "chantastic",
+   "words": "edited by ⟦Michael⟧ Delport",
+   "note": "The editor's name is low-confidence. Confirm the first name.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:18:02.846Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
