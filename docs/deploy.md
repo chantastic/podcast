@@ -9,7 +9,7 @@ Cloudflare Workers Builds (the Worker's Git integration). Nothing else deploys t
 | Production branch | `main` |
 | Build command | `npm test` (a failing test fails the build, and the deploy step never runs) |
 | Deploy command | `npm run deploy` (`astro build && wrangler deploy`) |
-| Builds for non-production branches | **off** (no branch or PR builds, so `transcripts-pr-e` / PR #38 never builds or uploads) |
+| Branch control > Enable Preview Builds | **unchecked** (no branch or PR builds: `transcripts-pr-e` / PR #38 never builds, and nothing non-main ever runs against the production D1/R2) |
 | Root directory | `/` |
 
 Node comes from `.node-version` (24; the tests use `node:sqlite`).
