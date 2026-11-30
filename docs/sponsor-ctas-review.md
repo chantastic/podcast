@@ -2,7 +2,7 @@
 
 One normalized call to action per sponsor (name, short pitch, link), shown on **every** episode that sponsor
 sponsored, replacing the 111 stored sponsor reads (28 distinct wordings). Source: `data/reactpodcast/sponsor-ctas.json` (copied into entities.json and D1 `sponsors.cta` / `cta_url` in PR B).
-The stored reads still render until PR C turns `notesFromEntities` on.
+Rendered on every episode page and feed item since PR C (`notesFromEntities` on); the stored reads were removed.
 
 Rendered as `<h3>{name}</h3><p>{pitch} <a href="{link}">{link without https://www.}</a></p>` under one
 `<h2>Sponsors</h2>`. Every row of `data/reactpodcast/entities-review.csv` with action `cta_replaces_read`

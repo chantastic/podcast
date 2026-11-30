@@ -170,7 +170,7 @@ export function peopleLd(show, people) {
 export function personLd(show, person) {
   const I = ids(show);
   const path = `/people/${person.slug}`;
-  const sameAs = LINK_ORDER.map((k) => person.links?.[k]).filter(Boolean);
+  const sameAs = [...LINK_ORDER.map((k) => person.links?.[k]), ...(person.profileLinks || []).map((l) => l.url)].filter(Boolean);
   const crumbs = [['People', '/people'], [person.name, path]];
   return graph(
     pageNode(show, 'ProfilePage', path, person.name, crumbs, { mainEntity: ref(I.person(person)) }),

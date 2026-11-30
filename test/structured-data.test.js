@@ -96,11 +96,11 @@ describe('page shapes', () => {
     }
   });
 
-  test('person: name, url, sameAs (website, X, GitHub); ProfilePage', async () => {
+  test('person: name, url, sameAs (website, X, GitHub, profile links); ProfilePage', async () => {
     const b = await ld(PersonPage, '/people/chantastic');
     expect(node(b, 'Person')).toEqual({
       '@type': 'Person', '@id': `${O}/people/chantastic#person`, name: 'chantastic', url: `${O}/people/chantastic`,
-      sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic'], mainEntityOfPage: { '@id': `${O}/people/chantastic` },
+      sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic', 'https://egghead.io/instructors/michael-chan?af=1x80ad'], mainEntityOfPage: { '@id': `${O}/people/chantastic` },
     });
     expect(node(b, 'ProfilePage')).toMatchObject({ mainEntity: { '@id': `${O}/people/chantastic#person` } });
   });

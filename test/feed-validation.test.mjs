@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { entitiesFromJson } from '../src/entities-json.js';
 import { buildFeed, subtitle255, SUBTITLE_MAX, FEED_NOTES_MAX } from '../src/feed.js';
 import { esc } from '../src/xml.js';
 
@@ -226,7 +227,8 @@ test('subtitle255 caps real episode subtitles so the escaped value stays at or u
 });
 
 test('built production feed passes Apple and length validation', () => {
-  assertValidPodcastFeed(buildFeed(show, env, eps), 'buildFeed');
+  const entities = entitiesFromJson(JSON.parse(readFileSync(new URL('../data/reactpodcast/entities.json', import.meta.url))));
+  assertValidPodcastFeed(buildFeed(show, env, eps, { entities }), 'buildFeed');
 });
 
 test('checked-in production feed fixture passes Apple and length validation', () => {

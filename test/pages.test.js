@@ -90,6 +90,10 @@ describe('people and sponsors', () => {
     const html = await (await render(PersonPage, 'production', '/people/chantastic')).text();
     expect(html).toContain('<h1>chantastic</h1>');
     expect(html).toContain('<a href="https://chan.dev" rel="me noopener">Website</a>');
+    // Profile links live on the person page (not in each episode's credits).
+    expect(html).toContain('<a href="https://egghead.io/instructors/michael-chan?af=1x80ad" rel="me noopener">egghead</a>');
+    const ep87 = await (await render(EpisodePage, 'production', '/episodes/87')).text();
+    expect(ep87).toContain('<li>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev">Website</a></li>');
     expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
     expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/people/chantastic">');
   });

@@ -3,6 +3,7 @@ import { clockTime, timestampHash, parseTimestampHash, renderTranscriptHtml, wit
 import { getTranscript, getEpisode, listEpisodes } from '../src/db.js';
 import { env } from 'cloudflare:workers';
 import { buildFeed } from '../src/feed.js';
+import { notesEntities } from '../src/entities.js';
 import { readFileSync } from 'node:fs';
 
 const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));
@@ -109,7 +110,7 @@ describe('feed transcript tags', () => {
   test('timed episodes get VTT and SRT media tags; untimed episodes get none; no HTML tag', async () => {
     const envProd = { ...show.environments.production, name: 'production', block: true };
     const eps = await listEpisodes(env.DB, 'reactpodcast', { full: true });
-    const xml = buildFeed(show, envProd, eps, { lastBuildDate: show.feedUpdatedAt });
+    const xml = buildFeed(show, envProd, eps, { lastBuildDate: show.feedUpdatedAt, entities: await notesEntities(env.DB, 'reactpodcast') });
     expect(xml).not.toContain('type="text/html"');
     expect(xml).not.toContain('/episodes/18/transcript"');
     expect(xml).not.toContain('/episodes/112/transcript');
