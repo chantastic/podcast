@@ -33,6 +33,7 @@ const mediaObject = (key, body) => ({
 const objects = new Map([
   ['transcripts/18.vtt', vttBody],
   ['transcripts/14.vtt', vttBody],
+  ['reactpodcast/transcripts/versions/51/2.vtt', vttBody],
 ]);
 export const env = {
   DB: { prepare: (sql) => statement(sql) },

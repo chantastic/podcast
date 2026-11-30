@@ -24,8 +24,14 @@ function baseHeaders(obj) {
   return h;
 }
 
+// Staged (unpromoted) transcript drafts: <prefix>transcripts/versions/<slug>/... They are review copies, so they are
+// never indexed and never edge-cached (a re-run can rewrite one; the immutable 1-year policy is for audio/images).
+export const isStagedTranscript = (key) => /(^|\/)transcripts\/versions\//.test(key);
+const STAGED_HEADERS = { 'x-robots-tag': 'noindex', 'cache-control': 'no-cache' };
+
 export async function serveMedia(request, envBindings, ctx, key) {
   if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
+  if (isStagedTranscript(key)) return serveStaged(request, envBindings, key);
   const cache = caches.default;
   const cacheKey = new Request(new URL(request.url).toString(), { method: 'GET' });
   const cached = await cache.match(new Request(cacheKey, { headers: request.headers }));
@@ -55,6 +61,29 @@ export async function serveMedia(request, envBindings, ctx, key) {
   const obj = await envBindings.MEDIA.get(key, range ? { range } : undefined);
   const h = baseHeaders(obj);
   h.set('x-media-cache', 'MISS');
+  if (range) {
+    h.set('content-range', `bytes ${range.offset}-${range.offset + range.length - 1}/${obj.size}`);
+    h.set('content-length', String(range.length));
+    return new Response(obj.body, { status: 206, headers: h });
+  }
+  h.set('content-length', String(obj.size));
+  return new Response(obj.body, { status: 200, headers: h });
+}
+
+async function serveStaged(request, envBindings, key) {
+  const head = await envBindings.MEDIA.head(key);
+  if (!head) return new Response('Not found', { status: 404, headers: { 'x-robots-tag': 'noindex' } });
+  const withStaged = (h) => { for (const [k, v] of Object.entries(STAGED_HEADERS)) h.set(k, v); return h; };
+  const inm = request.headers.get('if-none-match');
+  if (inm && inm === head.httpEtag) return new Response(null, { status: 304, headers: withStaged(baseHeaders(head)) });
+  if (request.method === 'HEAD') {
+    const h = withStaged(baseHeaders(head)); h.set('content-length', String(head.size));
+    return new Response(null, { status: 200, headers: h });
+  }
+  const range = parseRange(request.headers.get('range'), head.size);
+  if (range === 'unsatisfiable') return new Response(null, { status: 416, headers: { 'content-range': `bytes */${head.size}`, 'x-robots-tag': 'noindex' } });
+  const obj = await envBindings.MEDIA.get(key, range ? { range } : undefined);
+  const h = withStaged(baseHeaders(obj));
   if (range) {
     h.set('content-range', `bytes ${range.offset}-${range.offset + range.length - 1}/${obj.size}`);
     h.set('content-length', String(range.length));
