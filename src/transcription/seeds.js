@@ -130,8 +130,9 @@ export async function fingerprint(input) {
 }
 
 // Provider cost for one episode from the show's pricing table (USD per hour of audio).
-export function estimateUsd(seconds, pricing, { keyterms = true, prompt = false, speakerLabels = true } = {}) {
+export function estimateUsd(seconds, pricing, { keyterms = true, prompt = false, speakerLabels = true, speakerId = false } = {}) {
   const r = pricing?.usdPerHour || {};
-  const rate = (r.model || 0) + (speakerLabels ? r.speakerLabels || 0 : 0) + (keyterms ? r.keyterms || 0 : 0) + (prompt ? r.prompt || 0 : 0);
+  const speakerIdRate = r.speakerIdUsdPerHour ?? pricing?.speakerIdUsdPerHour ?? 0;
+  const rate = (r.model || 0) + (speakerLabels ? r.speakerLabels || 0 : 0) + (keyterms ? r.keyterms || 0 : 0) + (prompt ? r.prompt || 0 : 0) + (speakerId ? speakerIdRate : 0);
   return Math.round((Number(seconds) / 3600) * rate * 10000) / 10000;
 }

@@ -14,6 +14,7 @@ import { buildSeeds, fingerprint, estimateUsd } from './seeds.js';
 import { loadInputsD1 } from './inputs.js';
 import { requestBody, submit, getTranscript } from './assemblyai.js';
 import { toSegments, nameSpeakersFromPeople, renderMarkdown, renderVtt } from './result.js';
+import { isGroupEpisode, speakerIdentificationRequest, shouldFollowUpSpeakerId, speakerIdFromTranscript, diarizedSpeaker, applySpeakerIdMapping, identifySpeakers } from './speaker-id.js';
 import * as store from './store.js';
 import { wordSegments, toCues } from './cues.js';
 
@@ -28,8 +29,12 @@ export async function planEpisode(io, { show, config }, input) {
   const seconds = Number(input.episode.durationSeconds);
   // No free-text prompt (brief section 1): key terms only.
   const params = { speech_models: [config.speechModel], speaker_labels: !!config.speakerLabels, punctuate: true, format_text: true, keyterms_prompt: seeds.keyterms };
+  // Group episodes (more than one guest, a panel, or 3+ credited people) request Speaker Identification
+  // on the original transcription. Effort is always low. Single-guest episodes skip it.
+  const speakerId = !!(config.speakerLabels && isGroupEpisode(input.people));
+  if (speakerId) params.speech_understanding = { request: { speaker_identification: speakerIdentificationRequest(input.people) } };
   const fp = await fingerprint({ provider: config.provider, audio: { key: input.episode.audioKey, etag: String(head.etag || '').replace(/"/g, ''), size: head.size ?? null }, params });
-  const costUsd = estimateUsd(seconds, config.pricing, { keyterms: seeds.keyterms.length > 0, prompt: false, speakerLabels: !!config.speakerLabels });
+  const costUsd = estimateUsd(seconds, config.pricing, { keyterms: seeds.keyterms.length > 0, prompt: false, speakerLabels: !!config.speakerLabels, speakerId });
   if (seeds.overLimit) io.log?.({ transcribe: 'seed-limit', slug: input.episode.slug, count: seeds.count, limit: seeds.limit });
   return { slug: input.episode.slug, number: input.episode.number, title: input.episode.title, audioKey: input.episode.audioKey, seconds, params, fingerprint: fp, costUsd, seeds };
 }
@@ -67,7 +72,7 @@ export async function submitRun(io, { show, config }, { episodes, dryRun = false
     try {
       // forceFailure 'audio' (demo/test): point the provider at a URL that 404s; it fails at download, at no charge.
       const audioUrl = forceFailure === 'audio' ? mediaUrl(show, `${show.r2Prefix}audio/does-not-exist-${version}.mp3`) : mediaUrl(show, p.audioKey);
-      const body = requestBody({ audioUrl, model: config.speechModel, keyterms: p.params.keyterms_prompt, speakerLabels: config.speakerLabels, webhook });
+      const body = requestBody({ audioUrl, model: config.speechModel, keyterms: p.params.keyterms_prompt, speakerLabels: config.speakerLabels, webhook, speechUnderstanding: p.params.speech_understanding });
       const res = await submit(io.fetch, io.apiKey, body);
       await store.setProviderId(io.db, k, res.id, io.now());
       out[p.slug] = { version, providerId: res.id, status: res.status };
@@ -85,19 +90,43 @@ export async function completeVersion(io, { show, config }, row, raw, { forceFai
   const k = { showId: show.id, slug: row.slug, version: row.version };
   const [ep] = await io.db.all('SELECT title, guid FROM episodes WHERE show_id = ? AND slug = ?', [show.id, row.slug]);
   const people = ep ? await io.db.all('SELECT p.slug, p.name, ep.role FROM episode_people ep JOIN people p ON p.slug = ep.person_slug WHERE ep.show_id = ? AND ep.episode_guid = ? ORDER BY ep.position', [show.id, ep.guid]) : [];
-  const named = nameSpeakersFromPeople(toSegments(raw), people, { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' });
+  const params = typeof row.params === 'string' ? JSON.parse(row.params) : row.params || {};
+  const alreadyRequested = !!params.speech_understanding?.request?.speaker_identification;
+  let sidRaw = raw;
+  let followedUp = false;
+  const letterSegments = (doc) => {
+    const mapping = speakerIdFromTranscript(doc)?.mapping;
+    return (doc.utterances || []).map((u) => ({ start_ms: u.start, end_ms: u.end, speaker: diarizedSpeaker(u, mapping), text: String(u.text || '').trim() }));
+  };
+  // Fallback: metadata did not request it, but stage A found 3+ voices and no host introduction.
+  if (shouldFollowUpSpeakerId(letterSegments(raw), people, { alreadyRequested }) && row.provider_id) {
+    const extra = estimateUsd(raw.audio_duration, config.pricing, { keyterms: false, prompt: false, speakerLabels: false, speakerId: true });
+    const month = round(await store.monthSpendUsd(io.db, io.now()));
+    const caps = config.caps || {};
+    if (caps.monthUsd != null && month + extra > caps.monthUsd) {
+      io.log?.({ transcribe: 'speaker-id-skipped', slug: row.slug, version: row.version, why: 'month cap' });
+    } else {
+      const sid = await identifySpeakers(io.fetch, io.apiKey, { transcriptId: row.provider_id, people });
+      sidRaw = { ...raw, speech_understanding: sid.speech_understanding || sid };
+      followedUp = true;
+      await io.media.put(`${show.r2Prefix}transcripts/versions/${row.slug}/${row.version}/speaker-id.json`, JSON.stringify({ transcript_id: row.provider_id, effort: 'low', response: sid }), 'application/json; charset=utf-8');
+    }
+  }
+  const mapping = speakerIdFromTranscript(sidRaw)?.mapping;
+  let named = nameSpeakersFromPeople(toSegments(sidRaw).length ? toSegments({ ...sidRaw, utterances: (sidRaw.utterances || []).map((u) => ({ ...u, speaker: diarizedSpeaker(u, mapping) })) }) : letterSegments(sidRaw), people, { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' });
+  if (mapping) named = applySpeakerIdMapping(named, mapping, people);
   const keys = { json: store.versionKey(show, row.slug, row.version, 'json'), vtt: store.versionKey(show, row.slug, row.version, 'vtt'), md: store.versionKey(show, row.slug, row.version, 'md') };
   if (forceFailure === 'store') throw new Error('forced failure before writing the draft (forceFailure: store)');
-  await io.media.put(keys.json, JSON.stringify(raw), 'application/json; charset=utf-8');
+  await io.media.put(keys.json, JSON.stringify(sidRaw), 'application/json; charset=utf-8');
   // Captions are sentence-level cues from the word list; the stored segments stay speaker turns (the page shows turns).
-  const cues = toCues(wordSegments(raw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name })), config.cues);
+  const cues = toCues(wordSegments(sidRaw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name })), config.cues);
   await io.media.put(keys.vtt, renderVtt(cues), 'text/vtt; charset=utf-8');
   await io.media.put(keys.md, renderMarkdown({ title: ep?.title || row.slug, segments: named.segments }), 'text/markdown; charset=utf-8');
-  const params = typeof row.params === 'string' ? JSON.parse(row.params) : row.params || {};
-  const costUsd = estimateUsd(raw.audio_duration, config.pricing, { keyterms: (params.keyterms_prompt || []).length > 0, prompt: !!params.prompt, speakerLabels: !!params.speaker_labels });
+  const speakerIdBilled = alreadyRequested || followedUp;
+  const costUsd = estimateUsd(raw.audio_duration, config.pricing, { keyterms: (params.keyterms_prompt || []).length > 0, prompt: !!params.prompt, speakerLabels: !!params.speaker_labels, speakerId: speakerIdBilled });
   await store.markCompleted(io.db, k, { text: raw.text || '', segments: named.segments, speakers: named.speakers, speakerMap: named.speakerMap, durationSeconds: raw.audio_duration, costUsd, speechModel: raw.speech_model_used || config.speechModel, keys }, io.now());
   await store.stageADone(io.db, show.id, row.slug, row.created_at);
-  return { version: row.version, costUsd, speakers: named.matches, doubts: named.doubts, keys };
+  return { version: row.version, costUsd, speakers: named.matches, doubts: named.doubts, keys, speakerId: speakerIdBilled ? (followedUp ? 'follow-up' : 'inline') : undefined };
 }
 
 export async function syncRun(io, ctx, { episodes, providerId, forceFailure } = {}) {
