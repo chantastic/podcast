@@ -262,6 +262,15 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "https://reactpodcast.simplecast.com/episodes/85",
+      "replace": "https://chantastic.fm/episodes/85",
+      "why": "Point stale reactpodcast.simplecast.com episode link at the chantastic.fm equivalent"
     }
   ],
   "121": [
@@ -766,6 +775,15 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "https://reactpodcast.simplecast.com/episodes/47",
+      "replace": "https://chantastic.fm/episodes/47",
+      "why": "Point stale reactpodcast.simplecast.com episode link at the chantastic.fm equivalent"
     }
   ],
   "113": [
@@ -1017,6 +1035,15 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/timneutkens\">GitHub</a>",
+      "replace": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/chantastic\">GitHub</a>",
+      "why": "Chan's GitHub URL was wrongly pointed at github.com/timneutkens (same swap as episode 121)"
     }
   ],
   "123": [
@@ -1045,6 +1072,24 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/timneutkens\">GitHub</a>",
+      "replace": "chantastic — <a href=\"https://twitter.com/chantastic\">Twitter</a>, <a href=\"https://github.com/chantastic\">GitHub</a>",
+      "why": "Chan's GitHub URL was wrongly pointed at github.com/timneutkens (same swap as episode 121)"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h3>People mentioned</h3><ul><li><h2>Sponsors</h2></li></ul>",
+      "replace": "<h2>Sponsors</h2>",
+      "why": "Remove the empty People mentioned heading and un-nest the Sponsors heading from a list item (markup only; wording unchanged)"
     }
   ],
   "1": [
@@ -1867,6 +1912,24 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "https://reactpodcast.simplecast.fm/6",
+      "replace": "https://chantastic.fm/episodes/6",
+      "why": "Point stale reactpodcast.simplecast.fm episode link at the chantastic.fm equivalent"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "https://reactpodcast.simplecast.fm/27",
+      "replace": "https://chantastic.fm/episodes/27",
+      "why": "Point stale reactpodcast.simplecast.fm episode link at the chantastic.fm equivalent"
     }
   ],
   "72": [

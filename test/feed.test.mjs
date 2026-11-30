@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildFeed } from '../src/feed.js';
+import { metaDescription } from '../src/site.js';
 import { legacyRedirect } from '../src/redirects.js';
 
 const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));
@@ -44,4 +45,20 @@ test('legacy URLs redirect to episode pages', () => {
   assert.deepEqual(legacyRedirect(show, '/rss', nums), { location: '/feed.xml', status: 301 });
   assert.deepEqual(legacyRedirect(show, '/people/chris-on-code', nums), { location: '/people/chris-sev', status: 301 });
   assert.equal(legacyRedirect(show, '/999', nums), null);
+});
+
+test('metaDescription leaves short text alone and trims mid-word cuts at a word boundary', () => {
+  assert.equal(metaDescription('Hello world'), 'Hello world');
+  assert.equal(metaDescription('x'.repeat(300)), 'x'.repeat(300));
+  const summary = eps.find((e) => e.number === 123).summary;
+  assert.ok(summary.includes('what skills'));
+  const desc = metaDescription(summary);
+  assert.ok(desc.endsWith('…'));
+  assert.ok(desc.length <= 300);
+  assert.equal(desc.includes('what sk'), false);
+  assert.ok(desc.endsWith(' what…') || /\swhat…$/.test(desc));
+  const ep112 = metaDescription(eps.find((e) => e.number === 112).summary);
+  assert.ok(ep112.endsWith('…'));
+  assert.equal(ep112.includes('of conten'), false);
+  assert.ok(/of…$/.test(ep112));
 });

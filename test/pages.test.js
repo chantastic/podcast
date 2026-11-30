@@ -267,3 +267,43 @@ describe('middleware', () => {
     expect(res.status).toBe(404);
   });
 });
+
+describe('review fixes: notes markup, stale links, meta descriptions', () => {
+  test('episodes 122 and 123 point the chantastic GitHub link at github.com/chantastic', async () => {
+    for (const n of [122, 123]) {
+      const html = await (await render(EpisodePage, 'production', `/episodes/${n}`)).text();
+      expect(html).toContain('chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>');
+      expect(html).not.toContain('chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/timneutkens">GitHub</a>');
+    }
+  });
+
+  test('episode 123 does not leave an empty People mentioned heading or nest Sponsors in a list item', async () => {
+    const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
+    expect(html).not.toContain('People mentioned');
+    expect(html).not.toContain('<ul><li><h2>Sponsors</h2></li></ul>');
+    expect(html).toContain('<h2>Sponsors</h2>');
+  });
+
+  test('episode notes point former simplecast episode URLs at chantastic.fm', async () => {
+    const ep112 = await (await render(EpisodePage, 'production', '/episodes/112')).text();
+    expect(ep112).toContain('https://chantastic.fm/episodes/47');
+    expect(ep112).not.toContain('reactpodcast.simplecast.com');
+    const ep99 = await (await render(EpisodePage, 'production', '/episodes/99')).text();
+    expect(ep99).toContain('https://chantastic.fm/episodes/85');
+    expect(ep99).not.toContain('reactpodcast.simplecast.com');
+    const ep70 = await (await render(EpisodePage, 'production', '/episodes/70')).text();
+    expect(ep70).toContain('https://chantastic.fm/episodes/6');
+    expect(ep70).toContain('https://chantastic.fm/episodes/27');
+    expect(ep70).not.toContain('reactpodcast.simplecast.fm');
+  });
+
+  test('episode 123 meta description trims at a word boundary', async () => {
+    const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
+    const m = html.match(/<meta name="description" content="([^"]*)">/);
+    expect(m).toBeTruthy();
+    const desc = m[1];
+    expect(desc).not.toContain('what sk');
+    expect(desc.endsWith('…') || desc.endsWith('&hellip;')).toBe(true);
+    expect(desc.length).toBeLessThanOrEqual(300);
+  });
+});

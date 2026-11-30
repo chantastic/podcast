@@ -1,13 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Credits from './Credits.astro';
-import { episodePath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks } from '../site.js';
+import { episodePath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks, metaDescription } from '../site.js';
 import * as LD from '../structured-data.js';
 const { show, env, e, people = [], sponsors = [] } = Astro.props;
 const path = episodePath(e);
 const audio = mediaUrl(env, e.audioKey);
 ---
-<Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={(e.summary || e.subtitle || show.description).slice(0, 300)} path={path} ld={LD.episodeLd(show, e, { people, sponsors })} image={imageUrl(show, env, e)}>
+<Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={metaDescription(e.summary || e.subtitle || show.description)} path={path} ld={LD.episodeLd(show, e, { people, sponsors })} image={imageUrl(show, env, e)}>
 <article>
 <h1>{e.title}</h1>
 <div class="meta">Episode {e.number} · {fmtDate(e.publishedAt)} · {e.duration}</div>
