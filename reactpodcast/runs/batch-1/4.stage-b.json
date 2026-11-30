@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "e9fbccf17e9e01f35025a4bb86bdb373a8b34c9bee5315c4d6e0c8d63dfba0f7",
+ "cacheKey": "2e7ca86e383b9de97bd27de578f4fe65bc50c54e5bc3b62d99cfdc372e63bd50",
  "seeds": [
   "Michael Jackson",
   "Henry Zhu",
@@ -40,17 +40,17 @@
  "estimate": {
   "chunks": 4,
   "inputTokens": 19785,
-  "outputTokens": 2116,
-  "usd": 0.1215,
-  "basis": "observed (9 runs)"
+  "outputTokens": 2376,
+  "usd": 0.1267,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 28221,
-  "output": 1844,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1498,
- "runMs": 35827,
+ "costUsd": 0,
+ "runMs": 2723,
  "calls": [
   {
    "chunk": 0,
@@ -146,6 +146,52 @@
     ],
     "soundsAlike": true
    }
+  },
+  {
+   "chunk": 2,
+   "segment": 107,
+   "ms": 2129522,
+   "speaker": "Henry Zhu",
+   "old": "prepack,",
+   "new": "Prepack,",
+   "source": "model-knowledge",
+   "reason": "Prepack is the product name; corrected casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 87,
+   "replaced": [
+    "prepack,"
+   ],
+   "tokens": [
+    "Prepack,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, yeah. Um, so there's It might not be this, but there's two other things. There's a Babel plugin called like inline React something and uh elements, and there's also a hoisting thing where it can hoist static uh like JSX. Like if it was just like a div with like text in it, then we can move that outside of the function because you know it's static. Um I think the thing you're talking about, because you're talking about Dominic, um he uh been working on prepack, um which is uh a separate thing which optimizes your code, um and he he's been working on like specific React Or a better version of that, basically. Yeah.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 115,
+   "ms": 2233570,
+   "speaker": "Henry Zhu",
+   "old": "prepack",
+   "new": "Prepack",
+   "source": "model-knowledge",
+   "reason": "Prepack is the product name; corrected casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "prepack"
+   ],
+   "tokens": [
+    "Prepack"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Oh yeah. Yeah, yeah, for sure. But yeah, real quick though, like prepack is also built on- it's not- it's built on top of Babel. It's not a plugin or anything, but it uses like the underlying Babel libraries. So",
+   "overCorrection": null
   }
  ],
  "rejected": [
@@ -190,34 +236,6 @@
    "model": "claude-opus-5-5",
    "status": "rejected",
    "why": "model-knowledge below 0.9 confidence (0.6)"
-  },
-  {
-   "chunk": 2,
-   "segment": 107,
-   "ms": 2106150,
-   "speaker": "Henry Zhu",
-   "old": "prepack,",
-   "new": "Prepack,",
-   "source": "model-knowledge",
-   "reason": "Prepack is the product name; corrected casing.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 115,
-   "ms": 2230581,
-   "speaker": "Henry Zhu",
-   "old": "prepack",
-   "new": "Prepack",
-   "source": "model-knowledge",
-   "reason": "Prepack is the product name; corrected casing.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
   }
  ],
  "listens": [
@@ -252,12 +270,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:30:04.659Z",
+ "createdAt": "2026-11-30T18:27:42.454Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "ee7d41e26ab069e37984c9961c03d96f9dfdc9a3e4c983cb629f5e451911d5fe",
+  "from": "proposals",
+  "originalCostUsd": 0.1498,
+  "originalCreatedAt": "2026-11-30T16:30:02.323Z"
  }
 }

@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "6445d92b85b79750962fc168875cf63f2e0cb4581e9d1b807352ba777bdfec76",
+ "cacheKey": "60462aef0334f9aeecb7ed76a9c8635e2fd47bd491e8cc07d863096ae0737d42",
  "seeds": [
   "Michael Jackson",
   "Nitin Tulswani",
@@ -39,17 +39,17 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 15214,
-  "outputTokens": 1645,
-  "usd": 0.0938,
-  "basis": "observed (13 runs)"
+  "outputTokens": 1827,
+  "usd": 0.0974,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 21103,
-  "output": 2364,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1317,
- "runMs": 38466,
+ "costUsd": 0,
+ "runMs": 2477,
  "calls": [
   {
    "chunk": 0,
@@ -248,7 +248,7 @@
    "confidence": 0.6,
    "model": "claude-opus-5-5",
    "status": "rejected",
-   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+   "why": "model-knowledge below 0.9 confidence (0.6)"
   }
  ],
  "listens": [
@@ -343,12 +343,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:34:53.554Z",
+ "createdAt": "2026-11-30T18:29:41.748Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "312129dcce2ff11c75420ebfc8b2abe8b16a4fc2ada91febaea0e842e0fbf3af",
+  "from": "proposals",
+  "originalCostUsd": 0.1317,
+  "originalCreatedAt": "2026-11-30T16:34:51.684Z"
  }
 }

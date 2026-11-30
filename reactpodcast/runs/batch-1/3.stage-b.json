@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "3bf1b99b835e11187d4e9cf5d3a6fe75d435f27d47cbc95399bb8d1ed978d3cf",
+ "cacheKey": "1a3dacdc1eaabf19ea937c2f6b87e8f904b7f2994b5e9e75940585b60b47ef6d",
  "seeds": [
   "Michael Jackson",
   "Dan Abramov",
@@ -41,18 +41,18 @@
  "evidence": "Title: 3: The Future of React with Dan Abramov\n\nEpisode notes:\nIn this episode Michael Jackson talks with Dan Abramov, author of Redux and create-react-app, about the responsibility that comes with being an influential voice for React, how future versions of React will leverage requestIdleCallback to schedule work, and the possibility of a future API for React that makes it easier to do async work.\nFeaturing\nDan Abramov — Twitter , GitHub , Medium\nMichael Jackson — Twitter , GitHub , Website\nLinks\nBeyond React 16 by Dan Abramov at JSConf Iceland\nrequestIdleCallback API\n\nDescription:\nIn this episode Michael Jackson talks with Dan Abramov, author of Redux and create-react-app, about the responsibility that comes with being an influential voice for React, how future versions of React will leverage requestIdleCallback to schedule work, and the possibility of a future API for React that makes it easier to do async work.",
  "estimate": {
   "chunks": 3,
-  "inputTokens": 14595,
-  "outputTokens": 1594,
-  "usd": 0.0903,
-  "basis": "observed (8 runs)"
+  "inputTokens": 14659,
+  "outputTokens": 1761,
+  "usd": 0.0939,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 19906,
-  "output": 1064,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1009,
- "runMs": 25935,
+ "costUsd": 0,
+ "runMs": 2860,
  "calls": [
   {
    "chunk": 0,
@@ -154,18 +154,24 @@
    "segment": 69,
    "ms": 2103630,
    "time": "00:35:03",
-   "speaker": "Speaker B",
+   "speaker": "Michael Jackson",
    "words": "isn't doing React Native",
    "note": "The phrase 'now that Facebook isn't doing React Native' may be a mishearing of 'React Conf', since the speaker is talking about React conferences.",
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:28:55.405Z",
+ "createdAt": "2026-11-30T18:27:13.321Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "42a5194d23583320b4a044fcdfa428d43d219f1c7d9de0b30e6c784238de1cc2",
+  "from": "proposals",
+  "originalCostUsd": 0.1009,
+  "originalCreatedAt": "2026-11-30T16:28:53.045Z"
  }
 }

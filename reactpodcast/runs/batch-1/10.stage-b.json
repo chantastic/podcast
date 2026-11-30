@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "36c2ca7ae85423e0c68aa4653f975ef9dea195cb8a432542e2ebbbc9b65201f9",
+ "cacheKey": "eac97d7b39c5dce0073e7491a8598ded19ec21c46343c2c49e1fa30ff1a541bd",
  "seeds": [
   "Michael Jackson",
   "Ives van Hoorne",
@@ -41,17 +41,17 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 13781,
-  "outputTokens": 1600,
-  "usd": 0.0871,
-  "basis": "observed (15 runs)"
+  "outputTokens": 1655,
+  "usd": 0.0882,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 19091,
-  "output": 2660,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1296,
- "runMs": 40998,
+ "costUsd": 0,
+ "runMs": 3175,
  "calls": [
   {
    "chunk": 0,
@@ -156,6 +156,260 @@
     ],
     "newWords": [
      "Catawiki"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 6,
+   "ms": 332153,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage,",
+   "new": "unpkg,",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson built the CDN unpkg.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 87,
+   "replaced": [
+    "Unpackage,"
+   ],
+   "tokens": [
+    "unpkg,"
+   ],
+   "segmentBefore": "Awesome. So you started out, you said, with just a little file browser on the left, a little uh preview on the right- or a code editor, sorry, on the left, preview on the right. You said you you started with this idea of um, you know, making it really easy to just include stuff from npm, which is an idea that you probably know is super interesting to me as well. Um, but it's not something that, you know, because uh just from my experience building Unpackage, but it's it's not something that I've found that a lot of the online code editors uh have typically done, you know. Like it's um, it's uh, you know, npm only in in in just sort of the past recent couple of years has has really really started focusing on on front-end code, front-end client-side code. Um but that's something that, you know, for me, I guess, as a JavaScript developer, and for you obviously too, uh was something that was kind of obvious. And and I think it's something that the React ecosystem really nailed, right? Is they said, hey, look, we're just gonna publish React to npm. We don't have to solve this uh story of how are people going to get dependencies and how are people going to, you know, publish libraries, you know, React libraries, we're all just going to publish stuff to npm, you know. So it's cool to see that, uh, that you started with that idea, because I think that was a- I think that was a great idea. And it's something that, you know, the, the npm integration in CodeSandbox is something that I really think sets it apart from, from a lot of the other editors out there.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 10,
+   "ms": 573610,
+   "speaker": "Michael Jackson",
+   "old": "for Unpackage.",
+   "new": "for unpkg.",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 37,
+   "replaced": [
+    "for",
+    "Unpackage."
+   ],
+   "tokens": [
+    "for",
+    "unpkg."
+   ],
+   "segmentBefore": "Interesting. Because this is something that I've actually- and I think you and I have actually kind of kind of hinted at this discussion at least a few That's something that I would like to actually build for Unpackage. And and I'm actually just curious from the perspective of uh of Unpackage, is this something that- so you know, how do you make that efficient, I guess, loading uh loading a bunch of files from from npm? Or or what were what were some of the challenges that you found in uh in getting that to work uh properly?",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage."
+    ],
+    "newWords": [
+     "unpkg."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 10,
+   "ms": 578870,
+   "speaker": "Michael Jackson",
+   "old": "of Unpackage,",
+   "new": "of unpkg,",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 50,
+   "replaced": [
+    "of",
+    "Unpackage,"
+   ],
+   "tokens": [
+    "of",
+    "unpkg,"
+   ],
+   "segmentBefore": "Interesting. Because this is something that I've actually- and I think you and I have actually kind of kind of hinted at this discussion at least a few That's something that I would like to actually build for unpkg. And and I'm actually just curious from the perspective of uh of Unpackage, is this something that- so you know, how do you make that efficient, I guess, loading uh loading a bunch of files from from npm? Or or what were what were some of the challenges that you found in uh in getting that to work uh properly?",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 661973,
+   "speaker": "Ives van Hoorne",
+   "old": "Unpackage.",
+   "new": "unpkg.",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 184,
+   "replaced": [
+    "Unpackage."
+   ],
+   "tokens": [
+    "unpkg."
+   ],
+   "segmentBefore": "What we have is kind of an algorithm. It's not really an algorithm, but we have some logic in uh in a serverless function that determines which files gets added. So first it checks the main module, the entry point of the dependency, and then it parses the all the require statements, and it includes includes the files that are required by that file. And it does this recursively, so it includes all the files that are used by the main entry point. And after that, it does a second round. It checks for more files that could maybe be added. Since we have ES modules, there are like maybe multiple entry points, so we also check for those. And we have some extra logic that removes, for example, test files. We check the file name for if is this a test file, or we remove UMD files because we bundle them ourselves. And it's not perfect. We don't it's not that we always get the perfect dependency graph, but when a file is missing in the browser, we actually download it dynamically from Unpackage.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage."
+    ],
+    "newWords": [
+     "unpkg."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 665063,
+   "speaker": "Ives van Hoorne",
+   "old": "using Unpackage",
+   "new": "using unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "using",
+    "Unpackage"
+   ],
+   "tokens": [
+    "using",
+    "unpkg"
+   ],
+   "segmentBefore": "Yeah, yeah, it's, uh, we're using Unpackage quite for a lot of things, especially the meta feature. That one is very important because when we are missing a file, then we need- the meta feature is, by the way, something from Unpackage where you get the list of directories and files that are inside a dependency. And we need this list to resolve, um, for example, if you resolve a file from a dependency, then we need this list to actually know which file is being resolved, because Node has a bit of an advanced system in resolving how files are resolved.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 676016,
+   "speaker": "Ives van Hoorne",
+   "old": "from Unpackage",
+   "new": "from unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 40,
+   "replaced": [
+    "from",
+    "Unpackage"
+   ],
+   "tokens": [
+    "from",
+    "unpkg"
+   ],
+   "segmentBefore": "Yeah, yeah, it's, uh, we're using unpkg quite for a lot of things, especially the meta feature. That one is very important because when we are missing a file, then we need- the meta feature is, by the way, something from Unpackage where you get the list of directories and files that are inside a dependency. And we need this list to resolve, um, for example, if you resolve a file from a dependency, then we need this list to actually know which file is being resolved, because Node has a bit of an advanced system in resolving how files are resolved.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 20,
+   "ms": 839964,
+   "speaker": "Michael Jackson",
+   "old": "about Unpackage",
+   "new": "about unpkg",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 41,
+   "replaced": [
+    "about",
+    "Unpackage"
+   ],
+   "tokens": [
+    "about",
+    "unpkg"
+   ],
+   "segmentBefore": "Okay, so uh so you made the jump to um Kubernetes into Google Cloud. I remember there was you were on Twitter when you were doing that, and 'cause I was saying, oh, I need to jump. So little little secret about Unpackage is that the origin servers for Unpackage are actually still running on Heroku. Ah! I know. Um. I'm gonna fix that. I'm gonna change that um very, very soon. Um so we're actually we're actually moving to Google Cloud Platform as well. But I mean that's I guess that's how you launch and like get something out there, right? You launch, you get it out there, and then it's proven that, oh, it works. So we should probably— um and in our case, we can cache so much stuff that like or it doesn't really matter what our origin server is is doing. So but you you were describing an issue. I can't remember exactly what it was though. It seemed like you were getting, you were getting DDoSed a while back. Oh yeah, yeah. Was the, was the CDN able to help you with that?",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 20,
+   "ms": 842278,
+   "speaker": "Michael Jackson",
+   "old": "for Unpackage are",
+   "new": "for unpkg are",
+   "source": "model-knowledge",
+   "reason": "Refers to the unpkg CDN.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "for",
+    "Unpackage",
+    "are"
+   ],
+   "tokens": [
+    "for",
+    "unpkg",
+    "are"
+   ],
+   "segmentBefore": "Okay, so uh so you made the jump to um Kubernetes into Google Cloud. I remember there was you were on Twitter when you were doing that, and 'cause I was saying, oh, I need to jump. So little little secret about unpkg is that the origin servers for Unpackage are actually still running on Heroku. Ah! I know. Um. I'm gonna fix that. I'm gonna change that um very, very soon. Um so we're actually we're actually moving to Google Cloud Platform as well. But I mean that's I guess that's how you launch and like get something out there, right? You launch, you get it out there, and then it's proven that, oh, it works. So we should probably— um and in our case, we can cache so much stuff that like or it doesn't really matter what our origin server is is doing. So but you you were describing an issue. I can't remember exactly what it was though. It seemed like you were getting, you were getting DDoSed a while back. Oh yeah, yeah. Was the, was the CDN able to help you with that?",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
     ],
     "soundsAlike": true
    }
@@ -346,6 +600,59 @@
   },
   {
    "chunk": 2,
+   "segment": 65,
+   "ms": 1883107,
+   "speaker": "Ives van Hoorne",
+   "old": "webpack-bind.",
+   "new": "WebpackBin.",
+   "source": "model-knowledge",
+   "reason": "Christian Alfoni created WebpackBin.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "webpack-bind."
+   ],
+   "tokens": [
+    "WebpackBin."
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, okay. So when I started building CodeSandbox- when we deployed CodeSandbox, I met up with Christian Alfoni, and he's the author of Cerebral and of webpack-bind. Um, we started working together, and he's now one of the biggest contributors to CodeSandbox because he rewrote our whole state management from Redux to Cerebral in combination with MobX. And it's so much better because, well, it's it's also partly my fault because I set up Redux in a very inefficient way for CodeSandbox. But we now have, when you for example have one property changing, only the components that use that property update. And it does that for free, there is no configuration at all. And that's super cool. So I would like to give a shout out to Christian Alfoni and Cerebral.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1965215,
+   "speaker": "Michael Jackson",
+   "old": "Hayes,",
+   "new": "Ives,",
+   "source": "seed",
+   "reason": "The host is addressing the guest, Ives van Hoorne.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 126,
+   "replaced": [
+    "Hayes,"
+   ],
+   "tokens": [
+    "Ives,"
+   ],
+   "segmentBefore": "There was like, yeah, there's something called Cortex. Anyway, in English, Cerebral and Cortex. Well, I don't know, maybe they don't have the same, maybe they don't have this. They both have something to do with your brain, right? And, uh, But anyway, they, uh, they, uh, anyway, his library kind of reminded me of that, but it was, it was kind of a central kind of like, this is the brain for your app. But anyway, I gotta, I gotta, I gotta check out Cerebral, uh, a little bit, a little bit more, and maybe I'll ping Christian and we'll see if he wants to come on the show and talk to us about it. I think that would be really cool. All right. Well, Hayes, thank you so much again for, uh, coming on the show. I'm definitely gonna have to, uh, have to look into a couple of these things you've been talking to me about. Um, I actually, I've been creating a little to-do list over here, which basically is like, do everything on Unpackage that Evas has been doing with CodeSandbox.",
+   "overCorrection": {
+    "oldWords": [
+     "Hayes,"
+    ],
+    "newWords": [
+     "Ives,"
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 2,
    "segment": 68,
    "ms": 1978985,
    "speaker": "Michael Jackson",
@@ -363,7 +670,7 @@
    "tokens": [
     "Ives"
    ],
-   "segmentBefore": "There was like, yeah, there's something called Cortex. Anyway, in English, Cerebral and Cortex. Well, I don't know, maybe they don't have the same, maybe they don't have this. They both have something to do with your brain, right? And, uh, But anyway, they, uh, they, uh, anyway, his library kind of reminded me of that, but it was, it was kind of a central kind of like, this is the brain for your app. But anyway, I gotta, I gotta, I gotta check out Cerebral, uh, a little bit, a little bit more, and maybe I'll ping Christian and we'll see if he wants to come on the show and talk to us about it. I think that would be really cool. All right. Well, Hayes, thank you so much again for, uh, coming on the show. I'm definitely gonna have to, uh, have to look into a couple of these things you've been talking to me about. Um, I actually, I've been creating a little to-do list over here, which basically is like, do everything on Unpackage that Evas has been doing with CodeSandbox.",
+   "segmentBefore": "There was like, yeah, there's something called Cortex. Anyway, in English, Cerebral and Cortex. Well, I don't know, maybe they don't have the same, maybe they don't have this. They both have something to do with your brain, right? And, uh, But anyway, they, uh, they, uh, anyway, his library kind of reminded me of that, but it was, it was kind of a central kind of like, this is the brain for your app. But anyway, I gotta, I gotta, I gotta check out Cerebral, uh, a little bit, a little bit more, and maybe I'll ping Christian and we'll see if he wants to come on the show and talk to us about it. I think that would be really cool. All right. Well, Ives, thank you so much again for, uh, coming on the show. I'm definitely gonna have to, uh, have to look into a couple of these things you've been talking to me about. Um, I actually, I've been creating a little to-do list over here, which basically is like, do everything on Unpackage that Evas has been doing with CodeSandbox.",
    "overCorrection": {
     "oldWords": [
      "Evas"
@@ -373,93 +680,40 @@
     ],
     "soundsAlike": true
    }
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 1978263,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's project is unpkg.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 178,
+   "replaced": [
+    "Unpackage"
+   ],
+   "tokens": [
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "There was like, yeah, there's something called Cortex. Anyway, in English, Cerebral and Cortex. Well, I don't know, maybe they don't have the same, maybe they don't have this. They both have something to do with your brain, right? And, uh, But anyway, they, uh, they, uh, anyway, his library kind of reminded me of that, but it was, it was kind of a central kind of like, this is the brain for your app. But anyway, I gotta, I gotta, I gotta check out Cerebral, uh, a little bit, a little bit more, and maybe I'll ping Christian and we'll see if he wants to come on the show and talk to us about it. I think that would be really cool. All right. Well, Ives, thank you so much again for, uh, coming on the show. I'm definitely gonna have to, uh, have to look into a couple of these things you've been talking to me about. Um, I actually, I've been creating a little to-do list over here, which basically is like, do everything on Unpackage that Ives has been doing with CodeSandbox.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
   }
  ],
  "rejected": [
-  {
-   "chunk": 0,
-   "segment": 6,
-   "ms": 305510,
-   "speaker": "Michael Jackson",
-   "old": "Unpackage,",
-   "new": "unpkg,",
-   "source": "model-knowledge",
-   "reason": "Michael Jackson built the CDN unpkg.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
-  {
-   "chunk": 0,
-   "segment": 10,
-   "ms": 562580,
-   "speaker": "Michael Jackson",
-   "old": "for Unpackage.",
-   "new": "for unpkg.",
-   "source": "model-knowledge",
-   "reason": "Refers to the unpkg CDN.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
-  {
-   "chunk": 0,
-   "segment": 10,
-   "ms": 562580,
-   "speaker": "Michael Jackson",
-   "old": "of Unpackage,",
-   "new": "of unpkg,",
-   "source": "model-knowledge",
-   "reason": "Refers to the unpkg CDN.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
-  {
-   "chunk": 0,
-   "segment": 11,
-   "ms": 594410,
-   "speaker": "Ives van Hoorne",
-   "old": "Unpackage.",
-   "new": "unpkg.",
-   "source": "model-knowledge",
-   "reason": "Refers to the unpkg CDN.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
-  {
-   "chunk": 0,
-   "segment": 13,
-   "ms": 663730,
-   "speaker": "Ives van Hoorne",
-   "old": "using Unpackage",
-   "new": "using unpkg",
-   "source": "model-knowledge",
-   "reason": "Refers to the unpkg CDN.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
-  {
-   "chunk": 0,
-   "segment": 13,
-   "ms": 663730,
-   "speaker": "Ives van Hoorne",
-   "old": "from Unpackage",
-   "new": "from unpkg",
-   "source": "model-knowledge",
-   "reason": "Refers to the unpkg CDN.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
   {
    "chunk": 0,
    "segment": 14,
@@ -473,34 +727,6 @@
    "model": "claude-opus-5-5",
    "status": "rejected",
    "why": "model-knowledge below 0.9 confidence (0.85)"
-  },
-  {
-   "chunk": 0,
-   "segment": 20,
-   "ms": 826970,
-   "speaker": "Michael Jackson",
-   "old": "about Unpackage",
-   "new": "about unpkg",
-   "source": "model-knowledge",
-   "reason": "Refers to the unpkg CDN.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
-  {
-   "chunk": 0,
-   "segment": 20,
-   "ms": 826970,
-   "speaker": "Michael Jackson",
-   "old": "for Unpackage are",
-   "new": "for unpkg are",
-   "source": "model-knowledge",
-   "reason": "Refers to the unpkg CDN.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
   },
   {
    "chunk": 0,
@@ -529,48 +755,6 @@
    "model": "claude-opus-5-5",
    "status": "rejected",
    "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 65,
-   "ms": 1871890,
-   "speaker": "Ives van Hoorne",
-   "old": "webpack-bind.",
-   "new": "WebpackBin.",
-   "source": "model-knowledge",
-   "reason": "Christian Alfoni created WebpackBin.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 68,
-   "ms": 1934157,
-   "speaker": "Michael Jackson",
-   "old": "Hayes,",
-   "new": "Ives,",
-   "source": "seed",
-   "reason": "The host is addressing the guest, Ives van Hoorne.",
-   "confidence": 0.85,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "seed edit below 0.9 confidence (0.85) that does not sound like the original"
-  },
-  {
-   "chunk": 2,
-   "segment": 68,
-   "ms": 1934157,
-   "speaker": "Michael Jackson",
-   "old": "Unpackage",
-   "new": "unpkg",
-   "source": "model-knowledge",
-   "reason": "Michael Jackson's project is unpkg.",
-   "confidence": 0.8,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
   }
  ],
  "listens": [
@@ -595,12 +779,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:37:37.851Z",
+ "createdAt": "2026-11-30T18:30:44.985Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "dd48f97197a6b8e9c783b01372631267b57ebb3e2e5c947c07e506d4a1fa6a02",
+  "from": "proposals",
+  "originalCostUsd": 0.1296,
+  "originalCreatedAt": "2026-11-30T16:37:35.331Z"
  }
 }

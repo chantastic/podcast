@@ -30,7 +30,7 @@ WEBVTT
 
 8
 00:00:36.397 --> 00:00:39.790
-<v Speaker B>Hello everyone, I'm excited to be here. Thanks for having me, Michael.
+<v James Long>Hello everyone, I'm excited to be here. Thanks for having me, Michael.
 
 9
 00:00:39.890 --> 00:00:41.320
@@ -66,15 +66,15 @@ WEBVTT
 
 17
 00:01:08.995 --> 00:01:10.638
-<v Speaker C>How's it going? Oh, sorry.
+<v chantastic>How's it going? Oh, sorry.
 
 18
 00:01:10.638 --> 00:01:11.994
-<v Speaker C>No, I just jumped right in there.
+<v chantastic>No, I just jumped right in there.
 
 19
 00:01:12.010 --> 00:01:14.330
-<v Speaker C>I was just so eager to get back on the podcast.
+<v chantastic>I was just so eager to get back on the podcast.
 
 20
 00:01:15.230 --> 00:01:17.343
@@ -82,7 +82,7 @@ WEBVTT
 
 21
 00:01:17.343 --> 00:01:19.330
-<v Speaker D>Hey everyone, it was really nice to be back.
+<v Jed Watson>Hey everyone, it was really nice to be back.
 
 22
 00:01:19.480 --> 00:01:19.877
@@ -138,11 +138,11 @@ WEBVTT
 
 35
 00:02:15.250 --> 00:02:18.224
-<v Speaker D>I actually, I remember quite a few really influential
+<v Jed Watson>I actually, I remember quite a few really influential
 
 36
 00:02:18.224 --> 00:02:21.739
-<v Speaker D>articles back around the time of that first React Conf.
+<v Jed Watson>articles back around the time of that first React Conf.
 
 37
 00:02:21.739 --> 00:02:22.180
@@ -150,7 +150,7 @@ WEBVTT
 
 38
 00:02:22.300 --> 00:02:24.409
-<v Speaker D>Um, I don't remember a library called Bloop.
+<v Jed Watson>Um, I don't remember a library called Bloop.
 
 39
 00:02:24.409 --> 00:02:27.549
@@ -158,43 +158,43 @@ WEBVTT
 
 40
 00:02:27.549 --> 00:02:28.860
-<v Speaker C>I I do remember that one.
+<v chantastic>I I do remember that one.
 
 41
 00:02:28.860 --> 00:02:33.280
-<v Speaker C>I don't rem- I I. More vivid in my memory is the one, um,
+<v chantastic>I don't rem- I I. More vivid in my memory is the one, um,
 
 42
 00:02:33.670 --> 00:02:36.394
-<v Speaker C>it was like you kind of like scroll through and there was like a whole bunch
+<v chantastic>it was like you kind of like scroll through and there was like a whole bunch
 
 43
 00:02:36.394 --> 00:02:40.980
-<v Speaker C>of different React examples that kind of incrementally taught you about React.
+<v chantastic>of different React examples that kind of incrementally taught you about React.
 
 44
 00:02:40.980 --> 00:02:42.253
-<v Speaker B>It's, it's the same one. Yeah.
+<v James Long>It's, it's the same one. Yeah.
 
 45
 00:02:42.253 --> 00:02:44.973
-<v Speaker B>That's all just one long massive post. Yeah.
+<v James Long>That's all just one long massive post. Yeah.
 
 46
 00:02:44.973 --> 00:02:46.875
-<v Speaker C>Oh, I just skipped over the Bloop part then.
+<v chantastic>Oh, I just skipped over the Bloop part then.
 
 47
 00:02:46.880 --> 00:02:50.538
-<v Speaker B>Yeah. No, all of those use my own, that like all of those use Bloop.
+<v James Long>Yeah. No, all of those use my own, that like all of those use Bloop.
 
 48
 00:02:50.540 --> 00:02:51.600
-<v Speaker B>They didn't even use React.
+<v James Long>They didn't even use React.
 
 49
 00:02:51.710 --> 00:02:52.879
-<v Speaker B>That was kind of the cool idea about it.
+<v James Long>That was kind of the cool idea about it.
 
 50
 00:02:52.970 --> 00:02:55.255
@@ -218,15 +218,15 @@ WEBVTT
 
 55
 00:03:12.550 --> 00:03:17.170
-<v Speaker B>Yep, that's right. I kind of spearheaded an effort to uh use React and convert
+<v James Long>Yep, that's right. I kind of spearheaded an effort to uh use React and convert
 
 56
 00:03:17.630 --> 00:03:20.210
-<v Speaker B>because we we weren't using React when I started DevTools,
+<v James Long>because we we weren't using React when I started DevTools,
 
 57
 00:03:20.210 --> 00:03:24.530
-<v Speaker B>and I helped kind of start migration onto React and and help get that going.
+<v James Long>and I helped kind of start migration onto React and and help get that going.
 
 58
 00:03:24.600 --> 00:03:26.986
@@ -246,35 +246,35 @@ WEBVTT
 
 62
 00:03:39.910 --> 00:03:42.488
-<v Speaker B>Uh yes, I'm calling it a a private beta,
+<v James Long>Uh yes, I'm calling it a a private beta,
 
 63
 00:03:42.488 --> 00:03:45.910
-<v Speaker B>which is pretty silly because I'm about to tell everybody how to download it.
+<v James Long>which is pretty silly because I'm about to tell everybody how to download it.
 
 64
 00:03:45.910 --> 00:03:49.072
-<v Speaker B>Um but it's it's sort of just because like I'm I'm
+<v James Long>Um but it's it's sort of just because like I'm I'm
 
 65
 00:03:49.072 --> 00:03:51.663
-<v Speaker B>rolling it out pretty slowly just as as I'm learning.
+<v James Long>rolling it out pretty slowly just as as I'm learning.
 
 66
 00:03:51.663 --> 00:03:56.270
-<v Speaker B>And also um I'm getting more more more feedback than I really want right now.
+<v James Long>And also um I'm getting more more more feedback than I really want right now.
 
 67
 00:03:56.580 --> 00:04:00.930
-<v Speaker B>Um There's uh I'm already getting a lot of stuff that's uh like helping me me do it.
+<v James Long>Um There's uh I'm already getting a lot of stuff that's uh like helping me me do it.
 
 68
 00:04:00.930 --> 00:04:03.110
-<v Speaker B>So I'll do like a a real launch,
+<v James Long>So I'll do like a a real launch,
 
 69
 00:04:03.120 --> 00:04:06.570
-<v Speaker B>um that's that's still probably a beta in probably about a month or so.
+<v James Long>um that's that's still probably a beta in probably about a month or so.
 
 70
 00:04:06.730 --> 00:04:10.890
@@ -298,99 +298,99 @@ WEBVTT
 
 75
 00:04:25.360 --> 00:04:27.250
-<v Speaker B>Uh it's going it's going well.
+<v James Long>Uh it's going it's going well.
 
 76
 00:04:27.250 --> 00:04:29.190
-<v Speaker B>Um it's definitely pretty time-consuming.
+<v James Long>Um it's definitely pretty time-consuming.
 
 77
 00:04:31.180 --> 00:04:34.571
-<v Speaker B>I'm sort of thinking about ways to to help with that.
+<v James Long>I'm sort of thinking about ways to to help with that.
 
 78
 00:04:34.571 --> 00:04:36.559
-<v Speaker B>Like I would love to have some other people involved.
+<v James Long>Like I would love to have some other people involved.
 
 79
 00:04:36.559 --> 00:04:38.108
-<v Speaker B>I just don't really know how to figure that out yet.
+<v James Long>I just don't really know how to figure that out yet.
 
 80
 00:04:38.570 --> 00:04:41.670
-<v Speaker B>Um nobody that uh I thought would be a good fit
+<v James Long>Um nobody that uh I thought would be a good fit
 
 81
 00:04:41.670 --> 00:04:44.110
-<v Speaker B>was interested in in in in um helping so far.
+<v James Long>was interested in in in in um helping so far.
 
 82
 00:04:44.110 --> 00:04:47.523
-<v Speaker B>But in in general, I it's that's kind of why uh
+<v James Long>But in in general, I it's that's kind of why uh
 
 83
 00:04:47.523 --> 00:04:49.990
-<v Speaker B>that that's what was so enticing about it to me,
+<v James Long>that that's what was so enticing about it to me,
 
 84
 00:04:49.990 --> 00:04:53.123
-<v Speaker B>um is that it would challenge me in in in other ways.
+<v James Long>um is that it would challenge me in in in other ways.
 
 85
 00:04:53.123 --> 00:04:54.790
-<v Speaker B>I'm still very interested in tech.
+<v James Long>I'm still very interested in tech.
 
 86
 00:04:54.990 --> 00:04:58.964
-<v Speaker B>Uh, but the the real, like, being thrown into the deep end of the pool,
+<v James Long>Uh, but the the real, like, being thrown into the deep end of the pool,
 
 87
 00:04:58.964 --> 00:05:00.410
-<v Speaker B>you know, no idea what you're doing,
+<v James Long>you know, no idea what you're doing,
 
 88
 00:05:00.410 --> 00:05:03.770
-<v Speaker B>you're gonna drown if you don't figure something out in like the next couple weeks,
+<v James Long>you're gonna drown if you don't figure something out in like the next couple weeks,
 
 89
 00:05:03.890 --> 00:05:05.620
-<v Speaker B>like that that feeling's kind of gone from tech.
+<v James Long>like that that feeling's kind of gone from tech.
 
 90
 00:05:06.140 --> 00:05:09.494
-<v Speaker B>Um, for me, there's still like a a crap ton that I could learn and
+<v James Long>Um, for me, there's still like a a crap ton that I could learn and
 
 91
 00:05:09.494 --> 00:05:12.814
-<v Speaker B>and be thrown into the deep end of like AI or machine learning.
+<v James Long>and be thrown into the deep end of like AI or machine learning.
 
 92
 00:05:12.814 --> 00:05:13.580
-<v Speaker B>I don't know anything about it.
+<v James Long>I don't know anything about it.
 
 93
 00:05:13.940 --> 00:05:17.050
-<v Speaker B>Um, but I think I've been looking for more of a like, man, I just love this.
+<v James Long>Um, but I think I've been looking for more of a like, man, I just love this.
 
 94
 00:05:17.050 --> 00:05:18.855
-<v Speaker B>Like, how do I market this? How do I get people?
+<v James Long>Like, how do I market this? How do I get people?
 
 95
 00:05:18.855 --> 00:05:19.930
-<v Speaker B>How do I sell this idea?
+<v James Long>How do I sell this idea?
 
 96
 00:05:20.330 --> 00:05:22.410
-<v Speaker B>Um, and it's been really fun to to like just
+<v James Long>Um, and it's been really fun to to like just
 
 97
 00:05:22.630 --> 00:05:24.748
-<v Speaker B>figure out all this stuff that's that's very,
+<v James Long>figure out all this stuff that's that's very,
 
 98
 00:05:24.770 --> 00:05:27.130
-<v Speaker B>very different from from tech.
+<v James Long>very different from from tech.
 
 99
 00:05:27.130 --> 00:05:29.998
@@ -406,7 +406,7 @@ WEBVTT
 
 102
 00:05:35.444 --> 00:05:39.330
-<v Michael Jackson>consulting company in Australia, in Sydney, Australia called Think Mill.
+<v Michael Jackson>consulting company in Australia, in Sydney, Australia called Thinkmill.
 
 103
 00:05:39.880 --> 00:05:43.403
@@ -414,71 +414,71 @@ WEBVTT
 
 104
 00:05:43.450 --> 00:05:45.460
-<v Speaker D>Yeah, we call it a development consultancy
+<v Jed Watson>Yeah, we call it a development consultancy
 
 105
 00:05:45.460 --> 00:05:47.130
-<v Speaker D>'cause I haven't found a better word for it.
+<v Jed Watson>'cause I haven't found a better word for it.
 
 106
 00:05:47.160 --> 00:05:49.701
-<v Speaker D>Um It's kind of like, I really try and avoid
+<v Jed Watson>Um It's kind of like, I really try and avoid
 
 107
 00:05:49.701 --> 00:05:51.740
-<v Speaker D>the word agency because no one likes agencies,
+<v Jed Watson>the word agency because no one likes agencies,
 
 108
 00:05:51.860 --> 00:05:53.513
-<v Speaker D>but it's kind of, you know,
+<v Jed Watson>but it's kind of, you know,
 
 109
 00:05:53.530 --> 00:05:57.260
-<v Speaker D>we we people pay us to do things and we do it for them, we do it really well.
+<v Jed Watson>we we people pay us to do things and we do it for them, we do it really well.
 
 110
 00:05:57.480 --> 00:06:00.921
-<v Speaker D>Uh but we put a lot of time into open source and it's all kind of driven
+<v Jed Watson>Uh but we put a lot of time into open source and it's all kind of driven
 
 111
 00:06:00.921 --> 00:06:04.440
-<v Speaker D>by the tech that we're using and the products that we create rather than,
+<v Jed Watson>by the tech that we're using and the products that we create rather than,
 
 112
 00:06:05.090 --> 00:06:07.998
-<v Speaker D>you know, um I don't know, something more business-like.
+<v Jed Watson>you know, um I don't know, something more business-like.
 
 113
 00:06:07.998 --> 00:06:10.722
-<v Speaker D>We we kind of had this idea that we wanted to
+<v Jed Watson>We we kind of had this idea that we wanted to
 
 114
 00:06:10.722 --> 00:06:13.087
-<v Speaker D>create products and the best way to do that without
+<v Jed Watson>create products and the best way to do that without
 
 115
 00:06:13.087 --> 00:06:15.052
-<v Speaker D>doing a lot of the stuff that uh James was
+<v Jed Watson>doing a lot of the stuff that uh James was
 
 116
 00:06:15.052 --> 00:06:18.050
-<v Speaker D>talking about was to team up with other people.
+<v Jed Watson>talking about was to team up with other people.
 
 117
 00:06:18.270 --> 00:06:21.290
-<v Speaker D>Um, it's kind of cool because we get to work on a lot of different ones,
+<v Jed Watson>Um, it's kind of cool because we get to work on a lot of different ones,
 
 118
 00:06:21.560 --> 00:06:23.090
-<v Speaker D>but we actually have, uh,
+<v Jed Watson>but we actually have, uh,
 
 119
 00:06:23.250 --> 00:06:27.802
-<v Speaker D>a lot of the team here have gone through the startup thing before.
+<v Jed Watson>a lot of the team here have gone through the startup thing before.
 
 120
 00:06:27.802 --> 00:06:31.090
-<v Speaker D>Like, we had an idea, we got funding, we ran out of funding.
+<v Jed Watson>Like, we had an idea, we got funding, we ran out of funding.
 
 121
 00:06:31.210 --> 00:06:34.560
@@ -506,179 +506,179 @@ WEBVTT
 
 127
 00:06:46.150 --> 00:06:47.743
-<v Speaker D>so I'm, I'm super curious, James,
+<v Jed Watson>so I'm, I'm super curious, James,
 
 128
 00:06:47.743 --> 00:06:50.180
-<v Speaker D>just you were talking about thrown in the deep end of all these
+<v Jed Watson>just you were talking about thrown in the deep end of all these
 
 129
 00:06:50.510 --> 00:06:54.100
-<v Speaker D>um all these new things that sort of tech isn't
+<v Jed Watson>um all these new things that sort of tech isn't
 
 130
 00:06:54.120 --> 00:06:57.070
-<v Speaker D>challenging you as much in the same way anymore.
+<v Jed Watson>challenging you as much in the same way anymore.
 
 131
 00:06:57.480 --> 00:06:59.130
-<v Speaker D>And I'm curious to know what you think about
+<v Jed Watson>And I'm curious to know what you think about
 
 132
 00:06:59.130 --> 00:07:02.246
-<v Speaker D>the idea that uh like what in in your life as a
+<v Jed Watson>the idea that uh like what in in your life as a
 
 133
 00:07:02.246 --> 00:07:03.838
-<v Speaker D>developer or the way that you approach problems
+<v Jed Watson>developer or the way that you approach problems
 
 134
 00:07:03.838 --> 00:07:05.786
-<v Speaker D>technically has kind of prepared you for this,
+<v Jed Watson>technically has kind of prepared you for this,
 
 135
 00:07:05.786 --> 00:07:08.977
-<v Speaker D>because I sort of find this to be quite an interesting idea
+<v Jed Watson>because I sort of find this to be quite an interesting idea
 
 136
 00:07:08.977 --> 00:07:12.090
-<v Speaker D>where I solve problems one way in when I'm programming,
+<v Jed Watson>where I solve problems one way in when I'm programming,
 
 137
 00:07:12.620 --> 00:07:14.240
-<v Speaker D>and then I've realized that there's sometimes
+<v Jed Watson>and then I've realized that there's sometimes
 
 138
 00:07:14.240 --> 00:07:15.950
-<v Speaker D>I solve problems using a similar thought
+<v Jed Watson>I solve problems using a similar thought
 
 139
 00:07:15.950 --> 00:07:20.120
-<v Speaker D>process when I'm dealing with a business or marketing or explaining something?
+<v Jed Watson>process when I'm dealing with a business or marketing or explaining something?
 
 140
 00:07:20.590 --> 00:07:22.549
-<v Speaker B>I feel like it's a little too early for me, uh,
+<v James Long>I feel like it's a little too early for me, uh,
 
 141
 00:07:22.549 --> 00:07:25.263
-<v Speaker B>'cause I'm still at the point where I just don't have the intuition
+<v James Long>'cause I'm still at the point where I just don't have the intuition
 
 142
 00:07:25.263 --> 00:07:30.044
-<v Speaker B>about the right way to to market things or to to to run a business.
+<v James Long>about the right way to to market things or to to to run a business.
 
 143
 00:07:30.044 --> 00:07:31.680
-<v Speaker B>I feel like that's that's kind of the first
+<v James Long>I feel like that's that's kind of the first
 
 144
 00:07:31.680 --> 00:07:33.532
-<v Speaker B>thing that you get when you learn something.
+<v James Long>thing that you get when you learn something.
 
 145
 00:07:33.532 --> 00:07:36.360
-<v Speaker B>Like when the first time, if you're trying to do a hobby, like how to make a,
+<v James Long>Like when the first time, if you're trying to do a hobby, like how to make a,
 
 146
 00:07:36.470 --> 00:07:39.961
-<v Speaker B>like how to do woodworking, um, you have just no idea what you're doing.
+<v James Long>like how to do woodworking, um, you have just no idea what you're doing.
 
 147
 00:07:39.961 --> 00:07:41.691
-<v Speaker B>And so you make cuts that are like horrible.
+<v James Long>And so you make cuts that are like horrible.
 
 148
 00:07:41.691 --> 00:07:43.520
-<v Speaker B>Whereas like once you do it the first time,
+<v James Long>Whereas like once you do it the first time,
 
 149
 00:07:43.520 --> 00:07:46.200
-<v Speaker B>then you're like, you have a little bit of an intuition. It's like, oh, I see.
+<v James Long>then you're like, you have a little bit of an intuition. It's like, oh, I see.
 
 150
 00:07:46.490 --> 00:07:49.980
-<v Speaker B>Um, I, I don't know if I'm even doing it right so far.
+<v James Long>Um, I, I don't know if I'm even doing it right so far.
 
 151
 00:07:49.980 --> 00:07:53.790
-<v Speaker B>I haven't even gotten past that first, like, um, that phase.
+<v James Long>I haven't even gotten past that first, like, um, that phase.
 
 152
 00:07:53.790 --> 00:07:55.696
-<v Speaker B>But I, I approach it, um,
+<v James Long>But I, I approach it, um,
 
 153
 00:07:55.696 --> 00:07:59.120
-<v Speaker B>I do approach it pretty methodically because I am a, I am a developer.
+<v James Long>I do approach it pretty methodically because I am a, I am a developer.
 
 154
 00:07:59.430 --> 00:08:02.943
-<v Speaker B>Um, I do, you know, break things up into small pieces.
+<v James Long>Um, I do, you know, break things up into small pieces.
 
 155
 00:08:02.943 --> 00:08:04.982
-<v Speaker B>I probably get that from development.
+<v James Long>I probably get that from development.
 
 156
 00:08:04.982 --> 00:08:07.209
-<v Speaker B>Um, things, things can be overwhelming.
+<v James Long>Um, things, things can be overwhelming.
 
 157
 00:08:07.209 --> 00:08:08.931
-<v Speaker B>I think that's probably, that's probably the main thing
+<v James Long>I think that's probably, that's probably the main thing
 
 158
 00:08:08.931 --> 00:08:11.778
-<v Speaker B>is that things can definitely be really overwhelming,
+<v James Long>is that things can definitely be really overwhelming,
 
 159
 00:08:11.778 --> 00:08:14.000
-<v Speaker B>especially when you're doing this yourself, just like one person.
+<v James Long>especially when you're doing this yourself, just like one person.
 
 160
 00:08:14.410 --> 00:08:20.002
-<v Speaker B>Um, leveraging, um, techniques to, to break up problems and be like,
+<v James Long>Um, leveraging, um, techniques to, to break up problems and be like,
 
 161
 00:08:20.002 --> 00:08:23.599
-<v Speaker B>all right, let's just like get one step done, get that done this week.
+<v James Long>all right, let's just like get one step done, get that done this week.
 
 162
 00:08:23.599 --> 00:08:26.780
-<v Speaker B>And then like you make progress slowly over time.
+<v James Long>And then like you make progress slowly over time.
 
 163
 00:08:27.120 --> 00:08:30.450
-<v Speaker B>Um, also just like working with people, um,
+<v James Long>Um, also just like working with people, um,
 
 164
 00:08:30.600 --> 00:08:33.010
-<v Speaker B>and this is probably just in the tech world,
+<v James Long>and this is probably just in the tech world,
 
 165
 00:08:33.010 --> 00:08:34.464
-<v Speaker B>I don't know, it's not specifically in tech,
+<v James Long>I don't know, it's not specifically in tech,
 
 166
 00:08:34.464 --> 00:08:36.863
-<v Speaker B>but really just like in, if it's, if it's with anything,
+<v James Long>but really just like in, if it's, if it's with anything,
 
 167
 00:08:36.863 --> 00:08:40.421
-<v Speaker B>like people will help you out and you can ask them questions and you can do that.
+<v James Long>like people will help you out and you can ask them questions and you can do that.
 
 168
 00:08:40.421 --> 00:08:42.277
-<v Speaker B>And I guess I've learned that some from open source.
+<v James Long>And I guess I've learned that some from open source.
 
 169
 00:08:42.277 --> 00:08:44.052
-<v Speaker B>I've learned that some from working at Mozilla,
+<v James Long>I've learned that some from working at Mozilla,
 
 170
 00:08:44.052 --> 00:08:46.460
-<v Speaker B>there's just a bunch of people around me that I could ask questions for.
+<v James Long>there's just a bunch of people around me that I could ask questions for.
 
 171
 00:08:46.610 --> 00:08:48.888
@@ -690,15 +690,15 @@ WEBVTT
 
 173
 00:08:50.630 --> 00:08:51.824
-<v Speaker B>Yeah, yeah, definitely.
+<v James Long>Yeah, yeah, definitely.
 
 174
 00:08:51.824 --> 00:08:56.140
-<v Speaker B>I mean, um, being collaborative and like, it's, it's messy and it's,
+<v James Long>I mean, um, being collaborative and like, it's, it's messy and it's,
 
 175
 00:08:56.140 --> 00:09:00.340
-<v Speaker B>it's hard a lot of times, but it really does, um, just help a lot.
+<v James Long>it's hard a lot of times, but it really does, um, just help a lot.
 
 176
 00:09:00.360 --> 00:09:01.540
@@ -722,335 +722,335 @@ WEBVTT
 
 181
 00:09:12.570 --> 00:09:18.280
-<v Speaker B>Um, yeah, I think for, for a while, Um, probably around 4 or 5 years ago, I just,
+<v James Long>Um, yeah, I think for, for a while, Um, probably around 4 or 5 years ago, I just,
 
 182
 00:09:18.400 --> 00:09:21.629
-<v Speaker B>I got sick and tired of not really knowing what's going on with my finances.
+<v James Long>I got sick and tired of not really knowing what's going on with my finances.
 
 183
 00:09:21.629 --> 00:09:23.820
-<v Speaker B>And so I just, I tried a couple of ways to
+<v James Long>And so I just, I tried a couple of ways to
 
 184
 00:09:23.820 --> 00:09:25.616
-<v Speaker B>budget and none of it really clicked with me.
+<v James Long>budget and none of it really clicked with me.
 
 185
 00:09:25.616 --> 00:09:28.030
-<v Speaker B>And I just got kind of frustrated about, um,
+<v James Long>And I just got kind of frustrated about, um,
 
 186
 00:09:28.030 --> 00:09:30.204
-<v Speaker B>like, like, why is, why isn't this working?
+<v James Long>like, like, why is, why isn't this working?
 
 187
 00:09:30.204 --> 00:09:32.760
-<v Speaker B>Like, why can't I, why can't I learn this?
+<v James Long>Like, why can't I, why can't I learn this?
 
 188
 00:09:32.940 --> 00:09:35.323
-<v Speaker B>Um, and so it sort of became, you know,
+<v James Long>Um, and so it sort of became, you know,
 
 189
 00:09:35.323 --> 00:09:39.371
-<v Speaker B>something that I was originally, I was like, I'm building this for me,
+<v James Long>something that I was originally, I was like, I'm building this for me,
 
 190
 00:09:39.371 --> 00:09:41.240
-<v Speaker B>which is, I think, um, a pretty,
+<v James Long>which is, I think, um, a pretty,
 
 191
 00:09:41.240 --> 00:09:43.940
-<v Speaker B>pretty powerful thing because like I am very invested in this.
+<v James Long>pretty powerful thing because like I am very invested in this.
 
 192
 00:09:43.940 --> 00:09:45.890
-<v Speaker B>Um, personally, it's something that I use every day.
+<v James Long>Um, personally, it's something that I use every day.
 
 193
 00:09:46.280 --> 00:09:49.999
-<v Speaker B>And so I I just, learning from that experience,
+<v James Long>And so I I just, learning from that experience,
 
 194
 00:09:49.999 --> 00:09:52.975
-<v Speaker B>it took me like so long to really learn how to
+<v James Long>it took me like so long to really learn how to
 
 195
 00:09:52.975 --> 00:09:55.610
-<v Speaker B>look at a budget and be like, make a decision.
+<v James Long>look at a budget and be like, make a decision.
 
 196
 00:09:55.610 --> 00:09:57.230
-<v Speaker B>Can I buy this thing at the store?
+<v James Long>Can I buy this thing at the store?
 
 197
 00:09:57.570 --> 00:10:01.180
-<v Speaker B>Um, how to go how to go from from A to B, to have a budget,
+<v James Long>Um, how to go how to go from from A to B, to have a budget,
 
 198
 00:10:01.190 --> 00:10:05.432
-<v Speaker B>to making those decisions, um, was a very long process for me for some reason.
+<v James Long>to making those decisions, um, was a very long process for me for some reason.
 
 199
 00:10:05.432 --> 00:10:06.200
-<v Speaker B>I don't know why.
+<v James Long>I don't know why.
 
 200
 00:10:06.490 --> 00:10:11.049
-<v Speaker B>Um, and I think that made me, like while I was going throughout that process,
+<v James Long>Um, and I think that made me, like while I was going throughout that process,
 
 201
 00:10:11.049 --> 00:10:13.160
-<v Speaker B>I was talking to friends, I was talking to people.
+<v James Long>I was talking to friends, I was talking to people.
 
 202
 00:10:13.330 --> 00:10:17.320
-<v Speaker B>Um, and I I I I started just building it for me,
+<v James Long>Um, and I I I I started just building it for me,
 
 203
 00:10:17.430 --> 00:10:19.800
-<v Speaker B>but over and over, like over time, over several years,
+<v James Long>but over and over, like over time, over several years,
 
 204
 00:10:20.430 --> 00:10:23.067
-<v Speaker B>I just kept talking to people that were just like very
+<v James Long>I just kept talking to people that were just like very
 
 205
 00:10:23.067 --> 00:10:27.491
-<v Speaker B>lukewarm about their their solution for for managing finances.
+<v James Long>lukewarm about their their solution for for managing finances.
 
 206
 00:10:27.491 --> 00:10:31.078
-<v Speaker B>And so it's just something that kept coming back um over and over again.
+<v James Long>And so it's just something that kept coming back um over and over again.
 
 207
 00:10:31.078 --> 00:10:32.893
-<v Speaker B>And I I've always wanted to build something.
+<v James Long>And I I've always wanted to build something.
 
 208
 00:10:32.893 --> 00:10:34.880
-<v Speaker B>I've always wanted to do a product like just
+<v James Long>I've always wanted to do a product like just
 
 209
 00:10:34.880 --> 00:10:36.840
-<v Speaker B>with me or just just with a couple people.
+<v James Long>with me or just just with a couple people.
 
 210
 00:10:36.960 --> 00:10:40.440
-<v Speaker B>Um, and so that sort of formed in my mind.
+<v James Long>Um, and so that sort of formed in my mind.
 
 211
 00:10:40.440 --> 00:10:44.474
-<v Speaker B>Uh, just, it seems like a problem that might have us,
+<v James Long>Uh, just, it seems like a problem that might have us,
 
 212
 00:10:44.474 --> 00:10:46.520
-<v Speaker B>might, might have room for another app.
+<v James Long>might, might have room for another app.
 
 213
 00:10:46.520 --> 00:10:48.067
-<v Speaker B>It's definitely a crowded market,
+<v James Long>It's definitely a crowded market,
 
 214
 00:10:48.100 --> 00:10:50.640
-<v Speaker B>but it's such a huge market that there's definitely room for,
+<v James Long>but it's such a huge market that there's definitely room for,
 
 215
 00:10:51.030 --> 00:10:52.680
-<v Speaker B>um, lots of, lots of apps.
+<v James Long>um, lots of, lots of apps.
 
 216
 00:10:52.680 --> 00:10:54.147
-<v Speaker B>So I'm not looking to make millions, you know,
+<v James Long>So I'm not looking to make millions, you know,
 
 217
 00:10:54.147 --> 00:10:56.320
-<v Speaker B>I'm just hoping, um, that I can get something going.
+<v James Long>I'm just hoping, um, that I can get something going.
 
 218
 00:10:56.480 --> 00:10:59.343
-<v Speaker C>So I'm, I'm super into personal finance as well,
+<v chantastic>So I'm, I'm super into personal finance as well,
 
 219
 00:10:59.343 --> 00:11:02.550
-<v Speaker C>and I'm, and I have also had a really hard time,
+<v chantastic>and I'm, and I have also had a really hard time,
 
 220
 00:11:02.760 --> 00:11:04.080
-<v Speaker C>uh, trying to find a product that,
+<v chantastic>uh, trying to find a product that,
 
 221
 00:11:04.250 --> 00:11:08.541
-<v Speaker C>that worked and felt right and matched my mental model of money.
+<v chantastic>that worked and felt right and matched my mental model of money.
 
 222
 00:11:08.541 --> 00:11:11.542
-<v Speaker C>Um, What would you say like the failing of the other
+<v chantastic>Um, What would you say like the failing of the other
 
 223
 00:11:11.542 --> 00:11:14.610
-<v Speaker C>software that you've used was and kind of the,
+<v chantastic>software that you've used was and kind of the,
 
 224
 00:11:14.970 --> 00:11:19.730
-<v Speaker C>the, um, the key difference that you infused into your, your app Actual?
+<v chantastic>the, um, the key difference that you infused into your, your app Actual?
 
 225
 00:11:19.880 --> 00:11:22.689
-<v Speaker B>I would say the first thing is, is that it's just, um, the,
+<v James Long>I would say the first thing is, is that it's just, um, the,
 
 226
 00:11:22.720 --> 00:11:28.050
-<v Speaker B>the UI design is just super overcomplicated in so many of the apps out there.
+<v James Long>the UI design is just super overcomplicated in so many of the apps out there.
 
 227
 00:11:28.110 --> 00:11:30.154
-<v Speaker B>Um, I mean, you look at some of the screenshots of
+<v James Long>Um, I mean, you look at some of the screenshots of
 
 228
 00:11:30.154 --> 00:11:33.010
-<v Speaker B>these apps and there's like 50 numbers on the screen,
+<v James Long>these apps and there's like 50 numbers on the screen,
 
 229
 00:11:33.250 --> 00:11:35.410
-<v Speaker B>like on just any arbitrary page, right?
+<v James Long>like on just any arbitrary page, right?
 
 230
 00:11:35.690 --> 00:11:37.395
-<v Speaker B>Um, I mean, that's a little bit of an exaggeration,
+<v James Long>Um, I mean, that's a little bit of an exaggeration,
 
 231
 00:11:37.395 --> 00:11:39.034
-<v Speaker B>but like the simplest question that you want
+<v James Long>but like the simplest question that you want
 
 232
 00:11:39.034 --> 00:11:41.340
-<v Speaker B>to answer is is what I just said, right?
+<v James Long>to answer is is what I just said, right?
 
 233
 00:11:41.650 --> 00:11:42.980
-<v Speaker B>What is my finances right now?
+<v James Long>What is my finances right now?
 
 234
 00:11:42.980 --> 00:11:44.774
-<v Speaker B>Should I buy this thing that's $200?
+<v James Long>Should I buy this thing that's $200?
 
 235
 00:11:44.774 --> 00:11:46.717
-<v Speaker B>Like, can I buy this PS4?
+<v James Long>Like, can I buy this PS4?
 
 236
 00:11:46.717 --> 00:11:48.140
-<v Speaker B>Like, how much is that gonna hurt me?
+<v James Long>Like, how much is that gonna hurt me?
 
 237
 00:11:48.450 --> 00:11:53.116
-<v Speaker B>And like, even though I was using like Mint and and other systems for like months,
+<v James Long>And like, even though I was using like Mint and and other systems for like months,
 
 238
 00:11:53.116 --> 00:11:56.180
-<v Speaker B>I just felt like I could never really understand why.
+<v James Long>I just felt like I could never really understand why.
 
 239
 00:11:56.180 --> 00:11:58.180
-<v Speaker B>And I can't, like, I'm not entirely sure why,
+<v James Long>And I can't, like, I'm not entirely sure why,
 
 240
 00:11:58.180 --> 00:12:02.220
-<v Speaker B>but I think part of it is just the UI design just doesn't show you that one number.
+<v James Long>but I think part of it is just the UI design just doesn't show you that one number.
 
 241
 00:12:03.310 --> 00:12:06.250
-<v Speaker B>Budgeting is semi-complicated inherently.
+<v James Long>Budgeting is semi-complicated inherently.
 
 242
 00:12:06.420 --> 00:12:09.660
-<v Speaker B>So even if you see like a list of categories and numbers by those categories,
+<v James Long>So even if you see like a list of categories and numbers by those categories,
 
 243
 00:12:10.080 --> 00:12:13.850
-<v Speaker B>the the UI needs to teach you how to interpret that data.
+<v James Long>the the UI needs to teach you how to interpret that data.
 
 244
 00:12:14.190 --> 00:12:17.785
-<v Speaker B>Um it can't just throw everything at you uh in a really complex way.
+<v James Long>Um it can't just throw everything at you uh in a really complex way.
 
 245
 00:12:17.785 --> 00:12:19.264
-<v Speaker B>And so that's sort of the philosophy in Actual,
+<v James Long>And so that's sort of the philosophy in Actual,
 
 246
 00:12:19.264 --> 00:12:21.787
-<v Speaker B>which is like the UI is like extremely stripped down.
+<v James Long>which is like the UI is like extremely stripped down.
 
 247
 00:12:21.787 --> 00:12:23.943
-<v Speaker B>It's supposed to be extremely simple.
+<v James Long>It's supposed to be extremely simple.
 
 248
 00:12:23.943 --> 00:12:25.370
-<v Speaker B>It's not supposed to be intimidating,
+<v James Long>It's not supposed to be intimidating,
 
 249
 00:12:25.720 --> 00:12:28.810
-<v Speaker B>uh which encourages you to to kind of learn where those numbers came from.
+<v James Long>uh which encourages you to to kind of learn where those numbers came from.
 
 250
 00:12:29.300 --> 00:12:30.510
-<v Speaker B>And that goes into my second point,
+<v James Long>And that goes into my second point,
 
 251
 00:12:30.510 --> 00:12:33.950
-<v Speaker B>which is that it doesn't really- I felt like none of them were actually teaching me.
+<v James Long>which is that it doesn't really- I felt like none of them were actually teaching me.
 
 252
 00:12:35.340 --> 00:12:37.414
-<v Speaker B>None of them were telling me how they came up with this number.
+<v James Long>None of them were telling me how they came up with this number.
 
 253
 00:12:37.414 --> 00:12:39.206
-<v Speaker B>They would say, "Your account balance,
+<v James Long>They would say, "Your account balance,
 
 254
 00:12:39.290 --> 00:12:41.950
-<v Speaker B>the forecast of it in 3 months is gonna be $50."
+<v James Long>the forecast of it in 3 months is gonna be $50."
 
 255
 00:12:42.580 --> 00:12:43.796
-<v Speaker B>Well, how did you get that number?
+<v James Long>Well, how did you get that number?
 
 256
 00:12:43.796 --> 00:12:45.808
-<v Speaker B>I have no idea if that's accurate, right?
+<v James Long>I have no idea if that's accurate, right?
 
 257
 00:12:45.810 --> 00:12:47.830
-<v Speaker B>Like maybe you're basing it on like a really weird
+<v James Long>Like maybe you're basing it on like a really weird
 
 258
 00:12:47.830 --> 00:12:50.670
-<v Speaker B>month that I had last month for that category,
+<v James Long>month that I had last month for that category,
 
 259
 00:12:50.980 --> 00:12:52.350
-<v Speaker B>which is usually the case, right?
+<v James Long>which is usually the case, right?
 
 260
 00:12:52.710 --> 00:12:55.617
-<v Speaker B>So I feel like they didn't really explain how they got those numbers,
+<v James Long>So I feel like they didn't really explain how they got those numbers,
 
 261
 00:12:55.617 --> 00:12:57.453
-<v Speaker B>which is like It's just pointless to me,
+<v James Long>which is like It's just pointless to me,
 
 262
 00:12:57.453 --> 00:13:01.440
-<v Speaker B>like, because then I can't actually uh know how accurate that number is.
+<v James Long>like, because then I can't actually uh know how accurate that number is.
 
 263
 00:13:01.560 --> 00:13:04.988
-<v Speaker B>Because if you're if you're operating on bad data, then the whole thing's pointless.
+<v James Long>Because if you're if you're operating on bad data, then the whole thing's pointless.
 
 264
 00:13:05.030 --> 00:13:08.307
@@ -1086,131 +1086,131 @@ WEBVTT
 
 272
 00:13:28.250 --> 00:13:32.150
-<v Speaker B>Yeah. And um so in in Actual, the way that that manifested,
+<v James Long>Yeah. And um so in in Actual, the way that that manifested,
 
 273
 00:13:32.630 --> 00:13:34.273
-<v Speaker B>um at some point throughout this process,
+<v James Long>um at some point throughout this process,
 
 274
 00:13:34.273 --> 00:13:37.973
-<v Speaker B>I learned about this thing called like zero-based budgeting or envelope budgeting.
+<v James Long>I learned about this thing called like zero-based budgeting or envelope budgeting.
 
 275
 00:13:37.973 --> 00:13:38.951
-<v Speaker B>That's what people call it.
+<v James Long>That's what people call it.
 
 276
 00:13:38.951 --> 00:13:43.239
-<v Speaker B>Um and that's like, I thought it was like too complicated at first,
+<v James Long>Um and that's like, I thought it was like too complicated at first,
 
 277
 00:13:43.270 --> 00:13:48.201
-<v Speaker B>but there is a way to do it, which which really um resonated with me,
+<v James Long>but there is a way to do it, which which really um resonated with me,
 
 278
 00:13:48.201 --> 00:13:50.583
-<v Speaker B>which is like, basically you have all these accounts,
+<v James Long>which is like, basically you have all these accounts,
 
 279
 00:13:50.583 --> 00:13:55.199
-<v Speaker B>you have $5,000 distributed amongst those accounts, but you still have $5,000.
+<v James Long>you have $5,000 distributed amongst those accounts, but you still have $5,000.
 
 280
 00:13:55.199 --> 00:13:56.990
-<v Speaker B>That's the cash you have right now.
+<v James Long>That's the cash you have right now.
 
 281
 00:13:57.380 --> 00:14:00.211
-<v Speaker B>The envelope-based budgeting- and you can do this like in an app,
+<v James Long>The envelope-based budgeting- and you can do this like in an app,
 
 282
 00:14:00.211 --> 00:14:02.326
-<v Speaker B>you don't have to use cash envelopes,
+<v James Long>you don't have to use cash envelopes,
 
 283
 00:14:02.326 --> 00:14:05.750
-<v Speaker B>which is how it actually started- you distribute those money into those
+<v James Long>which is how it actually started- you distribute those money into those
 
 284
 00:14:05.750 --> 00:14:08.590
-<v Speaker B>categories and it it it basically represents cash that you have right now.
+<v James Long>categories and it it it basically represents cash that you have right now.
 
 285
 00:14:08.880 --> 00:14:10.463
-<v Speaker B>And that's what answers the question.
+<v James Long>And that's what answers the question.
 
 286
 00:14:10.463 --> 00:14:11.870
-<v Speaker B>You have this money right now.
+<v James Long>You have this money right now.
 
 287
 00:14:12.340 --> 00:14:14.321
-<v Speaker B>You can have other money coming in somewhere else
+<v James Long>You can have other money coming in somewhere else
 
 288
 00:14:14.321 --> 00:14:15.950
-<v Speaker B>and represent that somewhere else in the app,
+<v James Long>and represent that somewhere else in the app,
 
 289
 00:14:16.340 --> 00:14:18.017
-<v Speaker B>but when you see that fund in the category,
+<v James Long>but when you see that fund in the category,
 
 290
 00:14:18.017 --> 00:14:19.950
-<v Speaker B>that means you actually literally have that cash to spend.
+<v James Long>that means you actually literally have that cash to spend.
 
 291
 00:14:20.500 --> 00:14:22.917
-<v Speaker B>You can go into the budget and change the number and see how it
+<v James Long>You can go into the budget and change the number and see how it
 
 292
 00:14:22.917 --> 00:14:26.290
-<v Speaker B>propagates out right into the next month because it actually rolls over.
+<v James Long>propagates out right into the next month because it actually rolls over.
 
 293
 00:14:26.660 --> 00:14:29.090
-<v Speaker B>Um, so that's how it manifested itself into the app.
+<v James Long>Um, so that's how it manifested itself into the app.
 
 294
 00:14:29.090 --> 00:14:31.330
-<v Speaker B>And I I do want to say one last thing.
+<v James Long>And I I do want to say one last thing.
 
 295
 00:14:31.820 --> 00:14:33.426
-<v Speaker B>Different people budget differently.
+<v James Long>Different people budget differently.
 
 296
 00:14:33.426 --> 00:14:38.296
-<v Speaker B>It's it's it's so funny to me how many ways different people budget.
+<v James Long>It's it's it's so funny to me how many ways different people budget.
 
 297
 00:14:38.296 --> 00:14:41.133
-<v Speaker B>I mean, I don't know if every single person budgets the same way,
+<v James Long>I mean, I don't know if every single person budgets the same way,
 
 298
 00:14:41.133 --> 00:14:43.090
-<v Speaker B>even if they use the same app, they use it differently.
+<v James Long>even if they use the same app, they use it differently.
 
 299
 00:14:43.550 --> 00:14:47.074
-<v Speaker B>Um, so if you're not into zero-based budgeting, I don't think that's a bad thing.
+<v James Long>Um, so if you're not into zero-based budgeting, I don't think that's a bad thing.
 
 300
 00:14:47.074 --> 00:14:50.977
-<v Speaker B>I'm not trying to say like you're a bad- your budget's, you know,
+<v James Long>I'm not trying to say like you're a bad- your budget's, you know,
 
 301
 00:14:50.977 --> 00:14:53.110
-<v Speaker B>bad if you, if you do it somewhere, that's totally cool.
+<v James Long>bad if you, if you do it somewhere, that's totally cool.
 
 302
 00:14:53.260 --> 00:14:54.312
-<v Speaker B>But uh it's something that,
+<v James Long>But uh it's something that,
 
 303
 00:14:54.312 --> 00:14:57.358
-<v Speaker B>that at least resonated with me and I know resonates with a lot of other people.
+<v James Long>that at least resonated with me and I know resonates with a lot of other people.
 
 304
 00:14:57.370 --> 00:14:59.350
@@ -1342,51 +1342,51 @@ WEBVTT
 
 336
 00:16:31.170 --> 00:16:32.213
-<v Speaker B>Yes, absolutely.
+<v James Long>Yes, absolutely.
 
 337
 00:16:32.213 --> 00:16:36.260
-<v Speaker B>Um it took a while to figure out figure out how to set everything up.
+<v James Long>Um it took a while to figure out figure out how to set everything up.
 
 338
 00:16:36.650 --> 00:16:39.640
-<v Speaker B>Um like, you know, there's just there's so many little
+<v James Long>Um like, you know, there's just there's so many little
 
 339
 00:16:40.160 --> 00:16:43.247
-<v Speaker B>cuts and and things here and there that um If you don't,
+<v James Long>cuts and and things here and there that um If you don't,
 
 340
 00:16:43.247 --> 00:16:45.500
-<v Speaker B>if you're not used to, to native apps or,
+<v James Long>if you're not used to, to native apps or,
 
 341
 00:16:45.500 --> 00:16:49.531
-<v Speaker B>um, yeah, like if you're just not used to just throwing some HTML in a browser,
+<v James Long>um, yeah, like if you're just not used to just throwing some HTML in a browser,
 
 342
 00:16:49.531 --> 00:16:51.740
-<v Speaker B>um, you do kind of have to learn how to set things up appropriately.
+<v James Long>um, you do kind of have to learn how to set things up appropriately.
 
 343
 00:16:52.190 --> 00:16:55.980
-<v Speaker B>Uh, but like you have to manage, manage the different processes and stuff like that.
+<v James Long>Uh, but like you have to manage, manage the different processes and stuff like that.
 
 344
 00:16:56.100 --> 00:16:59.340
-<v Speaker B>Um, but generally speaking, like that was just part of the learning process.
+<v James Long>Um, but generally speaking, like that was just part of the learning process.
 
 345
 00:16:59.680 --> 00:17:01.988
-<v Speaker B>Um, and like, I mean, it's gone super well.
+<v James Long>Um, and like, I mean, it's gone super well.
 
 346
 00:17:01.988 --> 00:17:04.546
-<v Speaker B>I would definitely, I would definitely do it again.
+<v James Long>I would definitely, I would definitely do it again.
 
 347
 00:17:04.546 --> 00:17:06.880
-<v Speaker B>Um, people love to bash Electron, but like-
+<v James Long>Um, people love to bash Electron, but like-
 
 348
 00:17:06.880 --> 00:17:08.557
@@ -1402,71 +1402,71 @@ WEBVTT
 
 351
 00:17:13.280 --> 00:17:16.630
-<v Speaker B>They, they bash the memory usage and the, the, the download.
+<v James Long>They, they bash the memory usage and the, the, the download.
 
 352
 00:17:16.740 --> 00:17:19.287
-<v Speaker B>Like, it's like 170 megs to download my app, which is,
+<v James Long>Like, it's like 170 megs to download my app, which is,
 
 353
 00:17:19.290 --> 00:17:21.245
-<v Speaker B>which is ridiculous because like there's
+<v James Long>which is ridiculous because like there's
 
 354
 00:17:21.280 --> 00:17:24.490
-<v Speaker B>probably a ton of stuff in Chromium, like video.
+<v James Long>probably a ton of stuff in Chromium, like video.
 
 355
 00:17:24.500 --> 00:17:26.110
-<v Speaker B>I don't have any videos on in Actual.
+<v James Long>I don't have any videos on in Actual.
 
 356
 00:17:26.110 --> 00:17:30.310
-<v Speaker B>There's probably like 10 megs of code, you know, for videos, um,
+<v James Long>There's probably like 10 megs of code, you know, for videos, um,
 
 357
 00:17:30.820 --> 00:17:33.864
-<v Speaker B>which is- I, I would love to see more, more work towards that.
+<v James Long>which is- I, I would love to see more, more work towards that.
 
 358
 00:17:33.864 --> 00:17:36.503
-<v Speaker B>But like, yeah, I mean, seriously, it's really not that much to download.
+<v James Long>But like, yeah, I mean, seriously, it's really not that much to download.
 
 359
 00:17:36.503 --> 00:17:40.390
-<v Speaker B>And it, um, if you're careful with RAM, it's not that It's not that bad.
+<v James Long>And it, um, if you're careful with RAM, it's not that It's not that bad.
 
 360
 00:17:40.460 --> 00:17:45.350
-<v Speaker B>Uh, but I like, I pointed, um, Electron, I think it's builder or packager.
+<v James Long>Uh, but I like, I pointed, um, Electron, I think it's builder or packager.
 
 361
 00:17:45.700 --> 00:17:46.426
-<v Speaker B>There's actually two of them.
+<v James Long>There's actually two of them.
 
 362
 00:17:46.750 --> 00:17:51.230
-<v Speaker B>Um, I pointed it to my app and I like told it to sign my app, told it to,
+<v James Long>Um, I pointed it to my app and I like told it to sign my app, told it to,
 
 363
 00:17:51.230 --> 00:17:54.615
-<v Speaker B>um, make the right parts so that it, so that it can auto-update.
+<v James Long>um, make the right parts so that it, so that it can auto-update.
 
 364
 00:17:54.630 --> 00:17:58.140
-<v Speaker B>And then I like threw up an auto-update server and you've got an app that's signed,
+<v James Long>And then I like threw up an auto-update server and you've got an app that's signed,
 
 365
 00:17:58.430 --> 00:18:00.710
-<v Speaker B>um, can auto-update instantly.
+<v James Long>um, can auto-update instantly.
 
 366
 00:18:00.710 --> 00:18:01.849
-<v Speaker B>And I mean, it's just amazing.
+<v James Long>And I mean, it's just amazing.
 
 367
 00:18:01.849 --> 00:18:03.110
-<v Speaker B>I did that in like 4 hours.
+<v James Long>I did that in like 4 hours.
 
 368
 00:18:03.280 --> 00:18:06.310
@@ -1486,23 +1486,23 @@ WEBVTT
 
 372
 00:18:13.760 --> 00:18:16.708
-<v Speaker B>Yes, it checks. There's a JSON feed that it's pointing to,
+<v James Long>Yes, it checks. There's a JSON feed that it's pointing to,
 
 373
 00:18:16.708 --> 00:18:20.380
-<v Speaker B>and when it comes back and when that feed says, hey, there's an update,
+<v James Long>and when it comes back and when that feed says, hey, there's an update,
 
 374
 00:18:20.580 --> 00:18:23.133
-<v Speaker B>that feed also gives it the URL to download,
+<v James Long>that feed also gives it the URL to download,
 
 375
 00:18:23.133 --> 00:18:25.316
-<v Speaker B>and then it downloads it um and automatically applies it,
+<v James Long>and then it downloads it um and automatically applies it,
 
 376
 00:18:25.380 --> 00:18:26.451
-<v Speaker B>and the user just restarts.
+<v James Long>and the user just restarts.
 
 377
 00:18:26.451 --> 00:18:27.660
@@ -1522,267 +1522,267 @@ WEBVTT
 
 381
 00:18:36.410 --> 00:18:38.720
-<v Speaker B>Yeah, so um I use I used Hazel,
+<v James Long>Yeah, so um I use I used Hazel,
 
 382
 00:18:38.720 --> 00:18:42.777
-<v Speaker B>which is um Zeit's update server, um for the server part.
+<v James Long>which is um Zeit's update server, um for the server part.
 
 383
 00:18:42.777 --> 00:18:45.366
-<v Speaker B>And it's but it's really even a couple hundred lines of JavaScript.
+<v James Long>And it's but it's really even a couple hundred lines of JavaScript.
 
 384
 00:18:45.366 --> 00:18:49.891
-<v Speaker B>It's really not even that hard. And then I use GitHub releases to host the releases.
+<v James Long>It's really not even that hard. And then I use GitHub releases to host the releases.
 
 385
 00:18:49.891 --> 00:18:52.401
-<v Speaker B>And so it, you know, when you make a release on GitHub,
+<v James Long>And so it, you know, when you make a release on GitHub,
 
 386
 00:18:52.401 --> 00:18:55.480
-<v Speaker B>it has like, you can upload binary attachments.
+<v James Long>it has like, you can upload binary attachments.
 
 387
 00:18:56.110 --> 00:18:59.880
-<v Speaker B>And so I literally drag the entire like .dmg and the other
+<v James Long>And so I literally drag the entire like .dmg and the other
 
 388
 00:18:59.880 --> 00:19:01.960
-<v Speaker B>files onto GitHub releases when I'm making the release.
+<v James Long>files onto GitHub releases when I'm making the release.
 
 389
 00:19:02.110 --> 00:19:05.093
-<v Speaker B>And then the auto updater server says, oh, there's a new release on GitHub,
+<v James Long>And then the auto updater server says, oh, there's a new release on GitHub,
 
 390
 00:19:05.093 --> 00:19:07.710
-<v Speaker B>and it tells the app, and then the local app just goes off, downloads it,
+<v James Long>and it tells the app, and then the local app just goes off, downloads it,
 
 391
 00:19:07.840 --> 00:19:10.661
-<v Speaker D>So a little bit of background on where this question is coming from.
+<v Jed Watson>So a little bit of background on where this question is coming from.
 
 392
 00:19:10.661 --> 00:19:14.030
-<v Speaker D>I actually started an Electron app about 4 days ago.
+<v Jed Watson>I actually started an Electron app about 4 days ago.
 
 393
 00:19:14.340 --> 00:19:16.310
-<v Speaker D>I put together a little, little utility,
+<v Jed Watson>I put together a little, little utility,
 
 394
 00:19:16.310 --> 00:19:17.716
-<v Speaker D>and that was actually before I knew that
+<v Jed Watson>and that was actually before I knew that
 
 395
 00:19:17.716 --> 00:19:19.230
-<v Speaker D>we'd be talking to you about Electron today.
+<v Jed Watson>we'd be talking to you about Electron today.
 
 396
 00:19:19.600 --> 00:19:21.310
-<v Speaker D>So this is super convenient for me.
+<v Jed Watson>So this is super convenient for me.
 
 397
 00:19:21.380 --> 00:19:22.971
-<v Speaker D>I just want to ask you all the questions.
+<v Jed Watson>I just want to ask you all the questions.
 
 398
 00:19:23.030 --> 00:19:23.547
-<v Speaker B>Ask away.
+<v James Long>Ask away.
 
 399
 00:19:23.590 --> 00:19:26.821
-<v Speaker D>Yeah, the getting started experience is really- I think the hurdle for
+<v Jed Watson>Yeah, the getting started experience is really- I think the hurdle for
 
 400
 00:19:26.821 --> 00:19:31.894
-<v Speaker D>me was it's really easy to get an app, um, kind of running and booting,
+<v Jed Watson>me was it's really easy to get an app, um, kind of running and booting,
 
 401
 00:19:31.894 --> 00:19:33.521
-<v Speaker D>and then there are these really cool tools like
+<v Jed Watson>and then there are these really cool tools like
 
 402
 00:19:33.521 --> 00:19:35.580
-<v Speaker D>you mentioned for publishing and packaging,
+<v Jed Watson>you mentioned for publishing and packaging,
 
 403
 00:19:35.580 --> 00:19:37.700
-<v Speaker D>and I saw all the GitHub release integration.
+<v Jed Watson>and I saw all the GitHub release integration.
 
 404
 00:19:38.050 --> 00:19:42.216
-<v Speaker D>Uh, getting it to the point though where it's actually- I've got my
+<v Jed Watson>Uh, getting it to the point though where it's actually- I've got my
 
 405
 00:19:42.216 --> 00:19:45.740
-<v Speaker D>usual React dev loop running was kind of the most challenging thing.
+<v Jed Watson>usual React dev loop running was kind of the most challenging thing.
 
 406
 00:19:45.740 --> 00:19:49.207
-<v Speaker D>There was some really intense boilerplates, um,
+<v Jed Watson>There was some really intense boilerplates, um,
 
 407
 00:19:49.207 --> 00:19:53.180
-<v Speaker D>that I didn't really want to go all in on because then you've got everything from
+<v Jed Watson>that I didn't really want to go all in on because then you've got everything from
 
 408
 00:19:53.180 --> 00:19:57.404
-<v Speaker D>uh webpack to Redux to sort of really opinionated kind of choices,
+<v Jed Watson>uh webpack to Redux to sort of really opinionated kind of choices,
 
 409
 00:19:57.404 --> 00:20:00.090
-<v Speaker D>and I wanted to understand everything that was going into it.
+<v Jed Watson>and I wanted to understand everything that was going into it.
 
 410
 00:20:00.220 --> 00:20:04.321
-<v Speaker D>But, you know, you can set up an Electron um like sort of
+<v Jed Watson>But, you know, you can set up an Electron um like sort of
 
 411
 00:20:04.321 --> 00:20:08.243
-<v Speaker D>build process uh that will package everything with Babel.
+<v Jed Watson>build process uh that will package everything with Babel.
 
 412
 00:20:08.243 --> 00:20:12.910
-<v Speaker D>You can um you can set up you know a webpack dev server.
+<v Jed Watson>You can um you can set up you know a webpack dev server.
 
 413
 00:20:13.020 --> 00:20:15.321
-<v Speaker D>You've got all these different ways of kind of trying to
+<v Jed Watson>You've got all these different ways of kind of trying to
 
 414
 00:20:15.340 --> 00:20:18.694
-<v Speaker D>get back to the normal dev loop of running in the browser.
+<v Jed Watson>get back to the normal dev loop of running in the browser.
 
 415
 00:20:18.694 --> 00:20:21.685
-<v Speaker D>And I was really curious to hear sort of where you started,
+<v Jed Watson>And I was really curious to hear sort of where you started,
 
 416
 00:20:21.685 --> 00:20:24.810
-<v Speaker D>what you're using now, and your progression through that.
+<v Jed Watson>what you're using now, and your progression through that.
 
 417
 00:20:24.820 --> 00:20:28.374
-<v Speaker B>So I used I started with Create React App because I I really have
+<v James Long>So I used I started with Create React App because I I really have
 
 418
 00:20:28.374 --> 00:20:31.964
-<v Speaker B>bought into this um idea where I don't even touch webpack anymore.
+<v James Long>bought into this um idea where I don't even touch webpack anymore.
 
 419
 00:20:31.964 --> 00:20:34.000
-<v Speaker B>I I love this tool that I can just upgrade.
+<v James Long>I I love this tool that I can just upgrade.
 
 420
 00:20:34.350 --> 00:20:40.486
-<v Speaker B>Um, now, a side note, I do have my own like JWL scripts so that I actually do have,
+<v James Long>Um, now, a side note, I do have my own like JWL scripts so that I actually do have,
 
 421
 00:20:40.486 --> 00:20:42.850
-<v Speaker B>I have customized how it compiles stuff.
+<v James Long>I have customized how it compiles stuff.
 
 422
 00:20:43.310 --> 00:20:44.360
-<v Speaker B>That's an, that's another story.
+<v James Long>That's an, that's another story.
 
 423
 00:20:44.690 --> 00:20:46.253
-<v Speaker B>But I still love that architecture, right?
+<v James Long>But I still love that architecture, right?
 
 424
 00:20:46.253 --> 00:20:49.528
-<v Speaker B>Like I, I can still just rebase my JWL scripts onto
+<v James Long>Like I, I can still just rebase my JWL scripts onto
 
 425
 00:20:49.528 --> 00:20:51.440
-<v Speaker B>Create React App scripts and it's the same thing.
+<v James Long>Create React App scripts and it's the same thing.
 
 426
 00:20:51.820 --> 00:20:54.787
-<v Speaker B>Um, but anyway, like it's still hosted way outside
+<v James Long>Um, but anyway, like it's still hosted way outside
 
 427
 00:20:54.787 --> 00:20:56.800
-<v Speaker B>of my app and I can reuse it on on other projects.
+<v James Long>of my app and I can reuse it on on other projects.
 
 428
 00:20:57.170 --> 00:21:00.011
-<v Speaker B>Um, but I even, I didn't do that until way late in the project.
+<v James Long>Um, but I even, I didn't do that until way late in the project.
 
 429
 00:21:00.011 --> 00:21:02.340
-<v Speaker B>I still used use the default Create React App.
+<v James Long>I still used use the default Create React App.
 
 430
 00:21:02.610 --> 00:21:04.642
-<v Speaker B>I don't remember having too hard of a time.
+<v James Long>I don't remember having too hard of a time.
 
 431
 00:21:04.642 --> 00:21:07.620
-<v Speaker B>Maybe it's because I, I mean, I'm not sure if you're using Create React App or not,
+<v James Long>Maybe it's because I, I mean, I'm not sure if you're using Create React App or not,
 
 432
 00:21:07.640 --> 00:21:11.260
-<v Speaker B>but like I, like all the webpack stuff and how to set stuff up,
+<v James Long>but like I, like all the webpack stuff and how to set stuff up,
 
 433
 00:21:11.380 --> 00:21:13.487
-<v Speaker B>um, it's using Chrome.
+<v James Long>um, it's using Chrome.
 
 434
 00:21:13.487 --> 00:21:17.420
-<v Speaker B>And so I felt like the complexity of like setting up a React project was pretty,
+<v James Long>And so I felt like the complexity of like setting up a React project was pretty,
 
 435
 00:21:17.570 --> 00:21:19.524
-<v Speaker B>pretty much the same as it would've been for the web.
+<v James Long>pretty much the same as it would've been for the web.
 
 436
 00:21:19.524 --> 00:21:23.820
-<v Speaker B>Because for Electron, you can, uh, for, for the longest time, I didn't even have,
+<v James Long>Because for Electron, you can, uh, for, for the longest time, I didn't even have,
 
 437
 00:21:23.820 --> 00:21:28.697
-<v Speaker B>have anything to deploy, so I didn't do any build special Electron building.
+<v James Long>have anything to deploy, so I didn't do any build special Electron building.
 
 438
 00:21:28.697 --> 00:21:34.050
-<v Speaker B>I just pointed the window to a, in like a local, like HTTP localhost,
+<v James Long>I just pointed the window to a, in like a local, like HTTP localhost,
 
 439
 00:21:34.050 --> 00:21:37.813
-<v Speaker B>you know, on port 3000 and developed it like a normal app.
+<v James Long>you know, on port 3000 and developed it like a normal app.
 
 440
 00:21:37.813 --> 00:21:40.310
-<v Speaker B>Like you, like I could have hit that in the browser as well,
+<v James Long>Like you, like I could have hit that in the browser as well,
 
 441
 00:21:40.710 --> 00:21:43.750
-<v Speaker B>'cause I wanted to develop it in um Electron just so that
+<v James Long>'cause I wanted to develop it in um Electron just so that
 
 442
 00:21:43.750 --> 00:21:47.190
-<v Speaker B>like I was in the environment that I was going to be in.
+<v James Long>like I was in the environment that I was going to be in.
 
 443
 00:21:47.360 --> 00:21:50.446
-<v Speaker B>Um, but I don't remember running into a whole lot of problems
+<v James Long>Um, but I don't remember running into a whole lot of problems
 
 444
 00:21:50.446 --> 00:21:54.287
-<v Speaker B>specifically to setting up like a React project within Electron.
+<v James Long>specifically to setting up like a React project within Electron.
 
 445
 00:21:54.287 --> 00:21:57.907
-<v Speaker B>I do remember like Yeah, yeah, you have to set like some things in
+<v James Long>I do remember like Yeah, yeah, you have to set like some things in
 
 446
 00:21:57.907 --> 00:22:02.303
-<v Speaker B>create-react-app's package.json so that it has the right like prefix on the URLs.
+<v James Long>create-react-app's package.json so that it has the right like prefix on the URLs.
 
 447
 00:22:02.303 --> 00:22:04.859
@@ -1794,47 +1794,47 @@ WEBVTT
 
 449
 00:22:07.765 --> 00:22:09.820
-<v Speaker B>Yeah, like are you using create-react-app, Jed?
+<v James Long>Yeah, like are you using create-react-app, Jed?
 
 450
 00:22:09.970 --> 00:22:10.866
-<v Speaker D>I'm not actually.
+<v Jed Watson>I'm not actually.
 
 451
 00:22:10.866 --> 00:22:17.024
-<v Speaker D>I ended up going with Electron Forge to create the kind of like initial boilerplate.
+<v Jed Watson>I ended up going with Electron Forge to create the kind of like initial boilerplate.
 
 452
 00:22:17.024 --> 00:22:20.856
-<v Speaker D>It's like a generator, and then it includes the scripts for starting and packaging.
+<v Jed Watson>It's like a generator, and then it includes the scripts for starting and packaging.
 
 453
 00:22:20.856 --> 00:22:23.727
-<v Speaker D>It actually looked and felt a lot like create-react-app for Electron,
+<v Jed Watson>It actually looked and felt a lot like create-react-app for Electron,
 
 454
 00:22:23.727 --> 00:22:26.940
-<v Speaker D>and then I'm kind of working out how to get in there and set it up.
+<v Jed Watson>and then I'm kind of working out how to get in there and set it up.
 
 455
 00:22:26.940 --> 00:22:28.106
-<v Speaker D>So that comes with Babel.
+<v Jed Watson>So that comes with Babel.
 
 456
 00:22:28.160 --> 00:22:31.300
-<v Speaker D>Um, but yeah, I'm honestly, I might be doing it kind of the hard way.
+<v Jed Watson>Um, but yeah, I'm honestly, I might be doing it kind of the hard way.
 
 457
 00:22:31.470 --> 00:22:34.888
-<v Speaker D>I I think part of it, maybe I'm I'm overcomplicating things in my
+<v Jed Watson>I I think part of it, maybe I'm I'm overcomplicating things in my
 
 458
 00:22:34.888 --> 00:22:39.390
-<v Speaker D>head because really Chrome is so good these days with JavaScript.
+<v Jed Watson>head because really Chrome is so good these days with JavaScript.
 
 459
 00:22:39.520 --> 00:22:44.688
-<v Speaker D>Um, you know, I could very happily live without a transpile process except for JSX.
+<v Jed Watson>Um, you know, I could very happily live without a transpile process except for JSX.
 
 460
 00:22:44.688 --> 00:22:48.400
@@ -1850,7 +1850,7 @@ WEBVTT
 
 463
 00:22:56.410 --> 00:22:59.150
-<v Speaker B>yeah, the first version, the first version of the app didn't use JSX.
+<v James Long>yeah, the first version, the first version of the app didn't use JSX.
 
 464
 00:22:59.150 --> 00:23:01.350
@@ -1882,63 +1882,63 @@ WEBVTT
 
 471
 00:23:16.410 --> 00:23:17.596
-<v Speaker B>It's, it's a toss-up.
+<v James Long>It's, it's a toss-up.
 
 472
 00:23:17.596 --> 00:23:21.310
-<v Speaker B>I mean, there's definitely, uh, niceties about JSX, but it is true,
+<v James Long>I mean, there's definitely, uh, niceties about JSX, but it is true,
 
 473
 00:23:21.310 --> 00:23:25.050
-<v Speaker B>like I I, I found some old code and I was like, oh yeah, I didn't use JSX.
+<v James Long>like I I, I found some old code and I was like, oh yeah, I didn't use JSX.
 
 474
 00:23:25.050 --> 00:23:27.814
-<v Speaker B>And I converted some code I was writing to not use JSX.
+<v James Long>And I converted some code I was writing to not use JSX.
 
 475
 00:23:27.814 --> 00:23:30.432
-<v Speaker B>I was like, how would this look? Um, and it used like render props.
+<v James Long>I was like, how would this look? Um, and it used like render props.
 
 476
 00:23:30.432 --> 00:23:32.300
-<v Speaker B>And I was like, this is actually pretty nice.
+<v James Long>And I was like, this is actually pretty nice.
 
 477
 00:23:32.400 --> 00:23:35.372
-<v Speaker B>I think, I think it's, I think JSX still ultimately
+<v James Long>I think, I think it's, I think JSX still ultimately
 
 478
 00:23:35.372 --> 00:23:38.826
-<v Speaker B>is just nice enough that it's probably worth it.
+<v James Long>is just nice enough that it's probably worth it.
 
 479
 00:23:38.890 --> 00:23:43.250
-<v Speaker B>Cuz, um, if anything, it's just because I don't think,
+<v James Long>Cuz, um, if anything, it's just because I don't think,
 
 480
 00:23:43.250 --> 00:23:47.670
-<v Speaker B>I don't think you can overstate the fact that it looks more like the web, like.
+<v James Long>I don't think you can overstate the fact that it looks more like the web, like.
 
 481
 00:23:47.820 --> 00:23:51.670
-<v Speaker B>It's, um, I, I'm a big believer that technology, um,
+<v James Long>It's, um, I, I'm a big believer that technology, um,
 
 482
 00:23:52.030 --> 00:23:56.230
-<v Speaker B>a huge part of how we use technology is, is people and social and collaboration.
+<v James Long>a huge part of how we use technology is, is people and social and collaboration.
 
 483
 00:23:56.610 --> 00:23:59.763
-<v Speaker B>So to have somebody who looks at this crap that's like function calls,
+<v James Long>So to have somebody who looks at this crap that's like function calls,
 
 484
 00:23:59.763 --> 00:24:03.340
-<v Speaker B>like it's just not as welcoming as looking at stuff that looks like HTML tags,
+<v James Long>like it's just not as welcoming as looking at stuff that looks like HTML tags,
 
 485
 00:24:03.340 --> 00:24:04.790
-<v Speaker B>even though we know it's not HTML tags.
+<v James Long>even though we know it's not HTML tags.
 
 486
 00:24:04.800 --> 00:24:05.910
@@ -1982,119 +1982,119 @@ WEBVTT
 
 496
 00:24:34.060 --> 00:24:35.111
-<v Speaker D>It's kind of funny, actually.
+<v Jed Watson>It's kind of funny, actually.
 
 497
 00:24:35.111 --> 00:24:38.820
-<v Speaker D>JSX was the thing that— I mean, well, React, and but because of JSX,
+<v Jed Watson>JSX was the thing that— I mean, well, React, and but because of JSX,
 
 498
 00:24:38.820 --> 00:24:41.753
-<v Speaker D>was the thing that got me into having a build process in the first place.
+<v Jed Watson>was the thing that got me into having a build process in the first place.
 
 499
 00:24:41.753 --> 00:24:46.450
-<v Speaker D>This is 4 or 5 years ago, I didn't really- I'd sort of, you know,
+<v Jed Watson>This is 4 or 5 years ago, I didn't really- I'd sort of, you know,
 
 500
 00:24:46.450 --> 00:24:51.113
-<v Speaker D>played around with Browserify and it wasn't- it didn't feel like,
+<v Jed Watson>played around with Browserify and it wasn't- it didn't feel like,
 
 501
 00:24:51.113 --> 00:24:53.560
-<v Speaker D>you know, a change to everything.
+<v Jed Watson>you know, a change to everything.
 
 502
 00:24:53.820 --> 00:24:58.736
-<v Speaker D>Um, and Babel was still not even 6 to 5 yet, like that that didn't really exist.
+<v Jed Watson>Um, and Babel was still not even 6to5 yet, like that that didn't really exist.
 
 503
 00:24:58.736 --> 00:25:00.730
-<v Speaker D>We just had the JSX transformer.
+<v Jed Watson>We just had the JSX transformer.
 
 504
 00:25:00.890 --> 00:25:02.438
-<v Speaker D>Suddenly, I needed to get my head around how
+<v Jed Watson>Suddenly, I needed to get my head around how
 
 505
 00:25:02.438 --> 00:25:06.343
-<v Speaker D>to actually put a build process in my frontend
+<v Jed Watson>to actually put a build process in my frontend
 
 506
 00:25:06.343 --> 00:25:08.343
-<v Speaker D>JavaScript and it started me on this journey of
+<v Jed Watson>JavaScript and it started me on this journey of
 
 507
 00:25:08.343 --> 00:25:11.036
-<v Speaker D>like understanding understanding of bundler,
+<v Jed Watson>like understanding understanding of bundler,
 
 508
 00:25:11.036 --> 00:25:13.430
-<v Speaker D>being able to use packages that were on npm,
+<v Jed Watson>being able to use packages that were on npm,
 
 509
 00:25:13.430 --> 00:25:16.520
-<v Speaker D>understanding how to you know actually kind of lean into
+<v Jed Watson>understanding how to you know actually kind of lean into
 
 510
 00:25:16.520 --> 00:25:18.840
-<v Speaker D>that whole ecosystem that was developing at the time.
+<v Jed Watson>that whole ecosystem that was developing at the time.
 
 511
 00:25:18.990 --> 00:25:20.023
-<v Speaker D>And it was really cool.
+<v Jed Watson>And it was really cool.
 
 512
 00:25:20.023 --> 00:25:21.960
-<v Speaker D>And I used to tell people like, you need to try React,
+<v Jed Watson>And I used to tell people like, you need to try React,
 
 513
 00:25:21.960 --> 00:25:23.186
-<v Speaker D>not just because React is awesome,
+<v Jed Watson>not just because React is awesome,
 
 514
 00:25:23.186 --> 00:25:24.577
-<v Speaker D>because it will kind of force you to learn
+<v Jed Watson>because it will kind of force you to learn
 
 515
 00:25:24.577 --> 00:25:26.515
-<v Speaker D>all this other stuff that is really awesome.
+<v Jed Watson>all this other stuff that is really awesome.
 
 516
 00:25:26.515 --> 00:25:29.440
-<v Speaker D>So, you know, years and years later, we've got Babel,
+<v Jed Watson>So, you know, years and years later, we've got Babel,
 
 517
 00:25:29.440 --> 00:25:31.480
-<v Speaker D>and this is just kind of a given now,
+<v Jed Watson>and this is just kind of a given now,
 
 518
 00:25:31.480 --> 00:25:33.720
-<v Speaker D>I think, for front-end web development for a lot of people.
+<v Jed Watson>I think, for front-end web development for a lot of people.
 
 519
 00:25:33.900 --> 00:25:35.750
-<v Speaker D>And React was just kind of how I got there.
+<v Jed Watson>And React was just kind of how I got there.
 
 520
 00:25:35.750 --> 00:25:38.583
-<v Speaker D>And now it feels like I've come right to the other end of this,
+<v Jed Watson>And now it feels like I've come right to the other end of this,
 
 521
 00:25:38.583 --> 00:25:42.900
-<v Speaker D>and almost all of it is uh natively supported in Chrome,
+<v Jed Watson>and almost all of it is uh natively supported in Chrome,
 
 522
 00:25:43.420 --> 00:25:47.180
-<v Speaker D>um and everything else is probably going to be soon, except for the JSX.
+<v Jed Watson>um and everything else is probably going to be soon, except for the JSX.
 
 523
 00:25:47.180 --> 00:25:50.100
-<v Speaker D>And I'm like, damn it, I still need this build process
+<v Jed Watson>And I'm like, damn it, I still need this build process
 
 524
 00:25:50.100 --> 00:25:52.500
-<v Speaker D>because I still got- I'm like back where I started.
+<v Jed Watson>because I still got- I'm like back where I started.
 
 525
 00:25:53.050 --> 00:25:56.630
@@ -2186,135 +2186,135 @@ WEBVTT
 
 547
 00:27:01.210 --> 00:27:04.140
-<v Speaker B>Um oh yeah, it's totally blown away.
+<v James Long>Um oh yeah, it's totally blown away.
 
 548
 00:27:04.620 --> 00:27:08.639
-<v Speaker B>And it's probably not totally Sentry-specific, um,
+<v James Long>And it's probably not totally Sentry-specific, um,
 
 549
 00:27:08.639 --> 00:27:12.470
-<v Speaker B>but it just feels so empowering to have an online service.
+<v James Long>but it just feels so empowering to have an online service.
 
 550
 00:27:12.540 --> 00:27:16.547
-<v Speaker B>Um, I know there's like, I think New Relic, it's, I think New Relic has a,
+<v James Long>Um, I know there's like, I think New Relic, it's, I think New Relic has a,
 
 551
 00:27:16.547 --> 00:27:19.190
-<v Speaker B>like a much broader, like they, they offer all kinds of stuff.
+<v James Long>like a much broader, like they, they offer all kinds of stuff.
 
 552
 00:27:19.190 --> 00:27:20.390
-<v Speaker B>I think they do error reporting.
+<v James Long>I think they do error reporting.
 
 553
 00:27:20.460 --> 00:27:23.093
-<v Speaker B>Um, there's a couple other ones as well, but I, I like Sentry.
+<v James Long>Um, there's a couple other ones as well, but I, I like Sentry.
 
 554
 00:27:23.093 --> 00:27:26.498
-<v Speaker B>I like their, um, I like the way that their UI looks and everything.
+<v James Long>I like their, um, I like the way that their UI looks and everything.
 
 555
 00:27:26.498 --> 00:27:30.526
-<v Speaker B>But, um, it's, so the way that it works is, um,
+<v James Long>But, um, it's, so the way that it works is, um,
 
 556
 00:27:30.526 --> 00:27:32.860
-<v Speaker B>it's actually not very React-specific to be honest.
+<v James Long>it's actually not very React-specific to be honest.
 
 557
 00:27:33.290 --> 00:27:34.820
-<v Speaker B>The React part of it's a little bit boring.
+<v James Long>The React part of it's a little bit boring.
 
 558
 00:27:34.820 --> 00:27:37.740
-<v Speaker B>So I do I do use componentDidMount, but I actually,
+<v James Long>So I do I do use componentDidMount, but I actually,
 
 559
 00:27:38.520 --> 00:27:41.629
-<v Speaker B>there's a couple places that I probably could use it more specific,
+<v James Long>there's a couple places that I probably could use it more specific,
 
 560
 00:27:41.640 --> 00:27:44.040
-<v Speaker B>um but I actually only have one at the very top level.
+<v James Long>um but I actually only have one at the very top level.
 
 561
 00:27:44.040 --> 00:27:48.667
-<v Speaker B>And the only reason why I have that is um kind of 'cause React 16 sort of forces you
+<v James Long>And the only reason why I have that is um kind of 'cause React 16 sort of forces you
 
 562
 00:27:48.667 --> 00:27:52.940
-<v Speaker B>to have that 'cause it it crashes if there's a problem in it um in the UI, right?
+<v James Long>to have that 'cause it it crashes if there's a problem in it um in the UI, right?
 
 563
 00:27:52.940 --> 00:27:54.170
-<v Speaker B>Which I thought was kind of weird at first,
+<v James Long>Which I thought was kind of weird at first,
 
 564
 00:27:54.170 --> 00:27:55.674
-<v Speaker B>but the more I think about it, I was like,
+<v James Long>but the more I think about it, I was like,
 
 565
 00:27:55.674 --> 00:27:57.827
-<v Speaker B>that's actually kind of brilliant because the
+<v James Long>that's actually kind of brilliant because the
 
 566
 00:27:57.827 --> 00:28:00.380
-<v Speaker B>the when the UI is in in inconsistent state,
+<v James Long>the when the UI is in in inconsistent state,
 
 567
 00:28:00.380 --> 00:28:04.270
-<v Speaker B>the user might have not have any idea that a user— that an error happened.
+<v James Long>the user might have not have any idea that a user— that an error happened.
 
 568
 00:28:04.610 --> 00:28:07.270
-<v Speaker B>Um, so what happens in in Actual is if there's a—
+<v James Long>Um, so what happens in in Actual is if there's a—
 
 569
 00:28:07.270 --> 00:28:11.790
-<v Speaker B>if there's an uh JavaScript error within the React components, it actually crashes.
+<v James Long>if there's an uh JavaScript error within the React components, it actually crashes.
 
 570
 00:28:11.940 --> 00:28:13.470
-<v Speaker B>And in production, a nice—
+<v James Long>And in production, a nice—
 
 571
 00:28:13.800 --> 00:28:17.030
-<v Speaker B>like the whole screen goes white and then a nice little like fatal error, um,
+<v James Long>like the whole screen goes white and then a nice little like fatal error, um,
 
 572
 00:28:17.030 --> 00:28:19.910
-<v Speaker B>sort of like a Windows blue screen comes up and says like, oh no,
+<v James Long>sort of like a Windows blue screen comes up and says like, oh no,
 
 573
 00:28:19.910 --> 00:28:22.565
-<v Speaker B>I'm sorry, I have no idea what happened, but there's a problem with the UI.
+<v James Long>I'm sorry, I have no idea what happened, but there's a problem with the UI.
 
 574
 00:28:22.565 --> 00:28:23.710
-<v Speaker B>You can report it here.
+<v James Long>You can report it here.
 
 575
 00:28:23.950 --> 00:28:26.934
-<v Speaker B>Um, like, like email me at hello@actualbudget.com
+<v James Long>Um, like, like email me at hello@actualbudget.com
 
 576
 00:28:26.934 --> 00:28:29.840
-<v Speaker B>if you're If you need somebody to talk to about it.
+<v James Long>if you're If you need somebody to talk to about it.
 
 577
 00:28:29.890 --> 00:28:33.269
-<v Speaker B>Um, um, so I I have that like top-level catch
+<v James Long>Um, um, so I I have that like top-level catch
 
 578
 00:28:33.269 --> 00:28:35.210
-<v Speaker B>just to like show something to the user,
+<v James Long>just to like show something to the user,
 
 579
 00:28:35.210 --> 00:28:36.902
-<v Speaker B>like, I'm sorry, you have to restart the app.
+<v James Long>like, I'm sorry, you have to restart the app.
 
 580
 00:28:36.970 --> 00:28:39.130
@@ -2342,115 +2342,115 @@ WEBVTT
 
 586
 00:29:00.470 --> 00:29:02.443
-<v Speaker B>Sentry takes care of all of that.
+<v James Long>Sentry takes care of all of that.
 
 587
 00:29:02.443 --> 00:29:06.670
-<v Speaker B>So, um, that componentDidCatch does forward the error to to Sentry.
+<v James Long>So, um, that componentDidCatch does forward the error to to Sentry.
 
 588
 00:29:06.680 --> 00:29:10.262
-<v Speaker B>Sentry also um installs global error handlers.
+<v James Long>Sentry also um installs global error handlers.
 
 589
 00:29:10.262 --> 00:29:14.430
-<v Speaker B>So if like an error happened outside of the UI, um all of that goes to Sentry.
+<v James Long>So if like an error happened outside of the UI, um all of that goes to Sentry.
 
 590
 00:29:14.890 --> 00:29:17.624
-<v Speaker B>Um now there's actually, remember there's 3 processes going
+<v James Long>Um now there's actually, remember there's 3 processes going
 
 591
 00:29:17.624 --> 00:29:20.182
-<v Speaker B>on here in the desktop app because it's a a local app.
+<v James Long>on here in the desktop app because it's a a local app.
 
 592
 00:29:20.182 --> 00:29:21.790
-<v Speaker B>So there's also the backend process,
+<v James Long>So there's also the backend process,
 
 593
 00:29:21.850 --> 00:29:24.980
-<v Speaker B>which is where all the actual heavy lifting works.
+<v James Long>which is where all the actual heavy lifting works.
 
 594
 00:29:25.530 --> 00:29:28.433
-<v Speaker B>All of those errors are automatically caught and sent to Sentry.
+<v James Long>All of those errors are automatically caught and sent to Sentry.
 
 595
 00:29:28.433 --> 00:29:30.193
-<v Speaker B>And then there's this main process which is
+<v James Long>And then there's this main process which is
 
 596
 00:29:30.193 --> 00:29:32.956
-<v Speaker B>kind of um controls all of the sub-processes,
+<v James Long>kind of um controls all of the sub-processes,
 
 597
 00:29:32.956 --> 00:29:36.260
-<v Speaker B>and there's like an IPC to to to um talk to each other.
+<v James Long>and there's like an IPC to to to um talk to each other.
 
 598
 00:29:36.330 --> 00:29:39.588
-<v Speaker B>And so there there's a very there's very small amount of code in that main process,
+<v James Long>And so there there's a very there's very small amount of code in that main process,
 
 599
 00:29:39.588 --> 00:29:40.820
-<v Speaker B>but it's a very critical code.
+<v James Long>but it's a very critical code.
 
 600
 00:29:41.150 --> 00:29:43.380
-<v Speaker B>Um that's also forwarded into Sentry.
+<v James Long>Um that's also forwarded into Sentry.
 
 601
 00:29:43.490 --> 00:29:46.967
-<v Speaker B>If there's an error that happens anywhere, it's forwarded into um into Sentry,
+<v James Long>If there's an error that happens anywhere, it's forwarded into um into Sentry,
 
 602
 00:29:46.967 --> 00:29:50.928
-<v Speaker B>and that error object has enough to give you almost everything.
+<v James Long>and that error object has enough to give you almost everything.
 
 603
 00:29:50.928 --> 00:29:54.880
-<v Speaker B>Like it it gives you the stack and it's um Sentry supports source maps.
+<v James Long>Like it it gives you the stack and it's um Sentry supports source maps.
 
 604
 00:29:54.880 --> 00:29:59.424
-<v Speaker B>So it'll actually automatically um source map the whole entire stack for you.
+<v James Long>So it'll actually automatically um source map the whole entire stack for you.
 
 605
 00:29:59.424 --> 00:30:03.228
-<v Speaker B>So you'll actually see a piece of code in Sentry's UI that says
+<v James Long>So you'll actually see a piece of code in Sentry's UI that says
 
 606
 00:30:03.228 --> 00:30:05.211
-<v Speaker B>it happened on this line and that line will be highlighted.
+<v James Long>it happened on this line and that line will be highlighted.
 
 607
 00:30:05.211 --> 00:30:07.695
-<v Speaker B>And then you'll see the whole stack and you'll see, you know,
+<v James Long>And then you'll see the whole stack and you'll see, you know,
 
 608
 00:30:07.695 --> 00:30:11.640
-<v Speaker B>pieces of code where that where that pieces of the parts of the stack point to.
+<v James Long>pieces of code where that where that pieces of the parts of the stack point to.
 
 609
 00:30:12.100 --> 00:30:15.482
-<v Speaker B>Um but what's even cooler than that is actually Sentry
+<v James Long>Um but what's even cooler than that is actually Sentry
 
 610
 00:30:15.482 --> 00:30:19.170
-<v Speaker B>automatically captures breadcrumbs across the app.
+<v James Long>automatically captures breadcrumbs across the app.
 
 611
 00:30:19.310 --> 00:30:21.222
-<v Speaker B>So when the URL changes, which, you know,
+<v James Long>So when the URL changes, which, you know,
 
 612
 00:30:21.222 --> 00:30:25.402
-<v Speaker B>the user doesn't see the URL in this native app, but there are actually URL.
+<v James Long>the user doesn't see the URL in this native app, but there are actually URL.
 
 613
 00:30:25.402 --> 00:30:27.677
-<v Speaker B>I'm actually using React Router, Michael. Thank you.
+<v James Long>I'm actually using React Router, Michael. Thank you.
 
 614
 00:30:27.677 --> 00:30:28.290
@@ -2458,39 +2458,39 @@ WEBVTT
 
 615
 00:30:29.080 --> 00:30:33.170
-<v Speaker B>Yeah, it's awesome. Um, but what's so cool is like when the when
+<v James Long>Yeah, it's awesome. Um, but what's so cool is like when the when
 
 616
 00:30:33.250 --> 00:30:35.250
-<v Speaker B>when a user clicks on anything in the app,
+<v James Long>when a user clicks on anything in the app,
 
 617
 00:30:35.940 --> 00:30:39.312
-<v Speaker B>um, and when the when the URL changes, it sends a breadcrumb.
+<v James Long>um, and when the when the URL changes, it sends a breadcrumb.
 
 618
 00:30:39.312 --> 00:30:42.920
-<v Speaker B>Well, it actually saves a local breadcrumb to your computer.
+<v James Long>Well, it actually saves a local breadcrumb to your computer.
 
 619
 00:30:43.650 --> 00:30:47.111
-<v Speaker B>So there's this big array of breadcrumbs and then when a crash happens,
+<v James Long>So there's this big array of breadcrumbs and then when a crash happens,
 
 620
 00:30:47.111 --> 00:30:50.940
-<v Speaker B>it sends like the last 100 breadcrumbs, um, to Sentry.
+<v James Long>it sends like the last 100 breadcrumbs, um, to Sentry.
 
 621
 00:30:51.050 --> 00:30:54.120
-<v Speaker B>So I have this whole list of actions that led up to the error.
+<v James Long>So I have this whole list of actions that led up to the error.
 
 622
 00:30:54.670 --> 00:30:58.045
-<v Speaker B>Um, so I can say, I can see, oh, they navigated to budgets.
+<v James Long>Um, so I can say, I can see, oh, they navigated to budgets.
 
 623
 00:30:58.045 --> 00:31:02.565
-<v Speaker B>They, they loaded, um, this like this month and they clicked on this thing.
+<v James Long>They, they loaded, um, this like this month and they clicked on this thing.
 
 624
 00:31:02.565 --> 00:31:03.059
@@ -2498,27 +2498,27 @@ WEBVTT
 
 625
 00:31:03.059 --> 00:31:04.880
-<v Speaker B>And then this really obscure error happened.
+<v James Long>And then this really obscure error happened.
 
 626
 00:31:04.930 --> 00:31:09.160
-<v Speaker B>But because I know the exact order of operations that, that led up to that error.
+<v James Long>But because I know the exact order of operations that, that led up to that error.
 
 627
 00:31:09.650 --> 00:31:10.797
-<v Speaker B>It's phenomenal.
+<v James Long>It's phenomenal.
 
 628
 00:31:10.797 --> 00:31:15.225
-<v Speaker B>It adds this whole amount of context to it that I've almost
+<v James Long>It adds this whole amount of context to it that I've almost
 
 629
 00:31:15.225 --> 00:31:17.783
-<v Speaker B>never had to follow up with users themselves to figure out bugs.
+<v James Long>never had to follow up with users themselves to figure out bugs.
 
 630
 00:31:17.783 --> 00:31:20.546
-<v Speaker B>I've been able to easily be like, oh, I know exactly what happened.
+<v James Long>I've been able to easily be like, oh, I know exactly what happened.
 
 631
 00:31:20.546 --> 00:31:24.670
@@ -2534,27 +2534,27 @@ WEBVTT
 
 634
 00:31:33.036 --> 00:31:34.161
-<v Speaker B>Yep, exactly.
+<v James Long>Yep, exactly.
 
 635
 00:31:34.161 --> 00:31:36.170
-<v Speaker B>So that like super tight feedback loop.
+<v James Long>So that like super tight feedback loop.
 
 636
 00:31:36.430 --> 00:31:43.290
-<v Speaker B>Um, is really, really important to, um, making users happy in my opinion.
+<v James Long>Um, is really, really important to, um, making users happy in my opinion.
 
 637
 00:31:43.290 --> 00:31:46.514
-<v Speaker B>I mean, they see a bug, they didn't even know that it was reported to me,
+<v James Long>I mean, they see a bug, they didn't even know that it was reported to me,
 
 638
 00:31:46.514 --> 00:31:47.394
-<v Speaker B>but it was reported to me.
+<v James Long>but it was reported to me.
 
 639
 00:31:47.394 --> 00:31:50.201
-<v Speaker B>And then they see a version is out next week or next, you know, the next day.
+<v James Long>And then they see a version is out next week or next, you know, the next day.
 
 640
 00:31:50.201 --> 00:31:50.834
@@ -2562,191 +2562,191 @@ WEBVTT
 
 641
 00:31:50.834 --> 00:31:53.641
-<v Speaker B>And it's fixed. And it's sort of this like really, yeah,
+<v James Long>And it's fixed. And it's sort of this like really, yeah,
 
 642
 00:31:53.641 --> 00:31:55.610
-<v Speaker B>that's, that's kind of how I'm trying to, um,
+<v James Long>that's, that's kind of how I'm trying to, um,
 
 643
 00:31:55.960 --> 00:31:58.010
-<v Speaker B>nurture like an early community of people and,
+<v James Long>nurture like an early community of people and,
 
 644
 00:31:58.060 --> 00:32:01.231
-<v Speaker B>and, uh, help them, help them be happy.
+<v James Long>and, uh, help them, help them be happy.
 
 645
 00:32:01.231 --> 00:32:04.823
-<v Speaker B>I, I can see actions on the server, like,
+<v James Long>I, I can see actions on the server, like,
 
 646
 00:32:04.823 --> 00:32:08.149
-<v Speaker B>and the client in the one long list in sequential order.
+<v James Long>and the client in the one long list in sequential order.
 
 647
 00:32:08.149 --> 00:32:11.700
-<v Speaker B>So I can literally see what happened on the client that pinged, like,
+<v James Long>So I can literally see what happened on the client that pinged, like,
 
 648
 00:32:12.030 --> 00:32:13.540
-<v Speaker B>that called something on the server,
+<v James Long>that called something on the server,
 
 649
 00:32:13.617 --> 00:32:16.196
-<v Speaker B>and then the server returned something to the client.
+<v James Long>and then the server returned something to the client.
 
 650
 00:32:16.230 --> 00:32:19.504
-<v Speaker B>I see all that in one list, right? Like, it's amazing.
+<v James Long>I see all that in one list, right? Like, it's amazing.
 
 651
 00:32:19.504 --> 00:32:20.740
-<v Speaker B>It's just, it's insane.
+<v James Long>It's just, it's insane.
 
 652
 00:32:20.740 --> 00:32:22.880
-<v Speaker D>So I was curious about what else you're using,
+<v Jed Watson>So I was curious about what else you're using,
 
 653
 00:32:22.880 --> 00:32:25.056
-<v Speaker D>um, in terms of packages that, you know,
+<v Jed Watson>um, in terms of packages that, you know,
 
 654
 00:32:25.056 --> 00:32:27.720
-<v Speaker D>people would recognize in the app,
+<v Jed Watson>people would recognize in the app,
 
 655
 00:32:27.920 --> 00:32:30.920
-<v Speaker D>because it's kind of a slightly different sort of problem,
+<v Jed Watson>because it's kind of a slightly different sort of problem,
 
 656
 00:32:30.920 --> 00:32:33.240
-<v Speaker D>I think, building an Electron app, um,
+<v Jed Watson>I think, building an Electron app, um,
 
 657
 00:32:33.390 --> 00:32:37.320
-<v Speaker D>that's meant to be kind of long-running and really doesn't
+<v Jed Watson>that's meant to be kind of long-running and really doesn't
 
 658
 00:32:37.570 --> 00:32:40.040
-<v Speaker D>play to the traditional kind of web app processes.
+<v Jed Watson>play to the traditional kind of web app processes.
 
 659
 00:32:40.110 --> 00:32:42.423
-<v Speaker D>Um, obviously these lines are super blurry these days,
+<v Jed Watson>Um, obviously these lines are super blurry these days,
 
 660
 00:32:42.460 --> 00:32:45.240
-<v Speaker D>but you mentioned you're using uh React Router,
+<v Jed Watson>but you mentioned you're using uh React Router,
 
 661
 00:32:45.580 --> 00:32:48.389
-<v Speaker D>which I think is really interesting when you think about a desktop app,
+<v Jed Watson>which I think is really interesting when you think about a desktop app,
 
 662
 00:32:48.389 --> 00:32:51.460
-<v Speaker D>that there is still actually a router running behind the scenes,
+<v Jed Watson>that there is still actually a router running behind the scenes,
 
 663
 00:32:51.630 --> 00:32:54.840
-<v Speaker D>um, helping it figure out what to display and how to navigate.
+<v Jed Watson>um, helping it figure out what to display and how to navigate.
 
 664
 00:32:55.120 --> 00:32:59.296
-<v Speaker D>There are a number of different kind of UI libraries that have been released.
+<v Jed Watson>There are a number of different kind of UI libraries that have been released.
 
 665
 00:32:59.296 --> 00:33:02.450
-<v Speaker D>I'm not sure if you've used any of them or just rolled your own.
+<v Jed Watson>I'm not sure if you've used any of them or just rolled your own.
 
 666
 00:33:02.540 --> 00:33:05.890
-<v Speaker D>Um, and then there's things like, what are you using for state management?
+<v Jed Watson>Um, and then there's things like, what are you using for state management?
 
 667
 00:33:05.970 --> 00:33:07.783
-<v Speaker D>Um, does the fact that it is a desktop app
+<v Jed Watson>Um, does the fact that it is a desktop app
 
 668
 00:33:07.783 --> 00:33:09.960
-<v Speaker D>kind of change your view on that in any way?
+<v Jed Watson>kind of change your view on that in any way?
 
 669
 00:33:10.350 --> 00:33:14.520
-<v Speaker D>Um, you know, and and I guess, what are you using for styling?
+<v Jed Watson>Um, you know, and and I guess, what are you using for styling?
 
 670
 00:33:14.520 --> 00:33:15.720
-<v Speaker D>All these kind of questions.
+<v Jed Watson>All these kind of questions.
 
 671
 00:33:15.830 --> 00:33:19.120
-<v Speaker B>I I definitely experienced that overwhelmingness, you know,
+<v James Long>I I definitely experienced that overwhelmingness, you know,
 
 672
 00:33:19.120 --> 00:33:22.810
-<v Speaker B>when I when I it's kind of easy to to brush off people's
+<v James Long>when I when I it's kind of easy to to brush off people's
 
 673
 00:33:22.810 --> 00:33:25.598
-<v Speaker B>complaints about like things being overwhelming because it's like,
+<v James Long>complaints about like things being overwhelming because it's like,
 
 674
 00:33:25.598 --> 00:33:27.353
-<v Speaker B>it's amazing that things are moving so fast,
+<v James Long>it's amazing that things are moving so fast,
 
 675
 00:33:27.353 --> 00:33:30.166
-<v Speaker B>um, which it is, but like when you need to
+<v James Long>um, which it is, but like when you need to
 
 676
 00:33:30.166 --> 00:33:32.210
-<v Speaker B>sit down and make a project, I mean, that,
+<v James Long>sit down and make a project, I mean, that,
 
 677
 00:33:32.240 --> 00:33:37.110
-<v Speaker B>that is a weakness of the React ecosystem is that there just are a lot of choices,
+<v James Long>that is a weakness of the React ecosystem is that there just are a lot of choices,
 
 678
 00:33:37.390 --> 00:33:39.729
-<v Speaker B>um, there, I mean, there's no way around it.
+<v James Long>um, there, I mean, there's no way around it.
 
 679
 00:33:39.729 --> 00:33:42.766
-<v Speaker B>Like you, you can't have, you can't have both, you know, things.
+<v James Long>Like you, you can't have, you can't have both, you know, things.
 
 680
 00:33:42.766 --> 00:33:43.860
-<v Speaker B>You can't have your cake and eat it too.
+<v James Long>You can't have your cake and eat it too.
 
 681
 00:33:44.310 --> 00:33:46.474
-<v Speaker B>Um, I still think it's amazing.
+<v James Long>Um, I still think it's amazing.
 
 682
 00:33:46.474 --> 00:33:48.552
-<v Speaker B>I think it's worth it, but it's, uh, yeah,
+<v James Long>I think it's worth it, but it's, uh, yeah,
 
 683
 00:33:48.552 --> 00:33:50.196
-<v Speaker B>I had to go through a long time of just like
+<v James Long>I had to go through a long time of just like
 
 684
 00:33:50.240 --> 00:33:54.480
-<v Speaker B>trying out new things and I swapped out out one styling system for for another one.
+<v James Long>trying out new things and I swapped out out one styling system for for another one.
 
 685
 00:33:54.480 --> 00:33:59.378
-<v Speaker B>But I use, uh I ended up using Glamor for this styling system and I've been
+<v James Long>But I use, uh I ended up using glamor for this styling system and I've been
 
 686
 00:33:59.378 --> 00:34:03.040
-<v Speaker B>meaning to look into Emotion 'cause evidently like it's the same API and it's,
+<v James Long>meaning to look into Emotion 'cause evidently like it's the same API and it's,
 
 687
 00:34:03.550 --> 00:34:08.810
-<v Speaker B>you know, even even um 3.1, the creator of Glamor says Emotion is cool.
+<v James Long>you know, even even um 3.1, the creator of glamor says Emotion is cool.
 
 688
 00:34:08.850 --> 00:34:10.880
@@ -2766,87 +2766,87 @@ WEBVTT
 
 692
 00:34:19.495 --> 00:34:20.762
-<v Speaker D>I'm a massive fan.
+<v Jed Watson>I'm a massive fan.
 
 693
 00:34:20.762 --> 00:34:23.820
-<v Speaker D>I actually just switched, um I've got a PR that I opened
+<v Jed Watson>I actually just switched, um I've got a PR that I opened
 
 694
 00:34:23.890 --> 00:34:28.140
-<v Speaker D>last night for React Select switching from glam to emotion.
+<v Jed Watson>last night for React Select switching from glam to emotion.
 
 695
 00:34:28.690 --> 00:34:31.854
-<v Speaker D>Cause I've been using it on everything and I love it. It's so good.
+<v Jed Watson>Cause I've been using it on everything and I love it. It's so good.
 
 696
 00:34:31.854 --> 00:34:36.317
-<v Speaker B>Yeah. So I, I've, I'm probably gonna write a blog post on this at some time.
+<v James Long>Yeah. So I, I've, I'm probably gonna write a blog post on this at some time.
 
 697
 00:34:36.317 --> 00:34:40.140
-<v Speaker B>I've definitely, this has helped me, um, shape,
+<v James Long>I've definitely, this has helped me, um, shape,
 
 698
 00:34:40.160 --> 00:34:42.212
-<v Speaker B>shape my opinions on, on all that stuff.
+<v James Long>shape my opinions on, on all that stuff.
 
 699
 00:34:42.212 --> 00:34:44.675
-<v Speaker B>Cause it's easy to talk about things when you haven't had
+<v James Long>Cause it's easy to talk about things when you haven't had
 
 700
 00:34:44.675 --> 00:34:47.340
-<v Speaker B>to like go through an whole app and experience it with it.
+<v James Long>to like go through an whole app and experience it with it.
 
 701
 00:34:47.710 --> 00:34:49.349
-<v Speaker B>Um, once you go through an whole app and try
+<v James Long>Um, once you go through an whole app and try
 
 702
 00:34:49.349 --> 00:34:52.690
-<v Speaker B>to do styling with like libx or liby, Um,
+<v James Long>to do styling with like libx or liby, Um,
 
 703
 00:34:53.000 --> 00:34:54.467
-<v Speaker B>I think it's a, I don't know, it's just,
+<v James Long>I think it's a, I don't know, it's just,
 
 704
 00:34:54.467 --> 00:34:57.060
-<v Speaker B>it's very good to try something in a real production app.
+<v James Long>it's very good to try something in a real production app.
 
 705
 00:34:57.570 --> 00:35:01.435
-<v Speaker B>Um, but I like, I don't really even care as much about which style
+<v James Long>Um, but I like, I don't really even care as much about which style
 
 706
 00:35:01.435 --> 00:35:05.030
-<v Speaker B>system I use as long as it does the optimizations, um, correctly.
+<v James Long>system I use as long as it does the optimizations, um, correctly.
 
 707
 00:35:05.030 --> 00:35:08.665
-<v Speaker B>But I've really grown to like the React Native style of things,
+<v James Long>But I've really grown to like the React Native style of things,
 
 708
 00:35:08.665 --> 00:35:11.423
-<v Speaker B>which is like everything is a view and everything
+<v James Long>which is like everything is a view and everything
 
 709
 00:35:11.423 --> 00:35:13.890
-<v Speaker B>takes a style prop and the style prop is an array.
+<v James Long>takes a style prop and the style prop is an array.
 
 710
 00:35:14.300 --> 00:35:17.090
-<v Speaker B>Um, and that's pretty much how I built my whole system.
+<v James Long>Um, and that's pretty much how I built my whole system.
 
 711
 00:35:17.510 --> 00:35:22.000
-<v Speaker B>And, um, I even, I actually wrote my own custom Babel plugin to hoist style
+<v James Long>And, um, I even, I actually wrote my own custom Babel plugin to hoist style
 
 712
 00:35:22.000 --> 00:35:26.320
-<v Speaker B>props in the right way because the built-in one isn't powerful enough.
+<v James Long>props in the right way because the built-in one isn't powerful enough.
 
 713
 00:35:26.550 --> 00:35:29.527
@@ -2890,1788 +2890,1784 @@ WEBVTT
 
 723
 00:35:58.760 --> 00:36:01.022
-<v Speaker B>Yeah. So it's actually a funny story.
+<v James Long>Yeah. So it's actually a funny story.
 
 724
 00:36:01.022 --> 00:36:05.469
-<v Speaker B>I it it actually I actually started the app with React Native Web because
+<v James Long>I it it actually I actually started the app with React Native Web because
 
 725
 00:36:05.469 --> 00:36:09.660
-<v Speaker B>um because that was around when Airbnb released React Primitives.
+<v James Long>um because that was around when Airbnb released React Primitives.
 
 726
 00:36:09.810 --> 00:36:12.106
-<v Speaker B>Um and I totally bought into this idea.
+<v James Long>Um and I totally bought into this idea.
 
 727
 00:36:12.106 --> 00:36:13.376
-<v Speaker B>I think I still think it's a great idea,
+<v James Long>I think I still think it's a great idea,
 
 728
 00:36:13.376 --> 00:36:16.340
-<v Speaker B>but nobody's really— it needs it's gonna need a lot of work.
+<v James Long>but nobody's really— it needs it's gonna need a lot of work.
 
 729
 00:36:16.810 --> 00:36:20.760
-<v Speaker B>Um where you you have this primitive base of components,
+<v James Long>Um where you you have this primitive base of components,
 
 730
 00:36:20.760 --> 00:36:22.269
-<v Speaker B>which is like a view and a text,
+<v James Long>which is like a view and a text,
 
 731
 00:36:22.269 --> 00:36:25.440
-<v Speaker B>and you can use it on the web and you can use it on on iOS.
+<v James Long>and you can use it on the web and you can use it on on iOS.
 
 732
 00:36:25.440 --> 00:36:29.120
-<v Speaker B>And there there's a subset of overlap of the functionality
+<v James Long>And there there's a subset of overlap of the functionality
 
 733
 00:36:29.330 --> 00:36:31.628
-<v Speaker B>that lets you write these generic components.
+<v James Long>that lets you write these generic components.
 
 734
 00:36:31.628 --> 00:36:35.214
-<v Speaker B>And I'm we've gotta make this work because I'm running into this problem now,
+<v James Long>And I'm we've gotta make this work because I'm running into this problem now,
 
 735
 00:36:35.214 --> 00:36:36.620
-<v Speaker B>'cause I'm starting to do the mobile app.
+<v James Long>'cause I'm starting to do the mobile app.
 
 736
 00:36:36.970 --> 00:36:40.830
-<v Speaker B>Um and I'm like almost there 'cause I have the view and I have style,
+<v James Long>Um and I'm like almost there 'cause I have the view and I have style,
 
 737
 00:36:40.830 --> 00:36:45.240
-<v Speaker B>but like I haven't done the like real separation of semantics to like do it well.
+<v James Long>but like I haven't done the like real separation of semantics to like do it well.
 
 738
 00:36:45.640 --> 00:36:49.176
-<v Speaker B>Um, but yeah, I actually started with React Native Web because like that,
+<v James Long>Um, but yeah, I actually started with React Native Web because like that,
 
 739
 00:36:49.176 --> 00:36:50.880
-<v Speaker B>you like React Primitives use,
+<v James Long>you like React Primitives use,
 
 740
 00:36:50.910 --> 00:36:55.039
-<v Speaker B>use React Native Web on the web and then use React Native on, on iOS.
+<v James Long>use React Native Web on the web and then use React Native on, on iOS.
 
 741
 00:36:55.039 --> 00:36:57.320
-<v Speaker B>And I actually built a lot of the app on it.
+<v James Long>And I actually built a lot of the app on it.
 
 742
 00:36:57.320 --> 00:37:01.000
-<v Speaker B>Um, I ended up running into, I don't know if it's just how I was using it.
+<v James Long>Um, I ended up running into, I don't know if it's just how I was using it.
 
 743
 00:37:01.630 --> 00:37:04.760
-<v Speaker B>I think it really wants you to use the StyleSheet.create API.
+<v James Long>I think it really wants you to use the StyleSheet.create API.
 
 744
 00:37:04.910 --> 00:37:07.480
-<v Speaker B>Um, and I, I really love just putting, I know people,
+<v James Long>Um, and I, I really love just putting, I know people,
 
 745
 00:37:07.670 --> 00:37:09.126
-<v Speaker B>I know some people are probably gonna hate this,
+<v James Long>I know some people are probably gonna hate this,
 
 746
 00:37:09.126 --> 00:37:12.597
-<v Speaker B>but I love putting styles literally inline into the component.
+<v James Long>but I love putting styles literally inline into the component.
 
 747
 00:37:12.630 --> 00:37:15.778
-<v Speaker B>Like when I say view style, It's amazing, right?
+<v James Long>Like when I say view style, It's amazing, right?
 
 748
 00:37:15.778 --> 00:37:19.240
-<v Speaker B>Like it's so co-located and so like right there.
+<v James Long>Like it's so co-located and so like right there.
 
 749
 00:37:19.360 --> 00:37:22.015
-<v Speaker B>And it it it probably helps because I actually separate
+<v James Long>And it it it probably helps because I actually separate
 
 750
 00:37:22.015 --> 00:37:24.095
-<v Speaker B>out my design components into its own package.
+<v James Long>out my design components into its own package.
 
 751
 00:37:24.095 --> 00:37:27.510
-<v Speaker B>Like actual design is literally a sub package of the thing.
+<v James Long>Like actual design is literally a sub package of the thing.
 
 752
 00:37:27.510 --> 00:37:29.320
-<v Speaker B>And that's where all of my like,
+<v James Long>And that's where all of my like,
 
 753
 00:37:29.860 --> 00:37:33.017
-<v Speaker B>um like it's not connected to Redux, it's not connected to any,
+<v James Long>um like it's not connected to Redux, it's not connected to any,
 
 754
 00:37:33.017 --> 00:37:35.960
-<v Speaker B>like they're literally just components that you can plop on a page and render.
+<v James Long>like they're literally just components that you can plop on a page and render.
 
 755
 00:37:36.270 --> 00:37:39.260
-<v Speaker B>Um and so there, that's where all of the stuff is.
+<v James Long>Um and so there, that's where all of the stuff is.
 
 756
 00:37:39.260 --> 00:37:42.785
-<v Speaker B>So it just makes sense that like all the styling is embedded throughout
+<v James Long>So it just makes sense that like all the styling is embedded throughout
 
 757
 00:37:42.785 --> 00:37:45.600
-<v Speaker B>all those components because those are the design components.
+<v James Long>all those components because those are the design components.
 
 758
 00:37:45.980 --> 00:37:48.160
-<v Speaker B>Um, now in my in my real app, it's true,
+<v James Long>Um, now in my in my real app, it's true,
 
 759
 00:37:48.160 --> 00:37:50.420
-<v Speaker B>like when I'm using those components and I'm hooking everything up,
+<v James Long>like when I'm using those components and I'm hooking everything up,
 
 760
 00:37:50.420 --> 00:37:54.268
-<v Speaker B>I do tend to like, those are my like, you know, those are my controllers.
+<v James Long>I do tend to like, those are my like, you know, those are my controllers.
 
 761
 00:37:54.268 --> 00:37:56.800
-<v Speaker B>Like let's just say it, those are like, we're back to MVC.
+<v James Long>Like let's just say it, those are like, we're back to MVC.
 
 762
 00:37:57.200 --> 00:38:00.790
-<v Speaker B>Um, but um, so it just, it feels weird to like,
+<v James Long>Um, but um, so it just, it feels weird to like,
 
 763
 00:38:00.950 --> 00:38:03.200
-<v Speaker B>I don't really care about having the style in the component. So
+<v James Long>I don't really care about having the style in the component. So
 
 764
 00:38:03.310 --> 00:38:05.895
-<v Speaker D>this is, this is one of my favorite things about Emotion actually,
+<v Jed Watson>this is, this is one of my favorite things about Emotion actually,
 
 765
 00:38:05.895 --> 00:38:09.402
-<v Speaker D>the way that you can flip in and out of creating a styled
+<v Jed Watson>the way that you can flip in and out of creating a styled
 
 766
 00:38:09.402 --> 00:38:12.528
-<v Speaker D>component like a primitive that you're gonna reuse,
+<v Jed Watson>component like a primitive that you're gonna reuse,
 
 767
 00:38:12.528 --> 00:38:15.308
-<v Speaker D>but then when you're in a, you know,
+<v Jed Watson>but then when you're in a, you know,
 
 768
 00:38:15.330 --> 00:38:17.257
-<v Speaker D>you're just in the middle of something and you
+<v Jed Watson>you're just in the middle of something and you
 
 769
 00:38:17.257 --> 00:38:19.170
-<v Speaker D>just want to add some padding or some margin,
+<v Jed Watson>just want to add some padding or some margin,
 
 770
 00:38:19.330 --> 00:38:23.431
-<v Speaker D>and you can just drop in and stick a CSS prop on it and know that it's
+<v Jed Watson>and you can just drop in and stick a CSS prop on it and know that it's
 
 771
 00:38:23.431 --> 00:38:26.770
-<v Speaker D>gonna be handled by the style system the same way as everything else.
+<v Jed Watson>gonna be handled by the style system the same way as everything else.
 
 772
 00:38:27.240 --> 00:38:32.227
-<v Speaker D>It's like, it's just so easy and powerful having this really clear abstraction,
+<v Jed Watson>It's like, it's just so easy and powerful having this really clear abstraction,
 
 773
 00:38:32.227 --> 00:38:34.250
-<v Speaker D>but then not always being forced to use it.
+<v Jed Watson>but then not always being forced to use it.
 
 774
-00:38:34.250 --> 00:38:35.610
-<v Speaker B>Yeah, oh, exactly.
+00:38:34.250 --> 00:38:40.790
+<v James Long>Yeah, oh, exactly. glamor, I think you said- did you say glam or glamorous?
 
 775
-00:38:36.840 --> 00:38:40.790
-<v Speaker B>Glamor, I think you said- did you say glam or glamorous?
+00:38:40.790 --> 00:38:42.010
+<v Jed Watson>I actually said glam.
 
 776
-00:38:40.790 --> 00:38:42.010
-<v Speaker D>I actually said glam.
+00:38:42.160 --> 00:38:46.170
+<v Jed Watson>I kind of work full-time on a UI library and it's using styled-components.
 
 777
-00:38:42.160 --> 00:38:46.170
-<v Speaker D>I kind of work full-time on a UI library and it's using styled-components.
+00:38:46.740 --> 00:38:48.360
+<v Jed Watson>I have a lot of opinions on all of these,
 
 778
-00:38:46.740 --> 00:38:48.360
-<v Speaker D>I have a lot of opinions on all of these,
+00:38:48.360 --> 00:38:51.169
+<v Jed Watson>but I've been following the whole CSS-in-JS things
 
 779
-00:38:48.360 --> 00:38:51.169
-<v Speaker D>but I've been following the whole CSS-in-JS things
+00:38:51.169 --> 00:38:53.410
+<v Jed Watson>for years and glamor was my first one I saw.
 
 780
-00:38:51.169 --> 00:38:53.410
-<v Speaker D>for years and Glamor was my first one I saw.
+00:38:53.410 --> 00:38:54.807
+<v Jed Watson>I was like, man, I really like this.
 
 781
-00:38:53.410 --> 00:38:54.807
-<v Speaker D>I was like, man, I really like this.
+00:38:54.807 --> 00:38:56.490
+<v Jed Watson>I feel like this just gets it right.
 
 782
-00:38:54.807 --> 00:38:56.490
-<v Speaker D>I feel like this just gets it right.
+00:38:57.800 --> 00:39:01.570
+<v Jed Watson>And then Sunil came out with Glam and I was just in love.
 
 783
-00:38:57.800 --> 00:39:01.570
-<v Speaker D>And then Sunil came out with Glam and I was just in love.
+00:39:01.570 --> 00:39:03.330
+<v Jed Watson>It was so small and so fast.
 
 784
-00:39:01.570 --> 00:39:03.330
-<v Speaker D>It was so small and so fast.
+00:39:03.900 --> 00:39:05.890
+<v Jed Watson>And is now so unsupported.
 
 785
-00:39:03.900 --> 00:39:05.890
-<v Speaker D>And is now so unsupported.
+00:39:06.730 --> 00:39:08.470
+<v James Long>Yeah, I think it was like an experiment.
 
 786
-00:39:06.730 --> 00:39:08.470
-<v Speaker B>Yeah, I think it was like an experiment.
+00:39:08.470 --> 00:39:11.970
+<v Jed Watson>Yeah, but it really feels like Emotion is kind of the successor to that.
 
 787
-00:39:08.470 --> 00:39:11.970
-<v Speaker D>Yeah, but it really feels like Emotion is kind of the successor to that.
+00:39:12.120 --> 00:39:17.292
+<v Jed Watson>And I was digging around and found Emotion Next last night, which is- I felt very,
 
 788
-00:39:12.120 --> 00:39:17.292
-<v Speaker D>And I was digging around and found Emotion Next last night, which is- I felt very,
+00:39:17.292 --> 00:39:20.203
+<v Jed Watson>very early adopter because it's got about 25 stars, but it's,
 
 789
-00:39:17.292 --> 00:39:20.203
-<v Speaker D>very early adopter because it's got about 25 stars, but it's,
+00:39:20.203 --> 00:39:23.107
+<v Jed Watson>um, right in the credits it says it's heavily inspired by Glam,
 
 790
-00:39:20.203 --> 00:39:23.107
-<v Speaker D>um, right in the credits it says it's heavily inspired by Glam,
+00:39:23.107 --> 00:39:26.239
+<v Jed Watson>and it seems like even like an experimental kind of next
 
 791
-00:39:23.107 --> 00:39:26.239
-<v Speaker D>and it seems like even like an experimental kind of next
+00:39:26.239 --> 00:39:31.440
+<v Jed Watson>generation almost doing to Emotion what Glam did to glamor,
 
 792
-00:39:26.239 --> 00:39:31.440
-<v Speaker D>generation almost doing to Emotion what Glam did to Glamor,
+00:39:31.560 --> 00:39:33.480
+<v Jed Watson>where it just pulls it apart and goes straight
 
 793
-00:39:31.560 --> 00:39:33.480
-<v Speaker D>where it just pulls it apart and goes straight
+00:39:33.480 --> 00:39:35.780
+<v Jed Watson>back to basics and makes it all composable.
 
 794
-00:39:33.480 --> 00:39:35.780
-<v Speaker D>back to basics and makes it all composable.
+00:39:35.790 --> 00:39:38.320
+<v James Long>Cool. Yeah, I'll definitely have to check out, um, Emotion.
 
 795
-00:39:35.790 --> 00:39:38.320
-<v Speaker B>Cool. Yeah, I'll definitely have to check out, um, Emotion.
+00:39:38.320 --> 00:39:40.830
+<v James Long>But yeah, I mean, basically, just, just to go back to the- like,
 
 796
-00:39:38.320 --> 00:39:40.830
-<v Speaker B>But yeah, I mean, basically, just, just to go back to the- like,
+00:39:40.830 --> 00:39:42.240
+<v James Long>I've learned a lot about all this.
 
 797
-00:39:40.830 --> 00:39:42.240
-<v Speaker B>I've learned a lot about all this.
+00:39:42.240 --> 00:39:46.640
+<v James Long>Like, and I use glamor for styling, I use, I use React Virtualized,
 
 798
-00:39:42.240 --> 00:39:46.640
-<v Speaker B>Like, and I use Glamor for styling, I use, I use React Virtualized,
+00:39:46.640 --> 00:39:51.120
+<v James Long>I use Redux very, very, very sparingly, shall we say.
 
 799
-00:39:46.640 --> 00:39:51.120
-<v Speaker B>I use Redux very, very, very sparingly, shall we say.
+00:39:51.440 --> 00:39:56.660
+<v James Long>Um, I just put like some very basic stuff that's just obviously global Um,
 
 800
-00:39:51.440 --> 00:39:56.660
-<v Speaker B>Um, I just put like some very basic stuff that's just obviously global Um,
+00:39:56.850 --> 00:40:00.127
+<v James Long>I use Victory for the charts and that's about it.
 
 801
-00:39:56.850 --> 00:40:00.127
-<v Speaker B>I use Victory for the charts and that's about it.
+00:40:00.127 --> 00:40:03.607
+<v James Long>The other stuff, I, I like to build things my own, myself, to be honest.
 
 802
-00:40:00.127 --> 00:40:03.607
-<v Speaker B>The other stuff, I, I like to build things my own, myself, to be honest.
+00:40:03.607 --> 00:40:06.083
+<v James Long>I've been doing this in a very web development-y way.
 
 803
-00:40:03.607 --> 00:40:06.083
-<v Speaker B>I've been doing this in a very web development-y way.
+00:40:06.083 --> 00:40:08.900
+<v James Long>Like, um, you were Jed, Jed, you were kind of talking about,
 
 804
-00:40:06.083 --> 00:40:08.900
-<v Speaker B>Like, um, you were Jed, Jed, you were kind of talking about,
+00:40:09.130 --> 00:40:10.860
+<v James Long>does a desktop make a whole lot of a difference?
 
 805
-00:40:09.130 --> 00:40:10.860
-<v Speaker B>does a desktop make a whole lot of a difference?
+00:40:10.860 --> 00:40:13.864
+<v James Long>Um, I haven't, the only big difference is like storage.
 
 806
-00:40:10.860 --> 00:40:13.864
-<v Speaker B>Um, I haven't, the only big difference is like storage.
+00:40:13.864 --> 00:40:17.876
+<v James Long>Like I'm using SQLite and I'm using the backend is where a lot of these
 
 807
-00:40:13.864 --> 00:40:17.876
-<v Speaker B>Like I'm using SQLite and I'm using the backend is where a lot of these
+00:40:17.876 --> 00:40:20.820
+<v James Long>questions are a lot harder and I had to figure out a lot of stuff there.
 
 808
-00:40:17.876 --> 00:40:20.820
-<v Speaker B>questions are a lot harder and I had to figure out a lot of stuff there.
+00:40:20.820 --> 00:40:24.330
+<v James Long>But for the frontend, uh, I've pretty much just been doing it like a normal web app.
 
 809
-00:40:20.820 --> 00:40:24.330
-<v Speaker B>But for the frontend, uh, I've pretty much just been doing it like a normal web app.
-
-810
 00:40:24.330 --> 00:40:25.955
 <v Michael Jackson>Let me ask you about one more.
 
-811
+810
 00:40:25.955 --> 00:40:27.480
 <v Michael Jackson>I just wanna give you one more question.
 
-812
+811
 00:40:27.710 --> 00:40:30.810
 <v Michael Jackson>I saw something that you were uh talking about today,
 
-813
+812
 00:40:30.810 --> 00:40:33.519
 <v Michael Jackson>and this actually may have to do with what we were
 
-814
+813
 00:40:33.519 --> 00:40:35.560
 <v Michael Jackson>just talking about with the styling and with,
 
-815
+814
 00:40:36.160 --> 00:40:40.670
 <v Michael Jackson>you know, using libraries, reusing other people's uh other people's stuff.
 
-816
+815
 00:40:40.890 --> 00:40:42.496
 <v Michael Jackson>Uh you tweeted this morning, you said,
 
-817
+816
 00:40:42.496 --> 00:40:45.653
 <v Michael Jackson>I will forever advocate for dangerous low-level
 
-818
+817
 00:40:45.653 --> 00:40:49.740
 <v Michael Jackson>APIs first and then safe high-level APIs second.
 
-819
+818
 00:40:49.740 --> 00:40:53.720
 <v Michael Jackson>If you don't provide the former, you're seriously limiting your capability.
 
-820
+819
 00:40:54.340 --> 00:40:57.119
 <v Michael Jackson>Uh, and then you said, I say this as I'm forking several
 
-821
+820
 00:40:57.119 --> 00:40:59.810
 <v Michael Jackson>projects and ripping a ton of junk out that I don't need,
 
-822
+821
 00:41:00.040 --> 00:41:03.090
 <v Michael Jackson>and it's only making it impossible to integrate the way that I want.
 
-823
+822
 00:41:03.560 --> 00:41:07.770
 <v Michael Jackson>Um, so you basically- I, I call that unwinding somebody else's abstraction, right?
 
-824
+823
 00:41:07.810 --> 00:41:10.930
 <v Michael Jackson>You're like, they, they built up this sort of palace and they said,
 
-825
+824
 00:41:10.930 --> 00:41:12.530
 <v Michael Jackson>this is the way that I want to do something.
 
-826
+825
 00:41:12.530 --> 00:41:15.410
 <v Michael Jackson>And then you got there and you were like, I hate this.
 
-827
+826
 00:41:15.550 --> 00:41:17.608
 <v Michael Jackson>I, I mean, I need that one thing that's in the middle,
 
-828
+827
 00:41:17.608 --> 00:41:19.475
 <v Michael Jackson>but, but the rest of this stuff I just don't need.
 
-829
+828
 00:41:19.475 --> 00:41:21.850
 <v Michael Jackson>So you have to kind of unwind that whole thing.
 
-830
+829
 00:41:22.190 --> 00:41:26.670
 <v Michael Jackson>Um, how do you, how do you think about that, right, James?
 
-831
+830
 00:41:26.670 --> 00:41:29.760
 <v Michael Jackson>How do you, how do you approach a problem?
 
-832
+831
 00:41:30.480 --> 00:41:33.430
 <v Michael Jackson>Because I really think that this is one of the things that, uh,
 
-833
+832
 00:41:33.430 --> 00:41:37.215
 <v Michael Jackson>that separates like a really great engineer from just kind
 
-834
+833
 00:41:37.215 --> 00:41:41.150
 <v Michael Jackson>of a mediocre engineer is the ability to like identify,
 
-835
+834
 00:41:41.920 --> 00:41:46.522
 <v Michael Jackson>um, what the core important abstraction is, right?
 
-836
+835
 00:41:46.522 --> 00:41:50.510
 <v Michael Jackson>I think, for example, React, the component abstraction, I think uh,
 
-837
+836
 00:41:50.680 --> 00:41:55.070
 <v Michael Jackson>is one of its huge, huge strengths and, and what allows it to have such a tiny API.
 
-838
+837
 00:41:55.419 --> 00:41:58.270
 <v Michael Jackson>You know, it's got such a tiny API, you can hold the whole thing in your head,
 
-839
+838
 00:41:58.800 --> 00:42:01.462
 <v Michael Jackson>um, and you don't have to always go back referring to the docs.
 
-840
+839
 00:42:01.462 --> 00:42:03.170
 <v Michael Jackson>I can't remember the last time I referred to the
 
-841
+840
 00:42:03.170 --> 00:42:04.944
 <v Michael Jackson>React docs because it's a great abstraction.
 
-842
+841
 00:42:04.944 --> 00:42:07.159
 <v Michael Jackson>It's all just right there in your head and you can hold the whole thing.
 
-843
+842
 00:42:07.900 --> 00:42:10.331
 <v Michael Jackson>Um, how do you, how do you think about that?
 
-844
+843
 00:42:10.331 --> 00:42:14.982
 <v Michael Jackson>Any tips for thinking about, you know, how you're going to build up an API,
 
-845
+844
 00:42:14.982 --> 00:42:18.510
 <v Michael Jackson>or any kind of rules of thumb that you use for not falling into
 
-846
+845
 00:42:18.510 --> 00:42:22.430
 <v Michael Jackson>this this trap of building an abstraction that turns out to be bad?
 
-847
+846
 00:42:22.570 --> 00:42:25.310
-<v Speaker B>It's a great question. I mean, it's abstraction.
+<v James Long>It's a great question. I mean, it's abstraction.
+
+847
+00:42:25.560 --> 00:42:29.230
+<v James Long>I think abstractions are just really, really hard to, to get right.
 
 848
-00:42:25.560 --> 00:42:29.230
-<v Speaker B>I think abstractions are just really, really hard to, to get right.
+00:42:29.230 --> 00:42:33.550
+<v James Long>I think it always takes a couple iterations, um, 'cause I, I don't think there's,
 
 849
-00:42:29.230 --> 00:42:33.550
-<v Speaker B>I think it always takes a couple iterations, um, 'cause I, I don't think there's,
+00:42:33.780 --> 00:42:39.909
+<v James Long>I feel like there's very few things in the real world that we think about like this,
 
 850
-00:42:33.780 --> 00:42:39.909
-<v Speaker B>I feel like there's very few things in the real world that we think about like this,
+00:42:39.909 --> 00:42:44.030
+<v James Long>like virtual abstraction software thing that we do.
 
 851
-00:42:39.909 --> 00:42:44.030
-<v Speaker B>like virtual abstraction software thing that we do.
+00:42:44.210 --> 00:42:46.430
+<v James Long>Um, it's just very non-intuitive in a way.
 
 852
-00:42:44.210 --> 00:42:46.430
-<v Speaker B>Um, it's just very non-intuitive in a way.
+00:42:46.430 --> 00:42:50.280
+<v James Long>And I think, I think if, if anything, the way we think think about things
 
 853
-00:42:46.430 --> 00:42:50.280
-<v Speaker B>And I think, I think if, if anything, the way we think think about things
+00:42:50.280 --> 00:42:54.839
+<v James Long>in the world actually makes um it harder for us to build good abstractions.
 
 854
-00:42:50.280 --> 00:42:54.839
-<v Speaker B>in the world actually makes um it harder for us to build good abstractions.
+00:42:54.839 --> 00:42:59.180
+<v James Long>Because I think the better abstractions usually are built in a way that's not-
 
 855
-00:42:54.839 --> 00:42:59.180
-<v Speaker B>Because I think the better abstractions usually are built in a way that's not-
+00:42:59.610 --> 00:43:04.473
+<v James Long>like we think about things in the world as like it's a they're grouped by a thing.
 
 856
-00:42:59.610 --> 00:43:04.473
-<v Speaker B>like we think about things in the world as like it's a they're grouped by a thing.
+00:43:04.473 --> 00:43:07.420
+<v James Long>Like a person is made up of like hands and feet.
 
 857
-00:43:04.473 --> 00:43:07.420
-<v Speaker B>Like a person is made up of like hands and feet.
+00:43:07.840 --> 00:43:10.380
+<v James Long>Um but you don't build a person, right?
 
 858
-00:43:07.840 --> 00:43:10.380
-<v Speaker B>Um but you don't build a person, right?
+00:43:10.380 --> 00:43:12.420
+<v James Long>It's better the the abstractions are better
 
 859
-00:43:10.380 --> 00:43:12.420
-<v Speaker B>It's better the the abstractions are better
+00:43:12.420 --> 00:43:15.209
+<v James Long>if you have like a whole bin full of feet.
 
 860
-00:43:12.420 --> 00:43:15.209
-<v Speaker B>if you have like a whole bin full of feet.
+00:43:15.209 --> 00:43:17.240
+<v James Long>And this is getting really morbid and weird.
 
 861
-00:43:15.209 --> 00:43:17.240
-<v Speaker B>And this is getting really morbid and weird.
-
-862
 00:43:18.700 --> 00:43:22.440
 <v Michael Jackson>Well, let's talk about- let's talk about building a house or a sandwich.
 
-863
+862
 00:43:22.750 --> 00:43:24.360
 <v Michael Jackson>Yeah, right. Yeah.
 
-864
+863
 00:43:24.620 --> 00:43:25.800
 <v Michael Jackson>If you want to build a house,
 
-865
+864
 00:43:25.800 --> 00:43:28.942
 <v Michael Jackson>you don't have to go and purchase a lumber mill, right?
 
-866
+865
 00:43:28.942 --> 00:43:31.280
 <v Michael Jackson>Just so that you can churn out all of the wood that you're
 
-867
+866
 00:43:31.280 --> 00:43:33.190
 <v Michael Jackson>eventually going to need to build the house, right?
 
-868
+867
 00:43:33.190 --> 00:43:34.710
 <v Michael Jackson>You could just go and buy the lumber, right?
 
-869
+868
 00:43:34.710 --> 00:43:38.780
 <v Michael Jackson>You don't- you don't need to sort of create this abstract representation
 
-870
+869
 00:43:38.780 --> 00:43:43.350
 <v Michael Jackson>of a- of a house before you can just go and build- build it, you know?
 
-871
+870
 00:43:44.060 --> 00:43:45.836
 <v Michael Jackson>I think that's an interesting way of looking at it.
 
-872
+871
 00:43:45.836 --> 00:43:48.228
-<v Speaker B>What I was trying to say is, um, there's a big,
+<v James Long>What I was trying to say is, um, there's a big,
+
+872
+00:43:48.228 --> 00:43:50.420
+<v James Long>big difference between building a library and an app.
 
 873
-00:43:48.228 --> 00:43:50.420
-<v Speaker B>big difference between building a library and an app.
+00:43:50.540 --> 00:43:52.411
+<v James Long>And I think when you're a library, you need to be very,
 
 874
-00:43:50.540 --> 00:43:52.411
-<v Speaker B>And I think when you're a library, you need to be very,
+00:43:52.411 --> 00:43:53.977
+<v James Long>very careful about all this stuff.
 
 875
-00:43:52.411 --> 00:43:53.977
-<v Speaker B>very careful about all this stuff.
+00:43:53.977 --> 00:43:56.310
+<v James Long>And I think you should provide something that's
 
 876
-00:43:53.977 --> 00:43:56.310
-<v Speaker B>And I think you should provide something that's
+00:43:56.700 --> 00:44:00.149
+<v James Long>as like generic as you feel comfortable doing.
 
 877
-00:43:56.700 --> 00:44:00.149
-<v Speaker B>as like generic as you feel comfortable doing.
+00:44:00.149 --> 00:44:03.970
+<v James Long>And it should kind of be grouped by by technology.
 
 878
-00:44:00.149 --> 00:44:03.970
-<v Speaker B>And it should kind of be grouped by by technology.
+00:44:03.980 --> 00:44:05.762
+<v James Long>Um, that makes sense.
 
 879
-00:44:03.980 --> 00:44:05.762
-<v Speaker B>Um, that makes sense.
+00:44:05.762 --> 00:44:07.340
+<v James Long>Like don't, just like we were saying before,
 
 880
-00:44:05.762 --> 00:44:07.340
-<v Speaker B>Like don't, just like we were saying before,
+00:44:07.340 --> 00:44:10.500
+<v James Long>don't provide like like a mini house that's like pretty and it's a full house,
 
 881
-00:44:07.340 --> 00:44:10.500
-<v Speaker B>don't provide like like a mini house that's like pretty and it's a full house,
+00:44:10.500 --> 00:44:12.540
+<v James Long>but it's small, you know, 'cause you only had so much time.
 
 882
-00:44:10.500 --> 00:44:12.540
-<v Speaker B>but it's small, you know, 'cause you only had so much time.
+00:44:12.770 --> 00:44:15.420
+<v James Long>Like focus on one thing and make it great,
 
 883
-00:44:12.770 --> 00:44:15.420
-<v Speaker B>Like focus on one thing and make it great,
+00:44:15.920 --> 00:44:19.660
+<v James Long>um and pro- and provide somebody the ability to go build a house.
 
 884
-00:44:15.920 --> 00:44:19.660
-<v Speaker B>um and pro- and provide somebody the ability to go build a house.
+00:44:20.080 --> 00:44:23.252
+<v James Long>Um but like when, when I'm doing this app,
 
 885
-00:44:20.080 --> 00:44:23.252
-<v Speaker B>Um but like when, when I'm doing this app,
+00:44:23.300 --> 00:44:26.634
+<v James Long>I'm very rigorous about like my abstraction can't can't be,
 
 886
-00:44:23.300 --> 00:44:26.634
-<v Speaker B>I'm very rigorous about like my abstraction can't can't be,
+00:44:26.634 --> 00:44:30.413
+<v James Long>I am building the house and so I'm, but I want it to be the best house possible.
 
 887
-00:44:26.634 --> 00:44:30.413
-<v Speaker B>I am building the house and so I'm, but I want it to be the best house possible.
+00:44:30.413 --> 00:44:33.662
+<v James Long>And so I will go and I will, I will fork a project easily and,
 
 888
-00:44:30.413 --> 00:44:33.662
-<v Speaker B>And so I will go and I will, I will fork a project easily and,
+00:44:33.662 --> 00:44:36.659
+<v James Long>and rip it to shreds and just take the things that I need out of it and like,
 
 889
-00:44:33.662 --> 00:44:36.659
-<v Speaker B>and rip it to shreds and just take the things that I need out of it and like,
+00:44:37.130 --> 00:44:38.683
+<v James Long>and I will maintain that and I'm fine with that.
 
 890
-00:44:37.130 --> 00:44:38.683
-<v Speaker B>and I will maintain that and I'm fine with that.
+00:44:38.710 --> 00:44:41.380
+<v James Long>And so there's two, there's kind of two different mindsets and,
 
 891
-00:44:38.710 --> 00:44:41.380
-<v Speaker B>And so there's two, there's kind of two different mindsets and,
+00:44:41.380 --> 00:44:45.330
+<v James Long>but the abstraction for that need to be very driven by the
 
 892
-00:44:41.380 --> 00:44:45.330
-<v Speaker B>but the abstraction for that need to be very driven by the
+00:44:45.340 --> 00:44:48.060
+<v James Long>practicality and like the way that the app actually needs to work.
 
 893
-00:44:45.340 --> 00:44:48.060
-<v Speaker B>practicality and like the way that the app actually needs to work.
+00:44:48.510 --> 00:44:50.427
+<v James Long>Um, but also, but also the vision, right?
 
 894
-00:44:48.510 --> 00:44:50.427
-<v Speaker B>Um, but also, but also the vision, right?
+00:44:50.427 --> 00:44:53.420
+<v James Long>Because I'm gonna be developing a mobile app and a desktop app,
 
 895
-00:44:50.427 --> 00:44:53.420
-<v Speaker B>Because I'm gonna be developing a mobile app and a desktop app,
+00:44:53.420 --> 00:44:56.240
+<v James Long>and I'm gonna share like 90% of the code between them.
 
 896
-00:44:53.420 --> 00:44:56.240
-<v Speaker B>and I'm gonna share like 90% of the code between them.
+00:44:56.290 --> 00:44:59.348
+<v James Long>And that required foresight from the very beginning to architect
 
 897
-00:44:56.290 --> 00:44:59.348
-<v Speaker B>And that required foresight from the very beginning to architect
+00:44:59.410 --> 00:45:02.663
+<v James Long>things in a way that could work in that way, if that makes sense.
 
 898
-00:44:59.410 --> 00:45:02.663
-<v Speaker B>things in a way that could work in that way, if that makes sense.
+00:45:02.663 --> 00:45:05.560
+<v chantastic>Without throwing any projects under the bus, um,
 
 899
-00:45:02.663 --> 00:45:05.560
-<v Speaker C>Without throwing any projects under the bus, um,
+00:45:05.610 --> 00:45:10.120
+<v chantastic>is there a good example of something that you had to kind of rip apart
 
 900
-00:45:05.610 --> 00:45:10.120
-<v Speaker C>is there a good example of something that you had to kind of rip apart
+00:45:10.150 --> 00:45:15.613
+<v chantastic>and rebuild up or unwind a certain abstraction in building Actual?
 
 901
-00:45:10.150 --> 00:45:15.613
-<v Speaker C>and rebuild up or unwind a certain abstraction in building Actual?
+00:45:15.613 --> 00:45:17.882
+<v James Long>Oh yeah, totally. That's what I did today.
 
 902
-00:45:15.613 --> 00:45:17.882
-<v Speaker B>Oh yeah, totally. That's what I did today.
+00:45:17.882 --> 00:45:20.827
+<v James Long>Um, and that- I mean, that's what that tweet came from.
 
 903
-00:45:17.882 --> 00:45:20.827
-<v Speaker B>Um, and that- I mean, that's what that tweet came from.
+00:45:20.827 --> 00:45:24.446
+<v James Long>Um, it was React Native, React Native SQLite storage.
 
 904
-00:45:20.827 --> 00:45:24.446
-<v Speaker B>Um, it was React Native, React Native SQLite storage.
+00:45:24.460 --> 00:45:29.670
+<v James Long>And I'm still, I'm still just so surprised that there's not a solid SQLite,
 
 905
-00:45:24.460 --> 00:45:29.670
-<v Speaker B>And I'm still, I'm still just so surprised that there's not a solid SQLite,
+00:45:30.060 --> 00:45:32.411
+<v James Long>um, interface for React Native,
 
 906
-00:45:30.060 --> 00:45:32.411
-<v Speaker B>um, interface for React Native,
+00:45:32.411 --> 00:45:34.562
+<v James Long>because what, what that basically- what that project
 
 907
-00:45:32.411 --> 00:45:34.562
-<v Speaker B>because what, what that basically- what that project
+00:45:34.562 --> 00:45:37.786
+<v James Long>does was it tries to provide a WebSQL interface to it.
 
 908
-00:45:34.562 --> 00:45:37.786
-<v Speaker B>does was it tries to provide a WebSQL interface to it.
+00:45:37.786 --> 00:45:40.441
+<v James Long>But like, um, if you look at the code,
 
 909
-00:45:37.786 --> 00:45:40.441
-<v Speaker B>But like, um, if you look at the code,
+00:45:40.441 --> 00:45:42.723
+<v James Long>I don't- I'm not gonna- I'm not saying the code is terrible,
 
 910
-00:45:40.441 --> 00:45:42.723
-<v Speaker B>I don't- I'm not gonna- I'm not saying the code is terrible,
+00:45:42.723 --> 00:45:44.390
+<v James Long>but it, it is pretty messy.
 
 911
-00:45:42.723 --> 00:45:44.390
-<v Speaker B>but it, it is pretty messy.
+00:45:44.460 --> 00:45:48.690
+<v James Long>Um, and there's just like- I like to look at code and feel like I can
 
 912
-00:45:44.460 --> 00:45:48.690
-<v Speaker B>Um, and there's just like- I like to look at code and feel like I can
+00:45:48.840 --> 00:45:51.010
+<v James Long>kind of read it from top to bottom and understand what it's doing.
 
 913
-00:45:48.840 --> 00:45:51.010
-<v Speaker B>kind of read it from top to bottom and understand what it's doing.
+00:45:51.730 --> 00:45:52.821
+<v James Long>And it's hard to do that with that.
 
 914
-00:45:51.730 --> 00:45:52.821
-<v Speaker B>And it's hard to do that with that.
+00:45:52.821 --> 00:45:55.545
+<v James Long>And I was, I was just getting some weird errors when I was trying to use it.
 
 915
-00:45:52.821 --> 00:45:55.545
-<v Speaker B>And I was, I was just getting some weird errors when I was trying to use it.
+00:45:55.545 --> 00:45:58.130
+<v James Long>I was like, I'm not gonna rip this apart, I don't have time for this.
 
 916
-00:45:55.545 --> 00:45:58.130
-<v Speaker B>I was like, I'm not gonna rip this apart, I don't have time for this.
+00:45:58.260 --> 00:45:59.730
+<v James Long>Um, but I just couldn't get it to work.
 
 917
-00:45:58.260 --> 00:45:59.730
-<v Speaker B>Um, but I just couldn't get it to work.
+00:46:00.520 --> 00:46:02.638
+<v James Long>And so I forked it and I like stripped everything.
 
 918
-00:46:00.520 --> 00:46:02.638
-<v Speaker B>And so I forked it and I like stripped everything.
+00:46:02.638 --> 00:46:05.844
+<v James Long>Like it basically like allowed um you to have
 
 919
-00:46:02.638 --> 00:46:05.844
-<v Speaker B>Like it basically like allowed um you to have
+00:46:05.844 --> 00:46:08.193
+<v James Long>multiple open database connections at the same time.
 
 920
-00:46:05.844 --> 00:46:08.193
-<v Speaker B>multiple open database connections at the same time.
+00:46:08.193 --> 00:46:10.530
+<v James Long>And it had all this crazy transaction support,
 
 921
-00:46:08.193 --> 00:46:10.530
-<v Speaker B>And it had all this crazy transaction support,
+00:46:10.970 --> 00:46:13.090
+<v James Long>which I need only simple transaction support.
 
 922
-00:46:10.970 --> 00:46:13.090
-<v Speaker B>which I need only simple transaction support.
+00:46:13.480 --> 00:46:15.587
+<v James Long>It was trying to support all these things that I don't need
 
 923
-00:46:13.480 --> 00:46:15.587
-<v Speaker B>It was trying to support all these things that I don't need
+00:46:15.587 --> 00:46:18.530
+<v James Long>and therefore making everything way much more complicated.
 
 924
-00:46:15.587 --> 00:46:18.530
-<v Speaker B>and therefore making everything way much more complicated.
+00:46:18.700 --> 00:46:23.195
+<v James Long>Um it had a really weird scheme for specifying where the database was located.
 
 925
-00:46:18.700 --> 00:46:23.195
-<v Speaker B>Um it had a really weird scheme for specifying where the database was located.
+00:46:23.195 --> 00:46:25.220
+<v James Long>Like it didn't just take a path for some reason.
 
 926
-00:46:23.195 --> 00:46:25.220
-<v Speaker B>Like it didn't just take a path for some reason.
+00:46:25.640 --> 00:46:27.940
+<v James Long>So I, you know, and that's a great example that,
 
 927
-00:46:25.640 --> 00:46:27.940
-<v Speaker B>So I, you know, and that's a great example that,
+00:46:27.950 --> 00:46:32.964
+<v James Long>that like open the database file function used to be like 3,
 
 928
-00:46:27.950 --> 00:46:32.964
-<v Speaker B>that like open the database file function used to be like 3,
+00:46:32.964 --> 00:46:37.420
+<v James Long>like 200 lines long of like really weird, hard to read code.
 
 929
-00:46:32.964 --> 00:46:37.420
-<v Speaker B>like 200 lines long of like really weird, hard to read code.
+00:46:37.610 --> 00:46:40.962
+<v James Long>Um, my version is like 10 lines long and it, and it works.
 
 930
-00:46:37.610 --> 00:46:40.962
-<v Speaker B>Um, my version is like 10 lines long and it, and it works.
+00:46:40.962 --> 00:46:43.060
+<v James Long>Like I couldn't even really get the other one to work.
 
 931
-00:46:40.962 --> 00:46:43.060
-<v Speaker B>Like I couldn't even really get the other one to work.
-
-932
 00:46:43.080 --> 00:46:44.687
 <v Michael Jackson>What you just said actually, James,
 
-933
+932
 00:46:44.687 --> 00:46:49.231
 <v Michael Jackson>I think is a huge red flag for when you are building up a bad abstraction, right?
 
-934
+933
 00:46:49.231 --> 00:46:51.030
 <v Michael Jackson>Is that it gets very, very long.
 
-935
+934
 00:46:51.860 --> 00:46:54.890
 <v Michael Jackson>You know, and I I I I kind of look at my methods that get really,
 
-936
+935
 00:46:54.890 --> 00:46:57.648
 <v Michael Jackson>really long and I think- I mean, sometimes they're good,
 
-937
+936
 00:46:57.648 --> 00:46:59.180
 <v Michael Jackson>sometimes they're necessary, whatever.
 
-938
+937
 00:46:59.190 --> 00:47:02.878
 <v Michael Jackson>But, um, you know, if if if I've got a super long
 
-939
+938
 00:47:02.878 --> 00:47:06.070
 <v Michael Jackson>method and all it takes is like an options hash,
 
-940
+939
 00:47:06.070 --> 00:47:08.230
 <v Michael Jackson>like it doesn't even have real arguments,
 
-941
+940
 00:47:08.620 --> 00:47:11.850
 <v Michael Jackson>I I tend to I tend to look at that thing with the side eye and go,
 
-942
+941
 00:47:12.380 --> 00:47:14.460
 <v Michael Jackson>yeah, you're probably not what we need here.
 
-943
+942
 00:47:14.540 --> 00:47:17.760
 <v Michael Jackson>You know, I probably just needed to like get to the point,
 
-944
+943
 00:47:17.930 --> 00:47:20.582
 <v Michael Jackson>stop providing so many options, you know,
 
-945
+944
 00:47:20.582 --> 00:47:22.458
 <v Michael Jackson>'cause, uh, you know, like you could imagine a
 
-946
+945
 00:47:22.458 --> 00:47:24.577
 <v Michael Jackson>database connection library could have, well,
 
-947
+946
 00:47:24.577 --> 00:47:27.261
 <v Michael Jackson>you could specify a string or you can specify all the different,
 
-948
+947
 00:47:27.261 --> 00:47:29.731
 <v Michael Jackson>you know, part pre-parse the URL to this thing,
 
-949
+948
 00:47:29.731 --> 00:47:32.800
 <v Michael Jackson>or you can specify, you know, a, a, a full,
 
-950
+949
 00:47:33.010 --> 00:47:35.150
 <v Michael Jackson>fully qualified URL or, or whatever you want.
 
-951
+950
 00:47:35.220 --> 00:47:40.120
-<v Speaker B>Yeah. And I mean, I think the real interesting thing for, for me at least, uh,
+<v James Long>Yeah. And I mean, I think the real interesting thing for, for me at least, uh,
+
+951
+00:47:40.120 --> 00:47:44.890
+<v James Long>from this example is that it has all these transactions support uh built into it,
 
 952
-00:47:40.120 --> 00:47:44.890
-<v Speaker B>from this example is that it has all these transactions support uh built into it,
+00:47:45.150 --> 00:47:48.784
+<v James Long>which wasn't really work- one, it didn't work the way that I wanted it to.
 
 953
-00:47:45.150 --> 00:47:48.784
-<v Speaker B>which wasn't really work- one, it didn't work the way that I wanted it to.
+00:47:48.784 --> 00:47:53.068
+<v James Long>Um, but I actually need the same- I I I need the exact same
 
 954
-00:47:48.784 --> 00:47:53.068
-<v Speaker B>Um, but I actually need the same- I I I need the exact same
+00:47:53.068 --> 00:47:58.020
+<v James Long>transaction semantics on the desktop and in React Native.
 
 955
-00:47:53.068 --> 00:47:58.020
-<v Speaker B>transaction semantics on the desktop and in React Native.
+00:47:58.530 --> 00:48:00.100
+<v James Long>And so what's interesting about this is like,
 
 956
-00:47:58.530 --> 00:48:00.100
-<v Speaker B>And so what's interesting about this is like,
+00:48:00.890 --> 00:48:02.967
+<v James Long>I actually want to control the transaction support.
 
 957
-00:48:00.890 --> 00:48:02.967
-<v Speaker B>I actually want to control the transaction support.
+00:48:02.967 --> 00:48:05.300
+<v James Long>I'm I'm going to implement it in JavaScript in
 
 958
-00:48:02.967 --> 00:48:05.300
-<v Speaker B>I'm I'm going to implement it in JavaScript in
+00:48:05.300 --> 00:48:08.580
+<v James Long>my layer on top that's running both of them.
 
 959
-00:48:05.300 --> 00:48:08.580
-<v Speaker B>my layer on top that's running both of them.
+00:48:09.030 --> 00:48:11.150
+<v James Long>So that, that's kind of where my tweet was saying, was like,
 
 960
-00:48:09.030 --> 00:48:11.150
-<v Speaker B>So that, that's kind of where my tweet was saying, was like,
+00:48:11.180 --> 00:48:16.110
+<v James Long>just give me the freaking SQLite connection and don't even implement transactions,
 
 961
-00:48:11.180 --> 00:48:16.110
-<v Speaker B>just give me the freaking SQLite connection and don't even implement transactions,
+00:48:16.340 --> 00:48:19.630
+<v James Long>cuz I'm going to do that cuz I need it in both places. Right.
 
 962
-00:48:16.340 --> 00:48:19.630
-<v Speaker B>cuz I'm going to do that cuz I need it in both places. Right.
+00:48:19.750 --> 00:48:21.946
+<v James Long>I think developers, I don't know, I, I,
 
 963
-00:48:19.750 --> 00:48:21.946
-<v Speaker B>I think developers, I don't know, I, I,
+00:48:21.946 --> 00:48:26.918
+<v James Long>I like to build software that is just like not tied down to even like React Native.
 
 964
-00:48:21.946 --> 00:48:26.918
-<v Speaker B>I like to build software that is just like not tied down to even like React Native.
+00:48:26.918 --> 00:48:29.970
+<v James Long>Just like if you're gonna build something tied to React Native,
 
 965
-00:48:26.918 --> 00:48:29.970
-<v Speaker B>Just like if you're gonna build something tied to React Native,
+00:48:29.970 --> 00:48:33.070
+<v James Long>provide the one thing and then build like some generic
 
 966
-00:48:29.970 --> 00:48:33.070
-<v Speaker B>provide the one thing and then build like some generic
+00:48:33.220 --> 00:48:34.830
+<v James Long>thing on top of that, if that makes any sense.
 
 967
-00:48:33.220 --> 00:48:34.830
-<v Speaker B>thing on top of that, if that makes any sense.
+00:48:34.980 --> 00:48:36.321
+<v chantastic>Yeah, I think it makes total sense.
 
 968
-00:48:34.980 --> 00:48:36.321
-<v Speaker C>Yeah, I think it makes total sense.
+00:48:36.321 --> 00:48:39.959
+<v chantastic>Do you do you have- I guess for for someone who's like starting a library right now,
 
 969
-00:48:36.321 --> 00:48:39.959
-<v Speaker C>Do you do you have- I guess for for someone who's like starting a library right now,
+00:48:39.959 --> 00:48:44.413
+<v chantastic>like so let's say they have like a high-level need, um need,
 
 970
-00:48:39.959 --> 00:48:44.413
-<v Speaker C>like so let's say they have like a high-level need, um need,
+00:48:44.413 --> 00:48:46.990
+<v chantastic>and then they're gonna like build this thing and publish it.
 
 971
-00:48:44.413 --> 00:48:46.990
-<v Speaker C>and then they're gonna like build this thing and publish it.
+00:48:47.440 --> 00:48:51.080
+<v chantastic>Um I mean, do you recommend that they kind of figure all of that
 
 972
-00:48:47.440 --> 00:48:51.080
-<v Speaker C>Um I mean, do you recommend that they kind of figure all of that
+00:48:51.080 --> 00:48:55.581
+<v chantastic>out before publishing it or um just be like more mindful of it?
 
 973
-00:48:51.080 --> 00:48:55.581
-<v Speaker C>out before publishing it or um just be like more mindful of it?
+00:48:55.581 --> 00:48:57.868
+<v chantastic>Like what would you like to- what would you have liked
 
 974
-00:48:55.581 --> 00:48:57.868
-<v Speaker C>Like what would you like to- what would you have liked
+00:48:57.868 --> 00:49:00.960
+<v chantastic>to see in this particular project or projects like it?
 
 975
-00:48:57.868 --> 00:49:00.960
-<v Speaker C>to see in this particular project or projects like it?
+00:49:01.220 --> 00:49:06.177
+<v James Long>Like if you're writing a a SQLite library for- because React Native
 
 976
-00:49:01.220 --> 00:49:06.177
-<v Speaker B>Like if you're writing a a SQLite library for- because React Native
+00:49:06.177 --> 00:49:11.440
+<v James Long>requires a SQLite um library because it's abstracted away from the host,
 
 977
-00:49:06.177 --> 00:49:11.440
-<v Speaker B>requires a SQLite um library because it's abstracted away from the host,
+00:49:11.760 --> 00:49:14.640
+<v James Long>um from like the Swift and the Objective-C platform, right?
 
 978
-00:49:11.760 --> 00:49:14.640
-<v Speaker B>um from like the Swift and the Objective-C platform, right?
+00:49:14.950 --> 00:49:18.351
+<v James Long>So you you literally- and it actually, it's even a different process.
 
 979
-00:49:14.950 --> 00:49:18.351
-<v Speaker B>So you you literally- and it actually, it's even a different process.
+00:49:18.351 --> 00:49:20.040
+<v James Long>It needs to talk over a bridge.
 
 980
-00:49:18.351 --> 00:49:20.040
-<v Speaker B>It needs to talk over a bridge.
+00:49:20.040 --> 00:49:22.177
+<v James Long>And so that's just some complex stuff that
 
 981
-00:49:20.040 --> 00:49:22.177
-<v Speaker B>And so that's just some complex stuff that
+00:49:22.177 --> 00:49:24.292
+<v James Long>you don't want to write from scratch, right?
 
 982
-00:49:22.177 --> 00:49:24.292
-<v Speaker B>you don't want to write from scratch, right?
+00:49:24.292 --> 00:49:28.020
+<v James Long>So you so you want to use a library to to access uh SQLite.
 
 983
-00:49:24.292 --> 00:49:28.020
-<v Speaker B>So you so you want to use a library to to access uh SQLite.
+00:49:28.490 --> 00:49:30.140
+<v James Long>But what I would like to see normally is like,
 
 984
-00:49:28.490 --> 00:49:30.140
-<v Speaker B>But what I would like to see normally is like,
+00:49:30.540 --> 00:49:33.876
+<v James Long>let me feel like I'm just using the SQLite APIs straight
 
 985
-00:49:30.540 --> 00:49:33.876
-<v Speaker B>let me feel like I'm just using the SQLite APIs straight
+00:49:33.876 --> 00:49:38.580
+<v James Long>up from JavaScript so that I have SQLite in React Native.
 
 986
-00:49:33.876 --> 00:49:38.580
-<v Speaker B>up from JavaScript so that I have SQLite in React Native.
+00:49:38.580 --> 00:49:41.940
+<v James Long>That would be SQLite in React Native to me is I have the SQLite APIs.
 
 987
-00:49:38.580 --> 00:49:41.940
-<v Speaker B>That would be SQLite in React Native to me is I have the SQLite APIs.
+00:49:41.940 --> 00:49:46.940
+<v James Long>Don't don't try to build an entire database abstraction yourself on top of SQLite.
 
 988
-00:49:41.940 --> 00:49:46.940
-<v Speaker B>Don't don't try to build an entire database abstraction yourself on top of SQLite.
+00:49:47.080 --> 00:49:51.900
+<v James Long>Like that's, you're going 5 steps in the wrong direction and that's,
 
 989
-00:49:47.080 --> 00:49:51.900
-<v Speaker B>Like that's, you're going 5 steps in the wrong direction and that's,
+00:49:52.370 --> 00:49:55.640
+<v James Long>I'm gonna have to take 10 steps and you know. In the other direction.
 
 990
-00:49:52.370 --> 00:49:55.640
-<v Speaker B>I'm gonna have to take 10 steps and you know. In the other direction.
+00:49:56.030 --> 00:50:00.610
+<v James Long>So just if you're gonna do one thing like that, just like provide what it should be.
 
 991
-00:49:56.030 --> 00:50:00.610
-<v Speaker B>So just if you're gonna do one thing like that, just like provide what it should be.
+00:50:00.920 --> 00:50:04.006
+<v James Long>Um but then, you know, if you're interested in building a database abstraction,
 
 992
-00:50:00.920 --> 00:50:04.006
-<v Speaker B>Um but then, you know, if you're interested in building a database abstraction,
+00:50:04.006 --> 00:50:05.680
+<v James Long>do it in a way that's like database agnostic,
 
 993
-00:50:04.006 --> 00:50:05.680
-<v Speaker B>do it in a way that's like database agnostic,
+00:50:05.930 --> 00:50:10.249
+<v James Long>um or at least platform agnostic so that it could work with BetterSqlite,
 
 994
-00:50:05.930 --> 00:50:10.249
-<v Speaker B>um or at least platform agnostic so that it could work with BetterSqlite,
+00:50:10.249 --> 00:50:12.150
+<v James Long>which which is Node's SQLite thing.
 
 995
-00:50:10.249 --> 00:50:12.150
-<v Speaker B>which which is Node's SQLite thing.
+00:50:12.150 --> 00:50:15.400
+<v James Long>You could build a transaction library on top of that, which does cool things.
 
 996
-00:50:12.150 --> 00:50:15.400
-<v Speaker B>You could build a transaction library on top of that, which does cool things.
+00:50:15.530 --> 00:50:18.900
+<v James Long>Um then you can like use it both in Node and React Native.
 
 997
-00:50:15.530 --> 00:50:18.900
-<v Speaker B>Um then you can like use it both in Node and React Native.
+00:50:18.900 --> 00:50:20.850
+<v James Long>So just sort of, that's that's kind of what
 
 998
-00:50:18.900 --> 00:50:20.850
-<v Speaker B>So just sort of, that's that's kind of what
+00:50:20.850 --> 00:50:23.000
+<v James Long>I meant by like picking your grouping your,
 
 999
-00:50:20.850 --> 00:50:23.000
-<v Speaker B>I meant by like picking your grouping your,
+00:50:23.110 --> 00:50:29.353
+<v James Long>your efforts into technology, um, where some are like very bound down to a platform.
 
 1000
-00:50:23.110 --> 00:50:29.353
-<v Speaker B>your efforts into technology, um, where some are like very bound down to a platform.
+00:50:29.353 --> 00:50:33.589
+<v James Long>And if that's the case, I, I like just low-level API, um, APIs.
 
 1001
-00:50:29.353 --> 00:50:33.589
-<v Speaker B>And if that's the case, I, I like just low-level API, um, APIs.
+00:50:33.589 --> 00:50:36.520
+<v James Long>But then in, in, in other cases, focus on like,
 
 1002
-00:50:33.589 --> 00:50:36.520
-<v Speaker B>But then in, in, in other cases, focus on like,
+00:50:37.080 --> 00:50:39.573
+<v James Long>you want to implement transaction semantics, and that's interesting.
 
 1003
-00:50:37.080 --> 00:50:39.573
-<v Speaker B>you want to implement transaction semantics, and that's interesting.
+00:50:39.573 --> 00:50:41.720
+<v James Long>That should be a different- that should be in a different place.
 
 1004
-00:50:39.573 --> 00:50:41.720
-<v Speaker B>That should be a different- that should be in a different place.
+00:50:41.880 --> 00:50:45.329
+<v chantastic>Sure. It feels like maybe they put two things in the same, in the same project.
 
 1005
-00:50:41.880 --> 00:50:45.329
-<v Speaker C>Sure. It feels like maybe they put two things in the same, in the same project.
+00:50:45.380 --> 00:50:47.487
+<v James Long>Yeah. Because, and I, that literally won't work for
 
 1006
-00:50:45.380 --> 00:50:47.487
-<v Speaker B>Yeah. Because, and I, that literally won't work for
+00:50:47.487 --> 00:50:50.613
+<v James Long>me because I need the other thing in desktop,
 
 1007
-00:50:47.487 --> 00:50:50.613
-<v Speaker B>me because I need the other thing in desktop,
+00:50:50.613 --> 00:50:52.643
+<v James Long>which is a completely different environment.
 
 1008
-00:50:50.613 --> 00:50:52.643
-<v Speaker B>which is a completely different environment.
+00:50:52.643 --> 00:50:54.521
+<v James Long>All of this though is super hard to get right.
 
 1009
-00:50:52.643 --> 00:50:54.521
-<v Speaker B>All of this though is super hard to get right.
+00:50:54.521 --> 00:50:58.530
+<v James Long>I mean, um, you need to make these decisions like 10 times on a daily basis.
 
 1010
-00:50:54.521 --> 00:50:58.530
-<v Speaker B>I mean, um, you need to make these decisions like 10 times on a daily basis.
+00:50:58.530 --> 00:51:03.756
+<v James Long>And, you know, I, I don't mean to like rant too much about one specific project,
 
 1011
-00:50:58.530 --> 00:51:03.756
-<v Speaker B>And, you know, I, I don't mean to like rant too much about one specific project,
+00:51:03.756 --> 00:51:07.196
+<v James Long>cuz I'm sure I make all these decisions on a
 
 1012
-00:51:03.756 --> 00:51:07.196
-<v Speaker B>cuz I'm sure I make all these decisions on a
+00:51:07.196 --> 00:51:08.710
+<v James Long>different project in the wrong way as well.
 
 1013
-00:51:07.196 --> 00:51:08.710
-<v Speaker B>different project in the wrong way as well.
+00:51:08.920 --> 00:51:12.723
+<v James Long>Um, but yeah, just, I don't know, just kind of, it takes experience too.
 
 1014
-00:51:08.920 --> 00:51:12.723
-<v Speaker B>Um, but yeah, just, I don't know, just kind of, it takes experience too.
+00:51:12.723 --> 00:51:15.270
+<v James Long>Like you'll, you'll get better as you're working more and more.
 
 1015
-00:51:12.723 --> 00:51:15.270
-<v Speaker B>Like you'll, you'll get better as you're working more and more.
+00:51:15.580 --> 00:51:19.220
+<v James Long>Don't take this too much as you need to do the right thing at the beginning either.
 
 1016
-00:51:15.580 --> 00:51:19.220
-<v Speaker B>Don't take this too much as you need to do the right thing at the beginning either.
+00:51:19.220 --> 00:51:21.551
+<v James Long>Definitely just like, if you're trying to figure out what,
 
 1017
-00:51:19.220 --> 00:51:21.551
-<v Speaker B>Definitely just like, if you're trying to figure out what,
+00:51:21.551 --> 00:51:23.270
+<v James Long>like how to do something, if you're stuck,
 
 1018
-00:51:21.551 --> 00:51:23.270
-<v Speaker B>like how to do something, if you're stuck,
+00:51:23.340 --> 00:51:26.042
+<v James Long>you should just do something that will get you going and
 
 1019
-00:51:23.340 --> 00:51:26.042
-<v Speaker B>you should just do something that will get you going and
+00:51:26.042 --> 00:51:28.146
+<v James Long>help you learn more about what the right thing should be.
 
 1020
-00:51:26.042 --> 00:51:28.146
-<v Speaker B>help you learn more about what the right thing should be.
+00:51:28.146 --> 00:51:30.528
+<v James Long>Sometimes you just need to have a bad abstraction until
 
 1021
-00:51:28.146 --> 00:51:30.528
-<v Speaker B>Sometimes you just need to have a bad abstraction until
+00:51:30.528 --> 00:51:32.550
+<v James Long>you even learn how it should be separated later too.
 
 1022
-00:51:30.528 --> 00:51:32.550
-<v Speaker B>you even learn how it should be separated later too.
-
-1023
 00:51:32.710 --> 00:51:34.682
 <v Michael Jackson>Absolutely. Absolutely. Absolutely agree.
 
-1024
+1023
 00:51:34.682 --> 00:51:37.721
 <v Michael Jackson>We, uh, we learned this kind of the hard way through, uh,
 
-1025
+1024
 00:51:37.721 --> 00:51:41.593
 <v Michael Jackson>early versions of React Router when we were building Uh, you know,
 
-1026
+1025
 00:51:41.593 --> 00:51:45.280
 <v Michael Jackson>it it before we got to a good abstraction, we had to basically go through a whole,
 
-1027
+1026
 00:51:45.510 --> 00:51:49.240
 <v Michael Jackson>you know, slew of bad ones uh before we figured out where we wanted to be.
 
-1028
+1027
 00:51:49.240 --> 00:51:52.969
 <v Michael Jackson>So sometimes you just kind of have to to learn from experience,
 
-1029
+1028
 00:51:52.969 --> 00:51:56.120
 <v Michael Jackson>and and as you adapt the code to different situations,
 
-1030
+1029
 00:51:56.120 --> 00:51:59.040
 <v Michael Jackson>then you'll see where your abstraction kind of breaks down.
 
-1031
+1030
 00:51:59.340 --> 00:52:02.577
-<v Speaker D>I've found recently I'm using monorepos more and more,
+<v Jed Watson>I've found recently I'm using monorepos more and more,
+
+1031
+00:52:02.577 --> 00:52:06.484
+<v Jed Watson>and it really helps me get my head around where to put the abstraction layers.
 
 1032
-00:52:02.577 --> 00:52:06.484
-<v Speaker D>and it really helps me get my head around where to put the abstraction layers.
+00:52:06.484 --> 00:52:11.006
+<v Jed Watson>I can build up these kind of basic packages and make them
 
 1033
-00:52:06.484 --> 00:52:11.006
-<v Speaker D>I can build up these kind of basic packages and make them
+00:52:11.006 --> 00:52:13.190
+<v Jed Watson>usable by the rest of whatever it is that I'm building.
 
 1034
-00:52:11.006 --> 00:52:13.190
-<v Speaker D>usable by the rest of whatever it is that I'm building.
+00:52:13.340 --> 00:52:15.350
+<v Jed Watson>And it helps me think through where the kind of
 
 1035
-00:52:13.340 --> 00:52:15.350
-<v Speaker D>And it helps me think through where the kind of
+00:52:15.380 --> 00:52:18.390
+<v Jed Watson>boundaries of different modules of my system are,
 
 1036
-00:52:15.380 --> 00:52:18.390
-<v Speaker D>boundaries of different modules of my system are,
+00:52:18.520 --> 00:52:22.230
+<v Jed Watson>and really forces me to consider kind of the interface for each of them.
 
 1037
-00:52:18.520 --> 00:52:22.230
-<v Speaker D>and really forces me to consider kind of the interface for each of them.
+00:52:22.550 --> 00:52:25.790
+<v Jed Watson>Um, you know, because I end up building really small packages,
 
 1038
-00:52:22.550 --> 00:52:25.790
-<v Speaker D>Um, you know, because I end up building really small packages,
+00:52:25.910 --> 00:52:27.994
+<v Jed Watson>even though they're all designed to work together.
 
 1039
-00:52:25.910 --> 00:52:27.994
-<v Speaker D>even though they're all designed to work together.
+00:52:27.994 --> 00:52:30.790
+<v Jed Watson>And I know even um React Router implements has
 
 1040
-00:52:27.994 --> 00:52:30.790
-<v Speaker D>And I know even um React Router implements has
+00:52:30.970 --> 00:52:33.385
+<v Jed Watson>since version 4 been implementing a monorepo,
 
 1041
-00:52:30.970 --> 00:52:33.385
-<v Speaker D>since version 4 been implementing a monorepo,
+00:52:33.385 --> 00:52:37.030
+<v Jed Watson>not like, you know, there's only 4 packages in it last time I looked.
 
 1042
-00:52:33.385 --> 00:52:37.030
-<v Speaker D>not like, you know, there's only 4 packages in it last time I looked.
+00:52:37.180 --> 00:52:40.450
+<v Jed Watson>But it does sort of seem to help with that boundary concept.
 
 1043
-00:52:37.180 --> 00:52:40.450
-<v Speaker D>But it does sort of seem to help with that boundary concept.
+00:52:40.870 --> 00:52:44.250
+<v Jed Watson>And James, you mentioned sort of right back at the start that you're
 
 1044
-00:52:40.870 --> 00:52:44.250
-<v Speaker D>And James, you mentioned sort of right back at the start that you're
+00:52:44.410 --> 00:52:48.258
+<v Jed Watson>putting all of your library uh code or your UI code in a separate package.
 
 1045
-00:52:44.410 --> 00:52:48.258
-<v Speaker D>putting all of your library uh code or your UI code in a separate package.
+00:52:48.258 --> 00:52:49.856
+<v Jed Watson>And I was wondering if you were actually doing
 
 1046
-00:52:48.258 --> 00:52:49.856
-<v Speaker D>And I was wondering if you were actually doing
+00:52:49.856 --> 00:52:52.450
+<v Jed Watson>something similar even within an Electron app.
 
 1047
-00:52:49.856 --> 00:52:52.450
-<v Speaker D>something similar even within an Electron app.
+00:52:52.630 --> 00:52:55.929
+<v James Long>Yes, I actually use— um I still use Lerna.
 
 1048
-00:52:52.630 --> 00:52:55.929
-<v Speaker B>Yes, I actually use— um I still use Lerna.
+00:52:55.960 --> 00:52:59.289
+<v James Long>Um I've been meaning to migrate to Yarn Workspaces because that came out.
 
 1049
-00:52:55.960 --> 00:52:59.289
-<v Speaker B>Um I've been meaning to migrate to Yarn Workspaces because that came out.
+00:52:59.870 --> 00:53:03.421
+<v James Long>Um I I used Lerna before Workspaces was available, but yeah, it's great.
 
 1050
-00:52:59.870 --> 00:53:03.421
-<v Speaker B>Um I I used Lerna before Workspaces was available, but yeah, it's great.
+00:53:03.421 --> 00:53:05.519
+<v James Long>I mean, I don't so I'm a little bit more like the
 
 1051
-00:53:03.421 --> 00:53:05.519
-<v Speaker B>I mean, I don't so I'm a little bit more like the
+00:53:05.519 --> 00:53:08.480
+<v James Long>case you just said where it's um like 4 packages,
 
 1052
-00:53:05.519 --> 00:53:08.480
-<v Speaker B>case you just said where it's um like 4 packages,
+00:53:08.710 --> 00:53:11.049
+<v James Long>but it's it's um you don't want to develop
 
 1053
-00:53:08.710 --> 00:53:11.049
-<v Speaker B>but it's it's um you don't want to develop
+00:53:11.049 --> 00:53:13.920
+<v James Long>an entire app literally as as one big repo.
 
 1054
-00:53:11.049 --> 00:53:13.920
-<v Speaker B>an entire app literally as as one big repo.
+00:53:13.920 --> 00:53:16.320
+<v James Long>Like you want to separate it out at least into some things.
 
 1055
-00:53:13.920 --> 00:53:16.320
-<v Speaker B>Like you want to separate it out at least into some things.
+00:53:16.320 --> 00:53:18.964
+<v James Long>Um so, but I I think you're right. Totally.
 
 1056
-00:53:16.320 --> 00:53:18.964
-<v Speaker B>Um so, but I I think you're right. Totally.
+00:53:18.964 --> 00:53:22.320
+<v James Long>Like I think it helps like when you want to separate something out,
 
 1057
-00:53:18.964 --> 00:53:22.320
-<v Speaker B>Like I think it helps like when you want to separate something out,
+00:53:22.540 --> 00:53:25.110
+<v James Long>um using a monorepo and something like Lerna to
 
 1058
-00:53:22.540 --> 00:53:25.110
-<v Speaker B>um using a monorepo and something like Lerna to
+00:53:25.110 --> 00:53:27.654
+<v James Long>to make it easy to separate out, um is great.
 
 1059
-00:53:25.110 --> 00:53:27.654
-<v Speaker B>to make it easy to separate out, um is great.
+00:53:27.670 --> 00:53:30.360
+<v James Long>Cause you it encourages you to uh separate things out.
 
 1060
-00:53:27.670 --> 00:53:30.360
-<v Speaker B>Cause you it encourages you to uh separate things out.
+00:53:30.360 --> 00:53:32.420
+<v James Long>And I think that can be a really good thing.
 
 1061
-00:53:30.360 --> 00:53:32.420
-<v Speaker B>And I think that can be a really good thing.
+00:53:33.150 --> 00:53:37.168
+<v James Long>I I don't separate out like a whole lot except for just like I have my design system
 
 1062
-00:53:33.150 --> 00:53:37.168
-<v Speaker B>I I don't separate out like a whole lot except for just like I have my design system
+00:53:37.168 --> 00:53:40.280
+<v James Long>separated out mainly because um I can actually
 
 1063
-00:53:37.168 --> 00:53:40.280
-<v Speaker B>separated out mainly because um I can actually
+00:53:40.950 --> 00:53:43.307
+<v James Long>run in like that's a Create React App as well.
 
 1064
-00:53:40.950 --> 00:53:43.307
-<v Speaker B>run in like that's a Create React App as well.
+00:53:43.307 --> 00:53:45.593
+<v James Long>So I can actually do npm start and actually
 
 1065
-00:53:43.307 --> 00:53:45.593
-<v Speaker B>So I can actually do npm start and actually
+00:53:45.593 --> 00:53:47.911
+<v James Long>see a whole design system in the browser.
 
 1066
-00:53:45.593 --> 00:53:47.911
-<v Speaker B>see a whole design system in the browser.
+00:53:47.911 --> 00:53:52.040
+<v James Long>So it basically finds all of my components and it mounts them all on one page.
 
 1067
-00:53:47.911 --> 00:53:52.040
-<v Speaker B>So it basically finds all of my components and it mounts them all on one page.
+00:53:52.420 --> 00:53:57.646
+<v James Long>Um and every single component that's mounted has hot module reloading on it.
 
 1068
-00:53:52.420 --> 00:53:57.646
-<v Speaker B>Um and every single component that's mounted has hot module reloading on it.
+00:53:57.700 --> 00:54:00.060
+<v James Long>But although it's it's not true hot module reloading,
 
 1069
-00:53:57.700 --> 00:54:00.060
-<v Speaker B>But although it's it's not true hot module reloading,
+00:54:00.060 --> 00:54:04.808
+<v James Long>it's it uh each one is like a each one is its own React.render, right?
 
 1070
-00:54:00.060 --> 00:54:04.808
-<v Speaker B>it's it uh each one is like a each one is its own React.render, right?
+00:54:04.808 --> 00:54:06.540
+<v James Long>So it's actually like multiple routes.
 
 1071
-00:54:04.808 --> 00:54:06.540
-<v Speaker B>So it's actually like multiple routes.
+00:54:06.930 --> 00:54:11.500
+<v James Long>Um and I watch, I tell webpack to watch the files and when something changes,
 
 1072
-00:54:06.930 --> 00:54:11.500
-<v Speaker B>Um and I watch, I tell webpack to watch the files and when something changes,
+00:54:11.720 --> 00:54:13.571
+<v James Long>I just blow away, completely blow away.
 
 1073
-00:54:11.720 --> 00:54:13.571
-<v Speaker B>I just blow away, completely blow away.
+00:54:13.571 --> 00:54:16.140
+<v James Long>I un I think I literally call React.unmount
 
 1074
-00:54:13.571 --> 00:54:16.140
-<v Speaker B>I un I think I literally call React.unmount
+00:54:16.510 --> 00:54:19.056
+<v James Long>component at that place and then I remount it.
 
 1075
-00:54:16.510 --> 00:54:19.056
-<v Speaker B>component at that place and then I remount it.
+00:54:19.056 --> 00:54:22.330
+<v James Long>So it loses the state, but because they're individual components,
 
 1076
-00:54:19.056 --> 00:54:22.330
-<v Speaker B>So it loses the state, but because they're individual components,
+00:54:22.350 --> 00:54:26.852
+<v James Long>like so small, you know, so small and like piecemealed, um I don't really care.
 
 1077
-00:54:22.350 --> 00:54:26.852
-<v Speaker B>like so small, you know, so small and like piecemealed, um I don't really care.
+00:54:26.852 --> 00:54:30.954
+<v James Long>Like I can still develop a dropdown Um, I, I even have like all of my modals,
 
 1078
-00:54:26.852 --> 00:54:30.954
-<v Speaker B>Like I can still develop a dropdown Um, I, I even have like all of my modals,
+00:54:30.954 --> 00:54:34.450
+<v James Long>like you can just scroll past like 15 modals all on one page.
 
 1079
-00:54:30.954 --> 00:54:34.450
-<v Speaker B>like you can just scroll past like 15 modals all on one page.
+00:54:34.880 --> 00:54:37.578
+<v James Long>Um, and that's how I develop my, my UI.
 
 1080
-00:54:34.880 --> 00:54:37.578
-<v Speaker B>Um, and that's how I develop my, my UI.
+00:54:37.578 --> 00:54:39.730
+<v James Long>It's like its own little separate ecosystem.
 
 1081
-00:54:37.578 --> 00:54:39.730
-<v Speaker B>It's like its own little separate ecosystem.
+00:54:40.190 --> 00:54:43.530
+<v James Long>Um, and then I can pull in all of those components in, into the main app.
 
 1082
-00:54:40.190 --> 00:54:43.530
-<v Speaker B>Um, and then I can pull in all of those components in, into the main app.
+00:54:43.760 --> 00:54:47.187
+<v James Long>But yeah, that, that's just like a, an actual design sub, sub package.
 
 1083
-00:54:43.760 --> 00:54:47.187
-<v Speaker B>But yeah, that, that's just like a, an actual design sub, sub package.
-
-1084
 00:54:47.187 --> 00:54:48.042
 <v Michael Jackson>I was curious about that.
 
-1085
+1084
 00:54:48.042 --> 00:54:51.459
 <v Michael Jackson>I haven't actually ever used React Storybook, but I, I know a lot of people have,
 
-1086
+1085
 00:54:51.459 --> 00:54:53.410
 <v Michael Jackson>and it seems like it'd be the, for that kind of thing.
 
-1087
+1086
 00:54:53.540 --> 00:54:56.162
-<v Speaker B>Yeah. The thing I don't like about it, I mean, It's cool.
+<v James Long>Yeah. The thing I don't like about it, I mean, It's cool.
+
+1087
+00:54:56.162 --> 00:54:58.717
+<v James Long>I I like, um, I had another tweet about this,
 
 1088
-00:54:56.162 --> 00:54:58.717
-<v Speaker B>I I like, um, I had another tweet about this,
+00:54:58.717 --> 00:55:00.442
+<v James Long>which the thing I don't like about Storybook is
 
 1089
-00:54:58.717 --> 00:55:00.442
-<v Speaker B>which the thing I don't like about Storybook is
+00:55:00.442 --> 00:55:02.410
+<v James Long>it forces you to use all these like special APIs,
 
 1090
-00:55:00.442 --> 00:55:02.410
-<v Speaker B>it forces you to use all these like special APIs,
+00:55:02.410 --> 00:55:05.210
+<v James Long>like Storybook, like add story and all that stuff.
 
 1091
-00:55:02.410 --> 00:55:05.210
-<v Speaker B>like Storybook, like add story and all that stuff.
+00:55:05.420 --> 00:55:08.624
+<v James Long>Um, and I just, I like to see all of the components at once.
 
 1092
-00:55:05.420 --> 00:55:08.624
-<v Speaker B>Um, and I just, I like to see all of the components at once.
+00:55:08.624 --> 00:55:11.130
+<v James Long>I don't know if I'm unusual in that, but like when,
 
 1093
-00:55:08.624 --> 00:55:11.130
-<v Speaker B>I don't know if I'm unusual in that, but like when,
+00:55:11.170 --> 00:55:13.730
+<v James Long>when I'm talking about all of my components are mounted on one page,
 
 1094
-00:55:11.170 --> 00:55:13.730
-<v Speaker B>when I'm talking about all of my components are mounted on one page,
+00:55:13.730 --> 00:55:16.146
+<v James Long>like they're literally all mounted on one page.
 
 1095
-00:55:13.730 --> 00:55:16.146
-<v Speaker B>like they're literally all mounted on one page.
+00:55:16.146 --> 00:55:20.790
+<v James Long>I can scroll through my entire app in one really long page in like 20 seconds. Um,
 
 1096
-00:55:16.146 --> 00:55:20.790
-<v Speaker B>I can scroll through my entire app in one really long page in like 20 seconds. Um,
-
-1097
 00:55:20.790 --> 00:55:22.649
 <v Michael Jackson>yeah, no, I I don't think there's anything wrong with,
 
-1098
+1097
 00:55:22.649 --> 00:55:24.115
 <v Michael Jackson>with with preferring things that way.
 
-1099
+1098
 00:55:24.115 --> 00:55:26.957
 <v Michael Jackson>I was just wondering if uh if you had if you had used it.
 
-1100
+1099
 00:55:26.957 --> 00:55:30.600
 <v Michael Jackson>I I've never used either of them uh or I've I've never actually you
 
-1101
+1100
 00:55:30.600 --> 00:55:33.922
 <v Michael Jackson>know tried to visualize my whole UI library on a single page like that.
 
-1102
+1101
 00:55:33.922 --> 00:55:35.307
 <v Michael Jackson>I think that's an interesting approach though.
 
-1103
+1102
 00:55:35.307 --> 00:55:37.239
 <v Michael Jackson>I think I've definitely uh I'll definitely try
 
-1104
+1103
 00:55:37.239 --> 00:55:38.890
 <v Michael Jackson>that out with this other app that I'm building.
 
-1105
+1104
 00:55:39.050 --> 00:55:41.221
-<v Speaker C>I'm like agreeing with James on like all his opinions.
+<v chantastic>I'm like agreeing with James on like all his opinions.
+
+1105
+00:55:41.221 --> 00:55:44.263
+<v chantastic>The uh the like the no JSX, we've talked about that before.
 
 1106
-00:55:41.221 --> 00:55:44.263
-<v Speaker C>The uh the like the no JSX, we've talked about that before.
+00:55:44.263 --> 00:55:46.747
+<v chantastic>The like just put the style in the style prop.
 
 1107
-00:55:44.263 --> 00:55:46.747
-<v Speaker C>The like just put the style in the style prop.
+00:55:46.747 --> 00:55:49.290
+<v chantastic>The style prop is like the best API for style.
 
 1108
-00:55:46.747 --> 00:55:49.290
-<v Speaker C>The style prop is like the best API for style.
+00:55:49.360 --> 00:55:52.122
+<v chantastic>And then just show me all the show me all the library stuff on one page.
 
 1109
-00:55:49.360 --> 00:55:52.122
-<v Speaker C>And then just show me all the show me all the library stuff on one page.
-
-1110
 00:55:52.122 --> 00:55:56.042
 <v Michael Jackson>Hey, we we only have smart people on the React Podcast here, Michael.
 
-1111
+1110
 00:55:56.042 --> 00:55:58.580
-<v Speaker D>I'm gonna I'm gonna pitch in something different then.
+<v Jed Watson>I'm gonna I'm gonna pitch in something different then.
+
+1111
+00:55:58.580 --> 00:56:01.816
+<v Jed Watson>Uh just by the way, on monorepo tooling,
 
 1112
-00:55:58.580 --> 00:56:01.816
-<v Speaker D>Uh just by the way, on monorepo tooling,
+00:56:01.816 --> 00:56:07.167
+<v Jed Watson>um check out a a project called Bolt, um bolt-pkg.com.
 
 1113
-00:56:01.816 --> 00:56:07.167
-<v Speaker D>um check out a a project called Bolt, um bolt-pkg.com.
+00:56:07.167 --> 00:56:09.223
+<v Jed Watson>That's something that the team that I'm working
 
 1114
-00:56:07.167 --> 00:56:09.223
-<v Speaker D>That's something that the team that I'm working
+00:56:09.223 --> 00:56:12.078
+<v Jed Watson>with at Atlassian on their UI library developed.
 
 1115
-00:56:09.223 --> 00:56:12.078
-<v Speaker D>with at Atlassian on their UI library developed.
+00:56:12.078 --> 00:56:15.453
+<v Jed Watson>Um James Kyle actually has been kind of leading
 
 1116
-00:56:12.078 --> 00:56:15.453
-<v Speaker D>Um James Kyle actually has been kind of leading
+00:56:15.453 --> 00:56:17.660
+<v Jed Watson>that based on all the things he learned about Lerna
 
 1117
-00:56:15.453 --> 00:56:17.660
-<v Speaker D>that based on all the things he learned about Lerna
+00:56:17.820 --> 00:56:21.316
+<v Jed Watson>and wished kind of could be done differently if he rebooted the project,
 
 1118
-00:56:17.820 --> 00:56:21.316
-<v Speaker D>and wished kind of could be done differently if he rebooted the project,
+00:56:21.316 --> 00:56:22.330
+<v Jed Watson>and then that happened.
 
 1119
-00:56:21.316 --> 00:56:22.330
-<v Speaker D>and then that happened.
+00:56:22.380 --> 00:56:26.656
+<v Jed Watson>It's, I think, loosely based on the spec for Yarn Workspaces as well, But it is,
 
 1120
-00:56:22.380 --> 00:56:26.656
-<v Speaker D>It's, I think, loosely based on the spec for Yarn Workspaces as well, But it is,
+00:56:26.656 --> 00:56:28.756
+<v Jed Watson>it's kind of like everything I ever wanted in a
 
 1121
-00:56:26.656 --> 00:56:28.756
-<v Speaker D>it's kind of like everything I ever wanted in a
+00:56:28.756 --> 00:56:33.270
+<v Jed Watson>monorepo package manager and like nothing I didn't.
 
 1122
-00:56:28.756 --> 00:56:33.270
-<v Speaker D>monorepo package manager and like nothing I didn't.
+00:56:33.530 --> 00:56:36.487
+<v Jed Watson>Um, it's made it much, much easier for me to
 
 1123
-00:56:33.530 --> 00:56:36.487
-<v Speaker D>Um, it's made it much, much easier for me to
+00:56:36.487 --> 00:56:38.235
+<v Jed Watson>get my head around using monorepos everywhere,
 
 1124
-00:56:36.487 --> 00:56:38.235
-<v Speaker D>get my head around using monorepos everywhere,
+00:56:38.235 --> 00:56:41.825
+<v Jed Watson>whereas previously it kind of felt like a little bit more intimidating
 
 1125
-00:56:38.235 --> 00:56:41.825
-<v Speaker D>whereas previously it kind of felt like a little bit more intimidating
+00:56:41.825 --> 00:56:44.900
+<v Jed Watson>and hard to kind of get set up the right way and know how to use.
 
 1126
-00:56:41.825 --> 00:56:44.900
-<v Speaker D>and hard to kind of get set up the right way and know how to use.
-
-1127
 00:56:45.060 --> 00:56:49.307
 <v Michael Jackson>Cool. Hey, James, before you go, um, I just wanted to know, you know,
 
-1128
+1127
 00:56:49.307 --> 00:56:52.535
 <v Michael Jackson>if you had any kind of anybody that you wanted to give like a shout
 
-1129
+1128
 00:56:52.535 --> 00:56:57.030
 <v Michael Jackson>out to or anybody that you kind of wanted to recognize, uh you know,
 
-1130
+1129
 00:56:57.030 --> 00:57:00.360
 <v Michael Jackson>who's doing some awesome work in the React community, anybody you wanted to thank,
 
-1131
+1130
 00:57:00.950 --> 00:57:04.610
 <v Michael Jackson>um and uh and then definitely give you a chance to pitch uh
 
-1132
+1131
 00:57:04.610 --> 00:57:07.350
 <v Michael Jackson>Actual one more time and tell us how we can support you.
 
-1133
+1132
 00:57:07.500 --> 00:57:10.323
-<v Speaker B>Um man, I feel like I've been so heads down.
+<v James Long>Um man, I feel like I've been so heads down.
+
+1133
+00:57:10.323 --> 00:57:14.950
+<v James Long>Um I'm not even sure what's going on in the React community right now, to be honest.
 
 1134
-00:57:10.323 --> 00:57:14.950
-<v Speaker B>Um I'm not even sure what's going on in the React community right now, to be honest.
+00:57:14.950 --> 00:57:17.390
+<v James Long>Um if I was to say thanks to anybody,
 
 1135
-00:57:14.950 --> 00:57:17.390
-<v Speaker B>Um if I was to say thanks to anybody,
+00:57:17.390 --> 00:57:22.268
+<v James Long>um there's there's one user Nikita of Actual,
 
 1136
-00:57:17.390 --> 00:57:22.268
-<v Speaker B>um there's there's one user Nikita of Actual,
+00:57:22.268 --> 00:57:27.140
+<v James Long>who's been like, who's like excited about it, giving me feedback like every day.
 
 1137
-00:57:22.268 --> 00:57:27.140
-<v Speaker B>who's been like, who's like excited about it, giving me feedback like every day.
+00:57:28.140 --> 00:57:29.911
+<v James Long>And so I don't know if you're gonna listen to this,
 
 1138
-00:57:28.140 --> 00:57:29.911
-<v Speaker B>And so I don't know if you're gonna listen to this,
+00:57:29.950 --> 00:57:31.174
+<v James Long>but I just wanna say you're awesome.
 
 1139
-00:57:29.950 --> 00:57:31.174
-<v Speaker B>but I just wanna say you're awesome.
+00:57:31.240 --> 00:57:34.100
+<v James Long>'Cause like, it's just cool to have like a user, you know,
 
 1140
-00:57:31.240 --> 00:57:34.100
-<v Speaker B>'Cause like, it's just cool to have like a user, you know,
+00:57:34.100 --> 00:57:36.601
+<v James Long>like like other, I've gotten a lot of downloads.
 
 1141
-00:57:34.100 --> 00:57:36.601
-<v Speaker B>like like other, I've gotten a lot of downloads.
+00:57:36.601 --> 00:57:39.540
+<v James Long>Like I got like 500 downloads the first day, but I think a lot of people,
 
 1142
-00:57:36.601 --> 00:57:39.540
-<v Speaker B>Like I got like 500 downloads the first day, but I think a lot of people,
+00:57:39.730 --> 00:57:41.351
+<v James Long>you know, tried it out and was like, oh, that's cool.
 
 1143
-00:57:39.730 --> 00:57:41.351
-<v Speaker B>you know, tried it out and was like, oh, that's cool.
+00:57:41.351 --> 00:57:42.990
+<v James Long>And then, but they're not using it.
 
 1144
-00:57:41.351 --> 00:57:42.990
-<v Speaker B>And then, but they're not using it.
+00:57:43.440 --> 00:57:46.910
+<v James Long>So I just wanna give a shout out to Nikita 'cause he, I think he's awesome.
 
 1145
-00:57:43.440 --> 00:57:46.910
-<v Speaker B>So I just wanna give a shout out to Nikita 'cause he, I think he's awesome.
+00:57:47.550 --> 00:57:49.737
+<v James Long>Yeah, I don't know. It's just cool. Thanks for all the feedback.
 
 1146
-00:57:47.550 --> 00:57:49.737
-<v Speaker B>Yeah, I don't know. It's just cool. Thanks for all the feedback.
+00:57:49.737 --> 00:57:52.752
+<v James Long>Um, wait, I actually do have one, one person that I wanna thank.
 
 1147
-00:57:49.737 --> 00:57:52.752
-<v Speaker B>Um, wait, I actually do have one, one person that I wanna thank.
+00:57:52.752 --> 00:57:55.390
+<v James Long>I have to thank Kent C. Dodds. I have to thank him.
 
 1148
-00:57:52.752 --> 00:57:55.390
-<v Speaker B>I have to thank Kent C. Dodds. I have to thank him.
+00:57:56.068 --> 00:57:59.286
+<v James Long>I have to thank him because he made React Testing Library and I've
 
 1149
-00:57:56.068 --> 00:57:59.286
-<v Speaker B>I have to thank him because he made React Testing Library and I've
+00:57:59.286 --> 00:58:02.042
+<v James Long>already tweeted about this the other day and I did a livestream about it,
 
 1150
-00:57:59.286 --> 00:58:02.042
-<v Speaker B>already tweeted about this the other day and I did a livestream about it,
+00:58:02.110 --> 00:58:03.629
+<v James Long>but React Testing Library is literally the
 
 1151
-00:58:02.110 --> 00:58:03.629
-<v Speaker B>but React Testing Library is literally the
+00:58:03.630 --> 00:58:06.110
+<v James Long>coolest testing library out there right now.
 
 1152
-00:58:03.630 --> 00:58:06.110
-<v Speaker B>coolest testing library out there right now.
+00:58:06.180 --> 00:58:07.897
+<v James Long>I mean, there's like a ton of other work that I,
 
 1153
-00:58:06.180 --> 00:58:07.897
-<v Speaker B>I mean, there's like a ton of other work that I,
+00:58:07.897 --> 00:58:09.574
+<v James Long>that I definitely should, should thank for.
 
 1154
-00:58:07.897 --> 00:58:09.574
-<v Speaker B>that I definitely should, should thank for.
+00:58:09.574 --> 00:58:12.283
+<v James Long>I'm, I'm definitely building this on, on a lot of other people's work.
 
 1155
-00:58:09.574 --> 00:58:12.283
-<v Speaker B>I'm, I'm definitely building this on, on a lot of other people's work.
+00:58:12.283 --> 00:58:16.085
+<v James Long>If you wanna download Actual, go to actualbudget.com/beta.
 
 1156
-00:58:12.283 --> 00:58:16.085
-<v Speaker B>If you wanna download Actual, go to actualbudget.com/beta.
+00:58:16.085 --> 00:58:18.080
+<v James Long>It's a very rough site right now.
 
 1157
-00:58:16.085 --> 00:58:18.080
-<v Speaker B>It's a very rough site right now.
+00:58:18.130 --> 00:58:22.200
+<v James Long>It's kind of, um, it's not, you know, I'm not even linking that in a lot of places.
 
 1158
-00:58:18.130 --> 00:58:22.200
-<v Speaker B>It's kind of, um, it's not, you know, I'm not even linking that in a lot of places.
+00:58:22.200 --> 00:58:23.617
+<v James Long>I'll have a more public launch soon.
 
 1159
-00:58:22.200 --> 00:58:23.617
-<v Speaker B>I'll have a more public launch soon.
+00:58:23.617 --> 00:58:25.331
+<v James Long>But if you're, if you're listening to this
 
 1160
-00:58:23.617 --> 00:58:25.331
-<v Speaker B>But if you're, if you're listening to this
+00:58:25.331 --> 00:58:27.666
+<v James Long>and interested and wanna see what's, what's,
 
 1161
-00:58:25.331 --> 00:58:27.666
-<v Speaker B>and interested and wanna see what's, what's,
+00:58:27.666 --> 00:58:32.080
+<v James Long>uh, what it's all about, you can go to actualbudget.com/beta and give it a spin.
 
 1162
-00:58:27.666 --> 00:58:32.080
-<v Speaker B>uh, what it's all about, you can go to actualbudget.com/beta and give it a spin.
+00:58:32.230 --> 00:58:35.600
+<v James Long>Hopefully it will help your finances be easier to figure out.
 
 1163
-00:58:32.230 --> 00:58:35.600
-<v Speaker B>Hopefully it will help your finances be easier to figure out.
-
-1164
 00:58:35.780 --> 00:58:38.160
 <v Michael Jackson>Awesome. Well, hey James, I have learned so much from you.
 
-1165
+1164
 00:58:38.160 --> 00:58:40.040
 <v Michael Jackson>I've learned again from you today.
 
-1166
+1165
 00:58:40.040 --> 00:58:43.610
 <v Michael Jackson>Thank you so much for coming onto the React Podcast. Uh, thank you all.
 
-1167
+1166
 00:58:43.660 --> 00:58:46.290
 <v Michael Jackson>Also to Michael Chan and Jed Watson for
 
-1168
+1167
 00:58:46.290 --> 00:58:49.220
 <v Michael Jackson>co-hosting uh this episode with me here today.
 
-1169
+1168
 00:58:49.220 --> 00:58:54.010
 <v Michael Jackson>And uh we will see you again on the React Podcast next time.

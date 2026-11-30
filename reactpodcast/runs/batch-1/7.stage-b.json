@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "e90b2d9acd386e273468a41cd8c15ca571b30173bf39f523f299ecb37c0bd03a",
+ "cacheKey": "6d9539ab5abc237ab08e6df4a37fde3b146402f75130c7ce2082aeb4474f9178",
  "seeds": [
   "Michael Jackson",
   "chantastic",
@@ -42,18 +42,18 @@
  "evidence": "Title: 7: React and Electron with James Long\n\nEpisode notes:\nJames Long is a prolific blogger and the author of several open source libraries including Prettier. He has recently started developing Actual, a budgeting app built in React and Electron. In this episode we talk about James' approach to business, as well as take a peek behind the scenes at how he works with React.\nFeaturing\nJames Long — Twitter , GitHub , Website\nJed Watson — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nActual Budget\nElectron\nError Handling in React 16\nSentry\nreact-testing-library\n\nDescription:\nJames Long is a prolific blogger and the author of several open source libraries including Prettier. He has recently started developing Actual, a budgeting app built in React and Electron. In this episode we talk about James' approach to business, as well as take a peek behind the scenes at how he works with React.",
  "estimate": {
   "chunks": 5,
-  "inputTokens": 29035,
-  "outputTokens": 3149,
-  "usd": 0.1791,
-  "basis": "observed (12 runs)"
+  "inputTokens": 29055,
+  "outputTokens": 3489,
+  "usd": 0.186,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 38226,
-  "output": 2675,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.2064,
- "runMs": 45296,
+ "costUsd": 0,
+ "runMs": 2624,
  "calls": [
   {
    "chunk": 0,
@@ -124,9 +124,33 @@
  "applied": [
   {
    "chunk": 0,
+   "segment": 21,
+   "ms": 338750,
+   "speaker": "Michael Jackson",
+   "old": "Think Mill.",
+   "new": "Thinkmill.",
+   "source": "model-knowledge",
+   "reason": "Jed Watson's Sydney consultancy is Thinkmill, split by the recogniser.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 40,
+   "replaced": [
+    "Think",
+    "Mill."
+   ],
+   "tokens": [
+    "Thinkmill."
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "I think Jed could probably speak a lot to that as well. Jed, uh for those of you who may not know, runs his own, uh I guess, how would you say, consulting company in Australia, in Sydney, Australia called Think Mill. Um you at some point had to make that a similar transition, right?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
    "segment": 33,
    "ms": 809470,
-   "speaker": "Speaker B",
+   "speaker": "James Long",
    "old": "in in actual,",
    "new": "in in Actual,",
    "source": "notes",
@@ -152,7 +176,7 @@
    "chunk": 1,
    "segment": 37,
    "ms": 1045770,
-   "speaker": "Speaker B",
+   "speaker": "James Long",
    "old": "actual.",
    "new": "Actual.",
    "source": "notes",
@@ -169,6 +193,101 @@
    ],
    "segmentBefore": "They, they bash the memory usage and the, the, the download. Like, it's like 170 megs to download my app, which is, which is ridiculous because like there's probably a ton of stuff in Chromium, like video. I don't have any videos on in actual. There's probably like 10 megs of code, you know, for videos, um, which is- I, I would love to see more, more work towards that. But like, yeah, I mean, seriously, it's really not that much to download. And it, um, if you're careful with RAM, it's not that It's not that bad. Uh, but I like, I pointed, um, Electron, I think it's builder or packager. There's actually two of them. Um, I pointed it to my app and I like told it to sign my app, told it to, um, make the right parts so that it, so that it can auto-update. And then I like threw up an auto-update server and you've got an app that's signed, um, can auto-update instantly. And I mean, it's just amazing. I did that in like 4 hours.",
    "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 54,
+   "ms": 1496612,
+   "speaker": "Jed Watson",
+   "old": "6 to 5",
+   "new": "6to5",
+   "source": "model-knowledge",
+   "reason": "6to5 was Babel's original name; the recogniser split it.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 73,
+   "replaced": [
+    "6",
+    "to",
+    "5"
+   ],
+   "tokens": [
+    "6to5"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "It's kind of funny, actually. JSX was the thing that— I mean, well, React, and but because of JSX, was the thing that got me into having a build process in the first place. This is 4 or 5 years ago, I didn't really- I'd sort of, you know, played around with Browserify and it wasn't- it didn't feel like, you know, a change to everything. Um, and Babel was still not even 6 to 5 yet, like that that didn't really exist. We just had the JSX transformer. Suddenly, I needed to get my head around how to actually put a build process in my frontend JavaScript and it started me on this journey of like understanding understanding of bundler, being able to use packages that were on npm, understanding how to you know actually kind of lean into that whole ecosystem that was developing at the time. And it was really cool. And I used to tell people like, you need to try React, not just because React is awesome, because it will kind of force you to learn all this other stuff that is really awesome. So, you know, years and years later, we've got Babel, and this is just kind of a given now, I think, for front-end web development for a lot of people. And React was just kind of how I got there. And now it feels like I've come right to the other end of this, and almost all of it is uh natively supported in Chrome, um and everything else is probably going to be soon, except for the JSX. And I'm like, damn it, I still need this build process because I still got- I'm like back where I started.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 2037267,
+   "speaker": "James Long",
+   "old": "Glamour for this",
+   "new": "glamor for this",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 154,
+   "replaced": [
+    "Glamour",
+    "for",
+    "this"
+   ],
+   "tokens": [
+    "glamor",
+    "for",
+    "this"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "I I definitely experienced that overwhelmingness, you know, when I when I it's kind of easy to to brush off people's complaints about like things being overwhelming because it's like, it's amazing that things are moving so fast, um, which it is, but like when you need to sit down and make a project, I mean, that, that is a weakness of the React ecosystem is that there just are a lot of choices, um, there, I mean, there's no way around it. Like you, you can't have, you can't have both, you know, things. You can't have your cake and eat it too. Um, I still think it's amazing. I think it's worth it, but it's, uh, yeah, I had to go through a long time of just like trying out new things and I swapped out out one styling system for for another one. But I use, uh I ended up using Glamour for this styling system and I've been meaning to look into Emotion 'cause evidently like it's the same API and it's, you know, even even um 3.1, the creator of Glamour says Emotion is cool.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 2047044,
+   "speaker": "James Long",
+   "old": "of Glamour says",
+   "new": "of glamor says",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 184,
+   "replaced": [
+    "of",
+    "Glamour",
+    "says"
+   ],
+   "tokens": [
+    "of",
+    "glamor",
+    "says"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "I I definitely experienced that overwhelmingness, you know, when I when I it's kind of easy to to brush off people's complaints about like things being overwhelming because it's like, it's amazing that things are moving so fast, um, which it is, but like when you need to sit down and make a project, I mean, that, that is a weakness of the React ecosystem is that there just are a lot of choices, um, there, I mean, there's no way around it. Like you, you can't have, you can't have both, you know, things. You can't have your cake and eat it too. Um, I still think it's amazing. I think it's worth it, but it's, uh, yeah, I had to go through a long time of just like trying out new things and I swapped out out one styling system for for another one. But I use, uh I ended up using glamor for this styling system and I've been meaning to look into Emotion 'cause evidently like it's the same API and it's, you know, even even um 3.1, the creator of Glamour says Emotion is cool.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
   },
   {
    "chunk": 2,
@@ -205,7 +324,7 @@
    "chunk": 2,
    "segment": 70,
    "ms": 2064806,
-   "speaker": "Speaker D",
+   "speaker": "Jed Watson",
    "old": "select",
    "new": "Select",
    "source": "model-knowledge",
@@ -223,56 +342,148 @@
    "lane": "sounds-alike",
    "segmentBefore": "I'm a massive fan. I actually just switched, um I've got a PR that I opened last night for React select switching from glam to emotion. Cause I've been using it on everything and I love it. It's so good.",
    "overCorrection": null
-  }
- ],
- "rejected": [
-  {
-   "chunk": 0,
-   "segment": 21,
-   "ms": 327130,
-   "speaker": "Michael Jackson",
-   "old": "Think Mill.",
-   "new": "Thinkmill.",
-   "source": "model-knowledge",
-   "reason": "Jed Watson's Sydney consultancy is Thinkmill, split by the recogniser.",
-   "confidence": 0.85,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
-  },
-  {
-   "chunk": 1,
-   "segment": 54,
-   "ms": 1474060,
-   "speaker": "Speaker D",
-   "old": "6 to 5",
-   "new": "6to5",
-   "source": "model-knowledge",
-   "reason": "6to5 was Babel's original name; the recogniser split it.",
-   "confidence": 0.65,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "changes the word count (3 -> 1) without seed or notes evidence or low-confidence words"
   },
   {
    "chunk": 2,
-   "segment": 68,
-   "ms": 1995830,
-   "speaker": "Speaker B",
-   "old": "Glamour for this",
-   "new": "glamor for this",
+   "segment": 75,
+   "ms": 2316840,
+   "speaker": "James Long",
+   "old": "Glamour, I",
+   "new": "glamor, I",
    "source": "model-knowledge",
    "reason": "The CSS-in-JS library is spelled glamor.",
    "confidence": 0.7,
    "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
+   "status": "applied",
+   "at": 3,
+   "replaced": [
+    "Glamour,",
+    "I"
+   ],
+   "tokens": [
+    "glamor,",
+    "I"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, oh, exactly. Glamour, I think you said- did you say glam or glamorous?",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour,"
+    ],
+    "newWords": [
+     "glamor,"
+    ],
+    "soundsAlike": true
+   }
   },
+  {
+   "chunk": 2,
+   "segment": 76,
+   "ms": 2331714,
+   "speaker": "Jed Watson",
+   "old": "Glamour was",
+   "new": "glamor was",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 38,
+   "replaced": [
+    "Glamour",
+    "was"
+   ],
+   "tokens": [
+    "glamor",
+    "was"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "I actually said glam. I kind of work full-time on a UI library and it's using styled-components. I have a lot of opinions on all of these, but I've been following the whole CSS-in-JS things for years and Glamour was my first one I saw. I was like, man, I really like this. I feel like this just gets it right. And then Sunil came out with Glam and I was just in love. It was so small and so fast. And is now so unsupported.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 78,
+   "ms": 2370906,
+   "speaker": "Jed Watson",
+   "old": "to Glamour,",
+   "new": "to glamor,",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 72,
+   "replaced": [
+    "to",
+    "Glamour,"
+   ],
+   "tokens": [
+    "to",
+    "glamor,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, but it really feels like Emotion is kind of the successor to that. And I was digging around and found Emotion Next last night, which is- I felt very, very early adopter because it's got about 25 stars, but it's, um, right in the credits it says it's heavily inspired by Glam, and it seems like even like an experimental kind of next generation almost doing to Emotion what Glam did to Glamour, where it just pulls it apart and goes straight back to basics and makes it all composable.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour,"
+    ],
+    "newWords": [
+     "glamor,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 2382983,
+   "speaker": "James Long",
+   "old": "use Glamour for",
+   "new": "use glamor for",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library is spelled glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 33,
+   "replaced": [
+    "use",
+    "Glamour",
+    "for"
+   ],
+   "tokens": [
+    "use",
+    "glamor",
+    "for"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Cool. Yeah, I'll definitely have to check out, um, Emotion. But yeah, I mean, basically, just, just to go back to the- like, I've learned a lot about all this. Like, and I use Glamour for styling, I use, I use React Virtualized, I use Redux very, very, very sparingly, shall we say. Um, I just put like some very basic stuff that's just obviously global Um, I use Victory for the charts and that's about it. The other stuff, I, I like to build things my own, myself, to be honest. I've been doing this in a very web development-y way. Like, um, you were Jed, Jed, you were kind of talking about, does a desktop make a whole lot of a difference? Um, I haven't, the only big difference is like storage. Like I'm using SQLite and I'm using the backend is where a lot of these questions are a lot harder and I had to figure out a lot of stuff there. But for the frontend, uh, I've pretty much just been doing it like a normal web app.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
   {
    "chunk": 2,
    "segment": 68,
    "ms": 1995830,
-   "speaker": "Speaker B",
+   "speaker": "James Long",
    "old": "3.1,",
    "new": "threepointone,",
    "source": "model-knowledge",
@@ -281,76 +492,6 @@
    "model": "claude-opus-5-5",
    "status": "rejected",
    "why": "model-knowledge below 0.9 confidence (0.6)"
-  },
-  {
-   "chunk": 2,
-   "segment": 68,
-   "ms": 1995830,
-   "speaker": "Speaker B",
-   "old": "of Glamour says",
-   "new": "of glamor says",
-   "source": "model-knowledge",
-   "reason": "The CSS-in-JS library is spelled glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 75,
-   "ms": 2314250,
-   "speaker": "Speaker B",
-   "old": "Glamour, I",
-   "new": "glamor, I",
-   "source": "model-knowledge",
-   "reason": "The CSS-in-JS library is spelled glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 76,
-   "ms": 2320790,
-   "speaker": "Speaker D",
-   "old": "Glamour was",
-   "new": "glamor was",
-   "source": "model-knowledge",
-   "reason": "The CSS-in-JS library is spelled glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 78,
-   "ms": 2348470,
-   "speaker": "Speaker D",
-   "old": "to Glamour,",
-   "new": "to glamor,",
-   "source": "model-knowledge",
-   "reason": "The CSS-in-JS library is spelled glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 79,
-   "ms": 2375790,
-   "speaker": "Speaker B",
-   "old": "use Glamour for",
-   "new": "use glamor for",
-   "source": "model-knowledge",
-   "reason": "The CSS-in-JS library is spelled glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
   }
  ],
  "listens": [
@@ -369,7 +510,7 @@
    "segment": 56,
    "ms": 1621210,
    "time": "00:27:01",
-   "speaker": "Speaker B",
+   "speaker": "James Long",
    "words": "I do use componentDidMount",
    "note": "Likely componentDidCatch, given the top-level error boundary. Verify the audio.",
    "model": "claude-opus-5-5"
@@ -379,7 +520,7 @@
    "segment": 45,
    "ms": 1237450,
    "time": "00:20:37",
-   "speaker": "Speaker B",
+   "speaker": "James Long",
    "words": "JWL scripts",
    "note": "Possibly James Long's custom react-scripts fork (e.g. a jlongster-named package). Confirm the spelling.",
    "model": "claude-opus-5-5"
@@ -389,7 +530,7 @@
    "segment": 78,
    "ms": 2354153,
    "time": "00:39:14",
-   "speaker": "Speaker D",
+   "speaker": "Jed Watson",
    "words": "Emotion Next",
    "note": "Unclear project name; it could be a specific repo name.",
    "model": "claude-opus-5-5"
@@ -399,7 +540,7 @@
    "segment": 89,
    "ms": 2941220,
    "time": "00:49:01",
-   "speaker": "Speaker B",
+   "speaker": "James Long",
    "words": "BetterSqlite",
    "note": "Likely the npm library better-sqlite3; confirm the spoken name before changing the spelling.",
    "model": "claude-opus-5-5"
@@ -409,18 +550,24 @@
    "segment": 100,
    "ms": 3356042,
    "time": "00:55:56",
-   "speaker": "Speaker D",
+   "speaker": "Jed Watson",
    "words": "bolt-pkg.com",
    "note": "Bolt monorepo tool domain; verify that the spoken domain is correct (bolt-pkg).",
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:33:42.206Z",
+ "createdAt": "2026-11-30T18:29:11.992Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "ab3aff1f35d7efc2141a369710e7693a857c2eff5d0dc963056aac0930f132ad",
+  "from": "proposals",
+  "originalCostUsd": 0.2064,
+  "originalCreatedAt": "2026-11-30T16:33:39.995Z"
  }
 }

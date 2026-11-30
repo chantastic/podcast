@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "827ac323c3e7ab01e331070ce73414316688414c4b0bb074f0702d2796810164",
+ "cacheKey": "a34ccd5f16ed8990373158caf0c3b7a19730749ac097ce0e6a7eb5eab2730cc3",
  "seeds": [
   "Michael Jackson",
   "David Khourshid",
@@ -41,17 +41,17 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 14774,
-  "outputTokens": 1567,
-  "usd": 0.0904,
-  "basis": "observed (10 runs)"
+  "outputTokens": 1774,
+  "usd": 0.0946,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 19642,
-  "output": 1264,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1038,
- "runMs": 27879,
+ "costUsd": 0,
+ "runMs": 3074,
  "calls": [
   {
    "chunk": 0,
@@ -126,6 +126,38 @@
     ],
     "soundsAlike": true
    }
+  },
+  {
+   "chunk": 2,
+   "segment": 73,
+   "ms": 1948624,
+   "speaker": "David Khourshid",
+   "old": "MobXState tree.",
+   "new": "MobX-State-Tree.",
+   "source": "model-knowledge",
+   "reason": "The library MobX-State-Tree was split and run together by the recogniser.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 150,
+   "replaced": [
+    "MobXState",
+    "tree."
+   ],
+   "tokens": [
+    "MobX-State-Tree."
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Right, right. And actually, I I encourage it. XState is not really a replacement for Redux or MobX since it doesn't try to manage your entire state. It it's just a pure function that you say, here's my current state and here's the action that just happened. What's the next state? That's the only thing it answers. And uh so I actually really appreciate, you know, what Redux has done for the JavaScript community because Redux, you know, whether people realize it or not, is sort of a just a grand intro to state machines because it essentially is a state machine. It's sort of an infinite state machine where you don't know what state might come out, but you know it's at least going to be deterministic. Um, but all of those switch statements that you make in your Redux reducers, or, you know, maybe you're doing that in MobXState tree. Um, all of those switch statements could be modeled as finite state machines, because obviously with a switch statement there's only a finite number of states and you're responding to a finite number of actions. And so that's exactly what a state machine is. The problem is you can't state- you, you can't take a switch statement and extract all of those case conditions and have it output into a nice JSON object.",
+   "overCorrection": {
+    "oldWords": [
+     "MobXState"
+    ],
+    "newWords": [
+     "MobX-State-Tree."
+    ],
+    "soundsAlike": true
+   }
   }
  ],
  "rejected": [
@@ -155,21 +187,7 @@
    "confidence": 0.6,
    "model": "claude-opus-5-5",
    "status": "rejected",
-   "why": "changes the word count (3 -> 1) without seed or notes evidence or low-confidence words"
-  },
-  {
-   "chunk": 2,
-   "segment": 73,
-   "ms": 1897330,
-   "speaker": "David Khourshid",
-   "old": "MobXState tree.",
-   "new": "MobX-State-Tree.",
-   "source": "model-knowledge",
-   "reason": "The library MobX-State-Tree was split and run together by the recogniser.",
-   "confidence": 0.8,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+   "why": "model-knowledge below 0.9 confidence (0.6)"
   }
  ],
  "listens": [
@@ -204,12 +222,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:31:07.119Z",
+ "createdAt": "2026-11-30T18:28:11.791Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "36794d4c5d7c26bfeeb4dc30d79ddf10c747fa5b68491348853612cdc7e12cf9",
+  "from": "proposals",
+  "originalCostUsd": 0.1038,
+  "originalCreatedAt": "2026-11-30T16:31:04.810Z"
  }
 }

@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "994f3171e8b4cb2e1808a8b42407bebd149ada02a8925bc63d6e9ec8d7f42dca",
+ "cacheKey": "e11000a3917427be098ed76730e467bcf01b89a56018169a3d34173feb371f66",
  "seeds": [
   "Michael Jackson",
   "Nicolas Gallagher",
@@ -40,17 +40,17 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 15434,
-  "outputTokens": 1533,
-  "usd": 0.0924,
-  "basis": "observed (6 runs)"
+  "outputTokens": 1854,
+  "usd": 0.0988,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 20983,
-  "output": 3255,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.149,
- "runMs": 50065,
+ "costUsd": 0,
+ "runMs": 2717,
  "calls": [
   {
    "chunk": 0,
@@ -187,6 +187,312 @@
    }
   },
   {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1305767,
+   "speaker": "Michael Jackson",
+   "old": "when is Glamour gonna",
+   "new": "when is Glamor gonna",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 78,
+   "replaced": [
+    "when",
+    "is",
+    "Glamour",
+    "gonna"
+   ],
+   "tokens": [
+    "when",
+    "is",
+    "glamor",
+    "gonna"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So so I recently, I recently, uh, I I tweeted something, I suggested something, and uh you DM'd me and said, oh, if if if that happens, then I couldn't do what I need to do with React Native Web. So I I suggested Oh, I think it was a couple of months ago on Twitter, I suggested to Dan Abramov, I said, hey, when is— uh, golly, Sunil's— um, thing, Glamour. Yeah. I said, when is, when is Glamour gonna be the default for the style prop? Right. Because it seems like- so the style prop, first of all, I think is is a is a wonderful API. It's a great API. Um, you and Leland have convinced me uh primarily of of of that fact. And so I've just been using the style prop and recommending the style prop and really trying to help people understand that the style prop is is is a pretty great API when it comes to here is how to style something. And so I I look at, you know, the Glamour project and I think, well, the Glamour project, you know, Sunil chose to use this CSS prop, which, uh which he's able to, you know, he sort of claimed that and said, okay, if you use the CSS prop, uh that means you're using the Glamour uh API and, and he's built things like um You know, I think he's got like media queries and I think he's even got support for hover and stuff like that in the Glamour API. And so I thought, well, that's all stuff that, you know, the style prop is lacking. So why don't we just, you know, make Glamour the default behavior for the new style prop? And then uh it was just a just a thought that I thought, hey, maybe, maybe that's a maybe that's a step forward, you know? And then you DM'd me and you said, well, you know, if that were the case, if we were to use Glamour, you know, for for for doing the style prop, then I would not actually be able to build something like React Native Web. So I I didn't fully understand that at the time. Maybe uh maybe you could help me understand how you're using or how you built the styling aspect of React Native Web and why that would make it difficult or impossible for you to do what you need to do.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1334642,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour project and",
+   "new": "the Glamor project and",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 178,
+   "replaced": [
+    "the",
+    "Glamour",
+    "project",
+    "and"
+   ],
+   "tokens": [
+    "the",
+    "glamor",
+    "project",
+    "and"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So so I recently, I recently, uh, I I tweeted something, I suggested something, and uh you DM'd me and said, oh, if if if that happens, then I couldn't do what I need to do with React Native Web. So I I suggested Oh, I think it was a couple of months ago on Twitter, I suggested to Dan Abramov, I said, hey, when is— uh, golly, Sunil's— um, thing, Glamour. Yeah. I said, when is, when is glamor gonna be the default for the style prop? Right. Because it seems like- so the style prop, first of all, I think is is a is a wonderful API. It's a great API. Um, you and Leland have convinced me uh primarily of of of that fact. And so I've just been using the style prop and recommending the style prop and really trying to help people understand that the style prop is is is a pretty great API when it comes to here is how to style something. And so I I look at, you know, the Glamour project and I think, well, the Glamour project, you know, Sunil chose to use this CSS prop, which, uh which he's able to, you know, he sort of claimed that and said, okay, if you use the CSS prop, uh that means you're using the Glamour uh API and, and he's built things like um You know, I think he's got like media queries and I think he's even got support for hover and stuff like that in the Glamour API. And so I thought, well, that's all stuff that, you know, the style prop is lacking. So why don't we just, you know, make Glamour the default behavior for the new style prop? And then uh it was just a just a thought that I thought, hey, maybe, maybe that's a maybe that's a step forward, you know? And then you DM'd me and you said, well, you know, if that were the case, if we were to use Glamour, you know, for for for doing the style prop, then I would not actually be able to build something like React Native Web. So I I didn't fully understand that at the time. Maybe uh maybe you could help me understand how you're using or how you built the styling aspect of React Native Web and why that would make it difficult or impossible for you to do what you need to do.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1336284,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour project, you",
+   "new": "the Glamor project, you",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 185,
+   "replaced": [
+    "the",
+    "Glamour",
+    "project,",
+    "you"
+   ],
+   "tokens": [
+    "the",
+    "glamor",
+    "project,",
+    "you"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So so I recently, I recently, uh, I I tweeted something, I suggested something, and uh you DM'd me and said, oh, if if if that happens, then I couldn't do what I need to do with React Native Web. So I I suggested Oh, I think it was a couple of months ago on Twitter, I suggested to Dan Abramov, I said, hey, when is— uh, golly, Sunil's— um, thing, Glamour. Yeah. I said, when is, when is glamor gonna be the default for the style prop? Right. Because it seems like- so the style prop, first of all, I think is is a is a wonderful API. It's a great API. Um, you and Leland have convinced me uh primarily of of of that fact. And so I've just been using the style prop and recommending the style prop and really trying to help people understand that the style prop is is is a pretty great API when it comes to here is how to style something. And so I I look at, you know, the glamor project and I think, well, the Glamour project, you know, Sunil chose to use this CSS prop, which, uh which he's able to, you know, he sort of claimed that and said, okay, if you use the CSS prop, uh that means you're using the Glamour uh API and, and he's built things like um You know, I think he's got like media queries and I think he's even got support for hover and stuff like that in the Glamour API. And so I thought, well, that's all stuff that, you know, the style prop is lacking. So why don't we just, you know, make Glamour the default behavior for the new style prop? And then uh it was just a just a thought that I thought, hey, maybe, maybe that's a maybe that's a step forward, you know? And then you DM'd me and you said, well, you know, if that were the case, if we were to use Glamour, you know, for for for doing the style prop, then I would not actually be able to build something like React Native Web. So I I didn't fully understand that at the time. Maybe uh maybe you could help me understand how you're using or how you built the styling aspect of React Native Web and why that would make it difficult or impossible for you to do what you need to do.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1348220,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour uh API",
+   "new": "the Glamor uh API",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 224,
+   "replaced": [
+    "the",
+    "Glamour",
+    "uh",
+    "API"
+   ],
+   "tokens": [
+    "the",
+    "glamor",
+    "uh",
+    "API"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So so I recently, I recently, uh, I I tweeted something, I suggested something, and uh you DM'd me and said, oh, if if if that happens, then I couldn't do what I need to do with React Native Web. So I I suggested Oh, I think it was a couple of months ago on Twitter, I suggested to Dan Abramov, I said, hey, when is— uh, golly, Sunil's— um, thing, Glamour. Yeah. I said, when is, when is glamor gonna be the default for the style prop? Right. Because it seems like- so the style prop, first of all, I think is is a is a wonderful API. It's a great API. Um, you and Leland have convinced me uh primarily of of of that fact. And so I've just been using the style prop and recommending the style prop and really trying to help people understand that the style prop is is is a pretty great API when it comes to here is how to style something. And so I I look at, you know, the glamor project and I think, well, the glamor project, you know, Sunil chose to use this CSS prop, which, uh which he's able to, you know, he sort of claimed that and said, okay, if you use the CSS prop, uh that means you're using the Glamour uh API and, and he's built things like um You know, I think he's got like media queries and I think he's even got support for hover and stuff like that in the Glamour API. And so I thought, well, that's all stuff that, you know, the style prop is lacking. So why don't we just, you know, make Glamour the default behavior for the new style prop? And then uh it was just a just a thought that I thought, hey, maybe, maybe that's a maybe that's a step forward, you know? And then you DM'd me and you said, well, you know, if that were the case, if we were to use Glamour, you know, for for for doing the style prop, then I would not actually be able to build something like React Native Web. So I I didn't fully understand that at the time. Maybe uh maybe you could help me understand how you're using or how you built the styling aspect of React Native Web and why that would make it difficult or impossible for you to do what you need to do.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1358114,
+   "speaker": "Michael Jackson",
+   "old": "the Glamour API.",
+   "new": "the Glamor API.",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 258,
+   "replaced": [
+    "the",
+    "Glamour",
+    "API."
+   ],
+   "tokens": [
+    "the",
+    "glamor",
+    "API."
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So so I recently, I recently, uh, I I tweeted something, I suggested something, and uh you DM'd me and said, oh, if if if that happens, then I couldn't do what I need to do with React Native Web. So I I suggested Oh, I think it was a couple of months ago on Twitter, I suggested to Dan Abramov, I said, hey, when is— uh, golly, Sunil's— um, thing, Glamour. Yeah. I said, when is, when is glamor gonna be the default for the style prop? Right. Because it seems like- so the style prop, first of all, I think is is a is a wonderful API. It's a great API. Um, you and Leland have convinced me uh primarily of of of that fact. And so I've just been using the style prop and recommending the style prop and really trying to help people understand that the style prop is is is a pretty great API when it comes to here is how to style something. And so I I look at, you know, the glamor project and I think, well, the glamor project, you know, Sunil chose to use this CSS prop, which, uh which he's able to, you know, he sort of claimed that and said, okay, if you use the CSS prop, uh that means you're using the glamor uh API and, and he's built things like um You know, I think he's got like media queries and I think he's even got support for hover and stuff like that in the Glamour API. And so I thought, well, that's all stuff that, you know, the style prop is lacking. So why don't we just, you know, make Glamour the default behavior for the new style prop? And then uh it was just a just a thought that I thought, hey, maybe, maybe that's a maybe that's a step forward, you know? And then you DM'd me and you said, well, you know, if that were the case, if we were to use Glamour, you know, for for for doing the style prop, then I would not actually be able to build something like React Native Web. So I I didn't fully understand that at the time. Maybe uh maybe you could help me understand how you're using or how you built the styling aspect of React Native Web and why that would make it difficult or impossible for you to do what you need to do.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1364730,
+   "speaker": "Michael Jackson",
+   "old": "make Glamour the",
+   "new": "make Glamor the",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 284,
+   "replaced": [
+    "make",
+    "Glamour",
+    "the"
+   ],
+   "tokens": [
+    "make",
+    "glamor",
+    "the"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So so I recently, I recently, uh, I I tweeted something, I suggested something, and uh you DM'd me and said, oh, if if if that happens, then I couldn't do what I need to do with React Native Web. So I I suggested Oh, I think it was a couple of months ago on Twitter, I suggested to Dan Abramov, I said, hey, when is— uh, golly, Sunil's— um, thing, Glamour. Yeah. I said, when is, when is glamor gonna be the default for the style prop? Right. Because it seems like- so the style prop, first of all, I think is is a is a wonderful API. It's a great API. Um, you and Leland have convinced me uh primarily of of of that fact. And so I've just been using the style prop and recommending the style prop and really trying to help people understand that the style prop is is is a pretty great API when it comes to here is how to style something. And so I I look at, you know, the glamor project and I think, well, the glamor project, you know, Sunil chose to use this CSS prop, which, uh which he's able to, you know, he sort of claimed that and said, okay, if you use the CSS prop, uh that means you're using the glamor uh API and, and he's built things like um You know, I think he's got like media queries and I think he's even got support for hover and stuff like that in the glamor API. And so I thought, well, that's all stuff that, you know, the style prop is lacking. So why don't we just, you know, make Glamour the default behavior for the new style prop? And then uh it was just a just a thought that I thought, hey, maybe, maybe that's a maybe that's a step forward, you know? And then you DM'd me and you said, well, you know, if that were the case, if we were to use Glamour, you know, for for for doing the style prop, then I would not actually be able to build something like React Native Web. So I I didn't fully understand that at the time. Maybe uh maybe you could help me understand how you're using or how you built the styling aspect of React Native Web and why that would make it difficult or impossible for you to do what you need to do.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1380278,
+   "speaker": "Michael Jackson",
+   "old": "use Glamour,",
+   "new": "use Glamor,",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 339,
+   "replaced": [
+    "use",
+    "Glamour,"
+   ],
+   "tokens": [
+    "use",
+    "glamor,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So so I recently, I recently, uh, I I tweeted something, I suggested something, and uh you DM'd me and said, oh, if if if that happens, then I couldn't do what I need to do with React Native Web. So I I suggested Oh, I think it was a couple of months ago on Twitter, I suggested to Dan Abramov, I said, hey, when is— uh, golly, Sunil's— um, thing, Glamour. Yeah. I said, when is, when is glamor gonna be the default for the style prop? Right. Because it seems like- so the style prop, first of all, I think is is a is a wonderful API. It's a great API. Um, you and Leland have convinced me uh primarily of of of that fact. And so I've just been using the style prop and recommending the style prop and really trying to help people understand that the style prop is is is a pretty great API when it comes to here is how to style something. And so I I look at, you know, the glamor project and I think, well, the glamor project, you know, Sunil chose to use this CSS prop, which, uh which he's able to, you know, he sort of claimed that and said, okay, if you use the CSS prop, uh that means you're using the glamor uh API and, and he's built things like um You know, I think he's got like media queries and I think he's even got support for hover and stuff like that in the glamor API. And so I thought, well, that's all stuff that, you know, the style prop is lacking. So why don't we just, you know, make glamor the default behavior for the new style prop? And then uh it was just a just a thought that I thought, hey, maybe, maybe that's a maybe that's a step forward, you know? And then you DM'd me and you said, well, you know, if that were the case, if we were to use Glamour, you know, for for for doing the style prop, then I would not actually be able to build something like React Native Web. So I I didn't fully understand that at the time. Maybe uh maybe you could help me understand how you're using or how you built the styling aspect of React Native Web and why that would make it difficult or impossible for you to do what you need to do.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour,"
+    ],
+    "newWords": [
+     "glamor,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 35,
+   "ms": 1571213,
+   "speaker": "Nicolas Gallagher",
+   "old": "Glamour",
+   "new": "Glamor",
+   "source": "model-knowledge",
+   "reason": "Library name is glamor.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "Glamour"
+   ],
+   "tokens": [
+    "glamor"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, I don't want to leave the implication that Glamour is about abstraction. I just mean that if you add No, no, no, no,",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 39,
+   "ms": 1720700,
+   "speaker": "Nicolas Gallagher",
+   "old": "React ⟦XP⟧",
+   "new": "ReactXP",
+   "source": "model-knowledge",
+   "reason": "Microsoft's cross-platform library is named ReactXP.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 62,
+   "replaced": [
+    "React",
+    "XP"
+   ],
+   "tokens": [
+    "ReactXP"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. So, uh, starting with React Primitives first. Um, so at the moment, React Primitives is, uh, basically an interface sitting on top of React Native and React Native for Web that tries to provide you with a very small subset of what they export and of a reimagining of the touchable APIs. I think it probably has similar problems to what React XP has, which is that when you decide to create a different API, you are no longer compatible with the rest of the React Native ecosystem. But something along those lines, you know, the idea of defining a smaller subset of the React Native API and making that the core that everything else is built on. I think that that's kind of what I meant by React platform. And the reason I think that that's important is that I think uh the React DOM ecosystem doesn't have a foundation upon which um everything else is built. So in React Native, if you install a React Native package, everything's using the same style library. Well, let's just say, you know, pretty much everything is using the same style library, has access to the same um APIs for doing things, you know, like measurement, layout, that kind of thing. And so that means that everything can kind of like interoperate on this um quite broad level. And the reason that I think the stylesheet aspect is so important is because when you think about styling in React apps, and this is true for the web as well, and this is why I think the React DOM or the React web ecosystem has so many problems, is that you have 3 ways that you can style an element. First is statically, so in HTML that would be your CSS file. In React Native it's StyleSheet.create. The other is what people call dynamic. So on uh if you're writing HTML, that would be inline styles. So you can respond to like a change at runtime. And in React, it would be an object in your render function that gets passed to style. And then the third is the kind of the escape hatch. So in React DOM, that would be you do findDOMNode.style.opacity, and then you change that. You change that property without calling React, without going into the more expensive React reconciliation process. And in React Native, it's uh setNativeProps, and you can pass in more than just style. And so when you realize that you have these 3 places that you need to uh be able to do styling, one, you know, the first one is like cacheable and very fast, the middle one is kind of, I don't know, maybe you've got like a checkbox and you want to change the color, and the last one is for like high-performance styles like running an animation or something. So being able to finding a solution that works for all 3 is actually quite tricky. And React Native and Svelte create that thing of uh bringing style into the framework and not using it as a separate library that you bolt onto something else allows them to solve all three of those problems and allows me to solve them on the web as well, even though the implementation is radically different. Um so I think that one, I think that if you come to that realization or if you uh agree with my analysis of that situation, then uh then you start thinking that the the React platform, so to speak, has to include um styling built built in. And I think the React Native one has proven that it can basically do everything that you you need. Um whereas the ones that are designed only for the web, you can't really bring them back to native, or they— uh if they pitch themselves as allowing you the full expressiveness of CSS, you know, when you read that, you should also understand that it also means you're buying into all of the problems that come from having full opaqueness with CSS. So going back to what I said at the very beginning, I'm just- as the more and more I keep digging into these problems and trying to understand how all these things fit together, the more I'm impressed with the things that StyleSheet and React Native got right and how how great a core foundation that is to to kind of try and push these ideas further and further.",
+   "overCorrection": null
+  },
+  {
    "chunk": 2,
    "segment": 40,
    "ms": 1963560,
@@ -264,118 +570,6 @@
   },
   {
    "chunk": 1,
-   "segment": 32,
-   "ms": 1280120,
-   "speaker": "Michael Jackson",
-   "old": "when is Glamour gonna",
-   "new": "when is Glamor gonna",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
-   "segment": 32,
-   "ms": 1280120,
-   "speaker": "Michael Jackson",
-   "old": "the Glamour project and",
-   "new": "the Glamor project and",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
-   "segment": 32,
-   "ms": 1280120,
-   "speaker": "Michael Jackson",
-   "old": "the Glamour project, you",
-   "new": "the Glamor project, you",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
-   "segment": 32,
-   "ms": 1280120,
-   "speaker": "Michael Jackson",
-   "old": "the Glamour uh API",
-   "new": "the Glamor uh API",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
-   "segment": 32,
-   "ms": 1280120,
-   "speaker": "Michael Jackson",
-   "old": "the Glamour API.",
-   "new": "the Glamor API.",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
-   "segment": 32,
-   "ms": 1280120,
-   "speaker": "Michael Jackson",
-   "old": "make Glamour the",
-   "new": "make Glamor the",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
-   "segment": 32,
-   "ms": 1280120,
-   "speaker": "Michael Jackson",
-   "old": "use Glamour,",
-   "new": "use Glamor,",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
-   "segment": 35,
-   "ms": 1569334,
-   "speaker": "Nicolas Gallagher",
-   "old": "Glamour",
-   "new": "Glamor",
-   "source": "model-knowledge",
-   "reason": "Library name is glamor.",
-   "confidence": 0.7,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 1,
    "segment": 33,
    "ms": 1401800,
    "speaker": "Nicolas Gallagher",
@@ -387,20 +581,6 @@
    "model": "claude-opus-5-5",
    "status": "rejected",
    "why": "model-knowledge below 0.9 confidence (0.7)"
-  },
-  {
-   "chunk": 2,
-   "segment": 39,
-   "ms": 1695930,
-   "speaker": "Nicolas Gallagher",
-   "old": "React ⟦XP⟧",
-   "new": "ReactXP",
-   "source": "model-knowledge",
-   "reason": "Microsoft's cross-platform library is named ReactXP.",
-   "confidence": 0.8,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
   },
   {
    "chunk": 2,
@@ -469,12 +649,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:26:58.614Z",
+ "createdAt": "2026-11-30T18:26:11.478Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "778cd4d0ee88c123d4f3f109c130e98cb4dbe500a39aa77a04d936758b85d464",
+  "from": "proposals",
+  "originalCostUsd": 0.149,
+  "originalCreatedAt": "2026-11-30T16:26:56.436Z"
  }
 }

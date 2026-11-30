@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "0144558b53c7fd0934102fd3d6bdfd8cf2cae560667560d6dfa7a00c765bd4bf",
+ "cacheKey": "73e08809980a79ef55edaded8171abc930c5e91ae3d8e9fd591d754775ddc184",
  "seeds": [
   "Michael Jackson",
   "Jared Palmer",
@@ -42,18 +42,18 @@
  "evidence": "Title: 2: Razzle, After.js, and Formik with Jared Palmer\n\nEpisode notes:\nIn this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.\nFeaturing\nJared Palmer — Twitter , GitHub , Website\nMichael Jackson — Twitter , GitHub , Website\nLinks\nRazzle - Create server-rendered universal JavaScript applications with no configuration ✨\nafter.js - If Next.js and React Router had a baby...\nFormik - Build forms in React, without the tears 😭\nReason ML\n\nDescription:\nIn this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.",
  "estimate": {
   "chunks": 3,
-  "inputTokens": 14796,
-  "outputTokens": 1662,
-  "usd": 0.0924,
-  "basis": "observed (7 runs)"
+  "inputTokens": 14914,
+  "outputTokens": 1791,
+  "usd": 0.0955,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 21553,
-  "output": 1119,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1086,
- "runMs": 26314,
+ "costUsd": 0,
+ "runMs": 3113,
  "calls": [
   {
    "chunk": 0,
@@ -176,7 +176,7 @@
    "segment": 55,
    "ms": 905162,
    "time": "00:15:05",
-   "speaker": "Speaker B",
+   "speaker": "Michael Jackson",
    "words": "Vijay",
    "note": "Low-confidence name credited with coining 'developer experience'; could not verify the intended person.",
    "model": "claude-opus-5-5"
@@ -206,7 +206,7 @@
    "segment": 99,
    "ms": 1438940,
    "time": "00:23:58",
-   "speaker": "Speaker B",
+   "speaker": "Michael Jackson",
    "words": "React Functions",
    "note": "Jared's library is named react-fns; check whether the speaker said 'React Fns' or 'React Functions'.",
    "model": "claude-opus-5-5"
@@ -226,18 +226,24 @@
    "segment": 121,
    "ms": 1728786,
    "time": "00:28:48",
-   "speaker": "Speaker B",
+   "speaker": "Michael Jackson",
    "words": "React broadcast API",
    "note": "Likely refers to Michael Jackson's 'react-broadcast' library; casing fine as is.",
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:27:57.203Z",
+ "createdAt": "2026-11-30T18:26:42.065Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "4139dfdc3e3805cc8f449407f9194e98fccc09df8346a8cdd119d1931a2736e8",
+  "from": "proposals",
+  "originalCostUsd": 0.1086,
+  "originalCreatedAt": "2026-11-30T16:27:54.911Z"
  }
 }

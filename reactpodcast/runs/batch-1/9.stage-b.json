@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "70661917da887f9d651124f3e9790822755d07aa16165e0d66346eb5441f3097",
+ "cacheKey": "6d749a78bffb9fb4d5a3ec2cad4bd25b50797c2fcfb3fa7c06a25f3c0a01c661",
  "seeds": [
   "Michael Jackson",
   "Kye Hohenberger",
@@ -40,17 +40,17 @@
  "estimate": {
   "chunks": 4,
   "inputTokens": 23197,
-  "outputTokens": 2583,
-  "usd": 0.1444,
-  "basis": "observed (14 runs)"
+  "outputTokens": 2786,
+  "usd": 0.1485,
+  "basis": "observed (16 runs)"
  },
  "usage": {
-  "input": 31533,
-  "output": 3667,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1995,
- "runMs": 56324,
+ "costUsd": 0,
+ "runMs": 3752,
  "calls": [
   {
    "chunk": 0,
@@ -327,6 +327,292 @@
   },
   {
    "chunk": 1,
+   "segment": 43,
+   "ms": 1223117,
+   "speaker": "Kye Hohenberger",
+   "old": "through Stylus at",
+   "new": "through Stylis at",
+   "source": "notes",
+   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 70,
+   "replaced": [
+    "through",
+    "Stylus",
+    "at"
+   ],
+   "tokens": [
+    "through",
+    "stylis",
+    "at"
+   ],
+   "segmentBefore": "Emotion originally was optimized for handling interpolations in a template literal. So, um, you know, you- when you- a template literal is just a function call and you have an array of strings and the rest of the arguments are your values that you put in the dollar sign curly braces. Originally what we would do, and Sunil thought of this, was you would just- in order to run that through Stylus at build time, Stylus can't understand like random CSS template literals, so he just put placeholders in their place that look like valid CSS values. And then from there, you can give that to Stylus. Stylus can parse it all at build time, and then you come out with like uh statically generated CSS sheets. Like, it just works, and it uses CSS variables as the placeholders. So when you change the CSS variable value, it just changes that. So the idea is still based around that. We don't use CSS variables right now because of the browser support. We kind of moved towards, um, just doing it all at runtime. And we were doing this- the way I was doing this, I was just beating myself up, just coding and coding and coding about optimize- optimizing all these styles and doing it with objects and stuff. And around Emotion 8, uh, Mitchell was like, why don't we just use strings? And, uh, we can optimize like crazy because the caching will be based on strings and not objects and all this stuff. So once that aha moment happened, like, why are we beating ourselves up? We can remove so much code by just changing objects to strings and then just basing everything on strings. So we did that, and then he pointed out that we could use Stylus, which is what styled-components is using to parse the styles at runtime. And I was like, there's no way, it's, it's huge. And he's like, no, it's only 3 kilobytes, it's very, very fast. It's basically just a switch statement. Uh, it's pretty neat. And so these things combined, and then to add that on top, we were using the insert, uh, the CSS uh OM insert rule to directly insert these styles into the memory representation of a stylesheet, not writing to the DOM at all. And all of these things combined to make it very, very fast, uh, just one little thing after another.",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus"
+    ],
+    "newWords": [
+     "stylis"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1224443,
+   "speaker": "Kye Hohenberger",
+   "old": "time, Stylus can't",
+   "new": "time, Stylis can't",
+   "source": "notes",
+   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 74,
+   "replaced": [
+    "time,",
+    "Stylus",
+    "can't"
+   ],
+   "tokens": [
+    "time,",
+    "stylis",
+    "can't"
+   ],
+   "segmentBefore": "Emotion originally was optimized for handling interpolations in a template literal. So, um, you know, you- when you- a template literal is just a function call and you have an array of strings and the rest of the arguments are your values that you put in the dollar sign curly braces. Originally what we would do, and Sunil thought of this, was you would just- in order to run that through stylis at build time, Stylus can't understand like random CSS template literals, so he just put placeholders in their place that look like valid CSS values. And then from there, you can give that to Stylus. Stylus can parse it all at build time, and then you come out with like uh statically generated CSS sheets. Like, it just works, and it uses CSS variables as the placeholders. So when you change the CSS variable value, it just changes that. So the idea is still based around that. We don't use CSS variables right now because of the browser support. We kind of moved towards, um, just doing it all at runtime. And we were doing this- the way I was doing this, I was just beating myself up, just coding and coding and coding about optimize- optimizing all these styles and doing it with objects and stuff. And around Emotion 8, uh, Mitchell was like, why don't we just use strings? And, uh, we can optimize like crazy because the caching will be based on strings and not objects and all this stuff. So once that aha moment happened, like, why are we beating ourselves up? We can remove so much code by just changing objects to strings and then just basing everything on strings. So we did that, and then he pointed out that we could use Stylus, which is what styled-components is using to parse the styles at runtime. And I was like, there's no way, it's, it's huge. And he's like, no, it's only 3 kilobytes, it's very, very fast. It's basically just a switch statement. Uh, it's pretty neat. And so these things combined, and then to add that on top, we were using the insert, uh, the CSS uh OM insert rule to directly insert these styles into the memory representation of a stylesheet, not writing to the DOM at all. And all of these things combined to make it very, very fast, uh, just one little thing after another.",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus"
+    ],
+    "newWords": [
+     "stylis"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1235877,
+   "speaker": "Kye Hohenberger",
+   "old": "to Stylus. Stylus can",
+   "new": "to Stylis. Stylis can",
+   "source": "notes",
+   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 105,
+   "replaced": [
+    "to",
+    "Stylus.",
+    "Stylus",
+    "can"
+   ],
+   "tokens": [
+    "to",
+    "stylis.",
+    "stylis",
+    "can"
+   ],
+   "segmentBefore": "Emotion originally was optimized for handling interpolations in a template literal. So, um, you know, you- when you- a template literal is just a function call and you have an array of strings and the rest of the arguments are your values that you put in the dollar sign curly braces. Originally what we would do, and Sunil thought of this, was you would just- in order to run that through stylis at build time, stylis can't understand like random CSS template literals, so he just put placeholders in their place that look like valid CSS values. And then from there, you can give that to Stylus. Stylus can parse it all at build time, and then you come out with like uh statically generated CSS sheets. Like, it just works, and it uses CSS variables as the placeholders. So when you change the CSS variable value, it just changes that. So the idea is still based around that. We don't use CSS variables right now because of the browser support. We kind of moved towards, um, just doing it all at runtime. And we were doing this- the way I was doing this, I was just beating myself up, just coding and coding and coding about optimize- optimizing all these styles and doing it with objects and stuff. And around Emotion 8, uh, Mitchell was like, why don't we just use strings? And, uh, we can optimize like crazy because the caching will be based on strings and not objects and all this stuff. So once that aha moment happened, like, why are we beating ourselves up? We can remove so much code by just changing objects to strings and then just basing everything on strings. So we did that, and then he pointed out that we could use Stylus, which is what styled-components is using to parse the styles at runtime. And I was like, there's no way, it's, it's huge. And he's like, no, it's only 3 kilobytes, it's very, very fast. It's basically just a switch statement. Uh, it's pretty neat. And so these things combined, and then to add that on top, we were using the insert, uh, the CSS uh OM insert rule to directly insert these styles into the memory representation of a stylesheet, not writing to the DOM at all. And all of these things combined to make it very, very fast, uh, just one little thing after another.",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus.",
+     "Stylus"
+    ],
+    "newWords": [
+     "stylis.",
+     "stylis"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1303460,
+   "speaker": "Kye Hohenberger",
+   "old": "use Stylus, which",
+   "new": "use Stylis, which",
+   "source": "notes",
+   "reason": "Stylis is the parser used by styled-components.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 299,
+   "replaced": [
+    "use",
+    "Stylus,",
+    "which"
+   ],
+   "tokens": [
+    "use",
+    "stylis,",
+    "which"
+   ],
+   "segmentBefore": "Emotion originally was optimized for handling interpolations in a template literal. So, um, you know, you- when you- a template literal is just a function call and you have an array of strings and the rest of the arguments are your values that you put in the dollar sign curly braces. Originally what we would do, and Sunil thought of this, was you would just- in order to run that through stylis at build time, stylis can't understand like random CSS template literals, so he just put placeholders in their place that look like valid CSS values. And then from there, you can give that to stylis. stylis can parse it all at build time, and then you come out with like uh statically generated CSS sheets. Like, it just works, and it uses CSS variables as the placeholders. So when you change the CSS variable value, it just changes that. So the idea is still based around that. We don't use CSS variables right now because of the browser support. We kind of moved towards, um, just doing it all at runtime. And we were doing this- the way I was doing this, I was just beating myself up, just coding and coding and coding about optimize- optimizing all these styles and doing it with objects and stuff. And around Emotion 8, uh, Mitchell was like, why don't we just use strings? And, uh, we can optimize like crazy because the caching will be based on strings and not objects and all this stuff. So once that aha moment happened, like, why are we beating ourselves up? We can remove so much code by just changing objects to strings and then just basing everything on strings. So we did that, and then he pointed out that we could use Stylus, which is what styled-components is using to parse the styles at runtime. And I was like, there's no way, it's, it's huge. And he's like, no, it's only 3 kilobytes, it's very, very fast. It's basically just a switch statement. Uh, it's pretty neat. And so these things combined, and then to add that on top, we were using the insert, uh, the CSS uh OM insert rule to directly insert these styles into the memory representation of a stylesheet, not writing to the DOM at all. And all of these things combined to make it very, very fast, uh, just one little thing after another.",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus,"
+    ],
+    "newWords": [
+     "stylis,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 48,
+   "ms": 1389040,
+   "speaker": "Michael Jackson",
+   "old": "Stylus is",
+   "new": "Stylis is",
+   "source": "notes",
+   "reason": "Refers to the stylis.js parser.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "Stylus",
+    "is"
+   ],
+   "tokens": [
+    "stylis",
+    "is"
+   ],
+   "segmentBefore": "Got it. So this is your- this is your parser. Stylus is your parser, essentially.",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus"
+    ],
+    "newWords": [
+     "stylis"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 50,
+   "ms": 1402130,
+   "speaker": "Michael Jackson",
+   "old": "this Stylus thing",
+   "new": "this Stylis thing",
+   "source": "notes",
+   "reason": "Refers to the stylis.js parser.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 27,
+   "replaced": [
+    "this",
+    "Stylus",
+    "thing."
+   ],
+   "tokens": [
+    "this",
+    "stylis",
+    "thing."
+   ],
+   "segmentBefore": "Got it. And that's so that's why you said when Mitchell came along and he's like, why don't we just use strings? Uh, we could just use this Stylus thing. People give us strings and then we, and you're like, ah, that'll never work. And he's like, hey, it's only 3K. Okay. I'm I'm catching up here. I'm I'm I think I'm, I'm I'm learning why you said what you said about 5 minutes ago. So thank you for being patient with me.",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus"
+    ],
+    "newWords": [
+     "stylis"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 55,
+   "ms": 1499464,
+   "speaker": "Kye Hohenberger",
+   "old": "for Stylus, and you can use Stylus plugins",
+   "new": "for Stylis, and you can use Stylis plugins",
+   "source": "notes",
+   "reason": "Refers to stylis.js plugins.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 34,
+   "replaced": [
+    "for",
+    "Stylus,",
+    "and",
+    "you",
+    "can",
+    "use",
+    "Stylus",
+    "plugins"
+   ],
+   "tokens": [
+    "for",
+    "stylis,",
+    "and",
+    "you",
+    "can",
+    "use",
+    "stylis",
+    "plugins"
+   ],
+   "segmentBefore": "What's really neat about this library is it actually powers styled-jsx, styled-components, Emotion, and maybe a few more that I'm not aware of. Um we all work together to get this— uh there's plugins for Stylus, and you can use Stylus plugins with Emotion. Uh, for example, some people use R uh RTL conversions on the fly, things like that.",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus,",
+     "Stylus"
+    ],
+    "newWords": [
+     "stylis,",
+     "stylis"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 58,
+   "ms": 1524546,
+   "speaker": "Michael Jackson",
+   "old": "as Stylus gets",
+   "new": "as Stylis gets",
+   "source": "notes",
+   "reason": "Refers to stylis.js.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 6,
+   "replaced": [
+    "as",
+    "Stylus",
+    "gets"
+   ],
+   "tokens": [
+    "as",
+    "stylis",
+    "gets"
+   ],
+   "segmentBefore": "As I was just gonna say, as Stylus gets better, uh, they all get better. So you can use Emotion, uh, without React. But or this is where the Babel plugin comes in, right? You install uh React Emotion and the Babel plugin for Emotion. And now we get to use uh the styled uh function from React Emotion, which is essentially what we were talking about earlier. It's like the styled-components API uh that Emotion uh exports. We've also got um uh we've also we've also got the you know uh the CSS prop uh that the that the Babel plugin gives us. Um is there anything else that the Babel plugin gives us that I'm missing?",
+   "overCorrection": {
+    "oldWords": [
+     "Stylus"
+    ],
+    "newWords": [
+     "stylis"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
    "segment": 51,
    "ms": 1428658,
    "speaker": "Kye Hohenberger",
@@ -358,6 +644,37 @@
   },
   {
    "chunk": 2,
+   "segment": 88,
+   "ms": 2188048,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN project is unpkg, misheard as 'Unpackage'.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 181,
+   "replaced": [
+    "Unpackage"
+   ],
+   "tokens": [
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "You spend some time with it, right? Like that AST Explorer site that you mentioned uh lets you, you know, you just— uh so for those of you who may not be familiar with it or or familiar with uh writing Babel plugins, you basically just punch in some JavaScript code and then it'll show you uh the Babel AST. And so you get like all of the Babel uh node names. So so Babel's gonna you know go through and parse that code and generate an abstract syntax tree. And you can go and poking poking around in the tree and you can see like, oh, here's what all of these things are called so that when you're actually writing your Babel uh plugin, you can you know know which nodes you're looking for and and you know etc. So I I actually uh and then of course James Kyle's work in the in the Babel uh plugin handbook is incredibly helpful as well. I wrote a just a very, very simple Babel plugin uh to do some transformations on Unpackage last year. Um but uh but both of those were extremely helpful resources. So it's anyway, it's really cool to see people digging in and and and doing stuff with with Babel transforms, especially in this space. I think in the in the CSS space where you're using it to like um, you know, potentially, you know, extract static pieces of the stuff and render, I think is is incredibly helpful, right? Because the the uh the inverse, I guess, approach is being taken by the whole uh like um templates in JavaScript crowd, right? They start with the static essentially, and then try and identify the dynamic bits of it. Um, and I don't know if if you've if you've used anything like uh Ember or Mustache or Handlebars or or even Angular or stuff like that. But they'll start with the static sort of template and then try and identify, okay, like, or or like the work that was done on on Glimmer. As far as I understand, they'll they'll start with the static template and then parse it out and say, okay, the rest of this, you know, most of this is static, this part, this part, this part's dynamic. Um, but we're kind of taking the opposite approach these days in React by saying, uh, you know, we're just gonna assume the whole thing is uh dynamic unless we drop a Babel plugin there. And like you said, we can look and say, okay, Is this function pure? Okay, this you know this part is static, this part is static, this part is static, and extract those pieces. Um so we can actually preserve um the fluidity and the functionality of of JavaScript, right, having a real programming language uh in our render methods, uh you know and and JSX, uh but also getting the benefits of like caching this static stuff. It's it's it it kind of feels like we're taking the inverse approach. Is that does that make any sense? I don't know, like I said, I don't know if you've spent any time looking into any of those, uh, frameworks where they use the templates, but it kind of feels like that.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
    "segment": 95,
    "ms": 2617000,
    "speaker": "Kye Hohenberger",
@@ -380,6 +697,30 @@
     "Emotion."
    ],
    "segmentBefore": "So I just started at Gremlin about a month and a half ago. I wanted to go obviously over to Emotion, uh, but they had a lot of their code was in Sass and it was all working, it's in production. So we can't just like go and change it all. I mean, that's just not realistic. That's- I don't want to be that guy. But we can do is you can start, uh, I'm sure you use like the Class Names, um, uh, library that mixes class names. The first thing you can do is you can go and you could switch that import for Emotion's cx import or export. And that has the same exact API. Um, it works exactly the same, except it recognizes Emotion classes and treats them special. So it can like it'll automatically separate what Emotion is and what your your legacy class names and put them next to each other. And it knows the difference. Um. And so what you can use that for is you can slowly start to move- once you switch that import, you can slowly start to move these like, um, conditionals, and you'll start to see where inline styles work, or maybe some styled component would work better there, and you can use some props. Uh, there's no- there's no rule that says you can't use them at the same time. Uh, my- what we've been doing is just slowly, like, we um change the button over, right? So all the buttons are now in motion. We change the inputs over, so now all the inputs are- and so you can kind of start in either direction and work your way. And as you touch things, you can uh update styles as they need to. Sometimes stuff doesn't even need to be touched, uh like resets or globals or um general styles that you like. Those are perfectly fine to load in with the CSS file And uh when I was converting uh Sideway over from uh Sass to Aphrodite, I ended up having uh an import that I just kept because there's there's like I said, there's no rule. You can still have these legacy styles that are generally global, but you can work your way through and kind of as you're looking at these components, you can see, oh, this is just a styled component. Oh, this is just a collection of 3 styles. I can just do this inline real quick. And, um, basically my strategy is I just start- I just put them side by side and move them over, look at them, and delete as I go. Uh, that's about it. Uh, it's like I said, the cx- the cx utility that we export is very handy for this, uh, because, because it can mix for you.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 95,
+   "ms": 2553941,
+   "speaker": "Kye Hohenberger",
+   "old": "Class Names,",
+   "new": "classnames,",
+   "source": "model-knowledge",
+   "reason": "The library that mixes class names is the npm package classnames, split by the recogniser.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 80,
+   "replaced": [
+    "Class",
+    "Names,"
+   ],
+   "tokens": [
+    "classnames,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "So I just started at Gremlin about a month and a half ago. I wanted to go obviously over to Emotion, uh, but they had a lot of their code was in Sass and it was all working, it's in production. So we can't just like go and change it all. I mean, that's just not realistic. That's- I don't want to be that guy. But we can do is you can start, uh, I'm sure you use like the Class Names, um, uh, library that mixes class names. The first thing you can do is you can go and you could switch that import for Emotion's cx import or export. And that has the same exact API. Um, it works exactly the same, except it recognizes Emotion classes and treats them special. So it can like it'll automatically separate what Emotion is and what your your legacy class names and put them next to each other. And it knows the difference. Um. And so what you can use that for is you can slowly start to move- once you switch that import, you can slowly start to move these like, um, conditionals, and you'll start to see where inline styles work, or maybe some styled component would work better there, and you can use some props. Uh, there's no- there's no rule that says you can't use them at the same time. Uh, my- what we've been doing is just slowly, like, we um change the button over, right? So all the buttons are now in Emotion. We change the inputs over, so now all the inputs are- and so you can kind of start in either direction and work your way. And as you touch things, you can uh update styles as they need to. Sometimes stuff doesn't even need to be touched, uh like resets or globals or um general styles that you like. Those are perfectly fine to load in with the CSS file And uh when I was converting uh Sideway over from uh Sass to Aphrodite, I ended up having uh an import that I just kept because there's there's like I said, there's no rule. You can still have these legacy styles that are generally global, but you can work your way through and kind of as you're looking at these components, you can see, oh, this is just a styled component. Oh, this is just a collection of 3 styles. I can just do this inline real quick. And, um, basically my strategy is I just start- I just put them side by side and move them over, look at them, and delete as I go. Uh, that's about it. Uh, it's like I said, the cx- the cx utility that we export is very handy for this, uh, because, because it can mix for you.",
    "overCorrection": null
   }
  ],
@@ -414,62 +755,6 @@
   },
   {
    "chunk": 1,
-   "segment": 43,
-   "ms": 1194100,
-   "speaker": "Kye Hohenberger",
-   "old": "through Stylus at",
-   "new": "through Stylis at",
-   "source": "notes",
-   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
-   "segment": 43,
-   "ms": 1194100,
-   "speaker": "Kye Hohenberger",
-   "old": "time, Stylus can't",
-   "new": "time, Stylis can't",
-   "source": "notes",
-   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
-   "segment": 43,
-   "ms": 1194100,
-   "speaker": "Kye Hohenberger",
-   "old": "to Stylus. Stylus can",
-   "new": "to Stylis. Stylis can",
-   "source": "notes",
-   "reason": "Refers to the stylis.js preprocessor listed in the notes.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
-   "segment": 43,
-   "ms": 1194100,
-   "speaker": "Kye Hohenberger",
-   "old": "use Stylus, which",
-   "new": "use Stylis, which",
-   "source": "notes",
-   "reason": "Stylis is the parser used by styled-components.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
    "segment": 44,
    "ms": 1342550,
    "speaker": "Michael Jackson",
@@ -480,63 +765,7 @@
    "confidence": 0.9,
    "model": "claude-opus-5-5",
    "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
-   "segment": 48,
-   "ms": 1387180,
-   "speaker": "Michael Jackson",
-   "old": "Stylus is",
-   "new": "Stylis is",
-   "source": "notes",
-   "reason": "Refers to the stylis.js parser.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
-   "segment": 50,
-   "ms": 1396570,
-   "speaker": "Michael Jackson",
-   "old": "this Stylus thing",
-   "new": "this Stylis thing",
-   "source": "notes",
-   "reason": "Refers to the stylis.js parser.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
-   "segment": 55,
-   "ms": 1484820,
-   "speaker": "Kye Hohenberger",
-   "old": "for Stylus, and you can use Stylus plugins",
-   "new": "for Stylis, and you can use Stylis plugins",
-   "source": "notes",
-   "reason": "Refers to stylis.js plugins.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
-  },
-  {
-   "chunk": 1,
-   "segment": 58,
-   "ms": 1523560,
-   "speaker": "Michael Jackson",
-   "old": "as Stylus gets",
-   "new": "as Stylis gets",
-   "source": "notes",
-   "reason": "Refers to stylis.js.",
-   "confidence": 0.9,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "source \"notes\" but the new words are not in the notes"
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
   },
   {
    "chunk": 1,
@@ -565,34 +794,6 @@
    "model": "claude-opus-5-5",
    "status": "rejected",
    "why": "model-knowledge below 0.9 confidence (0.6)"
-  },
-  {
-   "chunk": 2,
-   "segment": 88,
-   "ms": 2138420,
-   "speaker": "Michael Jackson",
-   "old": "Unpackage",
-   "new": "unpkg",
-   "source": "model-knowledge",
-   "reason": "Michael Jackson's CDN project is unpkg, misheard as 'Unpackage'.",
-   "confidence": 0.8,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
-  },
-  {
-   "chunk": 2,
-   "segment": 95,
-   "ms": 2533390,
-   "speaker": "Kye Hohenberger",
-   "old": "Class Names,",
-   "new": "classnames,",
-   "source": "model-knowledge",
-   "reason": "The library that mixes class names is the npm package classnames, split by the recogniser.",
-   "confidence": 0.65,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.65)"
   },
   {
    "chunk": 3,
@@ -631,12 +832,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T16:36:24.574Z",
+ "createdAt": "2026-11-30T18:30:14.113Z",
  "validation": {
-  "validator": "v5",
+  "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96,
+  "dictionaryTerms": 110,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "8d4d3a09c0031ec7c517e5fc2798f2bf478e7c985f6941864698749d888a2b80",
+  "from": "proposals",
+  "originalCostUsd": 0.1995,
+  "originalCreatedAt": "2026-11-30T16:36:22.538Z"
  }
 }
