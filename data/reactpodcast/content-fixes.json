@@ -111,6 +111,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "[CodeNewbie](https://www.codenewbie.org]",
+      "replace": "<a href=\"https://www.codenewbie.org\">CodeNewbie</a>",
+      "why": "Broken markdown (closing ] instead of ) ) for CodeNewbie; URL verified"
     }
   ],
   "51": [
@@ -169,6 +178,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "</ul>\n<br />\n<br />\n<h2>Sponsors</h2>",
+      "replace": "</ul>\n<h2>Sponsors</h2>",
+      "why": "Remove consecutive <br /> tags between the notes list and Sponsors"
     }
   ],
   "77": [
@@ -197,6 +215,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://webfoundation.org/2019/03/web-birthday-30/\">PHP</a> on Wikipedia",
+      "replace": "<a href=\"https://en.wikipedia.org/wiki/PHP\">PHP</a> on Wikipedia",
+      "why": "PHP link reused the Web Foundation URL; point it at the Wikipedia PHP page the text claims"
     }
   ],
   "95": [
@@ -271,6 +298,15 @@
       "find": "https://reactpodcast.simplecast.com/episodes/85",
       "replace": "https://chantastic.fm/episodes/85",
       "why": "Point stale reactpodcast.simplecast.com episode link at the chantastic.fm equivalent"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Yahuda Katz",
+      "replace": "Yehuda Katz",
+      "why": "Typo: Yehuda Katz (twitter.com/wycats left unchanged)"
     }
   ],
   "121": [
@@ -411,6 +447,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "— @dan_abromov</a>",
+      "replace": "— @dan_abramov</a>",
+      "why": "Typo in the visible @handle; twitter.com status URL left unchanged"
     }
   ],
   "100": [
@@ -495,6 +540,15 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Adam Banks —",
+      "replace": "Alex Banks —",
+      "why": "Featuring labeled Alex Banks as Adam Banks; links (moontahoe, moonhighway) are already Alex's"
     }
   ],
   "103": [
@@ -551,6 +605,15 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<li>[Roam Research](<a href=\"https://roamresearch.com\">https://roamresearch.com</a> — a note-taking tool for networked thought</li>",
+      "replace": "<li><a href=\"https://roamresearch.com\">Roam Research</a> — a note-taking tool for networked thought</li>",
+      "why": "Fix broken markdown wrapping a nested anchor for Roam Research"
     }
   ],
   "105": [
@@ -607,6 +670,15 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "summary",
+        "subtitle"
+      ],
+      "find": "Nikolas Burke",
+      "replace": "Nikolas Burk",
+      "why": "Summary typo: the guest's own profiles (twitter.com/nikolasburk, github.com/nikolasburk) and Featuring already use Burk"
     }
   ],
   "107": [
@@ -1147,6 +1219,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://threejsfundamentals.org/threejs/lessons/threejs-fundamentals.html\">Three.js Fundamentals</a> —</li>",
+      "replace": "<a href=\"https://threejsfundamentals.org/threejs/lessons/threejs-fundamentals.html\">Three.js Fundamentals</a></li>",
+      "why": "Remove the dangling dash after the Three.js Fundamentals link (no description was present)"
     }
   ],
   "81": [
@@ -1212,6 +1293,24 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "a gist by <a href=\"https://twitter.com/dan_abramov\">Andrew Clark</a>",
+      "replace": "a gist by <a href=\"https://twitter.com/acdlite\">Andrew Clark</a>",
+      "why": "Andrew Clark's Fiber Architecture write-up was linked to Dan Abramov's Twitter; acdlite is Andrew's handle (repo github.com/acdlite/react-fiber-architecture already correct)"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "All you need to know about Ivy, The new Angular engine!<br />\n</a>",
+      "replace": "All you need to know about Ivy, The new Angular engine!</a>",
+      "why": "Move/remove the <br /> that was inside the Ivy article anchor"
     }
   ],
   "73": [
@@ -1306,6 +1405,24 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Sean Swyx Wang",
+      "replace": "Shawn Swyx Wang",
+      "why": "Intro typo: he uses Shawn / swyx; Featuring and summary already said Shawn"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Sean is a voracious learner",
+      "replace": "Shawn is a voracious learner",
+      "why": "Matching Sean→Shawn in the intro sentence"
     }
   ],
   "37": [
@@ -1382,6 +1499,15 @@
       "find": "shows@spec.fm (Michael Chan)",
       "replace": "hi+podcast@chan.dev (Michael Chan)",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 97-123"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://twitter.com/johnlindquist\">Egghead Instructors</a>",
+      "replace": "Egghead Instructors",
+      "why": "Egghead Instructors was linked to twitter.com/johnlindquist; no stable instructors index remains (egghead.io/instructors redirects to a generic search), so unlink"
     }
   ],
   "2": [
@@ -1452,6 +1578,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Kurt Kemple — <a href=\"https://twitter.com/NTulswani\">Twitter</a>, <a href=\"https://github.com/nitin42\">GitHub</a>",
+      "replace": "Nitin Tulswani — <a href=\"https://twitter.com/NTulswani\">Twitter</a>, <a href=\"https://github.com/nitin42\">GitHub</a>",
+      "why": "Featuring label was Kurt Kemple but the links, title, and episode are Nitin Tulswani (Kurt is the guest on episode 13)"
     }
   ],
   "9": [
@@ -1472,6 +1607,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<h2>Featuring</h2>\n<h2>Featuring</h2>",
+      "replace": "<h2>Featuring</h2>",
+      "why": "Remove the duplicate Featuring heading"
     }
   ],
   "11": [
@@ -1542,6 +1686,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "[UNPKG: The CDN for everything on npm] — Michael's 2017 React Rally talk on web modules",
+      "replace": "<a href=\"https://www.youtube.com/watch?v=2rhkgB8Cohc\">UNPKG: The CDN for everything on npm</a> — Michael's 2017 React Rally talk on web modules",
+      "why": "Broken markdown for Michael Jackson's React Rally 2017 talk; video is https://www.youtube.com/watch?v=2rhkgB8Cohc"
     }
   ],
   "20": [
@@ -1672,6 +1825,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "discussing Jacquard Loom and connection to software)",
+      "replace": "discussing Jacquard Loom and connection to software",
+      "why": "Remove unbalanced trailing ')' on the 99% Invisible link line"
     }
   ],
   "38": [
@@ -1712,6 +1874,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Sarah Memes",
+      "replace": "Sara Memes",
+      "why": "Typo: Sara Vieira's meme site is titled Sara's Meme Photos (meme.iamsaravieira.com)"
     }
   ],
   "43": [
@@ -1722,6 +1893,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://secondcareerdevs.com/episodes/jamon-holmgren\">Home Grown Accountant to Software Engineer</a> — Michael Chan on secondCareerDevs",
+      "replace": "<a href=\"https://secondcareerdevs.com/episodes/michael-chan\">Home Grown Accountant to Software Engineer</a> — Michael Chan on secondCareerDevs",
+      "why": "Michael Chan's secondCareerDevs episode was wrongly linked to Jamon Holmgren's; match episode 39's URL"
     }
   ],
   "44": [
@@ -1732,6 +1912,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Use the discount code ** podreact19** for a discount",
+      "replace": "Use the discount code <strong>podreact19</strong> for a discount",
+      "why": "Convert leaked ** podreact19** markdown to a strong tag"
     }
   ],
   "45": [
@@ -1782,6 +1971,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "</ul>\n<h2>Links</h2>\n<h2>Sponsors</h2>",
+      "replace": "</ul>\n<h2>Sponsors</h2>",
+      "why": "Remove the empty Links heading"
     }
   ],
   "53": [
@@ -1802,6 +2000,17 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml",
+        "summary",
+        "subtitle"
+      ],
+      "find": "Aaron Canon",
+      "replace": "Aaron Cannon",
+      "why": "Intro typo: Featuring and his site (cannonaccess.com, twitter.com/cannona) already use Cannon"
     }
   ],
   "57": [
@@ -1822,6 +2031,17 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml",
+        "summary",
+        "subtitle"
+      ],
+      "find": "husband Alex bank",
+      "replace": "husband Alex Banks",
+      "why": "Typo: Eve Porcello's co-author/husband is Alex Banks"
     }
   ],
   "60": [
@@ -1832,6 +2052,24 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Derek Siver’s TED talk",
+      "replace": "Derek Sivers’ TED talk",
+      "why": "Typo: Derek Sivers (sivers.org); twitter/URL left unchanged"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Dan Abromov’s tweet",
+      "replace": "Dan Abramov’s tweet",
+      "why": "Typo in Dan Abramov's name in link text; twitter.com URL left unchanged"
     }
   ],
   "61": [
@@ -1842,6 +2080,24 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<li>[GitHub Releases](About releases) on the GitHub blog</li>",
+      "replace": "<li><a href=\"https://github.blog/2013-07-02-release-your-software/\">GitHub Releases</a> on the GitHub blog</li>",
+      "why": "Broken markdown with 'About releases' as a fake URL; link the 2013 GitHub blog announcement of Releases"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Announcing Git Large File Storage (LFS</a>",
+      "replace": "Announcing Git Large File Storage (LFS)</a>",
+      "why": "Close the unclosed parenthesis in the LFS link text"
     }
   ],
   "62": [
@@ -1852,6 +2108,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Chris Biscardy",
+      "replace": "Chris Biscardi",
+      "why": "Typo in the egghead profile link text; Featuring already said Chris Biscardi"
     }
   ],
   "64": [
@@ -1862,6 +2127,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<a href=\"https://bikeshed.fm/episodes/204\">204: I Don't Like Rest</a> —</li>",
+      "replace": "<a href=\"https://bikeshed.fm/episodes/204\">204: I Don't Like Rest</a></li>",
+      "why": "Remove the dangling dash after the Bike Shed 204 link (no description was present)"
     }
   ],
   "65": [
@@ -1892,6 +2166,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<li>[&quot;We would worry less about what others think of us if we realized how seldom they do.&quot;",
+      "replace": "<li>&quot;We would worry less about what others think of us if we realized how seldom they do.&quot;",
+      "why": "Remove a stray opening bracket before a quoted Ethel Barrett line (not a markdown link)"
     }
   ],
   "68": [
@@ -1902,6 +2185,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Lara Schenk —",
+      "replace": "Lara Schenck —",
+      "why": "Featuring typo: Lara Schenck (notlaura.com, CSS-Tricks / laras126); intro already correct"
     }
   ],
   "70": [
@@ -1960,6 +2252,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "summary",
+        "subtitle"
+      ],
+      "find": "Suil Pai",
+      "replace": "Sunil Pai",
+      "why": "Summary typo: Sunil Pai (twitter.com/threepointone); body and Featuring already correct"
     }
   ],
   "78": [
@@ -2010,6 +2311,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "[Cucumber syntax]https://en.wikipedia.org/wiki/Cucumber_(software)#Syntax) on Wikipedia",
+      "replace": "<a href=\"https://en.wikipedia.org/wiki/Cucumber_(software)#Syntax\">Cucumber syntax</a> on Wikipedia",
+      "why": "Broken markdown for the Cucumber syntax Wikipedia page; URL verified"
     }
   ],
   "84": [
@@ -2020,6 +2330,24 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Nick Graph",
+      "replace": "Nik Graf",
+      "why": "Typo: Nik Graf (twitter.com/nikgraf left unchanged)"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Glen Madden",
+      "replace": "Glen Maddern",
+      "why": "Typo: Glen Maddern (twitter.com/glenmaddern left unchanged)"
     }
   ],
   "85": [
@@ -2040,6 +2368,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": " on [Maintainers Anonymous] with ",
+      "replace": " on <a href=\"https://maintainersanonymous.com\">Maintainers Anonymous</a> with ",
+      "why": "Wrap unlinked Maintainers Anonymous in an anchor to the show's site"
     }
   ],
   "87": [
@@ -2050,6 +2387,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<li>[illustrated.dev] —",
+      "replace": "<li><a href=\"https://web.archive.org/web/20250824201941/https://illustrated.dev/\">illustrated.dev</a> —",
+      "why": "illustrated.dev was unlinked markdown and the live domain has been hijacked; link a Wayback snapshot of Maggie Appleton's original site"
     }
   ],
   "88": [
@@ -2060,6 +2406,33 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "https://egghead.io/instructors/chris-biscardi?af=1x80ad\">egghead</a></li>\n<li>chantastic",
+      "replace": "https://egghead.io/instructors/adam-wathan?af=1x80ad\">egghead</a></li>\n<li>chantastic",
+      "why": "Adam Wathan's egghead instructor link pointed at Chris Biscardi"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<li>[tailwindui] (https://tailwindui.com/) —",
+      "replace": "<li><a href=\"https://tailwindui.com/\">tailwindui</a> —",
+      "why": "Convert leaked [tailwindui] (url) markdown to a proper anchor"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<li>[Refactoring to Collections](https://adamwathan.me/refactoring-to-collections](https://adamwathan.me/refactoring-to-collections/) — Adam’s first book</li>",
+      "replace": "<li><a href=\"https://adamwathan.me/refactoring-to-collections/\">Refactoring to Collections</a> — Adam’s first book</li>",
+      "why": "Un-nest the broken markdown link for Adam Wathan's first book; URL verified"
     }
   ],
   "89": [
@@ -2080,6 +2453,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Jed Waston",
+      "replace": "Jed Watson",
+      "why": "Typo: Jed Watson (twitter.com/jedwatson left unchanged)"
     }
   ],
   "91": [
@@ -2110,6 +2492,26 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml",
+        "summary",
+        "subtitle"
+      ],
+      "find": "Dimitrius Clark",
+      "replace": "Domitrius Clark",
+      "why": "Intro typo: his own Twitter, GitHub, and egghead profiles use Domitrius; Featuring already did"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "Chris Biscrdi",
+      "replace": "Chris Biscardi",
+      "why": "Typo in Chris Biscardi's name (twitter.com/chrisbiscardi)"
     }
   ],
   "94": [
@@ -2120,6 +2522,15 @@
       "find": "shows@spec.fm",
       "replace": "hi+podcast@chan.dev",
       "why": "Chan-approved: use hi+podcast@chan.dev as the RSS author email on episodes 1-96"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "<li>[Framer Motion `SyncLayout] implementation](https://github.com/framer/motion/blob/07bc47044780a0399c0e2bd02f74719c22bcaa52/src/components/SyncLayout.tsx) on GitHub</li>",
+      "replace": "<li><a href=\"https://github.com/framer/motion/blob/07bc47044780a0399c0e2bd02f74719c22bcaa52/src/components/SyncLayout.tsx\">Framer Motion SyncLayout implementation</a> on GitHub</li>",
+      "why": "Convert broken markdown/backticks for the SyncLayout source file; the blob URL still 200s"
     }
   ],
   "96": [
