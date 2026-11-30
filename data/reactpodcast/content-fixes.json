@@ -2377,6 +2377,15 @@
       "find": " on [Maintainers Anonymous] with ",
       "replace": " on <a href=\"https://maintainersanonymous.com\">Maintainers Anonymous</a> with ",
       "why": "Wrap unlinked Maintainers Anonymous in an anchor to the show's site"
+    },
+    {
+      "field": [
+        "descriptionHtml",
+        "contentHtml"
+      ],
+      "find": "href=\"https://illustrated.dev/resources\"",
+      "replace": "href=\"https://web.archive.org/web/20200427105132/https://illustrated.dev/resources/\"",
+      "why": "Live illustrated.dev is hijacked; point the existing /resources href at a pre-hijack Wayback snapshot (2020-04-27) that still renders Maggie Appleton's Resources page"
     }
   ],
   "87": [

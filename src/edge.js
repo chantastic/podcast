@@ -40,8 +40,12 @@ export async function handleEdge(request, bindings, ctx) {
     const digest = await crypto.subtle.digest('SHA-256', xml);
     const etag = '"' + [...new Uint8Array(digest)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('') + '"';
     const headers = { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=900', 'access-control-allow-origin': '*', etag, 'last-modified': new Date(show.feedUpdatedAt).toUTCString(), 'content-length': String(xml.byteLength) };
-    const inm = (request.headers.get('if-none-match') || '').split(',').map((t) => t.trim().replace(/^W\//, '').replace(/-gz"$/, '"'));
-    if (inm.includes(etag)) {
+    const inmHeader = request.headers.get('if-none-match');
+    const inm = (inmHeader || '').split(',').map((t) => t.trim().replace(/^W\//, '').replace(/-gz"$/, '"'));
+    // If-None-Match takes precedence; If-Modified-Since is ignored when INM is present (RFC 9110).
+    const ims = Date.parse(request.headers.get('if-modified-since') || '');
+    const unmodified = inm.includes(etag) || (!inmHeader && !Number.isNaN(ims) && Date.parse(headers['last-modified']) <= ims);
+    if (unmodified) {
       const { 'content-length': _cl, ...h304 } = headers;
       return new Response(null, { status: 304, headers: h304 });
     }
