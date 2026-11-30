@@ -98,8 +98,22 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   }
+  // A link that leaves the page for good would stop the audio: another site, the feed, a media file. Those open in a
+  // new tab. Only done here, in script: without scripts there is no bar to protect, and links behave as usual.
+  function outward() {
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.hasAttribute('download') || a.target) return;
+      var away = a.host !== location.host || a.hasAttribute('data-astro-reload') || /^\/media\//.test(a.pathname) || /\.(xml|vtt|srt|json|mp3|mp4)$/.test(a.pathname);
+      if (!away || !/^https?:$/.test(a.protocol)) return;
+      a.target = '_blank';
+      var rel = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
+      if (rel.indexOf('noopener') < 0) rel.push('noopener');
+      a.setAttribute('rel', rel.join(' '));
+    });
+  }
   // Runs on first load and after every in-site navigation.
   function enhance() {
+    outward();
     document.querySelectorAll('button[data-play]').forEach(function (btn) {
       btn.hidden = false;
       var own = btn.previousElementSibling;
