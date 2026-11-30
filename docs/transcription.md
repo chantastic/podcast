@@ -13,7 +13,26 @@ The live `transcripts` row is kept as the previous version (rollback) and is not
 | C | pins, then VTT/Markdown/HTML/JSON render (`correct`/`render`) | (always re-runs, no API cost; file names carry a content hash) | any fix |
 
 R2 keeps the raw AssemblyAI JSON (`versions/<slug>/<v>.json`), the stage B edit list (`versions/<slug>/<v>/correct/<model>-<key>.json`)
-and the stage C files (`versions/<slug>/<v>.<model>.<hash>.{vtt,md,html,json}`).
+and the stage C files (`versions/<slug>/<v>.<model>.<hash>.{vtt,md,html,json}`). Staged objects under `transcripts/versions/`
+are served with `x-robots-tag: noindex` and `cache-control: no-cache`.
+
+## Record shapes (model-independent)
+
+The reviewing model's name is a value, not a different schema. Opus 5.5, GLM-5.3 and Gemma write the same stage B and
+stage C documents. Fields that carry the model: `model` on the document and on each edit or listen note; `cacheKey`
+(the fingerprint in `correctionPlan` includes the model name, plus seeds, evidence, settings, the prompt rules and
+`OUTPUT_SCHEMA`); and the R2 file name (`<model>-<cacheKey prefix>` for stage B, `<v>.<model>.<hash>` for stage C).
+
+The model must return JSON matching `OUTPUT_SCHEMA` in `src/transcription/correct.js` (`edits[]` and `listen[]`). The
+same file's `validateEdit` accepts or rejects each edit. `runStageB` writes the stored stage B record; `runStageC`
+writes the stage C JSON. Formal schemas: `schemas/transcript-stage-b.schema.json` and
+`schemas/transcript-stage-c.schema.json`.
+
+The stored stage B record lists every proposal under `applied` or `rejected` (rejected entries have `why` from
+`validateEdit`). `calls[].edits` and `calls[].listen` are per-chunk counts only; the raw model payload is not kept.
+Stage C JSON has `pins.applied` / `pins.stale`, `speakers`, `doubts` (speaker-assignment notes from
+`nameSpeakersFromPeople` in `src/transcription/result.js`), speaker-turn `segments` (page, markdown, html) and
+sentence-level `cues` (VTT).
 
 ## Lean seeds (stage A key terms)
 `src/transcription/seeds.js`, sources only: (a) guests and hosts (names, `spoken`/`former_name` aliases), (b) people named

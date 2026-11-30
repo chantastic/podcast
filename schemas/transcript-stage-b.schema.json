@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chantastic.fm/schemas/transcript-stage-b.schema.json",
+  "title": "Transcript correction record (stage B)",
+  "description": "Stored in R2 at <prefix>transcripts/versions/<slug>/<v>/correct/<model>-<cacheKey16>.json by runStageB in src/transcription/correct.js. Same shape for every reviewing model (Gemma, Opus, GLM, …). The model name appears as a field and in the file name and cacheKey, not as a different schema. The model itself must return OUTPUT_SCHEMA (edits and listen) in the same file; validateEdit then accepts or rejects each edit. calls[].edits and calls[].listen are per-chunk counts; every proposal is in applied or rejected.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stage", "slug", "version", "stageA", "model", "gateway", "settings", "cacheKey", "seeds", "evidence", "estimate", "usage", "costUsd", "runMs", "calls", "applied", "rejected", "listens", "createdAt"],
+  "properties": {
+    "stage": { "const": "B" },
+    "slug": { "type": "string", "minLength": 1 },
+    "version": { "type": "integer", "minimum": 1 },
+    "stageA": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["providerId", "fingerprint", "r2"],
+      "properties": {
+        "providerId": { "type": "string", "minLength": 1 },
+        "fingerprint": { "type": "string", "minLength": 1 },
+        "r2": { "type": "string", "minLength": 1 }
+      }
+    },
+    "model": { "type": "string", "minLength": 1, "description": "Reviewing model id, e.g. gemma-4-31b, claude-opus-5-5, glm-5.3. Same document shape regardless of this value." },
+    "gateway": { "type": "string", "minLength": 1 },
+    "settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["promptVersion", "chunkMinutes", "contextSegments", "lowConfidence", "modelKnowledgeMinConfidence", "maxOutputTokens"],
+      "properties": {
+        "promptVersion": { "type": "string" },
+        "chunkMinutes": { "type": "number" },
+        "contextSegments": { "type": "integer" },
+        "lowConfidence": { "type": "number" },
+        "modelKnowledgeMinConfidence": { "type": "number" },
+        "maxOutputTokens": { "type": "integer" }
+      }
+    },
+    "cacheKey": { "type": "string", "minLength": 1, "description": "Fingerprint of stage A + seeds + evidence + model + settings + prompt rules + OUTPUT_SCHEMA. Changes when the model name changes." },
+    "seeds": { "type": "array", "items": { "type": "string" } },
+    "evidence": { "type": "string" },
+    "estimate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chunks", "inputTokens", "outputTokens", "usd"],
+      "properties": {
+        "chunks": { "type": "integer" },
+        "inputTokens": { "type": "number" },
+        "outputTokens": { "type": "number" },
+        "usd": { "type": "number" }
+      }
+    },
+    "usage": { "$ref": "#/$defs/usage" },
+    "costUsd": { "type": "number" },
+    "runMs": { "type": "integer", "minimum": 0 },
+    "calls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["chunk", "requestId", "ms", "usage", "finish", "edits", "listen"],
+        "properties": {
+          "chunk": { "type": "integer", "minimum": 0 },
+          "requestId": { "type": ["string", "null"] },
+          "ms": { "type": "integer", "minimum": 0 },
+          "usage": { "$ref": "#/$defs/usage" },
+          "finish": { "type": ["string", "null"] },
+          "edits": { "type": "integer", "minimum": 0, "description": "Count of edits the model proposed in this chunk, not the edit objects." },
+          "listen": { "type": "integer", "minimum": 0, "description": "Count of listen notes in this chunk, not the note objects." },
+          "error": { "type": "string" }
+        }
+      }
+    },
+    "applied": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/appliedEdit" }
+    },
+    "rejected": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/rejectedEdit" }
+    },
+    "listens": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/listen" }
+    },
+    "createdAt": { "type": "string", "minLength": 1 }
+  },
+  "$defs": {
+    "usage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["input", "output", "cacheRead"],
+      "properties": {
+        "input": { "type": "number" },
+        "output": { "type": "number" },
+        "cacheRead": { "type": "number" }
+      }
+    },
+    "proposal": {
+      "type": "object",
+      "properties": {
+        "chunk": { "type": "integer", "minimum": 0 },
+        "segment": { "type": "integer", "minimum": 0 },
+        "ms": { "type": ["number", "null"] },
+        "speaker": { "type": ["string", "null"] },
+        "old": { "type": "string" },
+        "new": { "type": "string" },
+        "source": { "type": "string", "enum": ["seed", "notes", "model-knowledge"] },
+        "reason": { "type": "string" },
+        "confidence": { "type": "number" },
+        "model": { "type": "string" }
+      }
+    },
+    "appliedEdit": {
+      "allOf": [
+        { "$ref": "#/$defs/proposal" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["chunk", "segment", "ms", "speaker", "old", "new", "source", "reason", "confidence", "model", "status", "at", "segmentBefore"],
+          "properties": {
+            "chunk": true, "segment": true, "ms": true, "speaker": true, "old": true, "new": true, "source": true, "reason": true, "confidence": true, "model": true,
+            "status": { "const": "applied" },
+            "at": { "type": "integer", "minimum": 0, "description": "Word index in the segment where the edit was applied." },
+            "segmentBefore": { "type": "string" },
+            "overCorrection": {
+              "type": ["object", "null"],
+              "additionalProperties": false,
+              "required": ["oldWords", "newWords", "soundsAlike"],
+              "properties": {
+                "oldWords": { "type": "array", "items": { "type": "string" } },
+                "newWords": { "type": "array", "items": { "type": "string" } },
+                "soundsAlike": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "rejectedEdit": {
+      "allOf": [
+        { "$ref": "#/$defs/proposal" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["chunk", "segment", "old", "new", "source", "reason", "confidence", "model", "status", "why"],
+          "properties": {
+            "chunk": true, "segment": true, "ms": true, "speaker": true, "old": true, "new": true, "source": true, "reason": true, "confidence": true, "model": true,
+            "status": { "const": "rejected" },
+            "why": { "type": "string", "description": "Reason from validateEdit, e.g. word-count change, punctuation, no unique match, or model-knowledge below the confidence floor." }
+          }
+        }
+      ]
+    },
+    "listen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "segment", "words", "note", "model"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "segment": { "type": "integer", "minimum": 0 },
+        "ms": { "type": ["number", "null"] },
+        "time": { "type": ["string", "null"] },
+        "speaker": { "type": ["string", "null"] },
+        "words": { "type": "string" },
+        "note": { "type": "string" },
+        "model": { "type": "string" }
+      }
+    }
+  }
+}
