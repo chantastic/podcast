@@ -78,3 +78,4 @@ All of it lives in `shows/reactpodcast.json`: `title` (now "chantastic.fm"; feed
 `npm run feed:staging`, refresh the page fixtures (`UPDATE_FIXTURES=1 npx vitest run test/pages.test.js`, review the diff),
 `npm test`, `npm run deploy`. `legacyHosts` lists old hostnames whose absolute links in show notes are rewritten to the
 production origin at render time (stored episode records stay verbatim). The show id/R2 prefix `reactpodcast` is internal and stays.
+`podcastGuid` (channel `<podcast:guid>`) is `7b52726f-4fe8-525e-9e5d-8e9320f34a3e`: uuidv5 of `feeds.simplecast.com/JoR28o79` (podcast namespace `ead4c236-bf58-58c6-a2c6-a6b28d128cb6`). It must never change. Do not re-hash a later feed URL such as `chantastic.fm/feed.xml` or `reactpodcast.com/feed.xml`.

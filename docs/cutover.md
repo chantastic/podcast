@@ -4,6 +4,8 @@ Live now, **noindex + `itunes:block`**: https://chantastic.fm/feed.xml (site, fe
 www.chantastic.fm 301s to the apex). Staging: https://podcast-host.chantastic.workers.dev/feed.xml
 Show title is **chantastic.fm** (`title` in shows/reactpodcast.json). Art and description are unchanged for now.
 
+Channel `podcast:guid` is **7b52726f-4fe8-525e-9e5d-8e9320f34a3e**. It is uuidv5 of `feeds.simplecast.com/JoR28o79` (podcast namespace `ead4c236-bf58-58c6-a2c6-a6b28d128cb6`) and **must never change**, including when the public feed URL moves. Do not re-hash `chantastic.fm/feed.xml` or `reactpodcast.com/feed.xml`.
+
 ## 0. Before anything
 - [ ] **Export Simplecast analytics** (Simplecast → React Podcast → Analytics → export CSVs for all-time downloads,
       per-episode, listening methods, locations). Analytics do not transfer and may disappear once the 301 is set.
@@ -57,7 +59,7 @@ Current records (recreate first so nothing breaks while nameservers propagate):
       chantastic.fm on refresh. Confirm the feed URL under Show → Availability/RSS shows https://chantastic.fm/feed.xml and "Refresh feed". Check that no episodes duplicated.
 - [ ] **Spotify for Creators**: claim/“switch hosting provider” to the new RSS (code goes to the owner email) or confirm it followed the 301.
 - [ ] **Amazon Music / Audible podcasters** (podcasters.amazon.com): update RSS URL or confirm the redirect was picked up.
-- [ ] **Podcast Index**: search podcastindex.org for the show; confirm the new URL and `podcast:guid` 8c5ef15f-90a8-5bfd-a70e-2dcbd04f1231;
+- [ ] **Podcast Index**: search podcastindex.org for the show; confirm the new URL and `podcast:guid` 7b52726f-4fe8-525e-9e5d-8e9320f34a3e;
       ping `https://api.podcastindex.org/api/1.0/hub/pubnotify?url=https://chantastic.fm/feed.xml`.
 - [ ] **spec.fm**: ask Spec to change the show page's feed link from https://rss.simplecast.com/podcasts/6265/rss to https://chantastic.fm/feed.xml.
 - [ ] **YouTube RSS ingestion** (back catalog): YouTube Studio → Content → Podcasts → New podcast → "Submit RSS feed" with
