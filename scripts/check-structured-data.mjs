@@ -5,7 +5,7 @@
 import { lint, extractJsonLd } from './lint-jsonld.mjs';
 
 const [base, ...rest] = process.argv.slice(2);
-const paths = rest.length ? rest : ['/', '/episodes', '/episodes/123', '/episodes/112/transcript', '/people', '/people/michael-chan', '/sponsors', '/sponsors/infinite-red'];
+const paths = rest.length ? rest : ['/', '/episodes', '/episodes/123', '/episodes/112/transcript', '/people', '/people/chantastic', '/sponsors', '/sponsors/infinite-red'];
 const UA = { 'user-agent': 'Mozilla/5.0 (podcast-host structured-data check)' };
 let failed = 0;
 for (const p of paths) {

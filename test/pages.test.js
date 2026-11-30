@@ -44,7 +44,7 @@ for (const envName of ['staging', 'production']) {
       ['episode-112', EpisodePage, '/episodes/112'],
       ['episode-123', EpisodePage, '/episodes/123'],
       ['people', PeoplePage, '/people'],
-      ['person-michael-chan', PersonPage, '/people/michael-chan'],
+      ['person-chantastic', PersonPage, '/people/chantastic'],
       ['person-cassidy-williams', PersonPage, '/people/cassidy-williams'],
       ['sponsors', SponsorsPage, '/sponsors'],
       ['sponsor-infinite-red', SponsorPage, '/sponsors/infinite-red'],
@@ -73,10 +73,10 @@ describe('people and sponsors', () => {
 
   test('episode pages link hosts, guests and sponsors in show-note order', async () => {
     const html = await (await render(EpisodePage, 'production', '/episodes/123')).text();
-    expect(html).toContain('Hosted by <a href="/people/michael-chan">Michael Chan</a> · With <a href="/people/cassidy-williams">Cassidy Williams</a>');
+    expect(html).toContain('Hosted by <a href="/people/chantastic">Michael Chan</a> · With <a href="/people/cassidy-williams">Cassidy Williams</a>');
     expect(html).toContain('Sponsored by <a href="/sponsors/retool">Retool</a> and <a href="/sponsors/honeybadger">Honeybadger</a>');
     const ep13 = await (await render(EpisodePage, 'production', '/episodes/13')).text();
-    expect(ep13).toContain('Hosted by <a href="/people/michael-jackson">Michael Jackson</a> and <a href="/people/michael-chan">Michael Chan</a>');
+    expect(ep13).toContain('Hosted by <a href="/people/michael-jackson">Michael Jackson</a> and <a href="/people/chantastic">Michael Chan</a>');
   });
 
   test('sponsor headings in any spelling are credited (ep 63 "## Sponsers", ep 99 <h3>Sponsor</h3>)', async () => {
@@ -87,11 +87,20 @@ describe('people and sponsors', () => {
   });
 
   test('person pages carry only durable data: name, personal links, episodes', async () => {
-    const html = await (await render(PersonPage, 'production', '/people/michael-chan')).text();
+    const html = await (await render(PersonPage, 'production', '/people/chantastic')).text();
     expect(html).toContain('<h1>Michael Chan</h1>');
     expect(html).toContain('<a href="https://chan.dev" rel="me noopener">Website</a>');
     expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
-    expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/people/michael-chan">');
+    expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/people/chantastic">');
+  });
+
+  test("Chan's old person URL /people/michael-chan 301s to /people/chantastic", async () => {
+    for (const envName of ['production', 'staging']) {
+      const res = await render(PersonPage, envName, '/people/michael-chan');
+      expect(res.status).toBe(301);
+      expect(res.headers.get('location')).toBe('/people/chantastic');
+    }
+    expect((await render(PersonPage, 'production', '/people/chantastic')).status).toBe(200);
   });
 
   test('every person and sponsor in entities.json has a page', async () => {
@@ -178,7 +187,7 @@ describe('D1 transcripts', () => {
     expect(html).not.toMatch(/<details/i);
     expect(html).not.toMatch(/display\s*:\s*none/i);
     expect(html).toContain('<a class="t" href="#t=00:20">[00:00:20]</a>');
-    expect(html).toContain('<a href="/people/michael-chan">Michael Chan</a>');
+    expect(html).toContain('<a href="/people/chantastic">Michael Chan</a>');
     expect(html).toContain('<a href="/people/nikolai-tillmann">Nikolai Tillmann</a>');
     expect(html).toContain('Sponsor:');
     expect(html).not.toContain('/people/sponsor');

@@ -32,13 +32,13 @@ describe('renderTranscriptHtml', () => {
   ];
   const speakers = [
     { label: 'A', name: 'Sponsor', slug: null },
-    { label: 'B', name: 'Michael Chan', slug: 'michael-chan' },
+    { label: 'B', name: 'Michael Chan', slug: 'chantastic' },
   ];
 
   test('links named speakers and escapes text; sponsor stays plain', () => {
     const html = renderTranscriptHtml(segs, { speakers });
     expect(html).toContain('<a class="t" href="#t=00:06">[00:00:06]</a> Sponsor:');
-    expect(html).toContain('<a href="/people/michael-chan">Michael Chan</a>');
+    expect(html).toContain('<a href="/people/chantastic">Michael Chan</a>');
     expect(html).toContain('Brought to you by &lt;React&gt;.');
     expect(html).not.toContain('/people/sponsor');
   });
@@ -56,7 +56,7 @@ describe('renderTranscriptHtml', () => {
 describe('D1 accessors', () => {
   test('getTranscript and hasTranscript for fixture rows', async () => {
     const t18 = await getTranscript(env.DB, 'reactpodcast', '18');
-    expect(t18.speakers.map((s) => s.slug)).toEqual([null, 'michael-chan', 'nikolai-tillmann']);
+    expect(t18.speakers.map((s) => s.slug)).toEqual([null, 'chantastic', 'nikolai-tillmann']);
     const e18 = await getEpisode(env.DB, 'reactpodcast', '18');
     expect(e18.hasTranscript).toBe(true);
     expect(e18.transcriptVttKey).toBe('transcripts/18.vtt');

@@ -115,6 +115,19 @@
       }
     },
     {
+      "slug": "chantastic",
+      "name": "Michael Chan",
+      "aliases": [
+        "Chantastic",
+        "chantastic"
+      ],
+      "links": {
+        "github": "https://github.com/chantastic",
+        "website": "https://chan.dev",
+        "x": "https://twitter.com/chantastic"
+      }
+    },
+    {
       "slug": "chris-biscardi",
       "name": "Chris Biscardi",
       "aliases": [],
@@ -628,19 +641,6 @@
       }
     },
     {
-      "slug": "michael-chan",
-      "name": "Michael Chan",
-      "aliases": [
-        "Chantastic",
-        "chantastic"
-      ],
-      "links": {
-        "github": "https://github.com/chantastic",
-        "website": "https://chan.dev",
-        "x": "https://twitter.com/chantastic"
-      }
-    },
-    {
       "slug": "michael-jackson",
       "name": "Michael Jackson",
       "aliases": [],
@@ -1080,7 +1080,7 @@
     {
       "episode": 7,
       "guid": "changelog.com/8/515",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 1
     },
@@ -1150,7 +1150,7 @@
     {
       "episode": 11,
       "guid": "changelog.com/8/532",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 1
     },
@@ -1171,7 +1171,7 @@
     {
       "episode": 12,
       "guid": "changelog.com/8/537",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 1
     },
@@ -1192,7 +1192,7 @@
     {
       "episode": 13,
       "guid": "f41ce96d-bae4-4dc3-b2f0-6685b2db3943",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 1
     },
@@ -1213,7 +1213,7 @@
     {
       "episode": 14,
       "guid": "091eeb77-e18a-439a-b0e7-63f8b51800a9",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 1
     },
@@ -1234,7 +1234,7 @@
     {
       "episode": 15,
       "guid": "6e92e11c-1452-4a3e-986c-b35147182ad8",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 1
     },
@@ -1255,7 +1255,7 @@
     {
       "episode": 16,
       "guid": "6d6c74a6-9ac6-4bae-b9c6-a9e9d36d1e5f",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 1
     },
@@ -1269,7 +1269,7 @@
     {
       "episode": 17,
       "guid": "a2aca906-a9aa-4e45-9de8-d0604a6bc299",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1283,7 +1283,7 @@
     {
       "episode": 18,
       "guid": "834995c3-83b4-4743-94f1-17eb523b715d",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1297,7 +1297,7 @@
     {
       "episode": 19,
       "guid": "4c3002bd-c2f6-485d-b6b8-88be523649a5",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1311,7 +1311,7 @@
     {
       "episode": 20,
       "guid": "ced50a35-05ca-4ed9-8e4b-0ff9c1f3e57a",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1325,7 +1325,7 @@
     {
       "episode": 21,
       "guid": "db92948d-c23a-402d-9f31-d59027c863a3",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1339,7 +1339,7 @@
     {
       "episode": 22,
       "guid": "a44faabe-96f8-45ff-87b6-70352b995451",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1353,7 +1353,7 @@
     {
       "episode": 23,
       "guid": "65415b65-f88f-4133-bc58-a5acd79603a0",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1367,7 +1367,7 @@
     {
       "episode": 24,
       "guid": "504a6f7e-01b3-4823-9871-2202628a89bf",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1381,7 +1381,7 @@
     {
       "episode": 25,
       "guid": "4930b9f0-535a-4e8d-a8d1-988a57b743ee",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1402,7 +1402,7 @@
     {
       "episode": 26,
       "guid": "17da9841-caed-4eb1-a459-0c5709c1ffa9",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1458,7 +1458,7 @@
     {
       "episode": 28,
       "guid": "468345d5-de1e-4a9c-858c-68fdd115b53e",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1472,7 +1472,7 @@
     {
       "episode": 29,
       "guid": "03efe8ed-0120-49cc-9e0f-28e9d1893f3c",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1486,7 +1486,7 @@
     {
       "episode": 30,
       "guid": "2bfb85bc-711b-48dc-867f-358ae77b6827",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1500,7 +1500,7 @@
     {
       "episode": 31,
       "guid": "14f2f7ba-2299-48cd-888d-27aa8e87ca15",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1514,7 +1514,7 @@
     {
       "episode": 32,
       "guid": "f3cfcc6e-ca3a-4f50-86b7-01d49ee6216d",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1528,7 +1528,7 @@
     {
       "episode": 33,
       "guid": "cdd366fe-5f5c-4982-bedd-d50c74e1a718",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1542,7 +1542,7 @@
     {
       "episode": 34,
       "guid": "e70eb782-e916-49c2-a023-afaee8acb725",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1556,7 +1556,7 @@
     {
       "episode": 35,
       "guid": "ddd38f0d-63d3-49fc-aabc-fcd0709f8517",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1570,7 +1570,7 @@
     {
       "episode": 36,
       "guid": "300c5293-2d80-41c9-9161-5ab819c76469",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1584,7 +1584,7 @@
     {
       "episode": 37,
       "guid": "cb7640ef-fba0-4a7e-b5ee-335bd3ba5637",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1598,7 +1598,7 @@
     {
       "episode": 38,
       "guid": "ee83dfb9-c69c-4d72-9008-6fe8bd4b0ec7",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1612,7 +1612,7 @@
     {
       "episode": 39,
       "guid": "e1cb2e8d-2913-405e-b040-01c15e93aeec",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1626,7 +1626,7 @@
     {
       "episode": 40,
       "guid": "bc504c18-43ad-4faf-ae0a-29f2a98ea5fd",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1640,7 +1640,7 @@
     {
       "episode": 41,
       "guid": "1069ea5f-7fb9-4741-94b1-6bc97c123980",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1654,7 +1654,7 @@
     {
       "episode": 42,
       "guid": "058caa50-1e24-4641-aa66-72db175047b8",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1668,7 +1668,7 @@
     {
       "episode": 43,
       "guid": "946e2c93-e93d-421c-8b9b-9f5e6a065a3d",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1682,7 +1682,7 @@
     {
       "episode": 44,
       "guid": "379fee42-6bd8-4aff-bc31-c5422a950315",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1696,7 +1696,7 @@
     {
       "episode": 45,
       "guid": "e349dbd0-5e4a-479a-b8e6-3eff3807df97",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1710,7 +1710,7 @@
     {
       "episode": 46,
       "guid": "4ca73a6f-5003-4cb2-8c9c-57eb2509d285",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1724,7 +1724,7 @@
     {
       "episode": 47,
       "guid": "0fcfb302-a1c9-4f63-94f9-678cd16512ed",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1738,7 +1738,7 @@
     {
       "episode": 48,
       "guid": "0bff62d9-c5f8-4223-86f5-aa954a272255",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1752,7 +1752,7 @@
     {
       "episode": 49,
       "guid": "4d51b2aa-2026-42ff-9f5b-4ad895aed68f",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1766,7 +1766,7 @@
     {
       "episode": 50,
       "guid": "7be02217-7e94-4abe-861b-49b3f80470a5",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1780,7 +1780,7 @@
     {
       "episode": 51,
       "guid": "586972d8-62b0-4d3d-bd35-cc2f4640662d",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1794,7 +1794,7 @@
     {
       "episode": 52,
       "guid": "46e9e7dc-b485-44cc-b126-417f3843adc5",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1808,7 +1808,7 @@
     {
       "episode": 53,
       "guid": "9de0c66e-89aa-42a4-a3da-709690e1099a",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1822,7 +1822,7 @@
     {
       "episode": 54,
       "guid": "84f712a0-1dcd-498b-b717-c9ab020b9e4f",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1836,7 +1836,7 @@
     {
       "episode": 55,
       "guid": "1b846805-daa4-489c-8ae0-102d5e2805b9",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1850,7 +1850,7 @@
     {
       "episode": 56,
       "guid": "fbec790e-1031-4c9b-b0d1-dc96422ca3f6",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1864,7 +1864,7 @@
     {
       "episode": 57,
       "guid": "b48f5d65-c4cb-4454-8e06-eeca489f6ad2",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1878,7 +1878,7 @@
     {
       "episode": 58,
       "guid": "149a9843-3bc8-41b6-a84a-34841316a30f",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1892,7 +1892,7 @@
     {
       "episode": 59,
       "guid": "bac6b9c2-c78b-460b-891d-9656ad7e3107",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1906,7 +1906,7 @@
     {
       "episode": 60,
       "guid": "0db45a74-5922-4631-addc-59b061aec0a0",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1920,7 +1920,7 @@
     {
       "episode": 61,
       "guid": "aaa7ff9d-4b56-48f5-bab8-9512f22894f0",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1934,7 +1934,7 @@
     {
       "episode": 62,
       "guid": "711a7452-bd41-43d2-a5c0-94d84a596ffb",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1948,7 +1948,7 @@
     {
       "episode": 63,
       "guid": "4edc0fe7-2671-4b84-b44c-3420613b240e",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1962,7 +1962,7 @@
     {
       "episode": 64,
       "guid": "75a79578-bfd2-460e-8f90-f694b9949ab9",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1976,7 +1976,7 @@
     {
       "episode": 65,
       "guid": "85087943-e8a4-4372-bc02-b2e6c846afe2",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -1990,7 +1990,7 @@
     {
       "episode": 66,
       "guid": "4fa38568-210d-4242-aa70-d9f10dbc5043",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2004,7 +2004,7 @@
     {
       "episode": 67,
       "guid": "6d16ac78-99cc-4d21-98b3-c5b68c1e8186",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2018,7 +2018,7 @@
     {
       "episode": 68,
       "guid": "722f752b-192b-4fc7-9e4b-3075c68a50c3",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2032,7 +2032,7 @@
     {
       "episode": 69,
       "guid": "5dc206ad-f4b7-495f-bae1-b98fbf91834c",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2046,7 +2046,7 @@
     {
       "episode": 70,
       "guid": "52b56e6c-4890-49cf-9640-cd5f44126f55",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2060,7 +2060,7 @@
     {
       "episode": 71,
       "guid": "888632fe-f6b6-49f5-b5b6-b0876d79f678",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2074,7 +2074,7 @@
     {
       "episode": 72,
       "guid": "4357db5e-0c28-4762-a6cd-9ba4dee7229e",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2088,7 +2088,7 @@
     {
       "episode": 73,
       "guid": "dc1f412e-e108-4497-9c62-a152c21a488a",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2102,14 +2102,14 @@
     {
       "episode": 74,
       "guid": "9da5eb8a-31c3-47cd-87a9-446fb72cd7cb",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
     {
       "episode": 75,
       "guid": "8a239885-0d1a-4dfb-b137-c4c7025cc5ea",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2123,7 +2123,7 @@
     {
       "episode": 76,
       "guid": "299c0e17-ebe7-45a2-9a97-2ad0f2b34d2c",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2137,7 +2137,7 @@
     {
       "episode": 77,
       "guid": "66609bbf-8ad9-49cc-9c13-1d8fc04115e6",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2151,7 +2151,7 @@
     {
       "episode": 78,
       "guid": "ee84cc08-6152-45e3-bca8-b5258c8b6cd1",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2165,7 +2165,7 @@
     {
       "episode": 79,
       "guid": "80cc716c-7389-4765-a6f2-2aba3ab05291",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2179,7 +2179,7 @@
     {
       "episode": 80,
       "guid": "c5f7f6de-408b-492e-94d5-f1439bd6d445",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2193,7 +2193,7 @@
     {
       "episode": 81,
       "guid": "07a677a3-8a26-4a31-8081-245ddc0f91ef",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2207,7 +2207,7 @@
     {
       "episode": 82,
       "guid": "235cad0e-b284-4777-9500-d8ce3e2bac62",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2221,7 +2221,7 @@
     {
       "episode": 83,
       "guid": "33c1e4b7-5bfa-471e-8cfe-4d55e3a1f730",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2235,7 +2235,7 @@
     {
       "episode": 84,
       "guid": "cf28fc2c-2469-4e7f-b7ec-8d7de7d190be",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2249,7 +2249,7 @@
     {
       "episode": 85,
       "guid": "46667560-0d5b-4aed-934d-37be6be888a3",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2263,7 +2263,7 @@
     {
       "episode": 86,
       "guid": "13a18bbf-ba7c-4701-a7ca-2717a84b1221",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2277,7 +2277,7 @@
     {
       "episode": 87,
       "guid": "cbdee67b-d977-480a-a9d5-93db2d0d1d8b",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2291,7 +2291,7 @@
     {
       "episode": 88,
       "guid": "7b592beb-3ec1-4b9a-af7b-426c6e1ea909",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2305,7 +2305,7 @@
     {
       "episode": 89,
       "guid": "983b28ab-767c-40a4-b4ef-1cb054323b10",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2319,7 +2319,7 @@
     {
       "episode": 90,
       "guid": "291c5204-4da0-42bb-b333-0bd5692cb5a9",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2333,7 +2333,7 @@
     {
       "episode": 91,
       "guid": "083812cb-8d9e-4547-ae12-f37d7cc582a6",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2347,7 +2347,7 @@
     {
       "episode": 92,
       "guid": "95f932ae-1b7d-4539-a052-c6d06f936bf0",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2361,7 +2361,7 @@
     {
       "episode": 93,
       "guid": "9bf7ea9a-a974-4007-8adf-2f4f20163a64",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2375,7 +2375,7 @@
     {
       "episode": 94,
       "guid": "0f0c449a-5e90-40cd-b41b-716f74ffe191",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2389,7 +2389,7 @@
     {
       "episode": 95,
       "guid": "c9440380-f221-45c7-8ec3-d130179c0ef5",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2403,7 +2403,7 @@
     {
       "episode": 96,
       "guid": "0fd6287a-62c3-4297-a7b6-8ff95e1b4656",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2417,7 +2417,7 @@
     {
       "episode": 97,
       "guid": "64d7d1c0-b76a-464b-8573-f85754b41575",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2431,7 +2431,7 @@
     {
       "episode": 98,
       "guid": "26ac6fb5-e3ae-45a4-a108-e902fc869258",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2445,7 +2445,7 @@
     {
       "episode": 99,
       "guid": "083c1020-7816-4389-9431-b2120c05e4a6",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2466,7 +2466,7 @@
     {
       "episode": 100,
       "guid": "4c84c96d-c8d1-426b-8d5f-916be6a0e075",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2487,7 +2487,7 @@
     {
       "episode": 101,
       "guid": "77f33c02-fe32-472a-9f04-7002d16b620a",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2501,7 +2501,7 @@
     {
       "episode": 102,
       "guid": "7da73588-ed00-4d1d-838c-1f21aace48a1",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2522,7 +2522,7 @@
     {
       "episode": 103,
       "guid": "831ae811-c77f-407a-ac34-270411a00513",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2536,7 +2536,7 @@
     {
       "episode": 104,
       "guid": "019edabd-ac55-4758-9e65-8da46dbc971e",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2550,7 +2550,7 @@
     {
       "episode": 105,
       "guid": "91e3c78a-1d09-4af4-b91f-aa27e61bee67",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2564,7 +2564,7 @@
     {
       "episode": 106,
       "guid": "84af2ded-26ea-455c-8e0e-20f93c7efc4a",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2578,7 +2578,7 @@
     {
       "episode": 107,
       "guid": "085adf46-4629-4338-94e2-301d72db447f",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2592,7 +2592,7 @@
     {
       "episode": 108,
       "guid": "9831b594-6dff-48f8-8668-13ffe3688c1c",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2606,7 +2606,7 @@
     {
       "episode": 109,
       "guid": "60c3fa2e-0f4c-441c-984b-cb8cca1e0105",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2620,7 +2620,7 @@
     {
       "episode": 110,
       "guid": "436c4ca5-748d-4e09-8360-d4daf5e7cd4d",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2634,7 +2634,7 @@
     {
       "episode": 111,
       "guid": "adf3e70b-2e9c-42b6-bed8-fabf08d616ca",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2648,7 +2648,7 @@
     {
       "episode": 112,
       "guid": "dddd9445-54cd-4057-be50-5cd92b88a610",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2662,7 +2662,7 @@
     {
       "episode": 113,
       "guid": "7ceb45cb-4fe0-40e7-8cae-d30305874955",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2676,7 +2676,7 @@
     {
       "episode": 114,
       "guid": "c6fae041-7286-4b86-a92d-f01ab955c79a",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2690,7 +2690,7 @@
     {
       "episode": 115,
       "guid": "4c96bb77-1b69-450a-9a65-e4ce19d99f6c",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2704,7 +2704,7 @@
     {
       "episode": 116,
       "guid": "9952bb97-c7c7-4de8-a8ae-32cb4ff61301",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2718,7 +2718,7 @@
     {
       "episode": 117,
       "guid": "295ab005-6933-4b49-8a0b-841e7931ba76",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2732,7 +2732,7 @@
     {
       "episode": 118,
       "guid": "a6450012-1a7f-462f-9f7b-652cd15a3fae",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2746,7 +2746,7 @@
     {
       "episode": 119,
       "guid": "888bddc3-aa00-4552-8098-20f9b32ff790",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2760,7 +2760,7 @@
     {
       "episode": 120,
       "guid": "712d220e-4bce-49bc-adc7-d4fa7be9764c",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2774,7 +2774,7 @@
     {
       "episode": 121,
       "guid": "56a7e94a-db73-4030-a708-61ec8bc9e51d",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2788,7 +2788,7 @@
     {
       "episode": 122,
       "guid": "439bcdfd-0811-4cd5-a069-5e850ec18f38",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },
@@ -2802,7 +2802,7 @@
     {
       "episode": 123,
       "guid": "990a9681-9752-44cf-8821-650f267b2b87",
-      "person": "michael-chan",
+      "person": "chantastic",
       "role": "host",
       "position": 0
     },

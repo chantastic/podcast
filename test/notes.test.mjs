@@ -42,7 +42,7 @@ test('with the flag on, the Featuring list comes from entities and everything el
 });
 
 test('a name or link edited on the entity changes every episode that credits the person', () => {
-  const edited = (e) => { const c = ctx(e); c.people = c.people.map((p) => (p.slug === 'michael-chan' ? { ...p, name: 'Chan', links: { ...p.links, website: 'https://example.com' } } : p)); return c; };
+  const edited = (e) => { const c = ctx(e); c.people = c.people.map((p) => (p.slug === 'chantastic' ? { ...p, name: 'Chan', links: { ...p.links, website: 'https://example.com' } } : p)); return c; };
   for (const n of [25, 74, 123]) {
     const out = composeNotes(on, byNum(n).contentHtml, edited(byNum(n)));
     assert.match(out, /<li>Chan — .*<a href="https:\/\/example\.com">Website<\/a>/, `episode ${n}`);
