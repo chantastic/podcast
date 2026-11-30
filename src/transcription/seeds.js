@@ -2,12 +2,12 @@
 // Built from data only; nothing show-specific here (the show config supplies the glossary, extra seeds and limits).
 //
 // Sources, and only these (highest priority first; a case-insensitive duplicate keeps the first, except that the
-// glossary decides casing, so "Chantastic" beats the display name "chantastic"; every conflict is logged):
+// glossary decides casing: the host is "chantastic", lower case, in the glossary and the people record; every conflict is logged):
 //   a. person         guests and hosts (episode_people): display name + aliases marked spoken/former_name
 //   b/c. link         VISIBLE link text on the episode page that is a proper noun: people, products, libraries,
 //                     companies (stored notes + sponsor CTAs rendered by src/notes.js composeNotes). Never an href.
 //   d. sponsor        the episode's sponsors' names
-//   e. glossary       show config transcription.glossary (incl. spec.fm and "Chantastic")
+//   e. glossary       show config transcription.glossary (incl. spec.fm and "chantastic")
 //   f. episode-seed   per-episode extra seeds (D1 episode_terms; fixes: `transcribe fix seed`)
 // Rules: proper nouns only (no ordinary words such as "Reducers"); no URLs or domains unless the domain is a glossary
 // term or the guest's own site as shown in link text; nothing from the title or description; no context prompt.

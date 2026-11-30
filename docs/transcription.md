@@ -92,13 +92,24 @@ Cue times are the real start of the first word and end of the last word. A pin k
 text: words it does not touch keep their times, and the words it writes share the span of the words they replace. Only a
 turn the provider returned without aligned words falls back to times spread by word length (`exact: false` on the cue).
 
+Exporters (`src/transcription/exporters.js`) write the caption files other apps read. Each takes the same cues and
+writes one open format, so the three files always agree:
+
+| File | Format | Read by |
+|---|---|---|
+| `.vtt` | WebVTT with `<v Speaker>` tags | Apple Podcasts, browsers |
+| `.srt` | SubRip, `Speaker: text` | YouTube, video tools |
+| `.podcast.json` | Podcasting 2.0 transcript JSON 1.0.0 (`speaker`, `startTime`, `endTime` in seconds, `body`) | apps that read `<podcast:transcript type="application/json">` |
+
+A new format is one more entry in `EXPORTERS`. Stage C writes all of them next to the md, html and record json.
+
 The stage C json holds both `segments` (turns) and `cues`. The live `/media/.../transcripts/<slug>.vtt` route still
 renders from the turns stored in D1; promotion has to carry the cues across (not built yet).
 
 ## Fixes (inputs)
 ```sh
 node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "company Michel worked at"      # A, B, C (also episode_terms)
-node scripts/transcribe.mjs fix seed - "Chantastic" --scope show --who chan --why "host"          # show-wide
+node scripts/transcribe.mjs fix seed - "chantastic" --scope show --who chan --why "host"          # show-wide
 node scripts/transcribe.mjs fix note 67 "Packt" --who chan --why "publisher named at 45:13"         # B, C
 node scripts/transcribe.mjs fix pin 51 24:59 "is like" "is like with MobX" --who chan --why "listened"   # C only
 node scripts/transcribe.mjs fix listen 51 <listen-id> dismissed --who chan --why "audio is right"

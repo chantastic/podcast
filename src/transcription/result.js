@@ -30,7 +30,7 @@ export function nameSpeakersFromPeople(segments, people = [], { introMs = 180000
     for (const l of rest.slice(1)) doubts.push(`speaker ${l}: ${Math.round(talk.get(l) / 1000)}s not attributed (one guest, extra label)`);
   } else for (const l of rest) doubts.push(`speaker ${l}: ${guests.length} guests; not attributed automatically`);
   for (const l of labels) if (!map[l]) map[l] = { name: `Speaker ${l}`, slug: null, by: null };
-  for (const m of Object.values(map)) if (m.slug && speakerNames[m.slug]) m.name = speakerNames[m.slug]; // show's caption name, e.g. Michael Chan
+  for (const m of Object.values(map)) if (m.slug && speakerNames[m.slug]) m.name = speakerNames[m.slug]; // optional per-show caption name (unused for the host: captions say chantastic)
   const named = segments.map((s) => ({ ...s, speaker_name: map[s.speaker].name }));
   const speakers = labels.map((l) => ({ label: l, name: map[l].name, slug: map[l].slug, talk_time_ms: talk.get(l), turns: turns.get(l) }));
   return { segments: named, speakers, speakerMap: Object.fromEntries(labels.map((l) => [l, map[l].name])), matches: map, doubts };
