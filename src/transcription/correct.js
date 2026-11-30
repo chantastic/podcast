@@ -22,6 +22,7 @@ import * as store from './store.js';
 import { wordSegments, toCues, replaceInSegment, replaceTokens } from './cues.js';
 import { exportAll } from './exporters.js';
 import { buildDictionary, normaliseSegment } from './dictionary.js';
+import { nameEpisodeSpeakers, readSpeakerIdSidecar } from './speaker-id.js';
 
 export const PROMPT_VERSION = 'c2';
 // Bump when validateEdit's rules change. Part of the stage B cache key, not of the question put to the model, so a
@@ -356,8 +357,8 @@ export async function runStageB(io, ctx, { slug, version, model, input, force = 
   }
   const raw = JSON.parse(await io.media.get(plan.v.r2_json_key));
   const people = input.people || [];
-  const named = nameSpeakersFromPeople(wordSegments(raw).map((s) => ({ ...s })), people, { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' });
-  const segs = wordSegments(raw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name }));
+  const named = nameEpisodeSpeakers(raw, wordSegments(raw), people, { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' }, await readSpeakerIdSidecar(io, show, slug, plan.v.version));
+  const segs = wordSegments(raw).map((s, i) => ({ ...s, speaker: named.segments[i].speaker, speaker_name: named.segments[i].speaker_name }));
   const est = await estimateCorrection(io, ctx, plan, segs);
   const chunks = chunkSegments(segs, plan.settings);
   const m = modelPricing(config, model);
@@ -456,8 +457,8 @@ export function renderHtml({ title, segments }) {
 export async function runStageC(io, ctx, { slug, input, stageA, stageB, model, title }) {
   const { show, config } = ctx;
   const raw = JSON.parse(await io.media.get(stageA.r2_json_key));
-  const named = nameSpeakersFromPeople(wordSegments(raw).map((s) => ({ ...s })), input.people || [], { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' });
-  const segs = wordSegments(raw).map((s, i) => ({ ...s, speaker_name: named.segments[i].speaker_name }));
+  const named = nameEpisodeSpeakers(raw, wordSegments(raw), input.people || [], { speakerNames: config.speakerNames || {}, openingRead: config.openingRead || 'host' }, await readSpeakerIdSidecar(io, show, slug, stageA.version));
+  const segs = wordSegments(raw).map((s, i) => ({ ...s, speaker: named.segments[i].speaker, speaker_name: named.segments[i].speaker_name }));
   for (const e of stageB?.applied || []) {
     const s = segs[e.segment], t = s.text.split(/\s+/);
     // Records written before `replaced`/`tokens` existed swapped the same number of words, text for text.
