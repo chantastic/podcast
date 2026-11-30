@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "0704be86f36a4820830f45ffb7f8063f16c336c192a7aa19854458311966e2de",
+ "cacheKey": "d9724ab795ec920d961a02d4a2113d2613f1091ee7495af096167486c2a1347e",
  "seeds": [
   "chantastic",
   "Michael Chan",
@@ -45,16 +45,17 @@
  "estimate": {
   "chunks": 4,
   "inputTokens": 22786,
-  "outputTokens": 16000,
-  "usd": 0.4111
+  "outputTokens": 2262,
+  "usd": 0.1364,
+  "basis": "observed (6 runs)"
  },
  "usage": {
-  "input": 30168,
-  "output": 2149,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1637,
- "runMs": 41408,
+ "costUsd": 0,
+ "runMs": 3988,
  "calls": [
   {
    "chunk": 0,
@@ -134,6 +135,41 @@
   },
   {
    "chunk": 2,
+   "segment": 72,
+   "ms": 2091920,
+   "speaker": "chantastic",
+   "old": "Saranya Barak,",
+   "new": "Saron Yitbarek,",
+   "source": "model-knowledge",
+   "reason": "Likely refers to Saron Yitbarek (CodeNewbie), a previous podcast guest; name misrecognised.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "Saranya",
+    "Barak,"
+   ],
+   "tokens": [
+    "Saron",
+    "Yitbarek,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "It's really interesting. Um, Saranya Barak, we we we talked a couple episodes ago and she said something really similar, like this idea that that type of feedback can be really hard, but at the same time you realize like people want you to solve it.",
+   "overCorrection": {
+    "oldWords": [
+     "Saranya",
+     "Barak,"
+    ],
+    "newWords": [
+     "Saron",
+     "Yitbarek,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
    "segment": 81,
    "ms": 2234830,
    "speaker": "Phani Raju",
@@ -187,20 +223,6 @@
   }
  ],
  "rejected": [
-  {
-   "chunk": 2,
-   "segment": 72,
-   "ms": 2090250,
-   "speaker": "chantastic",
-   "old": "Saranya Barak,",
-   "new": "Saron Yitbarek,",
-   "source": "model-knowledge",
-   "reason": "Likely refers to Saron Yitbarek (CodeNewbie), a previous podcast guest; name misrecognised.",
-   "confidence": 0.65,
-   "model": "claude-opus-5-5",
-   "status": "rejected",
-   "why": "model-knowledge below 0.9 confidence (0.65)"
-  },
   {
    "chunk": 2,
    "segment": 81,
@@ -300,11 +322,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T15:34:59.880Z",
+ "createdAt": "2026-11-30T15:55:15.876Z",
  "validation": {
-  "validator": "v4",
+  "validator": "v5",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 96
+  "dictionaryTerms": 96,
+  "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "e30dc050d9825e2d17518176ace8c50cc9969c8f5f932f8be886559741532e40",
+  "from": "proposals",
+  "originalCostUsd": 0.1637,
+  "originalCreatedAt": "2026-11-30T15:34:56.117Z"
  }
 }

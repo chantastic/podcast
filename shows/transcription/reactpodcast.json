@@ -18,9 +18,9 @@
     "webpack"
   ],
   "caps": {
-    "runUsd": 2.0,
-    "monthUsd": 10.0,
-    "maxEpisodesPerRun": 5
+    "runUsd": 4.36,
+    "monthUsd": 8.44,
+    "maxEpisodesPerRun": 10
   },
   "pricing": {
     "source": "https://www.assemblyai.com/pricing",

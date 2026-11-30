@@ -1787,12 +1787,12 @@ chantastic: Um which I think you introduced a little bit earlier this year. Is t
 Michel Weststrate: Yeah, I think I introduced it in January or February. February.
 
 448
-00:27:13,320 --> 00:27:17,222
-chantastic: Okay. Cool. Yeah, so, one of the one of the most interesting tweets that
+00:27:13,320 --> 00:27:17,034
+chantastic: Okay. Cool. Yeah, so, one of the one of the most interesting tweets
 
 449
-00:27:17,222 --> 00:27:22,960
-chantastic: I've seen on Immer is um is by uh Sebastien Marc Boguet.
+00:27:17,034 --> 00:27:22,960
+chantastic: that I've seen on Immer is um is by uh Sebastian Markbåge.
 
 450
 00:27:23,600 --> 00:27:25,298
@@ -3375,489 +3375,493 @@ Michel Weststrate: My goal was to learn proxies.
 chantastic: Yeah.
 
 845
-00:52:43,900 --> 00:52:48,250
-Michel Weststrate: So, but I I think, yeah, mostly that the the whole field of copyright collections,
+00:52:43,900 --> 00:52:45,518
+Michel Weststrate: So, but I I think, yeah,
 
 846
+00:52:45,518 --> 00:52:48,250
+Michel Weststrate: mostly that the the whole field of copy-on-write collections,
+
+847
 00:52:48,250 --> 00:52:49,790
 Michel Weststrate: that's the the prior art of this.
 
-847
+848
 00:52:50,170 --> 00:52:53,977
 chantastic: Do you have any advice to people who are just kind of getting started in
 
-848
+849
 00:52:53,977 --> 00:52:59,370
 chantastic: open source and maybe feeling a little hesitant to share ideas and whatnot?
 
-849
+850
 00:52:59,465 --> 00:53:00,549
 chantastic: Do you have any advice for them,
 
-850
+851
 00:53:00,549 --> 00:53:04,060
 chantastic: kind of given your experience now in the open source space?
 
-851
+852
 00:53:04,950 --> 00:53:06,046
 Michel Weststrate: Yeah, a few.
 
-852
+853
 00:53:06,060 --> 00:53:09,725
 Michel Weststrate: Um, I think for first, um, for starters,
 
-853
+854
 00:53:09,725 --> 00:53:14,190
 Michel Weststrate: you have to learn to like ignore that things can be done or shouldn't be done.
 
-854
+855
 00:53:15,070 --> 00:53:20,470
 Michel Weststrate: If you have an idea and you think it's good, you just have to go for it.
 
-855
+856
 00:53:20,470 --> 00:53:25,620
 Michel Weststrate: And then, um, well, it's it's kind of standard advice, right?
 
-856
+857
 00:53:25,940 --> 00:53:28,670
 Michel Weststrate: Um, and you have to try it a little bit,
 
-857
+858
 00:53:29,000 --> 00:53:32,110
 Michel Weststrate: and if it feels okay-ish, then the hard part comes,
 
-858
+859
 00:53:32,240 --> 00:53:37,230
 Michel Weststrate: because at that point you have to get other people to play with it.
 
-859
+860
 00:53:37,960 --> 00:53:43,550
 Michel Weststrate: And for that to happen, um, something must be very, must be very clear,
 
-860
+861
 00:53:43,550 --> 00:53:48,200
 Michel Weststrate: and that's what your uh idea and your philosophy uh is behind it.
 
-861
+862
 00:53:49,480 --> 00:53:53,250
 Michel Weststrate: And that's usually where I think uh most projects uh crash,
 
-862
+863
 00:53:53,880 --> 00:53:57,250
 Michel Weststrate: not because they're uh not good enough or something,
 
-863
+864
 00:53:57,560 --> 00:54:00,504
 Michel Weststrate: but because they're used selling themselves just in
 
-864
+865
 00:54:00,504 --> 00:54:04,390
 Michel Weststrate: terms of uh it's simpler or it's faster or it's better.
 
-865
+866
 00:54:05,090 --> 00:54:07,490
 Michel Weststrate: Like in terms of technical properties,
 
-866
+867
 00:54:08,280 --> 00:54:13,790
 Michel Weststrate: but things that get people really hooked is like what's the philosophy behind it,
 
-867
+868
 00:54:13,870 --> 00:54:17,610
 Michel Weststrate: uh, and what's the bigger picture problem you're trying to solve.
 
-868
+869
 00:54:17,680 --> 00:54:18,560
 chantastic: Yeah.
 
-869
+870
 00:54:18,960 --> 00:54:24,512
 Michel Weststrate: And like, I'm following the, like, the state management field quite closely,
 
-870
+871
 00:54:24,512 --> 00:54:28,143
 Michel Weststrate: and usually new state management libraries appear,
 
-871
+872
 00:54:28,143 --> 00:54:29,490
 Michel Weststrate: I think, still on a weekly basis,
 
-872
+873
 00:54:29,490 --> 00:54:35,670
 Michel Weststrate: and I usually uh take at least like the effort to read the README.
 
-873
+874
 00:54:36,140 --> 00:54:39,779
 Michel Weststrate: And with most of them, I'm just like, okay, it's cool,
 
-874
+875
 00:54:39,779 --> 00:54:41,590
 Michel Weststrate: but I don't get what the bigger picture is.
 
-875
+876
 00:54:42,140 --> 00:54:46,430
 Michel Weststrate: I mean, I I I I can recognize some other uh prior art in it,
 
-876
+877
 00:54:46,430 --> 00:54:51,340
 Michel Weststrate: and I can see something which is syntactically slightly nicer.
 
-877
+878
 00:54:52,140 --> 00:54:54,569
 Michel Weststrate: But I noticed that that the thing uh which is
 
-878
+879
 00:54:54,569 --> 00:54:58,126
 Michel Weststrate: important is what's the bigger picture uh behind it.
 
-879
+880
 00:54:58,126 --> 00:55:01,464
 Michel Weststrate: And uh if you can't communicate communicate that clearly,
 
-880
+881
 00:55:01,464 --> 00:55:06,440
 Michel Weststrate: and it's a separate skill from uh DORA engineering. That helps a lot.
 
-881
+882
 00:55:06,510 --> 00:55:11,144
 Michel Weststrate: And then it's really the the um the challenge of finding some
 
-882
+883
 00:55:11,144 --> 00:55:14,540
 Michel Weststrate: people who want to share their experience with your stuff,
 
-883
+884
 00:55:15,110 --> 00:55:18,408
 Michel Weststrate: because, well, clearly you yourself are
 
-884
+885
 00:55:18,408 --> 00:55:20,280
 Michel Weststrate: enthusiastic about the things you built yourself.
 
-885
+886
 00:55:21,320 --> 00:55:22,920
 Michel Weststrate: But if somebody else is enthusiastic,
 
-886
+887
 00:55:22,980 --> 00:55:26,258
 Michel Weststrate: that means that the idea uh landed and became clear,
 
-887
+888
 00:55:26,258 --> 00:55:28,850
 Michel Weststrate: uh, it's valuable for uh all of us.
 
-888
+889
 00:55:29,260 --> 00:55:35,608
 chantastic: Yeah, I think that that is one great gauge of success is when you see other people
 
-889
+890
 00:55:35,608 --> 00:55:38,663
 chantastic: using the library that you made to solve
 
-890
+891
 00:55:38,663 --> 00:55:42,130
 chantastic: another problem or a a higher level problem.
 
-891
+892
 00:55:42,980 --> 00:55:45,095
 chantastic: Um, have you seen- I know that there's a
 
-892
+893
 00:55:45,095 --> 00:55:48,020
 chantastic: number of libraries now that are using Immer,
 
-893
+894
 00:55:48,890 --> 00:55:52,640
 chantastic: um, with components or for state management.
 
-894
+895
 00:55:52,720 --> 00:55:55,353
 chantastic: Um, are there some that seem like most interesting
 
-895
+896
 00:55:55,353 --> 00:55:58,550
 chantastic: to you or kind of embody the philosophy best?
 
-896
+897
 00:55:59,300 --> 00:56:04,570
 Michel Weststrate: Two I've uh I find very interesting are uh Unstated and React Copy-on-Write.
 
-897
+898
 00:56:05,520 --> 00:56:07,315
 Michel Weststrate: They're both quite similar.
 
-898
+899
 00:56:07,315 --> 00:56:08,890
 Michel Weststrate: They look a lot alike.
 
-899
+900
 00:56:09,530 --> 00:56:12,470
 Michel Weststrate: Um actually, the work on React Copy-on-Write was uh
 
-900
+901
 00:56:12,720 --> 00:56:14,820
 Michel Weststrate: stopped because of the introduction of uh hooks.
 
-901
+902
 00:56:17,780 --> 00:56:23,576
 Michel Weststrate: But Unstated is interesting because um it is It's small,
 
-902
+903
 00:56:23,576 --> 00:56:24,910
 Michel Weststrate: it has a simple API,
 
-903
+904
 00:56:25,320 --> 00:56:29,890
 Michel Weststrate: and it nicely uh embodies Immer in the bigger picture
 
-904
+905
 00:56:30,360 --> 00:56:34,670
 Michel Weststrate: of a state tree that is stored in the in the context.
 
-905
+906
 00:56:35,380 --> 00:56:36,150
 chantastic: Very interesting.
 
-906
+907
 00:56:36,860 --> 00:56:41,690
 chantastic: Well, it has been um it has been awesome talking with you and hearing about
 
-907
+908
 00:56:41,850 --> 00:56:46,950
 chantastic: your your ideas and the kind of serendipitous inspiration behind Immer.
 
-908
+909
 00:56:47,080 --> 00:56:48,750
 chantastic: Um so thank you so much for your time.
 
-909
+910
 00:56:49,130 --> 00:56:52,370
 chantastic: Is there anything else that you want to uh kind of leave us with?
 
-910
+911
 00:56:52,410 --> 00:56:55,890
 chantastic: Um any recommendations, any projects that you're super excited about,
 
-911
+912
 00:56:55,926 --> 00:56:59,480
 chantastic: people that you follow that inspire you, um anything?
 
-912
+913
 00:57:00,490 --> 00:57:03,860
 Michel Weststrate: A great recommendation I uh always want to make is like,
 
-913
+914
 00:57:04,250 --> 00:57:10,500
 Michel Weststrate: if you're at a conference, make uh sure to not just attend the talks,
 
-914
+915
 00:57:10,580 --> 00:57:16,623
 Michel Weststrate: um but find the speakers you want to talk to and maybe you don't
 
-915
+916
 00:57:16,623 --> 00:57:20,500
 Michel Weststrate: dare or maybe you're afraid not to be able to- I don't know.
 
-916
+917
 00:57:20,500 --> 00:57:22,800
 Michel Weststrate: Uh, actually, I don't know why people are afraid.
 
-917
+918
 00:57:23,120 --> 00:57:24,540
 Michel Weststrate: Uh, I don't know this.
 
-918
+919
 00:57:26,770 --> 00:57:31,266
 Michel Weststrate: People have to- are often hesitant to approach speakers,
 
-919
+920
 00:57:31,266 --> 00:57:34,940
 Michel Weststrate: either ones they're familiar with or which they don't know yet,
 
-920
+921
 00:57:35,380 --> 00:57:39,240
 Michel Weststrate: but really uh approach everybody you want at the conference.
 
-921
+922
 00:57:40,320 --> 00:57:42,310
 Michel Weststrate: That's how you get uh the most value out of it.
 
-922
+923
 00:57:42,930 --> 00:57:45,610
 chantastic: That hallway track is like the most important thing.
 
-923
+924
 00:57:45,640 --> 00:57:48,640
 chantastic: I mean, especially now that you can watch talks afterwards.
 
-924
+925
 00:57:48,740 --> 00:57:51,631
 chantastic: Like it seems weird sometimes because now like talks are
 
-925
+926
 00:57:51,631 --> 00:57:54,750
 chantastic: like empty and they end up just being like a video online.
 
-926
+927
 00:57:55,400 --> 00:57:59,971
 chantastic: But yeah, like getting out there and talking with people that are building
 
-927
+928
 00:57:59,971 --> 00:58:04,060
 chantastic: the libraries that you use and asking them questions in person and talking,
 
-928
+929
 00:58:04,420 --> 00:58:05,641
 chantastic: you know, like we're talking right now,
 
-929
+930
 00:58:05,641 --> 00:58:08,451
 chantastic: just about the inspiration and you know what
 
-930
+931
 00:58:08,451 --> 00:58:10,950
 chantastic: their thought process is, is is invaluable.
 
-931
+932
 00:58:11,700 --> 00:58:12,952
 Michel Weststrate: Exactly, exactly.
 
-932
+933
 00:58:12,952 --> 00:58:16,303
 Michel Weststrate: I mean, often I I miss talks which I wanted to
 
-933
+934
 00:58:16,303 --> 00:58:18,470
 Michel Weststrate: go to because I'm still talking to somebody.
 
-934
+935
 00:58:19,540 --> 00:58:22,160
 Michel Weststrate: And that's, I think, the way uh how it should be.
 
-935
+936
 00:58:22,330 --> 00:58:24,860
 Michel Weststrate: Because like if you miss a talk, you can always watch it back.
 
-936
+937
 00:58:25,150 --> 00:58:31,030
 Michel Weststrate: Uh but you can't replay a conversation you have uh in the canteen.
 
-937
+938
 00:58:31,490 --> 00:58:33,996
 chantastic: Absolutely. Well, thank you so much for your time.
 
-938
+939
 00:58:33,996 --> 00:58:37,580
 chantastic: I really do appreciate uh you taking the time to meet with me.
 
-939
+940
 00:58:37,580 --> 00:58:40,049
 chantastic: And I know that we uh kind of had some like
 
-940
+941
 00:58:40,049 --> 00:58:42,140
 chantastic: scheduling things and kind of moving it around.
 
-941
+942
 00:58:42,140 --> 00:58:45,856
 chantastic: And so, I really appreciate your time and uh just talking with us about what
 
-942
+943
 00:58:45,856 --> 00:58:51,000
 chantastic: you're working on and um how it could really improve people's applications.
 
-943
+944
 00:58:51,850 --> 00:58:53,080
 chantastic: So, thanks so much for your work.
 
-944
+945
 00:58:54,250 --> 00:58:56,973
 chantastic: Thanks for listening to this episode of React Podcast.
 
-945
+946
 00:58:56,973 --> 00:59:02,690
 chantastic: Links and notes for this show are available at reactpodcast.com/51.
 
-946
+947
 00:59:02,860 --> 00:59:08,712
 chantastic: As you go, I hope you leave inspired to build something around a cumbersome pattern.
 
-947
+948
 00:59:08,730 --> 00:59:11,770
 chantastic: At times it can feel like coloring outside the lines,
 
-948
+949
 00:59:11,770 --> 00:59:13,724
 chantastic: but that's where the great ideas are.
 
-949
+950
 00:59:13,724 --> 00:59:17,343
 chantastic: Don't be afraid to play around and see where it goes.
 
-950
+951
 00:59:17,343 --> 00:59:18,623
 chantastic: I'm excited for you.
 
-951
+952
 00:59:18,623 --> 00:59:20,130
 chantastic: Thanks for listening.
 
-952
+953
 00:59:20,920 --> 00:59:25,241
 chantastic: This episode of React Podcast was edited by Mikael Delport.
 
-953
+954
 00:59:25,241 --> 00:59:28,818
 chantastic: It was produced by Mikael Delport and Sarah Jackson.
 
-954
+955
 00:59:28,818 --> 00:59:31,234
 chantastic: You can find React Podcast on Spec,
 
-955
+956
 00:59:31,234 --> 00:59:34,416
 chantastic: a network to help designers and developers level up.
 
-956
+957
 00:59:34,416 --> 00:59:38,990
 chantastic: Visit spec.fm to find other shows that will take you further in your career.
 
-957
+958
 00:59:38,990 --> 00:59:41,570
 chantastic: Help us out by reviewing this show on iTunes.
 
-958
+959
 00:59:41,570 --> 00:59:44,806
 chantastic: Your reviews help the show grow and help us ensure
 
-959
+960
 00:59:44,806 --> 00:59:48,183
 chantastic: great guests and awesome content week to week.
 
-960
+961
 00:59:48,183 --> 00:59:52,780
 chantastic: To join the discussion visit reactpodcast.com/chat
 
-961
+962
 00:59:52,810 --> 00:59:55,441
 chantastic: or follow us on Twitter @reactpodcast.
 
-962
+963
 00:59:55,441 --> 00:59:56,777
 chantastic: I'm @chantastic.
 
-963
+964
 00:59:56,777 --> 00:59:58,923
 chantastic: To stay out of the discussion but get updates,
 
-964
+965
 00:59:58,923 --> 01:00:03,230
 chantastic: visit reactpodcast.com/news and sign up for emails.
 
-965
+966
 01:00:03,240 --> 01:00:05,350
 chantastic: Thanks so much for giving us your attention.
 
-966
+967
 01:00:05,400 --> 01:00:08,190
 chantastic: We'll be in your ears again next week.
