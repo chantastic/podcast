@@ -5,6 +5,7 @@
   "summary": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
   "subtitle": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
   "author": "Michael Chan",
+  "authorPerson": "chantastic",
   "owner": {
     "name": "Michael Chan",
     "email": "hi+podcast@chan.dev"

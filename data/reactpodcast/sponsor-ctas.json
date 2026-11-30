@@ -1,0 +1,53 @@
+{
+  "_comment": "APPROVED by Chan 2026-11-29 9:02 PM PT (as drafted). One normalized CTA per sponsor (name + short pitch + link) used on every episode it sponsored. cta_url null = sponsors.url. scripts/extract-entities.py copies these into entities.json; docs/sponsor-ctas-review.md has the rationale.",
+  "sponsors": {
+    "aws-amplify": {
+      "cta": "AWS Amplify is the fastest, easiest way to build web and mobile apps that scale.",
+      "cta_url": "https://aws.amazon.com/amplify/"
+    },
+    "clubhouse": {
+      "cta": "Clubhouse (now Shortcut) is project management that brings everyone, on every team, together.",
+      "cta_url": "https://www.shortcut.com"
+    },
+    "g2i": {
+      "cta": "G2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired.",
+      "cta_url": null
+    },
+    "gitprime": {
+      "cta": "GitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed.",
+      "cta_url": null
+    },
+    "honeybadger": {
+      "cta": "When errors make it all the way to a user, you want Honeybadger monitoring at your back.",
+      "cta_url": null
+    },
+    "imgix": {
+      "cta": "imgix delivers sharp, snappy images with powerful image processing and a simple API, on a global CDN.",
+      "cta_url": "https://www.imgix.com"
+    },
+    "infinite-red": {
+      "cta": "In over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years.",
+      "cta_url": null
+    },
+    "level-up-tutorials": {
+      "cta": "Become a better web developer with Level Up Tutorials.",
+      "cta_url": null
+    },
+    "linode": {
+      "cta": "Instantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location.",
+      "cta_url": null
+    },
+    "retool": {
+      "cta": "Build internal tools, remarkably fast, with Retool. Connect to anything with an API, drag and drop React components, and write JS anywhere.",
+      "cta_url": null
+    },
+    "testcafe": {
+      "cta": "TestCafe is a free, open-source Node.js tool for end-to-end web testing in JavaScript or TypeScript, with no WebDriver required.",
+      "cta_url": "https://testcafe.io"
+    },
+    "toptal": {
+      "cta": "Join Toptal's network of top freelance developers and work with leading companies, however and wherever you like.",
+      "cta_url": null
+    }
+  }
+}

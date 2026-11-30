@@ -18,6 +18,12 @@ const text = (h) => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim();
 // Link text per kind. One map, so relabelling (e.g. "Twitter" → "X") is one edit.
 export const LINK_LABELS = { x: 'Twitter', github: 'GitHub', website: 'Website' };
 export const LINK_ORDER = ['x', 'github', 'website'];
+// A personal site hosted on a profile service keeps that service's name as its link text (as the notes had it).
+const WEBSITE_HOST_LABELS = { 'medium.com': 'Medium', 'codepen.io': 'CodePen' };
+export function linkLabel(kind, url) {
+  if (kind === 'website') { const h = hostOf(url); if (h && WEBSITE_HOST_LABELS[h]) return WEBSITE_HOST_LABELS[h]; }
+  return LINK_LABELS[kind];
+}
 
 export const notesFromEntities = (show) => show?.notesFromEntities === true;
 
@@ -64,7 +70,7 @@ export function creditsHtml(people) {
   const ordered = [...people.filter((p) => p.role !== 'host'), ...people.filter((p) => p.role === 'host')];
   const li = ordered.map((p) => {
     const links = [
-      ...LINK_ORDER.filter((k) => p.links?.[k]).map((k) => `<a href="${esc(p.links[k])}">${LINK_LABELS[k]}</a>`),
+      ...LINK_ORDER.filter((k) => p.links?.[k]).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`),
       ...(p.profileLinks || []).map((l) => `<a href="${esc(l.url)}">${esc(l.label)}</a>`),
     ];
     return `<li>${esc(p.name)}${links.length ? ` — ${links.join(', ')}` : ''}</li>`;

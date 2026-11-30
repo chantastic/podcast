@@ -1,9 +1,8 @@
-# Sponsor CTAs: DRAFT for Chan's approval (not applied)
+# Sponsor CTAs: APPROVED by Chan (Nov 29, 2026, 9:02 PM PT, as drafted)
 
 One normalized call to action per sponsor (name, short pitch, link), shown on **every** episode that sponsor
-sponsored, replacing the 111 stored sponsor reads (28 distinct wordings). Source: `data/reactpodcast/sponsor-ctas.draft.json`.
-Nothing is applied in PR A: `sponsors.cta` / `cta_url` exist (migration 0005) but are NULL, and the stored reads
-still render. PR B writes the approved text; the switch happens in PR C.
+sponsored, replacing the 111 stored sponsor reads (28 distinct wordings). Source: `data/reactpodcast/sponsor-ctas.json` (copied into entities.json and D1 `sponsors.cta` / `cta_url` in PR B).
+The stored reads still render until PR C turns `notesFromEntities` on.
 
 Rendered as `<h3>{name}</h3><p>{pitch} <a href="{link}">{link without https://www.}</a></p>` under one
 `<h2>Sponsors</h2>`. Every row of `data/reactpodcast/entities-review.csv` with action `cta_replaces_read`
@@ -29,8 +28,6 @@ free Clubhouse, Chain React tickets, GitPrime's printed book, AWS tutorial push)
 | TestCafe | 3 | TestCafe is a free, open-source Node.js tool for end-to-end web testing in JavaScript or TypeScript, with no WebDriver required. | https://testcafe.io | 200 (the reads already said testcafe.io) |
 | Toptal | 3 | Join Toptal's network of top freelance developers and work with leading companies, however and wherever you like. | https://www.toptal.com/freelance/jobs | 200 |
 
-Questions for Chan:
-1. Drop the dated offers (recommended), or keep each episode's original offer as episode text?
-2. Use the replacement links for AWS Amplify, Clubhouse, imgix (and TestCafe's own domain), or keep the stored vanity links?
+Approved as drafted: dated offers dropped; replacement links used for AWS Amplify, Clubhouse, imgix and TestCafe.
 
 Not sponsors (approved; stay as episode text): ep 31 GoFundMe for Gabe, ep 44 Manning code, ep 66 React Day Berlin discount.

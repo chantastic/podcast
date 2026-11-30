@@ -39,7 +39,8 @@ export function seriesNode(show, hosts = []) {
   const I = ids(show);
   const prod = show.environments.production;
   const sameAs = [show.links?.applePodcasts, show.links?.overcast, show.links?.twitter].filter(Boolean);
-  const author = hosts.find((h) => h.name === show.author);
+  // The feed's itunes:author stays show.author; JSON-LD links it to the person entity (show.authorPerson = slug).
+  const author = hosts.find((h) => h.slug === show.authorPerson) || hosts.find((h) => h.name === show.author);
   return {
     '@type': 'PodcastSeries',
     '@id': I.series,

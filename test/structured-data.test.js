@@ -76,10 +76,10 @@ describe('page shapes', () => {
     expect(node(b, 'BreadcrumbList').itemListElement.map((i) => i.name)).toEqual(['Home', 'Episodes', '123: Cassidy Williams on Dreams and Disasters in 2020']);
   });
 
-  test('episode without a host (27, panel) lists everyone as contributor; no transcript link', async () => {
+  test('panel episode 27: Michael Jackson hosts the five core-team guests; no transcript link', async () => {
     const e = node(await ld(EpisodePage, '/episodes/27'), 'PodcastEpisode');
-    expect(e.actor).toBeUndefined();
-    expect(e.contributor).toHaveLength(6);
+    expect(e.actor).toEqual([{ '@id': `${O}/people/michael-jackson#person` }]);
+    expect(e.contributor).toHaveLength(5);
     expect(e.subjectOf).toBeUndefined();
   });
 
@@ -99,7 +99,7 @@ describe('page shapes', () => {
   test('person: name, url, sameAs (website, X, GitHub); ProfilePage', async () => {
     const b = await ld(PersonPage, '/people/chantastic');
     expect(node(b, 'Person')).toEqual({
-      '@type': 'Person', '@id': `${O}/people/chantastic#person`, name: 'Michael Chan', url: `${O}/people/chantastic`,
+      '@type': 'Person', '@id': `${O}/people/chantastic#person`, name: 'chantastic', url: `${O}/people/chantastic`,
       sameAs: ['https://chan.dev', 'https://twitter.com/chantastic', 'https://github.com/chantastic'], mainEntityOfPage: { '@id': `${O}/people/chantastic` },
     });
     expect(node(b, 'ProfilePage')).toMatchObject({ mainEntity: { '@id': `${O}/people/chantastic#person` } });

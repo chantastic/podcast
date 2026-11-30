@@ -26,8 +26,8 @@ output). With the flag on it replaces the stored Featuring section with a list g
 content is untouched and the feed's 4,000-character trim still applies.
 `node scripts/entities-dry-run.mjs reactpodcast` writes `data/reactpodcast/entities-review.csv`: every link,
 name, credit and sponsor change the switch would make, with the decision behind it (`decided_by`) or
-`needs_chan=yes`. Steps: PR A (schema 0005, renderer behind the flag, dry run), PR B (populate profile links,
-aliases, roles, CTAs), PR C (strip stored blocks, turn the flag on), PR D (`podcast:person`), PR E (seed terms).
+`needs_chan=yes`. Steps: PR A (schema 0005, renderer behind the flag, dry run), PR B (done: profile links via
+`entities-overrides.json` `profileLinks`, aliases, ep 27 role, CTAs via `sponsor-ctas.json`, display name `chantastic`), PR C (strip stored blocks, turn the flag on), PR D (`podcast:person`), PR E (seed terms).
 
 Migration 0005 also adds triggers: any change to people, person_links, person_profile_links, episode_people,
 sponsors or episode_sponsors touches `episodes.updated_at` for the affected episodes, so the feed's

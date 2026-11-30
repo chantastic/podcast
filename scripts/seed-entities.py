@@ -24,8 +24,12 @@ def statements(show, replace=False):
             yield f"INSERT INTO person_aliases (alias, person_slug) VALUES ({q(a)}, {q(p['slug'])}) ON CONFLICT DO NOTHING;"
         for kind, url in p['links'].items():
             yield f"INSERT INTO person_links (person_slug, kind, url) VALUES ({q(p['slug'])}, {q(kind)}, {q(url)}) ON CONFLICT (person_slug, kind) {upd(['url'])};"
+        for i, l in enumerate(p.get('profileLinks', [])):
+            yield (f"INSERT INTO person_profile_links (person_slug, url, label, position) VALUES ({q(p['slug'])}, {q(l['url'])}, {q(l['label'])}, {i}) "
+                   f"ON CONFLICT (person_slug, url) {upd(['label', 'position'])};")
     for s in d['sponsors']:
-        yield f"INSERT INTO sponsors (slug, name, url) VALUES ({q(s['slug'])}, {q(s['name'])}, {q(s['url'])}) ON CONFLICT (slug) {upd(['name', 'url'])};"
+        yield (f"INSERT INTO sponsors (slug, name, url, cta, cta_url) VALUES ({q(s['slug'])}, {q(s['name'])}, {q(s['url'])}, {q(s.get('cta'))}, {q(s.get('cta_url'))}) "
+               f"ON CONFLICT (slug) {upd(['name', 'url', 'cta', 'cta_url'])};")
     if replace:
         yield f"DELETE FROM episode_people WHERE show_id = {q(show)};"
         yield f"DELETE FROM episode_sponsors WHERE show_id = {q(show)};"

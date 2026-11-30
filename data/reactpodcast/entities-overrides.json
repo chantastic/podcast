@@ -2,7 +2,7 @@
   "_comment": "Curation rules for scripts/extract-entities.py (show-specific). Roles and name corrections come from data/reactpodcast/guests.json (transcripts pipeline, GLI-22); this file adds what that list doesn't cover.",
   "aliases": {
     "chantastic": [
-      "chantastic",
+      "Michael Chan",
       "Chantastic"
     ],
     "shawn-wang": [
@@ -12,6 +12,12 @@
     ],
     "chris-sev": [
       "Chris on Code"
+    ],
+    "phani-raju": [
+      "Rajuyn"
+    ],
+    "emma-bostian": [
+      "Emma Wedekind"
     ]
   },
   "notPeople": [
@@ -120,12 +126,82 @@
     }
   ],
   "canonicalNames": {
-    "chantastic": "Michael Chan",
-    "Chantastic": "Michael Chan",
+    "Chantastic": "chantastic",
     "swyx (Shawn Wang)": "swyx",
     "Shawn Swyx Wang": "swyx",
     "Shawn Wang": "swyx",
-    "Chris on Code": "Chris Sev"
+    "Chris on Code": "Chris Sev",
+    "Michael Chan": "chantastic"
   },
-  "roleOverrides": {}
+  "roleOverrides": {
+    "27": {
+      "Michael Jackson": {
+        "role": "host",
+        "why": "Chan 2026-11-29: Michael Jackson interviews the React core team (no other host)"
+      }
+    }
+  },
+  "profileLinks": {
+    "christina-holland": [
+      {
+        "url": "http://www.cracked.com/blog/author/Mortal+Wombat/",
+        "label": "Writing"
+      }
+    ],
+    "sophia-shoemaker": [
+      {
+        "url": "http://newsletter.fullstackreact.com/",
+        "label": "Newsletter"
+      }
+    ],
+    "justin-e-samuels": [
+      {
+        "url": "https://www.instagram.com/thugdebugger/",
+        "label": "Instagram"
+      }
+    ],
+    "evan-bacon": [
+      {
+        "url": "https://www.youtube.com/user/Baconbrix",
+        "label": "YouTube"
+      }
+    ],
+    "maggie-appleton": [
+      {
+        "url": "https://dribbble.com/mappleton",
+        "label": "Dribbble"
+      }
+    ],
+    "chris-biscardi": [
+      {
+        "url": "https://egghead.io/instructors/chris-biscardi?af=1x80ad",
+        "label": "egghead"
+      }
+    ],
+    "chantastic": [
+      {
+        "url": "https://egghead.io/instructors/michael-chan?af=1x80ad",
+        "label": "egghead"
+      }
+    ],
+    "adam-wathan": [
+      {
+        "url": "https://egghead.io/instructors/adam-wathan?af=1x80ad",
+        "label": "egghead"
+      }
+    ],
+    "laurie-barth": [
+      {
+        "url": "https://egghead.io/instructors/laurie-barth?af=1x80ad",
+        "label": "egghead"
+      }
+    ],
+    "domitrius-clark": [
+      {
+        "url": "https://egghead.io/instructors/domitrius-clark?af=1x80ad",
+        "label": "egghead"
+      }
+    ]
+  },
+  "_decisions": "Chan 2026-11-29 (PT): entity link wins in conflicts (Sara Vieira 12, Ryan Florence 22/31, Matt Perry 35, Brian Vaughn), chan.dev/blog -> chan.dev, ep 27 Michael Jackson host, ep 90 Max Stoiber guest, display name 'chantastic' (slug chantastic), sponsor CTAs approved (sponsor-ctas.json)."
 }

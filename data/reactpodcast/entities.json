@@ -22,7 +22,13 @@
         "github": "https://github.com/adamwathan",
         "website": "https://adamwathan.me",
         "x": "https://twitter.com/adamwathan"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://egghead.io/instructors/adam-wathan?af=1x80ad",
+          "label": "egghead"
+        }
+      ]
     },
     {
       "slug": "alex-banks",
@@ -116,16 +122,22 @@
     },
     {
       "slug": "chantastic",
-      "name": "Michael Chan",
+      "name": "chantastic",
       "aliases": [
         "Chantastic",
-        "chantastic"
+        "Michael Chan"
       ],
       "links": {
         "github": "https://github.com/chantastic",
         "website": "https://chan.dev",
         "x": "https://twitter.com/chantastic"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://egghead.io/instructors/michael-chan?af=1x80ad",
+          "label": "egghead"
+        }
+      ]
     },
     {
       "slug": "chris-biscardi",
@@ -135,7 +147,13 @@
         "github": "https://github.com/ChristopherBiscardi",
         "website": "https://www.christopherbiscardi.com",
         "x": "https://twitter.com/chrisbiscardi"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://egghead.io/instructors/chris-biscardi?af=1x80ad",
+          "label": "egghead"
+        }
+      ]
     },
     {
       "slug": "chris-sev",
@@ -166,7 +184,13 @@
       "links": {
         "github": "https://github.com/hsubox76",
         "x": "https://twitter.com/americanwombat"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "http://www.cracked.com/blog/author/Mortal+Wombat/",
+          "label": "Writing"
+        }
+      ]
     },
     {
       "slug": "dan-abramov",
@@ -243,7 +267,13 @@
       "links": {
         "github": "https://github.com/domitriusclark",
         "x": "https://twitter.com/domitriusclark"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://egghead.io/instructors/domitrius-clark?af=1x80ad",
+          "label": "egghead"
+        }
+      ]
     },
     {
       "slug": "eli-white",
@@ -267,7 +297,9 @@
     {
       "slug": "emma-bostian",
       "name": "Emma Bostian",
-      "aliases": [],
+      "aliases": [
+        "Emma Wedekind"
+      ],
       "links": {
         "github": "https://github.com/emmawedekind",
         "website": "https://emmawedekind.com",
@@ -290,7 +322,13 @@
       "links": {
         "github": "https://github.com/EvanBacon",
         "x": "https://twitter.com/Baconbrix"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://www.youtube.com/user/Baconbrix",
+          "label": "YouTube"
+        }
+      ]
     },
     {
       "slug": "eve-porcello",
@@ -498,7 +536,13 @@
       "links": {
         "github": "https://github.com/thugdebugger",
         "x": "https://twitter.com/ThugDebugger"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://www.instagram.com/thugdebugger/",
+          "label": "Instagram"
+        }
+      ]
     },
     {
       "slug": "ken-wheeler",
@@ -579,7 +623,13 @@
         "github": "https://github.com/laurieontech",
         "website": "https://laurieontech.com",
         "x": "https://twitter.com/laurieontech"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://egghead.io/instructors/laurie-barth?af=1x80ad",
+          "label": "egghead"
+        }
+      ]
     },
     {
       "slug": "laurie-voss",
@@ -608,7 +658,13 @@
       "links": {
         "website": "https://maggieappleton.com",
         "x": "https://twitter.com/mappletons"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "https://dribbble.com/mappleton",
+          "label": "Dribbble"
+        }
+      ]
     },
     {
       "slug": "marcy-sutton",
@@ -748,7 +804,9 @@
     {
       "slug": "phani-raju",
       "name": "Phani Raju",
-      "aliases": [],
+      "aliases": [
+        "Rajuyn"
+      ],
       "links": {
         "github": "https://github.com/phanatic",
         "website": "https://phanatic.github.io",
@@ -864,7 +922,13 @@
       "aliases": [],
       "links": {
         "x": "https://twitter.com/wisecobbler"
-      }
+      },
+      "profileLinks": [
+        {
+          "url": "http://newsletter.fullstackreact.com/",
+          "label": "Newsletter"
+        }
+      ]
     },
     {
       "slug": "sophie-alpert",
@@ -1416,42 +1480,42 @@
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "sebastian-markbage",
-      "role": "guest",
+      "person": "michael-jackson",
+      "role": "host",
       "position": 0
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "sophie-alpert",
+      "person": "sebastian-markbage",
       "role": "guest",
       "position": 1
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "dan-abramov",
+      "person": "sophie-alpert",
       "role": "guest",
       "position": 2
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "andrew-clark",
+      "person": "dan-abramov",
       "role": "guest",
       "position": 3
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "brian-vaughn",
+      "person": "andrew-clark",
       "role": "guest",
       "position": 4
     },
     {
       "episode": 27,
       "guid": "740e3daa-a50d-4ebf-8ec3-2dc491215832",
-      "person": "michael-jackson",
+      "person": "brian-vaughn",
       "role": "guest",
       "position": 5
     },
@@ -2818,62 +2882,86 @@
     {
       "slug": "aws-amplify",
       "name": "AWS Amplify",
-      "url": "https://awsamplify.info/react"
+      "url": "https://awsamplify.info/react",
+      "cta": "AWS Amplify is the fastest, easiest way to build web and mobile apps that scale.",
+      "cta_url": "https://aws.amazon.com/amplify/"
     },
     {
       "slug": "clubhouse",
       "name": "Clubhouse",
-      "url": "https://clubhouse.io/react"
+      "url": "https://clubhouse.io/react",
+      "cta": "Clubhouse (now Shortcut) is project management that brings everyone, on every team, together.",
+      "cta_url": "https://www.shortcut.com"
     },
     {
       "slug": "g2i",
       "name": "G2i",
-      "url": "https://www.g2i.co/"
+      "url": "https://www.g2i.co/",
+      "cta": "G2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired.",
+      "cta_url": null
     },
     {
       "slug": "gitprime",
       "name": "GitPrime",
-      "url": "https://www.gitprime.com"
+      "url": "https://www.gitprime.com",
+      "cta": "GitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed.",
+      "cta_url": null
     },
     {
       "slug": "honeybadger",
       "name": "Honeybadger",
-      "url": "https://www.honeybadger.io"
+      "url": "https://www.honeybadger.io",
+      "cta": "When errors make it all the way to a user, you want Honeybadger monitoring at your back.",
+      "cta_url": null
     },
     {
       "slug": "imgix",
       "name": "imgix",
-      "url": "https://imgix.com/reactpodcast"
+      "url": "https://imgix.com/reactpodcast",
+      "cta": "imgix delivers sharp, snappy images with powerful image processing and a simple API, on a global CDN.",
+      "cta_url": "https://www.imgix.com"
     },
     {
       "slug": "infinite-red",
       "name": "Infinite Red",
-      "url": "https://reactpodcast.infinite.red/"
+      "url": "https://reactpodcast.infinite.red/",
+      "cta": "In over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years.",
+      "cta_url": null
     },
     {
       "slug": "level-up-tutorials",
       "name": "Level Up Tutorials",
-      "url": "https://www.leveluptutorials.com"
+      "url": "https://www.leveluptutorials.com",
+      "cta": "Become a better web developer with Level Up Tutorials.",
+      "cta_url": null
     },
     {
       "slug": "linode",
       "name": "Linode",
-      "url": "https://linode.com/react/"
+      "url": "https://linode.com/react/",
+      "cta": "Instantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location.",
+      "cta_url": null
     },
     {
       "slug": "retool",
       "name": "Retool",
-      "url": "https://retool.com/reactpodcast"
+      "url": "https://retool.com/reactpodcast",
+      "cta": "Build internal tools, remarkably fast, with Retool. Connect to anything with an API, drag and drop React components, and write JS anywhere.",
+      "cta_url": null
     },
     {
       "slug": "testcafe",
       "name": "TestCafe",
-      "url": "https://devexpress.github.io/testcafe/"
+      "url": "https://devexpress.github.io/testcafe/",
+      "cta": "TestCafe is a free, open-source Node.js tool for end-to-end web testing in JavaScript or TypeScript, with no WebDriver required.",
+      "cta_url": "https://testcafe.io"
     },
     {
       "slug": "toptal",
       "name": "Toptal",
-      "url": "https://www.toptal.com/freelance/jobs"
+      "url": "https://www.toptal.com/freelance/jobs",
+      "cta": "Join Toptal's network of top freelance developers and work with leading companies, however and wherever you like.",
+      "cta_url": null
     }
   ],
   "episodeSponsors": [
@@ -3588,12 +3676,12 @@
     {
       "kind": "role",
       "episode": 27,
-      "text": "no host recorded"
+      "text": "Michael Jackson set to host: Chan 2026-11-29: Michael Jackson interviews the React core team (no other host)"
     },
     {
       "kind": "role",
       "episode": 27,
-      "text": "guests.json needs_review (multiple_guests, panel, no_individual_names_in_title, host_unclear): hosts [], guests ['Sebastian Markbåge', 'Sophie Alpert', 'Dan Abramov', 'Andrew Clark', 'Brian Vaughn', 'Michael Jackson']"
+      "text": "guests.json needs_review (multiple_guests, panel, no_individual_names_in_title, host_unclear): hosts ['Michael Jackson'], guests ['Sebastian Markbåge', 'Sophie Alpert', 'Dan Abramov', 'Andrew Clark', 'Brian Vaughn']"
     },
     {
       "kind": "role",
@@ -3614,6 +3702,11 @@
       "kind": "role",
       "episode": 102,
       "text": "guests.json needs_review (multiple_guests, title_first_names_only, shownotes_typo_corrected): hosts ['Michael Chan'], guests ['Eve Porcello', 'Alex Banks']"
+    },
+    {
+      "kind": "name",
+      "person": "chantastic",
+      "text": "\"chantastic\" looks like a handle or nickname; full name not in the notes"
     },
     {
       "kind": "name",
