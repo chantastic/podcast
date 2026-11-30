@@ -1,5 +1,6 @@
 import { esc, cdata } from './xml.js';
 import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks } from './urls.js';
+import { transcriptMediaKey } from './transcripts.js';
 
 // RFC 2822 UTC, matching existing <lastBuildDate> style. HTTP Last-Modified uses GMT (toUTCString).
 export function rfc2822Utc(date) {
@@ -106,8 +107,13 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
     L.push(`      <itunes:explicit>${explicitValue(e.explicit)}</itunes:explicit>`);
     L.push(`      <itunes:episodeType>${esc(e.episodeType)}</itunes:episodeType>`);
     L.push(`      <itunes:episode>${e.number}</itunes:episode>`);
-    if (e.hasTranscript || e.transcriptHtml) L.push(`      <podcast:transcript url="${esc(episodeUrl(env, e))}/transcript" type="text/html"/>`);
-    if (e.transcriptVttKey) L.push(`      <podcast:transcript url="${esc(episodeUrl(env, e))}/transcript.vtt" type="text/vtt"/>`);
+    // VTT/SRT only, and only for episodes with timed transcripts. No text/html tag and no page/anchor URL.
+    if (e.transcriptVttKey) {
+      const vtt = mediaUrl(env, transcriptMediaKey(show, e.slug, 'vtt'));
+      const srt = mediaUrl(env, transcriptMediaKey(show, e.slug, 'srt'));
+      L.push(`      <podcast:transcript url="${esc(vtt)}" type="text/vtt"/>`);
+      L.push(`      <podcast:transcript url="${esc(srt)}" type="application/x-subrip"/>`);
+    }
     L.push('    </item>');
   }
   L.push('  </channel>');

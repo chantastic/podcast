@@ -54,7 +54,6 @@ Cassidy Williams opens up about her grand visions for 2020, the challenges she e
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>123</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/123/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">439bcdfd-0811-4cd5-a069-5e850ec18f38</guid>
@@ -103,7 +102,6 @@ At this year's NextJS conf, Vercel announced killer new performance features tha
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>121</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/121/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">712d220e-4bce-49bc-adc7-d4fa7be9764c</guid>
@@ -141,7 +139,6 @@ He shares what he's doing at ui.dev to help new developers get a foothold in mod
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>120</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/120/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">888bddc3-aa00-4552-8098-20f9b32ff790</guid>
@@ -167,7 +164,6 @@ He shares what he's learned from other open source projects and vibrant communit
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>119</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/119/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">a6450012-1a7f-462f-9f7b-652cd15a3fae</guid>
@@ -193,7 +189,6 @@ She shows us how to save ourselves from the &quot;apropcalypse&quot; by leaning 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>118</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/118/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">295ab005-6933-4b49-8a0b-841e7931ba76</guid>
@@ -223,7 +218,6 @@ Tom is a co-founder of GitHub, creator of Jekyll (the OG static site…</itunes:
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>117</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/117/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">9952bb97-c7c7-4de8-a8ae-32cb4ff61301</guid>
@@ -251,7 +245,6 @@ In this episode Marcy illuminates the value of accessibility on the web, her fav
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>116</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/116/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">4c96bb77-1b69-450a-9a65-e4ce19d99f6c</guid>
@@ -277,7 +270,6 @@ He shares some insights about how Facebook organizes around features…</itunes:
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>115</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/115/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">c6fae041-7286-4b86-a92d-f01ab955c79a</guid>
@@ -308,7 +300,6 @@ His book shines a spotlight on career patterns and practices that many had to le
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>114</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/114/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">7ceb45cb-4fe0-40e7-8cae-d30305874955</guid>
@@ -339,7 +330,6 @@ If you play Destiny, you've surely used this…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>113</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/113/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">dddd9445-54cd-4057-be50-5cd92b88a610</guid>
@@ -372,7 +362,6 @@ When you finish this episode and think…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>112</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/112/transcript" type="text/html"/>
     </item>
     <item>
       <guid isPermaLink="false">adf3e70b-2e9c-42b6-bed8-fabf08d616ca</guid>
@@ -7780,8 +7769,8 @@ They talk Rails, Lerna, monorepos, Figma…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>18</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/18/transcript" type="text/html"/>
-      <podcast:transcript url="https://chantastic.fm/episodes/18/transcript.vtt" type="text/vtt"/>
+      <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/18.vtt" type="text/vtt"/>
+      <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/18.srt" type="application/x-subrip"/>
     </item>
     <item>
       <guid isPermaLink="false">a2aca906-a9aa-4e45-9de8-d0604a6bc299</guid>
@@ -8010,8 +7999,8 @@ They talk Rails, Lerna, monorepos, Figma…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>14</itunes:episode>
-      <podcast:transcript url="https://chantastic.fm/episodes/14/transcript" type="text/html"/>
-      <podcast:transcript url="https://chantastic.fm/episodes/14/transcript.vtt" type="text/vtt"/>
+      <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/14.vtt" type="text/vtt"/>
+      <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/14.srt" type="application/x-subrip"/>
     </item>
     <item>
       <guid isPermaLink="false">f41ce96d-bae4-4dc3-b2f0-6685b2db3943</guid>

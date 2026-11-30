@@ -3,7 +3,7 @@
 import { env as bindings } from 'cloudflare:workers';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
 import { episodePeople, episodeSponsors, listPeople, getPerson, listSponsors, getSponsor } from './entities.js';
-import { matchRoute, legacyOrNull, redirect } from './site.js';
+import { matchRoute, legacyOrNull, redirect, episodePath } from './site.js';
 
 export async function loadPage(Astro, expected) {
   const { show, env } = Astro.locals.host;
@@ -25,13 +25,13 @@ export async function loadPage(Astro, expected) {
     } else {
       const e = await getEpisode(db, show.id, route.slug);
       if (e) {
-        if (expected === 'transcript') {
-          const transcript = await getTranscript(db, show.id, e.slug);
-          if (transcript) return { view: 'transcript', show, env, e, transcript };
-          return e.transcriptHtml ? { view: 'transcript', show, env, e } : redirect(`/episodes/${e.slug}`);
-        }
-        const [people, sponsors] = await Promise.all([episodePeople(db, show.id, e.guid), episodeSponsors(db, show.id, e.guid)]);
-        return { view: 'episode', show, env, e, people, sponsors };
+        if (expected === 'transcript') return redirect(`${episodePath(e)}#transcript`);
+        const [people, sponsors, transcript] = await Promise.all([
+          episodePeople(db, show.id, e.guid),
+          episodeSponsors(db, show.id, e.guid),
+          getTranscript(db, show.id, e.slug),
+        ]);
+        return { view: 'episode', show, env, e, people, sponsors, transcript };
       }
     }
   }

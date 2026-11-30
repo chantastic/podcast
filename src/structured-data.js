@@ -112,14 +112,12 @@ export function episodeLd(show, e, { people = [], sponsors = [] } = {}) {
     ...(hosts.length ? { actor: hosts.map((p) => ref(I.person(p))) } : {}),
     ...(guests.length ? { contributor: guests.map((p) => ref(I.person(p))) } : {}),
     ...(sponsors.length ? { sponsor: sponsors.map((s) => ref(I.organization(s))) } : {}),
-    ...((e.hasTranscript || e.transcriptHtml) ? { subjectOf: ref(I.transcript(e)) } : {}),
     mainEntityOfPage: ref(I.page(path)),
   };
   const crumbs = [['Episodes', '/episodes'], [e.title, path]];
   return graph(
     pageNode(show, 'WebPage', path, e.title, crumbs, { description: metaDescription(e.summary || e.subtitle || show.description) || undefined, mainEntity: ref(I.episode(e)), primaryImageOfPage: imageUrl(show, prod, e) }),
     episode,
-    (e.hasTranscript || e.transcriptHtml) && { '@type': 'WebPage', '@id': I.transcript(e), url: I.transcript(e), name: `Transcript: ${e.title}`, about: ref(I.episode(e)) },
     people.map((p) => personNode(show, p)),
     sponsors.map((s) => orgNode(show, s)),
     breadcrumbs(show, path, crumbs),

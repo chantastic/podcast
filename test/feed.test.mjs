@@ -41,6 +41,8 @@ test('legacy URLs redirect to episode pages', () => {
   const nums = new Set(eps.map((e) => e.number));
   assert.deepEqual(legacyRedirect(show, '/42', nums), { location: '/episodes/42', status: 301 });
   assert.deepEqual(legacyRedirect(show, '/episodes/123-XHRPTLZZ', nums), { location: '/episodes/123', status: 301 });
+  assert.deepEqual(legacyRedirect(show, '/episodes/123-XHRPTLZZ/transcript', nums), { location: '/episodes/123#transcript', status: 301 });
+  assert.deepEqual(legacyRedirect(show, '/episodes/114/transcript/', nums), { location: '/episodes/114#transcript', status: 301 });
   assert.deepEqual(legacyRedirect(show, '/episodes/114/', nums), { location: '/episodes/114', status: 301 });
   assert.deepEqual(legacyRedirect(show, '/rss', nums), { location: '/feed.xml', status: 301 });
   assert.deepEqual(legacyRedirect(show, '/people/chris-on-code', nums), { location: '/people/chris-sev', status: 301 });
@@ -72,4 +74,16 @@ test('channel podcast:guid is the Simplecast-derived uuidv5 and is emitted once 
   assert.equal((channel.match(/<podcast:guid>/g) || []).length, 1);
   assert.ok(channel.includes('<podcast:guid>7b52726f-4fe8-525e-9e5d-8e9320f34a3e</podcast:guid>'));
   assert.equal((xml.match(/<podcast:guid>/g) || []).length, 1);
+});
+
+test('feed has no HTML transcript tags or transcript text in item descriptions', () => {
+  const xml = buildFeed(show, env, eps);
+  assert.equal(xml.includes('type="text/html"'), false);
+  assert.equal(/<podcast:transcript[^>]*(?:\/episodes\/\d+(?:\/transcript|#transcript))/.test(xml), false);
+  // episodes.json has no timed VTT keys, so this path emits no transcript tags at all.
+  assert.equal(xml.includes('<podcast:transcript'), false);
+  assert.equal(xml.includes('id="transcript"'), false);
+  for (const e of eps) {
+    assert.ok((e.summary || '').length < 4000, `itunes:summary ${e.number} is under 4,000 characters`);
+  }
 });

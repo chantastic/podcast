@@ -43,7 +43,6 @@ for (const envName of ['staging', 'production']) {
       ['episode-1', EpisodePage, '/episodes/1'],
       ['episode-112', EpisodePage, '/episodes/112'],
       ['episode-123', EpisodePage, '/episodes/123'],
-      ['transcript-112', TranscriptPage, '/episodes/112/transcript'],
       ['people', PeoplePage, '/people'],
       ['person-michael-chan', PersonPage, '/people/michael-chan'],
       ['person-cassidy-williams', PersonPage, '/people/cassidy-williams'],
@@ -167,30 +166,47 @@ describe('chantastic.fm content', () => {
 });
 
 describe('D1 transcripts', () => {
-  test('episode 18 links named speakers and #t= timestamps', async () => {
-    const ep = await (await render(EpisodePage, 'production', '/episodes/18')).text();
-    expect(ep).toContain('href="/episodes/18/transcript"');
-    expect(ep).toContain('Read the transcript');
-    const res = await render(TranscriptPage, 'production', '/episodes/18/transcript');
+  test('episode 18 shows the transcript on the episode page with named speakers and #t= timestamps', async () => {
+    const res = await render(EpisodePage, 'production', '/episodes/18');
     expect(res.status).toBe(200);
     const html = await res.text();
+    expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/episodes/18">');
+    expect(html).toContain('<h2 id="transcript">Transcript</h2>');
+    expect(html).toContain('href="#transcript">Jump to transcript</a>');
+    expect(html).not.toContain('Read the transcript');
+    expect(html).not.toContain('href="/episodes/18/transcript"');
+    expect(html).not.toMatch(/<details/i);
+    expect(html).not.toMatch(/display\s*:\s*none/i);
     expect(html).toContain('<a class="t" href="#t=00:20">[00:00:20]</a>');
     expect(html).toContain('<a href="/people/michael-chan">Michael Chan</a>');
     expect(html).toContain('<a href="/people/nikolai-tillmann">Nikolai Tillmann</a>');
     expect(html).toContain('Sponsor:');
     expect(html).not.toContain('/people/sponsor');
     expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
+    const ld = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    expect(ld).toBeTruthy();
+    expect(ld[1]).not.toContain("I'm Chantastic");
   });
 
-  test('pending episode 14 keeps generic speaker labels', async () => {
-    const res = await render(TranscriptPage, 'production', '/episodes/14/transcript');
-    expect(res.status).toBe(200);
-    const html = await res.text();
+  test('pending episode 14 keeps generic speaker labels on the episode page', async () => {
+    const html = await (await render(EpisodePage, 'production', '/episodes/14')).text();
+    expect(html).toContain('<h2 id="transcript">Transcript</h2>');
     expect(html).toContain('Speaker A:');
     expect(html).toContain('Speaker B:');
     expect(html).toContain('Speaker C:');
     expect(html).not.toMatch(/href="\/people\/[^"]+">Speaker /);
     expect(html).toContain('href="#t=05:57"');
+  });
+
+  test('old transcript URLs 301 to the episode anchor for every episode', async () => {
+    for (const [path, location] of [
+      ['/episodes/18/transcript', '/episodes/18#transcript'],
+      ['/episodes/112/transcript', '/episodes/112#transcript'],
+      ['/episodes/1/transcript', '/episodes/1#transcript'],
+    ]) {
+      const res = await render(TranscriptPage, 'production', path);
+      expect([res.status, res.headers.get('location')], path).toEqual([301, location]);
+    }
   });
 });
 
@@ -198,8 +214,9 @@ describe('fallbacks keep the pre-Astro routing', () => {
   const cases = [
     [EpisodePage, '/episodes/123-XHRPTLZZ', 301, '/episodes/123'],
     [EpisodePage, '/episodes/114/', 301, '/episodes/114'],
-    [TranscriptPage, '/episodes/123-XHRPTLZZ/transcript', 301, '/episodes/123/transcript'],
-    [TranscriptPage, '/episodes/1/transcript', 301, '/episodes/1'],
+    [TranscriptPage, '/episodes/123-XHRPTLZZ/transcript', 301, '/episodes/123#transcript'],
+    [TranscriptPage, '/episodes/1/transcript', 301, '/episodes/1#transcript'],
+    [TranscriptPage, '/episodes/112/transcript', 301, '/episodes/112#transcript'],
     [EpisodesPage, '/episodes/', 301, '/episodes'],
     [CatchAllPage, '/42', 301, '/episodes/42'],
     [CatchAllPage, '/rss', 301, '/feed.xml'],
