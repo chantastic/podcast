@@ -165,14 +165,14 @@ export function renderReport(r) {
     `Old = ${B}: AssemblyAI ${r.live.provider_id} (${r.live.model}, ${r.live.note || 'no key terms'}). New = draft: ${r.draft.provider_id} (${r.draft.model}, ${r.draft.keyterms} key terms + prompt), cost $${r.draft.cost_usd}.`,
     `Times: draft = provider word start; old = ${r.exactLiveTimes ? 'provider word start' : 'interpolated within the segment (≈)'}.`, '',
     '## Word counts', '', '| | |', '|---|---|',
-    `| Words live / draft | ${w.live} / ${w.draft} |`, `| Changed spans | ${w.changedHunks} |`, `| Words removed from live / added in draft | ${w.removed} / ${w.added} |`,
-    `| Word difference rate (avg of removed+added ÷ live words) | ${w.diffRate}% |`, `| Same word, casing/punctuation only | ${w.casingOrPunctuationOnly} |`,
+    `| Words ${B} / draft | ${w.live} / ${w.draft} |`, `| Changed spans | ${w.changedHunks} |`, `| Words removed from ${B} / added in draft | ${w.removed} / ${w.added} |`,
+    `| Word difference rate (avg of removed+added ÷ ${B} words) | ${w.diffRate}% |`, `| Same word, casing/punctuation only | ${w.casingOrPunctuationOnly} |`,
     `| Name/term changes | ${r.nameTermChanges.length} |`, `| Regressions (definite / possible) | ${r.regressions.filter((x) => x.kind.startsWith('regression:')).length} / ${r.regressions.filter((x) => x.kind.startsWith('regression?')).length} |`,
     `| Needs ear review (a hint replaced a different name/domain) | ${(r.review || []).length} |`, '',
-    '## Expected fixes', '', '| Term | Live exact (near) | Draft exact (near) | Verdict |', '|---|---|---|---|',
+    '## Expected fixes', '', `| Term | ${B[0].toUpperCase() + B.slice(1)} exact (near) | Draft exact (near) | Verdict |`, '|---|---|---|---|',
     ...r.fixes.map((f) => `| ${cell(f.term)} | ${f.live.exact} (${f.live.near}) | ${f.draft.exact} (${f.draft.near}) | **${f.verdict}** |`), ''];
   for (const f of r.fixes) {
-    L.push(`### ${f.term}`, '', '| Draft time | Live time | Live says | Draft says | Match |', '|---|---|---|---|---|');
+    L.push(`### ${f.term}`, '', `| Draft time | ${B[0].toUpperCase() + B.slice(1)} time | ${B[0].toUpperCase() + B.slice(1)} says | Draft says | Match |`, '|---|---|---|---|---|');
     for (const o of f.occurrences) {
       const draftSide = o.where === 'draft' ? [o.ms, o.text] : [o.otherMs, o.other];
       const liveSide = o.where === 'live' ? [o.ms, o.text] : [o.otherMs, o.other];
@@ -181,18 +181,18 @@ export function renderReport(r) {
     if (!f.occurrences.length) L.push('| — | — | (no exact or near occurrence in either version) | | |');
     L.push('');
   }
-  L.push('## Name/term changes (every one)', '', '| Draft time | Live time | Live (old) | Draft (new) | Kind | Words −/+ |', '|---|---|---|---|---|---|');
+  L.push('## Name/term changes (every one)', '', `| Draft time | ${B[0].toUpperCase() + B.slice(1)} time | ${B[0].toUpperCase() + B.slice(1)} (old) | Draft (new) | Kind | Words −/+ |`, '|---|---|---|---|---|---|');
   for (const c of r.nameTermChanges) L.push(`| ${ts(c.draftMs)} | ${ts(c.liveMs)} | ${cell(c.liveContext)} | ${cell(c.draftContext)} | ${c.kind}${c.gained.length ? ` +${c.gained.join(', ')}` : ''}${c.lost.length ? ` −${c.lost.join(', ')}` : ''} | ${c.words.removed}/${c.words.added} |`);
   L.push('', '## Over-correction check', '', 'Every spot where the new text has a seeded term and the old text had a different capitalised word (Chan, item 6). "Sounds alike" = the old word resembles the term (likely a fix); "no" = likely the hint overreaching.', '',
     '| Draft time | Old time | Old | New | Seeded term(s) | Old capitalised word(s) | Sounds alike |', '|---|---|---|---|---|---|---|');
   for (const c of r.overCorrections || []) L.push(`| ${ts(c.draftMs)} | ${ts(c.liveMs)} | ${cell(c.liveContext)} | ${cell(c.draftContext)} | ${cell(c.overCorrection.terms.join(', '))} | ${cell(c.overCorrection.oldWords.join(' '))} | ${c.overCorrection.soundsAlike ? 'yes' : '**no**'} |`);
   if (!(r.overCorrections || []).length) L.push('| — | — | none | | | | |');
-  L.push('', '## Needs ear review', '', 'A key term in the draft replaced a different name or domain that live had. Either a fix or the hint overreaching (e.g. a sponsor domain replacing a spoken vanity URL).', '',
-    '| Draft time | Live time | Live (old) | Draft (new) | Kind |', '|---|---|---|---|---|');
+  L.push('', '## Needs ear review', '', `A key term in the draft replaced a different name or domain that ${B} had. Either a fix or the hint overreaching (e.g. a sponsor domain replacing a spoken vanity URL).`, '',
+    `| Draft time | ${B[0].toUpperCase() + B.slice(1)} time | ${B[0].toUpperCase() + B.slice(1)} (old) | Draft (new) | Kind |`, '|---|---|---|---|---|');
   for (const c of r.review || []) L.push(`| ${ts(c.draftMs)} | ${ts(c.liveMs)} | ${cell(c.liveContext)} | ${cell(c.draftContext)} | ${c.kind} |`);
   if (!(r.review || []).length) L.push('| — | — | none | | |');
-  L.push('', '## Regressions', '', 'Definite: a key term in live is gone in the draft at that spot. Possible: a name in live became ordinary words, or live words were all dictionary words/key terms and the draft has a word that is neither (review by ear).', '',
-    '| Draft time | Live time | Live (old) | Draft (new) | Kind |', '|---|---|---|---|---|');
+  L.push('', '## Regressions', '', `Definite: a key term in ${B} is gone in the draft at that spot. Possible: a name in ${B} became ordinary words, or ${B} words were all dictionary words/key terms and the draft has a word that is neither (review by ear).`, '',
+    `| Draft time | ${B[0].toUpperCase() + B.slice(1)} time | ${B[0].toUpperCase() + B.slice(1)} (old) | Draft (new) | Kind |`, '|---|---|---|---|---|');
   for (const c of r.regressions) L.push(`| ${ts(c.draftMs)} | ${ts(c.liveMs)} | ${cell(c.liveContext)} | ${cell(c.draftContext)} | ${c.kind} |`);
   if (!r.regressions.length) L.push('| — | — | none found | | |');
   L.push('', '## Speakers (draft labels matched to live by time overlap)', '', ...r.draft.speakers.map((s) => `- ${s.label} → ${s.name}${s.slug ? ` (${s.slug})` : ''}: ${Math.round(s.talk_time_ms / 1000)}s, ${s.turns} turns`), '');
