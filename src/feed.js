@@ -31,12 +31,34 @@ export function feedBuiltAt(show, episodes, bundleBuiltAt) {
 // Validator-driven output normalisation. These never touch GUIDs, titles, pubDates or durations.
 // itunes:explicit must be "true"/"false" (Apple accepts yes/no, the RSS validators do not).
 export const explicitValue = (v) => (/^(yes|true|explicit)$/i.test(String(v)) ? 'true' : 'false');
-// itunes:subtitle is capped at 255 characters.
+// itunes:subtitle is capped at 255 characters of the emitted (XML-escaped) value.
+export const SUBTITLE_MAX = 255;
+
 export function subtitle255(s) {
-  if (!s || s.length <= 255) return s;
-  const cut = s.slice(0, 254);
-  return cut.slice(0, Math.max(cut.lastIndexOf(' '), 200)).replace(/[\s,.;:]+$/, '') + '…';
+  if (s == null || s === '') return s;
+  if (esc(s).length <= SUBTITLE_MAX) return s;
+  const ellipsis = '…';
+  const budget = SUBTITLE_MAX - ellipsis.length;
+  let lo = 0;
+  let hi = s.length;
+  while (lo < hi) {
+    const mid = Math.ceil((lo + hi) / 2);
+    if (esc(s.slice(0, mid)).length <= budget) lo = mid;
+    else hi = mid - 1;
+  }
+  let prefix = s.slice(0, lo);
+  if (prefix.length > 200) {
+    const sp = prefix.lastIndexOf(' ');
+    if (sp >= 200) prefix = prefix.slice(0, sp);
+  }
+  prefix = prefix.replace(/[\s,.;:]+$/, '');
+  while (prefix && esc(prefix).length + ellipsis.length > SUBTITLE_MAX) {
+    const sp = prefix.lastIndexOf(' ');
+    prefix = (sp > 0 ? prefix.slice(0, sp) : prefix.slice(0, -1)).replace(/[\s,.;:]+$/, '');
+  }
+  return prefix + ellipsis;
 }
+
 // RSS <author> must be "email (Name)"; commas inside the name break strict parsers.
 export const rssAuthor = (a) => (a ? a.replace(/\(([^)]*)\)/, (_, n) => `(${n.replace(/,\s*and\s+/g, ' and ').replace(/,\s*/g, ' and ')})`) : a);
 // Escape bare ampersands and drop empty href attributes in show-notes HTML.
@@ -186,7 +208,7 @@ export function buildFeed(show, env, episodes, { lastBuildDate } = {}) {
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
   L.push(`    <itunes:type>${esc(show.type)}</itunes:type>`);
   L.push(`    <itunes:summary>${esc(show.summary || show.description)}</itunes:summary>`);
-  if (show.subtitle) L.push(`    <itunes:subtitle>${esc(show.subtitle)}</itunes:subtitle>`);
+  if (show.subtitle) L.push(`    <itunes:subtitle>${esc(subtitle255(show.subtitle))}</itunes:subtitle>`);
   L.push(`    <itunes:author>${esc(show.author)}</itunes:author>`);
   L.push(`    <itunes:explicit>${explicitValue(show.explicit)}</itunes:explicit>`);
   L.push(`    <itunes:image href="${esc(showImg)}"/>`);
