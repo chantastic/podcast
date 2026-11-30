@@ -1,58 +1,21 @@
 {
-  "_comment": "Transcript re-runs (src/transcription, src/jobs/transcribe.js, scripts/transcribe.mjs). Show-specific settings only; the code is show-agnostic. pricing is USD per hour of audio from the provider's public page (re-check before a full run); caps stop a run before submitting anything over them.",
+  "_comment": "Transcript workflow (src/transcription, src/jobs/transcribe.js, scripts/transcribe.mjs). Show-specific settings only; the code is show-agnostic. Stage A = AssemblyAI with lean key terms (no prompt); stage B = LLM correction through one gateway; stage C = pinned corrections + render. pricing is USD from the providers' public pages/APIs (re-check before a full run); caps cover A and B together and stop a run before anything over them is sent.",
   "provider": "assemblyai",
   "speechModel": "assemblyai-stt-3-7",
   "speakerLabels": true,
-  "contextName": "React Podcast",
-  "promptSummaryWords": 60,
   "glossary": [
+    "Chantastic",
+    "React Podcast",
+    "spec.fm",
     "React",
     "React Native",
-    "React Hooks",
     "JSX",
     "JavaScript",
     "TypeScript",
-    "Node.js",
-    "npm",
-    "Yarn",
-    "webpack",
-    "Babel",
-    "ESLint",
-    "Prettier",
-    "Jest",
-    "Cypress",
-    "Storybook",
-    "Redux",
-    "MobX",
     "GraphQL",
-    "Apollo",
-    "Relay",
-    "Next.js",
-    "Gatsby",
-    "Remix",
-    "Vercel",
-    "Netlify",
-    "CodeSandbox",
-    "egghead",
-    "styled-components",
-    "CSS-in-JS",
-    "Suspense",
-    "Concurrent Mode",
-    "Vue",
-    "Svelte",
-    "Angular",
-    "Ember",
-    "Elm",
-    "ReasonML",
-    "Flow",
-    "Deno",
-    "JAMstack",
-    "Chantastic",
-    "React Podcast",
-    "React Router",
-    "Reach Router",
-    "Michael Jackson",
-    "spec.fm"
+    "Redux",
+    "npm",
+    "webpack"
   ],
   "caps": {
     "runUsd": 2.0,
@@ -65,8 +28,54 @@
     "usdPerHour": {
       "model": 0.21,
       "speakerLabels": 0.02,
-      "keyterms": 0.05,
-      "prompt": 0.05
+      "keyterms": 0.05
     }
-  }
+  },
+  "seedLimit": 35,
+  "speakerNames": {
+    "chantastic": "Michael Chan"
+  },
+  "correction": {
+    "_comment": "Gateway: AssemblyAI LLM Gateway (same API key and balance as transcription; Worker secret ASSEMBLYAI_API_KEY). model = the show's correction model. Prices per million tokens from GET https://llm-gateway.assemblyai.com/v1/models (asOf); regionalIncrease applies when region is not 'global'.",
+    "gateway": {
+      "name": "assemblyai-llm-gateway",
+      "url": "https://llm-gateway.assemblyai.com/v1/chat/completions",
+      "keyEnv": "ASSEMBLYAI_API_KEY"
+    },
+    "model": "claude-opus-5-5",
+    "chunkMinutes": 15,
+    "contextSegments": 3,
+    "lowConfidence": 0.6,
+    "modelKnowledgeMinConfidence": 0.9,
+    "maxOutputTokens": 16000,
+    "estOutputTokensPerChunk": 4000,
+    "pricingAsOf": "2026-11-29",
+    "models": {
+      "claude-opus-5-5": {
+        "region": "global",
+        "usdPerMTokens": {
+          "input": 4,
+          "output": 20,
+          "cacheRead": 0.2
+        },
+        "regionalIncrease": 0.1
+      },
+      "glm-5.3": {
+        "region": "us",
+        "usdPerMTokens": {
+          "input": 0.95,
+          "output": 3.4,
+          "cacheRead": 0.2
+        }
+      },
+      "gemma-4-31b": {
+        "region": "us",
+        "usdPerMTokens": {
+          "input": 0.14,
+          "output": 0.4
+        }
+      }
+    }
+  },
+  "_glossaryNote": "Lean (step 3): show-wide terms only. Era-specific tools (Remix, Vercel, Deno, Next.js, Suspense...) and people (Michael Jackson) were removed: they are seeded on every episode, including 2018-2019 ones where they cannot occur (51 19:51 'Remix'). Per-episode names come from people/links/seed fixes; add show-wide terms with `transcribe fix seed --scope show`."
 }

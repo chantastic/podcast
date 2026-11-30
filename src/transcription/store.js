@@ -4,7 +4,7 @@ const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
 export const versionKey = (show, slug, version, ext) => `${show.r2Prefix}transcripts/versions/${slug}/${version}.${ext}`;
 
 export async function liveTranscript(db, showId, slug) {
-  const [r] = await db.all('SELECT slug, assemblyai_id, speech_model, text, segments, speakers, speaker_map, audio_duration_seconds, r2_json_key, hand_edited, hand_edit_note FROM transcripts WHERE show_id = ? AND slug = ?', [showId, slug]);
+  const [r] = await db.all('SELECT slug, assemblyai_id, speech_model, text, segments, speakers, speaker_map, audio_duration_seconds, r2_json_key FROM transcripts WHERE show_id = ? AND slug = ?', [showId, slug]);
   if (!r) return null;
   return { ...r, segments: JSON.parse(r.segments || '[]'), speakers: JSON.parse(r.speakers || '[]'), speaker_map: r.speaker_map ? JSON.parse(r.speaker_map) : null };
 }
@@ -19,12 +19,54 @@ export async function nextVersion(db, showId, slug) {
   return Number(r?.v || 1);
 }
 
-// Spend this calendar month (UTC): every attempt that reached the provider, at its actual cost when known. Attempts the
-// provider itself failed ('provider: ...', e.g. audio it could not download) are not billed and not counted.
+// Spend this calendar month (UTC): transcription (stage A) + LLM correction (stage B), one cap for both.
+// Transcription: every attempt that reached the provider, at its actual cost when known; attempts the provider itself
+// failed ('provider: ...', e.g. audio it could not download) are not billed and not counted. Correction: actual token
+// cost, or the estimate while a run is in flight or failed mid-way (conservative).
 export async function monthSpendUsd(db, now) {
   const month = iso(now).slice(0, 7);
   const [r] = await db.all("SELECT COALESCE(SUM(COALESCE(cost_usd, cost_estimate_usd)), 0) AS usd FROM transcript_versions WHERE provider_id IS NOT NULL AND NOT (status = 'failed' AND error LIKE 'provider: %') AND substr(created_at, 1, 7) = ?", [month]);
-  return Number(r?.usd || 0);
+  const [c] = await db.all('SELECT COALESCE(SUM(COALESCE(cost_usd, cost_estimate_usd)), 0) AS usd FROM transcript_corrections WHERE substr(created_at, 1, 7) = ?', [month]);
+  return Number(r?.usd || 0) + Number(c?.usd || 0);
+}
+
+// ---- fixes (migrations/0009). Fixes are inputs; any fix marks the episode stale. ----
+export async function addFix(db, { showId, slug = null, kind, payload, who, why }, now) {
+  if (!who || !why) throw new Error('a fix needs who and why');
+  await db.run('INSERT INTO transcript_fixes (show_id, slug, kind, payload, who, why, active, created_at) VALUES (?, ?, ?, ?, ?, ?, 1, ?)', [showId, slug, kind, JSON.stringify(payload), who, why, iso(now)]);
+  const [r] = await db.all('SELECT MAX(id) AS id FROM transcript_fixes WHERE show_id = ? AND kind = ?', [showId, kind]);
+  return Number(r?.id);
+}
+export async function fixes(db, showId, slug, kind) {
+  const rows = await db.all(`SELECT id, slug, kind, payload, who, why, active, created_at FROM transcript_fixes WHERE show_id = ? AND active = 1${slug ? ' AND slug = ?' : ''}${kind ? ' AND kind = ?' : ''} ORDER BY id`, [showId, ...(slug ? [slug] : []), ...(kind ? [kind] : [])]);
+  return rows.map((r) => ({ ...r, payload: JSON.parse(r.payload) }));
+}
+export async function showSeedTerms(db, showId) {
+  const rows = await db.all("SELECT payload FROM transcript_fixes WHERE show_id = ? AND slug IS NULL AND kind = 'seed' AND active = 1 ORDER BY id", [showId]);
+  return rows.map((r) => JSON.parse(r.payload).term);
+}
+const STAGE_ORDER = { A: 0, B: 1, C: 2 };
+export async function markStale(db, showId, slug, stage, now) {
+  const [cur] = await db.all('SELECT reason FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
+  if (cur && STAGE_ORDER[cur.reason] <= STAGE_ORDER[stage]) return; // an earlier stage already has to re-run
+  await db.run('INSERT INTO transcript_stale (show_id, slug, since, reason) VALUES (?, ?, ?, ?) ON CONFLICT (show_id, slug) DO UPDATE SET reason = excluded.reason', [showId, slug, iso(now), stage]);
+}
+export const stale = (db, showId) => db.all('SELECT slug, since, reason FROM transcript_stale WHERE show_id = ? ORDER BY CAST(slug AS INTEGER)', [showId]);
+export const clearStale = (db, showId, slug) => db.run('DELETE FROM transcript_stale WHERE show_id = ? AND slug = ?', [showId, slug]);
+
+// ---- stage B runs ----
+export async function correctionRun(db, k) {
+  const [r] = await db.all('SELECT * FROM transcript_corrections WHERE show_id = ? AND slug = ? AND version = ? AND model = ? AND cache_key = ?', [k.showId, k.slug, k.version, k.model, k.cacheKey]);
+  return r || null;
+}
+export async function startCorrection(db, k, costEstimateUsd, now) {
+  const t = iso(now);
+  await db.run(`INSERT INTO transcript_corrections (show_id, slug, version, model, cache_key, status, cost_estimate_usd, created_at, updated_at) VALUES (?, ?, ?, ?, ?, 'running', ?, ?, ?)
+    ON CONFLICT (show_id, slug, version, model, cache_key) DO UPDATE SET status = 'running', cost_estimate_usd = excluded.cost_estimate_usd, error = NULL, updated_at = excluded.updated_at`, [k.showId, k.slug, k.version, k.model, k.cacheKey, costEstimateUsd, t, t]);
+}
+export async function finishCorrection(db, k, r, now) {
+  await db.run(`UPDATE transcript_corrections SET status = ?, cost_usd = ?, input_tokens = ?, output_tokens = ?, run_ms = ?, edits_applied = ?, edits_rejected = ?, listens = ?, r2_key = ?, error = ?, updated_at = ?
+    WHERE show_id = ? AND slug = ? AND version = ? AND model = ? AND cache_key = ?`, [r.status, r.costUsd ?? null, r.inputTokens ?? null, r.outputTokens ?? null, r.runMs ?? null, r.applied ?? null, r.rejected ?? null, r.listens ?? null, r.r2Key ?? null, r.error ? String(r.error).slice(0, 2000) : null, iso(now), k.showId, k.slug, k.version, k.model, k.cacheKey]);
 }
 
 export async function insertSubmitted(db, row, now) {

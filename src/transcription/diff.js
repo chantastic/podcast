@@ -85,7 +85,12 @@ function lev(a, b) {
 // Rough sound-alike key: ASR mishearings are rarely spelling-close ("Funny" for "Phani"), so compare these instead.
 export const phon = (w) => String(w).toLowerCase().replace(/[^a-z]/g, '').replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/c(?=[eiy])/g, 's').replace(/c/g, 'k')
   .replace(/z/g, 's').replace(/x/g, 'ks').replace(/w/g, 'v').replace(/q/g, 'k').replace(/[aeiouy]+/g, 'a').replace(/(.)\1+/g, '$1');
-const sim = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
+export const sim = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
+// Does `oldWords` (array of words) sound like `term`? Same rule the over-correction check uses.
+export function soundsAlike(oldWords, term) {
+  const o = oldWords.map(norm).filter(Boolean), t = termTokens(term);
+  return sim(phon(squash(o)), phon(squash(t))) >= 0.6 || o.some((w) => t.some((x) => sim(phon(w), phon(x)) >= 0.6));
+}
 const tt0 = (t) => termTokens(t);
 const termTokens = (t) => String(t).split(/\s+/).map(norm).filter(Boolean);
 const squash = (xs) => xs.join('').replace(/[^\p{L}\p{N}]/gu, '');

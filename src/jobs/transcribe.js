@@ -1,12 +1,13 @@
 // Transcript re-runs as on-demand jobs (no cron). Both write only transcript_versions rows and
 // <prefix>transcripts/versions/... in R2; the live transcript (transcripts table, served pages, VTT) is never touched.
 //   POST /_jobs/transcribe       { "episodes": [61, 51], "dryRun"?: true, "force"?: true, "maxRunUsd"?: 1, "show"?: "reactpodcast" }
-//     -> plans each episode (key terms + prompt + fingerprint + cost), skips fingerprints already done or in flight,
+//     -> stage A: plans each episode (lean key terms, no prompt + fingerprint + cost), skips fingerprints already done or in flight,
 //        refuses the whole run if the run cap or the month cap would be exceeded, then submits to AssemblyAI.
 //   POST /_jobs/transcribe-sync  { "episodes"?: [...] }  -> collects finished results into draft versions.
 // If the Worker has TRANSCRIBE_WEBHOOK_SECRET, submissions carry a webhook to /_hooks/assemblyai, which runs the sync
 // for that transcript as soon as it is done; transcribe-sync is the fallback (and what the CLI uses).
-// Needs the Worker secret ASSEMBLYAI_API_KEY. Switch off with JOB_TRANSCRIBE_DISABLED=1.
+// Needs the Worker secret ASSEMBLYAI_API_KEY (also the LLM Gateway key for stage B, src/transcription/correct.js, which
+// runs from the CLI in this step). Switch off with JOB_TRANSCRIBE_DISABLED=1.
 import { submitRun, syncRun } from '../transcription/run.js';
 import { workerIo } from '../transcription/io.js';
 
@@ -26,10 +27,10 @@ export const webhookFor = (env, show) => (env.TRANSCRIBE_WEBHOOK_SECRET
 
 export const transcribe = {
   name: 'transcribe',
-  description: 'Re-transcribe episodes with per-episode key terms into NEW draft versions (never replaces live). Params: { episodes, dryRun?, force?, maxRunUsd?, approveHandEdited? }',
+  description: 'Re-transcribe episodes with per-episode key terms into NEW draft versions (never replaces live). Params: { episodes, dryRun?, force?, maxRunUsd? }',
   async run(env, params = {}) {
     const ctx = await showContext(params.show);
-    return submitRun(workerIo(env), ctx, { episodes: params.episodes, dryRun: !!params.dryRun, force: !!params.force, maxRunUsd: params.maxRunUsd, approveHandEdited: params.approveHandEdited || [], webhook: webhookFor(env, ctx.show) });
+    return submitRun(workerIo(env), ctx, { episodes: params.episodes, dryRun: !!params.dryRun, force: !!params.force, maxRunUsd: params.maxRunUsd, webhook: webhookFor(env, ctx.show) });
   },
 };
 

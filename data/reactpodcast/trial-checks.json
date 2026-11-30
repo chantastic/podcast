@@ -1,0 +1,22 @@
+{
+  "_comment": "Chan's trial checklist (brief section 7). Used by `transcribe correct` reports only; never an input to any stage. Times are approximate (from the earlier trial reports).",
+  "checks": [
+    { "episode": 51, "label": "51 Mendix (9:46)", "at": "9:46", "expect": "Mendix" },
+    { "episode": 51, "label": "51 Reactive Conf (4:57)", "at": "4:57", "expect": "Reactive Conf" },
+    { "episode": 51, "label": "51 spec.fm (59:35)", "at": "59:35", "expect": "spec.fm" },
+    { "episode": 51, "label": "51 \"with MobX\" (24:59)", "at": "24:59", "expect": "with MobX" },
+    { "episode": 51, "label": "51 lowercase \"reducers\" (no capitalised Reducers mid-sentence)", "absentRe": "(?<![.!?\"“]\\s|^)\\bReducers?\\b", "scope": "all" },
+    { "episode": 51, "label": "51 3:36 (React Next and React/Reactive Conf)", "at": "3:36", "expect": "Conf", "ear": true },
+    { "episode": 51, "label": "51 19:51 (MobX/Remix way of ugly)", "at": "19:51", "expect": "way of ugly", "ear": true },
+    { "episode": 51, "label": "51 \"I'm Chantastic\"", "at": "0:03", "expect": "I'm Chantastic" },
+    { "episode": 67, "label": "67 Packt ×4 (45:13–45:38)", "at": ["45:13", "45:29", "45:31", "45:38"], "window": 4, "expect": "Packt", "min": 4 },
+    { "episode": 67, "label": "67 toptaljobs.com ×4 (2:06, 2:28, 3:10, 55:10)", "at": ["2:06", "2:28", "3:10", "55:10"], "window": 4, "expect": "toptaljobs.com", "min": 4 },
+    { "episode": 67, "label": "67 reactpodcast.com/67 (54:48)", "at": "54:48", "expect": "reactpodcast.com/67" },
+    { "episode": 67, "label": "67 Swizec Teller (0:12, 3:17)", "at": ["0:12", "3:17"], "expect": "Swizec Teller" },
+    { "episode": 67, "label": "67 swizec.com (54:02)", "at": "54:02", "expect": "swizec.com" },
+    { "episode": 67, "label": "67 \"I'm Chantastic\"", "at": "0:03", "expect": "I'm Chantastic" },
+    { "episode": 61, "label": "61 Phani Raju (0:13)", "at": "0:13", "expect": "Phani Raju" },
+    { "episode": 61, "label": "61 phanatic.github.io (46:14)", "at": "46:14", "expect": "phanatic.github.io" },
+    { "episode": 61, "label": "61 \"I'm Chantastic\"", "at": "0:03", "expect": "I'm Chantastic" }
+  ]
+}

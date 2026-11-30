@@ -231,8 +231,22 @@ test('0007 is additive: a nullable person_aliases.kind and the transcript_versio
   assert.deepEqual(after.prepare("SELECT alias, kind FROM person_aliases WHERE person_slug IN ('emma-bostian', 'phani-raju') ORDER BY alias").all().map((r) => ({ ...r })), [{ alias: 'Emma Wedekind', kind: 'former_name' }, { alias: 'Rajuyn', kind: 'typo' }]);
 });
 
-test('0008 only adds transcripts.hand_edited (default 0) and hand_edit_note', () => {
+test('0008 added transcripts.hand_edited and hand_edit_note (removed again by 0009)', () => {
   const sql = readFileSync(new URL('migrations/0008_transcripts_hand_edited.sql', root), 'utf8').replace(/--.*$/gm, '');
   const stmts = sql.split(';').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
   assert.deepEqual(stmts, ['ALTER TABLE transcripts ADD COLUMN hand_edited INTEGER NOT NULL DEFAULT 0 CHECK (hand_edited IN (0, 1))', 'ALTER TABLE transcripts ADD COLUMN hand_edit_note TEXT']);
+});
+
+test('0009 drops only the hand-edited columns and adds the workflow tables; every other row and column is unchanged', () => {
+  const sql = readFileSync(new URL('migrations/0009_transcript_workflow.sql', root), 'utf8').replace(/--.*$/gm, '');
+  const stmts = sql.split(';').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  assert.deepEqual(stmts.filter((x) => !/^CREATE (TABLE|(UNIQUE )?INDEX) IF NOT EXISTS transcript_(fixes|stale|corrections)/.test(x)), ['ALTER TABLE transcripts DROP COLUMN hand_edited', 'ALTER TABLE transcripts DROP COLUMN hand_edit_note']);
+  assert.ok(!/\b(TRIGGER|UPDATE|DELETE|INSERT)\b/i.test(sql));
+  const before = db('0008~'), after = db('0009~');
+  before.exec("UPDATE transcripts SET hand_edited = 0"); // (none seeded here; the 48 live flags are dropped with the column)
+  const strip = (d) => d.prepare('SELECT * FROM transcripts').all().map(({ hand_edited, hand_edit_note, ...r }) => JSON.stringify(r)).sort();
+  assert.deepEqual(strip(after), strip(before));
+  const others = OLD.filter((t) => t !== 'transcripts').concat(['transcript_versions', 'episode_terms']);
+  assert.deepEqual(dump(after, others), dump(before, others));
+  assert.ok(!after.prepare('PRAGMA table_info(transcripts)').all().some((c) => /hand_edit/.test(c.name)));
 });

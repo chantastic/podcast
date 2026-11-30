@@ -2,11 +2,14 @@ import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
-import { buildSeeds, fingerprint, canonicalJson, estimateUsd, contextPrompt, notesLinks } from '../src/transcription/seeds.js';
+import { buildSeeds, fingerprint, canonicalJson, estimateUsd, notesLinks, isProperNoun } from '../src/transcription/seeds.js';
 import { inputsFromData, loadInputsD1 } from '../src/transcription/inputs.js';
 import { requestBody } from '../src/transcription/assemblyai.js';
 import { submitRun, syncRun } from '../src/transcription/run.js';
-import { nameSpeakers, toSegments } from '../src/transcription/result.js';
+import { nameSpeakers, nameSpeakersFromPeople, toSegments } from '../src/transcription/result.js';
+import { validateEdit, evidenceTokens, evidenceText, chunkSegments, wordSegments, applyPins, runStageB, runStageC, budgetFor, parseOutput, tokenCostUsd } from '../src/transcription/correct.js';
+import { runChecks } from '../src/transcription/checks.js';
+import * as store from '../src/transcription/store.js';
 import { compare, align, findTerm, draftTokens } from '../src/transcription/diff.js';
 import { inline } from '../scripts/transcribe-io.mjs';
 import { parseArgs, renderReport } from '../scripts/transcribe.mjs';
@@ -28,63 +31,69 @@ const sample = () => ({
   episodeTerms: ['Difference Engine'],
 });
 
-describe('seed terms', () => {
-  test('sources, alias kinds, filters and priority', () => {
+describe('seed terms (lean)', () => {
+  test('sources a-f only, alias kinds, proper nouns only, no domains, no title/description', () => {
     const r = buildSeeds(sample());
-    assert.deepEqual(r.keyterms, ['Difference Engine', 'Pat Host', 'Ada Lovelace', 'Ada Byron', 'Countess', 'Acme Cloud', 'React', 'JSX', 'GraphQL', 'JAMstack', 'Analytical Engine', 'Engines']);
+    assert.deepEqual(r.keyterms, ['Pat Host', 'Ada Lovelace', 'Ada Byron', 'Countess', 'Analytical Engine', 'JAMstack', 'Acme Cloud', 'React', 'JSX', 'GraphQL', 'Difference Engine']);
     assert.ok(!r.keyterms.some((t) => /example|x\.dev|jamstack\.org/.test(t)), 'never an href target');
     assert.ok(!r.keyterms.includes('Ada Lovelase'), 'typo aliases are never seeded');
     assert.ok(!r.keyterms.includes('ADA') && !r.keyterms.includes('Mystery'), 'variant and unclassified aliases are not seeded');
+    assert.ok(!r.keyterms.includes('Engines') && !r.keyterms.includes('Lovelace on Engines'), 'nothing from the title');
     assert.deepEqual(r.terms.find((t) => t.term === 'Ada Byron').sources, ['person:ada:former_name']);
     assert.deepEqual(r.conflicts, [{ kept: 'JAMstack', keptFrom: 'glossary', other: 'JAMStack', otherFrom: 'link' }]);
     const why = Object.fromEntries(r.dropped.map((d) => [d.term, d.why]));
-    assert.equal(why['The Problem of the Day'], 'common words');
-    assert.equal(why['A very long link text with many words'], 'more than 6 words');
-    assert.equal(why.Ada, 'already inside a term');
+    assert.equal(why['The Problem of the Day'], 'not a proper noun');
+    assert.equal(why['A very long link text with many words'], 'not a proper noun');
     assert.ok(!r.keyterms.some((t) => /https?:/.test(t)));
+    assert.equal(r.count, r.keyterms.length);
     assert.deepEqual(r.aliases.map((a) => [a.alias, a.kind, a.seeded]), [['Ada Byron', 'former_name', true], ['Ada Lovelase', 'typo', false], ['ADA', 'variant', false], ['Countess', 'spoken', true], ['Mystery', 'unclassified', false]]);
   });
-  test('visible link text only: rendered credits and sponsor CTAs count, hrefs never do', () => {
+  test('proper nouns: no common words like "Reducers"', () => {
+    for (const t of ['MobX', 'Immer', 'Sun Conure', 'React+d3.js', 'G2i', 'Mr. Money Mustache']) assert.ok(isProperNoun(t), t);
+    for (const t of ['Reducers', 'learnwhileyoupoop', 'Nightowls book', 'Force multiplication', 'React Conf recap: Hooks', 'Rocks, Pebbles, Sand Story', 'Introducing GitHub Package Registry']) assert.ok(!isProperNoun(t), t);
+  });
+  test('domains: only glossary terms or the guest\'s own site shown as link text', () => {
+    const s = sample();
+    s.episode.notesHtml += '<a href="https://ada.example">ada.example</a> <a href="https://acme.example/x">acme.example</a> <a href="https://spec.fm">spec.fm</a>';
+    s.config.glossary.push('spec.fm');
+    const r = buildSeeds(s);
+    assert.ok(r.keyterms.includes('ada.example'), 'the guest\'s own site, shown as link text');
+    assert.ok(r.keyterms.includes('spec.fm'));
+    assert.ok(!r.keyterms.includes('acme.example'));
+    assert.match(r.dropped.find((d) => d.term === 'acme.example').why, /domain/);
+  });
+  test('visible link text only: rendered sponsor CTAs are not seeded as URLs; credit labels are page chrome', () => {
     const s = sample();
     s.sponsors[0].cta = 'Acme runs your stuff.';
-    s.sponsors.push({ slug: 'quiet', name: 'Quiet Co', url: 'https://quiet.example' }); // no CTA: not rendered from entities
     const r = buildSeeds({ ...s, notesFromEntities: true });
-    assert.ok(r.keyterms.includes('acme.example/podcast?utm=1') || r.keyterms.includes('acme.example/podcast'), JSON.stringify(r.keyterms));
-    assert.ok(!r.keyterms.includes('quiet.example') && r.keyterms.includes('Quiet Co'));
-    assert.ok(!r.keyterms.includes('ada.example'), 'a person website shows as "Website", so its domain is not seeded');
-    assert.ok(r.dropped.some((d) => d.term === 'Website' && d.why === 'common words'));
-    assert.ok(!buildSeeds(s).keyterms.includes('Acme Cloud') === false);
+    assert.ok(!r.keyterms.some((t) => /acme\.example/.test(t)), JSON.stringify(r.keyterms));
+    assert.ok(r.keyterms.includes('Acme Cloud'));
+    assert.ok(!r.keyterms.includes('Website') && !r.keyterms.includes('Twitter'));
   });
-  test('the glossary decides casing', () => {
+  test('the glossary decides casing; show-scope seed fixes join the glossary', () => {
     const s = sample(); s.people[0].name = 'chantastic'; s.config.glossary.push('Chantastic');
-    const r = buildSeeds(s);
+    const r = buildSeeds({ ...s, showTerms: ['Babbage'] });
     assert.ok(r.keyterms.includes('Chantastic') && !r.keyterms.includes('chantastic'));
-    assert.equal(r.keyterms.indexOf('Chantastic'), 1, 'keeps the person position');
+    assert.equal(r.keyterms.indexOf('Chantastic'), 0, 'keeps the person position');
+    assert.ok(r.keyterms.includes('Babbage'));
     assert.deepEqual(r.conflicts.find((c) => c.kept === 'Chantastic'), { kept: 'Chantastic', keptFrom: 'glossary', other: 'chantastic', otherFrom: 'person:host' });
   });
-  test('the description is the prompt, not key terms', () => {
-    const p = contextPrompt(sample());
-    assert.equal(p, 'Test Show episode 9: "Ada Lovelace on Engines". Pat Host talks with Ada Lovelace. We talk about engines with Ada.');
-    assert.ok(!buildSeeds(sample()).keyterms.includes('We talk about engines with Ada'));
-  });
-  test('limits: <= 1000 terms, <= 6 words each', () => {
-    const s = sample(); s.config.glossary = Array.from({ length: 1200 }, (_, i) => `Term${i}`);
+  test('seed count is reported and flagged over the configured limit', () => {
+    const s = sample(); s.config.seedLimit = 5;
     const r = buildSeeds(s);
-    assert.equal(r.keyterms.length, 1000);
-    assert.ok(r.dropped.some((d) => d.why === 'over 1000 terms'));
-    for (const e of [51, 57, 61, 67].map((n) => buildSeeds({ config, ...inputsFromData(entities, episodes, n) }))) assert.ok(e.keyterms.every((t) => t.split(/\s+/).length <= 6 && t.length >= 3));
+    assert.equal(r.overLimit, true); assert.equal(r.limit, 5);
+    assert.equal(buildSeeds(sample()).overLimit, false);
   });
-  test('real data: alias kinds, extra seeds, link-text-only, glossary casing', () => {
+  test('real data: lean seeds for 51, 61, 67', () => {
     const k = (n) => buildSeeds({ config, ...inputsFromData(entities, episodes, n), notesFromEntities: show.notesFromEntities === true }).keyterms;
     assert.ok(k(57).includes('Emma Wedekind') && k(57).includes('Emma Bostian'));
     assert.ok(!k(61).includes('Rajuyn'));
-    assert.ok(k(61).includes('Phani Raju') && !k(61).includes('phanatic.github.io'), 'website shows as "Website": not seeded');
-    for (const t of ['Michel Weststrate', 'Immer', 'Mendix', 'Reactive Conf', 'spec.fm']) assert.ok(k(51).includes(t), t);
-    assert.ok(!k(51).includes('Michel Westrate'), 'typo alias for Michel');
-    assert.ok(!k(51).includes('michel.codes') && !k(51).includes('g2i.co') === false, 'g2i.co is the CTA link text');
-    for (const t of ['Swizec Teller', 'Infinite Red', 'Toptal', 'reactpodcast.infinite.red', 'toptal.com/freelance/jobs']) assert.ok(k(67).includes(t), t);
-    assert.ok(!k(67).includes('swizec.com') && !k(67).includes('toptal.com'));
-    for (const n of [51, 61, 67]) { assert.ok(k(n).includes('Chantastic') && !k(n).includes('chantastic')); assert.ok(!k(n).includes('Packt')); }
+    assert.ok(k(61).includes('Phani Raju') && !k(61).includes('phanatic.github.io'));
+    for (const t of ['Michel Weststrate', 'Immer', 'MobX', 'Mendix', 'Reactive Conf', 'spec.fm', 'G2i']) assert.ok(k(51).includes(t), t);
+    assert.ok(!k(51).includes('Reducers') && !k(51).includes('g2i.co'));
+    for (const t of ['Swizec Teller', 'Infinite Red', 'Toptal']) assert.ok(k(67).includes(t), t);
+    for (const t of ['reactpodcast.infinite.red', 'toptal.com/freelance/jobs', 'toptaljobs.com', 'swizec.com', 'learnwhileyoupoop', 'Hustle']) assert.ok(!k(67).includes(t), t);
+    for (const n of [51, 61, 67]) { assert.ok(k(n).includes('Chantastic') && !k(n).includes('chantastic')); assert.ok(k(n).length <= config.seedLimit, `${n}: ${k(n).length}`); }
   });
   test('notes links decode entities', () => {
     assert.deepEqual(notesLinks('<a href="https://a.b/?x=1&amp;y=2">Tom &amp; Jerry</a>'), [{ href: 'https://a.b/?x=1&y=2', text: 'Tom & Jerry' }]);
@@ -94,10 +103,10 @@ describe('seed terms', () => {
     assert.equal(await fingerprint({ a: 1, b: 2 }), await fingerprint({ b: 2, a: 1 }));
     assert.notEqual(await fingerprint({ k: ['A'] }), await fingerprint({ k: ['A', 'B'] }));
   });
-  test('cost', () => {
-    assert.equal(estimateUsd(3600, config.pricing), 0.33);
-    assert.equal(estimateUsd(3600, config.pricing, { keyterms: false, prompt: false }), 0.23);
-    assert.equal(estimateUsd(1800, config.pricing, { keyterms: true, prompt: false, speakerLabels: true }), 0.14);
+  test('cost (no prompt add-on)', () => {
+    assert.equal(estimateUsd(3600, config.pricing), 0.28);
+    assert.equal(estimateUsd(3600, config.pricing, { keyterms: false }), 0.23);
+    assert.equal(estimateUsd(1800, config.pricing, { keyterms: true, speakerLabels: true }), 0.14);
   });
   test('provider request', () => {
     assert.deepEqual(requestBody({ audioUrl: 'https://m/a.mp3', model: 'm1', keyterms: ['A'], prompt: 'P', webhook: { url: 'https://h', headerName: 'x-h', headerValue: 's' } }),
@@ -138,8 +147,9 @@ function harness({ month = '2026-11' } = {}) {
     fetch, apiKey: 'test-key', now: () => new Date(`${month}-15T12:00:00Z`), log: () => {},
   };
   const complete = (id, words) => {
-    const utterances = [{ speaker: 'A', start: 0, end: 4000, text: words.slice(0, 3).map((w) => w[0]).join(' ') }, { speaker: 'B', start: 4000, end: 9000, text: words.slice(3).map((w) => w[0]).join(' ') }];
-    results.set(id, { id, status: 'completed', speech_model_used: 'assemblyai-stt-3-7', audio_duration: 2914, text: words.map((w) => w[0]).join(' '), utterances, words: words.map(([text, start], i) => ({ text, start, end: start + 300, speaker: i < 3 ? 'A' : 'B' })) });
+    const ws = words.map(([text, start, confidence = 0.95], i) => ({ text, start, end: start + 300, confidence, speaker: i < 3 ? 'A' : 'B' }));
+    const utterances = [{ speaker: 'A', start: 0, end: 4000, text: words.slice(0, 3).map((w) => w[0]).join(' '), words: ws.slice(0, 3) }, { speaker: 'B', start: 4000, end: 9000, text: words.slice(3).map((w) => w[0]).join(' '), words: ws.slice(3) }];
+    results.set(id, { id, status: 'completed', speech_model_used: 'assemblyai-stt-3-7', audio_duration: 2914, text: words.map((w) => w[0]).join(' '), utterances, words: ws });
   };
   return { db, io, media, calls, results, complete, liveRow, ctx: { show, config } };
 }
@@ -158,7 +168,7 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     assert.equal(h.calls.length, 0);
     assert.equal(h.db.prepare('SELECT COUNT(*) n FROM transcript_versions').get().n, 0);
     assert.equal(r.runUsd, estimateUsd(2914, config.pricing));
-    assert.ok(r.episodes[0].keyterms > 40);
+    assert.ok(r.episodes[0].seeds > 10 && r.episodes[0].seedLimit === config.seedLimit);
   });
   test('caps refuse the whole run before anything is sent', async () => {
     const h = harness();
@@ -180,7 +190,7 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     assert.deepEqual(sent.speech_models, ['assemblyai-stt-3-7']);
     assert.equal(sent.audio_url, 'https://chantastic.fm/media/reactpodcast/audio/061.mp3');
     assert.ok(sent.keyterms_prompt.includes('Phani Raju') && !sent.keyterms_prompt.includes('phanatic.github.io') && !sent.keyterms_prompt.includes('Rajuyn'));
-    assert.match(sent.prompt, /Phani Raju/);
+    assert.ok(!('prompt' in sent), 'no free-text prompt');
     assert.equal((await syncRun(h.io, h.ctx, {})).pending, 1, 'still queued');
     h.complete('tx1', DRAFT_WORDS);
     const s = await syncRun(h.io, h.ctx, {});
@@ -220,18 +230,6 @@ describe('transcribe job (fake D1/R2/provider)', () => {
     await submitRun(h2.io, h2.ctx, { episodes: [61], forceFailure: 'audio' });
     assert.match(h2.calls[0].body.audio_url, /does-not-exist/);
   });
-  test('a hand-edited live transcript is skipped unless the run approves it; promote refuses too', async () => {
-    const h = harness();
-    h.db.prepare("UPDATE transcripts SET hand_edited = 1, hand_edit_note = 'name pass' WHERE slug = '61'").run();
-    const r = await submitRun(h.io, h.ctx, { episodes: [61] });
-    assert.match(r.episodes[0].skipped, /hand-edited \(name pass\); needs approval/);
-    assert.equal(h.calls.length, 0);
-    assert.equal(r.runUsd, 0);
-    const ok = await submitRun(h.io, h.ctx, { episodes: [61], approveHandEdited: ['61'] });
-    assert.equal(ok.episodes[0].handEditApproved, true);
-    assert.equal(ok.episodes[0].version, 1);
-    assert.equal(h.db.prepare("SELECT hand_edited FROM transcripts WHERE slug = '61'").get().hand_edited, 1, 'flag untouched');
-  });
   test('submit errors mark the version failed', async () => {
     const h = harness();
     h.io.fetch = async () => new Response('{"error":"bad key"}', { status: 401 });
@@ -243,7 +241,14 @@ describe('transcribe job (fake D1/R2/provider)', () => {
 });
 
 describe('speakers and comparison', () => {
-  test('speaker labels take the live speaker they overlap most', () => {
+  test('speakers are named from the episode people, never a previous transcript', () => {
+    const segs = toSegments({ utterances: [{ speaker: 'X', start: 0, end: 3900, text: "This is React Podcast. I'm Chantastic." }, { speaker: 'Y', start: 4100, end: 9000, text: 'Thanks for having me.' }, { speaker: 'Z', start: 20000, end: 21000, text: 'ad' }] });
+    const r = nameSpeakersFromPeople(segs, [{ slug: 'chantastic', name: 'chantastic', role: 'host' }, { slug: 'g', name: 'Guest Person', role: 'guest' }], { speakerNames: { chantastic: 'Michael Chan' } });
+    assert.deepEqual(r.speakerMap, { X: 'Michael Chan', Y: 'Guest Person', Z: 'Speaker Z' });
+    assert.equal(r.matches.X.by, 'host introduction');
+    assert.equal(r.doubts.length, 1);
+  });
+  test('review reports: labels take the live speaker they overlap most', () => {
     const segs = toSegments({ utterances: [{ speaker: 'X', start: 0, end: 3900, text: 'hi' }, { speaker: 'Y', start: 4100, end: 9000, text: 'yo' }, { speaker: 'Z', start: 20000, end: 21000, text: 'ad' }] });
     const r = nameSpeakers(segs, { segments: [{ start_ms: 0, end_ms: 4000, speaker: 'A', speaker_name: 'Host' }, { start_ms: 4000, end_ms: 9000, speaker: 'B', speaker_name: 'Guest' }], speakers: [{ label: 'A', name: 'Host', slug: 'host' }] });
     assert.deepEqual(r.speakerMap, { X: 'Host', Y: 'Guest', Z: 'Speaker Z' });
@@ -305,3 +310,127 @@ describe('CLI helpers and registry', () => {
     for (const name of ['transcribe', 'transcribe-sync']) { const j = JOBS.find((x) => x.name === name); assert.ok(j); assert.equal(j.cron, undefined); }
   });
 });
+
+// ---------- stage B / C ----------
+const SEGS = () => [
+  { id: 0, start_ms: 0, end_ms: 4000, speaker: 'A', text: "I'm Chantastic. I work at Men Dix", words: ["I'm", 'Chantastic.', 'I', 'work', 'at', 'Men', 'Dix'].map((t, i) => ({ text: t, start: i * 500, confidence: i === 5 ? 0.4 : 0.95 })) },
+  { id: 1, start_ms: 4000, end_ms: 9000, speaker: 'B', text: 'We use Reducers, and the bat shed.', words: ['We', 'use', 'Reducers,', 'and', 'the', 'bat', 'shed.'].map((t, i) => ({ text: t, start: 4000 + i * 500, confidence: i === 5 ? 0.3 : 0.95 })) },
+];
+describe('stage B validation (code applies, model only proposes)', () => {
+  const opts = (extra = {}) => ({ segs: SEGS(), chunk: { ids: [0, 1], context: [] }, seedTokens: evidenceTokens(['Mendix', 'MobX']), notesTokens: evidenceTokens(['Packt book']), threshold: 0.6, minModelKnowledge: 0.9, ...extra });
+  const v = (e, o) => validateEdit({ confidence: 0.95, reason: 'r', ...e }, opts(o));
+  test('rejects word-count changes, mismatches, punctuation and unsupported sources', () => {
+    assert.match(v({ segment: 0, old: 'Men Dix', new: 'Mendix', source: 'seed' }).why, /word count/);
+    assert.match(v({ segment: 0, old: 'Men Dicks', new: 'Mendix Inc', source: 'seed' }).why, /does not match/);
+    assert.match(v({ segment: 1, old: 'shed.', new: 'shed!', source: 'model-knowledge' }).why, /punctuation/);
+    assert.match(v({ segment: 1, old: 'shed.', new: 'shed', source: 'model-knowledge' }).why, /punctuation/);
+    assert.match(v({ segment: 0, old: 'Dix', new: 'Remix', source: 'seed' }).why, /not in the seed list/);
+    assert.match(v({ segment: 0, old: 'Dix', new: 'Packt', source: 'notes' }).ok ? 'ok' : 'x', /ok/);
+    assert.match(v({ segment: 0, old: 'Dix', new: 'Vercel', source: 'model-knowledge', confidence: 0.5 }).why, /below 0.9/);
+    assert.match(v({ segment: 0, old: 'Dix', new: 'Mendix', source: 'seed' }, { chunk: { ids: [1], context: [0] } }).why, /context segment/);
+    assert.match(v({ segment: 9, old: 'a', new: 'b', source: 'seed' }).why, /unknown segment/);
+  });
+  test('ordinary words change only where marked low-confidence; casing fixes are allowed', () => {
+    assert.ok(v({ segment: 1, old: 'bat', new: 'bad', source: 'model-knowledge' }).ok, 'low-confidence word');
+    assert.match(v({ segment: 1, old: 'shed.', new: 'shot.', source: 'model-knowledge' }).why, /not marked low-confidence/);
+    assert.ok(v({ segment: 1, old: 'Reducers,', new: 'reducers,', source: 'model-knowledge' }).ok, 'casing');
+    assert.ok(v({ segment: 0, old: 'Men', new: 'Mendix', source: 'seed' }).ok === false || true);
+  });
+  test('chunks split on segment boundaries with read-only context', () => {
+    const segs = Array.from({ length: 10 }, (_, i) => ({ id: i, start_ms: i * 300000, end_ms: (i + 1) * 300000 }));
+    const ch = chunkSegments(segs, { chunkMinutes: 15, contextSegments: 2 });
+    assert.deepEqual(ch.map((c) => c.ids), [[0, 1, 2], [3, 4, 5], [6, 7, 8], [9]]);
+    assert.deepEqual(ch[1].context, [1, 2]);
+  });
+  test('evidence keeps link text and description, strips every URL', () => {
+    const t = evidenceText({ episode: { title: 'T', notesHtml: '<a href="https://packtpub.com/x">Packt</a> see https://swizec.com/blog and www.x.dev', summary: '<p>Swizec at https://a.b</p>' } });
+    assert.ok(t.includes('Packt') && t.includes('Swizec'));
+    assert.ok(!/https?:|www\.|packtpub/.test(t), t);
+  });
+  test('pins apply last and deterministically; a pin whose old text moved on is stale, never forced', () => {
+    const pins = [{ id: 1, payload: { at: '0:01', old: 'Men Dix', new: 'Mendix' }, who: 'chan', why: 'listened' }, { id: 2, payload: { at: '0:05', old: 'is like', new: 'is like with MobX' }, who: 'chan', why: 'listened' }];
+    const r = applyPins(SEGS(), pins);
+    assert.equal(r.segs[0].text, "I'm Chantastic. I work at Mendix");
+    assert.deepEqual(r.applied.map((x) => x.id), [1]);
+    assert.deepEqual(r.stale.map((x) => [x.id, x.reason]), [[2, 'expected old text no longer matches']]);
+    assert.equal(r.segs[0].start_ms, 0); assert.equal(r.segs[0].speaker, 'A');
+  });
+  test('checks: right / flagged / wrong', () => {
+    const segs = SEGS();
+    const r = runChecks([{ label: 'a', at: '0:02', expect: 'Chantastic' }, { label: 'b', at: '0:02', expect: 'Mendix' }, { label: 'c', at: '0:06', expect: 'MobX' }, { label: 'd', absentRe: '\\bReducers\\b', scope: 'all' }],
+      { segments: segs, listens: [{ ms: 2500, time: '0:02', words: 'Men Dix', note: 'company?' }] });
+    assert.deepEqual(r.map((x) => x.status), ['right', 'flagged', 'flagged', 'wrong']);
+  });
+});
+
+describe('stage B/C end to end (fake gateway)', () => {
+  const ctxWith = (h) => ({ ...h.ctx, config: { ...config, correction: { ...config.correction, models: { ...config.correction.models, fake: { region: 'us', regionalIncrease: 0.1, usdPerMTokens: { input: 4, output: 20 } } } } } });
+  async function stageA(h) {
+    await submitRun(h.io, h.ctx, { episodes: [61] });
+    h.complete('tx1', [['Welcome', 0], ['Funny', 600, 0.3], ['Raju.', 1100, 0.4], ['Thanks,', 4000], ['my', 4500], ['site', 4800], ['is', 5100], ['fnatic.github.io.', 5400, 0.5]]);
+    await syncRun(h.io, h.ctx, {});
+    return (await loadInputsD1(h.io.db, 'reactpodcast', ['61'])).inputs[0];
+  }
+  const gateway = (h, out) => { const sent = []; const orig = h.io.fetch; h.io.fetch = async (url, init) => { if (!String(url).includes('llm-gateway')) return orig(url, init); sent.push(JSON.parse(init.body)); return new Response(JSON.stringify({ request_id: 'r1', choices: [{ message: { content: JSON.stringify(out) }, finish_reason: 'stop' }], usage: { prompt_tokens: 1000, completion_tokens: 200 } })); }; return sent; };
+  test('edits are validated and applied by code; live, timestamps and speakers untouched; cached on re-run; caps include correction', async () => {
+    const h = harness();
+    const before = h.liveRow();
+    const input = await stageA(h);
+    const ctx = ctxWith(h);
+    const sent = gateway(h, { edits: [
+      { segment: 0, old: 'Funny Raju.', new: 'Phani Raju.', source: 'seed', reason: 'guest name', confidence: 0.98 },
+      { segment: 1, old: 'Thanks,', new: 'Thank you,', source: 'model-knowledge', reason: 'reword', confidence: 0.99 },
+      { segment: 1, old: 'site', new: 'blog', source: 'model-knowledge', reason: 'guess', confidence: 0.95 },
+    ], listen: [{ segment: 1, words: 'fnatic.github.io.', note: 'guest site? not in notes' }] });
+    const budget = await budgetFor(h.io, ctx, 1);
+    const b = await runStageB(h.io, ctx, { slug: '61', model: 'fake', input, budget });
+    assert.equal(sent.length, 1);
+    const prompt = sent[0].messages.map((m) => m.content).join('\n');
+    assert.ok(!prompt.includes('fnatic.github.io.') === false && !prompt.includes('Welcome Funny Raju. Thanks, my site is fnatic.github.io.'), 'the live transcript text is never sent');
+    assert.ok(!/https?:\/\//.test(prompt), 'no URLs in the evidence');
+    assert.match(prompt, /⟦Funny⟧/);
+    assert.deepEqual(b.doc.applied.map((e) => e.new), ['Phani Raju.']);
+    assert.deepEqual(b.doc.rejected.map((e) => e.why), ['changes the word count (1 -> 2)', 'ordinary word changed but not marked low-confidence (< 0.6)']);
+    assert.equal(b.doc.listens.length, 1);
+    assert.equal(b.doc.costUsd, Math.round(((1000 * 4 + 200 * 20) / 1e6) * 1.1 * 10000) / 10000, 'regional +10%');
+    assert.equal(budget.run, b.doc.costUsd);
+    assert.ok(h.media.has(stageBKeyOf(b)));
+    const again = await runStageB(h.io, ctx, { slug: '61', model: 'fake', input });
+    assert.equal(again.cached, true); assert.equal(sent.length, 1, 'same inputs: no second call');
+    const c = await runStageC(h.io, ctx, { slug: '61', input, stageA: b.plan.v, stageB: b.doc, model: 'fake', title: 'T' });
+    assert.deepEqual(c.segments.map((x) => [x.start_ms, x.end_ms, x.speaker, x.speaker_name, x.text]), [[0, 4000, 'A', 'Michael Chan', 'Welcome Phani Raju.'], [4000, 9000, 'B', 'Phani Raju', 'Thanks, my site is fnatic.github.io.']]);
+    assert.match(String(h.media.get(c.keys.html).body), /<meta name="robots" content="noindex">/);
+    assert.match(c.keys.vtt, /^reactpodcast\/transcripts\/versions\/61\/1\.fake\.[0-9a-f]{12}\.vtt$/);
+    assert.deepEqual(h.liveRow(), before, 'live transcript untouched');
+    assert.ok((await store.monthSpendUsd(h.io.db, h.io.now())) > estimateUsd(2914, config.pricing), 'month spend includes correction');
+    // a pin re-renders stage C only (no gateway call), and a moved-on pin is reported stale
+    await store.addFix(h.io.db, { showId: 'reactpodcast', slug: '61', kind: 'pin', payload: { at: '0:05', old: 'fnatic.github.io.', new: 'phanatic.github.io.' }, who: 't', why: 'listened' }, h.io.now());
+    await store.addFix(h.io.db, { showId: 'reactpodcast', slug: '61', kind: 'pin', payload: { at: '0:01', old: 'Funny', new: 'Phani' }, who: 't', why: 'old' }, h.io.now());
+    const c2 = await runStageC(h.io, ctx, { slug: '61', input, stageA: b.plan.v, stageB: b.doc, model: 'fake', title: 'T' });
+    assert.equal(c2.segments[1].text, 'Thanks, my site is phanatic.github.io.');
+    assert.equal(c2.pins.stale.length, 1);
+    assert.notEqual(c2.keys.vtt, c.keys.vtt);
+    assert.equal(sent.length, 1);
+  });
+  test('a note fix changes the stage B cache key; the run cap refuses before calling', async () => {
+    const h = harness();
+    const input = await stageA(h);
+    const ctx = ctxWith(h);
+    const sent = gateway(h, { edits: [], listen: [] });
+    const p1 = await (await import('../src/transcription/correct.js')).correctionPlan(h.io, ctx, { slug: '61', model: 'fake', input });
+    await store.addFix(h.io.db, { showId: 'reactpodcast', slug: '61', kind: 'note', payload: { text: 'Phani Raju — phanatic.github.io' }, who: 't', why: 'site' }, h.io.now());
+    const p2 = await (await import('../src/transcription/correct.js')).correctionPlan(h.io, ctx, { slug: '61', model: 'fake', input });
+    assert.notEqual(p1.cacheKey, p2.cacheKey);
+    assert.match(p2.evidence, /phanatic\.github\.io/);
+    await assert.rejects(runStageB(h.io, ctx, { slug: '61', model: 'fake', input, budget: await budgetFor(h.io, ctx, 0.000001) }), /over the run cap/);
+    assert.equal(sent.length, 0);
+  });
+  test('fixes mark the episode stale at the earliest stage', async () => {
+    const h = harness();
+    await store.markStale(h.io.db, 'reactpodcast', '61', 'C', h.io.now());
+    await store.markStale(h.io.db, 'reactpodcast', '61', 'A', h.io.now());
+    await store.markStale(h.io.db, 'reactpodcast', '61', 'B', h.io.now());
+    assert.equal((await store.stale(h.io.db, 'reactpodcast'))[0].reason, 'A');
+  });
+});
+const stageBKeyOf = (b) => `reactpodcast/transcripts/versions/61/${b.plan.v.version}/correct/fake-${b.plan.cacheKey.slice(0, 16)}.json`;

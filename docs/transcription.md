@@ -1,57 +1,75 @@
-# Transcript re-runs (PR E)
+# Transcript workflow (PR E + step 3)
 
-Re-transcribe episodes with per-episode hints and keep the result as a **draft version** next to the live transcript.
-Nothing here changes what the site or feed serves: drafts live in `transcript_versions` (D1, migration 0007) and
-`<prefix>transcripts/versions/<slug>/<version>.{json,vtt,md}` (R2). The live `transcripts` row changes only when a human
-runs the SQL that `promote` prints.
+Principles: a previous transcript is never an input, and nobody edits a transcript. Fixes are changes to the inputs
+(seed, note or pin fixes) and the workflow re-runs. Everything is staged: drafts live in `transcript_versions`,
+`transcript_corrections` (D1) and `<prefix>transcripts/versions/<slug>/...` (R2, sent with `x-robots-tag: noindex`).
+The live `transcripts` row is kept as the previous version (rollback) and is not changed by any of this.
 
-## Hints
-Built per episode by `src/transcription/seeds.js` from data only (no show-specific code):
+## Stages
+| Stage | What | Cached by | Re-runs after |
+|---|---|---|---|
+| A | AssemblyAI transcription with the lean seed list (`run`/`sync`) | audio hash + seeds + model + request params | a seed fix |
+| B | LLM correction pass: model proposes edits, code validates and applies them (`correct`) | stage A result + seeds + notes evidence + model + prompt version + chunk size + thresholds | a seed or note fix |
+| C | pins, then VTT/Markdown/HTML/JSON render (`correct`/`render`) | (always re-runs, no API cost; file names carry a content hash) | any fix |
 
-| Priority | Source | What |
-|---|---|---|
-| a | `episode_terms` (D1) | hand-picked per-episode terms |
-| b | the episode's people | display name; aliases marked `spoken` or `former_name`; website domain |
-| c | the episode's sponsors | name; website domain |
-| d | `glossary` in `shows/transcription/<show>.json` | show-wide terms |
-| e | notes link texts | <= 6 words, not ordinary English |
-| f | episode title | uncommon words |
+R2 keeps the raw AssemblyAI JSON (`versions/<slug>/<v>.json`), the stage B edit list (`versions/<slug>/<v>/correct/<model>-<key>.json`)
+and the stage C files (`versions/<slug>/<v>.<model>.<hash>.{vtt,md,html,json}`).
 
-Terms under 3 characters, over 6 words, or URLs are dropped; case-insensitive duplicates keep the higher-priority casing
-(conflicts are listed in the review file). The episode description is sent as the `prompt` (context), never as key terms.
+## Lean seeds (stage A key terms)
+`src/transcription/seeds.js`, sources only: (a) guests and hosts (names, `spoken`/`former_name` aliases), (b) people named
+in link text, (c) product/library/company names from link text, (d) sponsor names, (e) the show `glossary` (lean:
+show-wide terms only, e.g. Chantastic, React Podcast, spec.fm) plus show-scope seed fixes, (f) per-episode seeds
+(`episode_terms`, written by `fix seed`). Visible link text only, never hrefs; proper nouns only (no "Reducers", no
+dictionary words or their inflections); no URLs, and domains only when the domain is a glossary term or the guest's own
+site shown as link text. No prompt, no title or description words. The glossary decides casing. The seed count is logged;
+episodes over `seedLimit` are flagged. Review: `node scripts/transcribe.mjs seeds` -> `data/<show>/seed-terms.{json,md}`.
 
-Alias kinds (`person_aliases.kind`, from `aliasKinds` in `data/<show>/entities-overrides.json`): `spoken` and
-`former_name` are seeded; `typo` and `variant` are matching-only. Example: Emma Bostian's "Emma Wedekind" is
-`former_name` (said on episode 57); Phani Raju's "Rajuyn" is `typo`.
+## Correction pass (stage B)
+`src/transcription/correct.js`. Input: the new stage A transcript only. Evidence per ~15-minute chunk (split on segment
+boundaries, previous chunk's last segments as read-only context): numbered segments with low-confidence words marked
+(`config.correction.lowConfidence`), the seed list, and the notes + description with URLs stripped (the only place the
+description is used). Output: edits `{segment, old, new, source: seed|notes|model-knowledge, reason, confidence}` and
+"needs a listen" notes. Code rejects: old text not matching the segment exactly (or more than once), word-count changes,
+punctuation changes, seed/notes edits whose new words are not in the seeds/notes, model-knowledge edits under
+`modelKnowledgeMinConfidence`, and ordinary-word changes on words not marked low-confidence (casing-only fixes are
+allowed). Timestamps and speakers are never modified. Speakers are named from the episode's people.
 
-Review file: `node scripts/transcribe.mjs seeds` writes `data/<show>/seed-terms.{json,md}`.
+Gateway: AssemblyAI LLM Gateway (same key and balance as transcription; `config.correction.gateway`). The model is a
+per-show config value (`config.correction.model`, pricing in `config.correction.models`). Correction cost counts against
+the same run and month caps as transcription.
+
+## Fixes (inputs)
+```sh
+node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "company Michel worked at"      # A, B, C (also episode_terms)
+node scripts/transcribe.mjs fix seed - "Chantastic" --scope show --who chan --why "host"          # show-wide
+node scripts/transcribe.mjs fix note 67 "Packt" --who chan --why "publisher named at 45:13"         # B, C
+node scripts/transcribe.mjs fix pin 51 24:59 "is like" "is like with MobX" --who chan --why "listened"   # C only
+node scripts/transcribe.mjs fix listen 51 <listen-id> dismissed --who chan --why "audio is right"
+node scripts/transcribe.mjs fixes 51 ; node scripts/transcribe.mjs stale
+```
+Pins apply last and deterministically; a pin whose expected old text no longer matches is stale: skipped and listed in
+every report, never forced. Note fixes are stage B evidence (and queued for the episode Links on approval; the live notes
+are not changed here). Any fix marks the episode stale from the earliest stage it affects.
 
 ## Running
-On demand only (no cron). The CLI runs the same code as the Worker jobs against remote D1/R2 via wrangler.
-
 ```sh
-node scripts/transcribe.mjs estimate --from d1                  # cost of re-running every episode
-node scripts/transcribe.mjs run 61 51 67 --dry-run              # plan: key terms, fingerprint, cost, caps; sends nothing
-ASSEMBLYAI_API_KEY=... node scripts/transcribe.mjs run 61 51 67 --max-usd 1
-node scripts/transcribe.mjs sync --wait                         # collect results into draft versions
-node scripts/transcribe.mjs status 61
-node scripts/transcribe.mjs diff 61 --expect "Phani Raju" --expect phanatic.github.io   # live vs draft report
-node scripts/transcribe.mjs promote 61 1                        # prints SQL; never runs it
+node scripts/transcribe.mjs run 51 67 --dry-run ; ASSEMBLYAI_API_KEY=... node scripts/transcribe.mjs run 51 67 --max-usd 0.6
+node scripts/transcribe.mjs sync --wait
+node scripts/transcribe.mjs correct 61 51 67 --model claude-opus-5-5 --dry-run     # estimate only
+ASSEMBLYAI_API_KEY=... node scripts/transcribe.mjs correct 61 51 67 --model claude-opus-5-5 --max-usd 1
+node scripts/transcribe.mjs render 51 --model claude-opus-5-5                      # after a pin
 ```
-
-Worker equivalents: `POST /_jobs/transcribe {"episodes":[61],"dryRun":true}` and `POST /_jobs/transcribe-sync`
-(needs `JOBS_TOKEN` and `ASSEMBLYAI_API_KEY` secrets). With a `TRANSCRIBE_WEBHOOK_SECRET` secret, submissions also carry
-a webhook to `/_hooks/assemblyai`, which collects the result as soon as it is ready.
+Reports go to `--out` (default `/workspace/reactpodcast-archive/transcript-trial/correction/`): edits by source, rejected
+edits with reasons, over-correction flags, "needs a listen" notes with their resolutions, stale pins, cost, run time and
+the checklist in `data/<show>/trial-checks.json` (review only, never an input). Promotion is not part of this step.
 
 ## Safety
-- **Caps**: `caps.runUsd`, `caps.monthUsd`, `caps.maxEpisodesPerRun` in the show config, plus `--max-usd` per run. Cost is
-  estimated before anything is sent; if the run would exceed a cap, nothing is sent. Month spend = every attempt that
-  reached the provider this UTC month.
-- **Fingerprint skip**: SHA-256 of audio (key, etag, size) + model + request params + key terms + prompt. A completed or
-  in-flight version with the same fingerprint is skipped (no provider call). `--force` overrides. Failed versions never block.
-- **Failures** mark the version `failed` with the error and write nothing to R2; the live transcript is never read for
-  writing. `--force-failure audio` (provider fails to download, no charge) and `forceFailure: 'store'` (tests) exercise this.
+- **Caps**: `caps.runUsd`, `caps.monthUsd`, `caps.maxEpisodesPerRun`, plus `--max-usd`. Stage A and stage B are estimated
+  before anything is sent and refused over a cap. Month spend = stage A attempts that reached the provider + stage B runs.
+- **Failures** mark the version/correction `failed`; nothing is written to live.
+- Worker jobs (`/_jobs/transcribe`, `/_jobs/transcribe-sync`) run stage A; stage B/C run from the CLI in this step.
 
 ## Pricing
-`pricing.usdPerHour` in the show config, from https://www.assemblyai.com/pricing (AssemblyAI-STT-3.7 $0.21/hr, speaker
-diarization $0.02/hr, keyterms prompting $0.05/hr, prompting $0.05/hr = $0.33/hr). Re-check before a full run.
+Stage A: `pricing.usdPerHour` (AssemblyAI-STT-3.7 $0.21/hr + speaker labels $0.02/hr + keyterms $0.05/hr = $0.28/hr; no
+prompt). Stage B: `correction.models.<id>.usdPerMTokens` from the LLM Gateway model list (in-region +10%). Re-check both
+before a full run.
