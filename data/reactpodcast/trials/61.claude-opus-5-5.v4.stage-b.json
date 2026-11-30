@@ -1,0 +1,310 @@
+{
+ "stage": "B",
+ "slug": "61",
+ "version": 3,
+ "stageA": {
+  "providerId": "c70dd5e0-5393-450f-8129-0c9ac57ae5a2",
+  "fingerprint": "5ef77aed3a8b67fbb032a2d2af0fe13cce4367a3d36f14095ff908bb2fa68f09",
+  "r2": "reactpodcast/transcripts/versions/61/3.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0704be86f36a4820830f45ffb7f8063f16c336c192a7aa19854458311966e2de",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Phani Raju",
+  "GitHub Releases",
+  "Dear GitHub",
+  "The GitHub Blog",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec",
+  "@PhaniRajuyn",
+  "Rajuyn"
+ ],
+ "evidence": "Title: 61: Phani Raju on the GitHub Package Registry\n\nEpisode notes:\nThis week we sit down with Phani Raju.\nHe's a Staff Engineer at GitHub and lead on the GitHub Package Registry.\nHe tells us what package registries are and why GitHub is uniquely suited to take them to the next step in security, trust, and user experience.\nThis is an awesome chat if you'd like to learn more about where your packages may be coming from in the future.\nIt's also a fantastic lens into the great engineering and design thinking that is alive and well at GitHub — and how the Dear GitHub letter sparked a new wave of innovation.\nFeaturing\nPhani Raju — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nIntroducing GitHub Package Registry\nGitHub Releases on the GitHub blog\nAnnouncing Git Large File Storage (LFS) on The GitHub Blog\nSupply chain attack on Wikipedia\nThe Problem of Package Manager Trust by Phil Haack\nDear GitHub — 📨 An open letter to GitHub from the maintainers of open source projects\nMaintainer security advisories on The GitHub Blog\nFixed vs. Growth: The Two Basic Mindsets That Shape Our Lives on brainpickings\nThe GitHub Blog\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nThis week we sit down with Phani Raju.\nHe's a Staff Engineer at GitHub and lead on the GitHub Package Registry.\nHe tells us what package registries are and why GitHub is uniquely suited to take them to the next step in security, trust, and user experience.\nThis is an awesome chat if you'd like to learn more about where your packages may be coming from in the future.\nIt's also a fantastic lens into the great engineering and design thinking that is alive and well at GitHub — and how the Dear GitHub letter sparked a new wave of innovation.\n\nAdded notes (fixes):\n- the guest's blog is phanatic.github.io",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 22786,
+  "outputTokens": 16000,
+  "usd": 0.4111
+ },
+ "usage": {
+  "input": 30168,
+  "output": 2149,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1637,
+ "runMs": 41408,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "6985d9c9-82bd-47a3-a504-812e31ac93f5",
+   "ms": 4477,
+   "usage": {
+    "input": 7891,
+    "output": 284,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "2b40c70f-aad3-4333-b9d9-76e977d109aa",
+   "ms": 4374,
+   "usage": {
+    "input": 8285,
+    "output": 237,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "c042eac1-4c0c-4d9f-b7a0-23320047850b",
+   "ms": 12460,
+   "usage": {
+    "input": 9986,
+    "output": 832,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "1ee1f348-04e9-4a88-93e3-5ae1a4f3bb8c",
+   "ms": 11301,
+   "usage": {
+    "input": 4006,
+    "output": 796,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1950,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase as 'chantastic' in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week we sit down with Phani Raju. He is a staff engineer at GitHub and lead on the GitHub package registry. He tells us what package registries are and why GitHub is uniquely suited to take them the next step in security, trust, and experience. This is an awesome chat if you'd like to learn more about where your packages may be coming from in the future, uh but it's also a fantastic lens into the great engineering and design thinking that is alive and well at GitHub and how the Dear GitHub letter sparked a new wave of innovation. Our sponsor this week is G2i. G2i is a platform built to help you do exactly that. It's made exclusively for React and React Native developers looking for remote contracts. I know personally what it's like to design a complicated life. My daughter was in and out of hospitals for her first 3 years of life, and work was one of the most stressful things to figure out during that time. Remote work made it possible for me to work, make my contributions, and stay productive, all while caring for her. And the ability to specialize meant that I could jump into projects with confidence, make a change and move on. You don't quite get that when you're unsure whether or not today's card will have you in Rails, PHP, or Node, or some other framework that you haven't even heard of. And all of this is why G2i could be perfect for you. You get to work with the tools you know and in an environment that you control, or at least whatever environment that you find yourself in that week, month, or year. If you're not quite happy with your current level of work-life integration, G2i could be your next step. Visit g2i.co today, click the for developers link, and find opportunities that are tailor-made for you. G2i— we vet, you hire. It's that simple. Phani, welcome to the show.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 81,
+   "ms": 2234830,
+   "speaker": "Phani Raju",
+   "old": "satellite,",
+   "new": "Satellite,",
+   "source": "model-knowledge",
+   "reason": "GitHub Satellite is the conference where security advisories shipped.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 40,
+   "replaced": [
+    "satellite,"
+   ],
+   "tokens": [
+    "Satellite,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Sorry. Oh yeah, customer obsession, which is, um, uh, a case of like every team inside the company. For example, uh, Steve Reichert slash Laser Lemon, who works on security advisories. If you saw the thing that shipped at uh satellite, uh he's responsible for building a bunch of these services out. But then instead of looking internally and then looking- working with a bunch of maintainers, he just went on Twitter and then said like, what do you want? Yeah, describe- we are- I'm trying to build a solution, but uh I'm trying to see if this solution- this solution has a known problem, or if the solution is looking for a problem. So I think like going out there and then being vulnerable in front of a large audience to say that like I really care about what you have to say, please tell me. So I think um at least in the past year, these communication channels have become a lot wider. Uh Twitter, emails, and like the weekly um maintainer call that Nat has, amongst other things, a lot of people ping him for accessing to GPR. So I think like there's this thing where we we live to serve the customer, which is true, and uh we need to be obsessed with making everyone's life as easy as possible and basically listening to them. We might not have answers to everything at the same time, but listening to them is what you need to be doing at all times.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 99,
+   "ms": 2774666,
+   "speaker": "Phani Raju",
+   "old": "phani.github.io.",
+   "new": "phanatic.github.io.",
+   "source": "notes",
+   "reason": "Notes state the guest's blog is phanatic.github.io.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 68,
+   "replaced": [
+    "phani.github.io."
+   ],
+   "tokens": [
+    "phanatic.github.io."
+   ],
+   "segmentBefore": "Sure. Um, for GitHub Package Registry, we- I would just listen to the GitHub blog. We have a bunch of exciting new updates coming out pretty soon, uh, which I'm really excited for, based on feedback from the community, definitely. Uh, so that's GitHub Package Registry. Um, for me, just follow me on Twitter, @PhaniRajuyn. N-I-R-A-J-U-Y-N, or go to my blog that's hosted on a GitHub page, it's phani.github.io.",
+   "overCorrection": {
+    "oldWords": [
+     "phani.github.io."
+    ],
+    "newWords": [
+     "phanatic.github.io."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 72,
+   "ms": 2090250,
+   "speaker": "chantastic",
+   "old": "Saranya Barak,",
+   "new": "Saron Yitbarek,",
+   "source": "model-knowledge",
+   "reason": "Likely refers to Saron Yitbarek (CodeNewbie), a previous podcast guest; name misrecognised.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 2,
+   "segment": 81,
+   "ms": 2220709,
+   "speaker": "Phani Raju",
+   "old": "Reichert",
+   "new": "Richert",
+   "source": "model-knowledge",
+   "reason": "GitHub's Steve Richert (handle laserlemon) worked on security advisories.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 2,
+   "segment": 81,
+   "ms": 2220709,
+   "speaker": "Phani Raju",
+   "old": "Laser Lemon,",
+   "new": "laserlemon,",
+   "source": "model-knowledge",
+   "reason": "GitHub handle laserlemon split into two words.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 3,
+   "segment": 100,
+   "ms": 2776050,
+   "speaker": "chantastic",
+   "old": "this Phani thing",
+   "new": "phanatic",
+   "source": "notes",
+   "reason": "Host compares the guest's handle to 'chantastic'; the guest's handle is phanatic, per the blog domain in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 3,
+   "segment": 100,
+   "ms": 2776050,
+   "speaker": "chantastic",
+   "old": "like, Phani, I",
+   "new": "phanatic,",
+   "source": "notes",
+   "reason": "Same reference to the guest's 'phanatic' handle.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  }
+ ],
+ "listens": [
+  {
+   "id": "eadc8899a2",
+   "segment": 53,
+   "ms": 1464760,
+   "time": "00:24:24",
+   "speaker": "Phani Raju",
+   "words": "at least the 4 people producing the package",
+   "note": "Not marked low-confidence, but '4' may be a mishearing (e.g. 'for the' or 'core'); left as is pending a listen.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "58bd5f6ef8",
+   "segment": 95,
+   "ms": 2658990,
+   "time": "00:44:18",
+   "speaker": "Phani Raju",
+   "words": "Brian Clark",
+   "note": "PM name; verify spelling, not in notes or seeds.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "26fa2db182",
+   "segment": 100,
+   "ms": 2776050,
+   "time": "00:46:16",
+   "speaker": "chantastic",
+   "words": "Phani.io.",
+   "note": "Likely the host repeating the blog name 'phanatic' (phanatic.github.io); check audio for what was actually said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f1d221d18a",
+   "segment": 101,
+   "ms": 2798057,
+   "time": "00:46:38",
+   "speaker": "Phani Raju",
+   "words": "I'm fanatical",
+   "note": "Possibly a pun on 'phanatic'; left as the ordinary word.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T15:34:59.880Z",
+ "validation": {
+  "validator": "v4",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 96
+ }
+}

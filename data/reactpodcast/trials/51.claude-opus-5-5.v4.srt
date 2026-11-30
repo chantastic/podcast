@@ -1,0 +1,3863 @@
+1
+00:00:00,020 --> 00:00:01,450
+chantastic: This is React Podcast.
+
+2
+00:00:01,700 --> 00:00:02,750
+chantastic: I'm chantastic.
+
+3
+00:00:12,500 --> 00:00:15,030
+chantastic: Hey there, React Podcast friends.
+
+4
+00:00:15,030 --> 00:00:17,970
+chantastic: I'm back from vacation and I've missed you.
+
+5
+00:00:17,970 --> 00:00:20,930
+chantastic: Today I thought we'd start with a question.
+
+6
+00:00:20,990 --> 00:00:24,030
+chantastic: How many times have you written a state reducer?
+
+7
+00:00:24,260 --> 00:00:25,470
+chantastic: 100 times?
+
+8
+00:00:25,700 --> 00:00:27,437
+chantastic: 100 times this month?
+
+9
+00:00:27,437 --> 00:00:31,850
+chantastic: There's one big challenge with state reducers as they are today.
+
+10
+00:00:31,900 --> 00:00:34,317
+chantastic: It's tricky for our human brains to write
+
+11
+00:00:34,317 --> 00:00:38,174
+chantastic: performant state mutations in immutable terms.
+
+12
+00:00:38,174 --> 00:00:40,515
+chantastic: Even saying that just kind of gave me a headache.
+
+13
+00:00:40,515 --> 00:00:43,970
+chantastic: Now, maybe you're whip-smart and you've got the theory on lock,
+
+14
+00:00:43,970 --> 00:00:48,496
+chantastic: but the resulting spread hell is hard to read long-term.
+
+15
+00:00:48,496 --> 00:00:51,825
+chantastic: Michel Weststrate of MobX fame wants you to stop
+
+16
+00:00:51,825 --> 00:00:55,410
+chantastic: writing state updates with immutable APIs like spread,
+
+17
+00:00:55,410 --> 00:00:59,022
+chantastic: concat, and slice, and take a second look at mutable
+
+18
+00:00:59,022 --> 00:01:03,230
+chantastic: ones like property assignment, forEach, and push.
+
+19
+00:01:03,310 --> 00:01:09,394
+chantastic: He's made it really easy, and the React team finds this idea very interesting.
+
+20
+00:01:09,394 --> 00:01:14,450
+chantastic: I sit down to talk with Michel about this wild idea of state producers in Immer,
+
+21
+00:01:14,450 --> 00:01:16,230
+chantastic: why they're in the spirit of React,
+
+22
+00:01:16,230 --> 00:01:22,334
+chantastic: and why even in 2019 it's not a good idea to roll your own state management library.
+
+23
+00:01:22,350 --> 00:01:24,289
+chantastic: Listen cautiously though,
+
+24
+00:01:24,289 --> 00:01:28,860
+chantastic: after this episode you may never want to write a reducer again.
+
+25
+00:01:29,250 --> 00:01:32,134
+chantastic: This week is brought to you by G2i.
+
+26
+00:01:32,160 --> 00:01:35,160
+chantastic: Some developers are generalists. That's great.
+
+27
+00:01:35,230 --> 00:01:38,746
+chantastic: For them, but if you're listening to this show, you're probably not.
+
+28
+00:01:38,746 --> 00:01:42,811
+chantastic: You found a perfect hammer in React and you're looking for nails.
+
+29
+00:01:42,811 --> 00:01:44,615
+chantastic: To find React opportunities,
+
+30
+00:01:44,615 --> 00:01:50,456
+chantastic: you could join an agency or a consultancy and hope to land on a React project,
+
+31
+00:01:50,456 --> 00:01:55,080
+chantastic: but you'll likely end up patching WordPress or updating Drupal plugins.
+
+32
+00:01:55,390 --> 00:01:56,840
+chantastic: Not with G2i.
+
+33
+00:01:56,840 --> 00:02:01,631
+chantastic: G2i only works on React and React Native projects. That's it.
+
+34
+00:02:01,631 --> 00:02:06,220
+chantastic: So you get to wield that React hammer like the god of thunder himself.
+
+35
+00:02:06,460 --> 00:02:09,149
+chantastic: Beyond that, they do their best to match you with
+
+36
+00:02:09,149 --> 00:02:11,790
+chantastic: projects that showcase your unique skill set.
+
+37
+00:02:11,790 --> 00:02:13,510
+chantastic: Great with Redux? You got it.
+
+38
+00:02:13,510 --> 00:02:15,523
+chantastic: Prefer Apollo? No problem.
+
+39
+00:02:15,523 --> 00:02:17,379
+chantastic: Great with styled components?
+
+40
+00:02:17,379 --> 00:02:18,785
+chantastic: Let's do this.
+
+41
+00:02:18,785 --> 00:02:22,840
+chantastic: Check out G2i today and get matched with React roles that are
+
+42
+00:02:22,840 --> 00:02:27,406
+chantastic: fully remote at companies who are serious about quality software.
+
+43
+00:02:27,406 --> 00:02:32,770
+chantastic: Go to g2i.co and click the For Developers link to discover opportunities.
+
+44
+00:02:33,160 --> 00:02:34,202
+chantastic: G2i.
+
+45
+00:02:34,202 --> 00:02:36,056
+chantastic: We vet, you hire.
+
+46
+00:02:36,056 --> 00:02:37,490
+chantastic: It's that simple.
+
+47
+00:02:44,130 --> 00:02:45,750
+chantastic: Michel, welcome to the show.
+
+48
+00:02:47,170 --> 00:02:47,450
+Michel Weststrate: Hi.
+
+49
+00:02:47,568 --> 00:02:48,810
+chantastic: It's good to have you.
+
+50
+00:02:48,810 --> 00:02:51,890
+chantastic: I have um I've been really excited about this call for a long time.
+
+51
+00:02:51,890 --> 00:02:53,750
+chantastic: I've been like— it's been on the calendar.
+
+52
+00:02:54,210 --> 00:02:57,590
+chantastic: I've just been like waiting to to to to get to it. How are you doing?
+
+53
+00:02:58,500 --> 00:02:59,420
+Michel Weststrate: I'm doing very well.
+
+54
+00:03:00,120 --> 00:03:00,400
+chantastic: Good.
+
+55
+00:03:00,450 --> 00:03:04,610
+Michel Weststrate: Been traveling quite a lot like last weeks, and now I'm back home again.
+
+56
+00:03:05,110 --> 00:03:08,500
+Michel Weststrate: It's always better if you were away for a while.
+
+57
+00:03:08,680 --> 00:03:09,930
+Michel Weststrate: So, yeah, I'm good.
+
+58
+00:03:10,790 --> 00:03:14,390
+chantastic: Now, are you traveling mostly for conferences right now or or or work stuff?
+
+59
+00:03:14,630 --> 00:03:15,840
+Michel Weststrate: No, mostly conferences.
+
+60
+00:03:16,290 --> 00:03:18,600
+chantastic: Gotcha. About how many conferences do you do every year?
+
+61
+00:03:20,050 --> 00:03:24,430
+Michel Weststrate: Uh, I try to stick to about 7, 8.
+
+62
+00:03:25,150 --> 00:03:26,710
+chantastic: Okay, nice.
+
+63
+00:03:26,913 --> 00:03:29,050
+chantastic: And, uh, mostly, mostly in Europe?
+
+64
+00:03:29,710 --> 00:03:32,060
+Michel Weststrate: Yeah, yeah, mostly, uh, Europe.
+
+65
+00:03:32,600 --> 00:03:37,150
+Michel Weststrate: Okay, 2 weeks ago I was at, uh, ReactNext and Reactive Conf,
+
+66
+00:03:38,450 --> 00:03:41,910
+Michel Weststrate: uh, and also did a meetup at, uh, Wix.
+
+67
+00:03:42,340 --> 00:03:43,120
+chantastic: Oh, awesome.
+
+68
+00:03:44,050 --> 00:03:49,540
+chantastic: So how has speaking, um, been for you, and, and how long have you been doing it?
+
+69
+00:03:50,380 --> 00:03:52,963
+chantastic: It's a pretty big transition when you go from kind
+
+70
+00:03:52,963 --> 00:03:56,620
+chantastic: of just like individual contributor to a company or
+
+71
+00:03:56,660 --> 00:03:59,783
+chantastic: at a company uh to kind of like speaking and sharing
+
+72
+00:03:59,783 --> 00:04:01,910
+chantastic: your ideas and you know talking to big crowds.
+
+73
+00:04:02,210 --> 00:04:06,690
+chantastic: How has that how has that affected uh like the way you think about things,
+
+74
+00:04:07,090 --> 00:04:10,483
+chantastic: um kind of your experience as a developer and working on teams?
+
+75
+00:04:10,483 --> 00:04:11,670
+chantastic: Like how's your experience been?
+
+76
+00:04:12,300 --> 00:04:15,418
+Michel Weststrate: I think that the most interesting thing you learn from it is
+
+77
+00:04:15,418 --> 00:04:20,630
+Michel Weststrate: that like you learn to express your thoughts more clearly.
+
+78
+00:04:21,530 --> 00:04:27,710
+Michel Weststrate: Like, like, you have to, um, make sure to get a point across in a
+
+79
+00:04:28,040 --> 00:04:30,800
+Michel Weststrate: pretty small amount of time without repeating yourself too much.
+
+80
+00:04:31,220 --> 00:04:31,660
+chantastic: Yeah.
+
+81
+00:04:32,280 --> 00:04:34,779
+Michel Weststrate: And I noticed that, like, using metaphors a lot,
+
+82
+00:04:34,779 --> 00:04:39,000
+Michel Weststrate: really, that's something, uh, cool I learned from that.
+
+83
+00:04:39,450 --> 00:04:44,080
+Michel Weststrate: But so yeah, it went basically from, uh, nothing to doing to doing it frequently.
+
+84
+00:04:44,480 --> 00:04:48,530
+Michel Weststrate: Yeah, also quite a funny, uh, quite a funny road.
+
+85
+00:04:48,960 --> 00:04:54,560
+Michel Weststrate: Yeah, I started- my first talk was, I think, exactly 3 years ago or something.
+
+86
+00:04:54,950 --> 00:04:56,650
+chantastic: Okay, which conference was that at?
+
+87
+00:04:56,667 --> 00:04:57,890
+Michel Weststrate: That was Reactive Conf.
+
+88
+00:04:58,040 --> 00:04:58,610
+chantastic: Okay,
+
+89
+00:04:58,840 --> 00:05:00,680
+Michel Weststrate: that, uh, the first edition.
+
+90
+00:05:01,320 --> 00:05:08,120
+Michel Weststrate: So I'm still not sure why they did ask me, but I'm really glad it is.
+
+91
+00:05:09,210 --> 00:05:13,250
+Michel Weststrate: But yeah, I don't think my first talk was that great, um, but it was a good start.
+
+92
+00:05:13,550 --> 00:05:15,370
+chantastic: Was it on MobX, your first talk?
+
+93
+00:05:16,250 --> 00:05:19,432
+Michel Weststrate: Yes, back then it was called actually Observable,
+
+94
+00:05:19,432 --> 00:05:21,700
+Michel Weststrate: but yeah, it was, uh, it was the same thing.
+
+95
+00:05:22,650 --> 00:05:26,300
+chantastic: That's awesome. I have noticed in your talks specifically, um,
+
+96
+00:05:26,300 --> 00:05:30,014
+chantastic: that you really do spend a lot of time trying to get those analogies, um,
+
+97
+00:05:30,080 --> 00:05:34,422
+chantastic: right, um, which I really appreciate because I am I'm one of
+
+98
+00:05:34,422 --> 00:05:37,270
+chantastic: those people that's very dense when it comes to new material.
+
+99
+00:05:37,930 --> 00:05:43,390
+chantastic: Uh, so it's having those parallels has always helped me and be like, oh, okay,
+
+100
+00:05:43,390 --> 00:05:47,373
+chantastic: like I I have at least like a decent mental model for what this thing does now.
+
+101
+00:05:47,373 --> 00:05:48,960
+chantastic: Even if I don't fully understand it,
+
+102
+00:05:48,967 --> 00:05:52,790
+chantastic: like I can uh I I can understand it a little
+
+103
+00:05:52,790 --> 00:05:55,650
+chantastic: bit enough to like hear why it's why it's good.
+
+104
+00:05:56,340 --> 00:05:58,430
+Michel Weststrate: There's a funny uh story behind it.
+
+105
+00:05:59,810 --> 00:06:05,806
+Michel Weststrate: Because the first public uh speaking I did wasn't not like on tech,
+
+106
+00:06:05,806 --> 00:06:09,920
+Michel Weststrate: uh but I occasionally speak in my local congregation.
+
+107
+00:06:10,410 --> 00:06:10,940
+chantastic: Oh wow.
+
+108
+00:06:11,550 --> 00:06:13,615
+Michel Weststrate: And so there are analogies,
+
+109
+00:06:13,615 --> 00:06:19,420
+Michel Weststrate: uh uh and metaphors are even more important than like in a tech talk.
+
+110
+00:06:19,730 --> 00:06:25,530
+Michel Weststrate: And so I really noticed that that's uh keeps the attention uh to the talk.
+
+111
+00:06:26,040 --> 00:06:27,430
+chantastic: Yeah, I absolutely agree.
+
+112
+00:06:28,240 --> 00:06:33,548
+Michel Weststrate: Yeah, that's was something I brought from uh that area into my talk,
+
+113
+00:06:33,548 --> 00:06:35,570
+Michel Weststrate: which is really helping, I feel.
+
+114
+00:06:35,880 --> 00:06:37,014
+chantastic: Yeah, I've noticed the same.
+
+115
+00:06:37,014 --> 00:06:41,440
+chantastic: I think that so much of my speaking is inspired by
+
+116
+00:06:41,820 --> 00:06:45,990
+chantastic: um by our church and kind of heavy analogy usage.
+
+117
+00:06:46,480 --> 00:06:50,113
+chantastic: And it's, I think it really is a valuable tool,
+
+118
+00:06:50,113 --> 00:06:54,750
+chantastic: and especially when you have a very short time to get uh get an idea across.
+
+119
+00:06:55,240 --> 00:06:59,004
+chantastic: Um, it it really helps kind of the taking something that someone already
+
+120
+00:06:59,004 --> 00:07:03,320
+chantastic: understands and mapping that to something new is such an amazing tool.
+
+121
+00:07:03,750 --> 00:07:06,992
+chantastic: So how did you um how'd you get your start in programming?
+
+122
+00:07:06,992 --> 00:07:10,986
+chantastic: Have you been a lifelong programmer or uh has did you kind
+
+123
+00:07:10,986 --> 00:07:14,870
+chantastic: of transition careers um after a certain period of time?
+
+124
+00:07:15,410 --> 00:07:17,804
+Michel Weststrate: No, no, I have been a lifelong programmer.
+
+125
+00:07:17,804 --> 00:07:21,630
+Michel Weststrate: I think I started, um,
+
+126
+00:07:23,800 --> 00:07:25,983
+Michel Weststrate: maybe even at primary school,
+
+127
+00:07:25,983 --> 00:07:27,630
+Michel Weststrate: but I think a little bit after that.
+
+128
+00:07:27,658 --> 00:07:28,430
+chantastic: Really?
+
+129
+00:07:29,110 --> 00:07:32,120
+Michel Weststrate: Yeah, basically my brother had a, uh,
+
+130
+00:07:32,680 --> 00:07:38,074
+Michel Weststrate: like IBM 286, uh, and he was playing games on it,
+
+131
+00:07:38,074 --> 00:07:42,690
+Michel Weststrate: and I was playing with Visual Basic, I think, or something like that.
+
+132
+00:07:43,210 --> 00:07:46,050
+chantastic: That's awesome. What was one of the first programs that you ever built?
+
+133
+00:07:46,660 --> 00:07:49,450
+Michel Weststrate: That was when I had uh Latin classes.
+
+134
+00:07:50,150 --> 00:07:52,040
+Michel Weststrate: I still don't speak a word Latin.
+
+135
+00:07:53,710 --> 00:07:56,491
+Michel Weststrate: I had classes at one time,
+
+136
+00:07:56,491 --> 00:08:00,170
+Michel Weststrate: and then I built a small application like to practice the words. Okay.
+
+137
+00:08:00,430 --> 00:08:06,009
+Michel Weststrate: And eventually I sold that application to my teacher. That's it.
+
+138
+00:08:06,009 --> 00:08:09,590
+Michel Weststrate: So that's the first time I made money uh by programming.
+
+139
+00:08:10,930 --> 00:08:13,190
+chantastic: That's amazing. Do you remember how much you sold it for?
+
+140
+00:08:14,140 --> 00:08:16,980
+Michel Weststrate: I think for something like €100 or something.
+
+141
+00:08:17,240 --> 00:08:18,970
+chantastic: Wow, that's awesome.
+
+142
+00:08:20,850 --> 00:08:23,459
+Michel Weststrate: And so just to be used by all, uh, Latin classes,
+
+143
+00:08:23,459 --> 00:08:26,700
+Michel Weststrate: so it got installed on the school network, uh, etc.
+
+144
+00:08:27,960 --> 00:08:31,190
+Michel Weststrate: I'm not sure if that many people in the end actually use it,
+
+145
+00:08:31,960 --> 00:08:36,230
+Michel Weststrate: but look at the code either. But
+
+146
+00:08:37,320 --> 00:08:40,830
+chantastic: that's incredible. So is it kind of like like a flashcard type program?
+
+147
+00:08:42,730 --> 00:08:44,617
+Michel Weststrate: No, it was a Delphi program.
+
+148
+00:08:44,617 --> 00:08:45,830
+Michel Weststrate: Oh wow.
+
+149
+00:08:46,140 --> 00:08:50,950
+Michel Weststrate: And um, I think it actually had some
+
+150
+00:08:51,260 --> 00:08:53,230
+Michel Weststrate: support for grammar in there or something.
+
+151
+00:08:53,440 --> 00:08:54,010
+chantastic: Wow.
+
+152
+00:08:54,860 --> 00:08:59,561
+Michel Weststrate: I think it had words and putting uh
+
+153
+00:08:59,561 --> 00:09:02,010
+Michel Weststrate: verbs in the right form or something.
+
+154
+00:09:02,370 --> 00:09:06,381
+chantastic: That's amazing. I remember when I, when I When I first started,
+
+155
+00:09:06,381 --> 00:09:10,243
+chantastic: I took a class and we would do some of those- my friends
+
+156
+00:09:10,243 --> 00:09:13,040
+chantastic: and I would make those kind of word games where you
+
+157
+00:09:13,040 --> 00:09:14,995
+chantastic: would like a create your own adventure where it would
+
+158
+00:09:14,995 --> 00:09:18,175
+chantastic: like ask you a question and then you'd like say like,
+
+159
+00:09:18,175 --> 00:09:19,980
+chantastic: I want to go this direction or that direction.
+
+160
+00:09:19,980 --> 00:09:22,580
+chantastic: And then you would either like get stabbed or
+
+161
+00:09:22,580 --> 00:09:25,390
+chantastic: like find a pot of gold or something like that.
+
+162
+00:09:26,840 --> 00:09:28,110
+Michel Weststrate: Those games are still fun to play.
+
+163
+00:09:28,610 --> 00:09:30,038
+chantastic: They really are. Yeah.
+
+164
+00:09:30,060 --> 00:09:32,640
+chantastic: I still- every once in a while when I see one pop up,
+
+165
+00:09:32,640 --> 00:09:37,446
+chantastic: I'm like, I'm gonna spend at least a half an hour on that. Why not? That's awesome.
+
+166
+00:09:37,446 --> 00:09:39,630
+chantastic: So what brought you then to React?
+
+167
+00:09:41,730 --> 00:09:44,120
+Michel Weststrate: Wow, that's a fast forward of a few years.
+
+168
+00:09:44,530 --> 00:09:48,397
+Michel Weststrate: So at the company where I work, uh Mendix, we have,
+
+169
+00:09:48,397 --> 00:09:52,250
+Michel Weststrate: we have this, um, application development studio.
+
+170
+00:09:52,250 --> 00:09:55,490
+Michel Weststrate: Um, nowadays they're called, uh, low-code platforms.
+
+171
+00:09:55,800 --> 00:09:58,010
+Michel Weststrate: Um, but anyway, the idea is that you have like,
+
+172
+00:09:58,010 --> 00:09:59,750
+Michel Weststrate: like you have a Microsoft Access or something,
+
+173
+00:09:59,750 --> 00:10:03,795
+Michel Weststrate: you have a studio where you design applications And that
+
+174
+00:10:03,795 --> 00:10:07,450
+Michel Weststrate: was- that is a uh desktop application written in C#.
+
+175
+00:10:08,900 --> 00:10:11,790
+Michel Weststrate: And at some point we figured we wanted to have
+
+176
+00:10:11,790 --> 00:10:14,530
+Michel Weststrate: a uh light edition of that, uh web-based.
+
+177
+00:10:15,210 --> 00:10:19,540
+Michel Weststrate: And so at that point you discover that like all the architecture that does
+
+178
+00:10:19,540 --> 00:10:23,090
+Michel Weststrate: make sense in desktop application doesn't make sense in uh web applications.
+
+179
+00:10:23,690 --> 00:10:29,130
+Michel Weststrate: Uh how you load assets, uh how you update the screen, uh etc.
+
+180
+00:10:29,640 --> 00:10:34,562
+Michel Weststrate: And so most importantly, we noticed that like what we did in the uh C#
+
+181
+00:10:34,562 --> 00:10:39,470
+Michel Weststrate: codebase is just if something changes, we re-render the whole uh UI.
+
+182
+00:10:39,780 --> 00:10:42,990
+Michel Weststrate: And totally doesn't matter because it like performs like crazy.
+
+183
+00:10:44,480 --> 00:10:45,750
+Michel Weststrate: But when you use the DOM,
+
+184
+00:10:45,750 --> 00:10:49,511
+Michel Weststrate: you totally can't do that because it's like horribly slow to just-
+
+185
+00:10:49,511 --> 00:10:52,830
+chantastic: Yeah, to reinsert a whole tree.
+
+186
+00:10:52,980 --> 00:10:53,570
+Michel Weststrate: Exactly.
+
+187
+00:10:53,638 --> 00:10:54,130
+chantastic: Yeah.
+
+188
+00:10:54,740 --> 00:11:00,942
+Michel Weststrate: And so that was the point like What framework can help us there?
+
+189
+00:11:00,942 --> 00:11:03,260
+Michel Weststrate: That was basically the question we asked ourselves.
+
+190
+00:11:04,030 --> 00:11:06,617
+Michel Weststrate: And so what we really liked about React was
+
+191
+00:11:06,617 --> 00:11:10,360
+Michel Weststrate: like the neat component-oriented architecture,
+
+192
+00:11:11,070 --> 00:11:12,903
+Michel Weststrate: uh which makes a lot of sense,
+
+193
+00:11:12,903 --> 00:11:18,230
+Michel Weststrate: uh also very relatable how desktop applications are built.
+
+194
+00:11:18,830 --> 00:11:23,720
+Michel Weststrate: But then the problem was there was no way to efficiently update the directory.
+
+195
+00:11:24,080 --> 00:11:26,210
+Michel Weststrate: If your state lives outside your tree.
+
+196
+00:11:26,420 --> 00:11:30,250
+Michel Weststrate: So you have to subscribe and then manage all those subscriptions.
+
+197
+00:11:31,530 --> 00:11:35,610
+Michel Weststrate: And that was eventually the uh problem MobX set out to solve.
+
+198
+00:11:35,920 --> 00:11:38,930
+Michel Weststrate: But in short, that's how we entered uh React land.
+
+199
+00:11:39,440 --> 00:11:43,770
+Michel Weststrate: So we wanted to uh have a very component-oriented uh architecture
+
+200
+00:11:44,170 --> 00:11:48,090
+Michel Weststrate: where we still had the feeling like we had lots of control.
+
+201
+00:11:48,800 --> 00:11:53,060
+Michel Weststrate: So in Angular, you also I work in a component-based world,
+
+202
+00:11:53,810 --> 00:12:00,420
+Michel Weststrate: um, but the level of control you have feels a bit, uh, lower.
+
+203
+00:12:02,020 --> 00:12:03,560
+chantastic: So you mentioned working in C#.
+
+204
+00:12:03,560 --> 00:12:06,838
+chantastic: Was, was your experience in React- was that
+
+205
+00:12:06,838 --> 00:12:10,140
+chantastic: the first JavaScript experience that you had?
+
+206
+00:12:10,140 --> 00:12:15,703
+chantastic: Or, um, and then also, how was it kind of coming from C# into JavaScript?
+
+207
+00:12:15,703 --> 00:12:19,196
+chantastic: Because I know that a lot of C# is a pretty beloved language.
+
+208
+00:12:19,196 --> 00:12:22,087
+chantastic: It has a lot of like really nice uh language features
+
+209
+00:12:22,087 --> 00:12:26,330
+chantastic: that um that don't exist in in JavaScript at all.
+
+210
+00:12:26,730 --> 00:12:30,553
+Michel Weststrate: Yeah, that's true. Um, no, I did uh JavaScript before.
+
+211
+00:12:30,553 --> 00:12:34,740
+Michel Weststrate: I uh uh I did quite some uh work with Dojo.
+
+212
+00:12:35,210 --> 00:12:35,490
+chantastic: Okay.
+
+213
+00:12:35,710 --> 00:12:42,550
+Michel Weststrate: Um, so so I think the first like really big JavaScript framework,
+
+214
+00:12:42,720 --> 00:12:45,533
+Michel Weststrate: which also has a concept of components,
+
+215
+00:12:45,533 --> 00:12:50,500
+Michel Weststrate: et cetera, but uh well, it's all a lot more verbose and uh dated.
+
+216
+00:12:52,450 --> 00:12:54,533
+Michel Weststrate: Um, but so in that sense,
+
+217
+00:12:54,533 --> 00:12:57,380
+Michel Weststrate: I didn't have too much trouble of switching to uh to JavaScript.
+
+218
+00:12:57,880 --> 00:13:01,288
+chantastic: Nice. You you'd mentioned uh MobX and trying to
+
+219
+00:13:01,288 --> 00:13:03,720
+chantastic: solve the problem of an external state tree.
+
+220
+00:13:03,980 --> 00:13:06,594
+chantastic: Is there something similar in the tooling that you
+
+221
+00:13:06,594 --> 00:13:09,800
+chantastic: were using in C# that you borrowed those ideas from?
+
+222
+00:13:10,610 --> 00:13:15,123
+Michel Weststrate: Um, no, because in— uh, yeah,
+
+223
+00:13:15,123 --> 00:13:17,640
+Michel Weststrate: I think something exists actually in C#, but we didn't use it.
+
+224
+00:13:17,640 --> 00:13:18,288
+chantastic: Okay.
+
+225
+00:13:18,288 --> 00:13:22,266
+Michel Weststrate: Um, but we really didn't need to because like everything
+
+226
+00:13:22,266 --> 00:13:25,438
+Michel Weststrate: was fast enough to naively update everything all the time.
+
+227
+00:13:25,438 --> 00:13:25,690
+chantastic: I see.
+
+228
+00:13:26,910 --> 00:13:29,700
+Michel Weststrate: So that was the, that was the big difference uh for us.
+
+229
+00:13:29,700 --> 00:13:35,087
+Michel Weststrate: So our goal was to write components uh as if
+
+230
+00:13:35,087 --> 00:13:37,100
+Michel Weststrate: they are updated automatically all the time.
+
+231
+00:13:37,410 --> 00:13:39,980
+Michel Weststrate: So that's basically the objection that MobX makes.
+
+232
+00:13:40,130 --> 00:13:46,868
+Michel Weststrate: Um, people often consider it more like uh a way
+
+233
+00:13:46,868 --> 00:13:49,331
+Michel Weststrate: to think about reactivity and state management,
+
+234
+00:13:49,331 --> 00:13:53,250
+Michel Weststrate: and that's all true, but the ultimate goal was like, I wanted to write a component,
+
+235
+00:13:53,730 --> 00:14:00,115
+Michel Weststrate: it's it's just a render function, uh and I don't want to be thinking about
+
+236
+00:14:00,115 --> 00:14:03,400
+Michel Weststrate: when it should update or how it should update or what it should connect to.
+
+237
+00:14:03,920 --> 00:14:08,090
+Michel Weststrate: That is basically the the goal of MobX.
+
+238
+00:14:08,230 --> 00:14:11,272
+Michel Weststrate: So you write the components as if they are rendered
+
+239
+00:14:11,272 --> 00:14:14,170
+Michel Weststrate: automatically all the time whenever uh they should render.
+
+240
+00:14:15,100 --> 00:14:18,610
+chantastic: Yeah. Well, it's an insanely popular project.
+
+241
+00:14:18,630 --> 00:14:24,013
+chantastic: I I think that there's very few uh kind of React state management
+
+242
+00:14:24,013 --> 00:14:29,810
+chantastic: libraries that have kind of ascended to that that state.
+
+243
+00:14:29,810 --> 00:14:33,237
+chantastic: And definitely you're part of that discussion with like, you know,
+
+244
+00:14:33,237 --> 00:14:36,940
+chantastic: Redux, which is like insanely- like had like meteoric success.
+
+245
+00:14:37,010 --> 00:14:40,570
+chantastic: But it's always like kind of like Redux versus MobX.
+
+246
+00:14:40,570 --> 00:14:43,520
+chantastic: Um, so you have like an amazingly successful product.
+
+247
+00:14:43,810 --> 00:14:47,960
+chantastic: Was this your first project on this scale in open source?
+
+248
+00:14:49,140 --> 00:14:55,120
+Michel Weststrate: Uh, yes. I did a few small libraries, but more for internal purposes.
+
+249
+00:14:55,650 --> 00:14:57,180
+Michel Weststrate: But this is the first one I made public.
+
+250
+00:14:57,680 --> 00:14:59,803
+chantastic: How was that? I mean, that that seems like a pretty big
+
+251
+00:14:59,803 --> 00:15:02,279
+chantastic: jump going from kind of like just kind of a
+
+252
+00:15:02,279 --> 00:15:07,800
+chantastic: handful of projects to something that really is in that like zeitgeist of of React.
+
+253
+00:15:07,830 --> 00:15:10,916
+chantastic: Was it overwhelming to have a project that was
+
+254
+00:15:10,916 --> 00:15:13,250
+chantastic: in that people many people's minds and apps?
+
+255
+00:15:14,160 --> 00:15:20,940
+Michel Weststrate: Yes, definitely. Um, but also, it's it first it took a while.
+
+256
+00:15:22,240 --> 00:15:25,510
+Michel Weststrate: And then at some point you start to discover all the places it is used,
+
+257
+00:15:26,040 --> 00:15:27,450
+Michel Weststrate: because that's funny about open source.
+
+258
+00:15:27,450 --> 00:15:30,159
+Michel Weststrate: You can write an open source library and you just don't know where it's used.
+
+259
+00:15:30,210 --> 00:15:33,786
+Michel Weststrate: And yeah, at some point people from Microsoft, uh,
+
+260
+00:15:33,786 --> 00:15:38,081
+Michel Weststrate: and people from DICE came to me like, oh, we're using MobX. And you just don't know.
+
+261
+00:15:38,081 --> 00:15:39,810
+Michel Weststrate: That's, that's fine about this.
+
+262
+00:15:40,632 --> 00:15:41,890
+Michel Weststrate: And you're like, what?
+
+263
+00:15:44,200 --> 00:15:45,281
+chantastic: That is pretty weird.
+
+264
+00:15:45,281 --> 00:15:47,121
+chantastic: What are some of the most surprising places that
+
+265
+00:15:47,121 --> 00:15:50,930
+chantastic: you've seen it used or like heard of it being used?
+
+266
+00:15:52,020 --> 00:15:56,360
+Michel Weststrate: Um, that's, I think, by far, uh, in the Battlefield games.
+
+267
+00:15:56,740 --> 00:15:57,400
+chantastic: Oh wow.
+
+268
+00:15:58,420 --> 00:16:02,870
+Michel Weststrate: Uh, it's just in Battlefield for the in-game UI.
+
+269
+00:16:03,340 --> 00:16:04,190
+chantastic: That's incredible.
+
+270
+00:16:05,110 --> 00:16:07,710
+Michel Weststrate: And that's especially incredible because, um,
+
+271
+00:16:08,130 --> 00:16:09,996
+Michel Weststrate: they're not even using like React DOM or something.
+
+272
+00:16:09,996 --> 00:16:11,950
+Michel Weststrate: They have their own custom renderer for React,
+
+273
+00:16:12,980 --> 00:16:15,970
+Michel Weststrate: but they're still using MobX to make sure that those,
+
+274
+00:16:16,000 --> 00:16:17,894
+Michel Weststrate: uh, custom renderers, uh,
+
+275
+00:16:17,894 --> 00:16:22,950
+Michel Weststrate: get uh update more efficiently as they were able to pull off without.
+
+276
+00:16:23,760 --> 00:16:27,070
+Michel Weststrate: Yeah, that's by far the most fancy application I know of.
+
+277
+00:16:27,390 --> 00:16:34,290
+chantastic: It still breaks my brain that React is being used in things like Battlefield.
+
+278
+00:16:35,470 --> 00:16:41,300
+Michel Weststrate: Yes, yes, that was my first, uh, thought as well.
+
+279
+00:16:41,300 --> 00:16:44,180
+Michel Weststrate: Like, you are using MobX?
+
+280
+00:16:44,320 --> 00:16:47,273
+chantastic: Yeah, it feels like we've kind of like come full circle, right?
+
+281
+00:16:47,273 --> 00:16:49,353
+chantastic: Because like React was kind of brought out of
+
+282
+00:16:49,353 --> 00:16:53,140
+chantastic: this idea of like uh game UI engines, and,
+
+283
+00:16:53,140 --> 00:16:56,283
+chantastic: and now React is kind of inserting itself back into,
+
+284
+00:16:56,283 --> 00:16:58,630
+chantastic: you know, games like Battlefield, which is nuts.
+
+285
+00:16:59,900 --> 00:17:03,753
+Michel Weststrate: Yes, but I also think it's like what the
+
+286
+00:17:03,753 --> 00:17:07,000
+Michel Weststrate: makers of React had in mind the whole time,
+
+287
+00:17:07,050 --> 00:17:11,916
+Michel Weststrate: because there has always this support for custom renderers and Yeah, uh,
+
+288
+00:17:11,916 --> 00:17:15,473
+Michel Weststrate: the fact that they've proven it continuously with React Native that it doesn't have
+
+289
+00:17:15,473 --> 00:17:17,851
+Michel Weststrate: to be the DOM makes it clear that they're
+
+290
+00:17:17,851 --> 00:17:20,140
+Michel Weststrate: usually thinking further ahead than we are.
+
+291
+00:17:21,070 --> 00:17:25,700
+chantastic: Yeah, yeah, yeah. Now I thought that in particularly with, um,
+
+292
+00:17:25,850 --> 00:17:29,300
+chantastic: seeing all the stuff that came out this, this month with,
+
+293
+00:17:29,350 --> 00:17:33,700
+chantastic: uh, or I guess last month with, um, with Hooks and Suspense,
+
+294
+00:17:34,210 --> 00:17:37,070
+chantastic: um, what was your reaction to that?
+
+295
+00:17:37,100 --> 00:17:41,870
+chantastic: Just speaking of, of, of them being so many steps ahead of where we're at.
+
+296
+00:17:42,230 --> 00:17:45,685
+Michel Weststrate: So in regard to, uh, Suspense and concurrent, uh,
+
+297
+00:17:45,685 --> 00:17:51,360
+Michel Weststrate: rendering, um, so, so we bet 3 years ago, uh,
+
+298
+00:17:52,260 --> 00:17:54,490
+Michel Weststrate: on React basically, because like every stack you're
+
+299
+00:17:55,360 --> 00:17:57,430
+Michel Weststrate: going in for a long-term project is basically a bet.
+
+300
+00:17:57,614 --> 00:17:58,160
+chantastic: Yeah.
+
+301
+00:17:58,437 --> 00:18:03,245
+Michel Weststrate: And it's like the fact that they keep pushing those kind of concepts,
+
+302
+00:18:03,245 --> 00:18:06,210
+Michel Weststrate: which no other framework is even trying.
+
+303
+00:18:06,950 --> 00:18:11,720
+Michel Weststrate: That's uh every time that confirms the initial bet for me.
+
+304
+00:18:12,320 --> 00:18:16,463
+Michel Weststrate: So Suspense is for me just a confirmation of that.
+
+305
+00:18:16,463 --> 00:18:21,036
+Michel Weststrate: I I didn't work as uh with it that much, so I didn't need it that much.
+
+306
+00:18:21,036 --> 00:18:25,990
+Michel Weststrate: Um I see which problems it solves, but the fact that it is happening itself,
+
+307
+00:18:26,013 --> 00:18:32,713
+Michel Weststrate: it's like why I keep working primarily with React and not uh spin-off
+
+308
+00:18:32,713 --> 00:18:37,180
+Michel Weststrate: or a framework that might be easier to set up, like Vue or something.
+
+309
+00:18:37,570 --> 00:18:40,540
+Michel Weststrate: But the fact that these these kind of things are happening all the time,
+
+310
+00:18:41,330 --> 00:18:43,380
+Michel Weststrate: specifically in the React space,
+
+311
+00:18:43,810 --> 00:18:49,110
+Michel Weststrate: that's why I'm basically thrilled to be and stay in this uh community.
+
+312
+00:18:49,420 --> 00:18:54,532
+chantastic: Yeah, absolutely agree. It's it was there was kind of a long period of time there in
+
+313
+00:18:54,532 --> 00:18:57,730
+chantastic: the middle where they were working through all of the um,
+
+314
+00:18:58,200 --> 00:19:01,860
+chantastic: but Fiber and, you know, setting up for concurrent React.
+
+315
+00:19:02,660 --> 00:19:07,353
+chantastic: Um, but now that that seems stable, the amount of stuff that they're
+
+316
+00:19:07,353 --> 00:19:13,520
+chantastic: introducing just seems wild and absolutely needed for the, the UI space.
+
+317
+00:19:13,910 --> 00:19:16,307
+chantastic: What are you- what are you more excited about at the moment,
+
+318
+00:19:16,307 --> 00:19:21,920
+chantastic: the, uh, the hooks proposal or, or the, the Suspense stuff?
+
+319
+00:19:23,860 --> 00:19:25,290
+Michel Weststrate: That's a hard question.
+
+320
+00:19:27,820 --> 00:19:29,176
+Michel Weststrate: From a practical perspective,
+
+321
+00:19:29,176 --> 00:19:35,810
+Michel Weststrate: I'm super hyped about hooks because they- okay,
+
+322
+00:19:35,810 --> 00:19:40,330
+Michel Weststrate: so my first thought was like, um, this is ugly.
+
+323
+00:19:44,800 --> 00:19:45,986
+chantastic: Yep, yep.
+
+324
+00:19:46,010 --> 00:19:50,340
+Michel Weststrate: My second thought was like this is a little bit of ugly,
+
+325
+00:19:50,340 --> 00:19:52,900
+Michel Weststrate: like in the MobX way of ugly.
+
+326
+00:19:54,810 --> 00:20:00,820
+Michel Weststrate: And the third thought was like, I tried to build some things with it and like,
+
+327
+00:20:01,270 --> 00:20:03,260
+Michel Weststrate: oh, this solves so many problems.
+
+328
+00:20:03,690 --> 00:20:05,490
+chantastic: Yeah. Yeah.
+
+329
+00:20:05,520 --> 00:20:07,300
+chantastic: So what are some of those problems in your mind
+
+330
+00:20:07,300 --> 00:20:10,790
+chantastic: that it that it solves for like you and your teams?
+
+331
+00:20:11,840 --> 00:20:16,700
+Michel Weststrate: The most important thing for me is like the the composition, which is way better.
+
+332
+00:20:17,410 --> 00:20:21,420
+Michel Weststrate: And that is actually a result of the fact that you can now have um
+
+333
+00:20:22,040 --> 00:20:26,930
+Michel Weststrate: isolated state and isolated lifecycle hooks within a single component.
+
+334
+00:20:28,890 --> 00:20:32,181
+Michel Weststrate: So you either need higher-order components for that to like
+
+335
+00:20:32,200 --> 00:20:35,960
+Michel Weststrate: have that isolation preserved uh or do other weird stuff.
+
+336
+00:20:37,010 --> 00:20:42,697
+Michel Weststrate: So so for example, I uh wrote the MobX React bindings uh as experiments.
+
+337
+00:20:42,697 --> 00:20:44,380
+Michel Weststrate: Uh I rewrote them in hooks.
+
+338
+00:20:44,860 --> 00:20:45,450
+chantastic: Oh, wow.
+
+339
+00:20:46,500 --> 00:20:50,925
+Michel Weststrate: And that's- so there's actually now a package made by somebody else,
+
+340
+00:20:50,925 --> 00:20:55,880
+Michel Weststrate: MobX-react-lite, which took that code and turned it into a package.
+
+341
+00:20:56,120 --> 00:20:57,863
+Michel Weststrate: But it's it's so much clearer.
+
+342
+00:20:57,863 --> 00:21:02,610
+Michel Weststrate: So in traditional bindings, it's always like fighting with,
+
+343
+00:21:02,610 --> 00:21:04,170
+Michel Weststrate: I need some state variables,
+
+344
+00:21:04,970 --> 00:21:09,050
+Michel Weststrate: need to be on state, but they shouldn't collide with other stuff.
+
+345
+00:21:10,430 --> 00:21:13,867
+Michel Weststrate: Um I needed to do some wrapping around render
+
+346
+00:21:13,867 --> 00:21:16,855
+Michel Weststrate: and it was all hacky and monkey patching stuff. Sure.
+
+347
+00:21:16,855 --> 00:21:21,070
+Michel Weststrate: I'm needing a lot of symbols uh to get it all uh separated.
+
+348
+00:21:21,550 --> 00:21:27,668
+Michel Weststrate: And with hooks, it was just 10, 15 lines of code and it was basically everything.
+
+349
+00:21:27,668 --> 00:21:30,910
+Michel Weststrate: And it's like all clean and made so much more sense.
+
+350
+00:21:31,320 --> 00:21:34,302
+Michel Weststrate: And it's it's hard to express because hooks
+
+351
+00:21:34,302 --> 00:21:37,530
+Michel Weststrate: don't really enable something new in React.
+
+352
+00:21:37,700 --> 00:21:39,460
+Michel Weststrate: So so that's the weird part.
+
+353
+00:21:40,220 --> 00:21:44,930
+Michel Weststrate: But just the isolation of uh state was especially so important for me.
+
+354
+00:21:45,440 --> 00:21:48,672
+chantastic: Yeah. Yeah, that is the weirdest thing about hooks is
+
+355
+00:21:48,672 --> 00:21:52,560
+chantastic: is that they seem- it's not something new, right?
+
+356
+00:21:52,560 --> 00:21:54,480
+chantastic: It's not a new concept, really.
+
+357
+00:21:55,020 --> 00:21:58,783
+chantastic: It's just a new execution that makes everything so
+
+358
+00:21:58,783 --> 00:22:02,750
+chantastic: much easier and everything so much more isolatable.
+
+359
+00:22:03,430 --> 00:22:05,430
+chantastic: Uh it's it's just wild.
+
+360
+00:22:05,430 --> 00:22:09,398
+chantastic: Like it was it feels like it was there all the time.
+
+361
+00:22:09,398 --> 00:22:12,510
+chantastic: It just needed to be uncovered, which is weird.
+
+362
+00:22:13,050 --> 00:22:17,060
+Michel Weststrate: Yeah. There are so smart such smart decisions in
+
+363
+00:22:17,700 --> 00:22:21,990
+Michel Weststrate: some of the tiny tiny details uh and hooks.
+
+364
+00:22:23,010 --> 00:22:26,700
+Michel Weststrate: Like, usually I saw a lot of complex components with heads.
+
+365
+00:22:27,280 --> 00:22:30,040
+Michel Weststrate: Complicated component will receive props,
+
+366
+00:22:30,350 --> 00:22:33,100
+Michel Weststrate: which need to execute side effects, etc., etc.
+
+367
+00:22:33,870 --> 00:22:36,670
+Michel Weststrate: And I noticed that when rewriting them, um,
+
+368
+00:22:37,140 --> 00:22:41,102
+Michel Weststrate: that array that they they put in a second argument where you can say like, okay,
+
+369
+00:22:41,102 --> 00:22:45,810
+Michel Weststrate: these are the props and pieces of state this effect effectively depends on,
+
+370
+00:22:45,830 --> 00:22:51,570
+Michel Weststrate: um, entirely removes all that boilerplate,
+
+371
+00:22:51,570 --> 00:22:54,120
+Michel Weststrate: which is really hard to get right.
+
+372
+00:22:54,900 --> 00:22:57,463
+chantastic: Because that's that's a lot of times where the errors live, right?
+
+373
+00:22:57,463 --> 00:23:01,210
+chantastic: Like is is mistakes in logic in that portion of the code.
+
+374
+00:23:01,770 --> 00:23:04,998
+Michel Weststrate: Exactly. It's usually not in the in the side effects themselves.
+
+375
+00:23:04,998 --> 00:23:08,772
+Michel Weststrate: It's in like what should happen if new properties comes in.
+
+376
+00:23:08,772 --> 00:23:09,270
+chantastic: Yeah.
+
+377
+00:23:09,740 --> 00:23:16,330
+chantastic: So, what does something like hooks mean for um for MobX long term?
+
+378
+00:23:16,330 --> 00:23:17,825
+chantastic: Like do you think that that'll be the primary
+
+379
+00:23:17,825 --> 00:23:21,930
+chantastic: mechanism for um using a library like MobX?
+
+380
+00:23:22,800 --> 00:23:29,500
+Michel Weststrate: I think it will push uh MobX a little bit more uh outside of the components.
+
+381
+00:23:29,660 --> 00:23:32,950
+Michel Weststrate: Like we'll be able to manage state outside of components.
+
+382
+00:23:33,490 --> 00:23:36,317
+Michel Weststrate: But because it was syntactically so convenient,
+
+383
+00:23:36,317 --> 00:23:41,708
+Michel Weststrate: um people that were using MobX outside already usually just
+
+384
+00:23:41,708 --> 00:23:44,014
+Michel Weststrate: started to use MobX for local state as well because
+
+385
+00:23:44,014 --> 00:23:47,440
+Michel Weststrate: it was more convenient to work with uh than setState.
+
+386
+00:23:47,770 --> 00:23:49,460
+Michel Weststrate: And that's no longer the case with hooks.
+
+387
+00:23:49,770 --> 00:23:55,380
+Michel Weststrate: So I think in that sense, things will be more clearly and more cleanly separated.
+
+388
+00:23:56,560 --> 00:23:57,013
+chantastic: Okay.
+
+389
+00:23:57,013 --> 00:23:57,740
+Michel Weststrate: I think that's a good thing.
+
+390
+00:23:58,440 --> 00:24:01,884
+chantastic: Yeah. Yeah, I think that is one thing that people have historically
+
+391
+00:24:01,884 --> 00:24:05,593
+chantastic: had a hard time determining with state management
+
+392
+00:24:05,593 --> 00:24:08,997
+chantastic: libraries is what should be kept local and
+
+393
+00:24:08,997 --> 00:24:12,340
+chantastic: what should be propagated up to kind of that,
+
+394
+00:24:12,540 --> 00:24:14,060
+chantastic: that state management library.
+
+395
+00:24:14,240 --> 00:24:17,850
+Michel Weststrate: Yeah, I usually have the the the rule of thumb, um,
+
+396
+00:24:18,750 --> 00:24:22,545
+Michel Weststrate: if your computer uh crashes or if your browser crashes,
+
+397
+00:24:22,545 --> 00:24:24,650
+Michel Weststrate: what state do you still want to have?
+
+398
+00:24:25,810 --> 00:24:29,950
+Michel Weststrate: And usually the things you still want to have after your uh browser crashed,
+
+399
+00:24:30,300 --> 00:24:31,524
+Michel Weststrate: that's usually the state.
+
+400
+00:24:31,524 --> 00:24:35,050
+Michel Weststrate: Um, it's very rule of thumb to put outside.
+
+401
+00:24:35,750 --> 00:24:36,130
+chantastic: Yeah,
+
+402
+00:24:36,170 --> 00:24:37,990
+Michel Weststrate: and usually all the rest can be component state.
+
+403
+00:24:38,000 --> 00:24:38,987
+chantastic: That's really interesting.
+
+404
+00:24:39,030 --> 00:24:44,703
+chantastic: It's, it's nice that now it's a lot easier to decide to use component state?
+
+405
+00:24:44,703 --> 00:24:48,908
+chantastic: Because I imagine before, um, there wasn't a lot of motivation to keep
+
+406
+00:24:48,908 --> 00:24:53,500
+chantastic: something local to a component if it was easier to put into MobX.
+
+407
+00:24:53,760 --> 00:24:58,222
+Michel Weststrate: Well, um, no, that's not entirely true because, okay,
+
+408
+00:24:58,222 --> 00:25:01,870
+Michel Weststrate: um, you could still have it locally in the component.
+
+409
+00:25:02,352 --> 00:25:02,745
+chantastic: Oh, I see.
+
+410
+00:25:02,745 --> 00:25:04,720
+Michel Weststrate: It wasn't part of, uh, of state,
+
+411
+00:25:04,720 --> 00:25:08,570
+Michel Weststrate: but it was still part of the component itself, just as, uh, instance fields.
+
+412
+00:25:09,390 --> 00:25:09,860
+chantastic: I see.
+
+413
+00:25:10,830 --> 00:25:15,387
+Michel Weststrate: So that's, um, was less of a problem than, for example, in a Redux- with
+
+414
+00:25:15,387 --> 00:25:15,840
+chantastic: Redux
+
+415
+00:25:16,030 --> 00:25:17,300
+Michel Weststrate: you could have only one store.
+
+416
+00:25:17,500 --> 00:25:20,650
+chantastic: Sure, sure, sure. That makes sense. Makes sense.
+
+417
+00:25:20,650 --> 00:25:23,060
+chantastic: Now, does, um, does the addition of Suspense
+
+418
+00:25:23,320 --> 00:25:26,012
+chantastic: and the way that they're suspending rendering,
+
+419
+00:25:26,012 --> 00:25:30,590
+chantastic: does that have any major impact on, um, on MobX?
+
+420
+00:25:31,240 --> 00:25:33,090
+Michel Weststrate: Um, yes and no.
+
+421
+00:25:33,670 --> 00:25:35,173
+Michel Weststrate: I did experiment a lot with it.
+
+422
+00:25:35,173 --> 00:25:37,280
+Michel Weststrate: I thought a little about, a little about it.
+
+423
+00:25:37,700 --> 00:25:40,350
+Michel Weststrate: So if you want to leverage uh Suspense,
+
+424
+00:25:40,526 --> 00:25:44,190
+Michel Weststrate: you can't use MobX for uh local component state,
+
+425
+00:25:44,810 --> 00:25:49,750
+Michel Weststrate: because um MobX will um use normal priority updates to
+
+426
+00:25:49,750 --> 00:25:52,450
+Michel Weststrate: force a component to update, uh and won't suspend it.
+
+427
+00:25:53,180 --> 00:25:56,870
+Michel Weststrate: But well, that's basically also like the effect of hooks as well.
+
+428
+00:25:56,870 --> 00:25:58,337
+Michel Weststrate: So in that sense, it aligns,
+
+429
+00:25:58,337 --> 00:26:02,430
+Michel Weststrate: and MobX should become more clearly for things outside components.
+
+430
+00:26:04,590 --> 00:26:11,300
+Michel Weststrate: And I expect it won't have much impact on state that lives uh outside components,
+
+431
+00:26:11,630 --> 00:26:13,711
+Michel Weststrate: because for state outside components,
+
+432
+00:26:13,711 --> 00:26:17,254
+Michel Weststrate: it's anyway the case that the single source of truth is
+
+433
+00:26:17,254 --> 00:26:19,560
+Michel Weststrate: basically the model you have outside your component tree.
+
+434
+00:26:20,270 --> 00:26:23,191
+Michel Weststrate: So in that sense, you don't have any uh conflicting
+
+435
+00:26:23,191 --> 00:26:24,950
+Michel Weststrate: updates which are scheduled separately,
+
+436
+00:26:25,600 --> 00:26:30,440
+Michel Weststrate: because your domain state is always ever in only one state,
+
+437
+00:26:30,580 --> 00:26:33,430
+Michel Weststrate: which is unlike UI state, which can be indeed be
+
+438
+00:26:33,430 --> 00:26:36,850
+Michel Weststrate: forked and living in separate states at the same time.
+
+439
+00:26:36,871 --> 00:26:38,200
+chantastic: That's awesome. That's good to know.
+
+440
+00:26:38,850 --> 00:26:45,530
+chantastic: So one thing that I really wanted to kind of chat with you about today is this
+
+441
+00:26:45,530 --> 00:26:49,840
+chantastic: um this other library that you're working on that's really kind of started to
+
+442
+00:26:50,010 --> 00:26:53,743
+chantastic: gain a tremendous amount of popularity um in a space
+
+443
+00:26:53,790 --> 00:26:57,290
+chantastic: that has already had kind of a lot of libraries,
+
+444
+00:26:57,290 --> 00:26:59,880
+chantastic: but none of them have really been a runaway success.
+
+445
+00:27:00,760 --> 00:27:03,410
+chantastic: And um that is Immer.
+
+446
+00:27:03,680 --> 00:27:07,750
+chantastic: Um which I think you introduced a little bit earlier this year. Is that right?
+
+447
+00:27:08,470 --> 00:27:12,970
+Michel Weststrate: Yeah, I think I introduced it in January or February. February.
+
+448
+00:27:13,320 --> 00:27:17,222
+chantastic: Okay. Cool. Yeah, so, one of the one of the most interesting tweets that
+
+449
+00:27:17,222 --> 00:27:22,960
+chantastic: I've seen on Immer is um is by uh Sebastien Marc Boguet.
+
+450
+00:27:23,600 --> 00:27:25,298
+chantastic: He says, uh if you like MobX,
+
+451
+00:27:25,298 --> 00:27:29,730
+chantastic: I highly recommend following along Michel Weststrate's work on Immer.
+
+452
+00:27:30,190 --> 00:27:33,813
+chantastic: While MobX is is pretty far removed from the vision
+
+453
+00:27:33,813 --> 00:27:36,590
+chantastic: for where we're going in React, Immer is dead on.
+
+454
+00:27:37,350 --> 00:27:41,989
+chantastic: Which is really interesting because I think that there has been a lot of- MobX has
+
+455
+00:27:41,989 --> 00:27:47,340
+chantastic: kind of filled a part of the React component that has been really hard to deal with.
+
+456
+00:27:47,430 --> 00:27:51,189
+chantastic: That idea of like asynchronous um set states and and whatnot.
+
+457
+00:27:51,850 --> 00:27:54,610
+chantastic: So, something that's kind of— it kind of solved the problem from a totally
+
+458
+00:27:54,610 --> 00:27:58,230
+chantastic: different idea of like where the default React component model is.
+
+459
+00:27:58,460 --> 00:28:02,020
+chantastic: Um, but it is really interesting that they see Immer
+
+460
+00:28:02,180 --> 00:28:05,690
+chantastic: as being like dead on with the vision for React.
+
+461
+00:28:05,991 --> 00:28:09,913
+chantastic: So, can you tell me a little bit about what Immer does and why
+
+462
+00:28:09,913 --> 00:28:12,920
+chantastic: you think that it might be more aligned with the vision of React?
+
+463
+00:28:13,760 --> 00:28:17,300
+Michel Weststrate: So, Immer helps um with writing immutable updates.
+
+464
+00:28:17,680 --> 00:28:22,733
+Michel Weststrate: And so that's why it's perfectly uh in line with the vision of React,
+
+465
+00:28:22,760 --> 00:28:28,331
+Michel Weststrate: especially for local state where you want those um updates to be immutable,
+
+466
+00:28:28,331 --> 00:28:31,674
+Michel Weststrate: to be able to do all the suspends and scheduling and
+
+467
+00:28:31,674 --> 00:28:35,280
+Michel Weststrate: uh forking of state and replaying of state, uh etc.
+
+468
+00:28:36,090 --> 00:28:37,710
+Michel Weststrate: So that's what it uh helps with.
+
+469
+00:28:38,260 --> 00:28:43,750
+Michel Weststrate: And the reason why it is so popular are getting so much attention
+
+470
+00:28:43,840 --> 00:28:48,010
+Michel Weststrate: is basically is that it makes writing those updates really trivial.
+
+471
+00:28:48,550 --> 00:28:50,010
+chantastic: Okay, and how does it do that?
+
+472
+00:28:50,310 --> 00:28:54,020
+Michel Weststrate: So, so the big difference is with most other libraries is that,
+
+473
+00:28:54,350 --> 00:28:57,350
+Michel Weststrate: um, it uses, uh, the normal JavaScript APIs.
+
+474
+00:28:57,650 --> 00:28:57,970
+chantastic: Okay.
+
+475
+00:28:58,090 --> 00:29:01,060
+Michel Weststrate: And it works with temporal mutability.
+
+476
+00:29:02,700 --> 00:29:02,970
+chantastic: Okay.
+
+477
+00:29:03,210 --> 00:29:07,169
+Michel Weststrate: And, um, again, to use a, uh, a metaphor, maybe-
+
+478
+00:29:07,169 --> 00:29:11,550
+chantastic: oh yes, a metaphor, please do. Those are the best.
+
+479
+00:29:12,530 --> 00:29:17,880
+Michel Weststrate: Exactly. Um, so again, back uh at the high school,
+
+480
+00:29:18,340 --> 00:29:20,980
+Michel Weststrate: we had some of uh the teachers which used—
+
+481
+00:29:20,980 --> 00:29:25,630
+Michel Weststrate: um, I hope it's the correct word in English— uh overhead projectors.
+
+482
+00:29:25,720 --> 00:29:26,970
+chantastic: Yeah, yeah, absolutely.
+
+483
+00:29:27,700 --> 00:29:32,329
+Michel Weststrate: So so where you have a transparent sheet and you project it on the
+
+484
+00:29:32,329 --> 00:29:35,080
+Michel Weststrate: wall so that everybody can see what's uh what material is in there.
+
+485
+00:29:36,220 --> 00:29:40,122
+Michel Weststrate: And what uh teachers usually did is they put a second,
+
+486
+00:29:40,122 --> 00:29:42,290
+Michel Weststrate: another transparent sheet on top of it.
+
+487
+00:29:43,370 --> 00:29:45,750
+Michel Weststrate: And that's where they start uh scribbling on.
+
+488
+00:29:45,750 --> 00:29:50,830
+Michel Weststrate: So they draw arrows to connect things and make notes and highlights, etc.
+
+489
+00:29:52,300 --> 00:29:57,890
+Michel Weststrate: And then the great thing is that um at the end of the, of the class,
+
+490
+00:29:58,020 --> 00:30:01,238
+Michel Weststrate: you could just throw away that top sheet and his
+
+491
+00:30:01,238 --> 00:30:04,270
+Michel Weststrate: original one was still uh a modified and preserved,
+
+492
+00:30:04,270 --> 00:30:06,440
+Michel Weststrate: and he could use it again for the next lesson.
+
+493
+00:30:06,790 --> 00:30:10,110
+Michel Weststrate: And that is exactly the same thing that uh Immer does.
+
+494
+00:30:10,410 --> 00:30:17,010
+Michel Weststrate: So you give it your current state and it starts projecting this state as a draft.
+
+495
+00:30:17,420 --> 00:30:19,294
+Michel Weststrate: And then you give it a function where you can
+
+496
+00:30:19,294 --> 00:30:21,790
+Michel Weststrate: do whatever with a draft, whatever you want.
+
+497
+00:30:21,790 --> 00:30:25,470
+Michel Weststrate: So you can mutate it and uh push things on arrays
+
+498
+00:30:25,470 --> 00:30:28,570
+Michel Weststrate: and delete keys and uh everything you like.
+
+499
+00:30:29,280 --> 00:30:31,250
+Michel Weststrate: And when you look at it for the first time,
+
+500
+00:30:31,250 --> 00:30:35,770
+Michel Weststrate: that really looks weird because it seems that like you have this original state,
+
+501
+00:30:35,770 --> 00:30:40,050
+Michel Weststrate: which is supposed to be immutable, and you just start messing around with it.
+
+502
+00:30:40,680 --> 00:30:46,193
+Michel Weststrate: But then what actually happens is that that original state uh isn't touched at all,
+
+503
+00:30:46,193 --> 00:30:49,420
+Michel Weststrate: even if it even when it uh looks that way.
+
+504
+00:30:50,090 --> 00:30:52,910
+Michel Weststrate: But what it does is whenever you make a change to it,
+
+505
+00:30:53,490 --> 00:30:57,100
+Michel Weststrate: it's quickly puts a transparent sheet on top of it,
+
+506
+00:30:57,400 --> 00:30:59,590
+Michel Weststrate: like an object where the mutation actually happens.
+
+507
+00:31:01,450 --> 00:31:03,449
+Michel Weststrate: And so the original state isn't affected,
+
+508
+00:31:03,449 --> 00:31:06,800
+Michel Weststrate: but the updates are happening on uh copies of that state,
+
+509
+00:31:07,180 --> 00:31:08,950
+Michel Weststrate: which are just uh made in place.
+
+510
+00:31:09,290 --> 00:31:13,507
+Michel Weststrate: And when a function ends, um that is the state that's being produced.
+
+511
+00:31:13,507 --> 00:31:17,460
+Michel Weststrate: It's frozen for you so that you cannot actually modify it afterwards.
+
+512
+00:31:18,030 --> 00:31:19,700
+Michel Weststrate: And you have your next immutable state.
+
+513
+00:31:20,130 --> 00:31:20,790
+chantastic: That's amazing.
+
+514
+00:31:21,060 --> 00:31:25,830
+Michel Weststrate: So the great thing is that you're working like with normal uh JavaScript structures,
+
+515
+00:31:26,210 --> 00:31:28,550
+Michel Weststrate: while in fact uh you're producing an immutable state.
+
+516
+00:31:28,980 --> 00:31:33,110
+chantastic: That's incredible, 'cause I think that one thing um one thing I've seen, I think,
+
+517
+00:31:33,110 --> 00:31:36,853
+chantastic: in your documentation and talks is talking
+
+518
+00:31:36,853 --> 00:31:39,346
+chantastic: about this kind of new form of callback hell.
+
+519
+00:31:39,346 --> 00:31:40,860
+chantastic: I think, what was your name for it?
+
+520
+00:31:41,260 --> 00:31:42,890
+Michel Weststrate: I think it's like, oh, spread hell.
+
+521
+00:31:43,160 --> 00:31:44,950
+chantastic: Spread hell, yeah, yeah, yeah.
+
+522
+00:31:45,280 --> 00:31:50,474
+chantastic: Where um in order to keep you we have these— if you need to make deep updates,
+
+523
+00:31:50,490 --> 00:31:52,366
+chantastic: you have to do these like kind of like deep
+
+524
+00:31:52,366 --> 00:31:53,986
+chantastic: spreads where you're spreading all this stuff
+
+525
+00:31:53,986 --> 00:31:57,150
+chantastic: and then changing just this one property and like spreading more things and change,
+
+526
+00:31:57,220 --> 00:32:00,284
+chantastic: you know, adding this property or kind of slicing an array
+
+527
+00:32:00,284 --> 00:32:02,820
+chantastic: in half and inserting something where you need to insert it.
+
+528
+00:32:02,928 --> 00:32:07,370
+chantastic: And there's this whole class of programming that we have to do now that is
+
+529
+00:32:07,370 --> 00:32:12,690
+chantastic: just opening up old objects and kind of inserting new values into them.
+
+530
+00:32:13,760 --> 00:32:17,781
+chantastic: And so, this really does give you- it gives
+
+531
+00:32:17,781 --> 00:32:19,355
+chantastic: you that really nice way of just being like,
+
+532
+00:32:19,355 --> 00:32:23,517
+chantastic: oh, hey, just navigate into here and add this thing to this list.
+
+533
+00:32:23,560 --> 00:32:25,620
+chantastic: Or kind of change the property or remove it.
+
+534
+00:32:26,240 --> 00:32:29,890
+chantastic: But still having the benefit of mutability.
+
+535
+00:32:31,000 --> 00:32:31,180
+Michel Weststrate: Yeah.
+
+536
+00:32:31,560 --> 00:32:37,050
+chantastic: That's amazing. So, how- under the hood, these structures are still shared then?
+
+537
+00:32:37,050 --> 00:32:38,950
+chantastic: They still have like a shared structure underneath?
+
+538
+00:32:39,870 --> 00:32:44,349
+Michel Weststrate: Yes. So so the the state you're being producing uh is
+
+539
+00:32:44,349 --> 00:32:47,300
+Michel Weststrate: still strictly sharing whatever wasn't modified.
+
+540
+00:32:47,950 --> 00:32:52,370
+Michel Weststrate: So all the optimizations with useMemization tricks um based
+
+541
+00:32:52,370 --> 00:32:56,780
+Michel Weststrate: on uh object reference equality, they all still work.
+
+542
+00:32:57,530 --> 00:33:02,536
+Michel Weststrate: It's semantically exactly the same as if you would uh be uh opening
+
+543
+00:33:02,536 --> 00:33:07,910
+Michel Weststrate: the objects manually and putting the unmodified stuff uh back in.
+
+544
+00:33:08,530 --> 00:33:13,490
+chantastic: That's amazing. So what technique are you using then to, um, to use that?
+
+545
+00:33:13,490 --> 00:33:16,223
+chantastic: Do you have data structures that you're building, um,
+
+546
+00:33:16,223 --> 00:33:19,936
+chantastic: underneath that you are kind of- do you have data structures
+
+547
+00:33:19,936 --> 00:33:24,343
+chantastic: that your library is using to maintain these under the hood,
+
+548
+00:33:24,343 --> 00:33:27,588
+chantastic: or is it all just kind of objects and arrays underneath there?
+
+549
+00:33:27,588 --> 00:33:30,080
+chantastic: What are you- what are you using to keep that shared memory?
+
+550
+00:33:30,940 --> 00:33:34,590
+Michel Weststrate: Um, still objection arrays uh underneath.
+
+551
+00:33:34,590 --> 00:33:38,470
+Michel Weststrate: Um, so you have somewhere a root of the tree, that's where you start with.
+
+552
+00:33:39,760 --> 00:33:43,380
+Michel Weststrate: And only for that root, Immer creates a proxy.
+
+553
+00:33:44,180 --> 00:33:48,670
+Michel Weststrate: And that proxy, uh whenever you ask a value for it, it can do two things.
+
+554
+00:33:48,900 --> 00:33:50,880
+Michel Weststrate: If it was never modified before,
+
+555
+00:33:51,140 --> 00:33:54,270
+Michel Weststrate: it will return the value as it was in the original state.
+
+556
+00:33:54,630 --> 00:34:00,560
+Michel Weststrate: And if it was modified, then it will return value it has uh in the modified state.
+
+557
+00:34:01,130 --> 00:34:04,960
+Michel Weststrate: And so as soon as you uh make your first modification,
+
+558
+00:34:05,510 --> 00:34:09,880
+Michel Weststrate: uh it will quickly copy the old uh state shallowly.
+
+559
+00:34:11,110 --> 00:34:14,840
+Michel Weststrate: And so that so that you have a temporal copy uh behind the scenes,
+
+560
+00:34:14,840 --> 00:34:16,390
+Michel Weststrate: and that's where the change is stored.
+
+561
+00:34:17,030 --> 00:34:19,289
+Michel Weststrate: And that process works recursively.
+
+562
+00:34:19,289 --> 00:34:24,890
+Michel Weststrate: So if if you navigate over an object, exactly on the path where you're navigating,
+
+563
+00:34:25,170 --> 00:34:27,870
+Michel Weststrate: proxies will be created and not outside of it.
+
+564
+00:34:28,400 --> 00:34:32,359
+Michel Weststrate: And so that means um as soon as somewhere on the
+
+565
+00:34:32,359 --> 00:34:34,840
+Michel Weststrate: path where you're navigating change something,
+
+566
+00:34:34,960 --> 00:34:37,100
+Michel Weststrate: then that change will be recorded on a copy.
+
+567
+00:34:37,600 --> 00:34:42,610
+Michel Weststrate: And when the Immer function ends, uh the only thing is just um walk the proxy
+
+568
+00:34:42,610 --> 00:34:48,180
+Michel Weststrate: trees as far as it exists and uh turn that into normal plain uh objects again.
+
+569
+00:34:48,590 --> 00:34:52,373
+chantastic: And so you've been able to do this all like very performantly then.
+
+570
+00:34:52,373 --> 00:34:57,720
+chantastic: Uh from what I've seen, it seems like Immer performs exceedingly well.
+
+571
+00:34:57,990 --> 00:35:02,031
+Michel Weststrate: Well, I mean, it's still significantly slower as if
+
+572
+00:35:02,031 --> 00:35:04,890
+Michel Weststrate: you would uh write a manual uh reducer, for example.
+
+573
+00:35:05,460 --> 00:35:09,320
+Michel Weststrate: As a rule of thumb, I usually um say it's like 4 times slower.
+
+574
+00:35:09,710 --> 00:35:09,950
+chantastic: Okay.
+
+575
+00:35:10,950 --> 00:35:15,760
+Michel Weststrate: But uh with this, it's it's the same as like uh every optimization problem.
+
+576
+00:35:16,540 --> 00:35:20,490
+Michel Weststrate: Updating the objects in JavaScript uh is expensive.
+
+577
+00:35:20,900 --> 00:35:26,284
+Michel Weststrate: So even if it's 4 times slower, it still uh costs next to nothing. Sure.
+
+578
+00:35:26,284 --> 00:35:29,630
+Michel Weststrate: So so compared to like changing something in the DOM,
+
+579
+00:35:31,230 --> 00:35:32,730
+Michel Weststrate: those are things that are expensive.
+
+580
+00:35:32,730 --> 00:35:36,910
+Michel Weststrate: It's not uh mutating a bunch of objects uh or arrays.
+
+581
+00:35:37,460 --> 00:35:40,208
+chantastic: Yeah. Now I know that proxies, which you mentioned,
+
+582
+00:35:40,208 --> 00:35:42,030
+chantastic: um are a big part of the implementation.
+
+583
+00:35:42,610 --> 00:35:45,500
+chantastic: Are not supported in browsers like IE 11.
+
+584
+00:35:45,500 --> 00:35:51,560
+chantastic: So how does um how does Immer handle support for um for ES5 environments?
+
+585
+00:35:52,330 --> 00:35:56,220
+Michel Weststrate: So for ES5 environments, it has a slightly different implementation under the hood.
+
+586
+00:35:57,090 --> 00:36:02,630
+Michel Weststrate: And so there it kind of creates fake proxies, which are just normal plain objects,
+
+587
+00:36:03,820 --> 00:36:08,580
+Michel Weststrate: uh where getters and setters uh are used to detect uh updates.
+
+588
+00:36:09,180 --> 00:36:12,970
+Michel Weststrate: And the the primary downside of it is that it sometimes
+
+589
+00:36:12,970 --> 00:36:15,790
+Michel Weststrate: has to do diffing to detect if new keys were added,
+
+590
+00:36:15,790 --> 00:36:20,630
+Michel Weststrate: which you cannot detect uh in a more easy way in an ES5 environment.
+
+591
+00:36:21,420 --> 00:36:24,665
+Michel Weststrate: But uh the great thing is that in the end, semantically, it works exactly the same.
+
+592
+00:36:24,665 --> 00:36:27,500
+Michel Weststrate: Um it's just a bit slower on ES5 environments.
+
+593
+00:36:28,530 --> 00:36:33,060
+Michel Weststrate: But in most cases, we can skip the diffing, so it's actually not uh not that bad.
+
+594
+00:36:33,680 --> 00:36:36,280
+chantastic: So what are some of the practical differences then
+
+595
+00:36:37,160 --> 00:36:41,160
+chantastic: between this and other libraries like Immutable.js,
+
+596
+00:36:41,320 --> 00:36:44,558
+chantastic: for example, what's the big difference in terms
+
+597
+00:36:44,558 --> 00:36:48,090
+chantastic: of the API and what that means for developers?
+
+598
+00:36:48,286 --> 00:36:51,550
+Michel Weststrate: Yeah, so so the big difference is that Immer,
+
+599
+00:36:51,550 --> 00:36:54,420
+Michel Weststrate: besides that produce function in which you wrap your logic,
+
+600
+00:36:55,060 --> 00:36:57,250
+Michel Weststrate: basically doesn't have an object API.
+
+601
+00:36:57,840 --> 00:37:02,050
+Michel Weststrate: It's using just normal JavaScript objects and JavaScript arrays.
+
+602
+00:37:02,630 --> 00:37:04,640
+Michel Weststrate: And it doesn't have any own data structures.
+
+603
+00:37:05,280 --> 00:37:09,800
+Michel Weststrate: So that means that not only like library is uh can stay small,
+
+604
+00:37:10,120 --> 00:37:11,410
+Michel Weststrate: uh but more importantly,
+
+605
+00:37:11,410 --> 00:37:15,688
+Michel Weststrate: that's the API is familiar because everything you can use uh
+
+606
+00:37:15,688 --> 00:37:18,668
+Michel Weststrate: for normal JavaScript object generation, you can use in Immer.
+
+607
+00:37:18,668 --> 00:37:20,900
+Michel Weststrate: Um being Lodash functions,
+
+608
+00:37:21,190 --> 00:37:24,920
+Michel Weststrate: being maybe object methods you monkey patch into your browser, I don't know.
+
+609
+00:37:25,290 --> 00:37:28,435
+Michel Weststrate: They would still all work the same because they're It's all your
+
+610
+00:37:28,435 --> 00:37:32,170
+Michel Weststrate: normal JavaScript primitives uh that are used under the hood.
+
+611
+00:37:32,650 --> 00:37:35,298
+Michel Weststrate: And that has two benefits.
+
+612
+00:37:35,298 --> 00:37:37,690
+Michel Weststrate: Um not only that you don't have to learn a new API,
+
+613
+00:37:37,752 --> 00:37:40,573
+Michel Weststrate: or that you don't have to convert your objects back and forth
+
+614
+00:37:40,573 --> 00:37:44,210
+Michel Weststrate: whenever you need them uh as normal JavaScript data structures.
+
+615
+00:37:44,890 --> 00:37:48,680
+Michel Weststrate: But for me personally, uh maybe the most interesting thing about this,
+
+616
+00:37:49,740 --> 00:37:53,400
+Michel Weststrate: it's it's very easy to uh type with TypeScript or Flow.
+
+617
+00:37:53,490 --> 00:37:58,240
+Michel Weststrate: Because those languages perfectly understand normal objects and uh arrays.
+
+618
+00:37:58,950 --> 00:38:02,710
+Michel Weststrate: So they also perfectly uh understand Immer functions.
+
+619
+00:38:02,711 --> 00:38:06,477
+Michel Weststrate: I I think the nice thing of that is that you're basically
+
+620
+00:38:06,477 --> 00:38:09,700
+Michel Weststrate: done with what you see in some immutable uh libraries,
+
+621
+00:38:10,070 --> 00:38:15,816
+Michel Weststrate: this string queries where you write kind of query language to update objects,
+
+622
+00:38:15,816 --> 00:38:19,880
+Michel Weststrate: um which is almost impossible to statically type.
+
+623
+00:38:21,540 --> 00:38:23,940
+Michel Weststrate: In any way weird to adopt.
+
+624
+00:38:24,026 --> 00:38:26,587
+chantastic: Yeah, those, those are the benefits that I find
+
+625
+00:38:26,587 --> 00:38:30,070
+chantastic: so incredibly valuable about this library,
+
+626
+00:38:30,090 --> 00:38:36,580
+chantastic: is that you don't have to develop a, a new style of working,
+
+627
+00:38:36,990 --> 00:38:40,983
+chantastic: and you don't have to set mandates for like what
+
+628
+00:38:40,983 --> 00:38:43,270
+chantastic: the developer's environment should look like,
+
+629
+00:38:43,850 --> 00:38:45,980
+chantastic: because it already under- you know,
+
+630
+00:38:46,050 --> 00:38:48,960
+chantastic: whatever environment they're using already understands JavaScript.
+
+631
+00:38:49,740 --> 00:38:53,710
+chantastic: And so, you're really catering towards the developer experience
+
+632
+00:38:54,170 --> 00:38:57,340
+chantastic: in kind of sneaking into the environment that's already there,
+
+633
+00:38:57,340 --> 00:39:00,660
+chantastic: but adding functionality without creating new API.
+
+634
+00:39:01,670 --> 00:39:02,106
+Michel Weststrate: Yeah.
+
+635
+00:39:02,106 --> 00:39:06,102
+chantastic: That's that's that's that's absolutely amazing.
+
+636
+00:39:06,102 --> 00:39:10,377
+chantastic: And I I see very few tools do that um successfully.
+
+637
+00:39:10,377 --> 00:39:13,970
+chantastic: So, I'm just I'm really impressed with the with the approach that you've
+
+638
+00:39:13,970 --> 00:39:17,108
+chantastic: taken with this and how easy it is to
+
+639
+00:39:17,108 --> 00:39:21,843
+chantastic: kind of opt into um into this nicer way
+
+640
+00:39:21,880 --> 00:39:27,796
+chantastic: of developing UIs or kind of working with data um that doesn't require a
+
+641
+00:39:27,796 --> 00:39:33,300
+chantastic: lot of of new- it doesn't do make a lot of requirements of the developer.
+
+642
+00:39:33,660 --> 00:39:35,760
+chantastic: Um this is really, really incredible.
+
+643
+00:39:36,580 --> 00:39:38,486
+chantastic: Now, in terms of like how this actually looks,
+
+644
+00:39:38,486 --> 00:39:41,630
+chantastic: I know it's it's always kind of hard to communicate this over audio.
+
+645
+00:39:42,020 --> 00:39:47,533
+chantastic: But for someone who has written setState and kind of used that that functional
+
+646
+00:39:47,570 --> 00:39:53,470
+chantastic: form of setState where you take the old data and kind of return an object,
+
+647
+00:39:53,490 --> 00:39:58,190
+chantastic: a new object that's changed, this produce function feels pretty
+
+648
+00:39:58,190 --> 00:40:01,690
+chantastic: pretty fami- should feel pretty familiar to all React developers.
+
+649
+00:40:03,390 --> 00:40:05,390
+Michel Weststrate: Yeah, that's that's entirely correct.
+
+650
+00:40:05,460 --> 00:40:10,529
+chantastic: I um I I love in your your video you have an uh example where you're
+
+651
+00:40:10,529 --> 00:40:15,070
+chantastic: doing a reducer and um and we'll link the video in the show notes.
+
+652
+00:40:15,100 --> 00:40:16,720
+chantastic: But when you're introducing this concept,
+
+653
+00:40:16,848 --> 00:40:21,890
+chantastic: you have a reducer and uh you you give just like a 3-character
+
+654
+00:40:22,790 --> 00:40:26,400
+chantastic: example of of how you can how you can change this.
+
+655
+00:40:26,630 --> 00:40:31,343
+chantastic: Um what are some of the practical ways that that code- or can you tell
+
+656
+00:40:31,343 --> 00:40:35,040
+chantastic: me about like you know your idea of like writing the worst reducer?
+
+657
+00:40:38,110 --> 00:40:44,180
+Michel Weststrate: Yes, um, I I think it's always good, like, when developments are happen,
+
+658
+00:40:44,180 --> 00:40:49,190
+Michel Weststrate: um, that you try to zoom out and like, how does this look from a distance?
+
+659
+00:40:49,810 --> 00:40:53,076
+Michel Weststrate: And if you look at a distance at writing reducers,
+
+660
+00:40:53,076 --> 00:40:55,430
+Michel Weststrate: I mean, purely at the syntactical form of it,
+
+661
+00:40:57,170 --> 00:41:02,240
+Michel Weststrate: it's it's worse readable code than the code you write in a usable world.
+
+662
+00:41:03,440 --> 00:41:08,737
+Michel Weststrate: And so um you you you can praise uh rightfully all the benefits it has,
+
+663
+00:41:08,737 --> 00:41:11,850
+Michel Weststrate: like in terms of semantics and all the benefits it yields,
+
+664
+00:41:12,090 --> 00:41:14,410
+Michel Weststrate: um but it's just terrible code to read.
+
+665
+00:41:14,630 --> 00:41:18,690
+Michel Weststrate: I was reading some of the examples uh even in the the Redux documentation,
+
+666
+00:41:19,110 --> 00:41:21,280
+Michel Weststrate: and it's like, what is this reducer doing?
+
+667
+00:41:21,750 --> 00:41:25,490
+Michel Weststrate: And then after a while, oh, it's storing the object under its own ID.
+
+668
+00:41:25,670 --> 00:41:30,800
+Michel Weststrate: And it's it's like so hard to to to to get it out there.
+
+669
+00:41:31,890 --> 00:41:36,980
+Michel Weststrate: And so I always try to get um back at like, what is the code uh I want to write?
+
+670
+00:41:37,080 --> 00:41:40,307
+Michel Weststrate: It's what I did with MobX, and it's also what I did with Immer.
+
+671
+00:41:40,307 --> 00:41:42,420
+Michel Weststrate: Like, how do I want to write a reducer?
+
+672
+00:41:42,830 --> 00:41:44,303
+Michel Weststrate: Let's let's forget about benefits.
+
+673
+00:41:44,303 --> 00:41:47,650
+Michel Weststrate: Let's think about the code I want to write and which will be easy to read.
+
+674
+00:41:47,840 --> 00:41:52,560
+Michel Weststrate: Um and so then I was like, okay, this is how I would like to write my reducer.
+
+675
+00:41:53,400 --> 00:41:56,920
+Michel Weststrate: And then the step after it is like, okay, now we can write it that way.
+
+676
+00:41:56,990 --> 00:41:59,264
+chantastic: I think that that's really great advice um for
+
+677
+00:41:59,264 --> 00:42:02,570
+chantastic: anyone is like not to start at a low level,
+
+678
+00:42:02,570 --> 00:42:04,673
+chantastic: but to start at a high level of like what do I want
+
+679
+00:42:04,673 --> 00:42:07,150
+chantastic: the experience of writing this code to feel like?
+
+680
+00:42:07,770 --> 00:42:09,650
+chantastic: And we'll figure out the implementation over time.
+
+681
+00:42:10,560 --> 00:42:13,160
+chantastic: So, now we mentioned um just objects and arrays under
+
+682
+00:42:13,160 --> 00:42:15,318
+chantastic: the hood that it it it allows you to do all that stuff.
+
+683
+00:42:15,318 --> 00:42:18,263
+chantastic: Does it work with other types of um kind of
+
+684
+00:42:18,263 --> 00:42:21,100
+chantastic: more modern structures like sets and maps?
+
+685
+00:42:21,240 --> 00:42:22,380
+chantastic: Or is that just crazy?
+
+686
+00:42:22,690 --> 00:42:25,810
+Michel Weststrate: No, it doesn't work with uh maps and sets.
+
+687
+00:42:26,900 --> 00:42:28,160
+Michel Weststrate: It could be made to work.
+
+688
+00:42:28,830 --> 00:42:35,370
+Michel Weststrate: But when I was working with it, um, that kind of feel felt weird.
+
+689
+00:42:35,560 --> 00:42:36,970
+Michel Weststrate: And I don't know anymore.
+
+690
+00:42:39,390 --> 00:42:42,010
+Michel Weststrate: But somehow it didn't make sense.
+
+691
+00:42:44,000 --> 00:42:46,161
+Michel Weststrate: And it's the same for classes.
+
+692
+00:42:46,161 --> 00:42:50,780
+Michel Weststrate: People uh ask occasionally, like, can I use classes with Immer?
+
+693
+00:42:51,690 --> 00:42:54,810
+Michel Weststrate: And technically we could support classes because we could
+
+694
+00:42:54,870 --> 00:42:57,550
+Michel Weststrate: like clone the the prototype or preserve prototype property.
+
+695
+00:42:58,360 --> 00:43:01,494
+Michel Weststrate: But then the conceptual model gets weird because if you're talking about classes,
+
+696
+00:43:01,494 --> 00:43:03,510
+Michel Weststrate: you're thinking about classes and instances
+
+697
+00:43:03,770 --> 00:43:05,420
+Michel Weststrate: and instances that have stayed over time.
+
+698
+00:43:06,330 --> 00:43:09,475
+Michel Weststrate: And it's actually not what immutable data trees are about.
+
+699
+00:43:09,475 --> 00:43:13,500
+Michel Weststrate: They're about values, values, values, and nothing has a state and nothing has a
+
+700
+00:43:14,040 --> 00:43:18,860
+Michel Weststrate: stable identity with where you can refer to over time and then reason about it.
+
+701
+00:43:19,050 --> 00:43:20,207
+Michel Weststrate: And how it changes about time.
+
+702
+00:43:20,207 --> 00:43:23,890
+Michel Weststrate: That's exactly the model it tries to migrate away from.
+
+703
+00:43:24,640 --> 00:43:27,650
+Michel Weststrate: And so I think it could be made to work, um,
+
+704
+00:43:28,450 --> 00:43:31,420
+Michel Weststrate: but then the amount of explanation you would have to do
+
+705
+00:43:31,420 --> 00:43:34,040
+Michel Weststrate: to make sure that people stay in the right mindset
+
+706
+00:43:34,090 --> 00:43:36,970
+Michel Weststrate: while still working with classes or maps or sets,
+
+707
+00:43:37,020 --> 00:43:43,220
+Michel Weststrate: um, I think it would be horrible in terms of uh maintenance explanation.
+
+708
+00:43:43,730 --> 00:43:47,474
+Michel Weststrate: I so far tried to like scope it like If you just think about
+
+709
+00:43:47,474 --> 00:43:50,750
+Michel Weststrate: objects and values as immutable data structures, keep it that way.
+
+710
+00:43:50,750 --> 00:43:51,990
+Michel Weststrate: They're just values.
+
+711
+00:43:52,420 --> 00:43:54,050
+Michel Weststrate: They don't have states, so they don't need methods.
+
+712
+00:43:54,500 --> 00:43:57,910
+chantastic: Yeah, I think one of the huge values of this library is
+
+713
+00:43:58,940 --> 00:44:03,150
+chantastic: the absolute simplicity of what you're giving people.
+
+714
+00:44:03,150 --> 00:44:06,390
+chantastic: And you're really just giving people one function. Is that right?
+
+715
+00:44:07,450 --> 00:44:11,430
+Michel Weststrate: There are a few utility functions, but yeah, all the core is in one function.
+
+716
+00:44:11,810 --> 00:44:16,203
+chantastic: I I love that that idea that something that with so
+
+717
+00:44:16,203 --> 00:44:19,561
+chantastic: much power can be reduced down to to to one function.
+
+718
+00:44:19,561 --> 00:44:24,790
+chantastic: And I think that it gives people a really great opportunity to migrate towards this.
+
+719
+00:44:24,940 --> 00:44:28,700
+chantastic: Um just kind of piece by piece instead of having to like top down,
+
+720
+00:44:29,920 --> 00:44:31,410
+chantastic: you know, transition a whole app.
+
+721
+00:44:32,360 --> 00:44:34,430
+Michel Weststrate: Yeah, that's how uh people are using it.
+
+722
+00:44:34,910 --> 00:44:40,474
+Michel Weststrate: Uh they they they're writing uh some reducers in Immer and they like it,
+
+723
+00:44:40,474 --> 00:44:42,828
+Michel Weststrate: and then they rewrite most reducers in Immer.
+
+724
+00:44:42,828 --> 00:44:48,290
+Michel Weststrate: And maybe there's one like super performance-critical reducer that does, um,
+
+725
+00:44:49,390 --> 00:44:51,070
+Michel Weststrate: needs to do thousands and thousands of updates,
+
+726
+00:44:51,180 --> 00:44:53,730
+Michel Weststrate: and just don't use Immer for that single reducer.
+
+727
+00:44:54,240 --> 00:44:59,459
+chantastic: Interesting. Yeah, that, that ability to be able to just kind of do it where you,
+
+728
+00:44:59,510 --> 00:45:01,641
+chantastic: you want that high- that experience,
+
+729
+00:45:01,680 --> 00:45:05,560
+chantastic: and then kind of opt out very easily to to kind of get eke
+
+730
+00:45:05,560 --> 00:45:09,310
+chantastic: out those like tiny little performance wins is is amazing.
+
+731
+00:45:09,940 --> 00:45:16,886
+Michel Weststrate: Yeah, yes, I I think, um, one criterion I often uh measure frameworks
+
+732
+00:45:16,886 --> 00:45:21,870
+Michel Weststrate: and libraries by is like how easy is it to opt out when I need to.
+
+733
+00:45:22,330 --> 00:45:22,880
+chantastic: Yes.
+
+734
+00:45:22,880 --> 00:45:24,496
+Michel Weststrate: And that's very important, uh,
+
+735
+00:45:24,496 --> 00:45:27,430
+Michel Weststrate: and it's also one of the things I used when looking at React.
+
+736
+00:45:27,430 --> 00:45:29,413
+Michel Weststrate: It's like, okay, if I really need to,
+
+737
+00:45:29,413 --> 00:45:32,770
+Michel Weststrate: I can still get to the DOM nodes, manipulate them,
+
+738
+00:45:33,270 --> 00:45:38,140
+Michel Weststrate: uh and do some stuff with them without messing up with React's internal state.
+
+739
+00:45:38,760 --> 00:45:43,213
+chantastic: Yeah, I gave a I gave a talk just recently and I shared some advice that
+
+740
+00:45:43,213 --> 00:45:46,338
+chantastic: a friend of mine gave me really early on and it's it's that same thing.
+
+741
+00:45:46,338 --> 00:45:50,780
+chantastic: Like, anytime you put a library into your code,
+
+742
+00:45:51,140 --> 00:45:54,632
+chantastic: ask yourself how easily can you take it out later when you
+
+743
+00:45:54,632 --> 00:45:57,830
+chantastic: realize that it wasn't the right fit or you need something else.
+
+744
+00:45:58,480 --> 00:46:02,260
+chantastic: And this absolutely has that quality where you can just drop it in,
+
+745
+00:46:02,720 --> 00:46:06,180
+chantastic: see if it works for you, and if not, it comes out super easy.
+
+746
+00:46:07,430 --> 00:46:10,660
+chantastic: Was that part of the design constraints that you had for it,
+
+747
+00:46:10,660 --> 00:46:15,590
+chantastic: or was it kind of a uh happy byproduct of the model that you chose for writing it?
+
+748
+00:46:18,010 --> 00:46:24,930
+Michel Weststrate: Uh, like, the fun is there wasn't really a design process.
+
+749
+00:46:31,020 --> 00:46:34,270
+Michel Weststrate: I have this cool story, like I had this problem and
+
+750
+00:46:34,270 --> 00:46:36,862
+Michel Weststrate: I wanted to design a solution for it and I did.
+
+751
+00:46:36,950 --> 00:46:41,670
+Michel Weststrate: Um, but Immer is just basically a byproduct of something else.
+
+752
+00:46:45,330 --> 00:46:49,050
+Michel Weststrate: So Immer is actually a really uh kind of stupid story.
+
+753
+00:46:49,760 --> 00:46:54,620
+Michel Weststrate: So Roughly 1 year ago or something, I kind of concluded like,
+
+754
+00:46:54,690 --> 00:46:57,940
+Michel Weststrate: okay, proxies are now uh common enough,
+
+755
+00:46:58,030 --> 00:47:01,540
+Michel Weststrate: um they're supported by all uh evergreen browsers,
+
+756
+00:47:01,670 --> 00:47:03,390
+Michel Weststrate: uh they're now quite well optimized.
+
+757
+00:47:03,900 --> 00:47:08,450
+Michel Weststrate: So I want to use uh proxies for uh MobX because it
+
+758
+00:47:08,650 --> 00:47:11,710
+Michel Weststrate: fixes some problems which are unsolvable by proxies.
+
+759
+00:47:12,330 --> 00:47:14,676
+Michel Weststrate: Uh but MobX is a a big codebase,
+
+760
+00:47:14,676 --> 00:47:18,233
+Michel Weststrate: so I wanted to to do some experimenting just with uh
+
+761
+00:47:18,233 --> 00:47:20,733
+Michel Weststrate: proxies like really understand them uh
+
+762
+00:47:20,733 --> 00:47:24,205
+Michel Weststrate: thoroughly without applying it to MobX codebase,
+
+763
+00:47:24,220 --> 00:47:27,440
+Michel Weststrate: because in the service context you're always in when you're uh experimenting.
+
+764
+00:47:28,070 --> 00:47:32,749
+Michel Weststrate: And so I was like, okay, I I can take uh 1-2 days and I'm
+
+765
+00:47:32,749 --> 00:47:36,150
+Michel Weststrate: going to create copy-on-write collections uh using proxies.
+
+766
+00:47:36,730 --> 00:47:40,622
+Michel Weststrate: So the copy-on-write uh collections many people in Java are familiar with,
+
+767
+00:47:40,622 --> 00:47:44,052
+Michel Weststrate: like you you make an update and you get- as soon as you do that,
+
+768
+00:47:44,052 --> 00:47:47,170
+Michel Weststrate: you get the copy back. Uh, or you can do the next state change.
+
+769
+00:47:48,380 --> 00:47:52,997
+Michel Weststrate: And so I did that with proxies, uh, and it worked,
+
+770
+00:47:52,997 --> 00:47:57,380
+Michel Weststrate: and I learned a lot, uh, and after, uh, 1 or 2 days I was finished.
+
+771
+00:47:58,580 --> 00:48:01,760
+Michel Weststrate: And it was- I was like, okay, uh, this is cool.
+
+772
+00:48:02,760 --> 00:48:07,130
+Michel Weststrate: And only at that moment it dawned on me, it's like, wait,
+
+773
+00:48:07,130 --> 00:48:13,030
+Michel Weststrate: this actually makes, uh, writing reducers and state updates a lot simpler.
+
+774
+00:48:13,430 --> 00:48:16,500
+Michel Weststrate: And so only at that point, it's like, I was like,
+
+775
+00:48:16,500 --> 00:48:19,000
+Michel Weststrate: okay, how should the produce function precisely look?
+
+776
+00:48:19,550 --> 00:48:23,650
+Michel Weststrate: But it actually didn't change that much anymore at that time.
+
+777
+00:48:23,690 --> 00:48:28,800
+Michel Weststrate: Um, I need to fix the ES5 problem that wasn't solved at the time.
+
+778
+00:48:29,270 --> 00:48:32,780
+Michel Weststrate: But I didn't like set out to solve this problem.
+
+779
+00:48:33,090 --> 00:48:37,042
+Michel Weststrate: At a certain moment, I realized I had solved the problem.
+
+780
+00:48:37,042 --> 00:48:40,640
+Michel Weststrate: So, so that's kind of the weird story behind, uh, behind Immer.
+
+781
+00:48:40,890 --> 00:48:44,280
+Michel Weststrate: The original use case I had in mind for Immer was like,
+
+782
+00:48:44,800 --> 00:48:50,023
+Michel Weststrate: um we had those webpack configs in our application and like
+
+783
+00:48:50,023 --> 00:48:53,140
+Michel Weststrate: for development and production and test and uh whatever.
+
+784
+00:48:53,960 --> 00:48:58,110
+Michel Weststrate: And they were almost uh almost similar,
+
+785
+00:48:58,260 --> 00:49:02,210
+Michel Weststrate: um but you had to kind of monkey patch them.
+
+786
+00:49:02,210 --> 00:49:05,674
+Michel Weststrate: Like the the third loader for CSS that had
+
+787
+00:49:05,674 --> 00:49:07,990
+Michel Weststrate: to change its second parameter or something.
+
+788
+00:49:08,380 --> 00:49:13,140
+Michel Weststrate: Then you you got from the development setting to the production uh configuration.
+
+789
+00:49:14,380 --> 00:49:17,094
+Michel Weststrate: And so the the original thing I tried to do is like,
+
+790
+00:49:17,160 --> 00:49:20,869
+Michel Weststrate: can I write a uh library that makes that easy?
+
+791
+00:49:20,869 --> 00:49:25,670
+Michel Weststrate: Like where I can uh take one webpack config and just mutate it,
+
+792
+00:49:26,540 --> 00:49:30,060
+Michel Weststrate: all the difficult uh spreading to get to my new webpack config,
+
+793
+00:49:30,180 --> 00:49:32,410
+Michel Weststrate: uh and then uh have it.
+
+794
+00:49:34,130 --> 00:49:36,140
+Michel Weststrate: So that that that was the the first thing I
+
+795
+00:49:36,140 --> 00:49:37,710
+Michel Weststrate: was thinking about when working on Immer,
+
+796
+00:49:37,710 --> 00:49:40,514
+Michel Weststrate: and it wasn't uh reducers or setState at all.
+
+797
+00:49:40,514 --> 00:49:41,507
+chantastic: That's awesome.
+
+798
+00:49:41,507 --> 00:49:47,260
+chantastic: So in light of that, has it been a huge surprise, the success that it's found?
+
+799
+00:49:48,390 --> 00:49:52,350
+Michel Weststrate: No, not really, because at the moment I realized it,
+
+800
+00:49:53,168 --> 00:49:55,440
+Michel Weststrate: I was like, oh, I'm really onto something.
+
+801
+00:49:55,670 --> 00:49:56,080
+chantastic: Yeah.
+
+802
+00:49:56,446 --> 00:50:00,511
+Michel Weststrate: I mean, as soon as you start using it, it's like,
+
+803
+00:50:00,511 --> 00:50:04,530
+Michel Weststrate: you're like, wow, This is this is uh spot on.
+
+804
+00:50:04,790 --> 00:50:08,671
+Michel Weststrate: This really solves a problem where a lot of people are struggling with.
+
+805
+00:50:08,671 --> 00:50:09,313
+chantastic: Yeah.
+
+806
+00:50:09,313 --> 00:50:12,680
+Michel Weststrate: Uh and I did some Googling, did somebody else do it before,
+
+807
+00:50:12,680 --> 00:50:15,656
+Michel Weststrate: and I couldn't really find anything.
+
+808
+00:50:15,656 --> 00:50:21,080
+Michel Weststrate: Uh something's a little bit related, uh but not with an API as convenient.
+
+809
+00:50:21,100 --> 00:50:23,270
+Michel Weststrate: So I was like, okay, this is going to fly.
+
+810
+00:50:23,287 --> 00:50:27,270
+chantastic: Yeah. Well, it's kind of funny, at least from my perspective,
+
+811
+00:50:28,300 --> 00:50:33,010
+chantastic: when you first hear about the idea, it kind of feels like, why is this necessary?
+
+812
+00:50:33,390 --> 00:50:38,477
+chantastic: Like, like, why would we- why would we make it so that we can use the mutable APIs
+
+813
+00:50:38,477 --> 00:50:43,440
+chantastic: of objects and arrays instead of just using the immutable APIs that we have now?
+
+814
+00:50:43,560 --> 00:50:46,590
+chantastic: But when you see the examples and when you start, you know,
+
+815
+00:50:48,250 --> 00:50:54,600
+chantastic: applying it to practically to the code that you have, the shape completely changes.
+
+816
+00:50:55,120 --> 00:50:57,970
+chantastic: And it's so much more, like you said, so much more readable.
+
+817
+00:50:58,188 --> 00:51:01,807
+chantastic: I know for me, it's like every time I need to like do that
+
+818
+00:51:01,807 --> 00:51:05,330
+chantastic: dance where I like slice an array and like insert a value,
+
+819
+00:51:05,361 --> 00:51:10,388
+chantastic: like I always forget every time like the- like where those numbers are supposed
+
+820
+00:51:10,400 --> 00:51:14,260
+chantastic: to be to like insert right at the right place and not be off by one every time.
+
+821
+00:51:14,860 --> 00:51:20,340
+chantastic: Um and this really just kind of allows you to use APIs that that read a lot better.
+
+822
+00:51:20,800 --> 00:51:23,100
+chantastic: Um than the the immutable ones.
+
+823
+00:51:24,490 --> 00:51:25,390
+Michel Weststrate: Yes, exactly.
+
+824
+00:51:25,390 --> 00:51:31,480
+Michel Weststrate: I mean, you notice that you um have to learn some of those patterns by head.
+
+825
+00:51:32,420 --> 00:51:35,058
+Michel Weststrate: Like basically, this is pattern to insert something in an array,
+
+826
+00:51:35,058 --> 00:51:37,940
+Michel Weststrate: this is the pattern to delete a property, this is the pattern.
+
+827
+00:51:38,680 --> 00:51:41,654
+Michel Weststrate: And as soon as you like start to learn patterns,
+
+828
+00:51:41,654 --> 00:51:44,440
+Michel Weststrate: then you know that you that you're on to boilerplate.
+
+829
+00:51:44,670 --> 00:51:46,320
+Michel Weststrate: And then somebody else has to learn the very
+
+830
+00:51:46,320 --> 00:51:48,220
+Michel Weststrate: same pattern to be able to read your code.
+
+831
+00:51:48,770 --> 00:51:49,900
+Michel Weststrate: To recognize what's happening.
+
+832
+00:51:50,470 --> 00:51:51,860
+chantastic: Yeah, I love this.
+
+833
+00:51:51,860 --> 00:51:56,299
+chantastic: So you, you mentioned that there wasn't a huge amount of prior art in,
+
+834
+00:51:56,299 --> 00:51:59,260
+chantastic: in this space, um, but were there libraries that,
+
+835
+00:51:59,390 --> 00:52:03,757
+chantastic: that gave you inspiration and kind of a trail that
+
+836
+00:52:03,757 --> 00:52:05,940
+chantastic: led you to think about this problem in this way?
+
+837
+00:52:07,260 --> 00:52:13,220
+Michel Weststrate: Yeah, so I said, um, mostly by the, the, the copy-on-write, uh, concept,
+
+838
+00:52:13,510 --> 00:52:17,400
+Michel Weststrate: which is very well known, very well documented in all languages.
+
+839
+00:52:18,690 --> 00:52:24,393
+Michel Weststrate: Immutable.js has also a kind of similar function where you have like temporal
+
+840
+00:52:24,393 --> 00:52:30,750
+Michel Weststrate: mutability to uh update the data structures before it gets uh sealed again.
+
+841
+00:52:31,410 --> 00:52:35,800
+Michel Weststrate: But I don't think I wasn't wasn't looking at it too much at that time.
+
+842
+00:52:37,140 --> 00:52:40,450
+Michel Weststrate: Because I said my my my goal was not to replace Immutable.js or something.
+
+843
+00:52:40,450 --> 00:52:41,730
+Michel Weststrate: My goal was to learn proxies.
+
+844
+00:52:41,900 --> 00:52:42,270
+chantastic: Yeah.
+
+845
+00:52:43,900 --> 00:52:48,250
+Michel Weststrate: So, but I I think, yeah, mostly that the the whole field of copyright collections,
+
+846
+00:52:48,250 --> 00:52:49,790
+Michel Weststrate: that's the the prior art of this.
+
+847
+00:52:50,170 --> 00:52:53,977
+chantastic: Do you have any advice to people who are just kind of getting started in
+
+848
+00:52:53,977 --> 00:52:59,370
+chantastic: open source and maybe feeling a little hesitant to share ideas and whatnot?
+
+849
+00:52:59,465 --> 00:53:00,549
+chantastic: Do you have any advice for them,
+
+850
+00:53:00,549 --> 00:53:04,060
+chantastic: kind of given your experience now in the open source space?
+
+851
+00:53:04,950 --> 00:53:06,046
+Michel Weststrate: Yeah, a few.
+
+852
+00:53:06,060 --> 00:53:09,725
+Michel Weststrate: Um, I think for first, um, for starters,
+
+853
+00:53:09,725 --> 00:53:14,190
+Michel Weststrate: you have to learn to like ignore that things can be done or shouldn't be done.
+
+854
+00:53:15,070 --> 00:53:20,470
+Michel Weststrate: If you have an idea and you think it's good, you just have to go for it.
+
+855
+00:53:20,470 --> 00:53:25,620
+Michel Weststrate: And then, um, well, it's it's kind of standard advice, right?
+
+856
+00:53:25,940 --> 00:53:28,670
+Michel Weststrate: Um, and you have to try it a little bit,
+
+857
+00:53:29,000 --> 00:53:32,110
+Michel Weststrate: and if it feels okay-ish, then the hard part comes,
+
+858
+00:53:32,240 --> 00:53:37,230
+Michel Weststrate: because at that point you have to get other people to play with it.
+
+859
+00:53:37,960 --> 00:53:43,550
+Michel Weststrate: And for that to happen, um, something must be very, must be very clear,
+
+860
+00:53:43,550 --> 00:53:48,200
+Michel Weststrate: and that's what your uh idea and your philosophy uh is behind it.
+
+861
+00:53:49,480 --> 00:53:53,250
+Michel Weststrate: And that's usually where I think uh most projects uh crash,
+
+862
+00:53:53,880 --> 00:53:57,250
+Michel Weststrate: not because they're uh not good enough or something,
+
+863
+00:53:57,560 --> 00:54:00,504
+Michel Weststrate: but because they're used selling themselves just in
+
+864
+00:54:00,504 --> 00:54:04,390
+Michel Weststrate: terms of uh it's simpler or it's faster or it's better.
+
+865
+00:54:05,090 --> 00:54:07,490
+Michel Weststrate: Like in terms of technical properties,
+
+866
+00:54:08,280 --> 00:54:13,790
+Michel Weststrate: but things that get people really hooked is like what's the philosophy behind it,
+
+867
+00:54:13,870 --> 00:54:17,610
+Michel Weststrate: uh, and what's the bigger picture problem you're trying to solve.
+
+868
+00:54:17,680 --> 00:54:18,560
+chantastic: Yeah.
+
+869
+00:54:18,960 --> 00:54:24,512
+Michel Weststrate: And like, I'm following the, like, the state management field quite closely,
+
+870
+00:54:24,512 --> 00:54:28,143
+Michel Weststrate: and usually new state management libraries appear,
+
+871
+00:54:28,143 --> 00:54:29,490
+Michel Weststrate: I think, still on a weekly basis,
+
+872
+00:54:29,490 --> 00:54:35,670
+Michel Weststrate: and I usually uh take at least like the effort to read the README.
+
+873
+00:54:36,140 --> 00:54:39,779
+Michel Weststrate: And with most of them, I'm just like, okay, it's cool,
+
+874
+00:54:39,779 --> 00:54:41,590
+Michel Weststrate: but I don't get what the bigger picture is.
+
+875
+00:54:42,140 --> 00:54:46,430
+Michel Weststrate: I mean, I I I I can recognize some other uh prior art in it,
+
+876
+00:54:46,430 --> 00:54:51,340
+Michel Weststrate: and I can see something which is syntactically slightly nicer.
+
+877
+00:54:52,140 --> 00:54:54,569
+Michel Weststrate: But I noticed that that the thing uh which is
+
+878
+00:54:54,569 --> 00:54:58,126
+Michel Weststrate: important is what's the bigger picture uh behind it.
+
+879
+00:54:58,126 --> 00:55:01,464
+Michel Weststrate: And uh if you can't communicate communicate that clearly,
+
+880
+00:55:01,464 --> 00:55:06,440
+Michel Weststrate: and it's a separate skill from uh DORA engineering. That helps a lot.
+
+881
+00:55:06,510 --> 00:55:11,144
+Michel Weststrate: And then it's really the the um the challenge of finding some
+
+882
+00:55:11,144 --> 00:55:14,540
+Michel Weststrate: people who want to share their experience with your stuff,
+
+883
+00:55:15,110 --> 00:55:18,408
+Michel Weststrate: because, well, clearly you yourself are
+
+884
+00:55:18,408 --> 00:55:20,280
+Michel Weststrate: enthusiastic about the things you built yourself.
+
+885
+00:55:21,320 --> 00:55:22,920
+Michel Weststrate: But if somebody else is enthusiastic,
+
+886
+00:55:22,980 --> 00:55:26,258
+Michel Weststrate: that means that the idea uh landed and became clear,
+
+887
+00:55:26,258 --> 00:55:28,850
+Michel Weststrate: uh, it's valuable for uh all of us.
+
+888
+00:55:29,260 --> 00:55:35,608
+chantastic: Yeah, I think that that is one great gauge of success is when you see other people
+
+889
+00:55:35,608 --> 00:55:38,663
+chantastic: using the library that you made to solve
+
+890
+00:55:38,663 --> 00:55:42,130
+chantastic: another problem or a a higher level problem.
+
+891
+00:55:42,980 --> 00:55:45,095
+chantastic: Um, have you seen- I know that there's a
+
+892
+00:55:45,095 --> 00:55:48,020
+chantastic: number of libraries now that are using Immer,
+
+893
+00:55:48,890 --> 00:55:52,640
+chantastic: um, with components or for state management.
+
+894
+00:55:52,720 --> 00:55:55,353
+chantastic: Um, are there some that seem like most interesting
+
+895
+00:55:55,353 --> 00:55:58,550
+chantastic: to you or kind of embody the philosophy best?
+
+896
+00:55:59,300 --> 00:56:04,570
+Michel Weststrate: Two I've uh I find very interesting are uh Unstated and React Copy-on-Write.
+
+897
+00:56:05,520 --> 00:56:07,315
+Michel Weststrate: They're both quite similar.
+
+898
+00:56:07,315 --> 00:56:08,890
+Michel Weststrate: They look a lot alike.
+
+899
+00:56:09,530 --> 00:56:12,470
+Michel Weststrate: Um actually, the work on React Copy-on-Write was uh
+
+900
+00:56:12,720 --> 00:56:14,820
+Michel Weststrate: stopped because of the introduction of uh hooks.
+
+901
+00:56:17,780 --> 00:56:23,576
+Michel Weststrate: But Unstated is interesting because um it is It's small,
+
+902
+00:56:23,576 --> 00:56:24,910
+Michel Weststrate: it has a simple API,
+
+903
+00:56:25,320 --> 00:56:29,890
+Michel Weststrate: and it nicely uh embodies Immer in the bigger picture
+
+904
+00:56:30,360 --> 00:56:34,670
+Michel Weststrate: of a state tree that is stored in the in the context.
+
+905
+00:56:35,380 --> 00:56:36,150
+chantastic: Very interesting.
+
+906
+00:56:36,860 --> 00:56:41,690
+chantastic: Well, it has been um it has been awesome talking with you and hearing about
+
+907
+00:56:41,850 --> 00:56:46,950
+chantastic: your your ideas and the kind of serendipitous inspiration behind Immer.
+
+908
+00:56:47,080 --> 00:56:48,750
+chantastic: Um so thank you so much for your time.
+
+909
+00:56:49,130 --> 00:56:52,370
+chantastic: Is there anything else that you want to uh kind of leave us with?
+
+910
+00:56:52,410 --> 00:56:55,890
+chantastic: Um any recommendations, any projects that you're super excited about,
+
+911
+00:56:55,926 --> 00:56:59,480
+chantastic: people that you follow that inspire you, um anything?
+
+912
+00:57:00,490 --> 00:57:03,860
+Michel Weststrate: A great recommendation I uh always want to make is like,
+
+913
+00:57:04,250 --> 00:57:10,500
+Michel Weststrate: if you're at a conference, make uh sure to not just attend the talks,
+
+914
+00:57:10,580 --> 00:57:16,623
+Michel Weststrate: um but find the speakers you want to talk to and maybe you don't
+
+915
+00:57:16,623 --> 00:57:20,500
+Michel Weststrate: dare or maybe you're afraid not to be able to- I don't know.
+
+916
+00:57:20,500 --> 00:57:22,800
+Michel Weststrate: Uh, actually, I don't know why people are afraid.
+
+917
+00:57:23,120 --> 00:57:24,540
+Michel Weststrate: Uh, I don't know this.
+
+918
+00:57:26,770 --> 00:57:31,266
+Michel Weststrate: People have to- are often hesitant to approach speakers,
+
+919
+00:57:31,266 --> 00:57:34,940
+Michel Weststrate: either ones they're familiar with or which they don't know yet,
+
+920
+00:57:35,380 --> 00:57:39,240
+Michel Weststrate: but really uh approach everybody you want at the conference.
+
+921
+00:57:40,320 --> 00:57:42,310
+Michel Weststrate: That's how you get uh the most value out of it.
+
+922
+00:57:42,930 --> 00:57:45,610
+chantastic: That hallway track is like the most important thing.
+
+923
+00:57:45,640 --> 00:57:48,640
+chantastic: I mean, especially now that you can watch talks afterwards.
+
+924
+00:57:48,740 --> 00:57:51,631
+chantastic: Like it seems weird sometimes because now like talks are
+
+925
+00:57:51,631 --> 00:57:54,750
+chantastic: like empty and they end up just being like a video online.
+
+926
+00:57:55,400 --> 00:57:59,971
+chantastic: But yeah, like getting out there and talking with people that are building
+
+927
+00:57:59,971 --> 00:58:04,060
+chantastic: the libraries that you use and asking them questions in person and talking,
+
+928
+00:58:04,420 --> 00:58:05,641
+chantastic: you know, like we're talking right now,
+
+929
+00:58:05,641 --> 00:58:08,451
+chantastic: just about the inspiration and you know what
+
+930
+00:58:08,451 --> 00:58:10,950
+chantastic: their thought process is, is is invaluable.
+
+931
+00:58:11,700 --> 00:58:12,952
+Michel Weststrate: Exactly, exactly.
+
+932
+00:58:12,952 --> 00:58:16,303
+Michel Weststrate: I mean, often I I miss talks which I wanted to
+
+933
+00:58:16,303 --> 00:58:18,470
+Michel Weststrate: go to because I'm still talking to somebody.
+
+934
+00:58:19,540 --> 00:58:22,160
+Michel Weststrate: And that's, I think, the way uh how it should be.
+
+935
+00:58:22,330 --> 00:58:24,860
+Michel Weststrate: Because like if you miss a talk, you can always watch it back.
+
+936
+00:58:25,150 --> 00:58:31,030
+Michel Weststrate: Uh but you can't replay a conversation you have uh in the canteen.
+
+937
+00:58:31,490 --> 00:58:33,996
+chantastic: Absolutely. Well, thank you so much for your time.
+
+938
+00:58:33,996 --> 00:58:37,580
+chantastic: I really do appreciate uh you taking the time to meet with me.
+
+939
+00:58:37,580 --> 00:58:40,049
+chantastic: And I know that we uh kind of had some like
+
+940
+00:58:40,049 --> 00:58:42,140
+chantastic: scheduling things and kind of moving it around.
+
+941
+00:58:42,140 --> 00:58:45,856
+chantastic: And so, I really appreciate your time and uh just talking with us about what
+
+942
+00:58:45,856 --> 00:58:51,000
+chantastic: you're working on and um how it could really improve people's applications.
+
+943
+00:58:51,850 --> 00:58:53,080
+chantastic: So, thanks so much for your work.
+
+944
+00:58:54,250 --> 00:58:56,973
+chantastic: Thanks for listening to this episode of React Podcast.
+
+945
+00:58:56,973 --> 00:59:02,690
+chantastic: Links and notes for this show are available at reactpodcast.com/51.
+
+946
+00:59:02,860 --> 00:59:08,712
+chantastic: As you go, I hope you leave inspired to build something around a cumbersome pattern.
+
+947
+00:59:08,730 --> 00:59:11,770
+chantastic: At times it can feel like coloring outside the lines,
+
+948
+00:59:11,770 --> 00:59:13,724
+chantastic: but that's where the great ideas are.
+
+949
+00:59:13,724 --> 00:59:17,343
+chantastic: Don't be afraid to play around and see where it goes.
+
+950
+00:59:17,343 --> 00:59:18,623
+chantastic: I'm excited for you.
+
+951
+00:59:18,623 --> 00:59:20,130
+chantastic: Thanks for listening.
+
+952
+00:59:20,920 --> 00:59:25,241
+chantastic: This episode of React Podcast was edited by Mikael Delport.
+
+953
+00:59:25,241 --> 00:59:28,818
+chantastic: It was produced by Mikael Delport and Sarah Jackson.
+
+954
+00:59:28,818 --> 00:59:31,234
+chantastic: You can find React Podcast on Spec,
+
+955
+00:59:31,234 --> 00:59:34,416
+chantastic: a network to help designers and developers level up.
+
+956
+00:59:34,416 --> 00:59:38,990
+chantastic: Visit spec.fm to find other shows that will take you further in your career.
+
+957
+00:59:38,990 --> 00:59:41,570
+chantastic: Help us out by reviewing this show on iTunes.
+
+958
+00:59:41,570 --> 00:59:44,806
+chantastic: Your reviews help the show grow and help us ensure
+
+959
+00:59:44,806 --> 00:59:48,183
+chantastic: great guests and awesome content week to week.
+
+960
+00:59:48,183 --> 00:59:52,780
+chantastic: To join the discussion visit reactpodcast.com/chat
+
+961
+00:59:52,810 --> 00:59:55,441
+chantastic: or follow us on Twitter @reactpodcast.
+
+962
+00:59:55,441 --> 00:59:56,777
+chantastic: I'm @chantastic.
+
+963
+00:59:56,777 --> 00:59:58,923
+chantastic: To stay out of the discussion but get updates,
+
+964
+00:59:58,923 --> 01:00:03,230
+chantastic: visit reactpodcast.com/news and sign up for emails.
+
+965
+01:00:03,240 --> 01:00:05,350
+chantastic: Thanks so much for giving us your attention.
+
+966
+01:00:05,400 --> 01:00:08,190
+chantastic: We'll be in your ears again next week.
