@@ -1,0 +1,309 @@
+{
+ "stage": "B",
+ "slug": "67",
+ "version": 3,
+ "stageA": {
+  "providerId": "4e21fd43-c6f7-417a-aef2-4f6962f34192",
+  "fingerprint": "5a1ab0d802a5fa3659c7c3f6c918b1f5237b7593ce7a499668d271ca7e4eb82c",
+  "r2": "reactpodcast/transcripts/versions/67/3.json"
+ },
+ "model": "gemma-4-31b",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c1",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 16000
+ },
+ "cacheKey": "9bf87ed90e020e3906aba79e929d8e3aeeb8b60099cc91ad6f1f0984ee8a4bf1",
+ "seeds": [
+  "Chantastic",
+  "Michael Chan",
+  "Swizec Teller",
+  "React+d3.js",
+  "Serverless Handbook",
+  "Ethel Barrett",
+  "Mr. Money Mustache",
+  "Peak Performance",
+  "Sun Conure",
+  "Teachable",
+  "JAMStack",
+  "Infinite Red",
+  "Toptal",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack"
+ ],
+ "evidence": "Title: 67: Swizec Teller on Hustle and Focus\n\nEpisode notes:\nThis week we sit with Swizec Teller and learn how to get more done in every day.\nSwizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3.\nHow does he do all that and keep a full-time job at a startup?\nToday, we try to find out what his secret is and how to mimic that focus.\nFeaturing\nSwizec Teller — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nSwizec's projects\nes6cheatsheet.com\nNightowls book — Why programmers work at night\nlearnwhileyoupoop — No pressure learning at 2 minutes per day. Start with the basics, become a React 16.3\nData Visualization with d3.js — Mold your data into beautiful visualizations with d3.js\nReact+d3.js — Build data visualizations with React and d3.js\nServerless Handbook — Serverless for frontend engineers\nOther links\nRocks, Pebbles, Sand Story — on YouTube\n\"We would worry less about what others think of us if we realized how seldom they do.\" — Ethel Barrett\nCandid @swizec tweets on \"income\"\nFIRE movement — on Wikipedia\nMr. Money Mustache\nPeak Performance — by Brad Stulberg and Steve Magness\nSun Conure\nTeachable — Create and sell beautiful online courses\npodia — The easiest way to turn your passion into income\nForce multiplication\nJAMStack\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nToptal\nJoin Toptal's network of top freelance developers and work with leading companies, however and wherever you like. toptal.com/freelance/jobs\n\nDescription:\nThis week we sit with Swizec Teller and learn how to get more done in every day.\nSwizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3.\nHow does he do all that and keep a full-time job at a startup?\nToday, we try to find out what his secret is and how to mimic that focus.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23176,
+  "outputTokens": 16000,
+  "usd": 0.0096
+ },
+ "usage": {
+  "input": 22992,
+  "output": 606,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0035,
+ "runMs": 8172,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "dd706610-d1ef-4ebe-a76f-143c0373825c",
+   "ms": 847,
+   "usage": {
+    "input": 5305,
+    "output": 9,
+    "cacheRead": 0
+   },
+   "finish": "stop",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "22155518-fdc9-4abc-8fce-1c7c256931fa",
+   "ms": 1427,
+   "usage": {
+    "input": 5958,
+    "output": 142,
+    "cacheRead": 0
+   },
+   "finish": "stop",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "86cf8d7b-1cc8-49d6-b43f-c488700fd241",
+   "ms": 1076,
+   "usage": {
+    "input": 6036,
+    "output": 58,
+    "cacheRead": 0
+   },
+   "finish": "stop",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "15fed72b-0a53-421a-9aa0-128c6bfe6e8a",
+   "ms": 4819,
+   "usage": {
+    "input": 5693,
+    "output": 397,
+    "cacheRead": 0
+   },
+   "finish": "stop",
+   "edits": 8,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 83,
+   "ms": 2119910,
+   "speaker": "Swizec Teller",
+   "old": "Patio",
+   "new": "podia",
+   "source": "notes",
+   "reason": "The speaker is referring to a tool for selling courses, and 'podia' is in the notes.",
+   "confidence": 1,
+   "model": "gemma-4-31b",
+   "status": "applied",
+   "at": 125,
+   "segmentBefore": "But, but my hourly- my effective hourly rate has been going up steadily on my side hustle. So from that perspective, info products scale really well. And info products are also a good way to It's an easy way to get started with products and selling and working on learning how to market, learning how to build an audience, because you already have these- all of this expertise. You already know how to do these things because you're most likely a thought worker. You work with your mind. So if you teach other people how to work with their mind, you can- you essentially have a higher leverage on your time, is the way I think about it. It's like Uh, like, uh, I think Patio calls it a force multiplier. If you put an hour of coding, you get out an hour of coding result. But if you put in an hour of teaching and you teach for 1 hour 100 people, you get 100 hours of coding out. So even if you're not capturing all of that value, you are contributing more value to the world. And the way our society has decided to measure value is dollars. So the more value you create for others, the more dollars you make and the better it is for you. Yeah, that's kind of the theory. And then it's all about how you find ways to scale that.",
+   "overCorrection": {
+    "oldWords": [
+     "Patio"
+    ],
+    "newWords": [
+     "podia"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 147,
+   "ms": 3256420,
+   "speaker": "Swizec Teller",
+   "old": "Swizzets",
+   "new": "Swizec",
+   "source": "notes",
+   "reason": "Correcting name spelling.",
+   "confidence": 1,
+   "model": "gemma-4-31b",
+   "status": "applied",
+   "at": 42,
+   "segmentBefore": "Yeah, if you go on swizzets.com, there should be a newsletter signup form. That's always the best way to find out about products I'm making and things I'm thinking about. Otherwise, I'm @swizzets on Twitter. And pretty much if you just type Swizzets with a W into the internet, you will find me.",
+   "overCorrection": {
+    "oldWords": [
+     "Swizzets"
+    ],
+    "newWords": [
+     "Swizec"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 37,
+   "ms": 844520,
+   "speaker": "Swizec Teller",
+   "old": "on to something",
+   "new": "onto something",
+   "source": "model-knowledge",
+   "reason": "Standard English usage 'onto' as a preposition in this context.",
+   "confidence": 0.9,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 2)"
+  },
+  {
+   "chunk": 1,
+   "segment": 61,
+   "ms": 1579740,
+   "speaker": "Swizec Teller",
+   "old": "Dan Abramov",
+   "new": "Dan Abramov",
+   "source": "model-knowledge",
+   "reason": "Correct spelling of the well-known React developer.",
+   "confidence": 1,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "no change"
+  },
+  {
+   "chunk": 1,
+   "segment": 68,
+   "ms": 1662640,
+   "speaker": "Michael Chan",
+   "old": "from hustle",
+   "new": "from side hustles",
+   "source": "model-knowledge",
+   "reason": "Contextually refers to his various side projects mentioned throughout the conversation.",
+   "confidence": 0.8,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 3)"
+  },
+  {
+   "chunk": 3,
+   "segment": 118,
+   "ms": 2654430,
+   "speaker": "Michael Chan",
+   "old": "two resources on,",
+   "new": "two resources,",
+   "source": "model-knowledge",
+   "reason": "Correction of filler words in a list context.",
+   "confidence": 0.8,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 2)"
+  },
+  {
+   "chunk": 3,
+   "segment": 133,
+   "ms": 3014550,
+   "speaker": "Swizec Teller",
+   "old": "nice AWS",
+   "new": "AWS",
+   "source": "model-knowledge",
+   "reason": "The word 'nice' is a misrecognition of a filler or a stutter before 'AWS'.",
+   "confidence": 0.9,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1)"
+  },
+  {
+   "chunk": 3,
+   "segment": 145,
+   "ms": 3215410,
+   "speaker": "Swizec Teller",
+   "old": "cool,",
+   "new": "cool",
+   "source": "model-knowledge",
+   "reason": "Correcting pacing but based on provided segment, no change to words needed; however, identifying a probable misheard phrase. Actually, the prompt forbids punctuation changes. Removing it might violate the rules. I will skip this.",
+   "confidence": 0.5,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 3,
+   "segment": 147,
+   "ms": 3241450,
+   "speaker": "Swizec Teller",
+   "old": "swizzets.com",
+   "new": "swizec.com",
+   "source": "notes",
+   "reason": "Correcting domain name to match the speaker's name Swizec.",
+   "confidence": 1,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "old text does not match the segment exactly"
+  },
+  {
+   "chunk": 3,
+   "segment": 147,
+   "ms": 3241450,
+   "speaker": "Swizec Teller",
+   "old": "@swizzets",
+   "new": "@swizec",
+   "source": "notes",
+   "reason": "Correcting Twitter handle to match seed/notes.",
+   "confidence": 1,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 3,
+   "segment": 150,
+   "ms": 3273350,
+   "speaker": "Michael Chan",
+   "old": "Swizzitz",
+   "new": "Swizec",
+   "source": "notes",
+   "reason": "Correcting name spelling.",
+   "confidence": 1,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "old text does not match the segment exactly"
+  },
+  {
+   "chunk": 3,
+   "segment": 150,
+   "ms": 3273350,
+   "speaker": "Michael Chan",
+   "old": "toptal.com/react Visit",
+   "new": "toptal.com/react. Visit",
+   "source": "model-knowledge",
+   "reason": "The transcription likely misheard the period as a space.",
+   "confidence": 0.8,
+   "model": "gemma-4-31b",
+   "status": "rejected",
+   "why": "changes punctuation"
+  }
+ ],
+ "listens": [],
+ "createdAt": "2026-11-30T08:17:20.735Z"
+}
