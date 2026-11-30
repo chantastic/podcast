@@ -339,8 +339,10 @@ describe('review fixes: notes markup, stale links, meta descriptions', () => {
     expect(ep99).toContain('https://chantastic.fm/episodes/75'); // shares no guest with 99: the hand-written link stays, pointed at chantastic.fm
     expect(ep99).not.toContain('reactpodcast.simplecast.com');
     const ep70 = await (await render(EpisodePage, 'production', '/episodes/70')).text();
-    expect(ep70).toContain('https://chantastic.fm/episodes/6');
-    expect(ep70).toContain('https://chantastic.fm/episodes/27');
+    // 6 and 27 are Andrew Clark's other episodes: linked by the "More with" block, hand-written items gone
+    expect(ep70).toContain('<a href="/episodes/6">6: Async React with Andrew Clark</a>');
+    expect(ep70).toContain('<a href="/episodes/27">27: React Today and Tomorrow with the React Core Team</a>');
+    expect(ep70).not.toContain('https://chantastic.fm/episodes/6"');
     expect(ep70).not.toContain('reactpodcast.simplecast.fm');
   });
 
