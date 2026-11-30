@@ -15,17 +15,18 @@ function parseTime(v) {
   return t;
 }
 
-// Latest moment any feed input changed: show.feedUpdatedAt (config floor), a Worker
-// deploy timestamp, and max(episode.updatedAt) from D1. ETag stays a content hash;
-// this timestamp only drives lastBuildDate / Last-Modified so If-Modified-Since
-// cannot 304 a body the client does not actually have.
-export function feedBuiltAt(show, episodes, bundleBuiltAt) {
+// Latest moment any feed INPUT changed, from content only: show.feedUpdatedAt (show config / feed format floor; bump
+// it whenever a code or config change alters the feed bytes, which test/feed-dates.test.js enforces with
+// feeds/<show>.format.json), max(episode.updatedAt) (D1; entity changes bump it through the 0005 triggers) and
+// max(transcript.updatedAt) (a transcript row adds the podcast:transcript tags). Never the deploy or build time and
+// never the clock, so a redeploy with no content change serves identical bytes, ETag and Last-Modified.
+// ETag stays a content hash; this timestamp drives lastBuildDate / Last-Modified.
+export function feedBuiltAt(show, episodes) {
   let max = 0;
-  for (const v of [show.feedUpdatedAt, bundleBuiltAt, ...(episodes || []).map((e) => e.updatedAt)]) {
+  for (const v of [show.feedUpdatedAt, ...(episodes || []).flatMap((e) => [e.updatedAt, e.transcriptUpdatedAt])]) {
     const t = parseTime(v);
     if (!Number.isNaN(t) && t > max) max = t;
   }
-  if (!max) max = Date.now();
   return { ms: max, rfc2822: rfc2822Utc(max), httpDate: new Date(max).toUTCString() };
 }
 
