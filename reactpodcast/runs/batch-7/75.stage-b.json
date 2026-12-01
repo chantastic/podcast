@@ -1,0 +1,511 @@
+{
+ "stage": "B",
+ "slug": "75",
+ "version": 1,
+ "stageA": {
+  "providerId": "06ec254b-b767-4e85-bd40-c071eefa52f4",
+  "fingerprint": "aaa3d924be6376b051eaea39097ffd0d0bff855d93bc7b0bc579920af17d6b0c",
+  "r2": "reactpodcast/transcripts/versions/75/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "491adc9433f3441cf9bdd612ab3e8e3a1997c09218b168af59fbc70820ba91e3",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Sunil Pai",
+  "Dan Abramov",
+  "Dominic Gannaway",
+  "Rachel Nabors",
+  "useTransition",
+  "useDeferredValue",
+  "Umbrella React Flare",
+  "Twitter Lite",
+  "OOCSS",
+  "Nicole Sullivan",
+  "Webflow",
+  "SwiftUI",
+  "Gatsby",
+  "Brent Jackson",
+  "John Otander",
+  "MDX",
+  "Components AI",
+  "CSS Grid Layout",
+  "Useez",
+  "Linode",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 75: Sunil Pai on The Future of UI Frameworks\n\nEpisode notes:\nReact Core Team member Sunil Pai in the chair today.\nReact is a complicated project. It's open source but lead by facebook. That's a hard pill for many to swollow. But, for it, we get a framework that's battle-tested at facebook scale — every experimental API tested by billions of users.\nToday, Sunil and I dive into the future of React as a UI framework, how Concurrent mode marks a shift in focus from developer experience to user experience, and what it'll take to finally get better designer tooling for React.\nFeaturing\nSunil Pai — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\n23: Ditch Authority with Sunil Pai — Previous React Podcast with Sunil Pai\nDan Abramov\nDominic Gannaway\nRachel Nabors\nSunil Pai - The “Something” Statements at React Rally\nuseTransition\nuseDeferredValue\nUmbrella React Flare — the umbrella issue on GitHub #15257\nTwitter Lite\nDo This to Improve Image Loading on Your Website — Jen Simmons on image loading improvements in the browser\nOOCSS — A CSS architecture by Nicole Sullivan\nWebflow — Break the code barrier\nSwiftUI — Better apps. Less code.\nGatsby — Fast in every way that matters\nNext — The React Framework\nBrent Jackson\nJohn Otander\nMDX\nComponents AI — Experimental platform for exploring generative design systems\nCSS Grid Layout\nWebflow grid editor\nFramer — Always interactive, lightning fast design\n\"Useez\" — Tired: Hooks. Wired: Useez\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nReact Core Team member Sunil Pai in the chair today.\nReact is a complicated project. It's open source but lead by facebook. That's a hard pill for many to swollow. But, for it, we get a framework that's battle-tested at facebook scale — every experimental API tested by billions of users.\nToday, Sunil and I dive into the future of React as a UI framework, how Concurrent mode marks a shift in focus from developer experience to user experience, and what it'll take to finally get better designer tooling for React.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23249,
+  "outputTokens": 2284,
+  "usd": 0.1387,
+  "basis": "observed (67 runs)"
+ },
+ "usage": {
+  "input": 32451,
+  "output": 2383,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1775,
+ "runMs": 38180,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "dc8464b0-12ed-4f26-813d-ad6b1c8ee921",
+   "ms": 10412,
+   "usage": {
+    "input": 8583,
+    "output": 731,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "96f8fe94-6b9b-4757-bbba-614bda033980",
+   "ms": 3423,
+   "usage": {
+    "input": 9061,
+    "output": 200,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "0395ef4e-be3a-4863-9980-323546f0349f",
+   "ms": 10000,
+   "usage": {
+    "input": 9963,
+    "output": 752,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "bc4c7a9d-4811-44ed-b203-9127a828c581",
+   "ms": 9058,
+   "usage": {
+    "input": 4844,
+    "output": 700,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 166010,
+   "speaker": "chantastic",
+   "old": "react podcast.infinite.red.",
+   "new": "reactpodcast.infinite.red.",
+   "source": "notes",
+   "reason": "The recogniser split the sponsor domain; the notes give it as reactpodcast.infinite.red.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 400,
+   "replaced": [
+    "react",
+    "podcast.infinite.red."
+   ],
+   "tokens": [
+    "reactpodcast.infinite.red."
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. Today we've got React core team member Sunil Pai in the chair. React is a complicated project. It's open source but led by Facebook. That's a hard pill for many to swallow, but for it We get a framework that's battle-tested at Facebook's scale. Every experimental API tested by billions of users. Uh today, Sunil and I dive into the future of React as a UI framework, how concurrent mode marks a shift in focus from developer experience to user experience, and what it'll take to finally get better designer tooling for React. Thanks to our sponsors this week, Linode and Infinite Red. Deploy a server in the Linode Cloud in minutes. Offering cloud computing plans for every workload from simple web hosting to CPU-intensive needs like video encoding and machine learning, Linode offers a balance of power and price for every customer. When you're in the business of delivering content to customers, you know how important it is to have that content on a server as close to that person as possible. Linode helps you do that. Linode has 10 data centers worldwide. 2 were just added in Toronto and Mumbai. Combine that with native SSD storage, a 40 gigabit network, and the industry's fastest processors, they can help you serve your customers as fast as possible. Visit linode.com/react to get a $20 credit. Give them a try. That's linode.com/react, and the promo code REACT2019 will automatically be applied. Infinite Red builds beautiful, functional apps in React Native, and they want to help you bring your ideas to life. Got an idea you want to share with the world? They can help you build it. Got an app that's old and all kinds of busted and need help making it agile again? They'll help you fix it. Use their expertise in design, mobile, React Native, Ruby on Rails, Node, Phoenix, and Elixir to get your app back on track. Right now, when you start a new project, you'll get 2 tickets to Infinite Red's Chain React Conf. Chain React is North America's only React Native conference, and attendees say it's the friendliest, most educational conference they've ever been to. At the conference, you'll get to meet the team and see why they're the React Native industry experts to take your app the distance. To start a project, go to our very special URL, react podcast.infinite.red. That's reactpodcast.infinite.red. And get 2 tickets to Chain React Conf 2020. Build a beautiful, functional React Native app with Infinite Red. Sunil, welcome back to React Podcast. Thanks, Michael. Glad to be back. I uh I I knew we were coming back to React Conf. We were both gonna be here. And I thought I need to get you back on the show because I had so much fun last time you were on the show.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 47,
+   "ms": 775495,
+   "speaker": "Sunil Pai",
+   "old": "Nicholas",
+   "new": "Nicolas",
+   "source": "model-knowledge",
+   "reason": "Nicolas Gallagher worked with Dominic on React Flare; his name is spelled Nicolas.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 77,
+   "replaced": [
+    "Nicholas"
+   ],
+   "tokens": [
+    "Nicolas"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Okay. Anyway, so there was a burp there, listener, if it wasn't caught by the mic. Anyway, my point though is that if you see a PR that's probably landed, there's a good chance that it's being used in product code in Facebook within days, if not hours. Like, there's the reason that it was built was because there's a need inside Facebook, and then it's built and iterated on. Uh, as another example, uh, Dominic and Nicholas worked on a whole bunch of, uh, uh, on the event system stuff. I think it was codenamed uh React Flare. Uh, I don't think that'll ever reach um, open source soon because it was experimental. Yeah. But experimental doesn't mean that it wasn't used inside Facebook. Facebook is the testing ground for our experiments. It's not just built and then we make like a couple of demos for ourselves. No, like we literally pick a product, push it to production, have a few million people hit on it and see like what errors pop up and then either pull it back or- so it's kind of exciting to work with this kind of constraint/strength where your test- you know what, uh, I've been working on something pretty exciting with images and how we load images in concurrent mode, uh, and, uh, Uzi will talk about it I think tomorrow in the keynote. And this is the first feature that I built in a JavaScript library in tandem with the user research team, like literally reading user research and with the team who are like, okay, this is the way that it should probably behave. And this is now going to be a React feature that people will get for free. The moment they like install it or use it. That's kind of amazing. Like, as opposed to the open source, uh, Lone Ranger on a weekend, built a great feature and wait- waiting for people to like try it out and stuff, right? Like, so very strange way for me to build features for JavaScript libraries. It's been fascinating.",
+   "overCorrection": {
+    "oldWords": [
+     "Nicholas"
+    ],
+    "newWords": [
+     "Nicolas"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 101,
+   "ms": 1861610,
+   "speaker": "Sunil Pai",
+   "old": "Glamour,",
+   "new": "Glamor,",
+   "source": "model-knowledge",
+   "reason": "Sunil Pai's CSS-in-JS library is spelled 'glamor'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "Glamour,"
+   ],
+   "tokens": [
+    "glamor,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "So, so I don't think object notation is going to be it. Yeah, I like object notation. Sure. I kind of got some like I wrote Glamour, which was all about that. But I don't think that's the solution because I don't think the reason I'm saying that is because I don't think those are the right constraints. Like I said, Uh, so I think the solution will not come by creating new ideas and abstractions because now we have like a spectrum of solutions across like whatever. I think the correct solution will come by saying, okay, let's just pick these set of constraints and we have an escape hatch if you want to do something else, whatever. But these are the things we are picking for now because it solves so-and-so problems for Facebook properly. Probably, but like everybody else in the community as well. Um, and I- and it will enable 2 or 3 new things that we are thinking about that's not possible yet with current system. So that's where we're- so if you're asking me to like do a far in the future what it will look like, I think it'll fall- like in 2 years when we do another podcast episode, I'll be like, see, I told you, it was just the constraints. It might not look like anything we have right now, but it'll be about picking those constraints.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour,"
+    ],
+    "newWords": [
+     "glamor,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 107,
+   "ms": 2035884,
+   "speaker": "Sunil Pai",
+   "old": "ID.",
+   "new": "IDE.",
+   "source": "model-knowledge",
+   "reason": "Low-confidence mishearing; the context refers to the IDE, as earlier in the conversation.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 141,
+   "replaced": [
+    "ID."
+   ],
+   "tokens": [
+    "IDE."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Oh, my problem is the handoff. Like, like, no, you know what, if you're making a website that you're not going to change ever again, maybe you do some bug fixes or maintenance on it. Fine. That's great. But codebases are like living things that teams work on and keep changing. So what happens when like the requirement changes on the development side or the design side? Do you then have to regenerate all that art- all those artifacts again? People are trying to do a good job of this, by the way. I know, uh, I know Webflow is also looking into this. I think Modulz is another thing, uh, another company that's doing some very exciting work around this. Um, there are, there are like other- this thing, but my entire- when I say it should belong in the ID. Uh-huh. Uh, I don't mean that again, it's in a separate folder there. I mean, I don't ever want to write CSS by hand again.",
+   "overCorrection": {
+    "oldWords": [
+     "ID."
+    ],
+    "newWords": [
+     "IDE."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 163,
+   "ms": 2733787,
+   "speaker": "Sunil Pai",
+   "old": "Uzees.",
+   "new": "Useez.",
+   "source": "seed",
+   "reason": "Joke name for hooks is 'Useez' per seed and notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "Uzees."
+   ],
+   "tokens": [
+    "Useez."
+   ],
+   "segmentBefore": "So we're calling them Uzees.",
+   "overCorrection": {
+    "oldWords": [
+     "Uzees."
+    ],
+    "newWords": [
+     "Useez."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 164,
+   "ms": 2734360,
+   "speaker": "chantastic",
+   "old": "Uzees.",
+   "new": "Useez.",
+   "source": "seed",
+   "reason": "Joke name for hooks is 'Useez' per seed and notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 0,
+   "replaced": [
+    "Uzees."
+   ],
+   "tokens": [
+    "Useez."
+   ],
+   "segmentBefore": "Uzees.",
+   "overCorrection": {
+    "oldWords": [
+     "Uzees."
+    ],
+    "newWords": [
+     "Useez."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 165,
+   "ms": 2737790,
+   "speaker": "Sunil Pai",
+   "old": "couple of Uzees",
+   "new": "couple of Useez",
+   "source": "seed",
+   "reason": "Joke name for hooks is 'Useez' per seed and notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "couple",
+    "of",
+    "Uzees"
+   ],
+   "tokens": [
+    "couple",
+    "of",
+    "Useez"
+   ],
+   "segmentBefore": "It's perfect, right? Chuck a couple of Uzees in your component. Uh, a useState, a useEffect, just whatever Uzees you need.",
+   "overCorrection": {
+    "oldWords": [
+     "Uzees"
+    ],
+    "newWords": [
+     "Useez"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 165,
+   "ms": 2742300,
+   "speaker": "Sunil Pai",
+   "old": "whatever Uzees",
+   "new": "whatever Useez",
+   "source": "seed",
+   "reason": "Joke name for hooks is 'Useez' per seed and notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "whatever",
+    "Uzees"
+   ],
+   "tokens": [
+    "whatever",
+    "Useez"
+   ],
+   "segmentBefore": "It's perfect, right? Chuck a couple of Useez in your component. Uh, a useState, a useEffect, just whatever Uzees you need.",
+   "overCorrection": {
+    "oldWords": [
+     "Uzees"
+    ],
+    "newWords": [
+     "Useez"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 166,
+   "ms": 2744201,
+   "speaker": "chantastic",
+   "old": "Uzees.",
+   "new": "Useez.",
+   "source": "seed",
+   "reason": "Joke name for hooks is 'Useez' per seed and notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Uzees."
+   ],
+   "tokens": [
+    "Useez."
+   ],
+   "segmentBefore": "I just need a few Uzees.",
+   "overCorrection": {
+    "oldWords": [
+     "Uzees."
+    ],
+    "newWords": [
+     "Useez."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 167,
+   "ms": 2745438,
+   "speaker": "Sunil Pai",
+   "old": "Uzees.",
+   "new": "Useez.",
+   "source": "seed",
+   "reason": "Joke name for hooks is 'Useez' per seed and notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Uzees."
+   ],
+   "tokens": [
+    "Useez."
+   ],
+   "segmentBefore": "Yeah. All you need is Uzees.",
+   "overCorrection": {
+    "oldWords": [
+     "Uzees."
+    ],
+    "newWords": [
+     "Useez."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 47,
+   "ms": 753024,
+   "speaker": "Sunil Pai",
+   "old": "Uzi",
+   "new": "Yuzhi",
+   "source": "model-knowledge",
+   "reason": "Yuzhi Zheng co-presented the React Conf 2019 keynote; 'Uzi' is a mishearing of her name.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 2,
+   "segment": 143,
+   "ms": 2517290,
+   "speaker": "Sunil Pai",
+   "old": "Style Components",
+   "new": "styled-components",
+   "source": "model-knowledge",
+   "reason": "The recogniser split the library name styled-components, which is mentioned alongside Emotion elsewhere.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "ef3be26746",
+   "segment": 2,
+   "ms": 212010,
+   "time": "00:03:32",
+   "speaker": "chantastic",
+   "words": "cut some stuff out of Facebook?",
+   "note": "Low-confidence words; possibly 'out of the podcast' rather than 'of Facebook'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4db2c3db4b",
+   "segment": 131,
+   "ms": 2366120,
+   "time": "00:39:26",
+   "speaker": "Sunil Pai",
+   "words": "Jackson",
+   "note": "Likely Brent Jackson (seed); first name may have been dropped or not spoken. Left unedited because adding a word is not allowed.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1cf1bc4109",
+   "segment": 135,
+   "ms": 2468883,
+   "time": "00:41:08",
+   "speaker": "Sunil Pai",
+   "words": "Richard.",
+   "note": "Possibly Rich Harris (Svelte creator), given the mention of Svelte just before; unclear audio, so left unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "068670cb6b",
+   "segment": 160,
+   "ms": 2711780,
+   "time": "00:45:11",
+   "speaker": "chantastic",
+   "words": "pitcher",
+   "note": "Low confidence; may be 'pitch' or another word, unclear from context.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:26:24.753Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

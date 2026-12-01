@@ -1,0 +1,140 @@
+{
+ "stage": "B",
+ "slug": "74",
+ "version": 1,
+ "stageA": {
+  "providerId": "de8ed624-25f1-45f3-8290-97903e41eb84",
+  "fingerprint": "c1b9e145a8a803dd54305691446e7e9d1110dfce74f1e5b3319f296f8b52c982",
+  "r2": "reactpodcast/transcripts/versions/74/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "852466acefe600a65ff7a695deda91087f176cdb385e7d0d4e5d216b93a5bdf0",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Linode",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 74: Holiday Update with Chantastic (Short. 4 Minutes)\n\nEpisode notes:\nI'm so grateful for you. This is just a short thank you from me to you, an update on my React Suspense course, and what you can expect from React Podcast in 2020.\nFeaturing\nchantastic — Twitter , GitHub , Website\nLinks\nreactsuspense.com — An ugly site with links to my new React Suspense course and newsletter\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nI'm so grateful for you. This is just a short thank you from me to you, an update on my React Suspense course, and what you can expect from React Podcast in 2020...",
+ "estimate": {
+  "chunks": 1,
+  "inputTokens": 2014,
+  "outputTokens": 199,
+  "usd": 0.012,
+  "basis": "observed (68 runs)"
+ },
+ "usage": {
+  "input": 3115,
+  "output": 503,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0225,
+ "runMs": 12295,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "7ed59c19-ca27-4bd9-8998-6e88c893f12d",
+   "ms": 6832,
+   "usage": {
+    "input": 3115,
+    "output": 503,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 173047,
+   "speaker": "chantastic",
+   "old": "Vaidhehi Joshi,",
+   "new": "Vaidehi Joshi,",
+   "source": "model-knowledge",
+   "reason": "Vaidehi Joshi, creator of BaseCS, is spelled Vaidehi.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 475,
+   "replaced": [
+    "Vaidhehi",
+    "Joshi,"
+   ],
+   "tokens": [
+    "Vaidehi",
+    "Joshi,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "This is React Podcast. I'm Chantastic, and today it's just you and me. I was um preparing for dinner with my family tomorrow, and it felt weird. Uh usually Wednesday night is my night to prepare notes and tweets for our Thursday episode, and I was standing there meticulously scrubbing and sanitizing my hands from turkey bacteria and was just overwhelmed with gratitude for you. So thank you for showing up every week, listening to this show, and showing your gratitude to our guests. You're an amazing, attentive, and interested community of React developers, and I'm just over the moon to be part of your day. When Michael Jackson handed me this show, I wasn't quite sure that I'd be able to pull it off, uh but you've been amazingly supportive, and I'm just Just crazy about you. Now, I'm not the type to gush for long, so I just want to tell you um what I'm up to and what can what you can expect from me uh for the rest of the year. Uh first, um I've been hard at work on a new workshop for React Suspense and Concurrent Mode. Uh currently it's a 22-video series that I just wrapped. Uh it's on my site right now and it'll be becoming an Egghead course before the year's over. So if you have an Egghead subscription, um you'll be able to uh have access If you'd like to buy it now or sign up for my newsletter to hear more as it uh develops, uh you can go to reactsuspense.com and do either of those things. Yes, I have a terrible domain name acquisition problem. Uh no, I'm not sorry about it. Uh this site is ugly right now, but it has the right links and a discount code. Uh one of my goals for 2019 was to get the show sustainable. And that happened through our partnership with spec.fm. And they're amazing sponsors. Uh, this allows me to go to conferences like React Conf and get some fun live interviews as you've been enjoying. And more importantly, uh, it'll allow us to add transcripts. Now, transcripts have been on my mind for a really long time, uh, and they will be coming as soon as I build a custom site uh for the podcast. Uh, unfortunately, uh, Simplecast doesn't have a template that I can easily add those to. So, Transcripts coming soon, stay tuned. Uh regarding schedule for the remainder of the year, we have 2 more episodes scheduled before the year's over. Uh Sunil Pai and Rachel Nabors are both core team members of React and will be our last guests of 2019. Uh after that, we'll be offline until January 4th. When you come back, we have terrific chats with Lee Byron, one of the inventors of GraphQL, uh Vaidhehi Joshi, the creator of Baye CSS, And Norma Miller, the incredibly talented woman who captures your favorite tech conferences. Uh, it's already shaping up to be an incredible year for the podcast. And I'm just super excited. Now, I don't want to go on too long. You got some uh turkey to eat or some tofu or something. So, um, tell me what you want in 2020. Who do you want to hear from? Should I make stickers? Do you want more of those little 60-second episode snippets? Would you like to see videos? Uh, hit me up on Twitter. I'm always listening. Please tell me what you want to hear next year. Beyond that, you're great. Have a great holiday season. Enjoy your friends, family, and a little quiet time. You've earned it. We'll be in your ears next week with Sunil Pai, core team member of React and uh CSS-in-JS mad scientist. I love you. Happy holidays, nerds.",
+   "overCorrection": {
+    "oldWords": [
+     "Vaidhehi"
+    ],
+    "newWords": [
+     "Vaidehi"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 110,
+   "speaker": "chantastic",
+   "old": "Baye CSS,",
+   "new": "BaseCS,",
+   "source": "model-knowledge",
+   "reason": "Vaidehi Joshi's project is BaseCS; the recogniser split and misheard it.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "3cf5a2492c",
+   "segment": 0,
+   "ms": 110,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "Norma Miller",
+   "note": "The name of the conference photographer may be misrecognised; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:27:05.791Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

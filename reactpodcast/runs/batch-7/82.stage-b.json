@@ -1,0 +1,231 @@
+{
+ "stage": "B",
+ "slug": "82",
+ "version": 1,
+ "stageA": {
+  "providerId": "0dfbaccc-219b-44a7-84a6-39e2eaaf3416",
+  "fingerprint": "5fa56585f5ce68a5a4225484b5a87b115d461a9cec22476562602bef819d807c",
+  "r2": "reactpodcast/transcripts/versions/82/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6689407f407949396aa1e59057c876c9d31f5ca1779a3e28c1ff3f3479d0455d",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Becca Bailey",
+  "Formidable",
+  "React Testing Library",
+  "Enzyme",
+  "Jest Snapshot Testing",
+  "React Concurrent Mode",
+  "Kent Beck",
+  "ESLint",
+  "Reactathon",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 82: Becca Bailey on Refactoring React Components\n\nEpisode notes:\nToday we chat with Becca Bailey about Refactoring — how to make your React code a little more liveable, human-friendly, and ready for anything.\nYou can hear more from Becca this march, on finding joy in refactoring.\nReactathon is a top React conference in the heart of San Francisco.\nBecca and I will be there, passing out high fives and excited to meet you.\nGet a ticket at reactathon.com.\nFeaturing\nBecca Bailey — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nFormidable\nThe State of React State in 2019 | Becca Bailey\nShape Up: Stop Running in Circles and Ship Work that matters\nRefactoring: Improving the Design of Existing Code\nTesting JavaScript with Kent C. Dodds\nThe different types of tests — Atlassian\nReact Testing Library\nEnzyme\nJest Snapshot Testing\nReact Concurrent Mode\n\"for each desired change, make the change easy (warning: this may be hard), then make the easy change\" — Kent Beck\nESLint\nSarah Mei — The Power of Agile\nKonmari Your Code: Finding Joy in Refactoring — Becca's upcoming Reactathon talk\n\nDescription:\nToday we chat with Becca Bailey about Refactoring — how to make your React code a little more liveable, human-friendly, and ready for anything.\nYou can hear more from Becca this march, on finding joy in refactoring.\nReactathon is a top React conference in the heart of San Francisco.\nBecca and I will be there, passing out high fives and excited to meet you.\nGet a ticket at reactathon.com.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 15933,
+  "outputTokens": 1558,
+  "usd": 0.0949,
+  "basis": "observed (61 runs)"
+ },
+ "usage": {
+  "input": 20995,
+  "output": 687,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0977,
+ "runMs": 18237,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "b547f1d9-8236-4e5b-8467-52d5dbe9f52d",
+   "ms": 3837,
+   "usage": {
+    "input": 7195,
+    "output": 132,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "9b3bba88-472a-405f-aae2-09818f5782c1",
+   "ms": 2170,
+   "usage": {
+    "input": 7519,
+    "output": 83,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "c961d47b-b219-49cc-bb9d-5d3d03791f15",
+   "ms": 6656,
+   "usage": {
+    "input": 6281,
+    "output": 472,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1950,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase 'chantastic'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This is episode 82 of React Podcast. Today we chat with Becca Bailey about refactoring, how to make your React code a little more livable, human-friendly, and ready for anything. For the month of February, we're chatting exclusively with Reactathon speakers. You can hear more from Becca this March on finding joy in refactoring. Reactathon is a top React conference in the heart of San Francisco. Becca and I will be there passing out high fives and excited to meet you. Get a ticket at reactathon.com. Becca Bailey, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 89,
+   "ms": 2199481,
+   "speaker": "Becca Bailey",
+   "old": "Sarah May.",
+   "new": "Sarah Mei.",
+   "source": "notes",
+   "reason": "The episode notes credit the talk to Sarah Mei.",
+   "confidence": 0.93,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 47,
+   "replaced": [
+    "Sarah",
+    "May."
+   ],
+   "tokens": [
+    "Sarah",
+    "Mei."
+   ],
+   "segmentBefore": "Yeah, I'm trying to think. I mean, most of what I've learned about this has been through experiences. It's been through conversations with people. There have been some really great talks about um power dynamics on teams and um pairing, such as The Power in Agile by Sarah May. Um I loved that talk, and I recommend that everybody watches it whenever I join a new team, because I think that a lot of her ideas about the ways that power dynamics plays into our teamwork is really important. You know, if I'm working with you and you're a man and I'm a woman, or if you're Black and I'm white, or if you're a senior and I'm a junior, like those things matter.",
+   "overCorrection": {
+    "oldWords": [
+     "May."
+    ],
+    "newWords": [
+     "Mei."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 92,
+   "ms": 2282719,
+   "speaker": "chantastic",
+   "old": "Sarah May,",
+   "new": "Sarah Mei,",
+   "source": "notes",
+   "reason": "Same speaker as in the notes: Sarah Mei.",
+   "confidence": 0.93,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 16,
+   "replaced": [
+    "Sarah",
+    "May,"
+   ],
+   "tokens": [
+    "Sarah",
+    "Mei,"
+   ],
+   "segmentBefore": "Yeah, well, I think that's a great start. I I have not seen that talk by Sarah May, but it she's a hero of mine and I would love to uh check that out. So, we'll link that in the show notes for sure. So, you have this you have this talk coming up at Reactathon. You're gonna be talking about refactoring. Uh, what are you most excited about for that event? It's such a you know, unique event. What are you excited to kind of explore while you're while you're there in San Francisco?",
+   "overCorrection": {
+    "oldWords": [
+     "May,"
+    ],
+    "newWords": [
+     "Mei,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "ec1c3b25ed",
+   "segment": 19,
+   "ms": 326751,
+   "time": "00:05:26",
+   "speaker": "Becca Bailey",
+   "words": "interesting,",
+   "note": "Low-confidence word seems out of place; may be a misrecognition or a crosstalk interjection.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "95aa7a3e36",
+   "segment": 41,
+   "ms": 896790,
+   "time": "00:14:56",
+   "speaker": "Becca Bailey",
+   "words": "Testing React course",
+   "note": "Kent C. Dodds' course is titled 'Testing JavaScript' in the notes; speaker may have said that instead, so check before changing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1874b32f36",
+   "segment": 89,
+   "ms": 2198030,
+   "time": "00:36:38",
+   "speaker": "Becca Bailey",
+   "words": "The Power in Agile",
+   "note": "The notes title the talk 'The Power of Agile'. 'in' is not marked low-confidence, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:51:03.182Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

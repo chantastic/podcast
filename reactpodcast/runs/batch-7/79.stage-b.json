@@ -1,0 +1,499 @@
+{
+ "stage": "B",
+ "slug": "79",
+ "version": 1,
+ "stageA": {
+  "providerId": "95f2b8f3-f097-4c55-8347-716d3852817c",
+  "fingerprint": "60661747df750c113a44cdd26ca00fbab09a5784160785c9d923f9438b1164f0",
+  "r2": "reactpodcast/transcripts/versions/79/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "657c7b81ffada03dd36ec25c8d3148febd384b5d98c5f104441952d23cc332d3",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Justin E. Samuels",
+  "Render(ATL)",
+  "Mailchimp",
+  "MagnoliaJS Conference",
+  "Render(ATL) Food",
+  "DJ Hourglass",
+  "J.C. Hiatt",
+  "Ken Wheeler",
+  "Nader Dabit",
+  "Zackary Chapple",
+  "Sophie Alpert",
+  "Pariss Athena",
+  "Christian Nwamba",
+  "AJ Williams",
+  "Hack Sultan",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 79: Justin E. Samuels on Render(ATL)\n\nEpisode notes:\nConferences are a big part of the React ecosystem.\nThis year, there's a conference that stands out from the rest: Render(ATL).\nRender(ATL) is a new conference in Atlanta that promises to introduce React developers to the voice and culture of the south.\nToday we sit with Justin E. Samuels to hear his vision for the conference, how much he loves his city, and what amazing things await attendees in Atlanta this year.\nFeaturing\nJustin E. Samuels — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nJS and React\nDiscover the 5 overlooked JavaScript features that separate good and great React developers.\nLearn these 5 JavaScript patterns for React developers at jsandreact.com\nLinks\nRender(ATL) — Culture, Inclusion, React\nMailchimp\nSoftware Engineer Levels at Google, Facebook, and Microsoft from levels.fyi\nMagnoliaJS Conference\nRender(ATL) Food\n\"The South Got Something to Say\" — Andre 3000\nThe Gathering Spot ATL\nDJ Hourglass\nReact Podcast listeners sponsored two attendees : @shanster_242 and @donilovesyou\nDevelopers Mentioned\nJ.C. Hiatt\nKen Wheeler\nNader Dabit\nZackary Chapple\nChance\nSophie Alpert\nPariss Athena\nChristian Nwamba\nAJ Williams\nHack Sultan\n\nDescription:\nConferences are a big part of the React ecosystem.\nThis year, there's a conference that stands out from the rest: Render(ATL).\nRender(ATL) is a new conference in Atlanta that promises to introduce React developers to the voice and culture of the south.\nToday we sit with Justin E. Samuels to hear his vision for the conference, how much he loves his city, and what amazing things await attendees in Atlanta this year.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 23162,
+  "outputTokens": 2256,
+  "usd": 0.1378,
+  "basis": "observed (64 runs)"
+ },
+ "usage": {
+  "input": 33820,
+  "output": 3754,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2104,
+ "runMs": 57971,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "b41a8d01-d93e-4e80-ae6c-687e82a334a9",
+   "ms": 13765,
+   "usage": {
+    "input": 7577,
+    "output": 1038,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "8bcf5e3c-fea1-4404-bd65-8d1327e3644b",
+   "ms": 8122,
+   "usage": {
+    "input": 7856,
+    "output": 581,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "db3cd61f-6716-44d7-93cd-0b41c916a06d",
+   "ms": 11828,
+   "usage": {
+    "input": 7960,
+    "output": 886,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 3
+  },
+  {
+   "chunk": 3,
+   "requestId": "756df242-a154-49fb-9b70-cb0a4b72f381",
+   "ms": 12950,
+   "usage": {
+    "input": 7420,
+    "output": 933,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 5
+  },
+  {
+   "chunk": 4,
+   "requestId": "318e3e07-a0d1-4887-b29f-1cc119e46f4d",
+   "ms": 6020,
+   "usage": {
+    "input": 3007,
+    "output": 316,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 2110,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's name is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Conferences are a big part of the React ecosystem. This year, there's a conference that stands out from the rest: Render ATL. Render ATL is a new conference in Atlanta, and it promises to introduce React developers to the voice and culture of the South. Today we sit down with Justin E. Samuels, the creator of this amazing event, to hear his vision for the conference, how much he loves his city, and what amazing things await attendees in Atlanta this year. Before we dive in, I want to let you know about a project I'm doing this month. I'm teaching you 5 JavaScript features and practices that React developers overlook. I've taught thousands of React developers how to build React apps, and no matter how many classes I teach, No matter how advanced the group is, these features and practices always surprise people. So I'm talking just about the surprising parts where JavaScript and React meet. It's delivered as a short email series and a few videos. Subscribe at jsandreact.com and you'll get all 5 tips in your inbox. Check it out, see what your code might be missing, and unsubscribe at any point. Now let's get into the show. Justin E. Samuels, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 67,
+   "ms": 1440193,
+   "speaker": "Justin E. Samuels",
+   "old": "Paris",
+   "new": "Pariss",
+   "source": "seed",
+   "reason": "Pariss Athena, founder of Black Tech Twitter, is the speaker referred to.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "Paris"
+   ],
+   "tokens": [
+    "Pariss"
+   ],
+   "segmentBefore": "you know. And where else you're gonna catch Ken? Currently he's ain't nowhere right now, you know. He's been just chilling. And then you got people like Christian, he's over in Africa. I'm gonna have him fly over, you know. So that- and then, God, no, like, uh, Paris is gonna be here, who like does Black Tech Twitter. She's the founder of Black Tech Twitter.",
+   "overCorrection": {
+    "oldWords": [
+     "Paris"
+    ],
+    "newWords": [
+     "Pariss"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 120,
+   "ms": 2266060,
+   "speaker": "chantastic",
+   "old": "Render ATL work,",
+   "new": "Render(ATL) work,",
+   "source": "seed",
+   "reason": "Conference name is styled Render(ATL).",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 21,
+   "replaced": [
+    "Render",
+    "ATL",
+    "work,"
+   ],
+   "tokens": [
+    "Render(ATL)",
+    "work,"
+   ],
+   "segmentBefore": "sure, sure. You get to work, you're going to Mailchimp, then you're, uh, you're working, then you do some more, uh, Render ATL work, and then, uh, you know, socializing, networking, and then from 9 to 10 you're preparing for the next day.",
+   "overCorrection": {
+    "oldWords": [
+     "Render",
+     "ATL"
+    ],
+    "newWords": [
+     "Render(ATL)",
+     "work,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 149,
+   "ms": 3181760,
+   "speaker": "Justin E. Samuels",
+   "old": "Hat Go insult him.",
+   "new": "Hack Sultan.",
+   "source": "seed",
+   "reason": "Low-confidence words are a mis-split of Hack Sultan, who is named later as running an organisation in Africa.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 169,
+   "replaced": [
+    "Hat",
+    "Go",
+    "insult",
+    "him."
+   ],
+   "tokens": [
+    "Hack",
+    "Sultan."
+   ],
+   "segmentBefore": "man. I'm, I'm glad people got to really get to know me better because they're probably thinking like, man, this guy always talks about Hustle Twitter, like killing the, killing the game. Going in overtime. He's always tweeting some crazy shit. And I'm like, guys, like 99.9 or 99.8% of the things I tweet are honestly rap lyrics. You can just Google that shit and you're like, oh, he's talking about a song. Then the other 0.1 or the other 0.2 is me talking about me going hard in the paint getting these sponsorships and, yeah, you know, doing like, you know, work. So I'm the nicest person that you will ever meet, and I will do anything to help you. I mean, don't be afraid, just hit me up, DM me. I do take a while to reply sometimes because I got a lot of shit going on, but, you know, uh, ultimately I do get back to people. Um, just that person real quick, shout out to Hat Go insult him. He's doing great things over in Africa. Um, per- in particular, he's over in Lagos. And um, he's doing great things uh by helping people be empowered with computers that are engineers trying to like pave the way for themselves and their family by trying to learn how to code. Uh, I had an engineer hit me up. Um a couple months ago and it went to my spam folder on Twitter. And I got to go check it one day and he was like, hey, you know, I don't have no cash, my computer is broken, but you really inspire me and I'm trying to grind it out like you and, you know, blah, blah, blah. I was like, wow, like this is great. So I hit up Hack and he was like, yo, he only needs like $50 to get a whole new- I mean, he only needs like $50 to fix his computer. And I was like, that's it? He was like, yeah. And I was like, look, I'll buy him a whole new one. So I purchased him a new computer that's going through Hack's uh organization. And then as a thank you for that, um me and Nader, we're gonna pay for him to come over to the US. So",
+   "overCorrection": {
+    "oldWords": [
+     "Hat",
+     "Go"
+    ],
+    "newWords": [
+     "Hack",
+     "Sultan."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 153300,
+   "speaker": "Justin E. Samuels",
+   "old": "Babels. Street",
+   "new": "Babel Street",
+   "source": "model-knowledge",
+   "reason": "Babel Street is the open source intelligence company; the recogniser split and punctuated the name.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 0,
+   "segment": 31,
+   "ms": 604330,
+   "speaker": "Justin E. Samuels",
+   "old": "Doug the Debugger,",
+   "new": "Thug the Debugger,",
+   "source": "model-knowledge",
+   "reason": "Justin E. Samuels' Twitter name is ThugDebugger; 'Doug' was low-confidence.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 1682780,
+   "speaker": "Justin E. Samuels",
+   "old": "Render ATL,",
+   "new": "Render(ATL),",
+   "source": "seed",
+   "reason": "Conference name is styled Render(ATL).",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 2,
+   "segment": 118,
+   "ms": 2245040,
+   "speaker": "chantastic",
+   "old": "Render ATL,",
+   "new": "Render(ATL),",
+   "source": "seed",
+   "reason": "Conference name is styled Render(ATL).",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 2,
+   "segment": 128,
+   "ms": 2490040,
+   "speaker": "chantastic",
+   "old": "Render ATL",
+   "new": "Render(ATL)",
+   "source": "seed",
+   "reason": "Conference name is styled Render(ATL).",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 3,
+   "segment": 134,
+   "ms": 2762260,
+   "speaker": "chantastic",
+   "old": "Render ATL",
+   "new": "Render(ATL)",
+   "source": "seed",
+   "reason": "The recogniser split the conference name Render(ATL) into two words.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 4,
+   "segment": 156,
+   "ms": 3344320,
+   "speaker": "chantastic",
+   "old": "Render ATL",
+   "new": "Render(ATL)",
+   "source": "seed",
+   "reason": "The conference name is styled Render(ATL) in the seed list and episode notes.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  }
+ ],
+ "listens": [
+  {
+   "id": "e2a1f80f88",
+   "segment": 43,
+   "ms": 768160,
+   "time": "00:12:48",
+   "speaker": "Justin E. Samuels",
+   "words": "runs ng and he runs Node-ATL",
+   "note": "Likely 'ngATL' (Zackary Chapple's Angular conference); check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0c9e94bccb",
+   "segment": 43,
+   "ms": 768160,
+   "time": "00:12:48",
+   "speaker": "Justin E. Samuels",
+   "words": "it was Like born",
+   "note": "Low-confidence 'Like' may be the conference name or another word.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "59be77c14d",
+   "segment": 67,
+   "ms": 1438840,
+   "time": "00:23:58",
+   "speaker": "Justin E. Samuels",
+   "words": "God, no,",
+   "note": "Low-confidence words; possibly a name or something misheard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0aed37fb68",
+   "segment": 71,
+   "ms": 1487156,
+   "time": "00:24:47",
+   "speaker": "Justin E. Samuels",
+   "words": "Kenneth uh, gunpoint",
+   "note": "Likely 'held Ken at gunpoint'; unclear tokens.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b7773a98ef",
+   "segment": 55,
+   "ms": 1103880,
+   "time": "00:18:23",
+   "speaker": "Justin E. Samuels",
+   "words": "a Menu ATL",
+   "note": "Possibly a joke name like 'Menu(ATL)', a play on Render(ATL).",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dba19a46dd",
+   "segment": 79,
+   "ms": 1682780,
+   "time": "00:28:02",
+   "speaker": "Justin E. Samuels",
+   "words": "⟦Lapstrack's⟧ ⟦still⟧ up",
+   "note": "Unclear; possibly 'lineup's/abstracts posted' or similar.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fb8ff1c5ad",
+   "segment": 79,
+   "ms": 1682780,
+   "time": "00:28:02",
+   "speaker": "Justin E. Samuels",
+   "words": "React is only a ⟦a⟧ live ⟦Uh,⟧",
+   "note": "Likely 'a library', followed by a joke about it being a framework.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ed07523733",
+   "segment": 109,
+   "ms": 2188490,
+   "time": "00:36:28",
+   "speaker": "Justin E. Samuels",
+   "words": "⟦Gloria⟧ ⟦has⟧",
+   "note": "Unclear; possibly 'glory' or a different phrase.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "78ecb5419d",
+   "segment": 149,
+   "ms": 3119910,
+   "time": "00:51:59",
+   "speaker": "Justin E. Samuels",
+   "words": "Hat Go insult him.",
+   "note": "Likely 'Hack Sultan'; check whether 'him' was actually spoken.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0855f8516f",
+   "segment": 131,
+   "ms": 2511310,
+   "time": "00:41:51",
+   "speaker": "Justin E. Samuels",
+   "words": "Maris Acelis",
+   "note": "Founder of Technologists of Color; the name spelling is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "af0b674a62",
+   "segment": 131,
+   "ms": 2511310,
+   "time": "00:41:51",
+   "speaker": "Justin E. Samuels",
+   "words": "Agoodi Nation",
+   "note": "Joey's organisation; the name is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "be2671cf86",
+   "segment": 131,
+   "ms": 2511310,
+   "time": "00:41:51",
+   "speaker": "Justin E. Samuels",
+   "words": "Redrick Young",
+   "note": "CTO name has low confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7ad82a92f0",
+   "segment": 131,
+   "ms": 2548810,
+   "time": "00:42:28",
+   "speaker": "Justin E. Samuels",
+   "words": "Monet Applegum.",
+   "note": "CFO name has low confidence.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:54:37.576Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

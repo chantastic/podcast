@@ -1,0 +1,193 @@
+{
+ "stage": "B",
+ "slug": "78",
+ "version": 1,
+ "stageA": {
+  "providerId": "446aa74a-84c7-4812-a0d2-983ac4f935d8",
+  "fingerprint": "8b2d57b48f53fdc12443f4073dd4a8a7376bde2d53708bad3a31caa703f0051b",
+  "r2": "reactpodcast/transcripts/versions/78/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "4a18ea1e3b5a8fee2373dc59ad3afd78d0e911923c6629790d2f80d7f1f6d788",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Norma Miller",
+  "White Coat Captioning",
+  "Stenotype",
+  "Open Steno Project",
+  "Plover",
+  "The Curb-Cut Effect",
+  "Curb Cuts",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 78: Norma Miller on Captioning Tech\n\nEpisode notes:\nEvery few months, I like to explore professions that are adjacent to programming.\nToday we're exploring captioning and its impact on our industry.\nOur guide for this industry is the fabulously giften Norma Miller of White Coat Captioning.\nI was captivated by her work at last year's React Rally and wanted to share with you what I learned from her.\nHer company does primarily technical events, which gives her an interesting vantage point into tech conference culture.\nWe talk about typing in excess of 300 words a minute with 98% accuracy,\nThe $6000 keyboards that make it little easier,\nAnd the open source that powers it.\nI think you love this chat, as we learn how captioners are making our technical events more multi-cultural, accessible, and inclusive.\nFeaturing\nNorma Miller — Twitter , Website\nchantastic — Twitter , GitHub , Website\nJS and React\nDiscover the 5 overlooked JavaScript features that separate good and great React developers.\nLearn these 5 JavaScript patterns for React developers at jsandreact.com\nWhite Coat Captioning\nStenotype on Wikipedia\nChorded keyboard on Wikipedia\nOpen Steno Project — Bringing stenography to everyone\nPlover — 100% free, open source steno program\nCurb cut on Wikipedia\nThe Curb-Cut Effect on SSIR.org\nCurb Cuts on 99% Invisible\n\nDescription:\nEvery few months, I like to explore professions that are adjacent to programming.\nToday we're exploring captioning and its impact on our industry.\nOur guide for this industry is the fabulously giften Norma Miller of White Coat Captioning.\nI was captivated by her work at last year's React Rally and wanted to share with you what I learned from her.\nHer company does primarily technical events, which gives her an interesting vantage point into tech conference culture.\nWe talk about typing in excess of 300 words a minute with 98% accuracy,\nThe $6000 keyboards that make it little easier,\nAnd the open source that powers it.\nI think you love this chat, as we learn how captioners are making our technical events more multi-cultural, accessible, and inclusive.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19666,
+  "outputTokens": 1938,
+  "usd": 0.1174,
+  "basis": "observed (65 runs)"
+ },
+ "usage": {
+  "input": 27280,
+  "output": 1115,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1314,
+ "runMs": 24906,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "8ebfe93f-f1ba-4bed-b84b-655049d0c8bf",
+   "ms": 4813,
+   "usage": {
+    "input": 6758,
+    "output": 285,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "e78880bc-8b0d-4356-8dbf-637dc3b1bb9d",
+   "ms": 6184,
+   "usage": {
+    "input": 8028,
+    "output": 375,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "57a98770-94ed-4c64-ab71-c52062e932f0",
+   "ms": 1811,
+   "usage": {
+    "input": 7989,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "714b6997-d999-490a-ae2a-0603a6042a52",
+   "ms": 6519,
+   "usage": {
+    "input": 4505,
+    "output": 439,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 112,
+   "ms": 2901410,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is written lowercase in the seed list and notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 147,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "To find links for everything mentioned today, visit reactpodcast.com/78. And while you're there, check out jsandreact.com. Sign up and learn 5 JavaScript features and practices that get overlooked by most React developers. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1466850,
+   "speaker": "Norma Miller",
+   "old": "corded",
+   "new": "chorded",
+   "source": "notes",
+   "reason": "Steno machines are chorded keyboards, as the notes and segment 31 indicate; 'corded' is a mishearing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "2ed4d30d49",
+   "segment": 11,
+   "ms": 468890,
+   "time": "00:07:48",
+   "speaker": "Norma Miller",
+   "words": "from people say is what",
+   "note": "Low-confidence run; possibly 'people saying, what' or similar. Check audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "031e51c270",
+   "segment": 9,
+   "ms": 284137,
+   "time": "00:04:44",
+   "speaker": "Norma Miller",
+   "words": "generic counseling uh captioning",
+   "note": "'counseling' may be a slip or a misrecognition before 'captioning'. Verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "56ac5295a8",
+   "segment": 103,
+   "ms": 2764343,
+   "time": "00:46:04",
+   "speaker": "Norma Miller",
+   "words": "@WhiteCoatCaptioning,",
+   "note": "The speaker says the handle is spelled strangely (C-A-P-X-G), so the handle is probably @WhiteCoatCapxg, but this isn't confirmed by the seeds or notes.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:55:32.090Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

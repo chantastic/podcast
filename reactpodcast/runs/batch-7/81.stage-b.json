@@ -1,0 +1,291 @@
+{
+ "stage": "B",
+ "slug": "81",
+ "version": 1,
+ "stageA": {
+  "providerId": "021b31cf-4d1f-4240-bd67-5d79ebc73d8e",
+  "fingerprint": "d49e4e8e4ede9d61c5fbb2f7c6fee2e71a068086af384e8251e6696be23917db",
+  "r2": "reactpodcast/transcripts/versions/81/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "044275c5e4cd2067c2976d15dd51b227db1b8af5cb1d0bd5864f294f0c3af850",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Evan Bacon",
+  "Expo",
+  "ErrorRecovery",
+  "James Ide",
+  "Brent Vatne",
+  "React Native",
+  "Software Mansion",
+  "Nicolas Gallagher",
+  "Metro",
+  "Introducing Twitter Lite",
+  "Animated (React Native)",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 81: Evan Bacon on Expo and the Future of \"Build Once; Run Anywhere\"\n\nEpisode notes:\nToday we chat with Evan Bacon about Expo and delivering on the elusive promise of \"write once. run anywhere.\"\nFor the month of february, we're chatting exclusively with Reactathon speakers.\nYou can hear more from Evan on the topic of using Expo for universal React development this march.\nReactathon is a top React conference in the heart of San Francisco.\nEvan and I will be there, having a good time and happy to chat with you.\nGet a ticket at reactathon.com .\nFeaturing\nEvan Bacon — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nLife Size Lego Thor Build!\nExpo — The fastest way to build an app\n@expo/electron-adapter\n@expo/next-adapter\nPlatform Specific Code\nErrorRecovery\nCamera\nVideo\nJames Ide\nBrent Vatne\nReact Native\nSoftware Mansion\nReact Native for Web by Nicolas Gallagher\nStyleSheet.create\nreact-native-dom\nmicrosoft/react-native-windows — A framework for building native Windows apps with React\nMetro — 🚇 The JavaScript bundler for React Native\nIntroducing Twitter Lite on the Twitter engineering blog\nreact-native-web-hooks\nreact-spring\nAnimated (React Native)\nExpo Crossy Road source and site\nExpogram source and site\njest-expo\njest-expo-enzyme\njest-expo-puppeteer\nExpo on Twitter\n\nDescription:\nToday we chat with Evan Bacon about Expo and delivering on the illusive promise of \"write once. run anywhere.\"\nFor the month of february, we're chatting exclusively with Reactathon speakers.\nYou can hear more from Evan on the topic of using Expo for universal React development this march.\nReactathon is a top React conference in the heart of San Francisco.\nEvan and I will be there, having a good time and happy to chat with you.\nGet a ticket at [reactathon.com](",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21399,
+  "outputTokens": 2081,
+  "usd": 0.1272,
+  "basis": "observed (62 runs)"
+ },
+ "usage": {
+  "input": 29082,
+  "output": 1708,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1505,
+ "runMs": 31961,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "70d894af-870b-4fc5-a08b-8c4f25416eb6",
+   "ms": 9108,
+   "usage": {
+    "input": 8141,
+    "output": 602,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "44124cd9-09df-45b3-b029-a9f3df2bf40f",
+   "ms": 7433,
+   "usage": {
+    "input": 8189,
+    "output": 491,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "2b39c233-91ce-47fa-94cd-5abff35e1e58",
+   "ms": 8058,
+   "usage": {
+    "input": 9021,
+    "output": 554,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "e3343043-f561-44ad-89a3-b6dba4bb3dab",
+   "ms": 1910,
+   "usage": {
+    "input": 3731,
+    "output": 61,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 23,
+   "ms": 394084,
+   "speaker": "Evan Bacon",
+   "old": "Majera,",
+   "new": "Magiera,",
+   "source": "model-knowledge",
+   "reason": "Software Mansion's founder, who built React Native Android, is Krzysztof Magiera.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 37,
+   "replaced": [
+    "Majera,"
+   ],
+   "tokens": [
+    "Magiera,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Hmm, I don't know. Uh, maybe 15 people. And then we contract with uh Software Mansion, which is an incredible React Native uh consultant firm out of Krakow, Poland. Uh, the guy who runs Software Mansion, Krzysztof Majera, made React Android. So like React Native used to work only on iOS, and then he added Android support at Facebook. And so now they make like tons of great stuff. And uh a lot of like- there are a bunch of people at Software Mansion who just work full-time on Expo. So we got a few people over there, and then we've got a bunch of people in Palo Alto, and there's a lot of remote workers. So like uh Brent Vatne, who lives in Vancouver, and uh Villa, who lives in Finland, and lots of people.",
+   "overCorrection": {
+    "oldWords": [
+     "Majera,"
+    ],
+    "newWords": [
+     "Magiera,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 61,
+   "ms": 1397079,
+   "speaker": "Evan Bacon",
+   "old": "Reimer,",
+   "new": "Riemer,",
+   "source": "model-knowledge",
+   "reason": "React Native DOM was created by Vincent Riemer.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 37,
+   "replaced": [
+    "Reimer,"
+   ],
+   "tokens": [
+    "Riemer,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, well, so I think running web with React Native, there are like two really good options. Uh, one was React Native Web by Nick, and then the other was uh React Native DOM by uh Vincent Reimer, who's uh super awesome, lives in the Bay Area. He's actually also works at Facebook now. Um, and so we were kind of going back and forth on those two choices, and I think we just kind of landed on React Native Web. Uh, it's a very proven technology and it's, it's very well baked out. Like, React Native DOM is very promising and it has a lot of interesting implementations in it, uh, but it- there's just so much more to do with it. And so, uh, we kind of went with React Native Web. And even when we went with it like a year ago, there's still been so much to do to get it to a place where it feels like you can just use it in co-op with React Native for mobile.",
+   "overCorrection": {
+    "oldWords": [
+     "Reimer,"
+    ],
+    "newWords": [
+     "Riemer,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 2213980,
+   "speaker": "Evan Bacon",
+   "old": "Vue",
+   "new": "View",
+   "source": "model-knowledge",
+   "reason": "Refers to the React Native View component alongside StyleSheet, not the Vue framework.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 151,
+   "replaced": [
+    "Vue"
+   ],
+   "tokens": [
+    "View"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Uh, so I think like right now there's still some thought to be done around making it like perfect. It's pretty, it's pretty good right now. But I think, uh, I think like what the the perfect implementation would look like is you can install React Native and then get like maybe just the view or just stylesheet part, uh, because obviously if you have 2 or more, now they're reusing stuff. Uh, currently, if you, uh, download React Native Web and you don't use any of it, uh, it'll tree shake out all of it. If you use one part of it, it'll tree shake out most of it, right? Uh, so if you were to, for instance, yarn and yarn add expo-camera and download that, it will expect React Native Web and React DOM to be there, right? And if, uh, if you use it, then it's just using Vue and stylesheet, so then it will remove everything. It'll remove like text and image and all the other stuff that uh you're not using from React Native Web. So then you have this uh universal camera element, uh which then you can just use in web and you don't need to use anywhere else. Uh I think like we'll see this work a lot better with things like React Native Gesture Handler, which I've been working on, uh because you'll be able to just install it as a gesture library. In fact, actually a great example of this is uh React Spring, because React Spring- I don't know if you're familiar with that package.",
+   "overCorrection": {
+    "oldWords": [
+     "Vue"
+    ],
+    "newWords": [
+     "View"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 23,
+   "ms": 378770,
+   "speaker": "Evan Bacon",
+   "old": "Villa,",
+   "new": "Ville,",
+   "source": "model-knowledge",
+   "reason": "This is likely Expo's Finland-based engineer Ville Immonen, and the recogniser flagged the word as low-confidence.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 0,
+   "segment": 31,
+   "ms": 703830,
+   "speaker": "Evan Bacon",
+   "old": "pattern,",
+   "new": "platform,",
+   "source": "model-knowledge",
+   "reason": "This is a low-confidence word, and the context (\"available on a certain platform\") makes \"platform\" clear.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "5be11cfd2e",
+   "segment": 52,
+   "ms": 1168190,
+   "time": "00:19:28",
+   "speaker": "chantastic",
+   "words": "stylesheet create function",
+   "note": "Likely refers to StyleSheet.create from the notes; left as spoken since it is two words.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dc40a51072",
+   "segment": 69,
+   "ms": 1669860,
+   "time": "00:27:49",
+   "speaker": "Evan Bacon",
+   "words": "npx expo adapter",
+   "note": "Exact command name unclear; the notes mention @expo/next-adapter and @expo/electron-adapter.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d8c7148040",
+   "segment": 85,
+   "ms": 2308890,
+   "time": "00:38:28",
+   "speaker": "Evan Bacon",
+   "words": "expo/matchmedia",
+   "note": "Likely the package @expo/match-media; check how it was said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4e38d1904f",
+   "segment": 96,
+   "ms": 2756190,
+   "time": "00:45:56",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; verify spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:52:04.644Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

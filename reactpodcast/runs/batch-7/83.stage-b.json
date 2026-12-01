@@ -1,0 +1,311 @@
+{
+ "stage": "B",
+ "slug": "83",
+ "version": 1,
+ "stageA": {
+  "providerId": "111902a4-188e-4306-a201-299c02107c3e",
+  "fingerprint": "0dda7907d4666e9064c0c281fa80cb28fc57c2dca5d0f5a0390acca0d38fe982",
+  "r2": "reactpodcast/transcripts/versions/83/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "e34b9dfa6352f004dd25bebcbf70615c7f4d04454e8fd3f05e488874d4a8ff83",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "David Khourshid",
+  "CodePen",
+  "XState",
+  "XState Docs",
+  "XState Visualizer",
+  "Redux",
+  "Ian Horrocks",
+  "Erik Mogensen",
+  "RxJS",
+  "Lodash",
+  "React Context",
+  "RxJS Observable",
+  "Dan Abramov",
+  "Actor Model",
+  "On GitHub",
+  "On NPM",
+  "Given-When-Then",
+  "Adobe Xd",
+  "Sketch",
+  "Sunil Pai",
+  "inVision",
+  "Subform",
+  "Storybook",
+  "useState",
+  "useReducer",
+  "useMachine",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 83: David Khourshid on XState, Statecharts, and the Future of Designer—Coder Collaboration\n\nEpisode notes:\nDavid Khourshid is the man bringing statecharts to the frontend.\nWe talk about XState, model-based testing with xstate-test, and the future designer/coder integration\nFor the month of february, we're chatting exclusively with Reactathon speakers.\nYou can hear more from David on the topic state-charts for UI development this march.\nReactathon is a top React conference in the heart of San Francisco.\nDavid and I will be there, chewing people's ears off about better designer tooling.\nGet a ticket at reactathon.com.\nFeaturing\nDavid Khourshid — Twitter , GitHub , CodePen\nchantastic — Twitter , GitHub , Website\nLinks\nXState\nXState Docs\nXState Visualizer\nRedux\nConstructing the User Interface with Statecharts by Ian Horrocks on Amazon\nStatecharts: A Visual Formalism for Complex Systems by David Harel\nWelcome to the world of Statecharts by Erik Mogensen\nRxJS\nLodash\nFinite-state machine on Wikipedia\nState diagram on Wikipedia\nSCXML — State Chart XML on Wikipedia\nmukeshsoni/statechart-calculator\nA javascript calculator built with XState and Vue — built on the statechart above\nReact Context\nRxJS Observable\nConcurrent computing on Wikipedia\nCooperative multitasking on Wikipedia\nScreen tearing on Wikipedia\nDeterministic system on Wikipedia\nBeyond React 16 | JSConf Iceland by Dan Abramov\nActor Model on Wikipedia\nuse-subscription\nOn GitHub\nOn NPM\nWrite Fewer Tests! From Automation to Autogeneration — David's announcement of Xstate/test at React Rally 2019\nModel-based testing\n@xstate/test\nxstate-test-demo\nGiven-When-Then on Wikipedia\nCucumber syntax on Wikipedia\nAdobe Xd\nSketch\nSunil Pai on Twitter\ninVision\nFramer\nSketch.systems\nSubform\nStorybook\nuseState\nuseReducer\nuseMachine from @xstate/react\nkeyframers\n@shshaw\n\nDescription:\nDavid Khourshid is the man bringing statecharts to the frontend.\nWe talk about XState, model-based testing with xstate-test, and the future designer/coder integration\nFor the month of february, we're chatting exclusively with Reactathon speakers.\nYou can hear more from David on the topic state-charts for UI development this march.\nReactathon is a top React conference in the heart of San Francisco.\nDavid and I will be there, chewing people's ears off about better designer tooling.\nGet a ticket at reactathon.com.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21174,
+  "outputTokens": 2073,
+  "usd": 0.1262,
+  "basis": "observed (60 runs)"
+ },
+ "usage": {
+  "input": 28002,
+  "output": 1639,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1448,
+ "runMs": 31284,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "a3ceee5c-bae7-4e6d-8937-d4e6b8ab653e",
+   "ms": 5294,
+   "usage": {
+    "input": 7292,
+    "output": 339,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "aedfc8a0-83a2-4f2f-a86d-97c08b91085f",
+   "ms": 5741,
+   "usage": {
+    "input": 7692,
+    "output": 337,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "14eae8d2-f79d-4aed-83d2-f1eac7f280f2",
+   "ms": 7576,
+   "usage": {
+    "input": 7826,
+    "output": 529,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "42abe93f-a422-49cc-bdc5-ed45371a3912",
+   "ms": 6981,
+   "usage": {
+    "input": 5192,
+    "output": 434,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 5,
+   "ms": 158111,
+   "speaker": "David Khourshid",
+   "old": "David Harrell.",
+   "new": "David Harel.",
+   "source": "notes",
+   "reason": "Statecharts creator is David Harel per episode notes.",
+   "confidence": 0.93,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 51,
+   "replaced": [
+    "David",
+    "Harrell."
+   ],
+   "tokens": [
+    "David",
+    "Harel."
+   ],
+   "segmentBefore": "Well, that's a good point. In fact, I'm not even the first person to talk about statecharts and user interfaces, there's this book by Ian Horrocks called uh Constructing the User Interface with Statecharts, which was written way back in 1998 or 1999. And statecharts themselves were created in 1989 by David Harrell. And uh in fact, I watched a talk a while ago by Erik Mogensen who talked about this idea of using statecharts and user interfaces. And that was back in the um early 2000s or 2010 or 2014 or something like that. And uh he actually created this resource called The World of Statecharts, and uh it it just includes so much useful information about why you should use statecharts and the basics of all of these different terms that were introduced by David Harold in 1989. But getting back to the original question, why now? I think We've been lost for a while, and not just us in the web development world, but also in the mobile development world and also other areas of tech, just thinking about how should we manage states. And so instead of having a solid foundation and a, uh, like a guiding points for how we should manage state, instead we develop these nice developer APIs where it's like, hey, I made it really nice for you to mutate or really nice for you to send some sort of action that lets you change state wherever you want. Or you could put all of your state in this global store and you could time travel because, well, actually, I don't know, I don't know many people who actually do time travel debugging regularly, but, and, and so a lot of people have started off with this and used, um, tools. I, I'm not gonna mention them because I don't want to, you know, talk negatively or be biased against any sorts of tools, but these tools that uh, that seemed like a good idea at the time, but then they gradually learned that as their app became more complex, state became harder to manage. And that's why instead of coming up with these innovative new ideas for how should we manage state, I decided, you know what, let's look at what people have done years and years ago and let's look at whether what other areas of technology have, um, have discovered, such as game programming and stuff like that. And the, the answer sort of lies in this events-based way of thinking, where you have these finite states that change and transition based on these events. And so you could sort of think of everything as just events that happen, and that really simplifies the mental model.",
+   "overCorrection": {
+    "oldWords": [
+     "Harrell."
+    ],
+    "newWords": [
+     "Harel."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 5,
+   "ms": 189649,
+   "speaker": "David Khourshid",
+   "old": "David Harold",
+   "new": "David Harel",
+   "source": "notes",
+   "reason": "Statecharts creator is David Harel per episode notes.",
+   "confidence": 0.92,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 136,
+   "replaced": [
+    "David",
+    "Harold"
+   ],
+   "tokens": [
+    "David",
+    "Harel"
+   ],
+   "segmentBefore": "Well, that's a good point. In fact, I'm not even the first person to talk about statecharts and user interfaces, there's this book by Ian Horrocks called uh Constructing the User Interface with Statecharts, which was written way back in 1998 or 1999. And statecharts themselves were created in 1989 by David Harel. And uh in fact, I watched a talk a while ago by Erik Mogensen who talked about this idea of using statecharts and user interfaces. And that was back in the um early 2000s or 2010 or 2014 or something like that. And uh he actually created this resource called The World of Statecharts, and uh it it just includes so much useful information about why you should use statecharts and the basics of all of these different terms that were introduced by David Harold in 1989. But getting back to the original question, why now? I think We've been lost for a while, and not just us in the web development world, but also in the mobile development world and also other areas of tech, just thinking about how should we manage states. And so instead of having a solid foundation and a, uh, like a guiding points for how we should manage state, instead we develop these nice developer APIs where it's like, hey, I made it really nice for you to mutate or really nice for you to send some sort of action that lets you change state wherever you want. Or you could put all of your state in this global store and you could time travel because, well, actually, I don't know, I don't know many people who actually do time travel debugging regularly, but, and, and so a lot of people have started off with this and used, um, tools. I, I'm not gonna mention them because I don't want to, you know, talk negatively or be biased against any sorts of tools, but these tools that uh, that seemed like a good idea at the time, but then they gradually learned that as their app became more complex, state became harder to manage. And that's why instead of coming up with these innovative new ideas for how should we manage state, I decided, you know what, let's look at what people have done years and years ago and let's look at whether what other areas of technology have, um, have discovered, such as game programming and stuff like that. And the, the answer sort of lies in this events-based way of thinking, where you have these finite states that change and transition based on these events. And so you could sort of think of everything as just events that happen, and that really simplifies the mental model.",
+   "overCorrection": {
+    "oldWords": [
+     "Harold"
+    ],
+    "newWords": [
+     "Harel"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 67,
+   "ms": 2318604,
+   "speaker": "David Khourshid",
+   "old": "Lina,",
+   "new": "Lynagh,",
+   "source": "model-knowledge",
+   "reason": "Subform and Sketch.systems were made by Kevin Lynagh; the surname was misrecognised.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 339,
+   "replaced": [
+    "Lina,"
+   ],
+   "tokens": [
+    "Lynagh,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Um, and, and it's all these, it's like, it's like the same way that you would code a React app, but harder because now you have to learn their visual tool for doing so. And then I'm like, well, does it generate code? They say yes. And then I say, can I edit the code? And they say, yeah, you probably shouldn't touch the code. I'm like, well then what's the point? So, um, one of the biggest things that I see all of these design tools have in common is it's all about what a component looks like, just period. Not at what can you do with the component, like what, what does the component look like in different states? How can the component transition between states? So what I'd like to see is a design tool that even allows us to say, hey, I want to create a login page, or I want to create a form wizard. And I, besides just designing it, I want to really visualize how the user could go from step to step. So for a login page, I want to see, here's it in the error state for each of the fields. Here's a loading page, and here's a logged in page or a logged out page or a forgot password page. And I want to see how all of those connect together because that is so much more important than just providing a visual way to code your React components, which again misses the point entirely. So, so yeah, um, there's- there are a few tools that sort of head in that direction. Uh, Adobe XD, you mentioned, is one, inVision app, um, Framer to an extent, even though it's more of a prototyping tool. In fact, all those- all these tools are sort of prototyping tools. One of my favorites that's come up in the last couple years is called Sketch.systems, which is actually based entirely on state charts as well. And it's really cool. It's made by Kevin Lina, who made Subform, which is a, another design tool. I'm not sure if it's still a, uh, a, an available commercial product, but, uh, yeah, what you do is instead of describing how everything looks, you describe how everything flows together in certain states, and then you could prototype it using jQuery or just HTML, CSS, whatever, and just create these, these visuals that let designers, other developers play around and get a feel how the app is supposed to behave. So not just how the app's supposed to look, but how it's supposed to behave. And I think that's a key thing that design tools are missing.",
+   "overCorrection": {
+    "oldWords": [
+     "Lina,"
+    ],
+    "newWords": [
+     "Lynagh,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 88,
+   "ms": 2961180,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase as 'chantastic'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 122,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "For links and show notes, visit reactpodcast.com/83. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Michael Delport. It was produced by Michael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "a9b06dc2b6",
+   "segment": 23,
+   "ms": 784033,
+   "time": "00:13:04",
+   "speaker": "David Khourshid",
+   "words": "3++ plus 0,",
+   "note": "Low-confidence calculator key sequence; unclear what was actually said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1ded567d10",
+   "segment": 33,
+   "ms": 1181346,
+   "time": "00:19:41",
+   "speaker": "David Khourshid",
+   "words": "ObservableObjects",
+   "note": "Low-confidence merged token; likely 'observables' or 'Observable objects' — verify against audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "97dc582e1f",
+   "segment": 29,
+   "ms": 962269,
+   "time": "00:16:02",
+   "speaker": "David Khourshid",
+   "words": "themselves saying the docs",
+   "note": "Possibly 'say in the docs'; the word count differs, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7003b4479b",
+   "segment": 55,
+   "ms": 1895656,
+   "time": "00:31:35",
+   "speaker": "David Khourshid",
+   "words": "you've written somewhere.",
+   "note": "Low-confidence word; probably 'some' or 'some, right' — check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "620acb84d2",
+   "segment": 88,
+   "ms": 2948333,
+   "time": "00:49:08",
+   "speaker": "chantastic",
+   "words": "Michael Delport",
+   "note": "The first name is low-confidence. Check the editor's name; the producer credit later in the segment also says Michael Delport.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:50:13.409Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

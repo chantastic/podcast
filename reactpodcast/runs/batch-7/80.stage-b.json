@@ -1,0 +1,283 @@
+{
+ "stage": "B",
+ "slug": "80",
+ "version": 1,
+ "stageA": {
+  "providerId": "03669462-151e-475a-b996-4b05fa51afe2",
+  "fingerprint": "b6c4da380cd20f7f42f70902d39ec6913ead3fa0f6882e7cab93a0a8d034b01a",
+  "r2": "reactpodcast/transcripts/versions/80/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "9f27faa0e7bf3a10d8ebaceb82cddc826f20ff67d3180d50a6ae87eec281659a",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Daria Caraway",
+  "PropTypes",
+  "TypeScript",
+  "Partial",
+  "Unkown",
+  "Declaration Files",
+  "WebStorm",
+  "CoffeeScript",
+  "DefinitelyTyped",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 80: Daria Caraway on Building Considerate React Component APIs with TypeScript\n\nEpisode notes:\nToday we chat with Daria Caraway and learn how to build considerate React components with TypeScript.\nFor the month of february, we're chatting exclusively with Reactathon speakers.\nYou can hear more from Daria on this topic of developing considerate React components on the Reactathon this march.\nReactathon is a top React conference in the heart of San Francisco.\nDaria and I will be there, high-fiving people and having a good time.\nGet a ticket at reactathon.com .\nFeaturing\nDaria Caraway — Twitter , Website\nchantastic — Twitter , GitHub , Website\nLinks\nworkday\nPropTypes\nTypeScript\nInterfaces\nUtility Types\nPartial\nPick\nAny\nUnkown\nDeclaration Files\nflow\nVisual Studio Code\nWebStorm\nCoffeeScript\nDefinitelyTyped\nHow to Have an Amicable Breakup With A JavaScript Library | Daria Caraway | CascadiaJS 2019 on YouTube\nIntergration\nBabel: @babel/preset-typescript\nWebpack: ts-loader\nReact & Webpack guide\nForking vs Spooning — A snippet from Jafar Husain's React.js Conf 2015 talk Beyond the DOM: How Netflix plans to enhance your television experience\n\nDescription:\nToday we chat with Daria Caraway and learn how to build considerate React components with TypeScript.\nFor the month of february, we're chatting exclusively with Reactathon speakers.\nYou can hear more from Daria on this topic of developing considerate React components on the Reactathon this march.\nReactathon is a top React conference in the heart of San Francisco.\nDaria and I will be there, high-fiving people and having a good time.\nGet a ticket at reactathon.com.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21698,
+  "outputTokens": 2107,
+  "usd": 0.1289,
+  "basis": "observed (63 runs)"
+ },
+ "usage": {
+  "input": 28309,
+  "output": 2205,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1573,
+ "runMs": 37847,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "a5d1a3e1-dc44-4c5b-b1cf-7854affb78a5",
+   "ms": 5718,
+   "usage": {
+    "input": 7199,
+    "output": 313,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "f6e58a80-43fb-411a-bc09-49bf04a85913",
+   "ms": 13925,
+   "usage": {
+    "input": 8115,
+    "output": 1054,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "ce1becb0-b442-44d1-b410-9ad3d756e8c5",
+   "ms": 7498,
+   "usage": {
+    "input": 8292,
+    "output": 493,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "fe5453f9-ef61-4f73-a2f9-b4e07ba52d97",
+   "ms": 5381,
+   "usage": {
+    "input": 4703,
+    "output": 345,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 83,
+   "ms": 2392040,
+   "speaker": "Daria Caraway",
+   "old": "consider it React",
+   "new": "considerate React",
+   "source": "notes",
+   "reason": "The talk title in the notes is 'Considerate React Component APIs', and the recogniser split 'considerate' into two low-confidence words.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 197,
+   "replaced": [
+    "consider",
+    "it",
+    "React"
+   ],
+   "tokens": [
+    "considerate",
+    "React"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, I think so. It, uh, I think at the end of my talk, it's- I say that it makes the breakups less painful or something like it. It really does free you, um, and it decouples like the library's opinions from what you want it to be. Not only are you free to change the library at will, but if they're using like like um an input pattern for their props that you're not using throughout the rest of your code, it can be really sporadic to be using that in your code because you're using this third-party library that's like dictating how you pass data into the component. And when you create this wrapper, like you can unify all of your components third-party or internally to have a similar a similar interface. Um that's actually kind of where my talk for Reactathon came from is I I had this talk about how you can build these wrapper components to protect you from JavaScript library breakups, but how can we on the other side of that author those wrapper component interfaces in a way that is useful for everyone? So that's kind of where the the consider it React component APIs talk came from.",
+   "overCorrection": {
+    "oldWords": [
+     "React"
+    ],
+    "newWords": [
+     "considerate",
+     "React"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 42,
+   "ms": 1080160,
+   "speaker": "chantastic",
+   "old": "Unkown",
+   "new": "unknown",
+   "source": "model-knowledge",
+   "reason": "The TypeScript type is spelled 'unknown'; 'Unkown' is a typo carried over from the notes.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1086020,
+   "speaker": "Daria Caraway",
+   "old": "Unkown is",
+   "new": "Unknown is",
+   "source": "model-knowledge",
+   "reason": "The TypeScript type is spelled 'unknown'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1086020,
+   "speaker": "Daria Caraway",
+   "old": "Unkown properties can",
+   "new": "unknown properties can",
+   "source": "model-knowledge",
+   "reason": "The TypeScript type is spelled 'unknown'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1086020,
+   "speaker": "Daria Caraway",
+   "old": "other Unkown",
+   "new": "other unknown",
+   "source": "model-knowledge",
+   "reason": "The TypeScript type is spelled 'unknown'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 55,
+   "ms": 1317392,
+   "speaker": "Daria Caraway",
+   "old": "type language",
+   "new": "typed language",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; 'strictly typed language' is the clear intended phrase.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "0f007ac948",
+   "segment": 58,
+   "ms": 1406430,
+   "time": "00:23:26",
+   "speaker": "chantastic",
+   "words": "start progressively adding some React",
+   "note": "Context suggests 'adding some TypeScript'; could be a speaker slip or a mishearing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1a0c5e21d6",
+   "segment": 39,
+   "ms": 994140,
+   "time": "00:16:34",
+   "speaker": "Daria Caraway",
+   "words": "a tool-driven towards humans",
+   "note": "Possibly 'a tool geared towards humans'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f967bde2f2",
+   "segment": 77,
+   "ms": 2173080,
+   "time": "00:36:13",
+   "speaker": "Daria Caraway",
+   "words": "CanvasKit",
+   "note": "Workday's design system is usually written 'Canvas Kit'. It is left unchanged because splitting it would alter the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "194b10c1e0",
+   "segment": 95,
+   "ms": 2651044,
+   "time": "00:44:11",
+   "speaker": "Daria Caraway",
+   "words": "Storyboard",
+   "note": "Likely refers to Storybook (popular React component isolation tool); unclear whether the speaker said Storyboard or the recogniser misheard it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "355f3f0435",
+   "segment": 110,
+   "ms": 2927050,
+   "time": "00:48:47",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling not confirmed by seeds or notes; verify.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:53:10.839Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

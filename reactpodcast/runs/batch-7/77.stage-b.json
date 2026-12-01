@@ -1,0 +1,414 @@
+{
+ "stage": "B",
+ "slug": "77",
+ "version": 1,
+ "stageA": {
+  "providerId": "ab7f0a36-a3ab-482a-aa4b-d9b284fbaabc",
+  "fingerprint": "b44d2021f29d2a9e453053a39889d6585fbad741d9c020d0fec00cc4a5ec0076",
+  "r2": "reactpodcast/transcripts/versions/77/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "f83e5ea317c07d711bc34de258df4cf3151730cebeaaf6b4f4471070d91fd9df",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Lee Byron",
+  "Tim Berners-Lee",
+  "Vaporwave",
+  "JSX",
+  "Robinhood",
+  "GraphQL Foundation",
+  "GraphQL",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JavaScript",
+  "TypeScript",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 77: Lee Byron — From PHP to React and GraphQL\n\nEpisode notes:\nWe're kicking off a new decade by going back in time time to 1999, just 10 years after the birth of the internet.\nOur guest today is Lee Byron.\nHe takes us on a tour of the early web and personal home pages.\nAnd connects the dots between PHP and technologies like React and GraphQL.\nHis work — inside Facebook during a critical pivot to mobile — provides a unique vantage point on the progress of web technologies over the past 20 years.\nFeaturing\nLee Byron — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nJS and React\nDiscover the 5 overlooked JavaScript features that separate good and great React developers.\nLearn these 5 JavaScript patterns for React developers at jsandreact.com\nLinks\nLet's Program Like It's 1999 | Lee Byron — from React Conf 2019\nLinks (web browser) on Wikipedia\nPHP on Wikipedia\nLAMP stack on Wikipedia\nTim Berners-Lee on w3.org\n30 years on, what’s next #ForTheWeb? on webfoundation.org\nmyspace\nInternet: A First Discovery Book Hoodie\nVaporwave on Wikipedia\nHack/XHP\nJSX\nSource-to-source compiler on Wikipedia\nTom Occhino and Jordan Walke: JS Apps at Facebook — React and JSX's public announcement at JSConf US 2013\nPete Hunt: React: Rethinking best practices — defending JSX at JSConf EU\nGraphQL: The Documentary — by Honeypot on YouTube\nhoneypot.originals on YouTube\ngraphql.org\nrelay.dev\ngraphql/graphql-js\ngraphql-ruby.org\nreactjs/react-rails\n64: Chris Toomey on TypeScript, GraphQL, and Product Thinking — on React Podcast\nRobinhood — commission-free investing\nRobinhood careers\nGraphQL Foundation\nThe Linux Foundation — Supporting Open Source Ecosystems\nGraphQL org on GitHub\n\nDescription:\nWe're kicking off a new decade by going back in time time to 1999, just 10 years after the birth of the internet.\nOur guest today is Lee Byron.\nHe takes us on a tour of the early web and personal home pages.\nAnd connects the dots between PHP and technologies like React and GraphQL.\nHis work — inside Facebook during a critical pivot to mobile — provides a unique vantage point on the progress of web technologies over the past 20 years.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 28933,
+  "outputTokens": 2836,
+  "usd": 0.1725,
+  "basis": "observed (66 runs)"
+ },
+ "usage": {
+  "input": 39845,
+  "output": 2924,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2179,
+ "runMs": 48537,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "f89beeb9-d587-4fd1-abd7-43bff672ee17",
+   "ms": 6554,
+   "usage": {
+    "input": 7715,
+    "output": 400,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "c164228a-dab0-4d52-baeb-17ad2c76a79e",
+   "ms": 8763,
+   "usage": {
+    "input": 8578,
+    "output": 630,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "0e5309c5-f2fb-425c-95ed-4ee29c1eb012",
+   "ms": 9654,
+   "usage": {
+    "input": 8359,
+    "output": 653,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "43b4f245-7b2d-4209-9343-f6710a10ad6a",
+   "ms": 7395,
+   "usage": {
+    "input": 9746,
+    "output": 498,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 4,
+   "requestId": "cc6e03cb-b016-4aa3-8417-236733a69516",
+   "ms": 10213,
+   "usage": {
+    "input": 5447,
+    "output": 743,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 9,
+   "ms": 254889,
+   "speaker": "Lee Byron",
+   "old": "Lynx browser",
+   "new": "Links browser",
+   "source": "notes",
+   "reason": "The episode notes link to the Links (web browser) article, so the browser named here is Links, not Lynx.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 276,
+   "replaced": [
+    "Lynx",
+    "browser"
+   ],
+   "tokens": [
+    "Links",
+    "browser"
+   ],
+   "segmentBefore": "Yeah, yeah. This is a talk where I have multiple slides where I say, today we're gonna talk about, and I like just then completely changed the, the topic of the talk. So it's a little, it's a little sporadic, uh, in that way. Uh, I think my like short sum up of it, it's, it's my love letter to PHP. I feel like PHP gets a lot of hate, and yeah, there's plenty to hate. I mean, it's a, it's a quirky language for sure, and the standard library is like totally inconsistent. Yeah, yeah, yeah, we can all complain about PHP, uh, but PHP was also kind of amazing. Like, yes, it showed up at a time when the web was in its infancy and was still kind of more like a project for, for nerds like us to do cool stuff on, to like show each other that we could do cool stuff and not quite yet a thing that like businesses are building on top of. Uh, and PHP showed up at that moment and it kind of like, it was the first language built for the web and it just, it kind of set the stage. Like it, it framed up the mental model for how we've done everything ever since then. And I don't know, I feel like there's- I get two kinds of reactions from this talk. For people who are, uh, my age, you know, if they're over 30, then it's, uh, oh wow, uh, thanks for the nostalgia trip. I remember like the dial-up modem and oh, I remember learning CSS1 and like, I remember like the Lynx browser or like when Firefox first came out. And this whole, just like, it was a little bit of a, you know, nostalgia trip through all of these like things that we had gone through as a really early web developer community. Uh, and then the completely opposite reaction I get from, from people who are, you know, younger or newer to the industry. Uh, and there it's like, hey, I, I learned React in college. I graduated, I got a job doing React and like, I never stopped to think where'd this stuff come from. They just kind of assume that, oh, there was some smart person who figured out React and then like, now we all use it. No, it's like each, each step, you, you can only understand each step with the context of what was happening in that moment. And so, you know, I kind of wanted to unwind a little bit and talk- start all the way back 20 years ago. What, what were the original tools like? And then just, you know, I spent 10 years at Facebook and Facebook used PHP and Facebook started with the LAMP stack and MySQL and it, it very much started in exactly that set of tools. And so I kind of got to have a front row seat for this technology evolution of like bump into a problem. What are you gonna do? Here's a crazy thing that might work. Oh, kind of works. Cool. What can we learn from that? All right, here's the next problem we bump into. And like when I was in it and like seeing it, I didn't, I didn't really appreciate what pieces were kind of incremental, what pieces were huge leap forwards, what, what pieces were actually just taking a 20-year-old idea and reapplying it. And, uh, only kind of now with the benefit of hindsight have I been able to kind of stitch together a story for how all of these things are interconnected and, and help kind of understand why we build stuff the way we build today. Um, so it was, it was, it was really fun to assemble a talk. I feel like I'll never, I'll never assemble something quite as like nice as this one. It's like little bites of everything that I've done in the last 10 years.",
+   "overCorrection": {
+    "oldWords": [
+     "Lynx"
+    ],
+    "newWords": [
+     "Links"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 35,
+   "ms": 1253358,
+   "speaker": "Lee Byron",
+   "old": "Averdat,",
+   "new": "Laverdet,",
+   "source": "model-knowledge",
+   "reason": "XHP co-creator at Facebook is Marcel Laverdet; recogniser misheard the surname.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 100,
+   "replaced": [
+    "Averdat,"
+   ],
+   "tokens": [
+    "Laverdet,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "But like, you could look at the code and know exactly what was going on. Yes. And, and like, the same is true if you look at like these old, like, you know, Ruby on Rails apps where they use ERB and you just like, you see HTML with the template literals. Like, why is it that we're so attracted to the template language? And it's like, because it's easy to read, because it's easy to look at the code really quickly and understand what's going on. So, um, these couple super smart engineers at Facebook, Evan Priestley and Marcel Averdat, were working on this- it was called the Facebook Lite site. It was like this technical rewrite project, and XHP was one of the things that came out of it. And actually, like, vividly remember now, uh, attending a tech talk, internal tech talk at Facebook, where Marcel was talking about XHP and explaining what it was. And it was like kind of like as the Lite site project was like not gonna pan out, and they were like rescue boating all the technologies that they had built. So he was explaining XHP, and I was looking, I was like This is crazy. And I was like, ask the question. I was like, you know, raise my hands like, hey, so, uh, uh, what's the performance implications of this? You know, it's like, seems like some, it might have some overhead. Marcel was like, yeah, it's probably 100 to 1,000 times slower.",
+   "overCorrection": {
+    "oldWords": [
+     "Averdat,"
+    ],
+    "newWords": [
+     "Laverdet,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 39,
+   "ms": 1358073,
+   "speaker": "Lee Byron",
+   "old": "XAPI",
+   "new": "XHP",
+   "source": "model-knowledge",
+   "reason": "The technology under discussion is XHP, misheard as XAPI.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 177,
+   "replaced": [
+    "XAPI"
+   ],
+   "tokens": [
+    "XHP"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "And so it's like, Uh, I realized that I was going through my own mini moment of this, like, this just sounds kind of nuts. Like, how do you just straight up change the syntax of your programming language? Like, this is crazy. And, uh, you know, we were just like throwing out and like the whole audience for this tech talk was like kind of not digging it. They're like, I don't know, like, is this gonna- does this make it so that we can never use the PHP other, like the PHP compiler is like, does that have to change? Like, People just had a lot of like very skeptical questions, but you know, people kind of like, okay, I, I guess I can kind of see why this could be good. And we started using it. And I think the kicker was really that, uh, we had this team at Facebook called UIE, User Interface Engineering, sort of the like precursor to the, the front-end engineering teams at Facebook. Uh, and they just saw XAPI and were like, oh, this is like a no-brainer. Yes, absolutely. We need this. Cause they just spent all this time building up this UI component framework. And like, you know, new a PHP class and you call these methods. It was just obvious that it was just like not great code to look at. So they took one look at XHP and they had like kind of crawled through the LiteSite codebase and looked at what real product code that had been built for this sort of like experimental rebuild of Facebook had looked like. And they're like, oh wow, this is just so obviously better that, um, once that team grabbed onto it, It's like, okay, the UI engineering team is grabbed onto to to XHP. Um, therefore everyone just kind of has to follow on. Like they, they were the tip of the spear. They led the effort. Interesting. And it didn't take long, like within months it was obvious that it just like, it solved the security problems by escaping stuff in the right way. It created a super clean abstraction where you could just say like, oh yeah, I just want to, I, I just want a button component. And you didn't have to think like what's going on under the hood there. And it's like. All, all kinds of stuff. Like it's not a template, like it's composing stuff. It's doing like, oh, if that button is in the context of a form, if it's a submit button, then, oh, then it's this thing. And it's an, oh, it's nested under a form in which case it does like this form action. It's like, it just did all that for you. And it was amazing. So fast forwarding then, like when we were working on React and people were assembling this stuff and Jordan had this like crazy, you know, like JavaScript DSL that he had put together where you could like kind of describe HTML elements. People look at it, it's like, yeah, that's all right. But like, what if we had XHP for JavaScript? Yeah. And he was like, I don't know if that's a great idea. And then someone kind of like prototyped it, hacked it up, and it like made one of these like transform things. The first version was like regular expression-based. It kind of didn't work. And then like later someone made like a, a decent good one that was like, uh, actually, you know, like a parser and made it AST, did a source-to-source transform and everything. Uh, and it was working pretty well. Like, we're starting to write React code with JSX. Like, oh yeah, oh yeah, yeah.",
+   "overCorrection": {
+    "oldWords": [
+     "XAPI"
+    ],
+    "newWords": [
+     "XHP"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 102,
+   "ms": 3853722,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase per seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 133,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "Thanks for listening to this episode of React Podcast. Show notes for this episode are available at reactpodcast.com/ If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was Produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 100,
+   "speaker": "chantastic",
+   "old": "Chantastic.\u0000",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's name is styled lowercase, as in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 2,
+   "segment": 65,
+   "ms": 1992857,
+   "speaker": "Lee Byron",
+   "old": "Werner",
+   "new": "or",
+   "source": "model-knowledge",
+   "reason": "'My girl, Werner GraphQL' is a mishearing of 'My girl, or GraphQL', a choice between the two.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 85,
+   "ms": 3286369,
+   "speaker": "Lee Byron",
+   "old": "Wolf,",
+   "new": "Wolff,",
+   "source": "model-knowledge",
+   "reason": "Lee Byron's longtime Facebook manager who later joined Robinhood is Adam Wolff.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 4,
+   "segment": 91,
+   "ms": 3462410,
+   "speaker": "Lee Byron",
+   "old": "build",
+   "new": "bill",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; 'bill themselves as a foundation as a service' is clearly intended.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 4,
+   "segment": 95,
+   "ms": 3676450,
+   "speaker": "Lee Byron",
+   "old": "try",
+   "new": "trying",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; 'we're kind of trying to test out' fits the sentence.",
+   "confidence": 0.55,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.55)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a1c2063cb6",
+   "segment": 25,
+   "ms": 986782,
+   "time": "00:16:26",
+   "speaker": "Lee Byron",
+   "words": "the COVID of a book",
+   "note": "Likely 'cover of a book', but the word is not marked low-confidence, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ca04b6238d",
+   "segment": 39,
+   "ms": 1331230,
+   "time": "00:22:11",
+   "speaker": "Lee Byron",
+   "words": "use the PHP other, like the PHP compiler is",
+   "note": "Low-confidence phrase is unclear; the intended words could not be determined.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "942215e5c2",
+   "segment": 70,
+   "ms": 2537562,
+   "time": "00:42:17",
+   "speaker": "chantastic",
+   "words": "did thing.",
+   "note": "Possibly 'did the thing' or 'did that thing'. A word may be missing, so this was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4c464cd1a2",
+   "segment": 71,
+   "ms": 2553567,
+   "time": "00:42:33",
+   "speaker": "Lee Byron",
+   "words": "That problem has been me before.",
+   "note": "Likely 'That problem has bit me before'. The low-confidence 'me' is unclear, so this was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "94a1241da0",
+   "segment": 75,
+   "ms": 2758588,
+   "time": "00:45:58",
+   "speaker": "Lee Byron",
+   "words": "LightSite",
+   "note": "Low-confidence name of a 2009 Facebook project (possibly 'Lite site' or 'Facebook Lite'); check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b7d2876735",
+   "segment": 90,
+   "ms": 3460393,
+   "time": "00:57:40",
+   "speaker": "chantastic",
+   "words": "directing it, Ben?",
+   "note": "'Ben' may be a mishearing of 'been' or another word; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "04a33f3897",
+   "segment": 99,
+   "ms": 3778950,
+   "time": "01:02:58",
+   "speaker": "Lee Byron",
+   "words": "You can me, I might you back.",
+   "note": "Words appear dropped (likely 'tweet at me, I might tweet you back'); cannot add words.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "45f2336730",
+   "segment": 98,
+   "ms": 3767990,
+   "time": "01:02:47",
+   "speaker": "chantastic",
+   "words": "make good for, uh, for Robinhood application",
+   "note": "Phrase seems garbled; possibly about applying to Robinhood.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e93b341a34",
+   "segment": 102,
+   "ms": 3840915,
+   "time": "01:04:00",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor name spelling unverified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:56:51.063Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
