@@ -1,6 +1,7 @@
 // schema.org JSON-LD for every page. Each page emits one {"@context", "@graph"} block whose nodes are
 // linked by stable @id values on the canonical (production) origin, so staging pages describe the same
 // entities as production. See docs/structured-data.md for the @id scheme and the property choices.
+import { topicsLd, chaptersLd } from './chapters.js';
 import { mediaUrl, episodePath, feedUrl, imageUrl, personImageUrl } from './urls.js';
 import { canonicalOrigin, isoDuration, metaDescription } from './site.js';
 
@@ -97,7 +98,7 @@ export function episodesLd(show, episodes) {
   );
 }
 
-export function episodeLd(show, e, { people = [], sponsors = [] } = {}) {
+export function episodeLd(show, e, { people = [], sponsors = [], chapters = [], topics = [] } = {}) {
   const I = ids(show);
   const prod = show.environments.production;
   const path = episodePath(e);
@@ -120,6 +121,8 @@ export function episodeLd(show, e, { people = [], sponsors = [] } = {}) {
     ...(guests.length ? { contributor: guests.map((p) => ref(I.person(p))) } : {}),
     ...(sponsors.length ? { sponsor: sponsors.map((s) => ref(I.organization(s))) } : {}),
     mainEntityOfPage: ref(I.page(path)),
+    ...topicsLd(topics),
+    ...chaptersLd(chapters, I.page(path), e.durationSeconds),
   };
   const crumbs = [['Episodes', '/episodes'], [e.title, path]];
   return graph(

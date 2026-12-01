@@ -224,7 +224,7 @@ The stage C json holds both `segments` (turns) and `cues`. Promotion puts the cu
 ## Chapters and topics (stage D)
 
 `src/transcription/chapters.js`. One model call per episode on the corrected transcript (stage C), after everything
-else. Staged only: nothing here reaches the site or the feed until promotion exists.
+else. Staged until the episode is promoted (see Promotion).
 
 - **What the model sees.** The caption sentences joined into numbered lines: one speaker per line, at most half a
   minute each. A long answer still offers a chapter start every 30 seconds.
@@ -267,10 +267,26 @@ Kept general on purpose: no show-specific rules, no title style beyond "short, i
   render, so promoting again picks it up.
 - No model or recogniser call; no cost. The feed's transcript tags follow the live row, so a first promotion adds
   them for that episode and moves the feed's build date.
-- Not yet carried: chapters and topics (stage D). They stay staged until the page and feed read them.
+- **Chapters and topics go with it.** If this render has a stage D record, its chapters and topics are written to
+  the same live row in the same statement, and undo takes them back off. `--chapters` makes them first when the
+  render has none (one model call, about 10 cents, under the caps). Without either, the episode goes live with no
+  chapters; a render that changed (a dictionary term, a pin) needs its chapters made again.
 
 The 20 episodes promoted on 2026-11-30 by a one-off script (1-16, 27, 51, 61, 67) have no row here; their backups are
 with that script. Promoting them again through this command saves the then-live row like any other.
+
+### Where chapters and topics show up (`src/chapters.js`)
+
+Only for an episode whose live transcript has at least three chapters, the first at zero. Everything else is
+byte-for-byte what it was.
+
+| Place | What |
+|---|---|
+| Episode page | a Chapters list; each time seeks the player (the same `#t=` links as the transcript) |
+| Page structured data | `keywords` and `about` from the topics; `hasPart` clips from the chapters |
+| Feed item | `<podcast:chapters>` pointing at `/media/<prefix>chapters/<slug>.json` (served from D1), and a Chapters block of `00:00:00 Title` lines after the notes in `<description>` and `<content:encoded>`; the notes are trimmed to make room |
+
+Migration 0011 adds `chapters` and `topics` to `transcripts` and `transcript_promotions`.
 
 ## Fixes (inputs)
 ```sh

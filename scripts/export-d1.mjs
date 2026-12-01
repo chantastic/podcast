@@ -38,7 +38,7 @@ export async function buildExport(query, { sample = false } = {}) {
       const r = rows.find((x) => x.show_id === k.show_id && x.slug === k.slug);
       const parse = (s) => { try { return s == null ? null : JSON.parse(s); } catch { return s; } }; // invalid JSON stays a string and fails the schema
       const segments = parse(r.segments);
-      transcripts.push({ ...r, text: cut(r.text, 300), segments: sample && Array.isArray(segments) ? [...segments.slice(0, 3), ...segments.slice(-1)].map((s) => ({ ...s, text: cut(s.text, 120) })) : segments, speakers: parse(r.speakers), speaker_map: parse(r.speaker_map) });
+      transcripts.push({ ...r, text: cut(r.text, 300), segments: sample && Array.isArray(segments) ? [...segments.slice(0, 3), ...segments.slice(-1)].map((s) => ({ ...s, text: cut(s.text, 120) })) : segments, speakers: parse(r.speakers), speaker_map: parse(r.speaker_map), ...('chapters' in r ? { chapters: parse(r.chapters), topics: parse(r.topics) } : {}) });
     }
   }
   return { exportedAt: new Date().toISOString(), sample, episodes, people, sponsors: await query(SQL.sponsors), appearances: await query(SQL.appearances), sponsorships: await query(SQL.sponsorships), transcripts };

@@ -11,6 +11,7 @@
 // judges it (spacing, limits) re-judges the stored answer for nothing.
 import { fingerprint } from './seeds.js';
 import { clockTime } from '../transcripts.js';
+import { renderChaptersJson, renderChapterLines, PODCAST_CHAPTERS_VERSION } from '../chapters.js';
 import * as store from './store.js';
 import { callGateway, modelPricing, tokenCostUsd, modelTag } from './correct.js';
 
@@ -132,11 +133,8 @@ export function judgeAnswer(answer, lines, options = {}) {
 }
 
 // ---------- exporters ----------
-export const PODCAST_CHAPTERS_VERSION = '1.2.0';
-// Podcasting 2.0 chapters file, for <podcast:chapters type="application/json+chapters">.
-export const renderChaptersJson = (chapters) => `${JSON.stringify({ version: PODCAST_CHAPTERS_VERSION, chapters: (chapters || []).map((c) => ({ startTime: Math.floor(c.start_ms / 1000), title: c.title })) })}\n`;
-// "00:00:00 Title" lines for the episode description. Apple Podcasts, Spotify and YouTube read chapters from these.
-export const renderChapterLines = (chapters) => (chapters || []).map((c) => `${clockTime(c.start_ms)} ${c.title}`).join('\n');
+// The files other apps read are written by the same code the site serves them with (src/chapters.js).
+export { renderChaptersJson, renderChapterLines, PODCAST_CHAPTERS_VERSION };
 
 // ---------- the stage ----------
 const settingsOf = (config) => ({ ...CHAPTER_DEFAULTS, ...(config.chapters || {}) });

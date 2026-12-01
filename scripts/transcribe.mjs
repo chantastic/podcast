@@ -14,7 +14,8 @@
 //   node scripts/transcribe.mjs chapters 61 51 67 [--model M] [--version N] [--max-usd 1] [--dry-run] [--force]
 //                                                                                         stage D: chapters + topics from the stage C result (needs a current stage B; one model call, stored)
 //   node scripts/transcribe.mjs render 51 [--model M] [--version N]                        stage C only (pins), no API cost
-//   node scripts/transcribe.mjs promote 114 115 [--dry-run] [--who chan] [--force]         put the staged transcript live (needs migration 0010)
+//   node scripts/transcribe.mjs promote 114 115 [--chapters] [--dry-run] [--who chan] [--force]   put the staged transcript live, with its chapters and topics;
+//                                                                                         --chapters makes them first if this render has none (stage D, under the caps)
 //   node scripts/transcribe.mjs unpromote 114 [--dry-run]                                 take the last promotion back
 //   node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "..." [--scope show]   -> re-runs A, B, C
 //   node scripts/transcribe.mjs fix note 67 "Packt" [--href URL] --who chan --why "..."      -> re-runs B, C
@@ -228,6 +229,7 @@ async function promote(args, { undo = false } = {}) {
   const list = nums(args);
   if (!list.length) throw new Error('give episode numbers');
   const out = [];
+  let budget = null;
   if (undo) {
     for (const ep of list) {
       try { const e = await episodeGuid(x, ctx, ep); out.push(await undoPromotion(x, ctx, { slug: e.slug, dryRun: !!args.dryRun })); }
@@ -242,8 +244,16 @@ async function promote(args, { undo = false } = {}) {
         const b = await cachedStageB(x, ctx, { slug, version: args.version ? Number(args.version) : null, model, input });
         const c = await runStageC(x, ctx, { slug, input, stageA: b.plan.v, stageB: b.doc, model, title: input.episode.title });
         if (c.pins.stale.length && !args.force) throw new Error(`${c.pins.stale.length} pinned correction(s) no longer line up; fix or remove them, or pass --force`);
+        // Chapters and topics for this exact render: the stored stage D record, or (with --chapters) made now, under the caps.
+        const base = c.keys.json.replace(/\.json$/, '');
+        let d = JSON.parse((await x.media.get(`${base}.d.json`)) || 'null');
+        if (!d && args.chapters && !args.dryRun) {
+          x.llmKey = process.env[ctx.config.correction.gateway.keyEnv];
+          budget ||= await budgetFor(x, ctx, args.maxUsd != null ? Number(args.maxUsd) : undefined);
+          d = (await runStageD(x, ctx, { slug, version: b.plan.v.version, model: ctx.config.chapters?.model || ctx.config.correction.model, title: input.episode.title, cues: c.cues, base, budget })).doc;
+        }
         const e = await episodeGuid(x, ctx, slug);
-        out.push(await promoteEpisode(x, ctx, { slug, guid: e.guid, stageA: b.plan.v, c, model, who: args.who ? String(args.who) : null, force: !!args.force, dryRun: !!args.dryRun }));
+        out.push(await promoteEpisode(x, ctx, { slug, guid: e.guid, stageA: b.plan.v, c, d, model, who: args.who ? String(args.who) : null, force: !!args.force, dryRun: !!args.dryRun }));
       } catch (e) { out.push({ slug, error: e.message }); }
     }
   }
