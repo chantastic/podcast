@@ -1,0 +1,639 @@
+{
+ "stage": "B",
+ "slug": "23",
+ "version": 2,
+ "stageA": {
+  "providerId": "6e9b6826-b1a1-4597-a773-2c96a06b33a6",
+  "fingerprint": "d7aead02f361f2cdd9cc8c860f1c9154c7aaa7a7024de51c112755c2742fae60",
+  "r2": "reactpodcast/transcripts/versions/23/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "c458db9df8b3ded14a1f7e7c818b42bcd0096aef65bf82b382ae3a254c8ca457",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Sunil Pai",
+  "Oculus Rooms",
+  "Oculus Venues",
+  "Kye Hohenberger",
+  "Max Stoiber",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 23: Ditch Authority with Sunil Pai\n\nEpisode notes:\nChantastic talks with Sunil Pai about Facebook, Oculus, and what the future holds for the JavaScript community. They discuss Sunil’s early adventures in programming, the power of a great manager, why firebug changed everything, why he scowls at models, the ways we protect ourselves from criticism, being “evil by accident”, and becoming The CSS Guy for the rest of eternity.\nFeaturing\nSunil Pai — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nThe “Something” Statements — Sunil's React Rally 2018 talk\nOculus Rooms\nOculus Venues\nglamor — inline css for react et al\ncss-suspense — css loading for react\nemotion.sh — style as a function of state\nKye Hohenberger\nMax Stoiber\n\nDescription:\nChantastic talks with Sunil Pai about Facebook, Oculus, and what the future holds for the JavaScript community. They discuss Sunil’s early adventures in programming, why firebug changed everything, how he came to mad dogs models, the ways we protect ourselves from criticism, being “evil by accident”, and becoming The CSS Guy for the rest of eternity.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 18866,
+  "outputTokens": 1755,
+  "usd": 0.1106,
+  "basis": "observed (113 runs)"
+ },
+ "usage": {
+  "input": 27506,
+  "output": 2793,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1659,
+ "runMs": 42367,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "969edc19-a25d-42eb-a272-123a9dfe9778",
+   "ms": 6454,
+   "usage": {
+    "input": 9352,
+    "output": 430,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "985f4ee8-5753-4f82-aed1-aa7e30e5a9ac",
+   "ms": 12700,
+   "usage": {
+    "input": 9443,
+    "output": 980,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 9,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "da9cdb64-d4ef-40f6-8b00-02f996c90fbe",
+   "ms": 17774,
+   "usage": {
+    "input": 8711,
+    "output": 1383,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 4
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 77,
+   "ms": 1078471,
+   "speaker": "Speaker B",
+   "old": "Glamour?",
+   "new": "glamor?",
+   "source": "notes",
+   "reason": "The CSS-in-JS library is named glamor in the episode notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Glamour?"
+   ],
+   "tokens": [
+    "glamor?"
+   ],
+   "segmentBefore": "And this is, is this Glamour? Exactly.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour?"
+    ],
+    "newWords": [
+     "glamor?"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 82,
+   "ms": 1096742,
+   "speaker": "Sunil Pai",
+   "old": "Glamour",
+   "new": "glamor",
+   "source": "notes",
+   "reason": "The library name is glamor.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "Glamour"
+   ],
+   "tokens": [
+    "glamor"
+   ],
+   "segmentBefore": "Right. Did I- did I- had I put out Glamour by then? I",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 84,
+   "ms": 1098709,
+   "speaker": "Sunil Pai",
+   "old": "think Glamour had",
+   "new": "think glamor had",
+   "source": "notes",
+   "reason": "The library name is glamor.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "think",
+    "Glamour",
+    "had"
+   ],
+   "tokens": [
+    "think",
+    "glamor",
+    "had"
+   ],
+   "segmentBefore": "No, no, I don't think Glamour had come out yet. It hadn't. Uh, but it was supposed to just be an experiment for me. Yeah. And I, I wanted to save it somewhere so it goes on GitHub. Didn't expect anyone to have a look at it, but slowly started having conversations with people. And I remember the first version of Next.js from Zeit used only Glamour. Yeah. Like it didn't have anything else. Yeah. And uh Guillermo, who is like such a sweetheart, he put he put it up in his slides and he's like, Glamour is awesome. It is. And suddenly like I started getting the GitHub star treatment where I refresh every 10 minutes. I'm like, who are all these people? Why are they here? Who are you? What's going on? Uh and I found myself being dragged into conversations, very uncomfortable conversations where I had to have an opinion about how things have to be built and how it shouldn't be built.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 84,
+   "ms": 1119030,
+   "speaker": "Sunil Pai",
+   "old": "only Glamour.",
+   "new": "only glamor.",
+   "source": "notes",
+   "reason": "The library name is glamor.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 65,
+   "replaced": [
+    "only",
+    "Glamour."
+   ],
+   "tokens": [
+    "only",
+    "glamor."
+   ],
+   "segmentBefore": "No, no, I don't think glamor had come out yet. It hadn't. Uh, but it was supposed to just be an experiment for me. Yeah. And I, I wanted to save it somewhere so it goes on GitHub. Didn't expect anyone to have a look at it, but slowly started having conversations with people. And I remember the first version of Next.js from Zeit used only Glamour. Yeah. Like it didn't have anything else. Yeah. And uh Guillermo, who is like such a sweetheart, he put he put it up in his slides and he's like, Glamour is awesome. It is. And suddenly like I started getting the GitHub star treatment where I refresh every 10 minutes. I'm like, who are all these people? Why are they here? Who are you? What's going on? Uh and I found myself being dragged into conversations, very uncomfortable conversations where I had to have an opinion about how things have to be built and how it shouldn't be built.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour."
+    ],
+    "newWords": [
+     "glamor."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 84,
+   "ms": 1126957,
+   "speaker": "Sunil Pai",
+   "old": "Glamour is awesome.",
+   "new": "glamor is awesome.",
+   "source": "notes",
+   "reason": "The library name is glamor.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 96,
+   "replaced": [
+    "Glamour",
+    "is",
+    "awesome."
+   ],
+   "tokens": [
+    "glamor",
+    "is",
+    "awesome."
+   ],
+   "segmentBefore": "No, no, I don't think glamor had come out yet. It hadn't. Uh, but it was supposed to just be an experiment for me. Yeah. And I, I wanted to save it somewhere so it goes on GitHub. Didn't expect anyone to have a look at it, but slowly started having conversations with people. And I remember the first version of Next.js from Zeit used only glamor. Yeah. Like it didn't have anything else. Yeah. And uh Guillermo, who is like such a sweetheart, he put he put it up in his slides and he's like, Glamour is awesome. It is. And suddenly like I started getting the GitHub star treatment where I refresh every 10 minutes. I'm like, who are all these people? Why are they here? Who are you? What's going on? Uh and I found myself being dragged into conversations, very uncomfortable conversations where I had to have an opinion about how things have to be built and how it shouldn't be built.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 104,
+   "ms": 1407587,
+   "speaker": "Sunil Pai",
+   "old": "like Glamour,",
+   "new": "like glamor,",
+   "source": "notes",
+   "reason": "The library name is glamor.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 101,
+   "replaced": [
+    "like",
+    "Glamour,"
+   ],
+   "tokens": [
+    "like",
+    "glamor,"
+   ],
+   "segmentBefore": "CSS-in-JS libraries. There's some people that I met in the community that I know that I'll be friends with forever. For example, you, uh, fucking Ryan Florence, Kye, Kye, that's it. So Kye Hohenberger, who's the uh author of Emotion.js, that, that was weird. Like he just reached out to me based on an idea that I had written for last year's React Europe talk. Uh, which was CSS-in-JS but purely compiled out and all that. And he just took that idea and ran with it. Yeah. And it was weird because it started off being the polar opposite of something like Glamour, but he iterated on it and got to a Glamour API. Yeah, basically matches the Glamour API right now. Then him and Mitchell just made that like a speed beast. Like, it is the fastest thing. Like, it's odd. Both him and Mitchell are like supremely talented. Uh, and I'm- so I've made these, these incredible friends. And by the way, we are in our 30s. We don't make friends anymore, right? It sucks.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour,"
+    ],
+    "newWords": [
+     "glamor,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 104,
+   "ms": 1410983,
+   "speaker": "Sunil Pai",
+   "old": "a Glamour API.",
+   "new": "a glamor API.",
+   "source": "notes",
+   "reason": "The library name is glamor.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 111,
+   "replaced": [
+    "a",
+    "Glamour",
+    "API."
+   ],
+   "tokens": [
+    "a",
+    "glamor",
+    "API."
+   ],
+   "segmentBefore": "CSS-in-JS libraries. There's some people that I met in the community that I know that I'll be friends with forever. For example, you, uh, fucking Ryan Florence, Kye, Kye, that's it. So Kye Hohenberger, who's the uh author of Emotion.js, that, that was weird. Like he just reached out to me based on an idea that I had written for last year's React Europe talk. Uh, which was CSS-in-JS but purely compiled out and all that. And he just took that idea and ran with it. Yeah. And it was weird because it started off being the polar opposite of something like glamor, but he iterated on it and got to a Glamour API. Yeah, basically matches the Glamour API right now. Then him and Mitchell just made that like a speed beast. Like, it is the fastest thing. Like, it's odd. Both him and Mitchell are like supremely talented. Uh, and I'm- so I've made these, these incredible friends. And by the way, we are in our 30s. We don't make friends anymore, right? It sucks.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 104,
+   "ms": 1412858,
+   "speaker": "Sunil Pai",
+   "old": "the Glamour API",
+   "new": "the glamor API",
+   "source": "notes",
+   "reason": "The library name is glamor.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 117,
+   "replaced": [
+    "the",
+    "Glamour",
+    "API"
+   ],
+   "tokens": [
+    "the",
+    "glamor",
+    "API"
+   ],
+   "segmentBefore": "CSS-in-JS libraries. There's some people that I met in the community that I know that I'll be friends with forever. For example, you, uh, fucking Ryan Florence, Kye, Kye, that's it. So Kye Hohenberger, who's the uh author of Emotion.js, that, that was weird. Like he just reached out to me based on an idea that I had written for last year's React Europe talk. Uh, which was CSS-in-JS but purely compiled out and all that. And he just took that idea and ran with it. Yeah. And it was weird because it started off being the polar opposite of something like glamor, but he iterated on it and got to a glamor API. Yeah, basically matches the Glamour API right now. Then him and Mitchell just made that like a speed beast. Like, it is the fastest thing. Like, it's odd. Both him and Mitchell are like supremely talented. Uh, and I'm- so I've made these, these incredible friends. And by the way, we are in our 30s. We don't make friends anymore, right? It sucks.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 106,
+   "ms": 1441548,
+   "speaker": "Sunil Pai",
+   "old": "Kai",
+   "new": "Kye",
+   "source": "seed",
+   "reason": "This refers to Kye Hohenberger, mentioned earlier.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 19,
+   "replaced": [
+    "Kai"
+   ],
+   "tokens": [
+    "Kye"
+   ],
+   "segmentBefore": "Exactly. We don't do that shit anymore. So this is like very- I feel like a teenager. I met Kai for the first time in my life, uh, this during this year, right now. Same. Yeah. Uh, and it's weird because it feels like we've known each other for years now. We know everything about each other. We know what we each dislike, what we like. And it's been amazing hanging with him. And the dude is tall. Like, so tall. You can't tell. I have no idea. He's so tall.",
+   "overCorrection": {
+    "oldWords": [
+     "Kai"
+    ],
+    "newWords": [
+     "Kye"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 150,
+   "ms": 2106786,
+   "speaker": "Sunil Pai",
+   "old": "Jordan walk. Not",
+   "new": "Jordan Walke. Not",
+   "source": "model-knowledge",
+   "reason": "React creator Jordan Walke, who gave the JSConf 2013 React talk.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 37,
+   "replaced": [
+    "Jordan",
+    "walk.",
+    "Not"
+   ],
+   "tokens": [
+    "Jordan",
+    "Walke.",
+    "Not"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I, I, I watched the talk, uh, the JSConf 2013 talk where they announced it. I watch it at least like once every 6 months or so and I die laughing. So I love Tomo. I love Jordan walk. Not just love Jordan walk. I think like he's kind of a genius or whatever. Yeah. But that's a terrible talk. Like it is not a good talk. At least it's not a good talk to market the idea because he literally goes up and says, oh, this is JSX, our version of XML. He says something like, yeah. And he says that to a room full of JavaScript developers. Uh, I'm just cringing. I'm like, oh my God, I can't believe you just said that.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 150,
+   "ms": 2108482,
+   "speaker": "Sunil Pai",
+   "old": "Jordan walk. I",
+   "new": "Jordan Walke. I",
+   "source": "model-knowledge",
+   "reason": "React creator Jordan Walke.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 42,
+   "replaced": [
+    "Jordan",
+    "walk.",
+    "I"
+   ],
+   "tokens": [
+    "Jordan",
+    "Walke.",
+    "I"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I, I, I watched the talk, uh, the JSConf 2013 talk where they announced it. I watch it at least like once every 6 months or so and I die laughing. So I love Tomo. I love Jordan Walke. Not just love Jordan walk. I think like he's kind of a genius or whatever. Yeah. But that's a terrible talk. Like it is not a good talk. At least it's not a good talk to market the idea because he literally goes up and says, oh, this is JSX, our version of XML. He says something like, yeah. And he says that to a room full of JavaScript developers. Uh, I'm just cringing. I'm like, oh my God, I can't believe you just said that.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 168,
+   "ms": 2365020,
+   "speaker": "Sunil Pai",
+   "old": "Shadou,",
+   "new": "Chedeau,",
+   "source": "model-knowledge",
+   "reason": "Christopher Chedeau of the Facebook React Native team.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 56,
+   "replaced": [
+    "Shadou,"
+   ],
+   "tokens": [
+    "Chedeau,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "So what- me and another colleague, Param, who's like just the smartest cookie ever, I going to- I'm looking forward to working again with him in the future. So we used the talk and we like reverse engineered a version by ourselves, okay, of React Native. And we took that and we sent it to Christopher Shadou, and he replied back saying, okay, you have access to the repo. So that, that's how it is. Which is why I went to React Europe to find out what the Android story was, to corner Vijay and to like ask him questions about it. Yeah, I made sure that I was staying in the same hotel that the FB folks were at I was like, this was a big plan for me. I wasn't just there for the talks. So it was great. It was great.",
+   "overCorrection": {
+    "oldWords": [
+     "Shadou,"
+    ],
+    "newWords": [
+     "Chedeau,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 162,
+   "ms": 2273271,
+   "speaker": "Sunil Pai",
+   "old": "Nolan's",
+   "new": "Nolen's",
+   "source": "model-knowledge",
+   "reason": "David Nolen gave well-known React/Om talks.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 122,
+   "replaced": [
+    "Nolan's"
+   ],
+   "tokens": [
+    "Nolen's"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, that's right. I've done that a bunch of times. It's very liberating. Like here's 6,000 lines of CSS just out the door. I don't mind spending the next 2 months rebuilding it again, but yeah, it's a good feeling. Oh, uh I actually have a story about the that year that we met. Yeah, like why I even showed up at React Europe that year. So about 6 months before that, uh I was at Myntra and we were just getting React into like a few places. Like our main stack did not have React, of course. Like I was just like starting to read about like React in like 20 late 2014, early 2015, because of Pete Hunt's and David Nolan's talks. Yep. Those are great talks.",
+   "overCorrection": {
+    "oldWords": [
+     "Nolan's"
+    ],
+    "newWords": [
+     "Nolen's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 183,
+   "ms": 2625805,
+   "speaker": "Speaker B",
+   "old": "react podcast.com/partner",
+   "new": "reactpodcast.com/partner",
+   "source": "model-knowledge",
+   "reason": "Rejoin split domain, matching reactpodcast.com/23 earlier.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 37,
+   "replaced": [
+    "react",
+    "podcast.com/partner"
+   ],
+   "tokens": [
+    "reactpodcast.com/partner"
+   ],
+   "segmentBefore": "That's all for React Podcast episode 23. For links to the people and projects mentioned in this show, though they are few, visit reactpodcast.com/23. And finally, consider supporting the long-term health of this weekly show by visiting react podcast.com/partner and choosing a plan for our Patreon. Join us next week for a hilarious episode with Burke Holland. We talk VS Code, Azure cloud services, and how he found the identity of Horse.js.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 30,
+   "ms": 386693,
+   "speaker": "Sunil Pai",
+   "old": "Chitrangan,",
+   "new": "Chittaranjan,",
+   "source": "model-knowledge",
+   "reason": "The Indian town known for locomotive manufacturing (Chittaranjan Locomotive Works) is Chittaranjan.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 155,
+   "ms": 2173600,
+   "speaker": "Speaker B",
+   "old": "Vue",
+   "new": "view",
+   "source": "model-knowledge",
+   "reason": "Rails partials hold view code; not the Vue framework.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "18352e8059",
+   "segment": 32,
+   "ms": 449056,
+   "time": "00:07:29",
+   "speaker": "Sunil Pai",
+   "words": "into it to the box",
+   "note": "Low-confidence words; possibly 'into the box' with a repetition, so it was left as is.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f6bf405fda",
+   "segment": 86,
+   "ms": 1158070,
+   "time": "00:19:18",
+   "speaker": "Sunil Pai",
+   "words": "CC 3.1",
+   "note": "Unclear phrase; possibly a CSS-related term or a garbled quote.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2321768632",
+   "segment": 72,
+   "ms": 1012210,
+   "time": "00:16:52",
+   "speaker": "Sunil Pai",
+   "words": "Adhwan",
+   "note": "Possible name of a model; spelling uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2f638d17f6",
+   "segment": 150,
+   "ms": 2095910,
+   "time": "00:34:55",
+   "speaker": "Sunil Pai",
+   "words": "Tomo",
+   "note": "Possibly Tom Occhino, but cannot change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6d21a7b417",
+   "segment": 168,
+   "ms": 2375065,
+   "time": "00:39:35",
+   "speaker": "Sunil Pai",
+   "words": "Vijay",
+   "note": "Could be Vjeux (Christopher Chedeau's handle) or another FB engineer.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "534d0adcb3",
+   "segment": 174,
+   "ms": 2519897,
+   "time": "00:41:59",
+   "speaker": "Sunil Pai",
+   "words": "Orbit question",
+   "note": "Possibly 'Quora question'; unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "df9b470fb1",
+   "segment": 148,
+   "ms": 2078970,
+   "time": "00:34:38",
+   "speaker": "Sunil Pai",
+   "words": "change systems",
+   "note": "Low confidence; maybe 'binding' or 'observable' systems.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:04:34.123Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

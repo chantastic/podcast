@@ -1,0 +1,244 @@
+{
+ "stage": "B",
+ "slug": "30",
+ "version": 2,
+ "stageA": {
+  "providerId": "e7111601-c925-4d70-abca-8ad6f9d8abc9",
+  "fingerprint": "ab26f8f319959691c3a4691f8517d5d667ca945914ff68c6568703c0f8d436bc",
+  "r2": "reactpodcast/transcripts/versions/30/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "face5566325001cecadc7c1ba523da50cb6922216d0232e49350bf6a0d2181be",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Christina Holland",
+  "AWS Cloud9 IDE",
+  "Codeanywhere",
+  "CODENVY",
+  "Glitch",
+  "Firebase",
+  "Netlify",
+  "Auth0",
+  "Okta",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 30: Develop in the Cloud with Christina Holland\n\nEpisode notes:\nReact Holiday\nSeason two starts December 1st.\nSignup here !\nChristina is a developer at Google and speaker at React Conf 2018. Chantastic asks her about her cloud development process. They talk about changing careers, building brains, cheating imposter syndrome, speaking at conferences, and all the services you'll need to create your next app with less software and fewer servers.\nFeaturing\nChristina Holland — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nTalk Video: Building Todo The Game In A Cloud Only Dev Environment - Christina Holland - React Conf 2018\nEditor/Env\nAWS Cloud9 IDE\nCodeanywhere\nCODENVY\nGlitch\nHosting/Platform\nFirebase\nNetlify\nNow\nAuth\nAuth0\nOkta\n\nDescription:\nChristina is a developer at Google and speaker at React Conf 2018. Chantastic asks her about her cloud development process. They talk about changing careers, building brains, cheating imposter syndrome, speaking at conferences, and all the services you'll need to create your next app with less software and fewer servers.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 13856,
+  "outputTokens": 1286,
+  "usd": 0.0811,
+  "basis": "observed (107 runs)"
+ },
+ "usage": {
+  "input": 19758,
+  "output": 1159,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1022,
+ "runMs": 23687,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "d7383209-9870-411d-a616-69ea47de466f",
+   "ms": 6735,
+   "usage": {
+    "input": 8074,
+    "output": 420,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "0f64b169-0831-435c-8858-bb0a43418b4a",
+   "ms": 8282,
+   "usage": {
+    "input": 7904,
+    "output": 601,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "d7ba9250-2376-4ad6-90a4-aab7632fb5de",
+   "ms": 3010,
+   "usage": {
+    "input": 3780,
+    "output": 138,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 107,
+   "ms": 1145018,
+   "speaker": "Christina Holland",
+   "old": "now,",
+   "new": "Now,",
+   "source": "notes",
+   "reason": "Refers to the Now hosting platform listed in the notes, alongside Netlify.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 2,
+   "replaced": [
+    "now,"
+   ],
+   "tokens": [
+    "Now,"
+   ],
+   "segmentBefore": "And or now, and it provides cloud functions.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 131,
+   "ms": 1323998,
+   "speaker": "Christina Holland",
+   "old": "but now is",
+   "new": "but Now is",
+   "source": "notes",
+   "reason": "Refers to the Now deployment product, not the adverb.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 56,
+   "replaced": [
+    "but",
+    "now",
+    "is"
+   ],
+   "tokens": [
+    "but",
+    "Now",
+    "is"
+   ],
+   "segmentBefore": "So public deployment is like something that people are- can be kind of nervous about. They're like, oh, I just want to show a couple of friends or my co-workers or my teammates. I don't want to make it publicly available to the internet. I don't want to go through the whole deployment thing. So, uh, but now is actually not very onerous. It's, uh, it's just like uh one command pretty much. Yeah, you just npm install a Now package and then you type now and it deploys. Uh you have to make- the first time you type now it makes you make an account, but that just consists of putting in your email and then checking your email and pushing a button. Yeah, and then once that's set, you just type now and it'll automatically deploy your app. You didn't even have to build it to the internet and give you a URL, and everybody can see the URL And every time you type now hereafter, it'll uh put up a completely new deployment. So you have a history of every deployment you've ever deployed, and then it lets you do an alias so you can get a, you know, a human-readable name and point it to whatever deployment you want the public to see.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 139,
+   "ms": 1412570,
+   "speaker": "Christina Holland",
+   "old": "about now is",
+   "new": "about Now is",
+   "source": "notes",
+   "reason": "Refers to the Now platform being compared with Netlify.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "about",
+    "now",
+    "is"
+   ],
+   "tokens": [
+    "about",
+    "Now",
+    "is"
+   ],
+   "segmentBefore": "And it allows you to have more deployments, and it does- and they're always up. The thing about now is they- it spins down when it's inactive and spins up when somebody hits the URL.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 51,
+   "ms": 487550,
+   "speaker": "Christina Holland",
+   "old": "Pepper Data,",
+   "new": "Pepperdata,",
+   "source": "model-knowledge",
+   "reason": "The Hadoop/Spark cluster-monitoring startup is Pepperdata, written as one word.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "dfb77c6c93",
+   "segment": 77,
+   "ms": 843980,
+   "time": "00:14:03",
+   "speaker": "Christina Holland",
+   "words": "looks like CODENVY to me",
+   "note": "Low-confidence; she is probably describing how the name reads (e.g. 'Cod-envy'). Check what she actually says.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "95fa426395",
+   "segment": 99,
+   "ms": 1084450,
+   "time": "00:18:04",
+   "speaker": "Christina Holland",
+   "words": "screw my Firebase config",
+   "note": "Possibly 'screw with my' or another verb; low-confidence word.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "21a12e11d5",
+   "segment": 165,
+   "ms": 1713540,
+   "time": "00:28:33",
+   "speaker": "Christina Holland",
+   "words": "the personal part of the forums",
+   "note": "Possibly a site/forum name misheard (e.g. 'the Personal' section name); unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7f7d17afc0",
+   "segment": 176,
+   "ms": 1885140,
+   "time": "00:31:25",
+   "speaker": "Speaker C",
+   "words": "reactpodcast.com/30",
+   "note": "Verify domain spoken; episode notes reference spec.fm, may be spec.fm/podcasts/react-podcast.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:54:53.598Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

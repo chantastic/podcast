@@ -1,0 +1,190 @@
+{
+ "stage": "B",
+ "slug": "20",
+ "version": 2,
+ "stageA": {
+  "providerId": "467aa9d1-f9a4-4a15-9fec-1d11a2927dd0",
+  "fingerprint": "715bed4508881d9347d430dfb7488a3c1b3ab8bb41330937206495a323d43479",
+  "r2": "reactpodcast/transcripts/versions/20/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "b4e5e730e04aa12756a3524b49b492cb2db90b7ad7d8a8f2dc85d14872756b5a",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Devon Lindsey",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 20: Foster Vibrant and Inclusive Communities with Devon Lindsey\n\nEpisode notes:\nChantastic talks with Devon about her adventures in web development and why she organizes the ReactJS San Francisco Bay Area meetup. They discuss how to foster vibrant and inclusive communities, why React Rally is so special, and what it means that Apple is sponsoring a React conference.\nFeaturing\nDevon Lindsey — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReactJS San Francisco Bay Area meetup\nContributing Vapor lightning talk at React.js Conf 2016\nA hand wave of React for all your Internet of Thangs, React Rally 2017\n\nDescription:\nChantastic talks with Devon about her adventures in web development and why she organizes the ReactJS San Francisco Bay Area meetup. They discuss how to foster vibrant and inclusive communities, why React Rally is so special, and what it means that Apple is sponsoring a React conference.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 14147,
+  "outputTokens": 1322,
+  "usd": 0.083,
+  "basis": "observed (116 runs)"
+ },
+ "usage": {
+  "input": 20751,
+  "output": 977,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1025,
+ "runMs": 24439,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "e07047b3-ee62-4e5c-a8a9-f3ed85358e87",
+   "ms": 7224,
+   "usage": {
+    "input": 9116,
+    "output": 471,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "97521321-8e94-44a7-9cbd-b04c7b210bc1",
+   "ms": 5980,
+   "usage": {
+    "input": 8510,
+    "output": 387,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "6c98a1cb-d9d1-4c68-9640-bd2f39c142eb",
+   "ms": 5532,
+   "usage": {
+    "input": 3125,
+    "output": 119,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 8,
+   "ms": 72320,
+   "speaker": "Devon Lindsey",
+   "old": "foggest",
+   "new": "Fogust",
+   "source": "model-knowledge",
+   "reason": "San Francisco locals call foggy August 'Fogust'; low-confidence token fits the sentence.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "foggest"
+   ],
+   "tokens": [
+    "Fogust"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "It is chill AF. We call it foggest every, every August. It is, you know, that Mark Twain quote that actually isn't from Mark Twain. It's the coldest winter I ever spent was a summer in San Francisco. And so in August, it never gets like- it's just some guy.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "fc7cc120ca",
+   "segment": 86,
+   "ms": 759750,
+   "time": "00:12:39",
+   "speaker": "Devon Lindsey",
+   "words": "Grouse",
+   "note": "Possibly Christopher Chedeau's handle 'Vjeux'; low confidence, needs a listen.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "34db81910b",
+   "segment": 101,
+   "ms": 874950,
+   "time": "00:14:34",
+   "speaker": "chantastic",
+   "words": "React React Conf Rejects",
+   "note": "Likely 'React Conf Rejects' with a doubled 'React'; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a8464ebc53",
+   "segment": 120,
+   "ms": 1071215,
+   "time": "00:17:51",
+   "speaker": "Devon Lindsey",
+   "words": "GraphQL Playground",
+   "note": "In 2015 the tool announced was likely GraphiQL; GraphQL Playground came later. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ea0e13fa1b",
+   "segment": 120,
+   "ms": 1081249,
+   "time": "00:18:01",
+   "speaker": "Devon Lindsey",
+   "words": "Ben MVP",
+   "note": "Possibly a misrecognised speaker name; the intended person is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "43b173bf38",
+   "segment": 185,
+   "ms": 1840450,
+   "time": "00:30:40",
+   "speaker": "chantastic",
+   "words": "But like the job.",
+   "note": "Low-confidence words; possibly 'does the job' — unclear, not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "887c06d916",
+   "segment": 184,
+   "ms": 1828500,
+   "time": "00:30:28",
+   "speaker": "Devon Lindsey",
+   "words": "And, and Dustin,",
+   "note": "Likely refers to React Hardware author (Dustin Getz? / Dustin) — verify name.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:07:31.693Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

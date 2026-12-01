@@ -1,0 +1,245 @@
+{
+ "stage": "B",
+ "slug": "26",
+ "version": 2,
+ "stageA": {
+  "providerId": "2ad85d15-d4d8-4d17-9de0-a0a06eeaad41",
+  "fingerprint": "c5e65c23c5cb498bc18239aed98618d6368b9e17f68919d9f62530ad5dd83dd1",
+  "r2": "reactpodcast/transcripts/versions/26/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "c79acc36ac441868ed34e2a4601dbabd4d1f01dbde8c53e28cf86f5f93e70a5e",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Brad Frost",
+  "Atomic Design",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 26: Chill Out and Listen with Brad Frost\n\nEpisode notes:\nBrad Frost is the author of Atomic Design, renowned speaker, and consulting designer. Chantastic asks him about his recent experience learning React and the difficulty he found entering the realm of React. They talk about team communication, developing portable solutions, organizational therapy through design, and creating a virtuous cycle between product, design, development, and systems creating. They address the challenges of learning UI design in an industry being consumed by JavaScript, the importance of listening and the value of finding nuance in communication.\nFeaturing\nBrad Frost — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nAtomic Design — A methodology for creating design systems.\nPattern Lab — Build thoughtful, pattern-driven user interfaces using atomic design principles.\nCreative exhaust, the power of being open by default: Brad Frost at TEDxGrandviewAve\nmy struggle to learn react — Brad's thoughts on the difficulty of learning React\ni dunno — Brad's thoughts on getting impaled for detailing his struggle to learn React\ndumb react — A collection of dumb React components that are used to stitch together a website screen\n\nDescription:\nBrad Frost is the author of Atomic Design, renowned speaker, and consulting designer. Chantastic asks him about his recent experience learning React and the difficulty he found entering the realm of React. They talk about team communication, developing portable solutions, organizational therapy through design, and creating a virtuous cycle between product, design, development, and systems creating. They address the challenges of learning UI design in an industry being consumed by JavaScript, the importance of listening and the value of finding nuance in communication.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 27517,
+  "outputTokens": 2550,
+  "usd": 0.1611,
+  "basis": "observed (110 runs)"
+ },
+ "usage": {
+  "input": 35759,
+  "output": 1712,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1773,
+ "runMs": 33320,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "99d1a07c-2864-4b27-b1bb-181df78d1280",
+   "ms": 5104,
+   "usage": {
+    "input": 7112,
+    "output": 272,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "bd4195d3-5a65-4b45-a1bf-fb3f5c00849d",
+   "ms": 8306,
+   "usage": {
+    "input": 7867,
+    "output": 581,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "ee57c6f7-3dd2-42ab-99ea-f2fbb35cf32e",
+   "ms": 5331,
+   "usage": {
+    "input": 8058,
+    "output": 319,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "a0bf8a4f-936c-4666-9cb0-8944860148a0",
+   "ms": 6193,
+   "usage": {
+    "input": 8575,
+    "output": 376,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 4,
+   "requestId": "46844ed0-2baa-435a-8365-b18b6bd7eca3",
+   "ms": 3317,
+   "usage": {
+    "input": 4147,
+    "output": 164,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 29,
+   "ms": 1739483,
+   "speaker": "Brad Frost",
+   "old": "SaaS",
+   "new": "Sass",
+   "source": "model-knowledge",
+   "reason": "The CSS preprocessor named alongside LESS is Sass, not SaaS.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 56,
+   "replaced": [
+    "SaaS"
+   ],
+   "tokens": [
+    "Sass"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, would, would love to. And I think as sort of all born from, it's really hard to understand like when to sort of bite down on a certain technology or, or, you know, framework or whatever. It's like, or it's like, I guess I'm gonna do this now. You know, it's like, so it's like SaaS and LESS and like all that stuff existed for a while, and then eventually it's like, I guess this has like enough, you know, sort of movement where, you know, I better get my head out of the sand and and do it. And now that I do, you know, so much consultancy work, um, you know, where it's like I'm not the one in the driver's seat sort of choosing what tech to, to, you know, sort of power projects, it's just like increasingly everybody is sort of biting down on React, uh, including it's just like like publishers who are like the, the, the, we'll say the stereotypical example of like a web of documents and stuff, you know, it's like, it's like, why are, why exactly are you choosing that? And, and that is something that I ask my clients is, it's like, so like, tell me about like why you chose React. And I think that this is, is something worth like sort of picking at. And it's not to say that React isn't without its merits, but like, I think what fascinates me is that The answers that I get are like, it's, it's not due to any sort of like thorough technical discovery sort of phase or anything like that. Or, or specifically like what we're, what we're after. It's like there is a lot of just sort of like zeitgeist is, is maybe the best way to say it, like around stuff. It's like, just like, yeah, there's, you're just sort of like holding your finger up to the wind or like Twitter feed or whatever. And it's like, oh man, people seem to really be talking about this. I think we need to maybe like sort of take a look at it. And I get it. That's, it's human nature. It's, you know, it's, it's a very important sort of powerful thing. Uh, and I'm not, again, I'm not saying that like React is, is bad or insufficient or whatever. It's just, I think it's fascinating that like so many teams that I talk to that have bit down hard on React are doing so just because of the, the zeitgeist. And it's like, well, I guess this is like what people, people do now. And, and again, I just like wanna be like super clear that It's like, it's not saying like anything disparaging about the technology itself and stuff, which again, it has, it has plenty going for it, but it's just like, I think it's, it's fascinating and more from like a, a psychological or, or sort of like cultural standpoint than, than from a, uh, a tech standpoint. So,",
+   "overCorrection": {
+    "oldWords": [
+     "SaaS"
+    ],
+    "newWords": [
+     "Sass"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "9611ae2c5f",
+   "segment": 3,
+   "ms": 347374,
+   "time": "00:05:47",
+   "speaker": "Brad Frost",
+   "words": "it helps That's, you know,",
+   "note": "The low-confidence 'That's,' doesn't fit the sentence, but the intended word isn't clear, so I left it unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "681a9a2fb0",
+   "segment": 15,
+   "ms": 887700,
+   "time": "00:14:47",
+   "speaker": "Brad Frost",
+   "words": "it's in InDesigners same way",
+   "note": "Garbled phrase; likely 'it's, and designers, same way' — 'InDesigners' casing looks wrong (not Adobe InDesign).",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "20e70b708b",
+   "segment": 17,
+   "ms": 1034660,
+   "time": "00:17:14",
+   "speaker": "Brad Frost",
+   "words": "total incomplete cluster",
+   "note": "Low-confidence 'incomplete' doesn't fit; possibly a different word or a softened expletive.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "907bca5d48",
+   "segment": 19,
+   "ms": 1173553,
+   "time": "00:19:33",
+   "speaker": "Brad Frost",
+   "words": "is sort of say strategy. Sure, like, say,",
+   "note": "Low-confidence run; speaker seems to be reacting to 'strategy' wording, verify exact words.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4ab57b39b3",
+   "segment": 29,
+   "ms": 1724060,
+   "time": "00:28:44",
+   "speaker": "Brad Frost",
+   "words": "And I think as sort of all born from",
+   "note": "The low-confidence 'as' may be 'it's'. This is an ordinary word and the sentence doesn't settle it, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a0affb3858",
+   "segment": 57,
+   "ms": 3375230,
+   "time": "00:56:15",
+   "speaker": "Brad Frost",
+   "words": "interdisciplinary",
+   "note": "Context (camaraderie that turns into tribes) suggests 'intradisciplinary' may have been said; low confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "52b59eea83",
+   "segment": 57,
+   "ms": 3497516,
+   "time": "00:58:17",
+   "speaker": "Brad Frost",
+   "words": "leading sort of like any uh hex changes",
+   "note": "'leading' may be 'leaving' (leaving hex changes to the designers); not marked low-confidence, so unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3905926cf7",
+   "segment": 60,
+   "ms": 3550540,
+   "time": "00:59:10",
+   "speaker": "chantastic",
+   "words": "reactpodcast.com/partner.",
+   "note": "The patron URL may actually be reactpodcast.com/patron; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:58:02.296Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,348 @@
+{
+ "stage": "B",
+ "slug": "28",
+ "version": 2,
+ "stageA": {
+  "providerId": "9fa8e386-aba3-4411-aed9-db5f3f4a8eb1",
+  "fingerprint": "246989783e88e46ef572217d697737ab9beebcbdbb08fa60c35b4d142468fab0",
+  "r2": "reactpodcast/transcripts/versions/28/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "42ce679587209141ef4e74b3a17e05b9a72ae12a41fc25c7a6c8c38f8d57227d",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jason Lengstorf",
+  "Gatsby Docs",
+  "Gatsby Community Page",
+  "Lighthouse Chrome Extension",
+  "The Multitasking Myth",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 28: Be Healthy and Love Gatsby with Jason Lengstorf\n\nEpisode notes:\nJason Lengstorf is a developer advocate at Gatsby and productivity speaker/author. Chantastic asks about what the Gatsby team is up to, why Gatsby makes sense, and how their team is growing a vibrant JavaScript community. They talk about GraphQL, why there’s no site that couldn’t be static assets, connecting Gatsby to your existing API, and productivity tips for staying fresh and capable at work.\nFeaturing\nJason Lengstorf — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nSite: Gatsby Docs\nSite: Gatsby Community Page\nTool: Lighthouse Chrome Extension\nTool: webpagetest.org\nVideo: How I Cut My Working Hours in Half and Somehow Managed to Get More Done\nArticle: The Multitasking Myth\nBook: It Doesn't Have to Be Crazy at Work\nBook: The One Thing\n\nDescription:\nJason Lengstorf is a developer advocate at Gatsby and productivity speaker/author. Chantastic asks about what the Gatsby team is up to, why Gatsby makes sense, and how their team is growing a vibrant JavaScript community. They talk about GraphQL, why there’s no site that couldn’t be static assets, connecting Gatsby to your existing API, and productivity tips for staying fresh and capable at work.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 22246,
+  "outputTokens": 2066,
+  "usd": 0.1303,
+  "basis": "observed (109 runs)"
+ },
+ "usage": {
+  "input": 29983,
+  "output": 1423,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1484,
+ "runMs": 28088,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "e7bc9517-5bf7-4a19-8f55-a13ed0eb7d75",
+   "ms": 2813,
+   "usage": {
+    "input": 7421,
+    "output": 113,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "8475e775-bee2-48de-8471-36fee606a827",
+   "ms": 10223,
+   "usage": {
+    "input": 7615,
+    "output": 782,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "c3364776-6ebf-476a-8aef-7ec2eace3f68",
+   "ms": 2510,
+   "usage": {
+    "input": 8116,
+    "output": 74,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "657af529-525b-4e7e-b1d3-ec12bf0b4b38",
+   "ms": 7249,
+   "usage": {
+    "input": 6831,
+    "output": 454,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 51,
+   "ms": 1705249,
+   "speaker": "Jason Lengstorf",
+   "old": "@jlangstorf.",
+   "new": "@jlengstorf.",
+   "source": "model-knowledge",
+   "reason": "Jason Lengstorf's Twitter handle is @jlengstorf, matching his surname spelling.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "@jlangstorf."
+   ],
+   "tokens": [
+    "@jlengstorf."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Good luck spelling it. It's @jlangstorf.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 52,
+   "ms": 1707470,
+   "speaker": "chantastic",
+   "old": "@jlangstorf.",
+   "new": "@jlengstorf.",
+   "source": "model-knowledge",
+   "reason": "Jason Lengstorf's Twitter handle is @jlengstorf.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 0,
+   "replaced": [
+    "@jlangstorf."
+   ],
+   "tokens": [
+    "@jlengstorf."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "@jlangstorf. And you were telling me an interesting story before we started recording, um that you're like the only Langstorf that is online right now.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 52,
+   "ms": 1713348,
+   "speaker": "chantastic",
+   "old": "Langstorf",
+   "new": "Lengstorf",
+   "source": "seed",
+   "reason": "Surname is spelled Lengstorf.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 19,
+   "replaced": [
+    "Langstorf"
+   ],
+   "tokens": [
+    "Lengstorf"
+   ],
+   "segmentBefore": "@jlengstorf. And you were telling me an interesting story before we started recording, um that you're like the only Langstorf that is online right now.",
+   "overCorrection": {
+    "oldWords": [
+     "Langstorf"
+    ],
+    "newWords": [
+     "Lengstorf"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 41,
+   "ms": 1258716,
+   "speaker": "Jason Lengstorf",
+   "old": "in Webpack for",
+   "new": "in webpack for",
+   "source": "seed",
+   "reason": "Library name casing is webpack.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 65,
+   "replaced": [
+    "in",
+    "Webpack",
+    "for"
+   ],
+   "tokens": [
+    "in",
+    "webpack",
+    "for"
+   ],
+   "segmentBefore": "Typically speaking, people don't need to make changes to the underlying code in Gatsby. Uh, where we find it happening is people who want to use like the latest and greatest whatever, um, they need to like eject our Babel config so they can put in plugins to get, you know, whatever the new feature is. Or people will want to put in special handling in Webpack for for a thing that they want to use. And so they have to like add, um, they have to add loaders in Webpack. But typically speaking, like for the the the most average use cases, like I'm gonna build an app, I want to use Emotion or Glamour or CSS modules, I want to have like fast loading images. We've got plugins for all that. It it handles all that for you. So you should very rarely find yourself needing to get off the the beaten path. Um it's just you know it's it's basically like you want to you want to go uh like pioneering and and build something brand new, then absolutely, yeah. But you know like I said, we we've got APIs that just inject that config for you.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 41,
+   "ms": 1265332,
+   "speaker": "Jason Lengstorf",
+   "old": "loaders in Webpack.",
+   "new": "loaders in webpack.",
+   "source": "seed",
+   "reason": "Library name casing is webpack.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 88,
+   "replaced": [
+    "loaders",
+    "in",
+    "Webpack."
+   ],
+   "tokens": [
+    "loaders",
+    "in",
+    "webpack."
+   ],
+   "segmentBefore": "Typically speaking, people don't need to make changes to the underlying code in Gatsby. Uh, where we find it happening is people who want to use like the latest and greatest whatever, um, they need to like eject our Babel config so they can put in plugins to get, you know, whatever the new feature is. Or people will want to put in special handling in webpack for for a thing that they want to use. And so they have to like add, um, they have to add loaders in Webpack. But typically speaking, like for the the the most average use cases, like I'm gonna build an app, I want to use Emotion or Glamour or CSS modules, I want to have like fast loading images. We've got plugins for all that. It it handles all that for you. So you should very rarely find yourself needing to get off the the beaten path. Um it's just you know it's it's basically like you want to you want to go uh like pioneering and and build something brand new, then absolutely, yeah. But you know like I said, we we've got APIs that just inject that config for you.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 41,
+   "ms": 1276051,
+   "speaker": "Jason Lengstorf",
+   "old": "Glamour",
+   "new": "Glamor",
+   "source": "model-knowledge",
+   "reason": "The CSS-in-JS library mentioned alongside Emotion is Glamor.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 115,
+   "replaced": [
+    "Glamour"
+   ],
+   "tokens": [
+    "glamor"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Typically speaking, people don't need to make changes to the underlying code in Gatsby. Uh, where we find it happening is people who want to use like the latest and greatest whatever, um, they need to like eject our Babel config so they can put in plugins to get, you know, whatever the new feature is. Or people will want to put in special handling in webpack for for a thing that they want to use. And so they have to like add, um, they have to add loaders in webpack. But typically speaking, like for the the the most average use cases, like I'm gonna build an app, I want to use Emotion or Glamour or CSS modules, I want to have like fast loading images. We've got plugins for all that. It it handles all that for you. So you should very rarely find yourself needing to get off the the beaten path. Um it's just you know it's it's basically like you want to you want to go uh like pioneering and and build something brand new, then absolutely, yeah. But you know like I said, we we've got APIs that just inject that config for you.",
+   "overCorrection": {
+    "oldWords": [
+     "Glamour"
+    ],
+    "newWords": [
+     "glamor"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 91,
+   "ms": 2954210,
+   "speaker": "Jason Lengstorf",
+   "old": "atom",
+   "new": "ATOM",
+   "source": "model-knowledge",
+   "reason": "The speaker explains it as an acronym (actionable, timely, ownable, measurable), so it should be in capitals.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "6169ff813d",
+   "segment": 11,
+   "ms": 169320,
+   "time": "00:02:49",
+   "speaker": "Jason Lengstorf",
+   "words": "Amberly Romo",
+   "note": "Name of Gatsby team member; likely 'Amberley Romo' spelling, not in notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "92fd5c237e",
+   "segment": 11,
+   "ms": 169320,
+   "time": "00:02:49",
+   "speaker": "Jason Lengstorf",
+   "words": "Marissa Morby",
+   "note": "Name of Gatsby product manager; spelling unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "bd5bc6a235",
+   "segment": 43,
+   "ms": 1316050,
+   "time": "00:21:56",
+   "speaker": "Jason Lengstorf",
+   "words": "normalized React or REST API",
+   "note": "Possibly a speaker slip; low-confidence words, left as is.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "bd6ddc44b8",
+   "segment": 71,
+   "ms": 2305630,
+   "time": "00:38:25",
+   "speaker": "Jason Lengstorf",
+   "words": "And then actually may have been where I saw that.",
+   "note": "Likely 'And that actually may have been...'; 'then' not low-confidence, verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "43437a2042",
+   "segment": 102,
+   "ms": 3139920,
+   "time": "00:52:19",
+   "speaker": "chantastic",
+   "words": "React FNS",
+   "note": "This is likely Jared Palmer's library react-fns. Confirm the intended casing or styling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:56:59.912Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

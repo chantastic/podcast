@@ -1,0 +1,233 @@
+{
+ "stage": "B",
+ "slug": "22",
+ "version": 2,
+ "stageA": {
+  "providerId": "f2cf0253-ee8a-41ac-a069-e55d5adb70f4",
+  "fingerprint": "ffd1dc81e1d60451c1aae3af54c99a27bacd7d634cccd223559fa116e547c122",
+  "r2": "reactpodcast/transcripts/versions/22/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "802c1667540eca609bb868cca79097f236147f0a70668576c80ac16e8b581217",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Ryan Florence",
+  "Reach UI",
+  "NVDA",
+  "JAWS",
+  "React Spring",
+  "MDX",
+  "Brent Jackson",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 22: Promise Accessibility with Ryan Florence\n\nEpisode notes:\nChantastic talks with Ryan Florence about Reach UI and why accessibility is important for everyone. They discuss the balance of physical and mental activity, Ryan’s foray into programming and entrepreneurship, the inspiration behind his accessibility-first component library, and why none of us are really full-stack developers.\nFeaturing\nRyan Florence — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nreach.tech\nReach UI — The accessible foundation of your React-based design system.\nVoice Over — The screen Reader built into macOS.\nNVDA — The screen reader typically paired with Firefox.\nJAWS The screen reader typically paired with IE11 or Edge.\nReact Spring — Helping react-motion and animated to become best friends\nGatsby v2 Announcement\nMDX — A format that lets you seamlessly use JSX in your Markdown documents.\nTweet from Zack — \"As someone who recently learned they're going blind, thank you. I never realized quite how important this work is until now and I regret not putting more effort into it in previous projects.\" — Zack\nBrent Jackson\n\nDescription:\nChantastic talks with Ryan Florence about Reach UI and why accessibility is important for everyone. They discuss the balance of physical and mental activity, Ryan’s foray into programming and entrepreneurship, the inspiration behind his accessibility-first component library, and why none of us are really full-stack developers.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21370,
+  "outputTokens": 1998,
+  "usd": 0.1254,
+  "basis": "observed (114 runs)"
+ },
+ "usage": {
+  "input": 29918,
+  "output": 1753,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1547,
+ "runMs": 33427,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "32692cb9-1e43-4732-b2ff-a8850c802e63",
+   "ms": 7938,
+   "usage": {
+    "input": 8451,
+    "output": 533,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "fc9499d6-d861-4000-9591-74098608197b",
+   "ms": 5379,
+   "usage": {
+    "input": 8263,
+    "output": 331,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "ab5e7e0d-3fc5-46ce-9c45-d7c47f3280f0",
+   "ms": 7007,
+   "usage": {
+    "input": 7340,
+    "output": 446,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  },
+  {
+   "chunk": 3,
+   "requestId": "ebb29e66-9330-4e7e-a8b7-ccde8c03d82d",
+   "ms": 6757,
+   "usage": {
+    "input": 5864,
+    "output": 443,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 160,
+   "ms": 2621320,
+   "speaker": "Ryan Florence",
+   "old": "getDriveStateFromProps",
+   "new": "getDerivedStateFromProps",
+   "source": "model-knowledge",
+   "reason": "The React lifecycle method is getDerivedStateFromProps.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 121,
+   "replaced": [
+    "getDriveStateFromProps"
+   ],
+   "tokens": [
+    "getDerivedStateFromProps"
+   ],
+   "segmentBefore": "Yes, I've actually got a um a workshop tour coming up that starts October 1st and ends a little bit before Thanksgiving, where I'm hitting pretty much 2 cities every single week. Uh, so I'm gonna be pretty busy. So I think it's 13 or 12 cities in 6 weeks. Um, so I'll likely be uh close to you if you're in the United States, um, where I will be covering um all of the- so I've had this advanced React workshop for the last 3 years. Um, I've updated it to where now we hit all the patterns really quickly in the first day. And um, and then we talk about the new, uh, like the new lifecycle hooks like getDriveStateFromProps and getSnapshotBeforeUpdate, um, and the deprecated ones like componentWillMount. All those things, um, we talk about why uh we need to move off of them and then also how to move off of them. And uh if you can do that, then you'll get your app ready for all the rest of what's coming down uh from React uh with uh um with Suspense and time slicing, and uh and then there's other stuff too. And so uh we'll hit all the patterns, um we'll hit all the new stuff, and um and then you'll you'll be you'll be ready to go and get your apps ready for the next chapter of React and uh and and learn all the patterns. Maybe you're familiar with them, high-order components, render props, uh but we'll we'll be able to discuss why you use one over the other and all that kind of stuff too. So yeah, uh you can just go to reach.tech/workshops and uh see all the cities that I'm gonna be hitting. Another reason why I'm cramming it all together is because I'm trying to live my life in modes. So I'm gonna be in workshop mode, put some money in the bank so that then in uh the beginning of the year in 2019, I can just hit Reach UI hard. Yeah. You know, and and get that whole— that thing— I mean, it'll never be complete, but like get it filled out and uh and and really usable. Um, and so trying to trying to make enough money in uh in those 6 weeks to be able to spend several months uh just heads down on Reach UI.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 50,
+   "ms": 594244,
+   "speaker": "Ryan Florence",
+   "old": "Christophe, the Christophe",
+   "new": "Christoph, the Christoph",
+   "source": "model-knowledge",
+   "reason": "The MooTools contributor who develops Jest at Facebook is Christoph Pojer, spelled Christoph.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "51cb4c1b0f",
+   "segment": 62,
+   "ms": 850920,
+   "time": "00:14:10",
+   "speaker": "Ryan Florence",
+   "words": "Embularactomer Bone",
+   "note": "This is the title of Ryan's JSConf 2014 talk, a mashup of framework names. The exact spelling is uncertain (possibly 'Embularactymerbone').",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e312252e9a",
+   "segment": 18,
+   "ms": 271847,
+   "time": "00:04:31",
+   "speaker": "Ryan Florence",
+   "words": "fia.net",
+   "note": "The ISP domain name is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6652172146",
+   "segment": 115,
+   "ms": 1549190,
+   "time": "00:25:49",
+   "speaker": "chantastic",
+   "words": "doesn't work on a screen?",
+   "note": "Sounds like it should be 'it works on a screen reader'; please check the audio. Not edited because the words are not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b2fe5cefc9",
+   "segment": 130,
+   "ms": 1857660,
+   "time": "00:30:57",
+   "speaker": "Ryan Florence",
+   "words": "@ZachRIP_",
+   "note": "The episode notes only call him Zack, so this Twitter handle can't be verified. Check the spelling of the handle.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "26a7f72509",
+   "segment": 159,
+   "ms": 2553720,
+   "time": "00:42:33",
+   "speaker": "chantastic",
+   "words": "⟦Reach⟧ Tech,",
+   "note": "This may refer to the company site reach.tech. Confirm whether the speaker says 'Reach Tech' or 'reach.tech'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f1ed1e9ab0",
+   "segment": 146,
+   "ms": 2206890,
+   "time": "00:36:46",
+   "speaker": "Ryan Florence",
+   "words": "⟦excess⟧ the focus",
+   "note": "Low-confidence word. It may be a false start ('access') before 'the focus', but the sentence doesn't make the intended word clear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d43aba80b9",
+   "segment": 166,
+   "ms": 2811010,
+   "time": "00:46:51",
+   "speaker": "Ryan Florence",
+   "words": "Dr. C M D A, D R C M D A",
+   "note": "The speaker is spelling out the React Spring author's GitHub handle (drcmda). It was left as spoken because he spells it twice and hesitates.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:05:36.562Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

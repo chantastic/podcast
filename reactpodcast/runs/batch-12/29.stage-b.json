@@ -1,0 +1,351 @@
+{
+ "stage": "B",
+ "slug": "29",
+ "version": 2,
+ "stageA": {
+  "providerId": "480d0856-9749-4c52-a923-b34dee3b29b5",
+  "fingerprint": "f94d9f3335dfd9cdf12ee8812a93f7e02ff700ce4c49b17387eb1ba6e4f8648e",
+  "r2": "reactpodcast/transcripts/versions/29/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "10c6bb82c5b6ee5d07ebe8e1b696bdc26d7c816d6b70b6755eaa6c53f4fd5aca",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jared Palmer",
+  "Consultancy",
+  "React Conf",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 29: Don't Rewrite Your App for Hooks and Suspense with Jared Palmer\n\nEpisode notes:\nJared Palmer is a passionate JavaScript developer, pushing developer ergonomics in React with projects like formik and react-fns. Chantastic asks about what Suspense and Hooks mean for existing apps and what we should know to migrate our code sanely. They discuss why doing away with render props is a good thing, why Hooks are up to the task, and how Hooks and Suspense will impact libraries like formik, react-fns, and the-platform.\nFeaturing\nJared Palmer — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nJared Palmer — Consultancy\nMoving to Suspense — Jared's 2018 React Conf talk\nformik — Build forms in React, without tears\nreact-fns — React Components for common Web APIs\nreact-adopt — 😎 Compose render props components like a pro\nrenderator — from this tweet\nreact-cache —A basic cache for React applications\nReact Holiday\nSeason two starts December 1st.\nSignup here !\n\nDescription:\nJared Palmer is a passionate JavaScript developer, pushing developer ergonomics in React with projects like formik and react-fns. Chantastic asks about what Suspense and Hooks mean for existing apps and what we should know to migrate our code sanely. They discuss why doing away with render props is a good thing, why Hooks are up to the task, and how Hooks and Suspense will impact libraries like formik, react-fns, and the-platform.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23271,
+  "outputTokens": 2159,
+  "usd": 0.1363,
+  "basis": "observed (108 runs)"
+ },
+ "usage": {
+  "input": 32818,
+  "output": 2177,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1748,
+ "runMs": 39787,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "11701110-d615-4373-8ca3-468938b1b943",
+   "ms": 8176,
+   "usage": {
+    "input": 9592,
+    "output": 474,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "942cc726-7518-4e1d-9b9f-1400978193b5",
+   "ms": 6124,
+   "usage": {
+    "input": 8672,
+    "output": 375,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "d0ad3d55-24e7-4845-8cf8-8627910966f8",
+   "ms": 13170,
+   "usage": {
+    "input": 10140,
+    "output": 920,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "cb9262fb-938f-4cac-9628-ba2deb292665",
+   "ms": 6725,
+   "usage": {
+    "input": 4414,
+    "output": 408,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 174,
+   "ms": 2290240,
+   "speaker": "Jared Palmer",
+   "old": "React.strictMode and",
+   "new": "React.StrictMode and",
+   "source": "model-knowledge",
+   "reason": "The React API is named React.StrictMode.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 23,
+   "replaced": [
+    "React.strictMode",
+    "and"
+   ],
+   "tokens": [
+    "React.StrictMode",
+    "and"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "So yeah. So basically you need to make sure that your app passes strict mode. So if you haven't done this, there's a React.strictMode and you wrap your app. You can do this today. React.strictMode. And then fix- click around your app, run through your integration tests if you have them, and fix all the warnings. And it will tell you what is no longer going to be allowed in concurrent mode. Now, you may not be able to fix all of these warnings because you may be using some sort of third-party library or component that is just not gonna do that. If this is the case, you cannot get into concurrent React or take advantage of it all on that slice of the tree. So what you can do is there's two ways to get to Concurrent React, which enables this suspend to work the way it's intended. One way is to replace your ReactDOM.render with this new createRoot.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 174,
+   "ms": 2293301,
+   "speaker": "Jared Palmer",
+   "old": "today. React.strictMode.",
+   "new": "today. React.StrictMode.",
+   "source": "model-knowledge",
+   "reason": "The React API is named React.StrictMode.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 33,
+   "replaced": [
+    "today.",
+    "React.strictMode."
+   ],
+   "tokens": [
+    "today.",
+    "React.StrictMode."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "So yeah. So basically you need to make sure that your app passes strict mode. So if you haven't done this, there's a React.StrictMode and you wrap your app. You can do this today. React.strictMode. And then fix- click around your app, run through your integration tests if you have them, and fix all the warnings. And it will tell you what is no longer going to be allowed in concurrent mode. Now, you may not be able to fix all of these warnings because you may be using some sort of third-party library or component that is just not gonna do that. If this is the case, you cannot get into concurrent React or take advantage of it all on that slice of the tree. So what you can do is there's two ways to get to Concurrent React, which enables this suspend to work the way it's intended. One way is to replace your ReactDOM.render with this new createRoot.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 196,
+   "ms": 2562320,
+   "speaker": "Jared Palmer",
+   "old": "react.lazy, which",
+   "new": "React.lazy, which",
+   "source": "model-knowledge",
+   "reason": "The React API is named React.lazy.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 32,
+   "replaced": [
+    "react.lazy,",
+    "which"
+   ],
+   "tokens": [
+    "React.lazy,",
+    "which"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "You want to start your movement, I'll say- I won't say migration, I'll say movement- basically focusing on 3 things. The first thing you're gonna want to do is load- use like react.lazy, which is a helper to lazy load modules. Uh, so if you use create-react-app, you use webpack, if you use Parcel, um, they support dynamic imports. And you can use react.lazy to, in addition uh to Suspense, to more ergonomically uh lazy load your modules. You could do this before with a React component, but it would not be as fun and also as terse. Um, so that that's like thing one. So like module code splitting, that's thing one. Thing two are like assets. Uh, you can use React cache today, tomorrow, to intelligently create placeholders and fallbacks and orchestrate the loading and caching of your app's images, audio, video, script even. Um, and that's really, really awesome too. Uh, and then the last thing that you may need to wait on, and this is my suggestion, is uh data. So you can use React Cache and Suspense to fetch JSON and store it, but there are some fundamental things that are missing right now from React Cache, like normalization. Invalidation, which like pretty much prevent it from being used for that for the moment. But that's okay, that stuff's coming, so just wait. And if you use like Apollo and Relay, like that stuff's coming anyway, so you won't even maybe need to touch it. And if you're feeling adventurous, you should read the docs and read through the source code of React Cache and like get involved.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 196,
+   "ms": 2576410,
+   "speaker": "Jared Palmer",
+   "old": "use react.lazy to,",
+   "new": "use React.lazy to,",
+   "source": "model-knowledge",
+   "reason": "The React API is named React.lazy.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 62,
+   "replaced": [
+    "use",
+    "react.lazy",
+    "to,"
+   ],
+   "tokens": [
+    "use",
+    "React.lazy",
+    "to,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "You want to start your movement, I'll say- I won't say migration, I'll say movement- basically focusing on 3 things. The first thing you're gonna want to do is load- use like React.lazy, which is a helper to lazy load modules. Uh, so if you use create-react-app, you use webpack, if you use Parcel, um, they support dynamic imports. And you can use react.lazy to, in addition uh to Suspense, to more ergonomically uh lazy load your modules. You could do this before with a React component, but it would not be as fun and also as terse. Um, so that that's like thing one. So like module code splitting, that's thing one. Thing two are like assets. Uh, you can use React cache today, tomorrow, to intelligently create placeholders and fallbacks and orchestrate the loading and caching of your app's images, audio, video, script even. Um, and that's really, really awesome too. Uh, and then the last thing that you may need to wait on, and this is my suggestion, is uh data. So you can use React Cache and Suspense to fetch JSON and store it, but there are some fundamental things that are missing right now from React Cache, like normalization. Invalidation, which like pretty much prevent it from being used for that for the moment. But that's okay, that stuff's coming, so just wait. And if you use like Apollo and Relay, like that stuff's coming anyway, so you won't even maybe need to touch it. And if you're feeling adventurous, you should read the docs and read through the source code of React Cache and like get involved.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 18,
+   "ms": 276280,
+   "speaker": "Jared Palmer",
+   "old": "React Adapt",
+   "new": "React Adopt",
+   "source": "notes",
+   "reason": "The library for chaining render props is react-adopt, which the episode notes list.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 0,
+   "segment": 66,
+   "ms": 728430,
+   "speaker": "Jared Palmer",
+   "old": "Field Array,",
+   "new": "FieldArray,",
+   "source": "model-knowledge",
+   "reason": "Formik's list component is named FieldArray.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 194,
+   "ms": 2511953,
+   "speaker": "Jared Palmer",
+   "old": "Formic.",
+   "new": "Formik.",
+   "source": "notes",
+   "reason": "The library name formik is in the episode notes; Formik is its official casing.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 2,
+   "segment": 196,
+   "ms": 2554110,
+   "speaker": "Jared Palmer",
+   "old": "React cache",
+   "new": "React Cache",
+   "source": "notes",
+   "reason": "Refers to the react-cache library, written as 'React Cache' elsewhere in the transcript.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "dcd83115c4",
+   "segment": 12,
+   "ms": 237250,
+   "time": "00:03:57",
+   "speaker": "Jared Palmer",
+   "words": "Apple Z",
+   "note": "Possibly 'Command Z' (undo); confirm what the speaker said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7834c86e1c",
+   "segment": 116,
+   "ms": 1558397,
+   "time": "00:25:58",
+   "speaker": "Jared Palmer",
+   "words": "React Cache or Acash.",
+   "note": "'Acash' is likely a misheard library name (possibly a cache library); verify against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "66ad99b3d5",
+   "segment": 90,
+   "ms": 937660,
+   "time": "00:15:37",
+   "speaker": "Jared Palmer",
+   "words": "JavaScript, 100%",
+   "note": "Low-confidence word; it may be a different word, such as 'Honestly'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a0a0005552",
+   "segment": 180,
+   "ms": 2359837,
+   "time": "00:39:19",
+   "speaker": "Jared Palmer",
+   "words": "React.concurrent mode",
+   "note": "Likely refers to the React ConcurrentMode component (unstable_ConcurrentMode); the exact API name is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a4775845aa",
+   "segment": 216,
+   "ms": 2825750,
+   "time": "00:47:05",
+   "speaker": "chantastic",
+   "words": "second season of React For 25 days",
+   "note": "Probably \"React Holiday\" (per the notes, season two starts December 1st). The word \"Holiday\" may have been dropped; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ea22d32e67",
+   "segment": 216,
+   "ms": 2807780,
+   "time": "00:46:47",
+   "speaker": "chantastic",
+   "words": "reactpodcast.com/28",
+   "note": "This is episode 29, so the URL may be /29. Check what the speaker actually says.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4749c93cc3",
+   "segment": 216,
+   "ms": 2807780,
+   "time": "00:46:47",
+   "speaker": "chantastic",
+   "words": "what React ⟦future⟧ means",
+   "note": "Low-confidence word. Possibly \"React's future\" or something else; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:56:03.855Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

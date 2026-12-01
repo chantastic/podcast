@@ -1,0 +1,623 @@
+{
+ "stage": "B",
+ "slug": "25",
+ "version": 2,
+ "stageA": {
+  "providerId": "c6895781-fe8f-4e9c-ba5b-c5f7f86a2fae",
+  "fingerprint": "25d19f7600cecd3bc7fb74b4955c68c39af060d3eed9d1c7083e6d5fa2aee993",
+  "r2": "reactpodcast/transcripts/versions/25/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "c2a1a4614f1bfdc79677f689b1144b58cb45895aa061f84525655af51048770c",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Diana Mounter",
+  "Emily Plummer",
+  "Jon Rohan",
+  "Jina Anne",
+  "NYCDSC",
+  "Matt McVickar",
+  "Sebastian Markbåge",
+  "Lerna",
+  "Probot",
+  "MDX",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 25: Make Brilliant Messes with Diana Mounter and Emily Plummer\n\nEpisode notes:\nDiana and Emily create design systems at GitHub.\nChantastic asks them about the story of design at GitHub, what role React will play in future systems, and what community tools that make their job easier.\nThey talk Rails, Lerna, monorepos, Figma, component APIs, and the importance of supporting your design system by supporting designers and engineers.\nIt’s a great discussion for everyone looking to improve processes in a legacy application.\nFeaturing\nDiana Mounter — Twitter , GitHub , Website\nEmily Plummer — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nJon Rohan — Systems Designer at GitHub\nJina Anne — Design Systems OG, DSC organizer @sf_dsc , @NYC_DSC\nNYCDSC — Design Systems Coalition meetup in New York\nDonut.js — Emily's web development meetup in Portland. Organized by Matt McVickar\nPrimer Style Guide — Resources, tooling, and design guidelines for building websites with Primer, GitHub's front-end framework\nMinimal API Surface Area — JSConf EU talk by Sebastian Markbåge\nBEM naming methodology — Conventions for extendable and reusable interface components\nDesign systems at GitHub — A Medium piece by Diana on everything design systems at GitHub. It goes into the tech and support roles of the Design Systems team\nLerna — 🐉 A tool for managing JavaScript projects with multiple packages\nUsing Figma designs to build the Octicons icon library — An article by Jon Rohan on their new icon system\nstyled-system — ✨ Responsive, theme-based style props for building design systems with React\nemotion — Performant and flexible CSS-in-JS\nProbot — GitHub Apps to automate\nand improve your workflow\nPrimer Component — GitHub's React component driven style system\nNext.js — A React framework\nMDX — Markdown for the component era.\nmdx-docs — 📝 Document and develop React components with MDX and Next.js\nAndrew Clark: React Suspense — A powerful new set of primitives for addressing longstanding problems in UI development\n@githubprimer — The design system that powers GitHub. Maintained by @broccolini, @jonrohan, @shawnbot, & @emplums\n\nDescription:\nDiana and Emily create design systems at GitHub.\nChantastic asks them about the story of design at GitHub, what role React will play in future systems, and what community tools that make their job easier.\nThey talk Rails, Lerna, monorepos, Figma, component APIs, and the importance of supporting your design system by supporting designers and engineers.\nIt’s a great discussion for everyone looking to improve processes in a legacy application.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 16812,
+  "outputTokens": 1554,
+  "usd": 0.0983,
+  "basis": "observed (111 runs)"
+ },
+ "usage": {
+  "input": 22573,
+  "output": 2489,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1401,
+ "runMs": 144926,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "8926427a-e51b-4d4b-82b8-f9bc02c56ca9",
+   "ms": 8939,
+   "usage": {
+    "input": 7342,
+    "output": 673,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "7b384d4d-829c-4cc0-8a20-23ed0073ae0f",
+   "ms": 13789,
+   "usage": {
+    "input": 7883,
+    "output": 1056,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 7,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "aaf49572-0359-403c-9e57-ef1ff1a40a5a",
+   "ms": 116949,
+   "usage": {
+    "input": 7348,
+    "output": 760,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 354760,
+   "speaker": "Diana Mounter",
+   "old": "So Prima actually",
+   "new": "So Primer actually",
+   "source": "notes",
+   "reason": "GitHub's design system is Primer, per the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 24,
+   "replaced": [
+    "So",
+    "Prima",
+    "actually"
+   ],
+   "tokens": [
+    "So",
+    "Primer",
+    "actually"
+   ],
+   "segmentBefore": "Okay. Um, I can definitely uh start on the history and and sort of roughly where we're heading um from the viewpoint right now. So Prima actually started as a uh a gem, um actually, that I I learned only a few months ago. Which just had common styles and assets that were helpful for um Ruby applications that GitHub was building. And at some point, that evolved into just being about um the CSS. And uh it's gone through many iterations. Um so before people were using the term design systems, um there was there was for a long time at GitHub an effort to to uh you know find a way to share like um common styles and patterns. Uh and then and then I think 2013 or so, they started to write documentation for this. And in 2015, um that was open sourced as Prisma, and um that documentation was made public. But yeah, there has been like um various versions of Prisma uh used internally for years and years. Uh, so I started at GitHub at the end of 2015 and started poking around the design system and the styles. And I just noticed that there was a lot of things that weren't really built with reuse in mind. And there were a lot of— uh there's a sort of ever-growing amount of code bloat, CSS bloat in the .com repo. Uh, I'm probably gonna say .com instead of github.com, but that's what I mean when I say .com.",
+   "overCorrection": {
+    "oldWords": [
+     "Prima"
+    ],
+    "newWords": [
+     "Primer"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 406010,
+   "speaker": "Diana Mounter",
+   "old": "as Prisma,",
+   "new": "as Primer,",
+   "source": "notes",
+   "reason": "GitHub's design system is Primer, per the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 146,
+   "replaced": [
+    "as",
+    "Prisma,"
+   ],
+   "tokens": [
+    "as",
+    "Primer,"
+   ],
+   "segmentBefore": "Okay. Um, I can definitely uh start on the history and and sort of roughly where we're heading um from the viewpoint right now. So Primer actually started as a uh a gem, um actually, that I I learned only a few months ago. Which just had common styles and assets that were helpful for um Ruby applications that GitHub was building. And at some point, that evolved into just being about um the CSS. And uh it's gone through many iterations. Um so before people were using the term design systems, um there was there was for a long time at GitHub an effort to to uh you know find a way to share like um common styles and patterns. Uh and then and then I think 2013 or so, they started to write documentation for this. And in 2015, um that was open sourced as Prisma, and um that documentation was made public. But yeah, there has been like um various versions of Prisma uh used internally for years and years. Uh, so I started at GitHub at the end of 2015 and started poking around the design system and the styles. And I just noticed that there was a lot of things that weren't really built with reuse in mind. And there were a lot of— uh there's a sort of ever-growing amount of code bloat, CSS bloat in the .com repo. Uh, I'm probably gonna say .com instead of github.com, but that's what I mean when I say .com.",
+   "overCorrection": {
+    "oldWords": [
+     "Prisma,"
+    ],
+    "newWords": [
+     "Primer,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 413210,
+   "speaker": "Diana Mounter",
+   "old": "of Prisma uh",
+   "new": "of Primer uh",
+   "source": "notes",
+   "reason": "GitHub's design system is Primer, per the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 164,
+   "replaced": [
+    "of",
+    "Prisma",
+    "uh"
+   ],
+   "tokens": [
+    "of",
+    "Primer",
+    "uh"
+   ],
+   "segmentBefore": "Okay. Um, I can definitely uh start on the history and and sort of roughly where we're heading um from the viewpoint right now. So Primer actually started as a uh a gem, um actually, that I I learned only a few months ago. Which just had common styles and assets that were helpful for um Ruby applications that GitHub was building. And at some point, that evolved into just being about um the CSS. And uh it's gone through many iterations. Um so before people were using the term design systems, um there was there was for a long time at GitHub an effort to to uh you know find a way to share like um common styles and patterns. Uh and then and then I think 2013 or so, they started to write documentation for this. And in 2015, um that was open sourced as Primer, and um that documentation was made public. But yeah, there has been like um various versions of Prisma uh used internally for years and years. Uh, so I started at GitHub at the end of 2015 and started poking around the design system and the styles. And I just noticed that there was a lot of things that weren't really built with reuse in mind. And there were a lot of— uh there's a sort of ever-growing amount of code bloat, CSS bloat in the .com repo. Uh, I'm probably gonna say .com instead of github.com, but that's what I mean when I say .com.",
+   "overCorrection": {
+    "oldWords": [
+     "Prisma"
+    ],
+    "newWords": [
+     "Primer"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 272451,
+   "speaker": "Emily Plummer",
+   "old": "DonutJS.",
+   "new": "Donut.js.",
+   "source": "notes",
+   "reason": "The notes spell the meetup name Donut.js.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 148,
+   "replaced": [
+    "DonutJS."
+   ],
+   "tokens": [
+    "Donut.js."
+   ],
+   "segmentBefore": "Yeah, so I've always been typically like a front-end engineer at every job I've been at. I in my previous jobs, I did front-end work. I was at Buffer before this and I did some work on their component system and just lots and lots of work in React and When I saw the job listing for design system engineer, to be honest, I didn't even know that was a job title that I could have. And I was like, this is perfect. Like everything in this job description is exactly what I want to do in my job. So I was super excited. Um, and yeah, it's been great. We've been building out a little component library and it's been a lot of fun. I also have a meetup in Portland. I don't totally run it anymore, but I started it a few years ago. It's called DonutJS. It's a donut-themed meetup. Lightning Talks. It's now run by Matt McVickar.",
+   "overCorrection": {
+    "oldWords": [
+     "DonutJS."
+    ],
+    "newWords": [
+     "Donut.js."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 15,
+   "ms": 310920,
+   "speaker": "Emily Plummer",
+   "old": "\"Dana.js,\"",
+   "new": "\"Donut.js,\"",
+   "source": "notes",
+   "reason": "Emily's meetup is Donut.js, per the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "\"Dana.js,\""
+   ],
+   "tokens": [
+    "\"Donut.js,\""
+   ],
+   "segmentBefore": "Uh all kinds of stuff. It's mostly— it's called \"Dana.js,\" but we've had like Ruby talks, we've had all kinds of different technologies, and then we have people come in and talk. I think someone did a talk on meditation and work-life balance, so kind of any kind of tangentially related topic is fair game.",
+   "overCorrection": {
+    "oldWords": [
+     "\"Dana.js,\""
+    ],
+    "newWords": [
+     "\"Donut.js,\""
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 28,
+   "ms": 855300,
+   "speaker": "chantastic",
+   "old": "Dana,",
+   "new": "Diana,",
+   "source": "seed",
+   "reason": "Addressing Diana, who wrote the design systems post.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 2,
+   "replaced": [
+    "Dana,"
+   ],
+   "tokens": [
+    "Diana,"
+   ],
+   "segmentBefore": "So um Dana, you meant you wrote a post about a lot of the things that you're doing at GitHub, the way you're implementing design systems, the approach you're taking, the things you're learning, and how you're documenting everything. Um you mentioned in that solving the high-impact problems first. Uh, what were some of the high-impact problems that you solved first at GitHub and are continuing to solve?",
+   "overCorrection": {
+    "oldWords": [
+     "Dana,"
+    ],
+    "newWords": [
+     "Diana,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 36,
+   "ms": 1260573,
+   "speaker": "Diana Mounter",
+   "old": "OctoKons",
+   "new": "Octicons",
+   "source": "notes",
+   "reason": "Misrecognition of GitHub's Octicons icon library.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 59,
+   "replaced": [
+    "OctoKons"
+   ],
+   "tokens": [
+    "Octicons"
+   ],
+   "segmentBefore": "This the last few days I've just been rebuilding like one of our Primer websites with Primer React and I pretty much have everything I need. So it's got quite good coverage already. Um but that's something we'll do is build um we'll build our own Like we have a bunch of documentation sites, like we have like the OctoKons website that is in desperate need of refactoring. So we'll test our own, we'll test our own library and and to help us understand like what that might be like for developers at GitHub, whether even if it's just like an experiment or a prototype or like some actual GitHub apps working with the API.",
+   "overCorrection": {
+    "oldWords": [
+     "OctoKons"
+    ],
+    "newWords": [
+     "Octicons"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 37,
+   "ms": 1279984,
+   "speaker": "chantastic",
+   "old": "OctoKons",
+   "new": "Octicons",
+   "source": "notes",
+   "reason": "Misrecognition of GitHub's Octicons icon library.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "OctoKons"
+   ],
+   "tokens": [
+    "Octicons"
+   ],
+   "segmentBefore": "So you mentioned the OctoKons and Icons seem to be just torturous when you try to split them between platforms. I'm curious how your experience has been.",
+   "overCorrection": {
+    "oldWords": [
+     "OctoKons"
+    ],
+    "newWords": [
+     "Octicons"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 41,
+   "ms": 1404550,
+   "speaker": "chantastic",
+   "old": "Octocons?",
+   "new": "Octicons?",
+   "source": "notes",
+   "reason": "Misrecognition of GitHub's Octicons icon library.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 35,
+   "replaced": [
+    "Octocons?"
+   ],
+   "tokens": [
+    "Octicons?"
+   ],
+   "segmentBefore": "Yeah, so how has your experience with Lerna been in terms of managing the component libraries and whatnot as a monorepo? I'm assuming, based on your statement, that those components are independently versioned. Unlike the Octocons?",
+   "overCorrection": {
+    "oldWords": [
+     "Octocons?"
+    ],
+    "newWords": [
+     "Octicons?"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 42,
+   "ms": 1406371,
+   "speaker": "Diana Mounter",
+   "old": "Prima CSS, the Prima CSS",
+   "new": "Primer CSS, the Primer CSS",
+   "source": "notes",
+   "reason": "Primer CSS is GitHub's CSS framework.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 2,
+   "replaced": [
+    "Prima",
+    "CSS,",
+    "the",
+    "Prima",
+    "CSS"
+   ],
+   "tokens": [
+    "Primer",
+    "CSS,",
+    "the",
+    "Primer",
+    "CSS"
+   ],
+   "segmentBefore": "In in Prima CSS, the Prima CSS repo is independently versioned and probably will will will stay like that for now, at least, because there we have to kind of care a bit more about the the bundle size of the of the CSS. And we've also split it into meta packages for use in marketing sites and more of an application that has lots of form fields and things like that. Yeah, so that that's partly for convenience of the the sort of apps that are consuming the design system. And so yeah, that's independently versioned. And honestly, Lerna was a godsend like after the the previous workflow. And um I had to read through people's commits to try and understand what type of changes they had made and like make my- because any at that point, anyone could update anything. And try and glean from that whether it was a breaking change or not. And then just yeah, having something, having it all in the monorepo was great so we could make changes to variables that affected a bunch of different components and then just run a command and publish it. I think we created some problems for ourselves with automating too many things and and sort of pushing it a bit, but-",
+   "overCorrection": {
+    "oldWords": [
+     "Prima",
+     "Prima"
+    ],
+    "newWords": [
+     "Primer",
+     "Primer"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1040952,
+   "speaker": "Diana Mounter",
+   "old": "Surfer",
+   "new": "Surface",
+   "source": "notes",
+   "reason": "The talk is 'Minimal API Surface Area' by Sebastian Markbåge.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 57,
+   "replaced": [
+    "Surfer"
+   ],
+   "tokens": [
+    "Surface"
+   ],
+   "segmentBefore": "Yeah, I think slightly different area of support. I think one of the other things that we do is do a lot of just in-person support. So I think, yeah, I think the best thing that we can do is to build a a really great API for the design system. That's really important. So Minimal API Surfer is a great talk and I I actually want to watch it like multiple times more and I and I want to get make my team watch it again because I think there's a lot of really great advice that you and that is actually, even though it's not necessarily talking about design systems, like it's all very relevant. And I think that is one of our big goals is create like um an API within that you can learn from just by using it really quickly. And make and like if you learn how to use a component over here, um there's some similarities or consistency with how you apply props to this other component in this other area. The API is the most important thing, but we still have to support people in real life learning to use the system. And so we do a lot of in-person things. So as well as documentation, we also do things like um we have a first responder rotation. Triage issues that are coming in. We we make ourselves more available than the rest of the team to respond to questions and answer— like people— we have a Slack channel and people post questions in there. Um we review every pull request in .com that is touching CSS and and help make sure that they um know how to use the design system and give us some just general CSS guidance. And so um we started doing that with React too. But that doing pairing, doing the first responder, being available in Slack, and probably running some in-person like tutorial sessions will be all part of the things that we need to do to help people really learn how to use the system and support them. Otherwise, you're sort of like building it and then going, \"Have fun!\"",
+   "overCorrection": {
+    "oldWords": [
+     "Surfer"
+    ],
+    "newWords": [
+     "Surface"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 46,
+   "ms": 1513786,
+   "speaker": "Diana Mounter",
+   "old": "Senva",
+   "new": "SemVer",
+   "source": "model-knowledge",
+   "reason": "Semantic versioning (SemVer), discussed alongside npm publishing.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Senva"
+   ],
+   "tokens": [
+    "SemVer"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "You setting up a monorepo and using Lerna is a really good way to just finally make yourself understand Like Senva and how npm and publishing works. And it like, I am so glad I did that, even though it was really hard at the time. It's like, yeah, it's a really good way to learn all that stuff.",
+   "overCorrection": {
+    "oldWords": [
+     "Senva"
+    ],
+    "newWords": [
+     "SemVer"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 68,
+   "ms": 2003527,
+   "speaker": "Diana Mounter",
+   "old": "in Prima as",
+   "new": "in Primer as",
+   "source": "notes",
+   "reason": "Primer is GitHub's CSS framework; 'Prima' is a misrecognition.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 93,
+   "replaced": [
+    "in",
+    "Prima",
+    "as"
+   ],
+   "tokens": [
+    "in",
+    "Primer",
+    "as"
+   ],
+   "segmentBefore": "I kind of want to add a bit more history to that. When we were like, oh, we're gonna build a Primer React component library, it, you know, I actually, uh, we did actually start off with um styled-components and styled-system, um, partly because that was something I was familiar with and could quickly make a a sort of prototype of what a Primer React design system might look like. But, you know, it wouldn't it didn't make sense for us to like rewrite the styles for every um component that we have in Prima as as a starting point. I think there is uh or was a little bit of like resistance to CSS-in-JS, or like what does that really mean or look like? So it made sense to us to be a bit more like pragmatic and we could make quicker progress by just using the existing class names. And but when we got to the we kind of got to this inflection point with uh what we call our system props or system utilities, because they're kind of like what people might have used in CSS. And we were trying to do that with our own sort of approach and using class names. And it just got to the point where we were like, we could just use styled-system.",
+   "overCorrection": {
+    "oldWords": [
+     "Prima"
+    ],
+    "newWords": [
+     "Primer"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 70,
+   "ms": 2062674,
+   "speaker": "Diana Mounter",
+   "old": "style system.",
+   "new": "styled system.",
+   "source": "notes",
+   "reason": "Refers to the styled-system library mentioned throughout.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 61,
+   "replaced": [
+    "style",
+    "system."
+   ],
+   "tokens": [
+    "styled",
+    "system."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "And it was a lot of work, but it was like, we wanted we wanted that API. And and so we're like, let's just use that. So yeah, that's why we have a bit of a mix of both, but I think over time we will gradually replace like um all our sort of CSS class names with Emotion and and style system.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 79,
+   "ms": 2220713,
+   "speaker": "Diana Mounter",
+   "old": "Andy Clark",
+   "new": "Andrew Clark",
+   "source": "notes",
+   "reason": "Episode notes list Andrew Clark's React Suspense talk.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 41,
+   "replaced": [
+    "Andy",
+    "Clark"
+   ],
+   "tokens": [
+    "Andrew",
+    "Clark"
+   ],
+   "segmentBefore": "Technologies I'm excited about or stuff in the React space, even though this is deeper into the sort of engineering side than I am frequently sort of getting into, I'm really interested to see what happens with React Suspense. I saw Andy Clark speak at the Zeit Conference and that really excited me 'cause even just from the designer side, I think that yeah, we could do a lot better with our loading state than just, yeah, here's a spinner and now wait for all of the content to load. And I think this, I think it helps solve some really great design problems. So I think it's really interesting when stuff comes from the sort of more the engineering development side of things that actually really influences and and kind of teaches the design world all the um some new things. So that's really exciting. And I'm just really excited about what we're building and using, yeah, Next, Now, MDX docs, and then things like styled-system and Emotion. It's just like, it feels awesome. I feel like, yeah, finally, fine. I feel like I'm finally in the future. I mean, even just like, are you, have you heard of MDX Deck? So I used that for my slides for Zeit, and I was just like, this is amazing. I was like making my illustrations in Figma, in, you know, which is a web tool. I'm writing my slides in Markdown and using React components. And I was like, this is all the technologies I want to use. I like, I don't have to use Keynote anymore.",
+   "overCorrection": {
+    "oldWords": [
+     "Andy"
+    ],
+    "newWords": [
+     "Andrew"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 48,
+   "ms": 1542770,
+   "speaker": "Diana Mounter",
+   "old": "Octocon",
+   "new": "Octicon",
+   "source": "notes",
+   "reason": "Singular of Octicons, GitHub's icon set.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "3213c0eabf",
+   "segment": 79,
+   "ms": 2222071,
+   "time": "00:37:02",
+   "speaker": "Diana Mounter",
+   "words": "Zeit Conference",
+   "note": "Likely ZEIT Day conference; confirm the wording.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cedf7f7c93",
+   "segment": 61,
+   "ms": 1834680,
+   "time": "00:30:34",
+   "speaker": "Emily Plummer",
+   "words": "ClassNames",
+   "note": "Likely the 'classnames' npm library; casing uncertain.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:00:57.119Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

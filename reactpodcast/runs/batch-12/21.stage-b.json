@@ -1,0 +1,325 @@
+{
+ "stage": "B",
+ "slug": "21",
+ "version": 2,
+ "stageA": {
+  "providerId": "c4b2de59-6ee9-48fa-9f04-c5b1aa6e15d2",
+  "fingerprint": "c1f040490a64f8d8ba6a3c3ca9ec4f39b2a8a7ee9d92d29707901b8291523a1f",
+  "r2": "reactpodcast/transcripts/versions/21/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6e4b163b3fbb18cd37a0e4250ea6f2aa124ba9a331baae86202f031156523aa1",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Kent C. Dodds",
+  "Compound Components",
+  "CodeSandbox",
+  "Prop Collections",
+  "Simply React",
+  "Brent Jackson",
+  "Adam Morse",
+  "Sunil Pai",
+  "Sarah Drasner",
+  "Marcy Sutton",
+  "Nitin Tulswani",
+  "Shawn Wang",
+  "Ryan Florence",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 21: Delete Your Components with Kent C. Dodds\n\nEpisode notes:\nChantastic talks with Kent C. Dodds about his adventures in React development and why we should be optimizing code for delete-ability. They discuss React Rally, managing your career, taming your ego, keeping healthy and happy on Twitter, tools for composing components well and when to use them, and what’s next for React.\nFeaturing\nKent C. Dodds — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\ndownshift — 🏎 Primitive to build simple, flexible, WAI-ARIA compliant enhanced input React components\nCompound Components — Ryan's Phoenix ReactJS talk on compound components\nglamorous — 💄 Maintainable CSS with React\nCodeSandbox\nProp Collections — How to give rendering control to users with prop getters\nSimply React — Kent's 2018 React Rally talk on compound components and composition\nreact-redocx\nmdx-deck\nBrent Jackson\nAdam Morse\nSunil Pai\nSarah Drasner\nMarcy Sutton\nNitin Tulswani\nShawn Wang\nRyan Florence\n\nDescription:\nChantastic talks with Kent C. Dodds about his adventures in React development and why we should be optimizing code for delete-ability. They discuss React Rally, managing your career, taming your ego, keeping healthy and happy on Twitter, tools for composing components well and when to use them, and what’s next for React.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21973,
+  "outputTokens": 2053,
+  "usd": 0.129,
+  "basis": "observed (115 runs)"
+ },
+ "usage": {
+  "input": 31730,
+  "output": 1911,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1651,
+ "runMs": 33638,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "c05e5d13-53c3-4159-9863-6778e7beaa93",
+   "ms": 5110,
+   "usage": {
+    "input": 8153,
+    "output": 317,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "fd656836-2390-4717-8a88-58386f933ddd",
+   "ms": 9157,
+   "usage": {
+    "input": 9588,
+    "output": 655,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "1259de74-56c5-4a3c-acc6-ef142ff7707b",
+   "ms": 2013,
+   "usage": {
+    "input": 8755,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "54eee9a6-96a4-47ff-b929-5533bbe24247",
+   "ms": 12135,
+   "usage": {
+    "input": 5234,
+    "output": 923,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 94,
+   "ms": 1660226,
+   "speaker": "Kent C. Dodds",
+   "old": "Ivis",
+   "new": "Ives",
+   "source": "model-knowledge",
+   "reason": "The creator of CodeSandbox is Ives van Hoorne.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 2,
+   "replaced": [
+    "Ivis"
+   ],
+   "tokens": [
+    "Ives"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "The, uh, Ivis was the first one to ship, uh, Downshift to production.",
+   "overCorrection": {
+    "oldWords": [
+     "Ivis"
+    ],
+    "newWords": [
+     "Ives"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 98,
+   "ms": 1675349,
+   "speaker": "Kent C. Dodds",
+   "old": "Evis",
+   "new": "Ives",
+   "source": "model-knowledge",
+   "reason": "The creator of CodeSandbox is Ives van Hoorne.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "Evis"
+   ],
+   "tokens": [
+    "Ives"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "It's just like, yeah, that, that. That guy is just incredible. I, yeah, proud supporter of, of Evis for sure. He's great.",
+   "overCorrection": {
+    "oldWords": [
+     "Evis"
+    ],
+    "newWords": [
+     "Ives"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 72,
+   "ms": 1433953,
+   "speaker": "Kent C. Dodds",
+   "old": "Forsythe,",
+   "new": "Forsyth,",
+   "source": "model-knowledge",
+   "reason": "The developer's surname is spelled Forsyth (Jared Forsyth).",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 135,
+   "replaced": [
+    "Forsythe,"
+   ],
+   "tokens": [
+    "Forsyth,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Exactly. Exactly. So I was like, well, shoot, I don't want to make it, uh, like, so the, the idea of inversion of control, which is what you're doing when you're implementing a render prop, is you, you give a lot more work to the end user, but in exchange they get a lot more flexibility. So it's kind of like Um, you know, it's in my mind, it's worth it. Uh, and especially with React's composability model, you can make your own implementation of Downshift, and then you just use it like you would a normal thing. Um, but then you can dive deep if you need to get the flexibility. Um, but the problem is that now they have to start applying all the props that they need to. And, um, and Jared Forsythe, I just randomly ran into in the San Jose airport around the same time, And um he said— I I showed it to— I was like, we were about to get on the plane and I wasn't sure I was gonna sit next to him or anything. So I was like, hey, listen, could we— um could I show you something really quick? I want your opinion. And uh he said, well, what if you had like this collection of props, like this object that you spread, you tell people to spread this on the input, like wherever they render it. I was like, oh, sweet. Yeah, that's a great idea. And so that's where the props collection um idea came came out of, was it's a just I I say, here's, here's the props you should apply to your input. And now, um, all the, you don't have to worry about it. So it's a little bit more work, but it's not so much that it's unreasonable. Sure. Um, and, um, like the alternative was you have to render this Downshift input. Well, now you can render anything you want and just apply these props. So it's, uh, it's just as much work. It's just different work.",
+   "overCorrection": {
+    "oldWords": [
+     "Forsythe,"
+    ],
+    "newWords": [
+     "Forsyth,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 160,
+   "ms": 2728030,
+   "speaker": "Kent C. Dodds",
+   "old": "MDX deck.",
+   "new": "mdx-deck.",
+   "source": "notes",
+   "reason": "Brent Jackson's library is mdx-deck, per the episode links.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "MDX",
+    "deck."
+   ],
+   "tokens": [
+    "mdx-deck."
+   ],
+   "segmentBefore": "Yeah, so uh Brent Jackson comes to mind because my slides are using his MDX deck.",
+   "overCorrection": {
+    "oldWords": [
+     "MDX"
+    ],
+    "newWords": [
+     "mdx-deck."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 170,
+   "ms": 2767307,
+   "speaker": "Kent C. Dodds",
+   "old": "Babel plugin Macross",
+   "new": "babel-plugin-macros",
+   "source": "model-knowledge",
+   "reason": "Kent built babel-plugin-macros; 'Macross' is a mishearing.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 3,
+   "segment": 176,
+   "ms": 2859980,
+   "speaker": "Kent C. Dodds",
+   "old": "Redox, Redox.",
+   "new": "Redocx, Redocx.",
+   "source": "notes",
+   "reason": "Nitin's React renderer for Word documents is react-redocx, per the episode links.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "1cdd0baed9",
+   "segment": 29,
+   "ms": 507210,
+   "time": "00:08:27",
+   "speaker": "Speaker B",
+   "words": "Ken a few weeks back",
+   "note": "The guest referred to as 'Ken' is unclear; it could be a misrecognised name of an earlier React Podcast guest. Check the audio before changing it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8aeb6ac6ae",
+   "segment": 74,
+   "ms": 1498486,
+   "time": "00:24:58",
+   "speaker": "Kent C. Dodds",
+   "words": "onkeyup and",
+   "note": "This is a low-confidence event handler name; it could be onKeyDown, onKeyUp or something else. It also needs camelCase.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1c0aa414b3",
+   "segment": 170,
+   "ms": 2772763,
+   "time": "00:46:12",
+   "speaker": "Kent C. Dodds",
+   "words": "that Murmurs",
+   "note": "Likely Adam Morse (handle mrmrs, cat avatar); unclear whether the speaker said the handle or the name.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "799d07467a",
+   "segment": 189,
+   "ms": 2988360,
+   "time": "00:49:48",
+   "speaker": "Speaker B",
+   "words": "Reach. UI.",
+   "note": "Should probably read 'Reach UI.'; this is a punctuation-only fix, so it was not edited.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:06:38.617Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}
