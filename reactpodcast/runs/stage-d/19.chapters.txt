@@ -1,0 +1,8 @@
+00:00:00 Michael in the guest seat
+00:06:56 MooTools, jQuery and early libraries
+00:13:53 Shadowbox, first open source project
+00:16:32 Funding open source with React Training
+00:20:47 React Router and React's growth
+00:28:01 The genesis of unpkg
+00:35:44 Modules in the browser
+00:42:52 Babel, Suspense and Jordan Walke

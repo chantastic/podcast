@@ -1,0 +1,134 @@
+{
+ "stage": "D",
+ "slug": "18",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "0c7a6e324aa8574f862198a2ed06cf798dc29e375316e9587e1cd67de26d51c5",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 75,
+ "estimate": {
+  "inputTokens": 7466,
+  "outputTokens": 1000,
+  "usd": 0.0499
+ },
+ "usage": {
+  "input": 9132,
+  "output": 563,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0478,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "From Microsoft Research to Facebook"
+  },
+  {
+   "start_ms": 332600,
+   "line": 20,
+   "title": "What Prepack does"
+  },
+  {
+   "start_ms": 670600,
+   "line": 37,
+   "title": "Production readiness and unknowns"
+  },
+  {
+   "start_ms": 885560,
+   "line": 46,
+   "title": "Time to first interaction"
+  },
+  {
+   "start_ms": 1101880,
+   "line": 56,
+   "title": "Adoption, REPL, and contributing"
+  },
+  {
+   "start_ms": 1242000,
+   "line": 65,
+   "title": "Exciting projects and the Prepack team"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Prepack",
+   "kind": "technology",
+   "mentions": 68
+  },
+  {
+   "name": "Nikolai Tillmann",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 21
+  },
+  {
+   "name": "symbolic execution",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "time to first interaction",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "render functions",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "global code",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "PEX",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Microsoft Research",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 20
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "tracing JIT",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Sebastian Markbåge",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Dominic Gannaway",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Inferno",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Nikolai Tillmann is building Prepack, a tool that runs your JavaScript at build time and emits code that rebuilds the final heap without the computation. He traces it back to symbolic execution work on PEX at Microsoft Research. He and chantastic cover optimizing global code, modeling the environment on mobile versus the web, folding React render functions, and time to first interaction.",
+ "createdAt": "2026-12-01T21:04:00.802Z"
+}

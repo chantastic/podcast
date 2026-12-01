@@ -1,0 +1,9 @@
+00:00:00 Alex's role at Atlassian
+00:05:57 What makes React Beautiful DND different
+00:11:46 Origins in Jira Core
+00:13:50 Performance techniques
+00:18:40 Accessibility and screen reader messaging
+00:22:54 Decoupling input from effects
+00:26:04 Render props API
+00:28:28 Engineering health and zero bugs
+00:31:15 Inspiring projects and parting wisdom

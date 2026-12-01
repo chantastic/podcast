@@ -1,0 +1,6 @@
+00:00:00 From Microsoft Research to Facebook
+00:05:32 What Prepack does
+00:11:10 Production readiness and unknowns
+00:14:45 Time to first interaction
+00:18:21 Adoption, REPL, and contributing
+00:20:42 Exciting projects and the Prepack team

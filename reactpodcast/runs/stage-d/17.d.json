@@ -1,0 +1,155 @@
+{
+ "stage": "D",
+ "slug": "17",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "91d923fdb98d9256eb9f779761cd7f118518080bd818dc51c818e33c752d3e4a",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 108,
+ "estimate": {
+  "inputTokens": 12819,
+  "outputTokens": 1000,
+  "usd": 0.0713
+ },
+ "usage": {
+  "input": 15289,
+  "output": 626,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0737,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Alex's role at Atlassian"
+  },
+  {
+   "start_ms": 357580,
+   "line": 20,
+   "title": "What makes React Beautiful DND different"
+  },
+  {
+   "start_ms": 706940,
+   "line": 36,
+   "title": "Origins in Jira Core"
+  },
+  {
+   "start_ms": 830580,
+   "line": 41,
+   "title": "Performance techniques"
+  },
+  {
+   "start_ms": 1120400,
+   "line": 54,
+   "title": "Accessibility and screen reader messaging"
+  },
+  {
+   "start_ms": 1374200,
+   "line": 66,
+   "title": "Decoupling input from effects"
+  },
+  {
+   "start_ms": 1564840,
+   "line": 75,
+   "title": "Render props API"
+  },
+  {
+   "start_ms": 1708790,
+   "line": 81,
+   "title": "Engineering health and zero bugs"
+  },
+  {
+   "start_ms": 1875250,
+   "line": 90,
+   "title": "Inspiring projects and parting wisdom"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 7,
+   "title": "React adoption at Atlassian",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "React Beautiful DND",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "Alex Reardon",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Atlassian",
+   "kind": "organization",
+   "mentions": 10
+  },
+  {
+   "name": "drag and drop",
+   "kind": "concept",
+   "mentions": 25
+  },
+  {
+   "name": "accessibility",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "screen reader support",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "React performance",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "render props",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "engineering health",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Jira Core",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "React DND",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Atlaskit",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Flowtype",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Jest",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "keyboard dragging",
+   "kind": "concept",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Alex Reardon builds React Beautiful DND, a drag and drop library for lists grounded in physical metaphors like center of mass. He and chantastic cover keyboard and screen reader support from version 1, controllable messages for any language, render props, and dynamic style updates for 60 updates per second. You get his zero-open-bugs rule and why accessibility can't be retrofitted.",
+ "createdAt": "2026-12-01T21:05:04.193Z"
+}
