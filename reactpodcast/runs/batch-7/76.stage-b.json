@@ -1,0 +1,308 @@
+{
+ "stage": "B",
+ "slug": "76",
+ "version": 1,
+ "stageA": {
+  "providerId": "52a1374d-86bd-49a8-b14b-e056e29e9536",
+  "fingerprint": "c2ac3e710aa910823b111489545f17fd8d5d05c3023e88cfc5b289270741d11c",
+  "r2": "reactpodcast/transcripts/versions/76/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "c4695c6107d17a422696a0104d9eb2b886ee16c2387327b495d6df120b1b13b0",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Rachel Nabors",
+  "React Conf 2019",
+  "Xyra",
+  "Yuzhi Zheng",
+  "Luna Ruan",
+  "Flarnie Marchan",
+  "Sophie Alpert",
+  "Monica Powell",
+  "Sara Vieira",
+  "Greta Strolyte",
+  "Raquel Candeias",
+  "Jessica Franco",
+  "React Community Stories",
+  "Sailor Moon",
+  "React Native Docs",
+  "Vaidehi Joshi",
+  "Linode",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 76: Rachel Nabors on React Community Empowerment\n\nEpisode notes:\nToday we sit down with award winning cartoonist, a book apart author, web animations expert, new member to the React Core Team, and all round lovely human Rachel Nabors.\nWe talk about her journey to React, the Woman at the Heart of React zine (from this year's React Conf), and her charter to make React and React Native documentation friendly, powerful, and inclusive.\nFeaturing\nRachel Nabors — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReact Conf 2019\nWomen at the Heart of React\nXyra (Zine Illustrator)\nYuzhi Zheng\nLuna Ruan\nFlarnie Marchan\nSophie Alpert\nMonica Powell\nSara Vieira\nGreta Strolyte\nRaquel Candeias\nJessica Franco\nWomen at the Heart of React — Zine in the Wild\nZines in the wild at React Conf 2019\nStickers and Foil posters\n@QueerJS in NYC with @waterproofheart\nOslo with @elisabethirg\n@ParissAthena\nAround React Conf with @waterproofheart , @Zizzamia , and @tanvibhakta_\nReact Community Stories — In-depth and ongoing profiles on Women at the Heart of React on Medium\nSailor Moon\nBuilding a Custom React Renderer | Sophie Alpert at React Conf 2019\nAnimation at Work — Rachel's Book with A Book Apart\nWeb Animations Documentation on MDN\nReact Native Docs\nbasecs — with Vaidehi Joshi\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nToday we sit down with award winning cartoonist, a book apart author, web animations expert, new member to the React Core Team, and all round lovely human Rachel Nabors.\nWe talk about her journey to React, the Woman at the Heart of React zine (from this years React Conf), and her charter to make React and React Native documentation friendly, powerful, and inclusive.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25787,
+  "outputTokens": 2445,
+  "usd": 0.152,
+  "basis": "observed (122 runs)"
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "runMs": 2723,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "422ea425-5ea0-49d1-93ac-370ce86a1b47",
+   "ms": 10329,
+   "usage": {
+    "input": 7603,
+    "output": 714,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "f79f0d84-d7ef-469b-9520-1cffb53c16a9",
+   "ms": 37153,
+   "usage": {
+    "input": 7686,
+    "output": 809,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "b4ffd6a2-33c2-4d83-8eaa-bbc5211593fc",
+   "ms": 2075,
+   "usage": {
+    "input": 7735,
+    "output": 67,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "97cb1c0d-e5c5-4419-94c5-9ee7eb25eb2d",
+   "ms": 3803,
+   "usage": {
+    "input": 8658,
+    "output": 205,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "130cd06f-cdcf-4f22-868c-402876370bcc",
+   "ms": 21798,
+   "usage": {
+    "input": 3442,
+    "output": 169,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 14822,
+   "speaker": "chantastic",
+   "old": "book of heart",
+   "new": "Book Apart",
+   "source": "notes",
+   "reason": "The publisher A Book Apart was misheard as 'book of heart'; the episode notes say 'a book apart author'.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "book",
+    "of",
+    "heart"
+   ],
+   "tokens": [
+    "Book",
+    "Apart"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Today we sit down with award-winning cartoonist, a book of heart author, web animations expert, new member of the React core team, and all-around lovely human, Rachel Nabors. We talk about her journey to React, the women at the heart of React Zine at this year's React Conf conference, and her charter to make React React and React Native documentation friendly, powerful, and inclusive. We're doing something I've never done before. We've included a little bit of post-episode chatter. So after the conventional sign-off, there is more. Rachel drops some incredible career knowledge bombs that she agreed to include. Thanks to our sponsors, Linode and Infinite Red. Deploy a server in the Linode cloud in minutes, offering cloud computing plans for every workload, from simple web hosting to CPU-intensive needs like video video encoding, and machine learning, Linode offers a balance of power and price for every customer. When you're in the business of delivering content to customers, you know how important it is to have that content on a server as close to the user as possible. Linode helps you get there. They have 10 data centers worldwide, and 2 were just added in Toronto and Mumbai. Combine that with native SSD storage, a 40 gigabit network, and the industry's fastest processors, they can help you serve your customers as fast as possible. Visit linode.com/react to get a $20 credit. That's linode.com/react, and the promo code REACT2019 will automatically be applied. Infinite Red builds beautiful, functional apps in React Native, and they want to help you bring your ideas to life. Do you have an idea you want to see shared with the world? They'll help you build it. Have an app that's all kinds of busted and need to make it agile again? They can help you fix it. Use their expertise in design, mobile, React Native, Ruby on Rails, Node, Phoenix, and Elixir to get your app on track. Right now, when you sign up for a new project, you'll get 2 tickets to Infinite Red's Chain React Conf in Portland. Chain React is North America's only React Native conference, and attendees are saying it's the friendliest, most educational conference they've ever been to. At the conference, you'll get to meet the team and see why they're the React Native industry experts to help you take your app the distance. To start a project, go to our very special URL, reactpodcast.infinite.red. That's reactpodcast.infinite.red. Get 2 tickets to Chain React Conf 2020 and build a beautiful, functional React Native app with Infinite Red. Rachel Nabors, welcome to React Podcast.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 30,
+   "speaker": "chantastic",
+   "old": "I'm Chantastic.",
+   "new": "chantastic",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 899110,
+   "speaker": "Rachel Nabors",
+   "old": "Henoly",
+   "new": "Hanlon",
+   "source": "model-knowledge",
+   "reason": "Rick Hanlon is the React Native team member at Facebook; 'Henoly' is a misrecognition of his surname.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 1,
+   "segment": 38,
+   "ms": 1150450,
+   "speaker": "chantastic",
+   "old": "angel fire,",
+   "new": "Angelfire,",
+   "source": "model-knowledge",
+   "reason": "Angelfire, the early web hosting service, was split into two words by the recogniser.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 60,
+   "ms": 1685151,
+   "speaker": "chantastic",
+   "old": "copy",
+   "new": "comp",
+   "source": "model-knowledge",
+   "reason": "The low-confidence 'copy' should be 'comp', matching the 'comp and rendering' phrase used earlier in the conversation.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "23ff1c1dba",
+   "segment": 29,
+   "ms": 761123,
+   "time": "00:12:41",
+   "speaker": "Rachel Nabors",
+   "words": "in the COVID",
+   "note": "Probably 'cover' (the zine's cover), but the word is not marked low-confidence, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d850c4c13f",
+   "segment": 55,
+   "ms": 1522046,
+   "time": "00:25:22",
+   "speaker": "Rachel Nabors",
+   "words": "Tin Can PHP",
+   "note": "Possibly a misheard PHP mailing list or newsletter tool name; unclear what it should be.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "84ee4059c1",
+   "segment": 55,
+   "ms": 1538450,
+   "time": "00:25:38",
+   "speaker": "Rachel Nabors",
+   "words": "arting",
+   "note": "Low-confidence; could be 'art' or 'artistic'. Left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1cd82998d9",
+   "segment": 33,
+   "ms": 959908,
+   "time": "00:15:59",
+   "speaker": "Rachel Nabors",
+   "words": "Henoly",
+   "note": "Assumed to be Rick Hanlon; please verify the surname by listening.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0cd33fa829",
+   "segment": 94,
+   "ms": 2582933,
+   "time": "00:43:02",
+   "speaker": "Rachel Nabors",
+   "words": "Or Sophie",
+   "note": "Possibly 'Or' should be 'Like' or similar; unclear, not a name.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "00a7cc380a",
+   "segment": 167,
+   "ms": 3349970,
+   "time": "00:55:49",
+   "speaker": "chantastic",
+   "words": "Devin was talking about",
+   "note": "Unclear who is referenced; possibly a misheard name, not in seeds or notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fb2b48bfc4",
+   "segment": 173,
+   "ms": 3555290,
+   "time": "00:59:15",
+   "speaker": "Speaker C",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; spelling unverified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:55:27.569Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "4c766746338af68ad6962d56f79edd32a61f5330c0bca689e3536553a0d42ac6",
+  "from": "proposals",
+  "originalCostUsd": 0.1798,
+  "originalCreatedAt": "2026-12-01T02:58:41.146Z"
+ }
+}
