@@ -1,0 +1,292 @@
+{
+ "stage": "B",
+ "slug": "68",
+ "version": 1,
+ "stageA": {
+  "providerId": "c31f3fd1-5385-43c9-bed4-bd661f2ab497",
+  "fingerprint": "2886f2f8191a1d80fef3df4e4b2d44a2fa710701787498c6695e116004c5c7bd",
+  "r2": "reactpodcast/transcripts/versions/68/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "51de7b91c921ab23dc572dcae27233ed813e39c25795ba5a4599f97f831c64c5",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Lara Schenck",
+  "JSConf US",
+  "CSS Day",
+  "Computer Sceince Bootcamp",
+  "baseCS",
+  "Vaidehi Joshi",
+  "Semantic Versioning",
+  "Turd-Driven Development",
+  "StranglerFigApplication",
+  "Larva",
+  "Linode",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 68: Lara Schenck on CSS Algorithms and Turd-Driven Development\n\nEpisode notes:\nToday we sit with Lara Schenck to discuss CSS Algorithms and my favorite term of the year: Turd Driven Development.\nShe's brilliant, obviously.\nAnd It's a real treat to chat with someone who shares my affinity for CSS and a stoic acceptance of how crappy our codebases are.\nBut she offers hope, to teams that prioritize the work of design engineering.\nDo not miss her talk CSS Algorithms.\nIt's — hands down — my favorite talk of 2019.\nFeaturing\nLara Schenck — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nJSConf US\nCSS Algorithms at JSConf US 2019 — the one that I saw and is my favorite talk of the year!\nOther versions at CSSconf.EU , strangeloop , and CSS Day\nTales of a Non-Unicorn: A Story About The Trouble with Job Titles and Descriptions — css-tricks\nComputer Sceince Bootcamp — Lara's exploration into computer science\nbaseCS — Exploring the basics of computer science, every Monday, for a year, with Vaidehi Joshi\nSemantic Versioning\nIs CSS a programming language? — Lara's twitter poll from May 2019\nControl flow\nDeclarative programming\nTurd-Driven Development\nStranglerFigApplication — an evergreen pattern by Martin Fowler\nShip of Thesues\nstylelint — A mighty, modern style linter\nLarva — PMC's design system\nHow do you see these programming languages? — place your favorite programming languages on a contiuum of \"programming\"\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nToday we sit with Lara Schenck to discuss CSS Algorithms and my favorite term of the year: Turd Driven Development.\nShe's brilliant, obviously.\nAnd It's a real treat to chat with someone who shares my affinity for CSS and a stoic acceptance of how crappy our codebases are.\nBut she offers hope, to teams that prioritize the work of design engineering.\nDo not miss her talk CSS Algorithms.\nIt's — hands down — my favorite talk of 2019.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25917,
+  "outputTokens": 2505,
+  "usd": 0.1538,
+  "basis": "observed (73 runs)"
+ },
+ "usage": {
+  "input": 35900,
+  "output": 1905,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1817,
+ "runMs": 35224,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "87825781-1639-45b3-8f44-50cedd4e5965",
+   "ms": 7521,
+   "usage": {
+    "input": 7896,
+    "output": 525,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "c0f2ab5a-a482-433f-8c17-89d95379c38a",
+   "ms": 7465,
+   "usage": {
+    "input": 8220,
+    "output": 518,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "f79ef0a5-e379-4a43-ada1-13cb0c587f7a",
+   "ms": 5971,
+   "usage": {
+    "input": 8257,
+    "output": 354,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "a6adde55-7cc6-45f6-866a-cb7de4a730d1",
+   "ms": 6646,
+   "usage": {
+    "input": 8193,
+    "output": 447,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "aacecf11-9030-4d2e-9fc5-c107f0167d80",
+   "ms": 1859,
+   "usage": {
+    "input": 3334,
+    "output": 61,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 51,
+   "ms": 979950,
+   "speaker": "Lara Schenck",
+   "old": "Computer Sceience Bootcamp,",
+   "new": "Computer Sceince Bootcamp,",
+   "source": "seed",
+   "reason": "Match the blog series name as given in the seed list and episode notes.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 309,
+   "replaced": [
+    "Computer",
+    "Sceience",
+    "Bootcamp,"
+   ],
+   "tokens": [
+    "Computer",
+    "Sceince",
+    "Bootcamp,"
+   ],
+   "segmentBefore": "So for 2 years, I would think about pushed me away and it's kind of like, I guess, an advocate for- and I'm like, still for sure, like, would advocate for this sort of role, but the designer developer role where like You're building prototypes, not necessarily writing, um, like maybe some production-level code, but you don't need to like be writing build tools, things like that. And but very very much like, I don't need to know computer science. Like those fundamental- like I and I really had this strong opinion where I was like, those fundamentals like do not have to do with what I do day to day. So like, why would I spend time learning that? That's I'm using these tools We Google everything, like you don't need to know this stuff. Um, and then I got an interview, um, for a developer relations role at a big tech company and, um, was like really, really excited about that. And it sounded like such a dream job. And, uh, so I was like, okay. And there was gonna be an algorithm, it was gonna be like a whiteboarding interview. So I was like, oh. Okay, I guess I have to learn this now. So I was like, okay, swallow my pride. And like, I was fortunate to be at like a lull in my freelance work. I mean, a lull is not necessarily a good thing, but I did have time to like really buckle down and spend some like long days learning about linked lists and hash tables and like all of these like data structures and algorithms and like the kind of core concepts that I had never really thought I needed or thought would be useful to me. And I wrote a series of blog posts that are on my website called Computer Sceience Bootcamp, which I've made a little curriculum for myself from like the things you should know before you read this book table in Cracking the Coding Interview. So-",
+   "overCorrection": {
+    "oldWords": [
+     "Sceience"
+    ],
+    "newWords": [
+     "Sceince"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 133,
+   "ms": 3128760,
+   "speaker": "Lara Schenck",
+   "old": "Felena,",
+   "new": "Felienne,",
+   "source": "model-knowledge",
+   "reason": "The Netherlands computer science researcher known for spreadsheet programming research is Felienne Hermans.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "Felena,"
+   ],
+   "tokens": [
+    "Felienne,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "But the, um, there's a computer science researcher in the Netherlands named Felena, and I had really resonated with her conference talk, um, that she's been giving for a while. She did a lot of research about spreadsheet programmers and looking at Excel as a programming language. And as like, yes, people are programming and spreadsheets. And I had seen her talk after I started doing this talk and I was like, \"Oh my god, like, like parallel things happening here.\" So I had gotten in touch with her. This is a big like thumbs up for reaching out to people you find inspirational on the internet. Um, and we ended up doing this project together for Strange Loop. So she had um this idea to do a- have this kind of spectrum where you order programming languages from most programming to least programming. To try to- and gathering data about that to see if we can better understand what- how people are determining what is programming and what isn't, or what's less less programming. Because people interpret that differently. And one of the different versions of the CSS algorithms talk focuses more on our various- our different definitions of what a programming language is. So it's kind of a subjective- even though there's, you know, of sort of a really open-ended academic version of the definition, people have their own subjective understandings of what programming is, of what a programming language is. And so this uh little like data collection app is kind of a way to try to um figure out what that is and get some like basic demographic information to compare. And we have uh we have like a good amount of data so far, so if anybody sees that and wants to contribute their their response and organize programming languages on a spectrum, most to least programming.",
+   "overCorrection": {
+    "oldWords": [
+     "Felena,"
+    ],
+    "newWords": [
+     "Felienne,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 41,
+   "ms": 674605,
+   "speaker": "Lara Schenck",
+   "old": "MVR",
+   "new": "MVC",
+   "source": "model-knowledge",
+   "reason": "Low-confidence token; the speaker is describing MVC-style JavaScript frameworks.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 105,
+   "ms": 2197900,
+   "speaker": "Lara Schenck",
+   "old": "style lint",
+   "new": "stylelint",
+   "source": "notes",
+   "reason": "The episode notes list the linter as stylelint; the recogniser split the name into two words.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 3,
+   "segment": 141,
+   "ms": 3295680,
+   "speaker": "Lara Schenck",
+   "old": "@lars126.",
+   "new": "@laras126.",
+   "source": "model-knowledge",
+   "reason": "Lara Schenck's Twitter handle is @laras126.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "1aed9e576a",
+   "segment": 35,
+   "ms": 592900,
+   "time": "00:09:52",
+   "speaker": "Lara Schenck",
+   "words": "So like basically responsible",
+   "note": "Likely 'So it's basically responsible'; confirm by listening.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0eed0d40c5",
+   "segment": 51,
+   "ms": 878750,
+   "time": "00:14:38",
+   "speaker": "Lara Schenck",
+   "words": "this book table in Cracking the Coding Interview",
+   "note": "'book table' may be a mishearing (e.g. 'table of contents'); unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "81879a8630",
+   "segment": 97,
+   "ms": 2119104,
+   "time": "00:35:19",
+   "speaker": "Lara Schenck",
+   "words": "Strangler Vine",
+   "note": "Fowler's pattern is the Strangler Fig Application (per the notes), but she may actually have said 'vine'. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1ad5716835",
+   "segment": 144,
+   "ms": 3414330,
+   "time": "00:56:54",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; verify spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:48:59.985Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

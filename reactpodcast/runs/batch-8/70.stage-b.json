@@ -1,0 +1,273 @@
+{
+ "stage": "B",
+ "slug": "70",
+ "version": 1,
+ "stageA": {
+  "providerId": "d4ef1586-3e32-4dce-b736-8fab6666afc5",
+  "fingerprint": "2ea4cd2c19f4a57565dd0d3bed5a74b891c43dd60dcf8f10617709a37c056b32",
+  "r2": "reactpodcast/transcripts/versions/70/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "7174c1974f4bddc3a4391f6e58a3aa08677394e99ffa59823ef0f65ad7704b22",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Andrew Clark",
+  "Sebastian Markbåge",
+  "Fragments",
+  "Hooks",
+  "Error Boundaries",
+  "Suspense",
+  "SuspenseList",
+  "useTransition",
+  "useDeferredValue",
+  "G2i",
+  "Clubhouse",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 70: Andrew Clark on Concurrent Mode\n\nEpisode notes:\nToday we kick off our first of 6 React Conf interviews.\nWe start with Andrew Clark to learn what this React Conf 2019 means for us — our libraries and apps.\nHe's a core team member who cut his React teeth on the fiber re-write and he's been deep in Concurrent React for 3 years.\nWe chat about future features, prerelease channels, and how Suspense is preparing the way for others to bring cooperative concurrency to their libraries, applications, and frameworks.\nFeaturing\nAndrew Clark — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\n6: Async React with Andrew Clark — Andrew on React Podcast in 2018\n27: React Today and Tomorrow with the React Core Team — Our interview with the React Core team in 2018\nSebastian Markbåge — React Core Team Lead\nReact Fiber rewrite\nReact 16 APIs\nFragments\nHooks\nError Boundaries\nPortals\nCode-Splitting w/ React.lazy and Suspense\nPreparing for the Future with React Prereleases — on the React Blog\nIntroducing Concurrent Mode (Experimental) — docs on Concurrent Mode\nConcurrent Mode API Reference\nSuspense\nSuspenseList\nuseTransition\nuseDeferredValue\nscheduler\nAndrew Clark: React Suspense — at Zeit Day 2018\nBuilding The New Facebook With React and Relay | Ashley Watkins — Introduction to Progressive and Selective Hydration at Facebook\nData Fetching With Suspense In Relay | Joe Savona — Progressive and Selective Hydration at Facebook using Relay\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\nClubhouse\nClubhouse (now Shortcut) is project management that brings everyone, on every team, together. shortcut.com\n\nDescription:\nToday we kick off our first of 6 React Conf interviews.\nWe start with Andrew Clark to learn what this React Conf 2019 means for us — our libraries and apps.\nHe's a core team member who cut his React teeth on the fiber re-write and he's been deep in Concurrent React for 3 years.\nWe chat about future features, prerelease channels, and how Suspense is preparing the way for others to bring cooperative concurrency to their libraries, applications, and frameworks.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 29474,
+  "outputTokens": 2867,
+  "usd": 0.1752,
+  "basis": "observed (72 runs)"
+ },
+ "usage": {
+  "input": 39839,
+  "output": 1615,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1917,
+ "runMs": 37046,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "743e7c70-8b90-4f53-afe0-b17f7f92ae20",
+   "ms": 7479,
+   "usage": {
+    "input": 8256,
+    "output": 478,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "35e6119d-c2a9-48ef-86c1-ac3398153c96",
+   "ms": 8228,
+   "usage": {
+    "input": 8561,
+    "output": 431,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "ed1eff82-e528-4112-b785-b35842d40593",
+   "ms": 7458,
+   "usage": {
+    "input": 9265,
+    "output": 515,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "35e2493b-abf8-4975-8b80-1acc3b8a28ef",
+   "ms": 5247,
+   "usage": {
+    "input": 7457,
+    "output": 69,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "eae8a61e-93d3-4be8-a57b-df4ae8436305",
+   "ms": 3007,
+   "usage": {
+    "input": 6300,
+    "output": 122,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 259642,
+   "speaker": "Andrew Clark",
+   "old": "Walk,",
+   "new": "Walke,",
+   "source": "model-knowledge",
+   "reason": "React's original creator is Jordan Walke.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 115,
+   "replaced": [
+    "Walk,"
+   ],
+   "tokens": [
+    "Walke,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Um, in a sense, like the whole time I've been at Facebook, so, and even before. So I've been at Facebook a little over 3 years, on the React core team at Facebook for a little over 3 years, and it's really the original kind of in that I had onto the- into contributing to React. So even beyond my involvement in it, uh you know, the ideas, the stuff that goes into Concurrent Mode and Suspense, um, goes back like, you know, 5 years, probably, probably like, you know, uh, to right after the initial React release, maybe before. So there are a lot of prototypes back in the day, um, uh, by Jordan Walk, um, and I think Pete Hunt and several other people had these ideas for, you know, what if we had, you know, what about, what if React, but like concurrent and parallel, and we were like taking advantage of different threads and stuff like that. Uh there used to be a tweet that I would include or uh in my slides when I would when I would talk about React, I think from Pete Hunt saying in like 2015, like, oh, wait for React 2.0, we're working on it now, it's gonna be great, it's gonna be concurrent, massively concurrent and amazing. And uh that spirit of optimism has kind of existed the uh throughout our, you know, and sustained us for these many years. Um so I come into the picture around 2016, um Sebastian, uh who is our uh tech lead, he took some of— you know, he's been thinking about this very thoughtfully for a while. He took some of the ideas that was in— um the ideas that were in Jordan's prototype, a few ideas from, you know, people trying to put things in like workers and stuff like that, uh and kind of came up with this new architecture called React Fiber. Um so React Fiber is the uh kind of rewrite of React that we- a new architecture of React that we shipped in React 16 uh 2 years ago. And I was just a person in the React community. I was involved in projects like Redux and a few other things. And I just was a- I liked React a lot, so I was constantly stalking the GitHub commit list, uh, and like reading all all the things that were happening so I can get a jump on what might be coming down the pipe. Uh, and so I started seeing these commits about Fiber, and I reached out to Sebastian. I'm like, oh, this is really cool, like, is there any way I could contribute? What about this? What about that? Um, and Sebastian was very encouraging to me, and for some reason, uh, uh, kind of helped me out and helped onboard me and I started submitting PRs. Uh my first ever kind of significant contribution to the React codebase was I implemented setState for for the the new Fiber architecture. Yeah, so pretty cool first PR. I count my blessings that I was in the right place at the right time, 'cause not everyone can say that they implemented setState.",
+   "overCorrection": {
+    "oldWords": [
+     "Walk,"
+    ],
+    "newWords": [
+     "Walke,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 47,
+   "ms": 1350880,
+   "speaker": "Andrew Clark",
+   "old": "timeout.ms,",
+   "new": "timeoutMs,",
+   "source": "model-knowledge",
+   "reason": "",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 57,
+   "ms": 2105297,
+   "speaker": "Andrew Clark",
+   "old": "alighting",
+   "new": "eliding",
+   "source": "model-knowledge",
+   "reason": "Low-confidence mishearing; 'eliding over a lot of the nuance' is the intended phrase.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "268c1e9a48",
+   "segment": 11,
+   "ms": 232321,
+   "time": "00:03:52",
+   "speaker": "Andrew Clark",
+   "words": "the original kind of in that I had onto",
+   "note": "Phrase seems garbled; possibly 'original kind of in' was 'original hook/entry'—needs a listen.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "26979a00f4",
+   "segment": 3,
+   "ms": 192326,
+   "time": "00:03:12",
+   "speaker": "Andrew Clark",
+   "words": "I was last year we had at React Conf.",
+   "note": "Several low-confidence words; meaning unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1c1a1353e7",
+   "segment": 49,
+   "ms": 1484940,
+   "time": "00:24:44",
+   "speaker": "Andrew Clark",
+   "words": "giant Reray out",
+   "note": "Possibly 'rewrite' (the React 16 Fiber rewrite); unclear recognition.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d768c5a441",
+   "segment": 0,
+   "ms": 30,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "",
+   "note": "",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4193de2f47",
+   "segment": 75,
+   "ms": 3084284,
+   "time": "00:51:24",
+   "speaker": "Andrew Clark",
+   "words": "in roll initially.",
+   "note": "Low-confidence words; possibly 'in rolling this out initially' — unclear, not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4680ec48cc",
+   "segment": 81,
+   "ms": 3421774,
+   "time": "00:57:01",
+   "speaker": "Andrew Clark",
+   "words": "Suspense uh transition, uh the SuspenseList",
+   "note": "Possibly 'startTransition' or similar API name; unclear from text.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8d048e1c9d",
+   "segment": 86,
+   "ms": 3739420,
+   "time": "01:02:19",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling not verifiable from notes; confirm spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:35:51.971Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

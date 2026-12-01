@@ -1,0 +1,430 @@
+{
+ "stage": "B",
+ "slug": "73",
+ "version": 1,
+ "stageA": {
+  "providerId": "b64352a2-42eb-447a-9481-2a8929290343",
+  "fingerprint": "d793c3b443e0762f28c2f85e5ef5993ac2909c76af61f9199dc8f71f350bc2c9",
+  "r2": "reactpodcast/transcripts/versions/73/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "4f55600ef8fe2b6d68227910ff289b0d4913bc1cf2f99e9534dab07ce65352ed",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Brian Vaughn",
+  "Fast Refresh",
+  "Metro",
+  "Parcel",
+  "useTransition Hook",
+  "useDeferredValue Hook",
+  "G2i",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 73: Brian Vaughn on Fast Refresh for Web and Concurrent React Dev Tools\n\nEpisode notes:\nBrian Vaughn joins us for an update on React Developer Tools.\nWe talk about Fast Refresh for the web,\nNew developer convienciences around codemods,\nAnd new React Dev Tools features to help you profile, suspend component trees, and find your way around unfamiliar React apps.\nThis chat is guaranteed to help you be a quicker, happier, more productive React developer.\nFeaturing\nBrian Vaughn — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nIntroducing the New React DevTools on the React docs\nInteractive React Dev Tools Tutorial\nReact Developer tooling | Brian Vaughn at React Conf 2019\nReact Profile Tooling | Brian Vaughn at React Conf 2018 (last year)\nFast Refresh on the React Native docs\nreactjs/react-codemod\nwebpack\nMetro\nParcel\nPreparing for the Future with React Prereleases — Introduction of React Release Channels\nIntroducing Concurrent Mode (Experimental)\nuseTransition Hook\nuseDeferredValue Hook\nProgressive Web Animations | Alexandra Holachek at React Conf 2019\nData Fetching With Suspense In Relay | Joe Savona at React Conf 2019\nDay 1 Keynote | Yuzhi Zheng at React Conf 2019\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nBrian Vaughn joins us for an update on React Developer Tools.\nWe talk about Fast Refresh for the web,\nNew developer convienciences around codemods,\nAnd new React Dev Tools features to help you profile, suspend component trees, and find your way around unfamiliar React apps.\nThis chat is guaranteed to help you be a quicker, happier, more productive React developer.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 26773,
+  "outputTokens": 2641,
+  "usd": 0.1599,
+  "basis": "observed (69 runs)"
+ },
+ "usage": {
+  "input": 36179,
+  "output": 2477,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1943,
+ "runMs": 42329,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "add75443-a14a-4919-a553-4ff9aeac79ce",
+   "ms": 11946,
+   "usage": {
+    "input": 7939,
+    "output": 905,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 4
+  },
+  {
+   "chunk": 1,
+   "requestId": "1edf85bc-1d68-45e9-89ae-86fe4c88bb10",
+   "ms": 9850,
+   "usage": {
+    "input": 7994,
+    "output": 706,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "0b891bc7-b3d4-41fa-a290-945742c464ca",
+   "ms": 2951,
+   "usage": {
+    "input": 7912,
+    "output": 108,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "c5449c2a-2302-4582-bb5f-86423eb3b2f2",
+   "ms": 7639,
+   "usage": {
+    "input": 8022,
+    "output": 482,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "d30c72ca-836b-4a35-a724-a73aa24f3799",
+   "ms": 4636,
+   "usage": {
+    "input": 4312,
+    "output": 276,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 540538,
+   "speaker": "Brian Vaughn",
+   "old": "componentWillReceivedProps,",
+   "new": "componentWillReceiveProps,",
+   "source": "model-knowledge",
+   "reason": "Misspelled React lifecycle method name; the correct name is componentWillReceiveProps.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 157,
+   "replaced": [
+    "componentWillReceivedProps,"
+   ],
+   "tokens": [
+    "componentWillReceiveProps,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, the most recent one's the lifecycle thing. So class components uh are really tricky um for a lot of reasons. It's really easy to sort of violate React's rules in terms of uh no side effects during render is the main one. Class components, it's really tempting to think of, well, it's is it a side effect if I'm modifying a quote unquote private variable? And it is. Um and we uh we started early on thinking, well, we can maybe make class components concurrent mode safe, and eventually we realized you just can't. Um, but in particular, some life cycles are particularly problematic because we, we sort of audited Facebook code, we audited code on GitHub, we saw a lot of patterns, HTTP requests being sent from these things, uh, all sorts of stuff. And so, um, class components are sort of inherently uh footgunny, but these particular lifecycle methods, by which I mean componentDidMount, componentWillReceivedProps, and componentDidUpdate, were just so many problems that we saw. So we thought, okay, gotta discourage their use. We don't want to get rid of them entirely because, uh, well, we do, but we're not going to, um, because they're, you know, like, like I said earlier, if you've got an app that's working well for you and it's, uh, and you're not planning on leveraging these new APIs, then we don't want to make your world painful. But we want to make sure that they're- it's in your face that this is a conscious trade-off you're making. So as part of our deprecation strategy, we always try to give you a couple of release cycles worth of warnings that things are coming up. And as long as you stay on top of fixing the warnings, then upgrading each version should be smooth. So for the lifecycles, we uh we wrote a code mod that um renames them with an unsafe prefix. So uh if you want to keep using them, you can keep using them. But the fact that they're unsafe is like right there in the name. Yeah. Uh and we ran that on a bunch of Facebook code and it updated, I think, almost 8,500 files. So it was a big diff or a couple of diffs. But, um but yeah, that was really helpful.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 31,
+   "ms": 1111490,
+   "speaker": "Brian Vaughn",
+   "old": "TOM",
+   "new": "DOM",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; context is a DOM (web) version of Fast Refresh, contrasted with React Native.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 171,
+   "replaced": [
+    "TOM"
+   ],
+   "tokens": [
+    "DOM"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. So what, what the, um, the sorts of things we typically do, um, I did it for DevTools, Dan did it for Fast Refresh. When we make a tool like this, we'll make a workplace group. So workplaces like Facebook for Business. Um, we use it at Facebook. We'll make a group. So I I made a React DevTools V4, Dan made a Fast Refresh group. We'll say, hey, like, we're doing this new thing. Um, we think it's exciting. We'd love for you to try it. Uh, if you'd like to try it, join this group, and that will opt you into an experiment which will install. So in my case, I have a Chef script that like installs these builds of DevTools I have locally. Oh, interesting. In Dan's case, it would opt you into the fast refresh by default if you're a React Native developer. Hmm. Um, and now we're also using it on FB5 for, for folks working on the new Facebook. So we have a TOM version, but it's very much built into Facebook's module system. Gotcha. But oh man, it's gonna be good when they open source all that. But so people join these experiments and, uh, they're sort of the people who are willing to take the rough edges to get the latest features. They share feedback with us. We iterate. If ever anything breaks really bad, you just leave group and you're out of the GK, or you can also blacklist yourself in the like admin tools. Yeah, and so we sort of get this feedback internally. So in the case of Fast Refresh, um, when Dan uh initially added it, he made a post saying, um, it's here, uh, I don't know how well it works, so it's not gonna be on by default, but you can turn it on. And then we track, uh, and clearly, I want to say clearly, we don't track anything in open source, but we do track internal usage of internal tools so we can see like Are they working? Like, do they suck? Um, and in this case, we saw sort of organically within a couple of weeks, more than half people turned it on and left it on, which is up from like 15% before. So it's a big shift. So then we, uh, then Dan said, all right, now it's on by default. You can turn it off and almost no one has. So we feel pretty good about it. It's like in the upper 90% of people that are in, in, uh, that are using it. Um, so we think that's a good indicator that it's gonna work well for open source folks too. And I. So far, I think it is. I haven't heard much, uh, negative chatter since the release.",
+   "overCorrection": {
+    "oldWords": [
+     "TOM"
+    ],
+    "newWords": [
+     "DOM"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 31,
+   "ms": 1103280,
+   "speaker": "Brian Vaughn",
+   "old": "fast refresh by",
+   "new": "Fast Refresh by",
+   "source": "seed",
+   "reason": "Product name casing.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 139,
+   "replaced": [
+    "fast",
+    "refresh",
+    "by"
+   ],
+   "tokens": [
+    "Fast",
+    "Refresh",
+    "by"
+   ],
+   "segmentBefore": "Yeah. So what, what the, um, the sorts of things we typically do, um, I did it for DevTools, Dan did it for Fast Refresh. When we make a tool like this, we'll make a workplace group. So workplaces like Facebook for Business. Um, we use it at Facebook. We'll make a group. So I I made a React DevTools V4, Dan made a Fast Refresh group. We'll say, hey, like, we're doing this new thing. Um, we think it's exciting. We'd love for you to try it. Uh, if you'd like to try it, join this group, and that will opt you into an experiment which will install. So in my case, I have a Chef script that like installs these builds of DevTools I have locally. Oh, interesting. In Dan's case, it would opt you into the fast refresh by default if you're a React Native developer. Hmm. Um, and now we're also using it on FB5 for, for folks working on the new Facebook. So we have a DOM version, but it's very much built into Facebook's module system. Gotcha. But oh man, it's gonna be good when they open source all that. But so people join these experiments and, uh, they're sort of the people who are willing to take the rough edges to get the latest features. They share feedback with us. We iterate. If ever anything breaks really bad, you just leave group and you're out of the GK, or you can also blacklist yourself in the like admin tools. Yeah, and so we sort of get this feedback internally. So in the case of Fast Refresh, um, when Dan uh initially added it, he made a post saying, um, it's here, uh, I don't know how well it works, so it's not gonna be on by default, but you can turn it on. And then we track, uh, and clearly, I want to say clearly, we don't track anything in open source, but we do track internal usage of internal tools so we can see like Are they working? Like, do they suck? Um, and in this case, we saw sort of organically within a couple of weeks, more than half people turned it on and left it on, which is up from like 15% before. So it's a big shift. So then we, uh, then Dan said, all right, now it's on by default. You can turn it off and almost no one has. So we feel pretty good about it. It's like in the upper 90% of people that are in, in, uh, that are using it. Um, so we think that's a good indicator that it's gonna work well for open source folks too. And I. So far, I think it is. I haven't heard much, uh, negative chatter since the release.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1201190,
+   "speaker": "chantastic",
+   "old": "fast refresh and",
+   "new": "Fast Refresh and",
+   "source": "seed",
+   "reason": "Product name casing.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 37,
+   "replaced": [
+    "fast",
+    "refresh",
+    "and"
+   ],
+   "tokens": [
+    "Fast",
+    "Refresh",
+    "and"
+   ],
+   "segmentBefore": "Well, it definitely seems like in React, the React Native world, it definitely seems like something that people are bragging about over, like, the, uh, those of us that work on the web. Like, hey, we have fast refresh and you don't. Or at least that's what, that's what I've seen. Um, and so, uh, so I'm excited to get it and, and, and experience that. Now I know that this is, um, And I might have missed this a little bit. I'm still trying to tease this out, but this is integrated into React. This- how this works, is that right?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 49,
+   "ms": 1611150,
+   "speaker": "Brian Vaughn",
+   "old": "dev tools,",
+   "new": "DevTools,",
+   "source": "notes",
+   "reason": "Rejoin split product name DevTools.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 88,
+   "replaced": [
+    "dev",
+    "tools,"
+   ],
+   "tokens": [
+    "DevTools,"
+   ],
+   "segmentBefore": "Yeah, every, every, um, that's correct. Each, each, each component, uh, has some metadata built up about it, which includes, like, its hooks, um, which hooks, uh, their initial values, and their variable names. Uh, and that's because also it's like, if you rename a variable, that's kind of an implication that you're changing the use of it. So this case of like, we're trying to be safe over convenient. But, um, but yeah, uh, I think from my own, uh, anecdotal experience editing components for things like dev tools, like your hooks are generally pretty stable and you tweak all these other meta things that are unrelated to state.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 89,
+   "ms": 2823938,
+   "speaker": "Brian Vaughn",
+   "old": "Yuzi,",
+   "new": "Yuzhi,",
+   "source": "notes",
+   "reason": "The episode notes name the keynote speaker as Yuzhi Zheng.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 130,
+   "replaced": [
+    "Yuzi,"
+   ],
+   "tokens": [
+    "Yuzhi,"
+   ],
+   "segmentBefore": "Um, that was like cool to see, but like a little hard to use directly maybe. And so that's why we're using the, the toggle that we've got now. Um, yeah, that was fun. There's a, there's a thing that I meant to mention earlier that I didn't think to mention. So this is totally out of sequence, but another tool that we are gonna add to DevTools at some point that we have inside of Facebook already in an internal extension that's proven to be pretty useful, um, to like diagnose Suspense and server-side rendering and concurrency and everything is this, uh, this concept of selective hydration or progressive hydration. There's a couple terms for it, but basically this thing that was talked about, uh, yesterday by Tom and Yuzi, I think. Um, but the idea is that it's good to speed up how quickly we can show an initial screen full of stuff to a, to a, a person. Um, especially on lower-end devices, if there's a lot of CPU work that has to be done, then doing all the rendering on the client might take a long time. You could do the rendering on the server and send it down as like already rendered HTML, that could be faster. But now you have this gap of time between when stuff showed and when someone can actually interact with it, because when it first shows, it's just a bunch of static HTML. Yeah, just like it was rendered by PHP. So what happens, uh, after that is React has to do what we call hydrate, which is to render the React app just like it would in the sort of regular client-side rendering, and then everything that's rendered, it matches it up with the DOM that's already in place. And this is what is hydrating the DOM. When rendering is done, now the app is interactive just like it would be if you'd rendered it on the client, but there's this gap of time where you can click something and nothing happens, maybe.",
+   "overCorrection": {
+    "oldWords": [
+     "Yuzi,"
+    ],
+    "newWords": [
+     "Yuzhi,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 91,
+   "ms": 2889280,
+   "speaker": "Brian Vaughn",
+   "old": "Sebastien's",
+   "new": "Sebastian's",
+   "source": "model-knowledge",
+   "reason": "This refers to React team member Sebastian Markbåge, whose name is spelled Sebastian.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "Sebastien's"
+   ],
+   "tokens": [
+    "Sebastian's"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "So, um, there's a couple of things that, uh, I think mostly Sebastien's been working on to help make this faster. One of them is a streaming server render. And another one is this uh concept of, um, selectively hydrating parts of the tree. So by, by default, we'll start on the topmost thing and render our way down. Um, but there's some heuristics that might indicate that we should focus our attention, uh, instead of just going like depth first, uh, you know, top down, left, right, or whatever. Um, we could focus our attention elsewhere. So like maybe normally we would render, uh, I don't know if you think of like Facebook, we'd render like the, the top bar, the left nav, the feed, the right panel. But if a user mouses over something in their right column, that tells us like that's probably gonna be interacted with before something their mouse isn't even near. And so we can reprioritize our work to get that interactive faster. We still have to render things above it, but when you get down to the point of, okay, and now I've rendered to this level, which sibling do I go down? You go down whichever one has the thing that was interacted with in that initial state. Uh, so this is cool, but it's also like really hard to observe. It's another like bit of this behavior that you can't directly track with like the existing tools. So we have this, um, extension that currently draws these red, uh, slightly opaque overlays on top of things that are static. These, the using, I think like the Suspense boundaries. Oh. And then, uh, the more levels of work that needs to be done before they're fully interactive, the more of these overlays that get stacked. So you see this page initially with a bunch of like reddish things and they gradually become clearer. And you can see if you move your mouse over one of them, that becomes clearer faster. So I think something like this could be useful in the generic open source dev tools where maybe we gray things out or we do something. I don't know the right accessibility approach, but we sort of indicate that parts of your page are not interactive and then and show you as they become interactive so that you can sort of see in real time, um, how quickly is my page becoming interactive and in what order. And you can maybe optimize that once you can see it, then maybe you can optimize it if if it's not the way you want it to be.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien's"
+    ],
+    "newWords": [
+     "Sebastian's"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "4b0fc2fa1d",
+   "segment": 7,
+   "ms": 366980,
+   "time": "00:06:06",
+   "speaker": "Brian Vaughn",
+   "words": "Sanyal",
+   "note": "Name of the person who made the codemods a one-liner via npx. This may be a misrecognition, possibly Sunil Pai, but I'm not confident.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "469ecb327d",
+   "segment": 5,
+   "ms": 338710,
+   "time": "00:05:38",
+   "speaker": "Brian Vaughn",
+   "words": "Maybe in or leaving work",
+   "note": "Likely 'interleaving work' (cooperative scheduling). I didn't edit it because the fix would change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "63ed032325",
+   "segment": 13,
+   "ms": 482450,
+   "time": "00:08:02",
+   "speaker": "Brian Vaughn",
+   "words": "componentDidMount, ... componentDidUpdate",
+   "note": "The deprecated lifecycles were componentWillMount and componentWillUpdate. Check whether the speaker misspoke or the recogniser misheard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3c860dbe62",
+   "segment": 28,
+   "ms": 877451,
+   "time": "00:14:37",
+   "speaker": "chantastic",
+   "words": "a lib type of situation",
+   "note": "Possibly 'Mad Libs type of situation'; the low-confidence words need checking against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4b6031d868",
+   "segment": 31,
+   "ms": 1062950,
+   "time": "00:17:42",
+   "speaker": "Brian Vaughn",
+   "words": "workplaces like Facebook for Business",
+   "note": "Likely \"Workplace is like Facebook for Business\"; unclear word boundaries.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d2c7c511a0",
+   "segment": 53,
+   "ms": 1693476,
+   "time": "00:28:13",
+   "speaker": "Brian Vaughn",
+   "words": "chain",
+   "note": "Low-confidence; possibly 'plain' set of synchronous function calls.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "47546f455e",
+   "segment": 75,
+   "ms": 2444314,
+   "time": "00:40:44",
+   "speaker": "Brian Vaughn",
+   "words": "under- unstable underscore",
+   "note": "Low-confidence spoken '_unstable_' prefix; verify wording.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2fa3e94af4",
+   "segment": 85,
+   "ms": 2645958,
+   "time": "00:44:05",
+   "speaker": "Brian Vaughn",
+   "words": "with state state,",
+   "note": "Speaker likely meant 'error state', but the recogniser did not mark this as low-confidence and the audio should be checked.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4e843dd0b3",
+   "segment": 103,
+   "ms": 3416360,
+   "time": "00:56:56",
+   "speaker": "Brian Vaughn",
+   "words": "Passion really quickly",
+   "note": "Probably 'fashion' (as in 'reloady style, fast. fashion'), but the word wasn't marked low-confidence, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "746af559d8",
+   "segment": 108,
+   "ms": 3547440,
+   "time": "00:59:07",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name isn't in the seeds or notes, so the spelling can't be checked.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:32:51.384Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

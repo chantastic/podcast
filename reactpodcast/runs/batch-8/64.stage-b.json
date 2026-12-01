@@ -1,0 +1,328 @@
+{
+ "stage": "B",
+ "slug": "64",
+ "version": 1,
+ "stageA": {
+  "providerId": "833996d1-3897-4fb8-a963-a7d7207cfd3c",
+  "fingerprint": "480f6214a30e9092948fb72e08ff787414a21907961d49e4ffca43d78b5f83a7",
+  "r2": "reactpodcast/transcripts/versions/64/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "2eb6a874ecf271c5fcb5ffe2ac877b7e10b62ea2fb71171bce74847d16f7a65d",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Chris Toomey",
+  "Giant Robots",
+  "Steph Viccari",
+  "GraphQL",
+  "TypeScript",
+  "Elm",
+  "Linode",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 64: Chris Toomey on TypeScript, GraphQL, and Product Thinking\n\nEpisode notes:\nThis week we sit down with Chris Toomey and address all the holy wars:\nElm vs React, TypeScript vs JavaScript, product vs development, and even VS Code vs Vim.\nThis is a pragmatic look at how type systems can improve the way you build and talk about product.\nIn the right hands — these tools can make teamwork a dream.\nBut in the wrong hands, well...\nLet's just listen close and make sure your hands are the right ones.\nFeaturing\nChris Toomey — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nthoughtbot — thoughtbot is a design and development consultancy that brings your digital product ideas to life\nGiant Robots — A podcast about the design, development, and business of great software\nUPCASE by thoughtbot — Become an experienced developer and take \"junior\" out of your title\nbikeshed — On The Bike Shed, hosts Chris Toomey & Steph Viccari discuss their development experience and challenges at thoughtbot with Ruby, Rails, JavaScript, and whatever else is drawing their attention, admiration, or ire this week\n172: What I Believe About Software — A review of thoughtbot's process and the intersection of product management and development\nGraphQL\nTypeScript\nElm\nTypeScript + React TALK at Boston React 2019\nBuilding Web Apps with Elm — Craft a reactive Elm web app from start to finish\nChris Toomey: React & GraphQL – Bringing Simplicity to Client Side Development — React Boston 2018\nGraphQL: Bringing Simplicity And Correctness To A Client Near You (Chris Toomey) — GraphQL Summit 2018\nLanguage Server Extension Guide\nneovim\nonivim\n204: I Don't Like Rest\n206: No-One Wants to be the Canary — Chris on GraphQL and designing endpoints vs exposing types\n58: Eve Porcello on Learning GraphQL\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nThis week we sit down with Chris Toomey and address all the holy wars:\nElm vs React, TypeScript vs JavaScript, product vs development, and even VS Code vs Vim.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 24875,
+  "outputTokens": 2379,
+  "usd": 0.1471,
+  "basis": "observed (76 runs)"
+ },
+ "usage": {
+  "input": 32069,
+  "output": 2257,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1734,
+ "runMs": 36790,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "291e374e-00ea-43e5-99fb-ccefe87d1b95",
+   "ms": 11191,
+   "usage": {
+    "input": 7668,
+    "output": 869,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 7,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "ef87e8d5-0f5d-4435-8141-07b2eea5d8b0",
+   "ms": 6617,
+   "usage": {
+    "input": 8720,
+    "output": 462,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "d321399e-43cd-4657-8de2-eb1a9e4e0e52",
+   "ms": 8352,
+   "usage": {
+    "input": 7953,
+    "output": 566,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "b6b6608a-1fb7-4b06-9c2c-79761c7cfcd3",
+   "ms": 5328,
+   "usage": {
+    "input": 7728,
+    "output": 360,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1730,
+   "speaker": "chantastic",
+   "old": "I'm Chantastic.",
+   "new": "I'm chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "I'm",
+    "Chantastic."
+   ],
+   "tokens": [
+    "I'm",
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week on React Podcast, we try to find just how many holy wars we can fit into one episode. My guest this week is Chris Toomey, and we talk about Elm versus React, TypeScript versus JavaScript, product versus development, and even VS Code versus Vim. I think the only thing that we didn't talk about is MobX versus Redux. Now, this episode on a whole is a pragmatic look at how type systems can improve the way that you build and talk about product. In the right hands, these tools can make teamwork a dream. But in the wrong hands, well, let's just listen close and make sure that our hands are the right ones. Before we jump in, thanks to 2 great sponsors, G2i and Linode. Do you need proficient React talent fast? Have you had trouble finding qualified developers that can hit the ground running? Truth is, hiring is an expensive process. Just finding candidates can slow your team's productivity to a grinding halt. And there's a huge gap between resume and React proficiency. You could roll the dice, test your hiring abilities, and put your goals at risk. Or you could hire G2i to find the perfect developer for you right now. G2i finds the best React and React Native talent available and determines in which ways they are the strongest. Engineers have been vetted through React-specific code reviews and technical interviews. And when you work with G2i, those scores and notes are provided to you upfront, saving you time and energy and keeping your team focused on building the product, not finding a needle in a haystack. Let G2i solve your hiring problem for you. Visit g2i.co today and find a developer handpicked for your team and application stack, ready to go. G2i. We vet, you hire. It's that simple. Develop a server in the Linode Cloud in minutes. Offering cloud computing plans for every workload, from simple web hosting to CPU-intensive needs like video encoding, machine learning, Linode offers a balance of power and price for every customer. Linode has 10 data centers worldwide. When you're in the business of delivering content to users, you know how important it is that you have that content on a server as close to your users as possible. Linode helps you do that. They just added 2 new data centers in Toronto and Mumbai. Combine that with native SSD storage, a 40 gigabit network, and the industry's fastest processors, they can help you serve your customers as fast as possible. Visit linode.com/react to get a $20 credit. That's L-I-N-O-D-E dot com slash react, and the promo code REACT2019 will automatically be applied. Just run off and get yourself a $20 piece of cloud. Now into the show. Chris Toomey, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 8,
+   "ms": 470838,
+   "speaker": "Speaker C",
+   "old": "Byte",
+   "new": "Bike",
+   "source": "notes",
+   "reason": "Podcast is The Bike Shed.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 49,
+   "replaced": [
+    "Byte"
+   ],
+   "tokens": [
+    "Bike"
+   ],
+   "segmentBefore": "Nice. Yeah. Well, that's one thing that I just— I love about— I love about your shows is that it feels like you're always working uh and you're always iterating on your process and and your thinking. And um that's one thing that's so great about listening to The Byte Shed is is that you're just talking about like the the the process of working and you're talking about code, you're talking about technical things. And, you know, for anyone who is interested in uh kind of the whys of GraphQL and uh hearing Chris always want to use GraphQL. That is a great, a great show because you'll be like, oh, okay, like I hadn't really thought about that benefit of like why GraphQL. And we'll we'll talk about that in a second. Um but what are some of the- what are some of the big product revelations that you've had over the the last handful of years? I know that one thing that is challenging for people is, I don't know, I I kind of think of this- I'm gonna go on a little bit of a tangent. To define the question a little bit, but",
+   "overCorrection": {
+    "oldWords": [
+     "Byte"
+    ],
+    "newWords": [
+     "Bike"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 203200,
+   "speaker": "Speaker C",
+   "old": "Thought Bubble.",
+   "new": "Thoughtbot.",
+   "source": "notes",
+   "reason": "Misrecognition of the company name thoughtbot.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 203200,
+   "speaker": "Speaker C",
+   "old": "Uppcase,",
+   "new": "Upcase,",
+   "source": "notes",
+   "reason": "Product name is Upcase.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 338260,
+   "speaker": "Chris Toomey",
+   "old": "ThoughtBot.",
+   "new": "Thoughtbot.",
+   "source": "notes",
+   "reason": "Inconsistent casing of company name.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 0,
+   "segment": 12,
+   "ms": 620320,
+   "speaker": "Speaker C",
+   "old": "Thoughtboters",
+   "new": "Thoughtbotters",
+   "source": "notes",
+   "reason": "Demonym for thoughtbot employees, used elsewhere as Thoughtbotters.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 0,
+   "segment": 15,
+   "ms": 765150,
+   "speaker": "Chris Toomey",
+   "old": "ThoughtBot",
+   "new": "Thoughtbot",
+   "source": "notes",
+   "reason": "Inconsistent casing of company name.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 21,
+   "ms": 1117380,
+   "speaker": "Chris Toomey",
+   "old": "AuthBot.",
+   "new": "Thoughtbot.",
+   "source": "notes",
+   "reason": "The company name thoughtbot was misrecognised; the speaker is describing his employer's association with testing.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 2,
+   "segment": 41,
+   "ms": 1826120,
+   "speaker": "Chris Toomey",
+   "old": "thought-bottlers",
+   "new": "thoughtbotters",
+   "source": "notes",
+   "reason": "thoughtbot employees are called 'thoughtbotters'; the recogniser misheard the company-derived term.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "77c0ea91f8",
+   "segment": 19,
+   "ms": 1040638,
+   "time": "00:17:20",
+   "speaker": "Chris Toomey",
+   "words": "furthermore",
+   "note": "Low-confidence word; the speaker may have said \"further\" or \"more\". I left it unchanged because a fix would alter the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b3e01b548b",
+   "segment": 30,
+   "ms": 1460990,
+   "time": "00:24:20",
+   "speaker": "Speaker C",
+   "words": "like Solid",
+   "note": "This may refer to the SOLID principles; the casing is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1f17ab186b",
+   "segment": 50,
+   "ms": 2177590,
+   "time": "00:36:17",
+   "speaker": "Speaker C",
+   "words": "I'm getting a little code.",
+   "note": "Low-confidence ending, unclear what the speaker said (possibly 'old' or 'lazy'?).",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9b900e0814",
+   "segment": 61,
+   "ms": 2727873,
+   "time": "00:45:27",
+   "speaker": "Chris Toomey",
+   "words": "that's as the story again, in my mind is",
+   "note": "Several low-confidence words in a row and the phrase doesn't quite parse; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "97912bb923",
+   "segment": 72,
+   "ms": 3127760,
+   "time": "00:52:07",
+   "speaker": "Speaker C",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:57:17.292Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

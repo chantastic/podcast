@@ -1,0 +1,251 @@
+{
+ "stage": "B",
+ "slug": "72",
+ "version": 1,
+ "stageA": {
+  "providerId": "e6082b9a-43ea-46eb-ae1a-069d203d580d",
+  "fingerprint": "9fbd893644551d924bf6c37afaa721ed4723d75e1c1da42f55ba1663f23881fa",
+  "r2": "reactpodcast/transcripts/versions/72/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "732325ddb825c696c55e34425cad17650ecd958fe7a21a66b2dc6015e2cae948",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Kitze",
+  "Twizzy",
+  "Sizzy",
+  "React Academy",
+  "Nik Graf",
+  "Sara Vieira",
+  "RailsBridge",
+  "CodeSandbox",
+  "G2i",
+  "Clubhouse",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 72: Kitze on Surviving Hype Driven Development Culture\n\nEpisode notes:\nToday we're talking with Kitze about his transition from open source to product, what his development browser Sizzy has taught him about business, and the dangers of our hype-driven development cycles.\nWe discuss what we think is wrong with the culture of web development today and how to keep focused on skills that won't be consumed by designer/developer robots.\nFeaturing\nKitze — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReact Live — Amsterdam\nNavigating the Hype Driven Frontend Development World — from React Live 2019\nok-google.io — a list of commands that you can ask Google's voice assistant\nTwizzy — Focus on messages and tweeting. The timeline can wait\nSizzy — The browser for developers and designers\nReact Academy — React and JavaScript workshops with Kitze\nNik Graf\nSara Vieira\nRailsBridge — Learn to code or level up with RailsBridge\nCodeSandbox — The online code editor for React (and others)\nKITZE - THE PLATFORM ™ (DISS TRACK RAP LYRICS VIDEO 2018 4K ROFL) — on YouTube\nKITZE - JUNIOR FOR LIFE (10X ENGINEERS DISS TRACK 2019 4K LMAO) — on YouTube\nGitHub stars won’t pay your rent by Kitze\nIntroducing Sizzy —A tool for developing responsive websites crazy-fast by Kitze\n⚡️ From React to an Electron app ready for production by Kitze\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\nClubhouse\nClubhouse (now Shortcut) is project management that brings everyone, on every team, together. shortcut.com\n\nDescription:\nToday we're talking with Kitze about his transition from open source to product, what his development browser Sizzy has taught him about business, and the dangers of our hype-driven development cycles.\nWe discuss what we think is wrong with the culture of web development today and how to keep focused on skills that won't be consumed by designer/developer robots.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 24743,
+  "outputTokens": 2442,
+  "usd": 0.1478,
+  "basis": "observed (70 runs)"
+ },
+ "usage": {
+  "input": 32932,
+  "output": 1156,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1548,
+ "runMs": 24699,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "1cb0c82e-6b54-440a-bfc8-f8241d2dc3af",
+   "ms": 7353,
+   "usage": {
+    "input": 7869,
+    "output": 514,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  },
+  {
+   "chunk": 1,
+   "requestId": "77cba4c2-0691-40ee-b6ce-ffa93046175b",
+   "ms": 4586,
+   "usage": {
+    "input": 9576,
+    "output": 261,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "5c180ebd-d9b8-4c55-83bf-f3eec03b881b",
+   "ms": 4609,
+   "usage": {
+    "input": 8440,
+    "output": 273,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "9d7c5cd8-fd2f-44f6-80d3-7c8bafae4da4",
+   "ms": 2528,
+   "usage": {
+    "input": 7047,
+    "output": 108,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1950,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase as in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Hey there, React friends. This week and next, we're taking a quick detour from our React Conf 2019 interviews to share a few chats that I have been excited about for months. Today we're talking with Kitze about his transition from open source to product, what his development browser Sizzy has taught him about business and the dangers of our hype-driven development cycle. We discuss what we think is wrong with the culture of web development today and how to keep focused on skills that won't be consumed by designer-developer robots. This week is made possible by G2i and Clubhouse. As a contracting web developer, do you find the back and forth of coordinating development work and finding new business challenging. The constant tug of war is what took me out of the contracting game. I hated interrupting a good code flow to take a sales call and send invoices. I just wanted to work in React and get critical features into customers' hands. G2i lets you do exactly that. It's contracting on easy mode. They market you and your skills directly to companies. They manage all logistics, contracts, invoicing, and payments. Meanwhile, you get personal support from their incredible team. And best of all, you join a collective of talented React and React Native developers available in Slack to help you through the most challenging problems. If you're a contractor, don't go it alone. Partner with the amazing people at G2i. Visit g2i.co and find opportunities you'll love. G2i. We vet, you get hired. It's that simple. Now let's talk about Clubhouse. If you work on a team like mine, chances are your project management pipeline is Confusing. Developers prefer tracking progress in GitHub, managers have discussions in Basecamp, and third-party services like Zapier send notifications to Trello and Slack to keep every other team abreast of change. Not terribly integrated. This is where Clubhouse comes in to save the day. Clubhouse is project management that brings everyone on every team together. They know that design, front-end, back-end, marketing, and management all have different project pipelines, and they give you the tools to manage all of them. Tools for both structured and unstructured workflows that are friendly, fast, have great user experience, and come with all of the integrations you need. Clubhouse has made all core features completely free for teams up to 10 people, and right now React Podcast listeners get 2 months free on any paid plan. Give it a try at clubhouse.io/react. Kitze, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 52,
+   "ms": 1208310,
+   "speaker": "chantastic",
+   "old": "okgoogle.io,",
+   "new": "ok-google.io,",
+   "source": "notes",
+   "reason": "The episode notes give the site's domain as ok-google.io.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 35,
+   "replaced": [
+    "okgoogle.io,"
+   ],
+   "tokens": [
+    "ok-google.io,"
+   ],
+   "segmentBefore": "Um so I wanted to talk a lot about that, but you, you kind of As far as I remember, you kind of like cut your teeth on kind of like info products with like okgoogle.io, which is documenting all of the available commands in uh for OK Google. Is that is that about right where you kind of started these like products?",
+   "overCorrection": {
+    "oldWords": [
+     "okgoogle.io,"
+    ],
+    "newWords": [
+     "ok-google.io,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "6f0cbd79b9",
+   "segment": 2,
+   "ms": 196880,
+   "time": "00:03:16",
+   "speaker": "chantastic",
+   "words": "Lara Schenk",
+   "note": "Guest name likely 'Lara Schenck'; not in seeds or notes, so the spelling could not be confirmed.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0c1f0f35af",
+   "segment": 10,
+   "ms": 281416,
+   "time": "00:04:41",
+   "speaker": "chantastic",
+   "words": "Eric Bouchard",
+   "note": "Name of the friend who spoke at React Live; spelling unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e27f3a2d9d",
+   "segment": 23,
+   "ms": 567430,
+   "time": "00:09:27",
+   "speaker": "Kitze",
+   "words": "docs.io thingy",
+   "note": "Possibly a documentation library such as Docz (docz.site); unclear what was said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "919e0bb72d",
+   "segment": 63,
+   "ms": 1374976,
+   "time": "00:22:54",
+   "speaker": "Kitze",
+   "words": "then to Google,",
+   "note": "In a list of devices, \"Google\" may be a misheard device name such as Pixel.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a1981a0d78",
+   "segment": 87,
+   "ms": 1748260,
+   "time": "00:29:08",
+   "speaker": "Kitze",
+   "words": "the OKG website",
+   "note": "Likely refers to ok-google.io from the episode notes; the speaker may have said 'OK Google' rather than 'OKG'. Check the audio before changing it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fcf637f942",
+   "segment": 126,
+   "ms": 3196754,
+   "time": "00:53:16",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; spelling unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1e44c85258",
+   "segment": 117,
+   "ms": 2974730,
+   "time": "00:49:34",
+   "speaker": "Kitze",
+   "words": "doing time steps",
+   "note": "Possibly 'timestamps'; not low-confidence, left unchanged.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:33:45.381Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

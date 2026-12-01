@@ -1,0 +1,279 @@
+{
+ "stage": "B",
+ "slug": "65",
+ "version": 1,
+ "stageA": {
+  "providerId": "d79f9455-3f02-4a3f-83f2-0acea4dbf35c",
+  "fingerprint": "d66378c3c4fefe33f11fff1cb8b26ddca8e27e0505037fcdf4c3240bc557ca10",
+  "r2": "reactpodcast/transcripts/versions/65/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0dce8dd58ee081ca9fd8fd5efcf90867a864e3e325c2adc92418a845efc5593f",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jonathan Cutrell",
+  "Spec",
+  "jQuery",
+  "MooTools",
+  "Level Up Tutorials",
+  "Toptal",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack"
+ ],
+ "evidence": "Title: 65: Jonathan Cutrell on The Future of Work — Part 1\n\nEpisode notes:\nThis week we sit down with Jonathan Cutrell.\nHe's the host of the beloved podcast Developer Tea and co-found of Spec, the very podcast network that this show belongs to.\nWhen podcasters get together and talk. They talk... for hours.\nSo this is part one of a two-parter.\nToday, we learn from Jonathan's transition from musical performer to developer.\nWe discover how constrained systems like music primed him for life as a developer, and the ways in which all systems being infused with our humanity.\nWe talk about how to keep doing work you love and finding, or creating, a company that will help you do.\nFeaturing\nJonathan Cutrell — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nSpec — The podcast network that Jonathan co-founded.\nDeveloper Tea — Jonathan's terrific podcast\nChantastic on Developer Tea Part One and Part Two .\njQuery\nMooTools\nBuild Dumb Shit with Sara Vieira — The episode of React Podcast where Sarah reminds to build things we like\nFirst, Break All the Rules — The management book Michael Scott had on his desk and talks about workplace autonomy\nSponsors\nLevel Up Tutorials\nBecome a better web developer with Level Up Tutorials. leveluptutorials.com\nToptal\nJoin Toptal's network of top freelance developers and work with leading companies, however and wherever you like. toptal.com/freelance/jobs\n\nDescription:\nThis week we sit down with Jonathan Cutrell.\nHe's the host of the beloved podcast Developer Tea and co-found Spec, the very Network that this show belongs to.\nNow, when podcasters get together and talk. They talk... for hours.\nSo this is part one of a two parter.\nToday, we glean from Jonathan's transition from musician to developer.\nWe discover how constrained systems like music primed him for life as a developer, and the ways in which all systems being infused with our humanity.\nWe talk about how to keep doing work you love and finding, or creating, a company that will help you do.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19277,
+  "outputTokens": 1848,
+  "usd": 0.1141,
+  "basis": "observed (75 runs)"
+ },
+ "usage": {
+  "input": 26068,
+  "output": 1360,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1315,
+ "runMs": 28503,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0080e145-1e47-432c-86d5-a2d869c2fb42",
+   "ms": 7125,
+   "usage": {
+    "input": 7290,
+    "output": 475,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "05c11e6e-1a37-44cc-85f1-f1cdc7b9f7fb",
+   "ms": 4746,
+   "usage": {
+    "input": 7655,
+    "output": 288,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "9f7f99e3-84f2-4351-81f0-b3a7976830e4",
+   "ms": 5854,
+   "usage": {
+    "input": 7608,
+    "output": 309,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "fc705864-0ec2-4e1d-a0b1-29d3656dd82c",
+   "ms": 4721,
+   "usage": {
+    "input": 3515,
+    "output": 288,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 14,
+   "ms": 543650,
+   "speaker": "chantastic",
+   "old": "Developer T.",
+   "new": "Developer Tea.",
+   "source": "notes",
+   "reason": "The podcast is Developer Tea, per the episode notes.",
+   "confidence": 0.95,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "Developer",
+    "T."
+   ],
+   "tokens": [
+    "Developer",
+    "Tea."
+   ],
+   "segmentBefore": "Awesome. Now, about a year ago, you had me on your show, Developer T.",
+   "overCorrection": {
+    "oldWords": [
+     "T."
+    ],
+    "newWords": [
+     "Tea."
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 65,
+   "ms": 1951614,
+   "speaker": "Jonathan Cutrell",
+   "old": "Developer T,",
+   "new": "Developer Tea,",
+   "source": "notes",
+   "reason": "Podcast name is Developer Tea per episode notes.",
+   "confidence": 0.95,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 34,
+   "replaced": [
+    "Developer",
+    "T,"
+   ],
+   "tokens": [
+    "Developer",
+    "Tea,"
+   ],
+   "segmentBefore": "I 100% agree with that. I think, um, unfortunately what we end up being coached to do, and even I'm, I'm certain I'm guilty of this, I've probably done something like this on, on Developer T, um, is, is to kind of change our perspective on the boring things.",
+   "overCorrection": {
+    "oldWords": [
+     "T,"
+    ],
+    "newWords": [
+     "Tea,"
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 64,
+   "ms": 1865333,
+   "speaker": "chantastic",
+   "old": "Sarah Vieira.",
+   "new": "Sara Vieira.",
+   "source": "notes",
+   "reason": "Notes list the guest of the referenced episode as Sara Vieira.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Sarah",
+    "Vieira."
+   ],
+   "tokens": [
+    "Sara",
+    "Vieira."
+   ],
+   "segmentBefore": "I have a friend, uh Sarah Vieira. She, she's in the React uh community and she, she talks about this all the time. She has a talk. I think it's like um Build Dumb Shit or something. And the the idea is, is that we're our craft, the thing that excites us, the thing that we were brought to because, you know, we had a computer and then we could make dumb stuff happen in the browser, has been consumed by business now. And, you know, part of our- like, a big part of our job is just, you know, making money. And how that is fine, like, money's great, but there's another part of our soul that wants to be satisfied by just, like, making stuff that is fun, making stuff that satisfies our curiosity, making stuff that makes someone else laugh. And we, we lose sight of that sometimes. And, you know, we try to just kind of like latch on to a cool technology or, or whatever, something like we think might satisfy us. But like, part of it is just like, we just need to get out there and be like, what- like, what do I want to see in the world? Like, regardless of how silly or ridiculous or, um, just unnecessary it is. And just, uh, you know, just, just make it happen and make somebody's day and kind of like feel better about this thing that you're doing.",
+   "overCorrection": {
+    "oldWords": [
+     "Sarah"
+    ],
+    "newWords": [
+     "Sara"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 30,
+   "speaker": "chantastic",
+   "old": "Phew.",
+   "new": "Vue.",
+   "source": "model-knowledge",
+   "reason": "This is a list of frameworks Level Up Tutorials covers, so 'Phew' is likely a mishearing of Vue.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.75)"
+  },
+  {
+   "chunk": 1,
+   "segment": 41,
+   "ms": 1393410,
+   "speaker": "Jonathan Cutrell",
+   "old": "Timmy Wilson,",
+   "new": "Timmy Willison,",
+   "source": "model-knowledge",
+   "reason": "The jQuery core team lead is Timmy Willison.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "dd561fcfea",
+   "segment": 0,
+   "ms": 174187,
+   "time": "00:02:54",
+   "speaker": "chantastic",
+   "words": "toptaljobs.com",
+   "note": "The notes give toptal.com/freelance/jobs; check whether the speaker said 'toptal.com/jobs' or 'toptaljobs.com'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3fac89e58e",
+   "segment": 92,
+   "ms": 2516090,
+   "time": "00:41:56",
+   "speaker": "chantastic",
+   "words": "toptaljobs.com",
+   "note": "The episode notes give toptal.com/freelance/jobs; check whether the speaker said a different domain or path.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "05c70594a2",
+   "segment": 92,
+   "ms": 2550020,
+   "time": "00:42:30",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:56:10.974Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

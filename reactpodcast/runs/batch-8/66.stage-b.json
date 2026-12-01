@@ -1,0 +1,216 @@
+{
+ "stage": "B",
+ "slug": "66",
+ "version": 1,
+ "stageA": {
+  "providerId": "929cb14d-06f9-4399-9efd-a222165a548d",
+  "fingerprint": "011ede1a2e4aa1277e53cc8f48a43b1cd58a6a17176e26bf96047ad4585bfd8c",
+  "r2": "reactpodcast/transcripts/versions/66/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0161d147ade2b343e0982f19caec9814330200338381830c97cfc766d66fa9ea",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jonathan Cutrell",
+  "Meditations",
+  "Infinite Red",
+  "Toptal",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 66: Jonathan Cutrell on The Future of Work — Part 2\n\nEpisode notes:\nThis week we continue our discussion with Jonathan Cutrell about the future of work.\nThis time, we're talking about teamwork.\nWe tackle a few important questions.\nHow do you invest in a team that is separated by hundreds of miles?\nHow do you find moments to spark trust where serendipity is at a minimum?\nAnd how do you make sure everyone is heard and feels good about their work?\nIf you work remote — or hope to work remote — these questions are at the forefront of your mind as you decide whether or not to DM that co-worker or waffle between which emoji expresses your sentiment best.\nWe got you.\nThis episode is brimming with tips and tricks for you.\nFeaturing\nJonathan Cutrell — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nImprove Your Team by Rejecting These Bad Assumptions — The Developer Tea episode that this episode is based on\nWhy Naval Ravikant Thinks Remote Work Is The Future\n“Never let the future disturb you. You will meet it, if you have to, with the same weapons of reason which today arm you against the present.” — Marcus Aurelius, Meditations\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nToptal\nJoin Toptal's network of top freelance developers and work with leading companies, however and wherever you like. toptal.com/freelance/jobs\nGet 15% off React Day Berlin\nReact Day Berlin is always a hit and they have a terrific speaker lineup this year.\nGo to reactday.berlin and use the discount code \"SpecFM\" .\n\nDescription:\nThis week we continue our discussion with Jonathan Cutrell about the future of work.\nThis time, we're talking about teamwork.\nWe tackle a few important questions.\nHow do you invest in a team that is separated by hundreds of miles?\nHow do you find moments to spark trust where serendipity is at a minimum?\nAnd how do you make sure everyone is heard and feels good about their work?\nIf you work remote — or hope to work remote — these questions are at the forefront of your mind as you decide whether or not to DM that co-worker or waffle between which emoji expresses your sentiment best.\nWe got you.\nThis episode is brimming with tips and tricks for you.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 20931,
+  "outputTokens": 2018,
+  "usd": 0.1241,
+  "basis": "observed (74 runs)"
+ },
+ "usage": {
+  "input": 27785,
+  "output": 895,
+  "cacheRead": 0
+ },
+ "costUsd": 0.129,
+ "runMs": 321895,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "6e16de06-f595-4281-870f-dc6b06706010",
+   "ms": 5791,
+   "usage": {
+    "input": 6809,
+    "output": 379,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "d4376ad8-7ae7-4d2f-a053-ec4a4a10f4af",
+   "ms": 1601,
+   "usage": {
+    "input": 7823,
+    "output": 15,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "88d9fa26-f3c3-4477-ba1e-e81aa5b7759e",
+   "ms": 2847,
+   "usage": {
+    "input": 7781,
+    "output": 130,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "2d90de99-4cbd-4f62-9586-1f346c31ae8e",
+   "ms": 5371,
+   "usage": {
+    "input": 5372,
+    "output": 371,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 104,
+   "ms": 2870700,
+   "speaker": "chantastic",
+   "old": "developer tea?",
+   "new": "Developer Tea?",
+   "source": "notes",
+   "reason": "Capitalise the show name Developer Tea.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 88,
+   "replaced": [
+    "developer",
+    "tea?"
+   ],
+   "tokens": [
+    "Developer",
+    "Tea?"
+   ],
+   "segmentBefore": "Awesome. Well, Jonathan, thank you so much. This has been a pleasure and illuminating on so many fronts. I uh love Developer T, and I'm so excited to, to, to hear more about your, you know, on your exploration into, into teams and, and uh kind of remote dynamics. There. Um, just this last episode in particular just really, uh, really got got in my head. Um, so I'm really excited to see you explore those topics. Um, where can people find you beyond uh just uh following developer tea?",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 30,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase, as in the seed list.",
+   "confidence": 0.55,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.55) that is under the evidence bar"
+  },
+  {
+   "chunk": 3,
+   "segment": 104,
+   "ms": 2841710,
+   "speaker": "chantastic",
+   "old": "Developer T,",
+   "new": "Developer Tea,",
+   "source": "notes",
+   "reason": "The guest's podcast is Developer Tea, per the episode notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.85) that does not sound like the original"
+  }
+ ],
+ "listens": [
+  {
+   "id": "805051aae2",
+   "segment": 0,
+   "ms": 30,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "toptaljobs.com",
+   "note": "The episode notes give the URL as toptal.com/freelance/jobs. The ad may have read out a different URL, so check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c8011b9bf9",
+   "segment": 83,
+   "ms": 2402810,
+   "time": "00:40:02",
+   "speaker": "Jonathan Cutrell",
+   "words": "get-there-itis",
+   "note": "Aviation term usually written 'get-there-itis' or 'get-home-itis'; confirm wording.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "51b3a19f26",
+   "segment": 85,
+   "ms": 2540860,
+   "time": "00:42:20",
+   "speaker": "Jonathan Cutrell",
+   "words": "you feeling fear is not acceptable",
+   "note": "Likely 'not acceptable' is intended; may be misheard phrasing, verify audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "882df9c44e",
+   "segment": 110,
+   "ms": 2901320,
+   "time": "00:48:21",
+   "speaker": "chantastic",
+   "words": "toptaljobs.com",
+   "note": "The notes give toptal.com/freelance/jobs; check which URL was actually spoken.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:55:12.295Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

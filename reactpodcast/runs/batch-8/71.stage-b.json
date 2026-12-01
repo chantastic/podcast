@@ -1,0 +1,286 @@
+{
+ "stage": "B",
+ "slug": "71",
+ "version": 1,
+ "stageA": {
+  "providerId": "3f932e97-8388-42c9-b7c0-48400e96b2ee",
+  "fingerprint": "11981618c2023cbbfee2bcaf044cf0cbcdb8dfc186a411d35b5d80ffa3422a50",
+  "r2": "reactpodcast/transcripts/versions/71/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "5e6ae6a9afc8450f6a9932b4abf7e6891cd6e7d22ea725ed97e2bca615bae546",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Joe Savona",
+  "Relay",
+  "Relay Hooks",
+  "Relay Runtime",
+  "Relay Compiler",
+  "GraphQL Fragments",
+  "Sophie Alpert",
+  "Yuzhi Zheng",
+  "Hack",
+  "Linode",
+  "Clubhouse",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 71: Joe Savona on Relay and Data Fetching with Suspense\n\nEpisode notes:\nIn the immortal words of TLC, \"Don't go chasing waterfalls\".\nTurns out they're really easy to find in React today.\nJoe Savona joins us to talk about avoiding waterfalls in your React code.\nHe's here for our 2nd of 6 React Conf 2019 interviews to talk about data-fetching strategies with Suspense.\nJoe has spent the last year working with the React team in developing a relay-suspense integration for the new facebook.com.\nHe shares the lessons and patterns they've learned and how they're baking great user experience into Relay.\nFetch-on-render, fetch-then-render, and Render-as-you-fetch are patterns you'll be hearing more often as Suspense picks up steam.\nThankfully, in today's episode Joe helps us navigate that verbiage and determine what our first steps with Suspense should be.\nFeaturing\nJoe Savona — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nData Fetching With Suspense In Relay | Joe Savona — Joe's React Conf 2019 talk on Relay Hooks and Suspense at Facebook\nBuilding The New Facebook With React and Relay | Ashley Watkins — Ashley's talk on Relay at Facebook\nSelective hydration\nprogressive hydration\n@defer\n@stream\n@module\nRelay — A JavaScript framework for building data-driven React applications\nRelay Hooks — Experimental Concurrent Mode APIs\nRelay Hooks: A Step By Step Guide\nConcurrent Mode API Reference\nSuspense\nSuspenseList\nuseTransition\nuseDeferredValue\nData fetching patterns\nfetch-on-render\nfetch-then-render\nrender-as-you-fetch\nRelay Runtime\nRelay Compiler\nTagged template literals\nGraphQL Fragments\nSophie Alpert — React team manager emeritus\nYuzhi Zheng — Manager of React and Relay teams\nHack — Programming Productivity Without Breaking Things\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\nClubhouse\nClubhouse (now Shortcut) is project management that brings everyone, on every team, together. shortcut.com\n\nDescription:\nIn the immortal words of TLC, \"Don't go chasing waterfalls\".\nTurns out they're really easy to find in React today.\nJoe Savona joins us to talk about avoiding waterfalls in your React code.\nHe's here for our 2nd of 6 React Conf 2019 interviews to talk about data-fetching strategies with Suspense.\nJoe has spent the last year working with the React team in developing a relay-suspense integration for the new facebook.com.\nHe shares the lessons and patterns they've learned and how they're baking great user experience into Relay.\nFetch-on-render, fetch-then-render, and Render-as-you-fetch are patterns you'll be hearing more often as Suspense picks up steam.\nThankfully, in today's episode Joe helps us navigate that verbiage and determine what our first steps with Suspense should be.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 31035,
+  "outputTokens": 3042,
+  "usd": 0.185,
+  "basis": "observed (71 runs)"
+ },
+ "usage": {
+  "input": 42409,
+  "output": 1649,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2026,
+ "runMs": 32408,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "bffe6fd2-7528-403a-82fe-e8fa192d29a9",
+   "ms": 2301,
+   "usage": {
+    "input": 8255,
+    "output": 73,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "2f20b62a-aa42-4556-aaa6-6acbeae25deb",
+   "ms": 2918,
+   "usage": {
+    "input": 9169,
+    "output": 79,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "9e9b0dff-b314-40eb-958b-01ec52b416f5",
+   "ms": 9886,
+   "usage": {
+    "input": 9660,
+    "output": 719,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "527964dc-2640-45d1-ac2a-6b3cb3ad06d9",
+   "ms": 5787,
+   "usage": {
+    "input": 10840,
+    "output": 346,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "33586bba-cd83-4c5d-b8d7-df0d1fbb7495",
+   "ms": 6384,
+   "usage": {
+    "input": 4485,
+    "output": 432,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 109,
+   "ms": 2378318,
+   "speaker": "Joe Savona",
+   "old": "use lazy load query,",
+   "new": "useLazyLoadQuery,",
+   "source": "model-knowledge",
+   "reason": "Rejoins the split Relay Hooks API name useLazyLoadQuery.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 309,
+   "replaced": [
+    "use",
+    "lazy",
+    "load",
+    "query,"
+   ],
+   "tokens": [
+    "useLazyLoadQuery,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, I think that's an accurate depiction of where we've like been at. And now that we're able to kind of release the experimental versions and documentation, um I think it'll be really interesting to see the community begin to kind of understand these patterns, interpret them, and uh kind of explore the the space. So yeah, so as far as React cache, yeah, we actually— uh I mean, like I think we still have the package in the repository. We intentionally didn't release that because we wanted to kind of make it clear that that is a pattern that can work. Yeah, that that approach can work. And there are situations where it's okay. Um But um React Cache is kind of great for things like images. Um so the so the React Cache has a a a fixed, you know, you're gonna use like a fixed size cache. Um if the image happens to get evicted from the cache, well, the browser's got a cache too. So it's not sort of, um it's not catastrophic that we that we're like, oops, we have to fetch the image again, except we're not actually fetching it, right? So all we're really doing in that case is kind of creating a new promise for it. Not the end of the world. Um, with things that are not already cached, and often with things like a REST endpoint or GraphQL endpoint, because of um privacy, because of the rate at which the data changes, we don't actually like we don't necessarily want to put HTTP caching or something on that. Um, that is can be more problematic if that actually gets evicted from a cache. Um, and so for we found that that model, um, we've kind of implemented it in a sense, uh, In the talk, I talked about uh use lazy load query, which is kind of that actually, you know, fetch as as you as you render. We actually do have a cache that is somewhat like React cache. It's uh it's like a little bit more nuanced in in terms of like how it maintains entries, again, because of that cost of like trying to avoid um having an entry that we might need get evicted. Um so I think that's where the I think like the next round of innovation will be with the community. Is, um, do we- there will be use cases, I think, for that still lazy loading case. But also in a lot of cases you don't need that. You can actually know ahead of time, like, yeah, I just need this REST endpoint for this page, needs the data from this REST endpoint. We can preload that and get that really nice experience that I demonstrated in the talk. And so what is- what is a sort of a- what is a generic version of preload query? Uh, what is a generic version of relay entry points? That we demonstrated where we have code and its data dependencies co-located together that integrates with routing. I think that's where the next round will be. And that's like, you know, hoping to- I'm very excited to see what the community comes up with.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 127,
+   "ms": 3080960,
+   "speaker": "Joe Savona",
+   "old": "current mode",
+   "new": "Concurrent Mode",
+   "source": "notes",
+   "reason": "Refers to React's Concurrent Mode alongside Suspense, as named in the episode notes.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 290,
+   "replaced": [
+    "current",
+    "mode"
+   ],
+   "tokens": [
+    "Concurrent",
+    "Mode"
+   ],
+   "segmentBefore": "Yeah, right. Um, and it's gotten- there's like really great libraries for that now, but, you know, 6 years, 6 or something years ago, right, it was still, um, kind of, uh, an open area of exploration. Um, and So we were looking at, okay, we need- we want to do routing. And then I think the thing is that you pretty quickly when you're doing routing, you come up with the the situation of, okay, so we're gonna go to this page. Uh, what code do we get for that page? Yep. Oh, we render it and oh, how do we get the data for that page? Um, and we had this thing that we were using to fetch our data in our native applications called GraphQL, and it let you get all your data at once. Yeah, and that was like, well, what if we just combine GraphQL and routing and use the GraphQL to say what data we need for this route, and I can go to the route? So what's interesting is that we actually had uh a lot of the ideas we presented today working internally with the early version of Relay, you know, in the ballpark of like 5 years ago, but not exactly in the in the current form, right? Um, this was um before we had Relay Compiler. We were doing much more stuff dynamically at runtime. And and that was without Suspense. So this is kind of— um so I think that that idea has been like floating around, right? Uh and it's just interesting to kind of see it come back again and kind of revisit it and get it like an even better iteration of it with Suspense and current mode and that like, you know, not just these like one or two loading spinners, but just like, I'm I'm you know, much more incremental staged experience. But yeah, it's interesting.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 87,
+   "ms": 1733120,
+   "speaker": "Joe Savona",
+   "old": "app module",
+   "new": "@module",
+   "source": "notes",
+   "reason": "The Relay directive @module, listed in the notes, was misheard as \"app module\".",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 2,
+   "segment": 111,
+   "ms": 2501310,
+   "speaker": "Joe Savona",
+   "old": "App Module",
+   "new": "@module",
+   "source": "notes",
+   "reason": "The Relay directive @module, listed in the notes, was misheard as \"App Module\".",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  },
+  {
+   "chunk": 4,
+   "segment": 157,
+   "ms": 3581890,
+   "speaker": "Joe Savona",
+   "old": "@ian_js",
+   "new": "@en_JS",
+   "source": "model-knowledge",
+   "reason": "Joe Savona's Twitter handle is @en_JS; the low-confidence handle was misheard.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "da5bfd4ec3",
+   "segment": 0,
+   "ms": 150051,
+   "time": "00:02:30",
+   "speaker": "chantastic",
+   "words": "Zapier or send",
+   "note": "Low-confidence 'or'; likely 'Zapier send' or 'Zapier to send', unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4a804c7220",
+   "segment": 86,
+   "ms": 1723580,
+   "time": "00:28:43",
+   "speaker": "chantastic",
+   "words": "the modal directive",
+   "note": "Possibly '@module directive' rather than 'modal directive'; context refers to @module, but ordinary word not low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "67a942881b",
+   "segment": 97,
+   "ms": 1968880,
+   "time": "00:32:48",
+   "speaker": "Joe Savona",
+   "words": "thenew.facebook.com",
+   "note": "Possibly \"the new facebook.com\"; left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ed743d9f91",
+   "segment": 149,
+   "ms": 3480407,
+   "time": "00:58:00",
+   "speaker": "Joe Savona",
+   "words": "diff the font,",
+   "note": "Low-confidence 'font' is probably 'DOM' or similar; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d19974b1bd",
+   "segment": 160,
+   "ms": 3678778,
+   "time": "01:01:18",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Check the spelling of the editor/producer name.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T04:34:46.546Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
