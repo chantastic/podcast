@@ -1,0 +1,8 @@
+00:00:00 Intro and Infinite Red sponsor
+00:06:03 From mechanical engineering to web
+00:09:44 Building GitPoint with React Native
+00:16:26 What Progressive React means
+00:22:07 Lighthouse, WebPageTest and CI guardrails
+00:27:24 Code splitting and Suspense
+00:30:53 Hooks, React Fire and web.dev
+00:35:15 Where to find Houssein and sign-off

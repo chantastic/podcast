@@ -1,0 +1,11 @@
+00:00:00 Intro and May workshops
+00:02:27 What Infinite Red does
+00:09:39 Consultancy versus product company
+00:15:28 Moving to TypeScript
+00:23:33 Getting into programming
+00:28:31 Jumping between languages
+00:34:17 Diving into new things
+00:36:20 Starting Chain React
+00:43:16 Lessons from running a conference
+00:46:53 Where to find Jamon
+00:49:47 Closing thoughts and credits

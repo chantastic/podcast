@@ -1,0 +1,11 @@
+00:00:00 Intro and Infinite Red
+00:02:22 Seven years on GitHub design systems
+00:05:24 Why open source Primer
+00:07:43 Slam poem and CSS-in-JS
+00:13:03 Octicons from FAMFAMFAM to SVG
+00:16:53 GitHub Actions and Figma Action
+00:22:16 Tools that empower developers
+00:25:21 Monorepos and leaving Lerna
+00:29:13 Who uses Primer
+00:33:14 From Sketch to Figma
+00:38:00 Where to find Jon

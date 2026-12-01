@@ -1,0 +1,170 @@
+{
+ "stage": "D",
+ "slug": "48",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "80f4757f01bbde1c21f12ec05dbcca7bc7977100139b5a774e97f082954e73e8",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 175,
+ "estimate": {
+  "inputTokens": 12910,
+  "outputTokens": 1000,
+  "usd": 0.0716
+ },
+ "usage": {
+  "input": 16440,
+  "output": 717,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0801,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red"
+  },
+  {
+   "start_ms": 142000,
+   "line": 5,
+   "title": "Seven years on GitHub design systems"
+  },
+  {
+   "start_ms": 324420,
+   "line": 16,
+   "title": "Why open source Primer"
+  },
+  {
+   "start_ms": 463880,
+   "line": 25,
+   "title": "Slam poem and CSS-in-JS"
+  },
+  {
+   "start_ms": 783300,
+   "line": 51,
+   "title": "Octicons from FAMFAMFAM to SVG"
+  },
+  {
+   "start_ms": 1013860,
+   "line": 66,
+   "title": "GitHub Actions and Figma Action"
+  },
+  {
+   "start_ms": 1336080,
+   "line": 94,
+   "title": "Tools that empower developers"
+  },
+  {
+   "start_ms": 1521920,
+   "line": 102,
+   "title": "Monorepos and leaving Lerna"
+  },
+  {
+   "start_ms": 1753340,
+   "line": 123,
+   "title": "Who uses Primer"
+  },
+  {
+   "start_ms": 1994650,
+   "line": 142,
+   "title": "From Sketch to Figma"
+  },
+  {
+   "start_ms": 2280860,
+   "line": 164,
+   "title": "Where to find Jon"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 131,
+   "title": "SVG sprites and Rails helpers",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 171,
+   "title": "Outro",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Jon Rohan",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Primer",
+   "kind": "technology",
+   "mentions": 19
+  },
+  {
+   "name": "Octicons",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "GitHub",
+   "kind": "organization",
+   "mentions": 32
+  },
+  {
+   "name": "GitHub Actions",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Figma Action",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Figma",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "monorepo",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "Lerna",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "CSS-in-JS",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "styled-components",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "design systems",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "Sketch",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Font Icons",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Mark Otto",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Jon Rohan thinks you should open source your design system, even if only your own team uses it. He tells chantastic how Octicons went from FAMFAMFAM to Font Icons to SVG sourced in Figma, and how his Figma Action and GitHub Actions publish them to npm and RubyGems from one monorepo. You also hear why the team dropped Lerna and uses styled-components.",
+ "createdAt": "2026-12-01T19:46:47.592Z"
+}

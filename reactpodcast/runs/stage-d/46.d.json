@@ -1,0 +1,155 @@
+{
+ "stage": "D",
+ "slug": "46",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "93ce0dfbb3b5a1ae97d0021dc25a31cdbadb85fd2b600c070ffb8167466aaade",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 131,
+ "estimate": {
+  "inputTokens": 14372,
+  "outputTokens": 1000,
+  "usd": 0.0775
+ },
+ "usage": {
+  "input": 17098,
+  "output": 688,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0822,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red sponsor"
+  },
+  {
+   "start_ms": 363590,
+   "line": 19,
+   "title": "From mechanical engineering to web"
+  },
+  {
+   "start_ms": 584250,
+   "line": 30,
+   "title": "Building GitPoint with React Native"
+  },
+  {
+   "start_ms": 986160,
+   "line": 58,
+   "title": "What Progressive React means"
+  },
+  {
+   "start_ms": 1327720,
+   "line": 79,
+   "title": "Lighthouse, WebPageTest and CI guardrails"
+  },
+  {
+   "start_ms": 1644020,
+   "line": 97,
+   "title": "Code splitting and Suspense"
+  },
+  {
+   "start_ms": 1853200,
+   "line": 110,
+   "title": "Hooks, React Fire and web.dev"
+  },
+  {
+   "start_ms": 2115600,
+   "line": 122,
+   "title": "Where to find Houssein and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 7,
+   "title": "Developer advocacy at Google",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 62,
+   "title": "TTI, FCP and service workers",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Houssein Djirdeh",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Progressive React",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "GitPoint",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "Lighthouse",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "service workers",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Time to Interactive",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "First Contentful Paint",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "code splitting",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "WebPageTest",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "web.dev",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Lighthouse Stack Packs",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Houssein Djirdeh is a developer advocate on Google's Chrome web team, telling people how to build fast sites. He shares how he built GitPoint in React Native, shipping iOS before Android. He defines TTI, FCP and service workers, then covers Lighthouse, WebPageTest, code splitting, Suspense and Hooks. You get the tools and CI guardrails that keep a React app fast.",
+ "createdAt": "2026-12-01T19:48:57.512Z"
+}

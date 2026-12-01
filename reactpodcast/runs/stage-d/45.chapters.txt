@@ -1,0 +1,11 @@
+00:00:00 Intro and workshops
+00:04:17 Technical and social sides of SemVer
+00:10:53 Caret versus tilde in npm
+00:14:44 Hooks and conceptual changes in minors
+00:18:26 Peer dependencies and React Router
+00:26:40 Separate bundles for future APIs
+00:30:39 Dynamic routing and React Router 6 plan
+00:36:31 Outrageous prefixes and Wi-Fi names
+00:38:35 Versioning as taking care of people
+00:42:00 Hooks tour and JSConf in Carlsbad
+00:45:20 Outro

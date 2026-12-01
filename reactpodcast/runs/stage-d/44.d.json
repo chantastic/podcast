@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "44",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "7b6d672e2ca5e3c08e594fa17089aafd19c48ed8e4c7505e6bab9f68ef3c0300",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 124,
+ "estimate": {
+  "inputTokens": 12937,
+  "outputTokens": 1000,
+  "usd": 0.0717
+ },
+ "usage": {
+  "input": 15782,
+  "output": 694,
+  "cacheRead": 0
+ },
+ "costUsd": 0.077,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and workshop announcement"
+  },
+  {
+   "start_ms": 179690,
+   "line": 9,
+   "title": "Starting React Native Radio"
+  },
+  {
+   "start_ms": 442150,
+   "line": 27,
+   "title": "Advice for starting a podcast"
+  },
+  {
+   "start_ms": 670763,
+   "line": 42,
+   "title": "Writing React Native in Action"
+  },
+  {
+   "start_ms": 1034170,
+   "line": 61,
+   "title": "The cities app example"
+  },
+  {
+   "start_ms": 1312710,
+   "line": 74,
+   "title": "Managed backend services"
+  },
+  {
+   "start_ms": 1525327,
+   "line": 82,
+   "title": "Amplify and AppSync explained"
+  },
+  {
+   "start_ms": 1855570,
+   "line": 102,
+   "title": "Local testing and resources"
+  },
+  {
+   "start_ms": 2002940,
+   "line": 109,
+   "title": "Open GraphQL and GraphQL Patterns"
+  },
+  {
+   "start_ms": 2152190,
+   "line": 119,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 5,
+   "title": "Scheduling and staying efficient",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 66,
+   "title": "React Native Training",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Nader Dabit",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "React Native in Action",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "React Native Radio",
+   "kind": "work",
+   "mentions": 6
+  },
+  {
+   "name": "AWS Amplify",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "AppSync",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 17
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 38
+  },
+  {
+   "name": "React Native Training",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "Manning Early Access Program",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Simplecast",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Podcasting",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Open GraphQL",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "GraphQL Patterns Podcast",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "AWS",
+   "kind": "organization",
+   "mentions": 17
+  },
+  {
+   "name": "Self-publishing",
+   "kind": "concept",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Nader Dabit does DevRel for AWS and wrote React Native in Action. He tells chantastic how he pitched React Native Radio by offering finished episodes for free, and why he might self-publish after Manning's repeated editing rounds. He explains Amplify as a CLI and client library and AppSync as managed GraphQL, so you can add authentication or a GraphQL server without backend code.",
+ "createdAt": "2026-12-01T19:52:06.370Z"
+}

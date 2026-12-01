@@ -1,0 +1,162 @@
+{
+ "stage": "D",
+ "slug": "47",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "629dd752cb72575b2edb2816a46c319b222b48d543634cf2823ac15b4f16b946",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 189,
+ "estimate": {
+  "inputTokens": 19147,
+  "outputTokens": 1000,
+  "usd": 0.0966
+ },
+ "usage": {
+  "input": 23742,
+  "output": 705,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1091,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red"
+  },
+  {
+   "start_ms": 276700,
+   "line": 15,
+   "title": "Migrating class code to hooks"
+  },
+  {
+   "start_ms": 672070,
+   "line": 35,
+   "title": "From BYU to PayPal"
+  },
+  {
+   "start_ms": 1104340,
+   "line": 60,
+   "title": "Leaving PayPal to teach full-time"
+  },
+  {
+   "start_ms": 1325440,
+   "line": 72,
+   "title": "Saying no and handing off projects"
+  },
+  {
+   "start_ms": 1772610,
+   "line": 97,
+   "title": "Increase the impact of your value"
+  },
+  {
+   "start_ms": 2313630,
+   "line": 126,
+   "title": "Acknowledging privilege"
+  },
+  {
+   "start_ms": 2661900,
+   "line": 141,
+   "title": "Building a following"
+  },
+  {
+   "start_ms": 3210630,
+   "line": 171,
+   "title": "Newsletter strategy and consistency"
+  },
+  {
+   "start_ms": 3397530,
+   "line": 181,
+   "title": "Remote workshops and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Composition patterns after hooks",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Kent C. Dodds",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "PayPal",
+   "kind": "organization",
+   "mentions": 26
+  },
+  {
+   "name": "React Hooks",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "increase the impact of your value",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "building a following",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "privilege",
+   "kind": "concept",
+   "mentions": 11
+  },
+  {
+   "name": "all-contributors",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Downshift",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "eslint-plugin-react-hooks",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "newsletter",
+   "kind": "concept",
+   "mentions": 14
+  },
+  {
+   "name": "Boundaries",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Intentional Career Building",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "React Testing Library",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "learning by teaching",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T19:47:49.989Z"
+}

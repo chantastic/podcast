@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "49",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "adb10c34557ea41087342638810edfadba61c85553ac112e8ed6bbced087cfc0",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 190,
+ "estimate": {
+  "inputTokens": 20086,
+  "outputTokens": 1000,
+  "usd": 0.1003
+ },
+ "usage": {
+  "input": 24751,
+  "output": 693,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1129,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Animating React"
+  },
+  {
+   "start_ms": 146130,
+   "line": 7,
+   "title": "Rollerblading to breakdancing"
+  },
+  {
+   "start_ms": 725560,
+   "line": 41,
+   "title": "Music school to web development"
+  },
+  {
+   "start_ms": 1014730,
+   "line": 57,
+   "title": "Starting the YouTube channel"
+  },
+  {
+   "start_ms": 1260637,
+   "line": 70,
+   "title": "Going full-time and the startup"
+  },
+  {
+   "start_ms": 1484615,
+   "line": 81,
+   "title": "Finding value in paid content"
+  },
+  {
+   "start_ms": 1848610,
+   "line": 98,
+   "title": "YouTube as career builder"
+  },
+  {
+   "start_ms": 2207070,
+   "line": 119,
+   "title": "Teaching while learning and criticism"
+  },
+  {
+   "start_ms": 2438910,
+   "line": 134,
+   "title": "How Syntax started"
+  },
+  {
+   "start_ms": 2836530,
+   "line": 155,
+   "title": "Podcast gear and microphones"
+  },
+  {
+   "start_ms": 3002800,
+   "line": 166,
+   "title": "What's next for Level Up"
+  },
+  {
+   "start_ms": 3228140,
+   "line": 187,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Scott Tolinski",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Level Up Tutorials",
+   "kind": "organization",
+   "mentions": 18
+  },
+  {
+   "name": "Syntax.fm",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "YouTube",
+   "kind": "technology",
+   "mentions": 31
+  },
+  {
+   "name": "breakdancing",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Wes Bos",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Animating React",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Sass",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "mastermind group",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Electro-Voice RE20",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Ben Schaff",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Travis Neilson",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Drupal",
+   "kind": "technology",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "teaching while learning",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Scott Tolinski built Level Up Tutorials from free YouTube videos into a monthly course business. He tells chantastic about breakdancing since 2004, two concussions that changed his path, a failed startup job, and why the Wes Bos big-course model didn't fit him. You get his case for teaching while still learning, ignoring rude comments, starting Syntax with Wes, and settling on the RE20 mic.",
+ "createdAt": "2026-12-01T19:45:40.417Z"
+}

@@ -1,0 +1,187 @@
+{
+ "stage": "D",
+ "slug": "50",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "41252a660d1d791b811f1b15af746fa204b6f5111424a879e85c09225c27ee0b",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 197,
+ "estimate": {
+  "inputTokens": 19977,
+  "outputTokens": 1000,
+  "usd": 0.0999
+ },
+ "usage": {
+  "input": 24203,
+  "output": 814,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1131,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Codeland tickets"
+  },
+  {
+   "start_ms": 133820,
+   "line": 7,
+   "title": "From NPR to coding"
+  },
+  {
+   "start_ms": 369250,
+   "line": 24,
+   "title": "Learning in public"
+  },
+  {
+   "start_ms": 567680,
+   "line": 33,
+   "title": "Storytelling and interviewing lessons"
+  },
+  {
+   "start_ms": 873440,
+   "line": 53,
+   "title": "Being the voice of the listener"
+  },
+  {
+   "start_ms": 1034620,
+   "line": 64,
+   "title": "Interviewing big names"
+  },
+  {
+   "start_ms": 1294210,
+   "line": 76,
+   "title": "Aggressively nice Twitter Chats"
+  },
+  {
+   "start_ms": 1598010,
+   "line": 93,
+   "title": "Trust and the first follower"
+  },
+  {
+   "start_ms": 1722500,
+   "line": 98,
+   "title": "How Codeland should feel"
+  },
+  {
+   "start_ms": 2046530,
+   "line": 127,
+   "title": "Designing the attendee journey"
+  },
+  {
+   "start_ms": 2298480,
+   "line": 141,
+   "title": "Childcare at Codeland"
+  },
+  {
+   "start_ms": 2511740,
+   "line": 160,
+   "title": "Ticket prices and sponsors"
+  },
+  {
+   "start_ms": 2678200,
+   "line": 174,
+   "title": "Why go to Codeland"
+  },
+  {
+   "start_ms": 2802420,
+   "line": 179,
+   "title": "Pay-it-forward tickets"
+  },
+  {
+   "start_ms": 2974470,
+   "line": 192,
+   "title": "Wrap-up and vacation notice"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 109,
+   "title": "Coaching Codeland speakers",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Saron Yitbarek",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "CodeNewbie",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "Codeland",
+   "kind": "work",
+   "mentions": 18
+  },
+  {
+   "name": "Twitter Chats",
+   "kind": "concept",
+   "mentions": 11
+  },
+  {
+   "name": "NPR",
+   "kind": "organization",
+   "mentions": 10
+  },
+  {
+   "name": "podcasting",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "interviewing",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "community building",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "code and",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "Your Perfect Tech Talk",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "attendee journey",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "childcare",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "pay-it-forward ticket",
+   "kind": "concept",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "learning in public",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "speaker coaching",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T19:44:28.603Z"
+}

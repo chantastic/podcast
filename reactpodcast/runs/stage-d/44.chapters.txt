@@ -1,0 +1,10 @@
+00:00:00 Intro and workshop announcement
+00:02:59 Starting React Native Radio
+00:07:22 Advice for starting a podcast
+00:11:10 Writing React Native in Action
+00:17:14 The cities app example
+00:21:52 Managed backend services
+00:25:25 Amplify and AppSync explained
+00:30:55 Local testing and resources
+00:33:22 Open GraphQL and GraphQL Patterns
+00:35:52 Sign-off

@@ -1,0 +1,176 @@
+{
+ "stage": "D",
+ "slug": "41",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "57a147e4a2613970618bbd47d19bd15ce915810b9f8f5e10188eb6b47be5c015",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 237,
+ "estimate": {
+  "inputTokens": 21373,
+  "outputTokens": 1000,
+  "usd": 0.1055
+ },
+ "usage": {
+  "input": 26561,
+  "output": 747,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1212,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Linode sponsor"
+  },
+  {
+   "start_ms": 126140,
+   "line": 6,
+   "title": "React Conf Suspense talk"
+  },
+  {
+   "start_ms": 378970,
+   "line": 25,
+   "title": "Why TypeScript blew up"
+  },
+  {
+   "start_ms": 669640,
+   "line": 47,
+   "title": "Moving from Flow to TypeScript"
+  },
+  {
+   "start_ms": 973050,
+   "line": 60,
+   "title": "Confidence and team communication"
+  },
+  {
+   "start_ms": 1332410,
+   "line": 81,
+   "title": "What is TypeScript"
+  },
+  {
+   "start_ms": 1585550,
+   "line": 94,
+   "title": "Babel, webpack and tooling"
+  },
+  {
+   "start_ms": 1917490,
+   "line": 113,
+   "title": "Who uses TypeScript"
+  },
+  {
+   "start_ms": 2281569,
+   "line": 144,
+   "title": "TypeScript vs Reason and OCaml"
+  },
+  {
+   "start_ms": 2702450,
+   "line": 166,
+   "title": "Pain points and Codegen"
+  },
+  {
+   "start_ms": 2953530,
+   "line": 184,
+   "title": "Becoming a better JavaScript developer"
+  },
+  {
+   "start_ms": 3253160,
+   "line": 207,
+   "title": "Resources for getting started"
+  },
+  {
+   "start_ms": 3537700,
+   "line": 228,
+   "title": "Where to find Jared and outro"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 124,
+   "title": "Rollup, Node and Deno",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 142
+  },
+  {
+   "name": "Jared Palmer",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Flow",
+   "kind": "technology",
+   "mentions": 24
+  },
+  {
+   "name": "VS Code",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "Babel",
+   "kind": "technology",
+   "mentions": 26
+  },
+  {
+   "name": "webpack",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "Reason",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "OCaml",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "fork-ts-checker-webpack-plugin",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Swagger Codegen",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Deno",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Formik",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Create React App",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "The Palmer Group",
+   "kind": "organization",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Jared Palmer thinks TypeScript is slower on day 1 and much faster by day 500. He moved about 300,000 lines from Flow, and he and chantastic weigh TypeScript against Flow, Reason, OCaml and Elm on community types, VS Code integration and the cost to an agency. Jared covers Babel versus tsc tooling, Swagger Codegen, and where you can start: the docs, Blueprint, Polaris, Formik and Create React App.",
+ "createdAt": "2026-12-01T19:55:29.001Z"
+}

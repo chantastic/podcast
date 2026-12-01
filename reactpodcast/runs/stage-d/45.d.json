@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "45",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "b40e83be5dff499a91ca322ee2c72c04a8f367981b5fc37b4671bbefb4a1383c",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 242,
+ "estimate": {
+  "inputTokens": 16369,
+  "outputTokens": 1000,
+  "usd": 0.0855
+ },
+ "usage": {
+  "input": 21006,
+  "output": 713,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0983,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and workshops"
+  },
+  {
+   "start_ms": 257220,
+   "line": 31,
+   "title": "Technical and social sides of SemVer"
+  },
+  {
+   "start_ms": 653438,
+   "line": 59,
+   "title": "Caret versus tilde in npm"
+  },
+  {
+   "start_ms": 884650,
+   "line": 100,
+   "title": "Hooks and conceptual changes in minors"
+  },
+  {
+   "start_ms": 1106390,
+   "line": 117,
+   "title": "Peer dependencies and React Router"
+  },
+  {
+   "start_ms": 1600020,
+   "line": 145,
+   "title": "Separate bundles for future APIs"
+  },
+  {
+   "start_ms": 1839030,
+   "line": 159,
+   "title": "Dynamic routing and React Router 6 plan"
+  },
+  {
+   "start_ms": 2191550,
+   "line": 174,
+   "title": "Outrageous prefixes and Wi-Fi names"
+  },
+  {
+   "start_ms": 2315821,
+   "line": 187,
+   "title": "Versioning as taking care of people"
+  },
+  {
+   "start_ms": 2520460,
+   "line": 199,
+   "title": "Hooks tour and JSConf in Carlsbad"
+  },
+  {
+   "start_ms": 2720560,
+   "line": 239,
+   "title": "Outro"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Tacos and versioning",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Michael Jackson",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 26
+  },
+  {
+   "name": "SemVer",
+   "kind": "concept",
+   "mentions": 10
+  },
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 27
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 103
+  },
+  {
+   "name": "npm",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "peer dependency",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "unstable prefix",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "dynamic routing",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "React Training",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "JSConf",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "Ember",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "unpkg",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Babel",
+   "kind": "technology",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Michael Jackson thinks versioning is communication, not just picking SemVer numbers. He and chantastic sort out caret versus tilde, the zero-dot phase, and why a React minor like 16.8 hooks forces a major for React Router as a peer dependency. You get his plan: ship the React Router 6 API in 5.x under react-router/future, plus prefixes like \"this code is broken\" and the hooks tour.",
+ "createdAt": "2026-12-01T19:50:00.660Z"
+}

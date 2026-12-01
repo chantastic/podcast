@@ -1,0 +1,170 @@
+{
+ "stage": "D",
+ "slug": "43",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "6bc554921847469b9a6d6fb560eb5d42b99ffcfacddcf5efe0a9cceb99324e89",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 182,
+ "estimate": {
+  "inputTokens": 17364,
+  "outputTokens": 1000,
+  "usd": 0.0895
+ },
+ "usage": {
+  "input": 21903,
+  "output": 707,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1018,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and May workshops"
+  },
+  {
+   "start_ms": 147190,
+   "line": 9,
+   "title": "What Infinite Red does"
+  },
+  {
+   "start_ms": 579620,
+   "line": 32,
+   "title": "Consultancy versus product company"
+  },
+  {
+   "start_ms": 928740,
+   "line": 51,
+   "title": "Moving to TypeScript"
+  },
+  {
+   "start_ms": 1413990,
+   "line": 76,
+   "title": "Getting into programming"
+  },
+  {
+   "start_ms": 1711630,
+   "line": 99,
+   "title": "Jumping between languages"
+  },
+  {
+   "start_ms": 2057590,
+   "line": 117,
+   "title": "Diving into new things"
+  },
+  {
+   "start_ms": 2180120,
+   "line": 122,
+   "title": "Starting Chain React"
+  },
+  {
+   "start_ms": 2596820,
+   "line": 141,
+   "title": "Lessons from running a conference"
+  },
+  {
+   "start_ms": 2813700,
+   "line": 156,
+   "title": "Where to find Jamon"
+  },
+  {
+   "start_ms": 2987600,
+   "line": 179,
+   "title": "Closing thoughts and credits"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 39,
+   "title": "Open source from consultancies and Ignite",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 146,
+   "title": "Chain React 2019",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Jamon Holmgren",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Infinite Red",
+   "kind": "organization",
+   "mentions": 11
+  },
+  {
+   "name": "Chain React",
+   "kind": "work",
+   "mentions": 12
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 21
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 24
+  },
+  {
+   "name": "Ignite",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "Gluegun",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "consultancy",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "open source",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "PHP",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Ruby on Rails",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "RubyMotion",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "ProMotion",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Ember",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "QBasic",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Jamon Holmgren runs Infinite Red, a React Native consultancy that also puts on the Chain React conference. He tells chantastic how a single tweet led to a 500-ticket event, why battle-tested open source like Ignite comes from client work, and how to adopt TypeScript gradually. You also get his path from QBasic and PHP to Rails, RubyMotion and React, and why he keeps diving into unfamiliar tech.",
+ "createdAt": "2026-12-01T19:53:10.059Z"
+}

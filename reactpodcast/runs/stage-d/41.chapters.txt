@@ -1,0 +1,13 @@
+00:00:00 Intro and Linode sponsor
+00:02:06 React Conf Suspense talk
+00:06:18 Why TypeScript blew up
+00:11:09 Moving from Flow to TypeScript
+00:16:13 Confidence and team communication
+00:22:12 What is TypeScript
+00:26:25 Babel, webpack and tooling
+00:31:57 Who uses TypeScript
+00:38:01 TypeScript vs Reason and OCaml
+00:45:02 Pain points and Codegen
+00:49:13 Becoming a better JavaScript developer
+00:54:13 Resources for getting started
+00:58:57 Where to find Jared and outro

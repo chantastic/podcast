@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "42",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "b1463fd1e84032adf0464cbfc8340c9d9e4043f327ab43f4274c15b649efe60e",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 323,
+ "estimate": {
+  "inputTokens": 19005,
+  "outputTokens": 1000,
+  "usd": 0.096
+ },
+ "usage": {
+  "input": 24437,
+  "output": 693,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1116,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Linode sponsor"
+  },
+  {
+   "start_ms": 182740,
+   "line": 15,
+   "title": "Being yourself online"
+  },
+  {
+   "start_ms": 532289,
+   "line": 45,
+   "title": "Meme photos and domains"
+  },
+  {
+   "start_ms": 849380,
+   "line": 90,
+   "title": "Build Dumb Shit talk"
+  },
+  {
+   "start_ms": 1113860,
+   "line": 107,
+   "title": "Casual racism at airports"
+  },
+  {
+   "start_ms": 1632080,
+   "line": 165,
+   "title": "Listening and networking at meetups"
+  },
+  {
+   "start_ms": 1861788,
+   "line": 199,
+   "title": "Unglamorous conference speaker life"
+  },
+  {
+   "start_ms": 2174720,
+   "line": 239,
+   "title": "What a developer advocate does"
+  },
+  {
+   "start_ms": 2631760,
+   "line": 287,
+   "title": "Business value of developer advocates"
+  },
+  {
+   "start_ms": 2796030,
+   "line": 307,
+   "title": "Speak at meetups and conferences"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 120,
+   "title": "Brainfork and mental health",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 319,
+   "title": "Outro and credits",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Sara Vieira",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Build Dumb Shit",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "mental health",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "developer advocacy",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "CodeSandbox",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "Brainfork Podcast",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "anxiety",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "conference speaking",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "change the world",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "racism",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "ReactJS Girls",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Kitze",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Prisma",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Netlify",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "Linode",
+   "kind": "organization",
+   "mentions": 7
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T19:54:19.401Z"
+}
