@@ -1,0 +1,271 @@
+{
+ "stage": "B",
+ "slug": "17",
+ "version": 2,
+ "stageA": {
+  "providerId": "71521b9e-3d57-4d95-aab1-863ba8e7659c",
+  "fingerprint": "029f4eb9dcef70bbc791fb6f3f7b44b798384d36b6f7b390a14042cc24844e63",
+  "r2": "reactpodcast/transcripts/versions/17/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "bacd77c10df9b91d036c1392d2b20a833830ad907d2ea5c72b24cafc2ce3a489",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Alex Reardon",
+  "Atlaskit",
+  "Jira Core",
+  "Prettier",
+  "Jest",
+  "KeystoneJS",
+  "React Select",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 17: Fast, Accessible, and Beautiful Drag and Drop with Alex Reardon\n\nEpisode notes:\nChantastic talks with Alex Reardon about his project react-beautiful-dnd. They discuss the physics of drag and drop, accessibility in any language, tricks and tactics for performance tuning UI, and engineering health in open source.\nCheck out Alex’s free egghead.io course Beautiful and Accessible Drag and Drop with react-beautiful-dnd !\nFeaturing\nAlex Reardon — Twitter , GitHub , Medium\nchantastic — Twitter , GitHub , Website\nLinks\nAtlaskit\nTweet announcing react-beautiful-dnd 8.0\nDragging React performance forward\nNatural keyboard movement between lists\nRethinking drag and drop\nJira Core\nPrettier\nJest\njsdom\nskatejs\ndownshift\nKeystoneJS\nReact Select\nRender props\n\nDescription:\nChantastic talks with Alex Reardon about his project react-beautiful-dnd. They discuss the physics of drag and drop, accessibility in any language, tricks and tactics for performance tuning UI, and engineering health in open source.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 16293,
+  "outputTokens": 1533,
+  "usd": 0.0958,
+  "basis": "observed (119 runs)"
+ },
+ "usage": {
+  "input": 21579,
+  "output": 1884,
+  "cacheRead": 0
+ },
+ "costUsd": 0.124,
+ "runMs": 33082,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "ddee18bc-b655-445b-bb1f-c6e54e8e4dff",
+   "ms": 8007,
+   "usage": {
+    "input": 7010,
+    "output": 505,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "09f22344-736f-4231-97d6-7fa0668b297e",
+   "ms": 6807,
+   "usage": {
+    "input": 8367,
+    "output": 428,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "2cc16d3c-3fb8-451c-8b64-b866bbcb7bdd",
+   "ms": 12701,
+   "usage": {
+    "input": 6202,
+    "output": 951,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 54,
+   "ms": 1974590,
+   "speaker": "Alex Reardon",
+   "old": "Trey Stewart,",
+   "new": "Trey Shugart,",
+   "source": "model-knowledge",
+   "reason": "Trey Shugart is the author of SkateJS at Atlassian.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 219,
+   "replaced": [
+    "Trey",
+    "Stewart,"
+   ],
+   "tokens": [
+    "Trey",
+    "Shugart,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, there's so many projects I'm excited about. I think being more involved in the open source space, I just see how many amazing engineers there are all over the world just doing crazy, crazy impressive things that I just do not feel capable of even beginning to understand. Like, and one I think about more often than not at the moment is browsers. Like, it sounds really strange, but browsers are insane. They're so complicated. Yeah. And there's so much- the API surface area is just incredible, and these engineers just somehow make it better, like, all the time. So yeah, I've been thinking about that. I know that's not a specific person. I've got, like, lots of different projects that I'm just- I'll just maybe I'll just shotgun some that I think I'm just so blown away by all the time. So things like, um, Jest, JS DOM, Prettier, Flowtype, React, obviously Atlaskit, the one that we work on. Um, a few people internally like work on some really interesting stuff that I'm pretty excited about. So Ben Connolly with CodeSandbox, Jed Watson, and Joss Mackerson working on React Select version 2, and Thinkmill working on a new version of Keystone. And like outside of React, um, I work on a team with an absolute legend called Trey Stewart, and he works on a library called Skate.js, which is a web component library.",
+   "overCorrection": {
+    "oldWords": [
+     "Stewart,"
+    ],
+    "newWords": [
+     "Shugart,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 6420,
+   "speaker": "chantastic",
+   "old": "",
+   "new": "",
+   "source": "model-knowledge",
+   "reason": "",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "empty old or new text"
+  },
+  {
+   "chunk": 2,
+   "segment": 54,
+   "ms": 1904620,
+   "speaker": "Alex Reardon",
+   "old": "JS DOM,",
+   "new": "jsdom,",
+   "source": "notes",
+   "reason": "Library name listed in notes as jsdom; recogniser split it.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 54,
+   "ms": 1904620,
+   "speaker": "Alex Reardon",
+   "old": "Mackerson",
+   "new": "Mackison",
+   "source": "model-knowledge",
+   "reason": "Joss Mackison is the React Select maintainer at Thinkmill.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 54,
+   "ms": 1904620,
+   "speaker": "Alex Reardon",
+   "old": "Skate.js,",
+   "new": "skatejs,",
+   "source": "notes",
+   "reason": "Notes list the library as skatejs.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.6) that is under the evidence bar"
+  },
+  {
+   "chunk": 2,
+   "segment": 58,
+   "ms": 2051420,
+   "speaker": "Alex Reardon",
+   "old": "@alexandrearden.",
+   "new": "@alexandereardon.",
+   "source": "model-knowledge",
+   "reason": "Alex Reardon's Twitter handle is @alexandereardon.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 56,
+   "ms": 1980170,
+   "speaker": "Alex Reardon",
+   "old": "Dragular,",
+   "new": "Dragula,",
+   "source": "model-knowledge",
+   "reason": "Dragula is a well-known drag and drop library.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "44f17af5fc",
+   "segment": 18,
+   "ms": 383771,
+   "time": "00:06:23",
+   "speaker": "Alex Reardon",
+   "words": "React Beautiful D is",
+   "note": "Likely 'React Beautiful DND'; the recogniser may have dropped part of 'DND'. Check the audio before changing it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a537f86b94",
+   "segment": 44,
+   "ms": 1555635,
+   "time": "00:25:55",
+   "speaker": "Alex Reardon",
+   "words": "Agility",
+   "note": "Possibly the Jira 'Agility' (next-gen) project type; low-confidence word worth confirming.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f1737e4885",
+   "segment": 36,
+   "ms": 1129100,
+   "time": "00:18:49",
+   "speaker": "Alex Reardon",
+   "words": "or be massive",
+   "note": "Low-confidence; may be 'it'd be massive' or similar.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "58af5e1921",
+   "segment": 54,
+   "ms": 1904620,
+   "time": "00:31:44",
+   "speaker": "Alex Reardon",
+   "words": "Ben Connolly with CodeSandbox",
+   "note": "Name and project association uncertain; verify speaker's intended name.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:14:52.871Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

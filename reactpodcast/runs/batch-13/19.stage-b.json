@@ -1,0 +1,762 @@
+{
+ "stage": "B",
+ "slug": "19",
+ "version": 2,
+ "stageA": {
+  "providerId": "849cf5eb-095f-44e2-9f55-e25bc8a24296",
+  "fingerprint": "41be0c9724ec041eb8661a89b40b15512224c1a6b2afb450c44bbcda0f49ef55",
+  "r2": "reactpodcast/transcripts/versions/19/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "8966d64e40cecedd81256e5e308f89018dc46f86dbada3f96f980a829da1499d",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Michael Jackson",
+  "React Router",
+  "UNPKG",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 19: Supporting Open Source with Michael Jackson\n\nEpisode notes:\nChantastic talks with Michael about his journey into open source and how he's building a business to sustain open source development. They discuss frontend libraries (then and now), the link between business and open source, the genesis of unpkg.com (a CDN for NPM), and the future of modules in the browser.\nFeaturing\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nShadowbox.js — Michael's first open source project\nReact Router\nUNPKG — A CDN for NPM\nUNPKG: The CDN for everything on npm — Michael's 2017 React Rally talk on web modules\nCan I use modules — Browser support for script type=\"module\"\nBabel on Open Collective — Support JavaScript innovation by donating\n\nDescription:\nChantastic talks with Michael about his journey into open source and how he's building a business to sustain open source development. They discuss frontend libraries (then and now), the link between business and open source, the genesis of unpkg.com (a CDN for NPM), and the future of modules in the browser.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 20045,
+  "outputTokens": 1870,
+  "usd": 0.1176,
+  "basis": "observed (117 runs)"
+ },
+ "usage": {
+  "input": 28264,
+  "output": 2926,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1716,
+ "runMs": 46112,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "d938660e-14b0-466f-b044-8b9b84333fa2",
+   "ms": 3289,
+   "usage": {
+    "input": 8423,
+    "output": 111,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "f46f036c-5689-438d-abed-fd310596099b",
+   "ms": 21099,
+   "usage": {
+    "input": 7947,
+    "output": 1720,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 12,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "f183c0a6-d965-4c2c-83f2-9d7a1b4d0a0d",
+   "ms": 10110,
+   "usage": {
+    "input": 8040,
+    "output": 773,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "1fa3947b-66fe-4f57-89a6-36d219a3d4d6",
+   "ms": 5294,
+   "usage": {
+    "input": 3854,
+    "output": 322,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 74,
+   "ms": 857810,
+   "speaker": "Michael Jackson",
+   "old": "Lokesh Dakkar,",
+   "new": "Lokesh Dhakar,",
+   "source": "model-knowledge",
+   "reason": "Lightbox was created by Lokesh Dhakar.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "Lokesh",
+    "Dakkar,"
+   ],
+   "tokens": [
+    "Lokesh",
+    "Dhakar,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, it was nuts. Um, I I had seen the very first Lightbox by a guy named Lokesh Dakkar, I think was his name. Um. And uh he built this thing called Lightbox. And and you know, it was just, you'd click on an image and then it would pop up and it would animate and show this image on the page. And I was like, wow, that was amazing. Um and I was working, like I said, I was working for the visual arts department at BYU and we had a lot of, you know, pictures and things that we wanted to show. So I wanted to show them in a nice kind of lightbox. Um except we also had students who were applying to like the animation program. Um, you know, and they had, they had like movies and stuff that they needed to show. Um, and so I needed to put a movie in there and I couldn't figure out how to put like a QuickTime movie into the lightbox. Um, and, and so, you know, so that was kind of- so then I wrote my own little script basically that would make a little lightbox and you could put a movie in it. And then I was like, what the heck? Like you should be able to put anything in here. Cause then students would show up with like Swift files. So they wanted to put Flash stuff in there. So I was like, okay, fine. Put a Flash. File in your, in your lightbox. Um, you know, put a, put an iframe in there and show us your website, you know, like show us like whatever you want basically. And, uh, so, so I built this thing called Shadowbox and I put it up online and, uh, I, I don't still maintain the website today. Somebody else bought the domain and like there's this weird variation, like this weird twisted variation of what I had.",
+   "overCorrection": {
+    "oldWords": [
+     "Dakkar,"
+    ],
+    "newWords": [
+     "Dhakar,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 82,
+   "ms": 965040,
+   "speaker": "Michael Jackson",
+   "old": "Ray Bango,",
+   "new": "Rey Bango,",
+   "source": "model-knowledge",
+   "reason": "Rey Bango, the Ajaxian contributor later at Microsoft.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "Ray",
+    "Bango,"
+   ],
+   "tokens": [
+    "Rey",
+    "Bango,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. So that was the first thing that I ever open-sourced and, um, it got huge because, um, Ray Bango, now at Microsoft, he, uh, he was running a blog back then called Ajaxian.",
+   "overCorrection": {
+    "oldWords": [
+     "Ray"
+    ],
+    "newWords": [
+     "Rey"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 84,
+   "ms": 974640,
+   "speaker": "Michael Jackson",
+   "old": "Dianne Elmer.",
+   "new": "Dion Almaer.",
+   "source": "model-knowledge",
+   "reason": "Ajaxian was run by Ben Galbraith and Dion Almaer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Dianne",
+    "Elmer."
+   ],
+   "tokens": [
+    "Dion",
+    "Almaer."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "With uh Ben Galbraith and Dianne Elmer. Mm-hmm. Um, and they were, uh, it got posted to Ajaxian one day and it was like the rest, the rest was history. Yeah. Ajaxian was the thing, man. That was, that was where you would go to. Yeah. That was where you would go to find out all the news about everything that was going on. It was such a good blog, such a good resource.",
+   "overCorrection": {
+    "oldWords": [
+     "Dianne",
+     "Elmer."
+    ],
+    "newWords": [
+     "Dion",
+     "Almaer."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 86,
+   "ms": 1029854,
+   "speaker": "Michael Jackson",
+   "old": "then Unpackage,",
+   "new": "then UNPKG,",
+   "source": "seed",
+   "reason": "The project is UNPKG, pronounced 'unpackage'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 34,
+   "replaced": [
+    "then",
+    "Unpackage,"
+   ],
+   "tokens": [
+    "then",
+    "unpkg,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, yeah, right now. So, uh, so yeah, I I work on uh the History library and React Router, kind of those two uh kind of paired together like the big ones. Um, and then Unpackage, which is kind of its own own thing right now, but um, but that's open source as well. And so what I do right now is, um, you know, I do I do training full-time, which means I'm traveling a lot. So I go and I'll train uh different companies on um on React. I offer 2 courses on React right now. So there's like a fundamentals, React fundamentals course, and then an advanced course. Uh the fundamentals course is just like an intro to React, and then the advanced course is like patterns for code reuse and stuff. Um, and I I I spend kind of probably about half my time doing that, and then the other half of my time I spend uh writing code and and pushing to GitHub. So, um, so yeah, that's kind of how I split half my time. And and the reason for the company, honestly, is, um, you know, I started the company originally with with Ryan Florence, and uh we started the company because because of React Router, because it was so big. Yeah. Um, and a lot of companies were using it. And, uh, you know, if if if you don't have financial backing in some form for an open source project that gets huge, uh, it it it either takes over your life and completely ruins your life. Um, and I've and I've seen that happen to quite a few people. Um, or uh or or the project just gets abandoned. Yeah. And you leave everybody hanging. So, so we had to secure some sort of financial backing for it. And I was like, either we can go out and ask people for donations, which is a totally acceptable approach. You know, that's what webpack and Babel have done. Like other, you know, similarly sized projects have gone out and asked for backing and they've gotten it and it's great. Um, or I thought, you know, we could spin up a business around it and and try and, by, you know, through our own work, uh, you know, support our families and and then have time to work on it. So that's that's the model that we're pursuing is, uh, by offering training around React, uh, we can, you know, keep working on open source and keep keep this stuff alive and maintain it.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 109,
+   "ms": 1683490,
+   "speaker": "chantastic",
+   "old": "mentioned Unpackage",
+   "new": "mentioned UNPKG",
+   "source": "seed",
+   "reason": "The project is UNPKG.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "mentioned",
+    "Unpackage"
+   ],
+   "tokens": [
+    "mentioned",
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, yeah, that's awesome. So uh you mentioned Unpackage earlier. Uh tell me a little bit more about that.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 110,
+   "ms": 1688603,
+   "speaker": "Michael Jackson",
+   "old": "so Unpackage",
+   "new": "so UNPKG",
+   "source": "seed",
+   "reason": "The project is UNPKG.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 1,
+   "replaced": [
+    "so",
+    "Unpackage"
+   ],
+   "tokens": [
+    "so",
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, so Unpackage is uh Unpackage is is this interesting thing. I honestly didn't— uh well, for people who may not know, uh Unpackage is uh it's it it is a CDN for everything on npm. Um, the the genesis of Unpackage is kind of a funny— uh it's kind of a funny topic, actually, because um I I really didn't want to make my own CDN. Like I I just wanted— so people— so",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 110,
+   "ms": 1690150,
+   "speaker": "Michael Jackson",
+   "old": "uh Unpackage is is",
+   "new": "uh UNPKG is is",
+   "source": "seed",
+   "reason": "The project is UNPKG.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "uh",
+    "Unpackage",
+    "is",
+    "is"
+   ],
+   "tokens": [
+    "uh",
+    "unpkg",
+    "is",
+    "is"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, so unpkg is uh Unpackage is is this interesting thing. I honestly didn't— uh well, for people who may not know, uh Unpackage is uh it's it it is a CDN for everything on npm. Um, the the genesis of Unpackage is kind of a funny— uh it's kind of a funny topic, actually, because um I I really didn't want to make my own CDN. Like I I just wanted— so people— so",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 110,
+   "ms": 1697722,
+   "speaker": "Michael Jackson",
+   "old": "know, uh Unpackage",
+   "new": "know, uh UNPKG",
+   "source": "seed",
+   "reason": "The project is UNPKG.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 21,
+   "replaced": [
+    "know,",
+    "uh",
+    "Unpackage"
+   ],
+   "tokens": [
+    "know,",
+    "uh",
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, so unpkg is uh unpkg is is this interesting thing. I honestly didn't— uh well, for people who may not know, uh Unpackage is uh it's it it is a CDN for everything on npm. Um, the the genesis of Unpackage is kind of a funny— uh it's kind of a funny topic, actually, because um I I really didn't want to make my own CDN. Like I I just wanted— so people— so",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 110,
+   "ms": 1705691,
+   "speaker": "Michael Jackson",
+   "old": "of Unpackage",
+   "new": "of UNPKG",
+   "source": "seed",
+   "reason": "The project is UNPKG.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 40,
+   "replaced": [
+    "of",
+    "Unpackage"
+   ],
+   "tokens": [
+    "of",
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, so unpkg is uh unpkg is is this interesting thing. I honestly didn't— uh well, for people who may not know, uh unpkg is uh it's it it is a CDN for everything on npm. Um, the the genesis of Unpackage is kind of a funny— uh it's kind of a funny topic, actually, because um I I really didn't want to make my own CDN. Like I I just wanted— so people— so",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 91,
+   "ms": 1251418,
+   "speaker": "chantastic",
+   "old": "Lorie",
+   "new": "Laurie",
+   "source": "model-knowledge",
+   "reason": "Laurie Voss, co-founder of npm.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 15,
+   "replaced": [
+    "Lorie"
+   ],
+   "tokens": [
+    "Laurie"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, you know, I, I was at a conference just this last week, and, uh, Lorie Voss of npm, yep, uh, was, was showing a bunch of charts and graphs and talking about kind of the, the rise and fall and, and takeover and death of all of these open source libraries based on, based on the stats that they have from npm installs. And he was talking specifically about the router and kind of how it has this kind of paired success with React and how like the the the graphs are very similar after it was announced, how that kind of- they helped each other kind of take off. And I found that, I found that really interesting.",
+   "overCorrection": {
+    "oldWords": [
+     "Lorie"
+    ],
+    "newWords": [
+     "Laurie"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 122,
+   "ms": 2077719,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage,",
+   "new": "UNPKG,",
+   "source": "seed",
+   "reason": "The CDN's name is UNPKG, pronounced 'unpackage'.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 24,
+   "replaced": [
+    "Unpackage,"
+   ],
+   "tokens": [
+    "unpkg,"
+   ],
+   "segmentBefore": "Yeah. And, and, and it's being used by like, there were, there were almost, uh, so there were like 800 million unique IPs accessing Unpackage, which is kind of a large chunk of humanity.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 124,
+   "ms": 2112004,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage.",
+   "new": "UNPKG.",
+   "source": "seed",
+   "reason": "The CDN's name is UNPKG.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 97,
+   "replaced": [
+    "Unpackage."
+   ],
+   "tokens": [
+    "unpkg."
+   ],
+   "segmentBefore": "Yeah. Well, oh, definitely, definitely. Right. So yeah. So whenever you have, uh, you know, you have some network address translation that's going on, so you can have many IPs or many people actually sitting behind the same IP is what you're getting at. Yeah. So yeah. So yeah, it's, it's hard to tell how many actual, uh, people it has that are, that are using it. Obviously the number of developers is a lot smaller, but they're working on some pretty large sites apparently because we're getting a lot, a lot of traffic. Uh through to Unpackage. And so, you know, as I worked on it more, and, uh and and you know, I've done some maintenance on it over the years. Um Cloudflare, by the way, I have to give a huge shout out to them, has stepped in in a big way. And uh they've just sponsored us from day one. They were just like, you know, you guys are doing some awesome work, we want to sponsor you guys. So they hooked us up with a with a free enterprise account. And when I say us, I'm really just me. I don't know why I always talk in the we, but it's I've been working on it.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage."
+    ],
+    "newWords": [
+     "unpkg."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 126,
+   "ms": 2166667,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage,",
+   "new": "UNPKG,",
+   "source": "seed",
+   "reason": "The CDN's name is UNPKG.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 68,
+   "replaced": [
+    "Unpackage,"
+   ],
+   "tokens": [
+    "unpkg,"
+   ],
+   "segmentBefore": "Exactly. And uh Heroku as well has been awesome. So they've uh they've you know sponsored us on the backend for the origin servers. Um and uh you know and and and it's grown and and it's people are starting to do some really cool stuff with it. You know last year I had a little demo at React Rally where I introduced this uh this feature onto Unpackage, which let you load modules from the browser, right? So modules in the browser are a relatively new thing. And I think they're still fairly buggy and slow. Um, but you can actually have an import statement in your JavaScript. You can import, uh, you know, import some module name from a URL and it will work. The browser will actually go and fetch that file for you and and download the code and and execute it.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 134,
+   "ms": 2284203,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage.",
+   "new": "UNPKG.",
+   "source": "seed",
+   "reason": "The CDN's name is UNPKG.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 130,
+   "replaced": [
+    "Unpackage."
+   ],
+   "tokens": [
+    "unpkg."
+   ],
+   "segmentBefore": "Um, which was, yeah, which was pretty cool at the time. And I was thinking, uh, you know, at the time I was just like, like there has to be something here, you know, there has to- and and since then I've seen quite a few other tools come out. So like the Polymer team, for example, um, that's that's their story for for how they how you deploy software in in Polymer is you use web modules and, uh, you know, you don't- they they they don't really go the webpack route as far as I can tell. I haven't used a lot of Polymer, but that's— and and they're loading all a lot of code on webcomponents.org, uh just using modules. They're loading a lot of it from Unpackage. Um and so it's it's kind of this movement where I'm starting to think, well, maybe it's not just for weirdos. Maybe like, uh you know, it's actually maybe it's actually the right way to do something. I mean, because when you think about HTML— and sorry, I feel like I'm talking way too much. No, no, no. The the API for building a web app is you build a you build an HTML page, right? And and you put some script tags in it and you put some style tags in it. And and uh you know we kind of got away from that when when we started using build tools. And I don't want to sound like some old fogey, like reminiscing for the old days, because I I'm I'm not. I'm I'm looking towards the future here, but I'm I I do think that that is a great API for building stuff. You know, you can say, um, you know, I'm actually very, very sad that the HTML imports, uh, spec died because I think that was a great way to build stuff as well, right? You can, where you can declare things right in HTML and say, here's what my application needs. Um, and HTML is currently treated as kind of like a second-class citizen in, at least in my opinion, in in a lot of, uh, in a lot of apps these days. It's it's kind of just like the byproduct or the artifact of what you- you know, you generate some HTML eventually, but but you don't really like look at it or understand it or or use it in your programming. Um, but I I I think it's I I I think it's interesting. I I think it's important because it is it is literally the entry point for your app. So anybody who's coming into, you know, development for the first time, or maybe even you've been here for a while and you just want something that you can understand a little bit easier. Um, that's a, a nice straightforward way to get into building an app is to write an HTML page. Okay, now I need, now I need some interactivity. Now I need some JavaScript here. Um, why can't I just put a script tag, you know, instead of treating it like a, like an artifact, like a side effect.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage."
+    ],
+    "newWords": [
+     "unpkg."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 138,
+   "ms": 2455340,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage could",
+   "new": "UNPKG could",
+   "source": "seed",
+   "reason": "The CDN's name is UNPKG.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 69,
+   "replaced": [
+    "Unpackage",
+    "could"
+   ],
+   "tokens": [
+    "unpkg",
+    "could"
+   ],
+   "segmentBefore": "So so the so the really cool thing that we have now that we didn't have back then was we have modules in JavaScript, right? And so um, you know, there's this problem with, you know, how do I get dependencies on the page? So I can import my own scripts pretty easily, but how do I get dependencies on the page? And so that's where I feel like Unpackage could be really useful to somebody who's developing, you know, with a- if they're, if they're using HTML and they're using JavaScript modules today, um, how are you gonna get, you know, your dependencies on the page? Well, you can either stick Uh, you you know, if if you're not using- so first of all, if you're not using modules, you can load your um, you know, the UMD bundle of React, for example, from uh from Unpackage, from the React— uh and they've got uh install instructions on their on their website. You can uh install the UMD bundle of React. Or if you are using uh modules, uh web modules, you can use an import statement. You can use a script type equals module and just use an import right there in your HTML file. And import uh the files that you need. So it's it's kind of interesting actually, because React, uh right now they only ship two builds. They only ship CommonJS and UMD. Um so you can't actually load React using uh an ES module, uh uh using the browser's native like import statement. Um I've been kind of hounding them about it for a while. I I think we'll get it in there eventually. But, um, but, uh, but, but that's a, you know, that's a, that's a really viable strategy for building something. And if that is the right API, couldn't we start with that API and then work from there to get all of the cool stuff that we've got today? Right. Because, because I know some people are rolling their eyes thinking like, oh, this is so inefficient and he's ignoring bundling and code splitting and all the cool stuff that we can do these days. And I, and I know we can do all of that cool stuff. Why don't we start with that API and then do all that cool stuff? Yeah. You know, like, why don't we start with an API that's not a config file?",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 138,
+   "ms": 2478384,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage, from",
+   "new": "UNPKG, from",
+   "source": "seed",
+   "reason": "The CDN's name is UNPKG.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 147,
+   "replaced": [
+    "Unpackage,",
+    "from"
+   ],
+   "tokens": [
+    "unpkg,",
+    "from"
+   ],
+   "segmentBefore": "So so the so the really cool thing that we have now that we didn't have back then was we have modules in JavaScript, right? And so um, you know, there's this problem with, you know, how do I get dependencies on the page? So I can import my own scripts pretty easily, but how do I get dependencies on the page? And so that's where I feel like unpkg could be really useful to somebody who's developing, you know, with a- if they're, if they're using HTML and they're using JavaScript modules today, um, how are you gonna get, you know, your dependencies on the page? Well, you can either stick Uh, you you know, if if you're not using- so first of all, if you're not using modules, you can load your um, you know, the UMD bundle of React, for example, from uh from Unpackage, from the React— uh and they've got uh install instructions on their on their website. You can uh install the UMD bundle of React. Or if you are using uh modules, uh web modules, you can use an import statement. You can use a script type equals module and just use an import right there in your HTML file. And import uh the files that you need. So it's it's kind of interesting actually, because React, uh right now they only ship two builds. They only ship CommonJS and UMD. Um so you can't actually load React using uh an ES module, uh uh using the browser's native like import statement. Um I've been kind of hounding them about it for a while. I I think we'll get it in there eventually. But, um, but, uh, but, but that's a, you know, that's a, that's a really viable strategy for building something. And if that is the right API, couldn't we start with that API and then work from there to get all of the cool stuff that we've got today? Right. Because, because I know some people are rolling their eyes thinking like, oh, this is so inefficient and he's ignoring bundling and code splitting and all the cool stuff that we can do these days. And I, and I know we can do all of that cool stuff. Why don't we start with that API and then do all that cool stuff? Yeah. You know, like, why don't we start with an API that's not a config file?",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 156,
+   "ms": 2734592,
+   "speaker": "Michael Jackson",
+   "old": "Walk,",
+   "new": "Walke,",
+   "source": "model-knowledge",
+   "reason": "The creator of React is Jordan Walke.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 143,
+   "replaced": [
+    "Walk,"
+   ],
+   "tokens": [
+    "Walke,"
+   ],
+   "segmentBefore": "I think it's gonna change a lot of things. Just the ability to uh You know, we we talk about co-location of uh code, right? And and React sort of co-located a lot of things for us. We got our state right there, we got our markup right there. Um, you know, you've got your click handlers, whatever, right there in the same component. Um, and uh and Suspense, I think, is gonna allow us to co-locate even more. So we can co-locate things like uh you know, fetches for code and fetches for styles and and uh and uh you know, lots all sorts of async things uh that we can co-locate right there with our markup, which, you know, I I was having dinner the other day with— uh I was having dinner the other day with uh Jordan, uh Jordan Walk, the the uh creator of React up in Seattle. He actually took me out to this really nice steakhouse. It was amazing.",
+   "overCorrection": {
+    "oldWords": [
+     "Walk,"
+    ],
+    "newWords": [
+     "Walke,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 163,
+   "ms": 2823328,
+   "speaker": "chantastic",
+   "old": "Unpackage",
+   "new": "UNPKG",
+   "source": "seed",
+   "reason": "Michael's project UNPKG was misheard as a phrase.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 29,
+   "replaced": [
+    "Unpackage"
+   ],
+   "tokens": [
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Well, awesome. Uh thank you so much for your time today, Michael. It's always a pleasure. Talking with you. Excited to hear about the the future of uh what Unpackage uh could be for us and uh the projects you're excited about.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 97,
+   "ms": 1373100,
+   "speaker": "chantastic",
+   "old": "just Vue.",
+   "new": "just view.",
+   "source": "model-knowledge",
+   "reason": "Refers to React being the view layer, not the Vue framework.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 97,
+   "ms": 1373100,
+   "speaker": "chantastic",
+   "old": "the Vue stuff.",
+   "new": "the view stuff.",
+   "source": "model-knowledge",
+   "reason": "Refers to the view layer, not the Vue framework.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "e6ac164db9",
+   "segment": 52,
+   "ms": 688450,
+   "time": "00:11:28",
+   "speaker": "Michael Jackson",
+   "words": "Sam Stephenson",
+   "note": "Prototype author is Sam Stephenson; verify spelling matches audio (likely correct).",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fcf9212415",
+   "segment": 36,
+   "ms": 451990,
+   "time": "00:07:31",
+   "speaker": "Michael Jackson",
+   "words": "Valerio Proietti",
+   "note": "MooTools creator name; appears correct but verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d0c1c4fab8",
+   "segment": 74,
+   "ms": 851373,
+   "time": "00:14:11",
+   "speaker": "Michael Jackson",
+   "words": "Swift files",
+   "note": "Likely SWF (Flash) files; left as spoken pronunciation.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:11:31.654Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

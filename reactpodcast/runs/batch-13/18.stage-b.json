@@ -1,0 +1,319 @@
+{
+ "stage": "B",
+ "slug": "18",
+ "version": 2,
+ "stageA": {
+  "providerId": "a0f9287b-30b0-4e58-98f6-d89a86fecb36",
+  "fingerprint": "8190bac0a8efd4b016fbd97eb2255b68e0bc6ccd10c64ded69b5c7f3bcc95131",
+  "r2": "reactpodcast/transcripts/versions/18/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "ce7fc7a2eb1d48e821d6a2402fae693af49dd5679740af3af303bbdf3a09bad8",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Nikolai Tillmann",
+  "Prepack",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 18: Prepack and the Future of JavaScript Performance with Nikolai Tillmann\n\nEpisode notes:\nChantastic talks with Nikolai about Prepack — a tool for making JavaScript code run faster. They discuss the goals and challenges before Prepack, why it makes global JavaScript faster, and how it could dramatically improve time to interactive performance in large React apps.\nFeaturing\nNikolai Tillmann — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nPrepack\nPrepack repl\n\nDescription:\nChantastic talks with Nikolai about Prepack — a tool for making JavaScript code run faster. They discuss the goals and challenges before Prepack, why it makes global JavaScript faster, and how it could dramatically improve time to interactive performance in large React apps.",
+ "estimate": {
+  "chunks": 2,
+  "inputTokens": 8614,
+  "outputTokens": 808,
+  "usd": 0.0506,
+  "basis": "observed (118 runs)"
+ },
+ "usage": {
+  "input": 11378,
+  "output": 1519,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0759,
+ "runMs": 103761,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "ad2e24d1-018e-40ec-a6ee-d0ebb262272e",
+   "ms": 88794,
+   "usage": {
+    "input": 6486,
+    "output": 876,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "e527f474-1084-411b-beeb-a02b9f8a1a94",
+   "ms": 9312,
+   "usage": {
+    "input": 4892,
+    "output": 643,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 16,
+   "ms": 503037,
+   "speaker": "Nikolai Tillmann",
+   "old": "when Preact runs",
+   "new": "when Prepack runs",
+   "source": "seed",
+   "reason": "The tool under discussion is Prepack; Preact was misrecognised.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 174,
+   "replaced": [
+    "when",
+    "Preact",
+    "runs"
+   ],
+   "tokens": [
+    "when",
+    "Prepack",
+    "runs"
+   ],
+   "segmentBefore": "So it would typically run after, but this is um debatable, and it it really depends on also where packages are moving. So uh one way of applying Prepack is to first use a bundler, you get a giant JavaScript file, and then you give that to Prepack. Prepack will run what we call the global code in in that bundle and and rewrite the entire bundle. So Prepack runs the global code of the bundle and and rewrites it. Um so that is kind of the default mode of Prepack and how the project really got started, optimizing the global code in a bundle. But Prepack can do more. Prepack can optimize any individual functions uh in the bundle if if if you want to. So for example, render functions in React can also be optimized. By default, Prepack only analyzes the global code where it has perfect knowledge, but then you can tell Prepack to also analyze additional functions. So there's a built-in primitive __optimize, you give it a function name, and when Preact runs the global code, it will discover that and then also look at that function that you named. And there's something similar for React elements. Preact would assume that these functions do not depend on any other program state, and then Preact can can analyze and optimize these functions in in addition to the global code. And it it can do that at different levels. So if you think of render functions, render functions call other render functions and so on. And then Prepack can look at all of these functions and inline them all if it wants to, or possibly not inline some if that that would lead to some kind of code explosion.",
+   "overCorrection": {
+    "oldWords": [
+     "Preact"
+    ],
+    "newWords": [
+     "Prepack"
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 44,
+   "ms": 1293250,
+   "speaker": "Nikolai Tillmann",
+   "old": "Sebastien Marc Bogie,",
+   "new": "Sebastian Markbåge,",
+   "source": "model-knowledge",
+   "reason": "Sebastian Markbåge, React/Prepack team member, was split and misheard by the recogniser.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "Sebastien",
+    "Marc",
+    "Bogie,"
+   ],
+   "tokens": [
+    "Sebastian",
+    "Markbåge,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Well, a big shout out to the entire Prepack team. I'm just one person on it. So certainly, Sebastien Marc Bogie, who is full of ideas and basically started the whole Prepack project. Dominic Genouwe, right now, is is pushing ahead with the whole React compiler idea and and folding React elements. He's he's amazing. And um there are many more people actively contributing. Herman Wenter is building the abstract interpreter for Prepack in JavaScript. And Chris Blappert in Seattle is um has also been working very hard for a while to uh bring Prepack to production in Facebook and build out abstract interpretation facilities.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien",
+     "Marc",
+     "Bogie,"
+    ],
+    "newWords": [
+     "Sebastian",
+     "Markbåge,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 44,
+   "ms": 1302970,
+   "speaker": "Nikolai Tillmann",
+   "old": "Genouwe,",
+   "new": "Gannaway,",
+   "source": "model-knowledge",
+   "reason": "Dominic Gannaway is the Prepack React compiler developer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 33,
+   "replaced": [
+    "Genouwe,"
+   ],
+   "tokens": [
+    "Gannaway,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, a big shout out to the entire Prepack team. I'm just one person on it. So certainly, Sebastian Markbåge, who is full of ideas and basically started the whole Prepack project. Dominic Genouwe, right now, is is pushing ahead with the whole React compiler idea and and folding React elements. He's he's amazing. And um there are many more people actively contributing. Herman Wenter is building the abstract interpreter for Prepack in JavaScript. And Chris Blappert in Seattle is um has also been working very hard for a while to uh bring Prepack to production in Facebook and build out abstract interpretation facilities.",
+   "overCorrection": {
+    "oldWords": [
+     "Genouwe,"
+    ],
+    "newWords": [
+     "Gannaway,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 44,
+   "ms": 1315930,
+   "speaker": "Nikolai Tillmann",
+   "old": "Wenter",
+   "new": "Venter",
+   "source": "model-knowledge",
+   "reason": "Herman Venter is the Prepack abstract interpreter author.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 64,
+   "replaced": [
+    "Wenter"
+   ],
+   "tokens": [
+    "Venter"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, a big shout out to the entire Prepack team. I'm just one person on it. So certainly, Sebastian Markbåge, who is full of ideas and basically started the whole Prepack project. Dominic Gannaway, right now, is is pushing ahead with the whole React compiler idea and and folding React elements. He's he's amazing. And um there are many more people actively contributing. Herman Wenter is building the abstract interpreter for Prepack in JavaScript. And Chris Blappert in Seattle is um has also been working very hard for a while to uh bring Prepack to production in Facebook and build out abstract interpretation facilities.",
+   "overCorrection": {
+    "oldWords": [
+     "Wenter"
+    ],
+    "newWords": [
+     "Venter"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 16,
+   "ms": 430730,
+   "speaker": "Nikolai Tillmann",
+   "old": "Preact would assume",
+   "new": "Prepack would assume",
+   "source": "seed",
+   "reason": "The tool under discussion is Prepack; Preact was misrecognised.",
+   "confidence": 0.88,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.88) that does not sound like the original"
+  },
+  {
+   "chunk": 0,
+   "segment": 16,
+   "ms": 430730,
+   "speaker": "Nikolai Tillmann",
+   "old": "then Preact can",
+   "new": "then Prepack can",
+   "source": "seed",
+   "reason": "The tool under discussion is Prepack; Preact was misrecognised.",
+   "confidence": 0.88,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.88) that does not sound like the original"
+  },
+  {
+   "chunk": 0,
+   "segment": 9,
+   "ms": 298819,
+   "speaker": "chantastic",
+   "old": "C#, sharp,",
+   "new": "C#,",
+   "source": "model-knowledge",
+   "reason": "The recogniser doubled the language name C#.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 59680,
+   "speaker": "Nikolai Tillmann",
+   "old": "PEX,",
+   "new": "Pex,",
+   "source": "model-knowledge",
+   "reason": "The Microsoft Research project is spelled Pex.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 0,
+   "segment": 18,
+   "ms": 556350,
+   "speaker": "Nikolai Tillmann",
+   "old": "dateNow,",
+   "new": "Date.now(),",
+   "source": "model-knowledge",
+   "reason": "Refers to the JavaScript Date.now() API.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  }
+ ],
+ "listens": [
+  {
+   "id": "13a642e641",
+   "segment": 18,
+   "ms": 556350,
+   "time": "00:09:16",
+   "speaker": "Nikolai Tillmann",
+   "words": "3 4 is 7",
+   "note": "The speaker likely said 'three plus four is seven'; check whether a word was dropped.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "42f111433c",
+   "segment": 44,
+   "ms": 1287220,
+   "time": "00:21:27",
+   "speaker": "Nikolai Tillmann",
+   "words": "So certainly, Sebastien",
+   "note": "'certainly' is low-confidence; it may be a misheard word or part of a name.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:13:47.101Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}
