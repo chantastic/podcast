@@ -133,6 +133,14 @@ describe('the stage (fake gateway, R2, D1)', () => {
     assert.deepEqual(JSON.parse(h.media.get(`${args.base}.chapters.json`)).chapters, [], 'the earlier chapters file is overwritten');
     assert.equal(h.media.get(`${args.base}.chapters.txt`), '');
   });
+  test('the show\'s voice for the summary is part of the question', async () => {
+    const plain = await chaptersPlan({ show, config: { ...config, chapters: {} } }, args);
+    const voiced = await chaptersPlan({ show, config: { ...config, chapters: { summaryStyle: 'Direct and upfront.' } } }, args);
+    assert.ok(!plain.messages[1].content.includes('Voice for the summary'));
+    assert.ok(voiced.messages[1].content.includes('Voice for the summary') && voiced.messages[1].content.includes('Direct and upfront.'));
+    assert.notEqual(plain.key, voiced.key, 'a new voice asks again');
+    assert.match(config.chapters.summaryStyle, /Direct and upfront/);
+  });
   test('a corrected word is a new question', async () => {
     const a = await chaptersPlan({ show, config }, args);
     const b = await chaptersPlan({ show, config }, { ...args, cues: cues.map((c, i) => (i === 5 ? { ...c, text: 'Changed.' } : c)) });

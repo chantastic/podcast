@@ -189,5 +189,9 @@
       }
     }
   },
-  "_glossaryNote": "Lean (step 3): show-wide terms only. Era-specific tools (Remix, Vercel, Deno, Next.js, Suspense...) and people (Michael Jackson) were removed: they are seeded on every episode, including 2018-2019 ones where they cannot occur (51 19:51 'Remix'). Per-episode names come from people/links/seed fixes; add show-wide terms with `transcribe fix seed --scope show`."
+  "_chaptersNote": "Stage D (chapters, topics, summary). summaryStyle is this show's voice for the written summary, in Chan's words (2026-11-30); the example is invented and only shows the voice. Code still refuses a summary that names anything not said in the episode.",
+ "chapters": {
+  "summaryStyle": "Direct and upfront. Open with the guest's strongest claim or the central tension, stated flatly in the present tense. Short declarative sentences, one idea each. Full name on first mention, first name after; the host is \"chantastic\". Concrete specifics (numbers, named things) over general description. No hedging, no hype words.\nExample of the voice (invented): \"Susan thinks AI will fail in two years. She and chantastic discuss whether it's time to get out or double down. Susan shares the 5 secret signs of a bubble and how you can get ahead no matter the outcome.\""
+ },
+ "_glossaryNote": "Lean (step 3): show-wide terms only. Era-specific tools (Remix, Vercel, Deno, Next.js, Suspense...) and people (Michael Jackson) were removed: they are seeded on every episode, including 2018-2019 ones where they cannot occur (51 19:51 'Remix'). Per-episode names come from people/links/seed fixes; add show-wide terms with `transcribe fix seed --scope show`."
 }
