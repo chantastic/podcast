@@ -38,6 +38,11 @@ button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;bor
 #player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
 #player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
 #player audio{margin:.25rem 0 0}
+.people{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem 1.25rem}
+.people li{display:flex;gap:.75rem;align-items:center;padding:0;border:0}.people .name{display:block;font-weight:600;text-decoration:none;color:inherit}.people .meta{display:block}
+.face{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#8883;display:grid;place-items:center;font-weight:700;font-size:1.25rem;color:var(--mut);text-decoration:none}
+.face img{width:100%;height:100%;object-fit:cover;display:block}.face.lg{width:96px;height:96px;font-size:2rem}
+.person-head{display:flex;gap:1.25rem;align-items:center;margin:1.25rem 0 .5rem}.person-head h1{margin:0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
 <meta name="astro-view-transitions-enabled" content="true">
@@ -55,9 +60,9 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <audio id="episode-audio" controls preload="none" src="https://chantastic.fm/media/reactpodcast/audio/112.mp3"></audio><button type="button" class="play" data-play data-seek data-src="https://chantastic.fm/media/reactpodcast/audio/112.mp3" data-title="112: Kent C. Dodds on Epic React" data-href="/episodes/112" hidden>Play episode</button>
 <p class="meta"><a href="https://chantastic.fm/media/reactpodcast/audio/112.mp3" download>Download MP3</a> · <a href="#transcript">Jump to transcript</a></p>
 <div class="notes"><h2>News!</h2><p>We have a <a href="https://www.youtube.com/channel/UCRowOrCvc9A0LW3DlDEMnng">YouTube channel for React Podcast</a> 🥳<br />Watch the <a href="https://youtu.be/fI3sHMRZB8E?t=861">livestream of this chat with Kent</a> and Subscribe for future chats!</p><h2>Featuring</h2>
-<ul>
-<li>Kent C. Dodds — <a href="https://twitter.com/kentcdodds">Twitter</a>, <a href="https://github.com/kentcdodds">GitHub</a>, <a href="https://kentcdodds.com">Website</a></li>
-<li>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev">Website</a></li>
+<ul class="people">
+<li><a class="face" href="/people/kent-c-dodds" tabindex="-1" aria-hidden="true"><img src="https://chantastic.fm/media/reactpodcast/people/kent-c-dodds.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></a><div><a class="name" href="/people/kent-c-dodds">Kent C. Dodds</a><span class="meta">Guest · <a href="https://twitter.com/kentcdodds">Twitter</a> · <a href="https://github.com/kentcdodds">GitHub</a> · <a href="https://kentcdodds.com">Website</a></span></div></li>
+<li><a class="face" href="/people/chantastic" tabindex="-1" aria-hidden="true"><img src="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></a><div><a class="name" href="/people/chantastic">chantastic</a><span class="meta">Host · <a href="https://twitter.com/chantastic">Twitter</a> · <a href="https://github.com/chantastic">GitHub</a> · <a href="https://chan.dev">Website</a></span></div></li>
 </ul>
 <h2>Links</h2><ul><li><a href="https://epicreact.dev?af=1x80ad">Epic React by Kent C. Dodds</a> — Confidently Ship Well-Architected Production Ready React Apps Like a Pro. 30% off when this episode goes live.</li><li><a href="https://epicreact.dev/podcast/kents-career-path-through-web-development">Epic React Podcast</a> with Kent C. Dodds and chantastic</li><li><a href="https://testing-library.com">Testing Library</a> — Simple and complete testing utilities that encourage good testing practices</li><li><a href="https://egghead.io/courses/the-beginner-s-guide-to-react?af=1x80ad">The Beginner's Guide to React</a> by Kent C. Dodds. Free on egghead</li><li><a href="https://egghead.io/courses/advanced-react-component-patterns?af=1x80ad">Advanced React Component Patterns</a> by Kent C. Dodds. on egghead</li><li><a href="https://discord.com/invite/pKfP6kY">KCD Discord</a></li><li><a href="https://kentcdodds.com/clubs/">KCD Learning Clubs</a></li></ul><h3>Related React Podcast episodes</h3><ul></ul><h2>Sponsors</h2>
 <h3>Infinite Red</h3>

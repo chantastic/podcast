@@ -34,6 +34,11 @@ button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;bor
 #player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
 #player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
 #player audio{margin:.25rem 0 0}
+.people{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem 1.25rem}
+.people li{display:flex;gap:.75rem;align-items:center;padding:0;border:0}.people .name{display:block;font-weight:600;text-decoration:none;color:inherit}.people .meta{display:block}
+.face{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#8883;display:grid;place-items:center;font-weight:700;font-size:1.25rem;color:var(--mut);text-decoration:none}
+.face img{width:100%;height:100%;object-fit:cover;display:block}.face.lg{width:96px;height:96px;font-size:2rem}
+.person-head{display:flex;gap:1.25rem;align-items:center;margin:1.25rem 0 .5rem}.person-head h1{margin:0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
 <meta name="astro-view-transitions-enabled" content="true">
@@ -52,9 +57,9 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <p class="meta"><a href="https://podcast-host.chantastic.workers.dev/media/reactpodcast/audio/001.mp3" download>Download MP3</a></p>
 <div class="notes"><p>Welcome to the inaugural episode of The React Podcast. In this episode Michael Jackson talks with Nicolas Gallagher about his project React Native for Web, the React Native API, how Twitter's new mobile website is powered by React Native for Web, and more.</p>
 <h2>Featuring</h2>
-<ul>
-<li>Nicolas Gallagher — <a href="https://twitter.com/necolas">Twitter</a>, <a href="https://github.com/necolas">GitHub</a>, <a href="https://nicolasgallagher.com">Website</a></li>
-<li>Michael Jackson — <a href="https://twitter.com/mjackson">Twitter</a>, <a href="https://github.com/mjackson">GitHub</a>, <a href="https://mjackson.me">Website</a></li>
+<ul class="people">
+<li><a class="face" href="/people/nicolas-gallagher" tabindex="-1" aria-hidden="true"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/nicolas-gallagher.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></a><div><a class="name" href="/people/nicolas-gallagher">Nicolas Gallagher</a><span class="meta">Guest · <a href="https://twitter.com/necolas">Twitter</a> · <a href="https://github.com/necolas">GitHub</a> · <a href="https://nicolasgallagher.com">Website</a></span></div></li>
+<li><a class="face" href="/people/michael-jackson" tabindex="-1" aria-hidden="true"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/michael-jackson.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"></a><div><a class="name" href="/people/michael-jackson">Michael Jackson</a><span class="meta">Host · <a href="https://twitter.com/mjackson">Twitter</a> · <a href="https://github.com/mjackson">GitHub</a> · <a href="https://mjackson.me">Website</a></span></div></li>
 </ul>
 <h2>Links</h2>
 <ul>
