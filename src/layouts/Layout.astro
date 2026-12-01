@@ -39,6 +39,11 @@ button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;bor
 #player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
 #player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
 #player audio{margin:.25rem 0 0}
+.people{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem 1.25rem}
+.people li{display:flex;gap:.75rem;align-items:center;padding:0;border:0}.people .name{display:block;font-weight:600;text-decoration:none;color:inherit}.people .meta{display:block}
+.face{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#8883;display:grid;place-items:center;font-weight:700;font-size:1.25rem;color:var(--mut);text-decoration:none}
+.face img{width:100%;height:100%;object-fit:cover;display:block}.face.lg{width:96px;height:96px;font-size:2rem}
+.person-head{display:flex;gap:1.25rem;align-items:center;margin:1.25rem 0 .5rem}.person-head h1{margin:0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
 <ClientRouter />
