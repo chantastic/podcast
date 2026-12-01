@@ -1,0 +1,207 @@
+{
+ "stage": "B",
+ "slug": "52",
+ "version": 1,
+ "stageA": {
+  "providerId": "d5f0ec56-f3c1-42fe-a488-6ee5fa3e25a6",
+  "fingerprint": "c86d790594c5ef94a3fcc4b4ec53517155b41fdc2b2e763d76ca0e6dded7108f",
+  "r2": "reactpodcast/transcripts/versions/52/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6f4c1842ce78219139a9c52aaa53ec12a36f51cc99338b635094201b0f8ccef7",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Sophia Shoemaker",
+  "Fullstack React",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 52: Be Visible with Sophia Shoemaker\n\nEpisode notes:\nNavigating a career is tricky.\nThis is double true for women in tech.\nAdd a spouses career,\ntraditional gender expectations,\nSingle-parenting,\nOr illness to the mix\nAnd finding a satisfying career can feel impossible.\nToday, Sophia Shoemaker sits with us to discuss how she manages being a mom in tech, conference speaker, FullStack React editor, and deeply invested in her community.\nIt's a different story than many of you are used to hearing on this show.\nA more complicated one.\nI'm excited that we get to learn more about one of the types of challenges that women in tech face today.\nAnd I'm so grateful that Sophia brought us into her story.\nI know that her experience can give you hope — as you find a career that works for your specific cocktail of complications.\nFeaturing\nSophia Shoemaker — Twitter\nchantastic — Twitter , GitHub , Website\nLinks\nSophia Shoemaker — Fullstack React\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nNavigating a career is tricky.\nThis is double true for women in tech.\nAdd a spouses career,\ntraditional gender expectations,\nSingle-parenting,\nOr illness to the mix\nAnd finding a satisfying career can feel impossible.\nToday, Sophia Shoemaker sits with us to discuss how she manages being a mom in tech, conference speaker, FullStack React editor, and deeply invested in her community.\nIt's a different story than many of you are used to hearing on this show.\nA more complicated one.\nI'm excited that we get to learn more about one of the types of challenges that women in tech face today.\nAnd I'm so grateful that Sophia brought us into her story.\nI know that her experience can give you hope — as you find a career that works for your specific cocktail of complications.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 20875,
+  "outputTokens": 1980,
+  "usd": 0.1231,
+  "basis": "observed (122 runs)"
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "runMs": 3127,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "77e227f2-36ba-4e44-86da-78ab9b48c2b8",
+   "ms": 62779,
+   "usage": {
+    "input": 8292,
+    "output": 623,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "69804639-e1b1-438e-8c9d-ee57ea24319f",
+   "ms": 1648,
+   "usage": {
+    "input": 7632,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "dc21492d-f786-4192-8fdf-8cba9ec44c5b",
+   "ms": 1994,
+   "usage": {
+    "input": 7526,
+    "output": 71,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "1e05ae99-429c-4f5c-b545-2d87e894f2ef",
+   "ms": 26580,
+   "usage": {
+    "input": 5289,
+    "output": 301,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1700,
+   "speaker": "chantastic",
+   "old": "I'm Chantastic.",
+   "new": "I'm chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase as 'chantastic'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "I'm",
+    "Chantastic."
+   ],
+   "tokens": [
+    "I'm",
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Navigating a career is tricky. This is doubly true for women in tech. Add a spouse's career, traditional gender expectations, single parenting, or illness to that mix, and finding a satisfying career can feel impossible. Today, Sophia Shoemaker sits with us to discuss discuss how she manages being a mom in tech, conference speaker, Fullstack React editor, and deeply invested in her community. It's a different story than many of you are used to hearing on this show, a more complicated one. I'm excited that we get to learn more about one of the many challenges that women in tech face today, and I'm grateful that Sophia brought us into her story. I know that her experience can give you hope as you find a career that works for your specific cocktail of complications. Our sponsor this week is G2i, and I just couldn't think of a better partner for this episode. Sophia shares how remote contracting played a huge role in her ability to live life on her terms. G2i has built a platform to help you do the same. It's built exclusively for React and React Native developers looking for remote contracts. Now, when you're designing a life with a lot of constraints, you can't afford to lose 2 hours commuting every day. You need to claim every second. And while it's fun to bounce between projects in Elixir, Rails, Rust, Go, or whatever, you can be more productive when you double down on tools you know and like. And that's just one of the reasons G2i is perfect for you. You get to work with tools you know and in an environment that you control, or at least an environment that your kids or cats control. If you're not quite happy with your current levels of work-life integration, G2i might be your next step. Visit g2i.co today, click the For Developers link, and find opportunities tailor-made for you. G2i. We vet, you hire. It's that simple. Sophia, welcome to the show.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 3,
+   "ms": 148850,
+   "speaker": "Sophia Shoemaker",
+   "old": "React Reality?",
+   "new": "React Rally?",
+   "source": "model-knowledge",
+   "reason": "The conference is React Rally, which the speaker mentions later; 'React Reality' is a misrecognition.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "b0709607ef",
+   "segment": 25,
+   "ms": 410280,
+   "time": "00:06:50",
+   "speaker": "Sophia Shoemaker",
+   "words": "I submitted a talk to GOTO because",
+   "note": "This low-confidence word may be 'go to' (an ordinary phrase) or a conference name; it is unclear from context.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6ff67f6d4d",
+   "segment": 111,
+   "ms": 2011450,
+   "time": "00:33:31",
+   "speaker": "Sophia Shoemaker",
+   "words": "to use All the new hooks API",
+   "note": "Low-confidence 'All' likely 'the' or filler; ordinary word, unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5c9307d93c",
+   "segment": 148,
+   "ms": 3046005,
+   "time": "00:50:46",
+   "speaker": "chantastic",
+   "words": "g2i.com",
+   "note": "The episode notes give the sponsor URL as g2i.co. Check whether the speaker said g2i.co or g2i.com.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b3994182b6",
+   "segment": 148,
+   "ms": 3066470,
+   "time": "00:51:06",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name does not appear in the seeds or notes. Check the spelling against the audio or credits.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T08:11:54.955Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "cf3da22a40cd1664bd69bbc93f08b584619f0004ad075e7aa262964f75a68d10",
+  "from": "proposals",
+  "originalCostUsd": 0.1352,
+  "originalCreatedAt": "2026-12-01T05:13:55.514Z"
+ }
+}
