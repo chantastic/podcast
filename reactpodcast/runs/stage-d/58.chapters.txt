@@ -1,0 +1,11 @@
+00:00:00 Intro and GitPrime sponsor
+00:04:52 Comedy, improv and conference talks
+00:12:30 Teaching classes at Moon Highway
+00:15:05 What GraphQL is
+00:18:41 Apollo Server and mocking data
+00:23:22 Types and schema-driven development
+00:27:05 Versioning a GraphQL API
+00:29:44 GraphQL APIs to play with
+00:31:51 Apollo Federation
+00:36:30 Starting small with GraphQL
+00:41:13 Closing and credits

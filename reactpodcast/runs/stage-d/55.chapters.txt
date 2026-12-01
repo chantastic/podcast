@@ -1,0 +1,10 @@
+00:00:00 Intro and GitPrime sponsor
+00:04:05 How Redux Form started
+00:10:25 From Redux Form to Final Form
+00:14:14 Handing off Redux Form
+00:18:59 Wrappers and plugin architecture
+00:24:44 Versioning, repos and organizations
+00:28:42 Open source time and monetization
+00:38:52 Erik's two podcasts
+00:41:32 Rewriting React Final Form with Hooks
+00:47:29 Wrap-up

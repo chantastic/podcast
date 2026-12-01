@@ -1,0 +1,15 @@
+00:00:00 Intro and GitPrime sponsor
+00:02:21 Tim's path to Zeit
+00:04:45 Design goals of Next.js
+00:07:25 Server rendering and code splitting
+00:12:31 next/link and getInitialProps
+00:17:14 Dynamic routing
+00:19:47 Maintaining Next.js at scale
+00:25:36 Spectrum and rolling your own SSR
+00:28:20 G2i sponsor
+00:31:38 Not breaking things and code mods
+00:34:40 Google indexing single page apps
+00:37:50 Serverless Next apps
+00:42:40 Hooks and SSR
+00:48:25 Learning Next.js and incremental builds
+00:52:01 Sign-off

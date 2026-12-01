@@ -1,0 +1,160 @@
+{
+ "stage": "D",
+ "slug": "55",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "e5457d806be120e914d15c613ad272bde826b8feeccbb1cac6ae0ba8eea4ecc6",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 186,
+ "estimate": {
+  "inputTokens": 15017,
+  "outputTokens": 1000,
+  "usd": 0.0801
+ },
+ "usage": {
+  "input": 18579,
+  "output": 672,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0878,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and GitPrime sponsor"
+  },
+  {
+   "start_ms": 245020,
+   "line": 16,
+   "title": "How Redux Form started"
+  },
+  {
+   "start_ms": 625750,
+   "line": 37,
+   "title": "From Redux Form to Final Form"
+  },
+  {
+   "start_ms": 854630,
+   "line": 51,
+   "title": "Handing off Redux Form"
+  },
+  {
+   "start_ms": 1139240,
+   "line": 69,
+   "title": "Wrappers and plugin architecture"
+  },
+  {
+   "start_ms": 1484980,
+   "line": 88,
+   "title": "Versioning, repos and organizations"
+  },
+  {
+   "start_ms": 1722700,
+   "line": 104,
+   "title": "Open source time and monetization"
+  },
+  {
+   "start_ms": 2332978,
+   "line": 141,
+   "title": "Erik's two podcasts"
+  },
+  {
+   "start_ms": 2492870,
+   "line": 159,
+   "title": "Rewriting React Final Form with Hooks"
+  },
+  {
+   "start_ms": 2849930,
+   "line": 175,
+   "title": "Wrap-up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Day job and open source",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Final Form",
+   "kind": "technology",
+   "mentions": 44
+  },
+  {
+   "name": "Redux Form",
+   "kind": "technology",
+   "mentions": 19
+  },
+  {
+   "name": "React Final Form",
+   "kind": "technology",
+   "mentions": 19
+  },
+  {
+   "name": "Redux",
+   "kind": "technology",
+   "mentions": 36
+  },
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 16
+  },
+  {
+   "name": "Flux",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "open source monetization",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "GitHub",
+   "kind": "organization",
+   "mentions": 10
+  },
+  {
+   "name": "CodeFund",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "React Apollo Form",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Vue",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "useField",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Seek Justice",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Happy Hour",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "GitPrime",
+   "kind": "organization",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Erik Rasmussen built Redux Form after Dan told him to dispatch an action on every key press, then rebuilt it as Final Form, a framework-agnostic core with thin wrappers for React, Vue and web components. He and chantastic discuss bundle size, plugins, handing off maintenance and why ads beat donate buttons. You also hear how Hooks cut React Final Form down to a reusable useField hook.",
+ "createdAt": "2026-12-01T19:31:41.781Z"
+}

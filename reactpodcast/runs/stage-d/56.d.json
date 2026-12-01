@@ -1,0 +1,150 @@
+{
+ "stage": "D",
+ "slug": "56",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "5ce71fad923bf350bbcf7354f5d617f28f3b0521c4bf3ff42044944ba2e1ffbb",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 193,
+ "estimate": {
+  "inputTokens": 17103,
+  "outputTokens": 1000,
+  "usd": 0.0884
+ },
+ "usage": {
+  "input": 20946,
+  "output": 627,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0963,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and GitPrime sponsor"
+  },
+  {
+   "start_ms": 211350,
+   "line": 16,
+   "title": "From Paranoid Android to React"
+  },
+  {
+   "start_ms": 555490,
+   "line": 38,
+   "title": "React Motion and Animated"
+  },
+  {
+   "start_ms": 1032160,
+   "line": 62,
+   "title": "Hooks change animation"
+  },
+  {
+   "start_ms": 1525870,
+   "line": 84,
+   "title": "react-use-gesture and react-three-fiber"
+  },
+  {
+   "start_ms": 2210590,
+   "line": 120,
+   "title": "Listener questions on render targets"
+  },
+  {
+   "start_ms": 2459040,
+   "line": 133,
+   "title": "Springs, physics and beauty"
+  },
+  {
+   "start_ms": 3230200,
+   "line": 174,
+   "title": "Version 9 and the future"
+  },
+  {
+   "start_ms": 3486761,
+   "line": 189,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "React Spring",
+   "kind": "technology",
+   "mentions": 20
+  },
+  {
+   "name": "Paul Henschel",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "spring physics",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "React Motion",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Animated",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "hooks",
+   "kind": "technology",
+   "mentions": 21
+  },
+  {
+   "name": "react-three-fiber",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "react-use-gesture",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Paranoid Android",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Three.js",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "Christopher Chedeau",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Chat Heads",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "beauty and harmony",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Alec Larson",
+   "kind": "person",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "declarative vs imperative animation",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Paul Henschel thinks animation should never be built on duration and easing. He traces React Spring from his Paranoid Android days through React Motion and Animated, and explains why hooks sit between declarative and imperative. He covers react-use-gesture, react-three-fiber and why the DOM is slow. You walk away with his case that springs and physical laws make beauty timeless.",
+ "createdAt": "2026-12-01T19:30:36.382Z"
+}

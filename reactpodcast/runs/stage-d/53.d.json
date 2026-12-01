@@ -1,0 +1,195 @@
+{
+ "stage": "D",
+ "slug": "53",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "c3f4ecaac55304b99f5c7cc8881e4306759f8123f2461daf905393c4653ff261",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 187,
+ "estimate": {
+  "inputTokens": 16326,
+  "outputTokens": 1000,
+  "usd": 0.0853
+ },
+ "usage": {
+  "input": 20036,
+  "output": 835,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0968,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and GitPrime sponsor"
+  },
+  {
+   "start_ms": 141350,
+   "line": 5,
+   "title": "Tim's path to Zeit"
+  },
+  {
+   "start_ms": 285060,
+   "line": 17,
+   "title": "Design goals of Next.js"
+  },
+  {
+   "start_ms": 445620,
+   "line": 24,
+   "title": "Server rendering and code splitting"
+  },
+  {
+   "start_ms": 751905,
+   "line": 38,
+   "title": "next/link and getInitialProps"
+  },
+  {
+   "start_ms": 1034330,
+   "line": 53,
+   "title": "Dynamic routing"
+  },
+  {
+   "start_ms": 1187487,
+   "line": 59,
+   "title": "Maintaining Next.js at scale"
+  },
+  {
+   "start_ms": 1536070,
+   "line": 79,
+   "title": "Spectrum and rolling your own SSR"
+  },
+  {
+   "start_ms": 1700510,
+   "line": 86,
+   "title": "G2i sponsor"
+  },
+  {
+   "start_ms": 1898450,
+   "line": 101,
+   "title": "Not breaking things and code mods"
+  },
+  {
+   "start_ms": 2080960,
+   "line": 112,
+   "title": "Google indexing single page apps"
+  },
+  {
+   "start_ms": 2270230,
+   "line": 124,
+   "title": "Serverless Next apps"
+  },
+  {
+   "start_ms": 2560410,
+   "line": 137,
+   "title": "Hooks and SSR"
+  },
+  {
+   "start_ms": 2905900,
+   "line": 160,
+   "title": "Learning Next.js and incremental builds"
+  },
+  {
+   "start_ms": 3121190,
+   "line": 183,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 43,
+   "title": "styled-jsx and CSS-in-JS",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 88,
+   "title": "Twitter questions and the Link API",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 140,
+   "title": "AMP support in Next.js",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Next.js",
+   "kind": "technology",
+   "mentions": 49
+  },
+  {
+   "name": "Tim Neutkens",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Zeit",
+   "kind": "organization",
+   "mentions": 11
+  },
+  {
+   "name": "server-side rendering",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "AMP",
+   "kind": "technology",
+   "mentions": 21
+  },
+  {
+   "name": "serverless",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "getInitialProps",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "styled-jsx",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "next/dynamic",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "code splitting",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "hydration",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "dynamic routing",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "PHP",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "code mods",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Spectrum",
+   "kind": "organization",
+   "mentions": 5
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Tim Neutkens leads the Next.js team at Zeit and thinks the pages directory gives React developers the old PHP workflow back. He and chantastic cover server rendering, hydration, code splitting, next/dynamic, getInitialProps, styled-jsx, serverless targets and Google indexing. You leave knowing about Next.js 8.1's new AMP support, file-system dynamic routing and incremental builds.",
+ "createdAt": "2026-12-01T19:34:45.904Z"
+}

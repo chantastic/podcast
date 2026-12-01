@@ -1,0 +1,9 @@
+00:00:00 Intro and G2i sponsor
+00:06:09 Fundamentals and why React is hard
+00:12:33 Structuring and organizing components
+00:18:32 Frontend Armory and DemoBoard
+00:23:17 React and Bacon
+00:26:25 What to learn first
+00:33:36 Navi router
+00:36:15 Where to find James
+00:38:50 Outro and credits

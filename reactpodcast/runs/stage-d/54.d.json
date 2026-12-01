@@ -1,0 +1,144 @@
+{
+ "stage": "D",
+ "slug": "54",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "be648f5fa79d74b59b059f1291c9e5056fc7dcfc4d979003fcc195e03f40513f",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 156,
+ "estimate": {
+  "inputTokens": 14415,
+  "outputTokens": 1000,
+  "usd": 0.0777
+ },
+ "usage": {
+  "input": 18004,
+  "output": 625,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0845,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and GitPrime sponsor"
+  },
+  {
+   "start_ms": 130710,
+   "line": 6,
+   "title": "Accessible360 and lawsuits"
+  },
+  {
+   "start_ms": 552520,
+   "line": 29,
+   "title": "Experiencing the web in one dimension"
+  },
+  {
+   "start_ms": 764710,
+   "line": 37,
+   "title": "Misusing ARIA attributes"
+  },
+  {
+   "start_ms": 1096610,
+   "line": 55,
+   "title": "Carousels and dynamic content"
+  },
+  {
+   "start_ms": 1773930,
+   "line": 88,
+   "title": "Screen reader and platform differences"
+  },
+  {
+   "start_ms": 2168141,
+   "line": 110,
+   "title": "Live regions and Reach UI"
+  },
+  {
+   "start_ms": 2621760,
+   "line": 136,
+   "title": "Finding Aaron and wrap-up"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Aaron Cannon",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "ARIA",
+   "kind": "technology",
+   "mentions": 24
+  },
+  {
+   "name": "Accessible360",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Screen readers",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "JAWS",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "NVDA",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "Semantic HTML",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "aria-live",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Carousels",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "VoiceOver",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Reach UI",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "WebAIM",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Slick slider",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Modals",
+   "kind": "concept",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Aaron Cannon is a blind developer who audits websites at Accessible360. He thinks inaccessible code comes from ignorance, not malice, and that misused ARIA like role=menuitem and Slick slider's listbox does real harm. He walks chantastic through screen readers, carousels, modals and aria-live, and you get a testing plan: NVDA on Windows, VoiceOver on iOS.",
+ "createdAt": "2026-12-01T19:33:41.884Z"
+}

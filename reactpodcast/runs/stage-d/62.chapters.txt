@@ -1,0 +1,12 @@
+00:00:00 Intro and sponsors
+00:02:48 Consulting for Gatsby
+00:07:06 What Gatsby is
+00:13:41 Gatsby themes vs starters
+00:18:30 Component shadowing
+00:23:04 Learning and authoring themes
+00:28:00 Themes to expect and micro frontends
+00:32:20 Gatsby theme notes and digital gardens
+00:35:48 Shipping more in the open
+00:41:43 Building a content pipeline
+00:49:51 Shipping imperfect work and habits
+00:53:37 Wrap up

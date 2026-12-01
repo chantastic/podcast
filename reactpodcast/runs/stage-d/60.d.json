@@ -1,0 +1,155 @@
+{
+ "stage": "D",
+ "slug": "60",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "eb6fe71814ef2401dbb47abe5ac576901dc87b21b867d4c599f10d58515d1025",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 147,
+ "estimate": {
+  "inputTokens": 13996,
+  "outputTokens": 1000,
+  "usd": 0.076
+ },
+ "usage": {
+  "input": 16385,
+  "output": 609,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0777,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and G2i sponsor"
+  },
+  {
+   "start_ms": 369550,
+   "line": 22,
+   "title": "Fundamentals and why React is hard"
+  },
+  {
+   "start_ms": 753550,
+   "line": 43,
+   "title": "Structuring and organizing components"
+  },
+  {
+   "start_ms": 1112850,
+   "line": 64,
+   "title": "Frontend Armory and DemoBoard"
+  },
+  {
+   "start_ms": 1397882,
+   "line": 81,
+   "title": "React and Bacon"
+  },
+  {
+   "start_ms": 1585690,
+   "line": 93,
+   "title": "What to learn first"
+  },
+  {
+   "start_ms": 2016490,
+   "line": 122,
+   "title": "Navi router"
+  },
+  {
+   "start_ms": 2175830,
+   "line": 130,
+   "title": "Where to find James"
+  },
+  {
+   "start_ms": 2330729,
+   "line": 143,
+   "title": "Outro and credits"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "James in Tokyo and teaching",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "James K Nelson",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Frontend Armory",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "React Without Buzzwords",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "React and Bacon",
+   "kind": "work",
+   "mentions": 6
+  },
+  {
+   "name": "Navi",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "DemoBoard",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React elements",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "JSX",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "The Little Schemer",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Node.js",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Create React App",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "best practices",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "Rails",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "component organization",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Firebase",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "James K Nelson teaches React from Tokyo through Frontend Armory and thinks the build tooling, missing conventions and all-components structure make it hard to learn. He and chantastic cover folders, The Little Schemer, React and Bacon, and his router Navi. You learn to master what won't change: elements, JSX and createElement.",
+ "createdAt": "2026-12-01T19:26:24.989Z"
+}

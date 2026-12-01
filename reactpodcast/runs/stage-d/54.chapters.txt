@@ -1,0 +1,8 @@
+00:00:00 Intro and GitPrime sponsor
+00:02:10 Accessible360 and lawsuits
+00:09:12 Experiencing the web in one dimension
+00:12:44 Misusing ARIA attributes
+00:18:16 Carousels and dynamic content
+00:29:33 Screen reader and platform differences
+00:36:08 Live regions and Reach UI
+00:43:41 Finding Aaron and wrap-up

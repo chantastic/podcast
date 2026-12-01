@@ -1,0 +1,9 @@
+00:00:00 Intro and GitPrime sponsor
+00:03:31 From Paranoid Android to React
+00:09:15 React Motion and Animated
+00:17:12 Hooks change animation
+00:25:25 react-use-gesture and react-three-fiber
+00:36:50 Listener questions on render targets
+00:40:59 Springs, physics and beauty
+00:53:50 Version 9 and the future
+00:58:06 Sign-off

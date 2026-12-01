@@ -1,0 +1,171 @@
+{
+ "stage": "D",
+ "slug": "58",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "525d75dd22a93d7f68c2db2428f59a2d7c611ccd130ba33d00516fcf5898c5f0",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 153,
+ "estimate": {
+  "inputTokens": 13513,
+  "outputTokens": 1000,
+  "usd": 0.0741
+ },
+ "usage": {
+  "input": 16635,
+  "output": 764,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0818,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and GitPrime sponsor"
+  },
+  {
+   "start_ms": 292010,
+   "line": 18,
+   "title": "Comedy, improv and conference talks"
+  },
+  {
+   "start_ms": 750280,
+   "line": 45,
+   "title": "Teaching classes at Moon Highway"
+  },
+  {
+   "start_ms": 905360,
+   "line": 54,
+   "title": "What GraphQL is"
+  },
+  {
+   "start_ms": 1121790,
+   "line": 69,
+   "title": "Apollo Server and mocking data"
+  },
+  {
+   "start_ms": 1402140,
+   "line": 84,
+   "title": "Types and schema-driven development"
+  },
+  {
+   "start_ms": 1625420,
+   "line": 97,
+   "title": "Versioning a GraphQL API"
+  },
+  {
+   "start_ms": 1784380,
+   "line": 104,
+   "title": "GraphQL APIs to play with"
+  },
+  {
+   "start_ms": 1911878,
+   "line": 113,
+   "title": "Apollo Federation"
+  },
+  {
+   "start_ms": 2190940,
+   "line": 133,
+   "title": "Starting small with GraphQL"
+  },
+  {
+   "start_ms": 2473220,
+   "line": 150,
+   "title": "Closing and credits"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 5,
+   "title": "Rewriting Learning React for hooks",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 121,
+   "title": "Advice on emceeing",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 59
+  },
+  {
+   "name": "Eve Porcello",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Apollo Server",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "Learning React",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Moon Highway",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Apollo Federation",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Schema-driven development",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "OneGraph",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "GitHub GraphQL Explorer",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "SWAPI",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Alex Banks",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "React hooks",
+   "kind": "technology",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Improv comedy",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Eve Porcello is rewriting Learning React around hooks and teaching GraphQL with Alex Banks at Moon Highway. She shares how Chicago improv shapes her talks and tells chantastic how to emcee React Rally. You get a GraphQL starter kit: Apollo Server with mocks, REST wrapping, versioning versus deprecation, Apollo Federation, and APIs like SWAPI, the GitHub GraphQL Explorer and OneGraph.",
+ "createdAt": "2026-12-01T19:28:32.156Z"
+}

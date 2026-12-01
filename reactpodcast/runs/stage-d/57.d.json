@@ -1,0 +1,160 @@
+{
+ "stage": "D",
+ "slug": "57",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "00dd92c4d55554b7fcd82ecd194cabb91704259ab30c00ae840853539ffbf3d4",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 141,
+ "estimate": {
+  "inputTokens": 15618,
+  "outputTokens": 1000,
+  "usd": 0.0825
+ },
+ "usage": {
+  "input": 18940,
+  "output": 679,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0893,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and GitPrime sponsor"
+  },
+  {
+   "start_ms": 289780,
+   "line": 18,
+   "title": "The possum tweet"
+  },
+  {
+   "start_ms": 470140,
+   "line": 32,
+   "title": "Mentorship in her career"
+  },
+  {
+   "start_ms": 740520,
+   "line": 42,
+   "title": "Emotional security and team feedback"
+  },
+  {
+   "start_ms": 1033660,
+   "line": 57,
+   "title": "Asking someone to mentor you"
+  },
+  {
+   "start_ms": 1318520,
+   "line": 73,
+   "title": "Mentorship across career phases"
+  },
+  {
+   "start_ms": 1722220,
+   "line": 93,
+   "title": "Books, meetups and podcasts"
+  },
+  {
+   "start_ms": 1859120,
+   "line": 99,
+   "title": "Coding Coach"
+  },
+  {
+   "start_ms": 2149717,
+   "line": 114,
+   "title": "When to become a mentor"
+  },
+  {
+   "start_ms": 2318820,
+   "line": 123,
+   "title": "Specializing and T-shaped developers"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "What Emma is up to",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 127,
+   "title": "Getting involved and wrap-up",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Emma Bostian",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Mentorship",
+   "kind": "concept",
+   "mentions": 36
+  },
+  {
+   "name": "Coding Coach",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "Peer mentorship",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Constructive criticism",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "IBM",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "LogMeIn",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "dev.to",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "T-shaped developer",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Sarah Drasner",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Sam Richards",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Jenkins",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Meetups",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "GitPrime",
+   "kind": "organization",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Emma Bostian thinks mentorship should be free and accessible to everyone, so she is building codingcoach.io with over 200 volunteer mentors. She and chantastic cover peer mentorship, cultural differences in feedback, and why \"will you be my mentor?\" fails where a focused 45-minute ask works. You get tips on when to mentor, T-shaped skills, and her IBM story.",
+ "createdAt": "2026-12-01T19:29:32.384Z"
+}

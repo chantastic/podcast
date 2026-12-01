@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "52",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "b58345caac7b9d5edb493f3903fe42f7bb9d852e766074c46ccc6cea7b4b3359",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 213,
+ "estimate": {
+  "inputTokens": 16736,
+  "outputTokens": 1000,
+  "usd": 0.0869
+ },
+ "usage": {
+  "input": 21143,
+  "output": 691,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0984,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and G2i sponsor"
+  },
+  {
+   "start_ms": 203080,
+   "line": 18,
+   "title": "Lightning talks and Alt Summit"
+  },
+  {
+   "start_ms": 732317,
+   "line": 57,
+   "title": "Fullstack React and algorithms book"
+  },
+  {
+   "start_ms": 872260,
+   "line": 71,
+   "title": "Career before and after kids"
+  },
+  {
+   "start_ms": 1157070,
+   "line": 96,
+   "title": "Remote work with kids"
+  },
+  {
+   "start_ms": 1499620,
+   "line": 115,
+   "title": "Moms in Tech community"
+  },
+  {
+   "start_ms": 1675020,
+   "line": 130,
+   "title": "Finding freelance work"
+  },
+  {
+   "start_ms": 1971220,
+   "line": 146,
+   "title": "Learning through freelance projects"
+  },
+  {
+   "start_ms": 2198770,
+   "line": 160,
+   "title": "Speaking and being visible"
+  },
+  {
+   "start_ms": 2409286,
+   "line": 172,
+   "title": "Supporting moms in tech"
+  },
+  {
+   "start_ms": 2622371,
+   "line": 188,
+   "title": "Balancing work with a spouse"
+  },
+  {
+   "start_ms": 2910370,
+   "line": 204,
+   "title": "Loving React and sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Sophia Shoemaker",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Moms in Tech",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Fullstack React",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "freelancing",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "women in tech",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "lightning talks",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Alt Summit",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "JavaScript Algorithms and data structures",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Upwork",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "hooks API",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 41
+  },
+  {
+   "name": "G2i",
+   "kind": "organization",
+   "mentions": 8
+  },
+  {
+   "name": "Bills.com",
+   "kind": "organization",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "remote work",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Sophia Shoemaker balances two kids, freelance work, conference talks and editing at Fullstack React. She tells chantastic how she went from Bills.com to part-time and Upwork gigs, leaned on the Moms in Tech group and swapped childcare with other moms. She shares why speaking keeps her visible as a woman in tech and how you can renegotiate work at home with a spouse.",
+ "createdAt": "2026-12-01T19:35:52.458Z"
+}
