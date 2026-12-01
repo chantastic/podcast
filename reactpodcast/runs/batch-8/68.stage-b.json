@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "51de7b91c921ab23dc572dcae27233ed813e39c25795ba5a4599f97f831c64c5",
+ "cacheKey": "96550874420ff64c8538bf18d07940fabd01b23ab40d45532f52d034abb36ecc",
  "seeds": [
   "chantastic",
   "Michael Chan",
@@ -50,17 +50,17 @@
  "estimate": {
   "chunks": 5,
   "inputTokens": 25917,
-  "outputTokens": 2505,
-  "usd": 0.1538,
-  "basis": "observed (73 runs)"
+  "outputTokens": 2458,
+  "usd": 0.1528,
+  "basis": "observed (122 runs)"
  },
  "usage": {
-  "input": 35900,
-  "output": 1905,
+  "input": 0,
+  "output": 0,
   "cacheRead": 0
  },
- "costUsd": 0.1817,
- "runMs": 35224,
+ "costUsd": 0,
+ "runMs": 3090,
  "calls": [
   {
    "chunk": 0,
@@ -281,12 +281,18 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-12-01T04:48:59.985Z",
+ "createdAt": "2026-12-01T08:00:52.794Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 110,
+  "dictionaryTerms": 111,
   "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "94613a5468e8e5cb6ba354fc1a86ef6be62c843f055a2bc68edee78f50335272",
+  "from": "proposals",
+  "originalCostUsd": 0.1817,
+  "originalCreatedAt": "2026-12-01T04:48:58.281Z"
  }
 }

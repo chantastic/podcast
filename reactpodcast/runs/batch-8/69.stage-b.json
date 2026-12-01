@@ -1,0 +1,518 @@
+{
+ "stage": "B",
+ "slug": "69",
+ "version": 1,
+ "stageA": {
+  "providerId": "04e336e7-890b-4477-8ac0-7515ae3c6365",
+  "fingerprint": "d94153f81782bf97a1a3866d82f5868ddac1a0b0d174234324ed8e1a81485d5b",
+  "r2": "reactpodcast/transcripts/versions/69/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6b65aefaba8b598f875d5cb8c64a72e94494741d13cc21eea9462923f4364fe3",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "swyx",
+  "Shawn Swyx Wang",
+  "Shawn Wang",
+  "STAR Apps",
+  "JAMStack",
+  "Fiber Reconciler",
+  "React Fiber Architecture",
+  "Andrew Clark",
+  "Lin Clark",
+  "Dan's Tweet",
+  "Frank Yan",
+  "Ashley Watkins",
+  "Relay",
+  "Apollo Client",
+  "URQL",
+  "Umbrello]React Flare",
+  "Nicolas Gallagher",
+  "Dominic Gannaway",
+  "SVELTE",
+  "Infinite Red",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 69: The Suspense is Almost Over — A Pre-ReactConf Concurrent React Rundown with Swyx\n\nEpisode notes:\nThis week is React Conf!\nAnd I suspect that Suspense and Concurrent Mode will have a good showing.\nSo — in anticipation and excitement — I asked friend of the show, Swyx, to join me for a Suspense/Concurrent React rundown episode — covering everything you need to know so far and what we hope to see at this year's event.\nNeither of us have priviliged info.\nWe're just two nerds who like to keep abreast of React's most exciting future feature.\nFeaturing\nswyx — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nSTAR Apps: A New Generation of Front-End Tooling for Development Workflows on CSS-TRICKS\nSTAR Apps at SV Code Camp by Swyx\nJAMStack — A modern architecture —\nCreate fast and secure sites and dynamic apps with JavaScript, APIs, and prerendered Markup, served without web servers\nBeyond React 16 | JSConf Iceland 2018 Dan Abramov's introduction to Async React (eventually Concurrent React) at JSConf Iceland 2018\nFiber Reconciler doc on reactjs.org\nReact Fiber Architecture — a gist by Andrew Clark\nA Cartoon Intro to Fiber — a talk by Lin Clark at React Conf 2017\nDan's Tweet on ConcurrentMode and how it informs other React APIs\nBuilding The New Facebook With React and Relay — an upcoming talk by Frank Yan and Ashley Watkins on Building The New Facebook With React and Relay\nBuilding the New Facebook.com with React, GraphQL and Relay — talk at F8 2019 about facebook.com v2\nRelay — A JavaScript framework for building data-driven React applications\nApollo Client — A complete state management library for JavaScript apps\nURQL — Universal React Query Library is a blazing-fast GraphQL client, exposed as a set of ReactJS components\nGetting Closure on Hooks — Swyx demonstrating a simple mental model for hooks at JSConf.Asia 2019\n[Umbrello]React Flare — GitHub issue for tracking the React DOM implementation of the experimental React Events API\nReact Fire: Modernizing React DOM — GitHub issue for tracking React DOM modernization\nReact Native for Web — Run React Native components and APIs on the web using React DOM. A library by Nicolas Gallagher\nDominic Gannaway — React Core team member working on React Flare and React Fire\nThe Case for React Native Web Singularity A post by Swyx on React Native for Web as a template for a future React developer experience\nSVELTE — Cybernetically enhanced web apps\nglimmer — Fast and light-weight UI components for the web\nWith the attention to detail you've come to expect from Ember\nAll you need to know about Ivy, The new Angular engine! — An article that seems to suggest it has everything you need to know about a thing I know nothing about\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nThis week is React Conf!\nAnd I suspect that Suspense and Concurrent Mode will have a good showing.\nSo — in anticipation and excitement — I asked friend of the show, Swyx, to join me for a Suspense/Concurrent React rundown episode — covering everything you need to know so far and what we hope to see at this year's event.\nNeither of us have priviliged info.\nWe're just two nerds who like to keep abreast of React's most exciting future feature.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 32556,
+  "outputTokens": 3087,
+  "usd": 0.192,
+  "basis": "observed (122 runs)"
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "runMs": 3000,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "3238d1f0-3ed6-4623-93ee-e82e55dc2fb7",
+   "ms": 5556,
+   "usage": {
+    "input": 8435,
+    "output": 325,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "8848e4c5-c472-4923-a443-39be02f2a99b",
+   "ms": 7213,
+   "usage": {
+    "input": 9508,
+    "output": 533,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "0e8e30c6-977e-4d70-8bdf-43a0821d3b9a",
+   "ms": 2362,
+   "usage": {
+    "input": 9113,
+    "output": 74,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "22b831e1-82ab-47cf-86c1-74a5da67acbf",
+   "ms": 12098,
+   "usage": {
+    "input": 9407,
+    "output": 921,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 2
+  },
+  {
+   "chunk": 4,
+   "requestId": "ad7e116e-a989-424e-932e-5bf6dac297b6",
+   "ms": 27372,
+   "usage": {
+    "input": 9429,
+    "output": 914,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 54,
+   "ms": 1391430,
+   "speaker": "chantastic",
+   "old": "Paul Hensel",
+   "new": "Paul Henschel",
+   "source": "model-knowledge",
+   "reason": "The react-spring/useSpring author is Paul Henschel.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 41,
+   "replaced": [
+    "Paul",
+    "Hensel"
+   ],
+   "tokens": [
+    "Paul",
+    "Henschel"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Well, I think that's, I think, and I'll put this in terms of, you know, people who've been listening to React Podcast for the past couple of of of months would understand is that, um, we had an episode, um, with Paul Hensel talking about useSpring and he was talking about how in CSS you, you animate things by transitions and you give things like a, a duration, a effectively. He says, but that's not really how things animate in the real world. Like there's, it's much more complex than that. And it's about the relationships of like this thing to the other and like how, what harmony feels like in inside of an environment. And it's less like, you know, get from here to there in 300 milliseconds. And I think that's a little bit kind of what we're like a transition that we're seeing. Like, so we've seen this like delay in milliseconds and max duration. And it's kind of hard because that's not really the the intent that like we're after. Like in in React, the intent is like, hey, like all of these things are being being coordinated. Like what is your intent? Like how do you do you want people to see all of this all together? Like do you want to have control over when they— a little bit of control over when they see a spinner? Because like, you know, maybe it takes 100 milliseconds and it's just a flash when, you know, seeing a white page for 100 milliseconds until you saw actual content would have been you know, a better user experience. And thinking about those things from a much higher level in terms of like coordination and experience versus like, like, hey, wait for 250 milliseconds until this thing- until you show a spinner.",
+   "overCorrection": {
+    "oldWords": [
+     "Hensel"
+    ],
+    "newWords": [
+     "Henschel"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 69,
+   "ms": 1707560,
+   "speaker": "swyx",
+   "old": "Sophie Elford",
+   "new": "Sophie Alpert",
+   "source": "model-knowledge",
+   "reason": "The former React team manager who talked about hook naming is Sophie Alpert.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Sophie",
+    "Elford"
+   ],
+   "tokens": [
+    "Sophie",
+    "Alpert"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Uh it's it's pretty funny. Like there was this- I actually recommend people interested in in like naming things, uh Sophie Elford actually talked a little bit about, uh they had like 100 candidate names for hooks And like, you know, everything like fix-ins was like the other popular one, which I like a lot. Like mixin, fix-ins.",
+   "overCorrection": {
+    "oldWords": [
+     "Elford"
+    ],
+    "newWords": [
+     "Alpert"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 67,
+   "ms": 1688778,
+   "speaker": "swyx",
+   "old": "Sebastien",
+   "new": "Sebastian",
+   "source": "model-knowledge",
+   "reason": "React core member Sebastian Markbåge spells his name Sebastian.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 6,
+   "replaced": [
+    "Sebastien"
+   ],
+   "tokens": [
+    "Sebastian"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, so like in the PR, Sebastien actually said like this is only useful within a Suspense anyway, so he just dropped the Suspense word from that hook name, but now it just reads wrong. Like now it just reads- naming things is hard. I'm sure they'll figure it out.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 138,
+   "ms": 3332730,
+   "speaker": "chantastic",
+   "old": "React Fiber kind",
+   "new": "React Fire kind",
+   "source": "notes",
+   "reason": "The project that reworks React DOM is React Fire (from the notes), not React Fiber.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 31,
+   "replaced": [
+    "React",
+    "Fiber",
+    "kind"
+   ],
+   "tokens": [
+    "React",
+    "Fire",
+    "kind"
+   ],
+   "segmentBefore": "Now, before before we go, I'm gonna ask you, um do you think— I know that there's been like a lot of work happening with like— I think it's under the React Fiber kind of like reworking uh React DOM, uh kind of making event components versus like, you know, onClick. And there's a bunch of work kind of happening under the scenes. Do you think that we'll see anything like that at uh at React Conf, or do you think those things are gonna remain under the hood, kind of in like uh R&D phase for a little bit longer?",
+   "overCorrection": {
+    "oldWords": [
+     "Fiber"
+    ],
+    "newWords": [
+     "Fire"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 139,
+   "ms": 3405650,
+   "speaker": "swyx",
+   "old": "React Fiber um",
+   "new": "React Fire um",
+   "source": "notes",
+   "reason": "Deprecating className is part of the React Fire project (from the notes).",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 161,
+   "replaced": [
+    "React",
+    "Fiber",
+    "um"
+   ],
+   "tokens": [
+    "React",
+    "Fire",
+    "um"
+   ],
+   "segmentBefore": "Yeah, I think I think all those things will be R&D. Um, cool. It's it's definitely doesn't seem anywhere as as ready. Um, so for example, one of the one of the reasons I know that useDeferredValue and useTransition will be uh talked about as as part of the Suspense launch is because um I started talking about them together with another hook called useEvent, which is added as part of the React Flare experiment. And the the React core team came in and and only said that only denied the useEvent hook. They they they only marked they only marked out the useEvent hook as like, no, we won't be releasing that. So so therefore, by by process of elimination, the other two must must be uh pretty final. Um so the yeah, I mean um I I honestly think that uh you know uh it seems like JSX is is due for a refresh. Um that's that's what the React Fiber um projects I guess is about. Uh you know there's some superficial things like deprecating className and just using class. Um",
+   "overCorrection": {
+    "oldWords": [
+     "Fiber"
+    ],
+    "newWords": [
+     "Fire"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 101,
+   "ms": 2652748,
+   "speaker": "swyx",
+   "old": "Sebastien",
+   "new": "Sebastian",
+   "source": "model-knowledge",
+   "reason": "This refers to React core member Sebastian Markbåge; the correct spelling is Sebastian.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 263,
+   "replaced": [
+    "Sebastien"
+   ],
+   "tokens": [
+    "Sebastian"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Um, I think a lot of people- like, it's Because because the marketing uh is very much on developer experience on writing uh async fetching API, um I think I think uh people lose sight of the fact that um the uh Facebook or or or React in general is trying to solve this idea that you have to do a double pass for uh server-side rendering for React, um which which can make it slow. Um and then and then the idea that you have to render the whole thing before you send it over. Um so yeah the the concept of streaming server-side rendering is that you're sending bits of HTML and that's rendering as it comes in to the browser, which by the way is how HTML works. Um and and and when when we use React, especially when we use React as a client-side rendering solution, we lose all of that, right? We have to pull in HTML, um and then we pull in the JavaScript and then we render, uh and that's obviously a very, very long time to interactive, time to first paint, um and we want to push as much of that back to uh as possible to um to just render something that shows up and works uh and and works on on screen and then hydrate that as as things come along. Um and so so I I I I think any discussion of Suspense is not complete uh without talking about uh Andrew Clark's demos of streaming server-side rendering. Um that's something that Sebastien has has directly pointed out as, hey, we need that on facebook.com as well. Um and so yeah um it it these are also like there are valid criticisms of web performance and and React, right? Like this is a a big part of um you know some some web performance critics uh of of what React does. I think that and and I think they're they're they're exploring all these uh innovative solutions uh because like we we all want the same thing and uh I think we we we want the we want to keep the the authoring experience and the ecosystem that we have built up around around all this um and then deliver uh better solutions that than the platform naturally gives us. And so and so uh streaming uh uh server-side rendering isn't something that is publicly talked about, probably won't be uh released anytime soon, but um is a big motivation for the API design as well. So you you start to see,",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 164,
+   "ms": 3993883,
+   "speaker": "chantastic",
+   "old": "Nicolai Tilman",
+   "new": "Nikolai Tillmann",
+   "source": "model-knowledge",
+   "reason": "Prepack was built by Nikolai Tillmann.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 19,
+   "replaced": [
+    "Nicolai",
+    "Tilman"
+   ],
+   "tokens": [
+    "Nikolai",
+    "Tillmann"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, yeah, we actually did an episode a long time ago, like uh 18, where we talked with uh Nicolai Tilman uh about prepacks and um kind of what it could could, you know, what it could mean for React. Um, but again, I mean, it was like, you know, I, I suspect that it's probably still in the phase, uh, that it was, which is just very much research. Like, they, they have a couple cool, like, you know, proofs of concept, but in terms of, you know, how that would actually apply to something as complex as, like, a React application, uh, just kind of, like, not, not quite, uh, not quite proven yet.",
+   "overCorrection": {
+    "oldWords": [
+     "Nicolai",
+     "Tilman"
+    ],
+    "newWords": [
+     "Nikolai",
+     "Tillmann"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 307260,
+   "speaker": "chantastic",
+   "old": "JAMstack",
+   "new": "JAMStack",
+   "source": "seed",
+   "reason": "Match the seed list's casing of JAMStack.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "no change",
+   "noop": true
+  },
+  {
+   "chunk": 3,
+   "segment": 117,
+   "ms": 2899140,
+   "speaker": "swyx",
+   "old": "Neumann,",
+   "new": "Newman,",
+   "source": "model-knowledge",
+   "reason": "The Apollo team member who formerly worked at Facebook is Ben Newman.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 117,
+   "ms": 2899140,
+   "speaker": "swyx",
+   "old": "Yuji",
+   "new": "Yuzhi",
+   "source": "model-knowledge",
+   "reason": "The new React team manager is Yuzhi Zheng.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  },
+  {
+   "chunk": 4,
+   "segment": 151,
+   "ms": 3724980,
+   "speaker": "swyx",
+   "old": "on \"don't",
+   "new": "on \"learn",
+   "source": "model-knowledge",
+   "reason": "The React slogan is 'learn once, write anywhere', confirmed in segment 144; this word is low-confidence.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a98d632839",
+   "segment": 43,
+   "ms": 1087228,
+   "time": "00:18:07",
+   "speaker": "swyx",
+   "words": "working process Fiber,",
+   "note": "Likely 'work-in-process Fiber' as used elsewhere; not edited because the word count would change.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3fa1dc05aa",
+   "segment": 72,
+   "ms": 1768040,
+   "time": "00:29:28",
+   "speaker": "chantastic",
+   "words": "Augmenters",
+   "note": "Sebastian's name for hooks may have been 'Algebraic Effects'-related term; verify spelling heard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c5c68e2c46",
+   "segment": 122,
+   "ms": 3061842,
+   "time": "00:51:01",
+   "speaker": "chantastic",
+   "words": "Eddie Kuro",
+   "note": "Name of the author of the SuspenseList demos is unclear; the speaker says he may butcher it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "212057b447",
+   "segment": 101,
+   "ms": 2604040,
+   "time": "00:43:24",
+   "speaker": "swyx",
+   "words": "the the concept",
+   "note": "Low-confidence 'the'; likely fine.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6091a32d3b",
+   "segment": 141,
+   "ms": 3589735,
+   "time": "00:59:49",
+   "speaker": "swyx",
+   "words": "recanv. Talk",
+   "note": "Likely \"Rick Hanlon's talk\" (the untouchable web); this can't be fixed within the word-count limit.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dd4977f780",
+   "segment": 151,
+   "ms": 3724980,
+   "time": "01:02:04",
+   "speaker": "swyx",
+   "words": "don't once, write anywhere",
+   "note": "The second occurrence (not low-confidence) is probably also \"learn once\" in the Trojan horse joke.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c8cb3a807f",
+   "segment": 175,
+   "ms": 4081990,
+   "time": "01:08:01",
+   "speaker": "swyx",
+   "words": "React Asians",
+   "note": "This low-confidence word is unclear; it may be a different word.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T08:00:16.382Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "8cd4b657b80834f459d55a1a1b1334ed08fe898d5bd05e64d5514978b3d01dea",
+  "from": "proposals",
+  "originalCostUsd": 0.2389,
+  "originalCreatedAt": "2026-12-01T04:37:19.076Z"
+ }
+}
