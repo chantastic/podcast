@@ -1,0 +1,15 @@
+00:00:00 Intro and sponsors
+00:03:42 From Rails to Redwood
+00:11:43 Meteor and full-stack JavaScript
+00:15:54 Convention and less magic
+00:22:22 Sides and GraphQL APIs
+00:29:31 Apollo, Prisma, Jest and Storybook
+00:40:23 Cells for data fetching
+00:46:32 Sides and Repeater
+00:53:15 Third-party services
+00:56:29 Deploying and databases
+00:59:51 Prisma and ActiveRecord
+01:03:09 Auth providers and roles
+01:08:21 Deployment targets
+01:10:31 Vision for Redwood
+01:15:48 Getting involved and sign-off
