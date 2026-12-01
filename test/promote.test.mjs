@@ -86,13 +86,14 @@ describe('promote', () => {
   });
   test('chapters and topics go live with the transcript, and come back off with undo', async () => {
     const h = harness();
-    const d = { chapters: [{ start_ms: 0, line: 0, title: 'Welcome' }, { start_ms: 360000, line: 9, title: 'Why' }, { start_ms: 720000, line: 20, title: 'How' }], topics: [{ name: 'React', kind: 'technology', mentions: 9 }] };
+    const d = { chapters: [{ start_ms: 0, line: 0, title: 'Welcome' }, { start_ms: 360000, line: 9, title: 'Why' }, { start_ms: 720000, line: 20, title: 'How' }], topics: [{ name: 'React', kind: 'technology', mentions: 9 }], summary: 'What the episode covers.' };
     assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa')))).chapters, 0);
     assert.equal(h.row().chapters, null);
     const r = await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa'), { d }));
     assert.equal(r.status, 'promoted', 'same render, but now it has chapters');
     assert.deepEqual(JSON.parse(h.row().chapters), [{ start_ms: 0, title: 'Welcome' }, { start_ms: 360000, title: 'Why' }, { start_ms: 720000, title: 'How' }]);
     assert.deepEqual(JSON.parse(h.row().topics), d.topics);
+    assert.equal(h.row().summary, 'What the episode covers.');
     assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa'), { d }))).status, 'already live');
     assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa')))).status, 'already live', 'a missing stage D record never wipes live chapters');
     assert.ok(h.row().chapters);

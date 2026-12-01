@@ -2,7 +2,7 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { chapterLines, judgeAnswer, renderChaptersJson, renderChapterLines, mentions, runStageD, chaptersPlan, CHAPTER_SCHEMA } from '../src/transcription/chapters.js';
+import { chapterLines, judgeAnswer, judgeSummary, renderChaptersJson, renderChapterLines, mentions, runStageD, chaptersPlan, CHAPTER_SCHEMA } from '../src/transcription/chapters.js';
 
 const config = JSON.parse(readFileSync(new URL('../shows/transcription/reactpodcast.json', import.meta.url), 'utf8'));
 const show = { id: 'reactpodcast', r2Prefix: 'reactpodcast/' };
@@ -64,6 +64,26 @@ describe('judging the answer', () => {
     assert.equal(mentions('We use Next.js and next.js, not Nextjs.', 'Next.js'), 2);
     assert.equal(mentions('Reactive, not react-ish? React.', 'React'), 2);
     assert.equal(mentions('C# and C++', 'C#'), 1);
+  });
+});
+
+describe('the summary', () => {
+  const text = 'Tom Preston-Werner talks about RedwoodJS, GraphQL and Prisma. He co-founded GitHub.';
+  const good = 'Tom Preston-Werner explains why he built RedwoodJS and how it pairs GraphQL with Prisma. He also looks back at GitHub.';
+  test('kept when every name in it is said in the episode or is in the title', () => {
+    assert.deepEqual(judgeSummary(`  ${good}  `, text), { summary: good });
+    assert.equal(judgeSummary(good.replace('GitHub', 'Jamstack'), text, '117: Bringing full-stack to Jamstack').summary, good.replace('GitHub', 'Jamstack'));
+  });
+  test('refused, never repaired: a name that was not said, wrong size, markup', () => {
+    assert.equal(judgeSummary(good.replace('GitHub', 'Vercel'), text).summaryRefused, 'names not said in the episode: Vercel');
+    assert.equal(judgeSummary('Too short.', text).summaryRefused, 'under 80 characters');
+    assert.equal(judgeSummary(`${good} ${'and more '.repeat(40)}`, text).summaryRefused, 'over 400 characters');
+    assert.equal(judgeSummary(good.replace('RedwoodJS', '**RedwoodJS**'), text).summaryRefused, 'markup or a link');
+    assert.deepEqual(judgeSummary('', text), { summary: null, summaryRefused: 'empty' });
+  });
+  test('the stage record carries it', () => {
+    const said = 'The guest answers twenty questions about Redwood and keeps coming back to GraphQL and Prisma along the way.';
+    assert.equal(judgeAnswer({ chapters: [], topics: [], summary: said }, lines).summary, said);
   });
 });
 

@@ -98,7 +98,7 @@ export function episodesLd(show, episodes) {
   );
 }
 
-export function episodeLd(show, e, { people = [], sponsors = [], chapters = [], topics = [] } = {}) {
+export function episodeLd(show, e, { people = [], sponsors = [], chapters = [], topics = [], summary = null } = {}) {
   const I = ids(show);
   const prod = show.environments.production;
   const path = episodePath(e);
@@ -121,6 +121,7 @@ export function episodeLd(show, e, { people = [], sponsors = [], chapters = [], 
     ...(guests.length ? { contributor: guests.map((p) => ref(I.person(p))) } : {}),
     ...(sponsors.length ? { sponsor: sponsors.map((s) => ref(I.organization(s))) } : {}),
     mainEntityOfPage: ref(I.page(path)),
+    ...(summary ? { abstract: summary } : {}),
     ...topicsLd(topics),
     ...chaptersLd(chapters, I.page(path), e.durationSeconds),
   };

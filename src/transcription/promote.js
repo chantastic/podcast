@@ -11,7 +11,7 @@
 // What goes live is the caption cues (sentences). The page joins them by speaker; the caption routes serve them as
 // they are. Nothing here calls a model or the recogniser.
 const iso = (d) => d.toISOString().replace(/\.\d{3}Z$/, 'Z');
-const LIVE = ['assemblyai_id', 'speech_model', 'text', 'segments', 'speakers', 'speaker_map', 'audio_duration_seconds', 'r2_json_key', 'r2_md_key', 'r2_vtt_key', 'chapters', 'topics'];
+const LIVE = ['assemblyai_id', 'speech_model', 'text', 'segments', 'speakers', 'speaker_map', 'audio_duration_seconds', 'r2_json_key', 'r2_md_key', 'r2_vtt_key', 'chapters', 'topics', 'summary'];
 const PREV = [...LIVE, 'updated_at'];
 
 async function setLarge(db, id, col, value) {
@@ -37,17 +37,18 @@ export async function promoteEpisode(io, ctx, { slug, guid, stageA, c, d = null,
   if (!cues.length) throw new Error(`promote ${slug}: the staged transcript has no captions`);
   const chapters = d?.chapters?.length ? JSON.stringify(d.chapters.map(({ start_ms, title }) => ({ start_ms, title }))) : null;
   const topics = d?.topics?.length ? JSON.stringify(d.topics) : null;
-  const [live] = await db.all('SELECT r2_json_key, chapters, topics, updated_at FROM transcripts WHERE show_id = ? AND slug = ?', [show.id, slug]);
-  const plan = { slug, version: stageA.version, model, renderKey: c.cKey, cues: cues.length, speakers: (c.named.speakers || []).map((s) => s.name), chapters: d?.chapters?.length || 0, topics: d?.topics?.length || 0, replaces: live ? (live.r2_json_key || 'the current live transcript') : null };
+  const summary = d?.summary || null;
+  const [live] = await db.all('SELECT r2_json_key, chapters, topics, summary, updated_at FROM transcripts WHERE show_id = ? AND slug = ?', [show.id, slug]);
+  const plan = { slug, version: stageA.version, model, renderKey: c.cKey, cues: cues.length, speakers: (c.named.speakers || []).map((s) => s.name), chapters: d?.chapters?.length || 0, topics: d?.topics?.length || 0, summary: !!d?.summary, replaces: live ? (live.r2_json_key || 'the current live transcript') : null };
   // Same render: nothing to do when its chapters and topics are the same too, or when none were passed in (a missing
   // stage D record never wipes chapters that are already live for this render).
-  if (live?.r2_json_key === c.keys.json && !force && (!d || ((live.chapters ?? null) === chapters && (live.topics ?? null) === topics))) return { ...plan, status: 'already live' };
+  if (live?.r2_json_key === c.keys.json && !force && (!d || ((live.chapters ?? null) === chapters && (live.topics ?? null) === topics && (live.summary ?? null) === summary))) return { ...plan, status: 'already live' };
   if (dryRun) return { ...plan, status: 'would promote' };
 
   const t = iso(io.now());
-  const [{ id }] = await db.all(`INSERT INTO transcript_promotions (show_id, slug, version, model, render_key, status, who, assemblyai_id, speech_model, speakers, speaker_map, audio_duration_seconds, r2_json_key, r2_md_key, r2_vtt_key, chapters, topics, created_at)
-    VALUES (?, ?, ?, ?, ?, 'staging', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING id`,
-    [show.id, slug, stageA.version, model, c.cKey, who, stageA.provider_id, stageA.speech_model ?? null, JSON.stringify(c.named.speakers || []), JSON.stringify(c.named.speakerMap || null), stageA.audio_duration_seconds ?? null, c.keys.json, c.keys.md, c.keys.vtt, chapters, topics, t]);
+  const [{ id }] = await db.all(`INSERT INTO transcript_promotions (show_id, slug, version, model, render_key, status, who, assemblyai_id, speech_model, speakers, speaker_map, audio_duration_seconds, r2_json_key, r2_md_key, r2_vtt_key, chapters, topics, summary, created_at)
+    VALUES (?, ?, ?, ?, ?, 'staging', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING id`,
+    [show.id, slug, stageA.version, model, c.cKey, who, stageA.provider_id, stageA.speech_model ?? null, JSON.stringify(c.named.speakers || []), JSON.stringify(c.named.speakerMap || null), stageA.audio_duration_seconds ?? null, c.keys.json, c.keys.md, c.keys.vtt, chapters, topics, summary, t]);
   try {
     await setLarge(db, id, 'text', cues.map((x) => x.text).join(' '));
     await setLarge(db, id, 'segments', JSON.stringify(cues));
