@@ -108,7 +108,7 @@ describe('people and sponsors', () => {
     // Profile links live on the person page (not in each episode's credits).
     expect(html).toContain('<a href="https://egghead.io/instructors/michael-chan?af=1x80ad" rel="me noopener">egghead</a>');
     const ep87 = await (await render(EpisodePage, 'production', '/episodes/87')).text();
-    expect(ep87).toContain('<li>chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>, <a href="https://chan.dev">Website</a></li>');
+    expect(ep87).toContain('<a class="name" href="/people/chantastic">chantastic</a><span class="meta">Host · <a href="https://twitter.com/chantastic">Twitter</a> · <a href="https://github.com/chantastic">GitHub</a> · <a href="https://chan.dev">Website</a></span>');
     expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
     expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/people/chantastic">');
   });
@@ -317,8 +317,8 @@ describe('review fixes: notes markup, stale links, meta descriptions', () => {
   test('episodes 122 and 123 point the chantastic GitHub link at github.com/chantastic', async () => {
     for (const n of [122, 123]) {
       const html = await (await render(EpisodePage, 'production', `/episodes/${n}`)).text();
-      expect(html).toContain('chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/chantastic">GitHub</a>');
-      expect(html).not.toContain('chantastic — <a href="https://twitter.com/chantastic">Twitter</a>, <a href="https://github.com/timneutkens">GitHub</a>');
+      expect(html).toContain('>chantastic</a><span class="meta">Host · <a href="https://twitter.com/chantastic">Twitter</a> · <a href="https://github.com/chantastic">GitHub</a>');
+      expect(html).not.toContain('<a href="https://twitter.com/chantastic">Twitter</a> · <a href="https://github.com/timneutkens">GitHub</a>');
     }
   });
 
