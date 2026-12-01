@@ -218,8 +218,8 @@ writes one open format, so the three files always agree:
 
 A new format is one more entry in `EXPORTERS`. Stage C writes all of them next to the md, html and record json.
 
-The stage C json holds both `segments` (turns) and `cues`. The live `/media/.../transcripts/<slug>.vtt` route still
-renders from the turns stored in D1; promotion has to carry the cues across (not built yet).
+The stage C json holds both `segments` (turns) and `cues`. Promotion puts the cues live, so the live
+`/media/.../transcripts/<slug>.vtt` route serves sentence captions and the page joins them by speaker.
 
 ## Chapters and topics (stage D)
 
@@ -249,6 +249,28 @@ else. Staged only: nothing here reaches the site or the feed until promotion exi
   content to the same content-hashed names.
 
 Kept general on purpose: no show-specific rules, no title style beyond "short, in the speakers' words".
+
+## Promotion (going live)
+
+`src/transcription/promote.js`, table `transcript_promotions` (migration 0010). The only commands that write the live
+`transcripts` table.
+
+- `node scripts/transcribe.mjs promote 114 115 [--dry-run] [--who chan]` re-renders stage C (free), then puts its
+  captions, text, speakers and file keys live. It needs a current stage B, and refuses while a pinned correction no
+  longer lines up (`--force` to go ahead).
+- **One statement switches the live row.** The new transcript is first built in `transcript_promotions` (large values
+  arrive in chunks), with a copy of the live row as it was. A reader sees the old transcript or the new one.
+- `node scripts/transcribe.mjs unpromote 114` takes the last promotion back: the live row becomes exactly what it was
+  before (or is removed if there was none). Several promotions undo one at a time, newest first. Undo refuses if
+  something else changed the live transcript since.
+- The same render twice is skipped ("already live"). A dictionary change, a pin or a new correction makes a new
+  render, so promoting again picks it up.
+- No model or recogniser call; no cost. The feed's transcript tags follow the live row, so a first promotion adds
+  them for that episode and moves the feed's build date.
+- Not yet carried: chapters and topics (stage D). They stay staged until the page and feed read them.
+
+The 20 episodes promoted on 2026-11-30 by a one-off script (1-16, 27, 51, 61, 67) have no row here; their backups are
+with that script. Promoting them again through this command saves the then-live row like any other.
 
 ## Fixes (inputs)
 ```sh
