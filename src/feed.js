@@ -260,7 +260,7 @@ export function feedItemNotes(show, env, episode, html, entities) {
   if (out.length < FEED_NOTES_MAX) return out;
   out = assemble(intro, '');
   if (out.length < FEED_NOTES_MAX) return out;
-  const room = FEED_NOTES_MAX - assemble('', '').length - 2;
+  const room = FEED_NOTES_MAX - assemble('', '').length - 8;
   if (room > 200) return assemble(trimFeedHtml(intro, pageUrl, room, { footer: false }), '');
   // Chapters too long for the cap: the podcast:chapters tag still carries them.
   return assemble(trimFeedHtml(intro, pageUrl, Math.max(FEED_NOTES_MAX - assemble('', '', '').length - 2, 2), { footer: false }), '', '');
