@@ -2,6 +2,7 @@ import { esc, cdata } from './xml.js';
 import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks, personImageUrl } from './urls.js';
 import { composeNotes, notesFromEntities } from './notes.js';
 import { transcriptMediaKey } from './transcripts.js';
+import { chaptersFeedHtml, usableChapters, chaptersMediaKey, CHAPTERS_TYPE } from './chapters.js';
 
 // RFC 2822 UTC, matching existing <lastBuildDate> style. HTTP Last-Modified uses GMT (toUTCString).
 export function rfc2822Utc(date) {
@@ -177,8 +178,12 @@ export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX) {
 const personTags = (people = []) => [...people.filter((p) => p.role === 'host'), ...people.filter((p) => p.role === 'guest')];
 
 // Same notes as the episode page (src/notes.js), then the feed-only cleanup and 4,000-character trim.
+// Chapters go after the notes as timestamp lines (apps read chapters from them). The notes are trimmed to leave
+// room, so a long description never cuts the chapters off.
 function feedItemNotes(show, env, episode, html, entities) {
-  return trimFeedHtml(cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))), episodeUrl(env, episode));
+  const chapters = chaptersFeedHtml(episode.chapters);
+  const notes = trimFeedHtml(cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))), episodeUrl(env, episode), chapters ? Math.max(FEED_NOTES_MAX - chapters.length - 1, 1000) : FEED_NOTES_MAX);
+  return chapters ? `${notes}\n${chapters}` : notes;
 }
 
 
@@ -259,6 +264,7 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
       L.push(`      <podcast:transcript url="${esc(vtt)}" type="text/vtt"/>`);
       L.push(`      <podcast:transcript url="${esc(srt)}" type="application/x-subrip"/>`);
     }
+    if (usableChapters(e.chapters).length) L.push(`      <podcast:chapters url="${esc(mediaUrl(env, chaptersMediaKey(show, e.slug)))}" type="${CHAPTERS_TYPE}"/>`);
     // Podcasting 2.0 credits from entities: hosts, then guests (episode order); href = their page on this site.
     for (const p of personTags(entities?.get(e.guid)?.people)) {
       const img = personImageUrl(env, p);

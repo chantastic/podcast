@@ -84,6 +84,20 @@ describe('promote', () => {
     assert.equal((await undoPromotion(h.io, h.ctx, { slug: '61', dryRun: true })).status, 'would undo');
     assert.equal(h.sql.length, n);
   });
+  test('chapters and topics go live with the transcript, and come back off with undo', async () => {
+    const h = harness();
+    const d = { chapters: [{ start_ms: 0, line: 0, title: 'Welcome' }, { start_ms: 360000, line: 9, title: 'Why' }, { start_ms: 720000, line: 20, title: 'How' }], topics: [{ name: 'React', kind: 'technology', mentions: 9 }] };
+    assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa')))).chapters, 0);
+    assert.equal(h.row().chapters, null);
+    const r = await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa'), { d }));
+    assert.equal(r.status, 'promoted', 'same render, but now it has chapters');
+    assert.deepEqual(JSON.parse(h.row().chapters), [{ start_ms: 0, title: 'Welcome' }, { start_ms: 360000, title: 'Why' }, { start_ms: 720000, title: 'How' }]);
+    assert.deepEqual(JSON.parse(h.row().topics), d.topics);
+    assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa'), { d }))).status, 'already live');
+    await undoPromotion(h.io, h.ctx, { slug: '61' });
+    assert.equal(h.row().chapters, null);
+    assert.equal(h.row().r2_json_key, 'v/61/3.opus.aaa.json');
+  });
   test('undo leaves a transcript alone if something else changed it since', async () => {
     const h = harness();
     await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa')));

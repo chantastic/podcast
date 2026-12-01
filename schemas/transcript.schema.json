@@ -105,6 +105,16 @@
     },
     "updated_at": {
       "$ref": "defs.schema.json#/$defs/dateTimeUtc"
+    },
+    "chapters": {
+      "description": "Stage D chapters that went live with this transcript, or null. Optional: absent before migration 0011.",
+      "type": ["array", "null"],
+      "items": { "type": "object", "additionalProperties": false, "required": ["start_ms", "title"], "properties": { "start_ms": { "type": "integer", "minimum": 0 }, "title": { "type": "string", "minLength": 1 } } }
+    },
+    "topics": {
+      "description": "Stage D topics (names said in the episode), or null.",
+      "type": ["array", "null"],
+      "items": { "type": "object", "additionalProperties": false, "required": ["name", "kind"], "properties": { "name": { "type": "string", "minLength": 1 }, "kind": { "enum": ["person", "technology", "organization", "work", "concept"] }, "mentions": { "type": "integer", "minimum": 1 } } }
     }
   },
   "$defs": {

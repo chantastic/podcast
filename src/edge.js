@@ -6,6 +6,7 @@ import { legacyQueryRedirect } from './redirects.js';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
 import { episodePath } from './urls.js';
 import { hasTimedSegments, renderWebVtt, renderSrt, transcriptMediaPath } from './transcripts.js';
+import { usableChapters, renderChaptersJson, CHAPTERS_TYPE } from './chapters.js';
 import { listPeople, listSponsors, notesEntities } from './entities.js';
 import { notesFromEntities } from './notes.js';
 import { handleJobRequest } from './jobs/http.js';
@@ -33,6 +34,8 @@ export async function handleEdge(request, bindings, ctx) {
     if (!key.startsWith(show.r2Prefix)) return new Response('Not found', { status: 404 });
     const trFile = key.slice(show.r2Prefix.length).match(/^transcripts\/([^/]+)\.(vtt|srt)$/);
     if (trFile) return serveGeneratedTranscript(request, bindings, show.id, decodeURIComponent(trFile[1]), trFile[2]);
+    const chFile = key.slice(show.r2Prefix.length).match(/^chapters\/([^/]+)\.json$/);
+    if (chFile) return serveChapters(request, bindings, show.id, decodeURIComponent(chFile[1]));
     return serveMedia(request, bindings, ctx, key);
   }
   // On-demand jobs (src/jobs/http.js): 404 unless the JOBS_TOKEN secret is set.
@@ -91,6 +94,17 @@ export async function handleEdge(request, bindings, ctx) {
     return new Response(sitemap(show, env, eps, { people, sponsors }), { headers: { 'content-type': 'application/xml; charset=utf-8' } });
   }
   return null;
+}
+
+// <media>/<prefix>chapters/<slug>.json: the live transcript's chapters as a Podcasting 2.0 chapters file.
+async function serveChapters(request, bindings, showId, slug) {
+  if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
+  const row = await getTranscript(bindings.DB, showId, slug);
+  const chapters = usableChapters(row?.chapters);
+  if (!chapters.length) return new Response('Not found', { status: 404 });
+  const bytes = new TextEncoder().encode(renderChaptersJson(chapters));
+  const headers = { 'content-type': `${CHAPTERS_TYPE}; charset=utf-8`, 'cache-control': 'public, max-age=86400, must-revalidate', 'x-robots-tag': 'noindex', 'access-control-allow-origin': '*', 'content-length': String(bytes.byteLength) };
+  return new Response(request.method === 'HEAD' ? null : bytes, { headers });
 }
 
 async function serveGeneratedTranscript(request, bindings, showId, slug, format) {
