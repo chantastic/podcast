@@ -1,0 +1,523 @@
+{
+ "stage": "B",
+ "slug": "85",
+ "version": 1,
+ "stageA": {
+  "providerId": "5c64ed64-d14e-460d-940b-48d383a3db89",
+  "fingerprint": "04521f0279239e8bf21102b5a7a06a543700dc62232944ae47d10501ea056145",
+  "r2": "reactpodcast/transcripts/versions/85/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "aec93a7421ff3e0775d3c4405e78ffd7c54b8078384a184302544cb600d04de7",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Michael Jackson",
+  "React Training",
+  "Chance Strickland",
+  "Tim Dorr",
+  "React Hooks",
+  "React Suspense",
+  "Relay",
+  "usePreloadedQuery",
+  "NextJS",
+  "React Router Hooks",
+  "DefinitelyType",
+  "Kristofer Baxter",
+  "Closure Compiler",
+  "Rollup",
+  "Jason Miller",
+  "Jared Palmer",
+  "Lerna",
+  "Brian Vaughn",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 85: Michael Jackson on React Router v6 and Empathy in Open Source\n\nEpisode notes:\nThis week we chat with Michael of React Training and learn everything we need to know about React Router v6 — what's in store, how to update, and what he's learned about empathy in the process.\nFeaturing\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nReact Suspense Course\nGet up to speed fast on React Suspense in my crash course at reactsuspense.com !\nLinks\n75: Sunil Pai on The Future of UI Frameworks\nReact Training\nreact-router\nreach-ui\nhistory on npm\nChance Strickland\nNavigation Blocking in history v5 — Michael's screencast illustrating history.block()\nreach-router\nrender prop pattern\nTim Dorr\nComponent Component on Twitter\nReact Hooks\nReact Suspense\nRelay\nusePreloadedQuery\nBuild an App with React Suspense — Chantastic's course on Suspense\n71: Joe Savona on Relay and Data Fetching with Suspense\npreact-router\nNextJS\nReact Router Hooks\nRoute component prop\nRoute render prop\n@ryanflorence on Push vs Pull APIs\n69: The Suspense is Almost Over — A Pre-ReactConf Concurrent React Rundown with Swyx\nDefinitelyType\nKristofer Baxter\nClosure Compiler\nRollup\n@babel/preset-modules by Jason Miller\ntsdx by Jared Palmer\nmicrobundle by Jason Miller\nLerna — A tool for managing JavaScript projects with multiple packages\nBrian Vaughn\nReact Training Workshops and Instructors\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nThis week we chat with Michael of React Training and learn everything we need to know about React Router v6 — what's in store, how to update, and what he's learned about empathy in the process.",
+ "estimate": {
+  "chunks": 7,
+  "inputTokens": 39167,
+  "outputTokens": 3823,
+  "usd": 0.2331,
+  "basis": "observed (58 runs)"
+ },
+ "usage": {
+  "input": 53375,
+  "output": 2975,
+  "cacheRead": 0
+ },
+ "costUsd": 0.273,
+ "runMs": 52498,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "7fa2bc56-df8a-43b8-b6c0-4413ef4b637b",
+   "ms": 6752,
+   "usage": {
+    "input": 7660,
+    "output": 443,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "686e27b9-450d-4685-a6b4-a56068313736",
+   "ms": 6307,
+   "usage": {
+    "input": 7974,
+    "output": 379,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "20c8ed1e-95cc-4921-8823-43701420d58c",
+   "ms": 6792,
+   "usage": {
+    "input": 7793,
+    "output": 431,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "1ca7e71d-3510-4711-ae88-bc111eeebe52",
+   "ms": 7384,
+   "usage": {
+    "input": 8659,
+    "output": 499,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "62348e6e-b22a-41f0-9486-1f47f9d7fcfd",
+   "ms": 5716,
+   "usage": {
+    "input": 8012,
+    "output": 333,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 5,
+   "requestId": "3beea0b7-3029-43c6-8018-82049f0fd0d9",
+   "ms": 6514,
+   "usage": {
+    "input": 8623,
+    "output": 428,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 6,
+   "requestId": "8435138d-59bd-4444-a664-b36fd9f110bc",
+   "ms": 7111,
+   "usage": {
+    "input": 4654,
+    "output": 462,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 78010,
+   "speaker": "chantastic",
+   "old": "reactsuspend.com for",
+   "new": "reactsuspense.com for",
+   "source": "notes",
+   "reason": "The notes give the course URL as reactsuspense.com.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 186,
+   "replaced": [
+    "reactsuspend.com",
+    "for"
+   ],
+   "tokens": [
+    "reactsuspense.com",
+    "for"
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. This week we chat with Michael Jackson of React Training and learn everything we need to know about React Router v6. What's in store and how to update. Are you working on a React Native app? How's it going? Are you in over your head? Infinite Red can help. They've helped hundreds of companies just like yours build beautiful, functional mobile They're not just experts in React Native, they're contributing to core, maybe built a feature you're using right now experts in React Native. They've taught tens of thousands of developers through open source and their annual React Native conference, Chain React. As a listener of this show, you can get 2 free tickets to Chain React in 2021 when you start or refer a new project. Visit reactpodcast.infinite.red to get started and build a beautiful app today. In today's episode, Michael and I talk about React Suspense, and I realized I've never told you about my React Suspense course. Shame. If you wanna learn about React Suspense but haven't known where to start, let me help you out. Visit reactsuspend.com for my gentle 1-hour introduction to React Suspense. It's not nearly as scary as I thought it would be, and I walked away with a huge sense of accomplishment after using all of the React Suspense APIs. Again, the URL is reactsuspend.com. Easy enough for my 1-hour crash course into React Suspense. Now into the show.",
+   "overCorrection": {
+    "oldWords": [
+     "reactsuspend.com"
+    ],
+    "newWords": [
+     "reactsuspense.com"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 93002,
+   "speaker": "chantastic",
+   "old": "is reactsuspend.com.",
+   "new": "is reactsuspense.com.",
+   "source": "notes",
+   "reason": "The notes give the course URL as reactsuspense.com.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 227,
+   "replaced": [
+    "is",
+    "reactsuspend.com."
+   ],
+   "tokens": [
+    "is",
+    "reactsuspense.com."
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. This week we chat with Michael Jackson of React Training and learn everything we need to know about React Router v6. What's in store and how to update. Are you working on a React Native app? How's it going? Are you in over your head? Infinite Red can help. They've helped hundreds of companies just like yours build beautiful, functional mobile They're not just experts in React Native, they're contributing to core, maybe built a feature you're using right now experts in React Native. They've taught tens of thousands of developers through open source and their annual React Native conference, Chain React. As a listener of this show, you can get 2 free tickets to Chain React in 2021 when you start or refer a new project. Visit reactpodcast.infinite.red to get started and build a beautiful app today. In today's episode, Michael and I talk about React Suspense, and I realized I've never told you about my React Suspense course. Shame. If you wanna learn about React Suspense but haven't known where to start, let me help you out. Visit reactsuspense.com for my gentle 1-hour introduction to React Suspense. It's not nearly as scary as I thought it would be, and I walked away with a huge sense of accomplishment after using all of the React Suspense APIs. Again, the URL is reactsuspend.com. Easy enough for my 1-hour crash course into React Suspense. Now into the show.",
+   "overCorrection": {
+    "oldWords": [
+     "reactsuspend.com."
+    ],
+    "newWords": [
+     "reactsuspense.com."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 47,
+   "ms": 1308537,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's file-browser CDN project is unpkg, which is pronounced 'un-package'.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 312,
+   "replaced": [
+    "Unpackage"
+   ],
+   "tokens": [
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Right. Which, um, was a very kind of groundbreaking idea at that time. I think it is a lot of, uh, I think it still kind of is in React. We said, you know what, V4 is just, just components, just elements. And a lot of people looked at that and were like, wait, you're routing with using React elements? Like you don't have a config object or something? Because usually people think about routing as like you know, you set up your Express config or your Nginx config or whatever, and you set it all up sort of ahead of time. Um, but, you know, we're building a router for React, which is a highly dynamic, stateful UI framework. And when we made our route objects actual elements in this dynamic, uh, environment, I think a lot of people, it didn't really click with them. Like, well, what does that mean? Right? But we unlocked a lot of really cool things. You can do a lot of cool things when it's dynamic, right? Like code splitting becomes so easy when everything's dynamic, right? Like if if my routes are defined as elements, then code splitting a React Router app is the exact same as code splitting any other React app. Because React apps are built out of elements. And routes are elements. So You know what I'm saying? So code splitting becomes incredibly easy, uh, taking that approach. Um, there are other things like, you know, like, like, how do I, um, you know, if, if I'm, if I'm, you know, doing a, a nested sort of routing situation, or I, or I need like, like dynamic routes to appear because I don't even know what routes are available until I get some data, you know. I mean, those, uh, so it's like I actually have a situation like that in Unpackage where you know, it's it's basically a file browser. And so if you're looking at a directory, you know, okay, here's the directories that I've got and here's the files here, but I don't really know or care how deep the directory tree goes when I'm looking at this page, right? It's only after I click on another directory and I get there that those routes even become available.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 67,
+   "ms": 1841037,
+   "speaker": "Michael Jackson",
+   "old": "useRoute.",
+   "new": "useRoutes.",
+   "source": "model-knowledge",
+   "reason": "The React Router v6 hook is useRoutes, as the next sentence confirms.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 389,
+   "replaced": [
+    "useRoute."
+   ],
+   "tokens": [
+    "useRoutes."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "process. Yeah, but, but like, and then we're like, nah, that's too hard, that's too hard, that just sucks. Like, let's- we gotta go back to the drawing board, you know. And so we were thinking about, you know, all of the existing code that's out there, all of the existing React Router code that's out there. How do we, how do we get- how do we move it forward? And so what we've got in v6 is we actually have kind of two slightly different ways to use the router. One is the, the component-based approach, the element-based approach, right? So if you've used React Router or Reach Router, you're used to seeing like these elements that are stacked and nested that are- that is essentially like your route configuration, right? And uh and we have that exact same uh usage style in React Router v6. Um we also have this like object-based routing config style. Um so previous to— uh or or you might some some people might be using this right now. We have this package called react-router-config in React Router v5. Um we are deprecating that in v6, and we're actually moving that into core. So anything that you could do with React Router Config, you can now do in React Router Core itself. And so, uh, so a RouteElement, you know, has a couple of props. A RouteElement in v6 has a path prop, an element prop. You could just, you know, and then, and then of course routes have their children, their child routes or their nested routes. So you can just give us, you know, an array of objects with those same properties, with a path prop, with an element property. Uh with the children property that is another array of more objects like that. And you could you could just make your whole you know object config if if that's how you prefer to write things. And that is kind of how some people prefer to prefer to write things, or maybe maybe they want to generate that object config from some data that they've got stored somewhere. Um you don't have to write it you know generate elements anymore. You could just generate these objects. And you could just put that route config into a hook that we have called useRoute. So what does useRoutes give you? Well, or what does it give you? You, you put in all of your routes, you say use these routes, and you get back an element that you render. And so you, you take that element, you say useRoutes, okay, this is the element that I'm supposed to render, and you render that element. And that element, um, is going to render the entire route tree all the way down.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 137,
+   "ms": 3379660,
+   "speaker": "Michael Jackson",
+   "old": "for Unpackage,",
+   "new": "for unpkg,",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN project is unpkg, misheard as 'Unpackage'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "for",
+    "Unpackage,"
+   ],
+   "tokens": [
+    "for",
+    "unpkg,"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "If you were building that app on the server like I did for Unpackage, right? So like I have this, I have this thing on Unpackage where I, if you put a trailing slash, you see an index file of the stuff, right? Um, so I do that.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 137,
+   "ms": 3382954,
+   "speaker": "Michael Jackson",
+   "old": "on Unpackage where",
+   "new": "on unpkg where",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's CDN project is unpkg, misheard as 'Unpackage'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 24,
+   "replaced": [
+    "on",
+    "Unpackage",
+    "where"
+   ],
+   "tokens": [
+    "on",
+    "unpkg",
+    "where"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "If you were building that app on the server like I did for unpkg, right? So like I have this, I have this thing on Unpackage where I, if you put a trailing slash, you see an index file of the stuff, right? Um, so I do that.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 5,
+   "segment": 189,
+   "ms": 4786870,
+   "speaker": "Michael Jackson",
+   "old": "Turser,",
+   "new": "Terser,",
+   "source": "model-knowledge",
+   "reason": "Terser is the well-known JavaScript minifier, mentioned alongside Uglify.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 166,
+   "replaced": [
+    "Turser,"
+   ],
+   "tokens": [
+    "Terser,"
+   ],
+   "segmentBefore": "Yeah, absolutely. Everything we do, that's our compiler. We're gonna use that. And, um, and so I, I, you know, thought, okay, it's time to figure out how to use this thing. And, and I noticed that Kristofer Baxter, um, he works on the AMP project at Google. They're doing a lot of really cool stuff there. Um, he, uh, he had made this plug- plugin for Rollup and Closure Compiler. So Rollup we were already using for our build. Um, they're using Rollup for building lots of stuff in AMP as well. It's an open source project. And so he had built it for them. And so, um, so I, I implemented it on both History and on React Router. And now we run all of our builds through Closure Compiler. And the, the cool thing about it is it's, it, it's by far the most advanced JavaScript compiler out there today. Like, you think, I mean, most people are using like Uglify or or Turser, which are really just minifiers. Um, Google Closure Compiler will actually like rewrite portions of your code so that it runs as quickly as it possibly can at at build time. So so for example, you might have a a loop that it would, you know, flatten out and eliminate some of the recursion, or you might have a couple of nested function calls that it reduces to really just one function call. You might have like a a constant that's defined outside of the scope of your function and you use it inside the function and Google Closure Compiler says, you know what, that lookup is more expensive than just inlining it, so I'm just gonna inline that for you. Um and you're not referencing it anywhere else, so it's not gonna break anything, right? So it can make really advanced inferences about your code and do things. So I I I really consider it a code authoring tool, um and an indispensable part of part of our workflow and And so we're using that um with Rollup. And then um Rollup is another, you know, hats off to to Rich Harris uh and other, uh several other people who've been contributing on that project. But it is absolutely another indispensable tool. Um and I want everything else that we do to be built using Rollup. So Rollup and Closure Compiler, because um so we've got a lot of different builds of the router. We've got, uh, you know, obviously a regular JavaScript modules build for anybody who's using JavaScript modules, um, but then we also have, uh, pre-built development and production JavaScript modules builds for people who are using script type module, um, and that's using Jason Miller's awesome Babel preset modules. Um, so typically this thing that Babel does, uh, when you're compiling um using preset-env is it'll compile all of your JavaScript down to ES5, um, before it does any other transformations on the code. And what that means is you end up, you know, losing some of the really cool things that you can do in, in modern versions of JavaScript, things like destructuring, right? Um, and so, uh, so what Jason Miller did was he made this thing called preset modules, which basically means you don't- you're not compiling all the way down to ES5 anymore. You're just going to compile the various things that the browsers and that the, that the modern browsers need, you know, for the, the quirks for the different modern browsers. Um, and it really does save you quite a few bytes. And if you're serving, you know, say you're loading scripts from Unpackage or something, you're using script type equals module, you know, every byte counts. So we build- so we have builds for those, uh, as well for script type equals module. We have builds for um UMD, obviously, so if you're still using CommonJS or, you know, some early version of webpack or whatever, you're gonna get those. And then we have a Node entry point uh that will just serve up one of the UMD builds in case you're in Node. So we have quite a few builds of all of the different libraries. So so there's 3 packages: there's react-router, react-router-dom, react-router-native, plus the history package. So we have lots of builds of lots of libraries. And the thing that I love about Rollup is I can just plug in all of those builds at one time, and I can say either build them all,",
+   "overCorrection": {
+    "oldWords": [
+     "Turser,"
+    ],
+    "newWords": [
+     "Terser,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 5,
+   "segment": 189,
+   "ms": 4936007,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage",
+   "new": "unpkg",
+   "source": "model-knowledge",
+   "reason": "The CDN for loading npm scripts is called unpkg.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 611,
+   "replaced": [
+    "Unpackage"
+   ],
+   "tokens": [
+    "unpkg"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, absolutely. Everything we do, that's our compiler. We're gonna use that. And, um, and so I, I, you know, thought, okay, it's time to figure out how to use this thing. And, and I noticed that Kristofer Baxter, um, he works on the AMP project at Google. They're doing a lot of really cool stuff there. Um, he, uh, he had made this plug- plugin for Rollup and Closure Compiler. So Rollup we were already using for our build. Um, they're using Rollup for building lots of stuff in AMP as well. It's an open source project. And so he had built it for them. And so, um, so I, I implemented it on both History and on React Router. And now we run all of our builds through Closure Compiler. And the, the cool thing about it is it's, it, it's by far the most advanced JavaScript compiler out there today. Like, you think, I mean, most people are using like Uglify or or Terser, which are really just minifiers. Um, Google Closure Compiler will actually like rewrite portions of your code so that it runs as quickly as it possibly can at at build time. So so for example, you might have a a loop that it would, you know, flatten out and eliminate some of the recursion, or you might have a couple of nested function calls that it reduces to really just one function call. You might have like a a constant that's defined outside of the scope of your function and you use it inside the function and Google Closure Compiler says, you know what, that lookup is more expensive than just inlining it, so I'm just gonna inline that for you. Um and you're not referencing it anywhere else, so it's not gonna break anything, right? So it can make really advanced inferences about your code and do things. So I I I really consider it a code authoring tool, um and an indispensable part of part of our workflow and And so we're using that um with Rollup. And then um Rollup is another, you know, hats off to to Rich Harris uh and other, uh several other people who've been contributing on that project. But it is absolutely another indispensable tool. Um and I want everything else that we do to be built using Rollup. So Rollup and Closure Compiler, because um so we've got a lot of different builds of the router. We've got, uh, you know, obviously a regular JavaScript modules build for anybody who's using JavaScript modules, um, but then we also have, uh, pre-built development and production JavaScript modules builds for people who are using script type module, um, and that's using Jason Miller's awesome Babel preset modules. Um, so typically this thing that Babel does, uh, when you're compiling um using preset-env is it'll compile all of your JavaScript down to ES5, um, before it does any other transformations on the code. And what that means is you end up, you know, losing some of the really cool things that you can do in, in modern versions of JavaScript, things like destructuring, right? Um, and so, uh, so what Jason Miller did was he made this thing called preset modules, which basically means you don't- you're not compiling all the way down to ES5 anymore. You're just going to compile the various things that the browsers and that the, that the modern browsers need, you know, for the, the quirks for the different modern browsers. Um, and it really does save you quite a few bytes. And if you're serving, you know, say you're loading scripts from Unpackage or something, you're using script type equals module, you know, every byte counts. So we build- so we have builds for those, uh, as well for script type equals module. We have builds for um UMD, obviously, so if you're still using CommonJS or, you know, some early version of webpack or whatever, you're gonna get those. And then we have a Node entry point uh that will just serve up one of the UMD builds in case you're in Node. So we have quite a few builds of all of the different libraries. So so there's 3 packages: there's react-router, react-router-dom, react-router-native, plus the history package. So we have lots of builds of lots of libraries. And the thing that I love about Rollup is I can just plug in all of those builds at one time, and I can say either build them all,",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 4,
+   "segment": 163,
+   "ms": 4153710,
+   "speaker": "Michael Jackson",
+   "old": "reach router",
+   "new": "Reach Router",
+   "source": "notes",
+   "reason": "Library name Reach Router, listed in notes as reach-router; fixing casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 6,
+   "segment": 226,
+   "ms": 5421370,
+   "speaker": "chantastic",
+   "old": "react podcast.com.",
+   "new": "reactpodcast.com.",
+   "source": "notes",
+   "reason": "The domain was split into two words by the recogniser.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "28d51b04ac",
+   "segment": 33,
+   "ms": 715528,
+   "time": "00:11:55",
+   "speaker": "Michael Jackson",
+   "words": "use blocker",
+   "note": "May be the useBlocker hook name; check whether it should be written as one identifier.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "eed7912e4f",
+   "segment": 76,
+   "ms": 2136810,
+   "time": "00:35:36",
+   "speaker": "chantastic",
+   "words": "golden ⟦renders⟧ ⟦you⟧ fetch",
+   "note": "Likely \"render-as-you-fetch\", but fixing it would change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "22f1ac4b52",
+   "segment": 111,
+   "ms": 2855257,
+   "time": "00:47:35",
+   "speaker": "Michael Jackson",
+   "words": "Bob, but how",
+   "note": "Possibly a misheard 'but, but how'; unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "79089d2d9a",
+   "segment": 141,
+   "ms": 3439629,
+   "time": "00:57:19",
+   "speaker": "Michael Jackson",
+   "words": "linkTo",
+   "note": "Possibly 'Link to' (the Link component's 'to' prop); low-confidence token, left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ee246b1261",
+   "segment": 188,
+   "ms": 4732670,
+   "time": "01:18:52",
+   "speaker": "chantastic",
+   "words": "Everything, draw your line.",
+   "note": "Low-confidence phrase that makes little sense; the intended words are unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1b28960391",
+   "segment": 226,
+   "ms": 5423868,
+   "time": "01:30:23",
+   "speaker": "chantastic",
+   "words": "Divine links",
+   "note": "Likely \"To find links\", but fixing it needs a different word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "60f301c6e5",
+   "segment": 226,
+   "ms": 5455483,
+   "time": "01:30:55",
+   "speaker": "chantastic",
+   "words": "Michael Delport",
+   "note": "The editor's name is low-confidence; check whether it is \"Mike Delport\".",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:26:58.353Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

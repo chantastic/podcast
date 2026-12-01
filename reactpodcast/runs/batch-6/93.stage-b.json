@@ -1,0 +1,510 @@
+{
+ "stage": "B",
+ "slug": "93",
+ "version": 1,
+ "stageA": {
+  "providerId": "186030fd-3253-4fb7-a9c9-04a693a361ed",
+  "fingerprint": "f84af3af0ad0251b364e6af877bb936e8f64632a9feef6e81f125589d371dd07",
+  "r2": "reactpodcast/transcripts/versions/93/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "4e89954a5fcb36e2733e6e6a55a371192cb0d5aa5e0fb586aa22f9b3c8e9e3a5",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Domitrius Clark",
+  "Cloudinary",
+  "Reactadelphia",
+  "Sarah Wylie",
+  "Ryan Harris",
+  "Dorlorian Dickson",
+  "Cody Casey",
+  "Zak Butcher",
+  "Ali Spittel",
+  "Kent C. Dodds",
+  "Jason Lengstorf",
+  "Unemployment",
+  "Party Corgi Network",
+  "Chris Biscardi",
+  "CodeNewbie",
+  "Saron Yitbarek",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 93: Domitrius Clark on Building Community and Surviving Code Bootcamp\n\nEpisode notes:\nDomitrius Clark joins us to drop some good nuggets on building community.\nWe talk about his meetup Reactadelphia, tips for finding the best Code Bootcamps, and how to supercharge your career after graduation — using all the corniest career advice.\nFeaturing\nDomitrius Clark — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nChance the Dev podcast\nDomitrius’ Egghead profile\nCloudinary — efficiently manage, optimize, and deliver images, videos and other media across every device and channel\nReactadelphia\nSarah Wylie\nRyan Harris\nDorlorian Dickson\nCody Casey\nZak Butcher\nAli Spittel\nKent C. Dodds\nJason Lengstorf\ncalendly — schedule meetings without the back-and-forth emails\nUnemployment by chantastic\nWrite Fewer Tests! From Automation to Autogeneration - David Khourshid - React Rally 2019\nParty Corgi Network\nChris Biscardi\nCodeNewbie — the most supportive community of programmers\nand people learning to code\nSaron Yitbarek\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nDomitrius Clark joins us to drop some good nuggets on building community.\nWe talk about his meetup Reactadelphia, tips for finding the best Code Bootcamps, and how to supercharge your career after graduation — using all the corniest career advice.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 25646,
+  "outputTokens": 2570,
+  "usd": 0.154,
+  "basis": "observed (50 runs)"
+ },
+ "usage": {
+  "input": 35347,
+  "output": 2384,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1891,
+ "runMs": 40561,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "99a792c1-5d6d-4fcb-950a-dcae46a93f85",
+   "ms": 7805,
+   "usage": {
+    "input": 8738,
+    "output": 581,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "f09b5c60-b25a-463a-b029-4f0690425ee5",
+   "ms": 5781,
+   "usage": {
+    "input": 8748,
+    "output": 389,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "4ab26961-2cf9-4317-b15a-180a62a53e51",
+   "ms": 8823,
+   "usage": {
+    "input": 9466,
+    "output": 661,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "8e436f38-4e48-46b5-b593-9df50b794c06",
+   "ms": 12445,
+   "usage": {
+    "input": 8395,
+    "output": 753,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 79240,
+   "speaker": "chantastic",
+   "old": "Demetrius,",
+   "new": "Domitrius,",
+   "source": "seed",
+   "reason": "The guest's name is spelled Domitrius Clark.",
+   "confidence": 0.95,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 180,
+   "replaced": [
+    "Demetrius,"
+   ],
+   "tokens": [
+    "Domitrius,"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week on React Podcast, Domitrius Clark joins us to drop some good nuggets on building community. We talk about his meetup, Reactadelphia, tips for finding the best code schools, and how to supercharge your career after graduation using all the corniest career advice. If you're starting to build your network and want to avoid the LinkedIn nonsense, this is a great episode for you. First, a quick word from our sponsor, Infinite Red. If you're building a React or React Native app and you're feeling stuck, check out the folks at Infinite Red. They'll dive into your app, get you out of the muck and back into a groove. They've helped hundreds of companies like yours build beautiful, functional web and mobile apps, and they teach you as you build together. They've taught tens of thousands of developers through their open source and annual React Native conference, Chain React. Get 2 tickets to Chain React in 2021 for referring or starting a new project. Visit reactpodcast.infinite.red and build a beautiful, functional app today. Demetrius, welcome to React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "Demetrius,"
+    ],
+    "newWords": [
+     "Domitrius,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 2110,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase as chantastic.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week on React Podcast, Domitrius Clark joins us to drop some good nuggets on building community. We talk about his meetup, Reactadelphia, tips for finding the best code schools, and how to supercharge your career after graduation using all the corniest career advice. If you're starting to build your network and want to avoid the LinkedIn nonsense, this is a great episode for you. First, a quick word from our sponsor, Infinite Red. If you're building a React or React Native app and you're feeling stuck, check out the folks at Infinite Red. They'll dive into your app, get you out of the muck and back into a groove. They've helped hundreds of companies like yours build beautiful, functional web and mobile apps, and they teach you as you build together. They've taught tens of thousands of developers through their open source and annual React Native conference, Chain React. Get 2 tickets to Chain React in 2021 for referring or starting a new project. Visit reactpodcast.infinite.red and build a beautiful, functional app today. Domitrius, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 258948,
+   "speaker": "Domitrius Clark",
+   "old": "Delorian.",
+   "new": "Dorlorian.",
+   "source": "seed",
+   "reason": "The co-organizer is Dorlorian Dickson, listed alongside Ryan, Cody, Sarah and Zak.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 299,
+   "replaced": [
+    "Delorian."
+   ],
+   "tokens": [
+    "Dorlorian."
+   ],
+   "segmentBefore": "Um, so just transitioned out of like mainly UI roles for the past few years. Doing a lot of React, uh a lot of my time is spent within GraphQL within my side projects. So that's where you'll kind of see me and and and a lot of people who do know me know me from a lot of my Apollo stuff and and just kind of trying to preach the gospel of GraphQL outwardly. Other than that though, uh I run a meetup called Reactadelphia. We've been around for about a year now. We were previously uh RQ React and had rebranded to Reactadelphia over the last year. That's been absolutely amazing. Uh the really cool thing that we do there is not only do we have our in-person, usually, uh we also stream and uh allow for different speakers from all around the world. We do remote speakers, we stream it live to Twitch, we cut it up into YouTube videos, and we we present the talks that way. So now we kind of have built this kind of bridge and between the communities that are online and within Philly. A big thing for me when I started doing Reactadelphia was kind of uplifting the Philly tech scene and showing how much talent is inside of Philly and also uplifting the people around me that are looking for jobs, looking for ways to break in. And you know, I think for me, community has always been that way. So I've always kind of strived to build communities around that idea. And I tell you right now, if it weren't for my co-organizers being as great as they are, we we would be nowhere today. So Shout out to them, shout out to Ryan, Cody, Sarah, Zak, and Delorian. They have actually been my full support system in making it happen. So just finding a good community to surround yourself with has been a lot of my traction and goal throughout the last few years of my career.",
+   "overCorrection": {
+    "oldWords": [
+     "Delorian."
+    ],
+    "newWords": [
+     "Dorlorian."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 89,
+   "ms": 1571443,
+   "speaker": "Domitrius Clark",
+   "old": "Reuben",
+   "new": "Ruben",
+   "source": "model-knowledge",
+   "reason": "Career Karma's co-founder is spelled Ruben Harris.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "Reuben"
+   ],
+   "tokens": [
+    "Ruben"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "But, uh, run by a guy named Reuben Harris. Um, I had- so long story short, when I graduated my boot camp, I spent 3 months looking for a job, failed look- finding a job, and ended up actually making a startup for about 9 months. So I ran a startup for 9 months. Basically, long story short, we were the career outcomes that bootcamps are supposed to offer you. That's what we wanted to do. We wanted to be a source you could trust to find you your job, to make sure that you're- you know, another thing is not a lot of bootcamps do CS fundamentals. We had- my partner Sean Bullock had a full curriculum of algorithms and data structures that he was actually teaching in a brick-and-mortar location. And wanted to take it online. So me and him had started building into that, but we had had a very early call with the founders of Career Karma because they were looking to do something very similar. We had fallen off, we didn't end up pursuing it. They're doing a fantastic job. They really help you vet bootcamps, they help you talk to other students who have gone to those bootcamps. And so that that was actually how the the company had gotten started when So to to your point of what what would what should someone do when they get out and they don't really know where to start, um as much as it's you know maybe scary to do something like this, I I created a Slack channel because so what they do at bootcamps is they offer you a alumni channel, right? So the the alumni channel is supposed to be your support system of other people who have gone through the same thing that you've gone through, successfully, obviously, successfully gone through it or or are are still trying to. And I was like, why would I only want to talk to people from the experience I went through? They're gonna say basically a lot of the same stuff that I went through.",
+   "overCorrection": {
+    "oldWords": [
+     "Reuben"
+    ],
+    "newWords": [
+     "Ruben"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 121,
+   "ms": 2199175,
+   "speaker": "Domitrius Clark",
+   "old": "Demetrius,",
+   "new": "Domitrius,",
+   "source": "seed",
+   "reason": "Speaker's own name is spelled Domitrius.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 159,
+   "replaced": [
+    "Demetrius,"
+   ],
+   "tokens": [
+    "Domitrius,"
+   ],
+   "segmentBefore": "That's really good. Um, so honestly, I think one of the biggest barriers that a lot of people have to get over is is kind of what we were just talking about, which is that like you get so afraid that the when you ask a question, like you're being a bother or you know you're not gonna get an answer. So what's the point in trying like. That right there, that whole, what's the point in trying because I'm probably not gonna get an answer, like, that needs to be the first thing you erase out of your mind. Like, once you- and and and it's because, like, let's be honest, like, okay, I know I'm outgoing and I'm I'm more than willing to put that aside for a second and totally empathize with the fact that not many people are going to run up to somebody in the middle of a meetup and be like, hi, I'm Demetrius, right? That's fine. I'm okay with that. But what what needs to happen is that that barrier that you you're barreling yourself. You're putting that wall up yourself by saying that you are- that you're not gonna get an answer, so why, why not even try? Just do it. Just, just reach out. Be, be involved in some conversation with somebody. Talk to that person in your city that, that you think is just so beyond helping you. Like, reach out to them. Like, you know, that was where I started. So, so in the beginning, you know, as much as I am outgoing, I had no idea what I was even asking of people. I- I- because like I said, like, I didn't know the tech landscape, so I really just- I was just asking people honestly up front, like, what do you think is important for me to know? What do you think is important for somebody without a college degree? Like, nowadays it's more accepted, which is freaking awesome. Like, the fact that being a boot camp graduate isn't taboo anymore is like- it makes my heart fly because 3 years ago plus, that was not the case. Nobody, nobody was hiring bootcamp graduates. You were, you were still stuck. And that was hard. Like, I still know people who graduated around my time or cohorts after me who were having- who, who took- it took so long for the, the, the tech industry to come around to the idea of hiring bootcamp grads that they got stuck in the middle. And that's, that's like a very serious thing that has happened. And I think it's really shitty because nowadays, like, I, I had just worked, uh, my last job in a company at Comcast, and like 4 or 5 of my co-workers were boot camp graduates. First of all, they were like 3-month graduates who literally just got out and got a job. I'm sitting there looking at them, I'm like, damn, it took me a year to get a job. Like, yeah, yeah, I must suck. Like, you know, um, but to, to, to kind of reverse back to what you were saying, like, I knew my tech skills just weren't enough at the at the time. And that's something you have to come to terms with, like, you know, and and dude, like, they still feel like I'm learning every day. Like, I still get stumped on— like, right now I'm learning Next.js, right? And and and that's something that I'm just trying to pick up. And I still get stumped on things that I'm like, oh wow, like, it just took me a day and a half to figure out this one thing. Like, it happens all the time. So, like, don't get me wrong, like, that that is for sure a thing. Um, but for me, grow- so growing up I think a little bit about my background that comes into this is I've always built communities. Like I was a big- I'm a huge gamer. A huge gamer. You know, so I've always been a-",
+   "overCorrection": {
+    "oldWords": [
+     "Demetrius,"
+    ],
+    "newWords": [
+     "Domitrius,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 125,
+   "ms": 2425570,
+   "speaker": "Domitrius Clark",
+   "old": "Demetrius,",
+   "new": "Domitrius,",
+   "source": "seed",
+   "reason": "Speaker's name is spelled Domitrius.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 282,
+   "replaced": [
+    "Demetrius,"
+   ],
+   "tokens": [
+    "Domitrius,"
+   ],
+   "segmentBefore": "Yeah, that's serious. Don't mind the little like rip in the one side right there. Don't worry about that. Um, but so I had actually started building gaming communities throughout my whole life. So like that was a thing that I had already been doing. So I I kind of understood the idea of community and and and getting involved. So I knew like the only way that I was getting a job is if somebody knew who I was. And that's, I think, an important piece that may not be talked about. Like, it's it's not so much about finding that one person who's gonna give you a chance. It's finding that one person who's gonna give you a chance who's gonna introduce you to that other person who might give you a chance. Like, like, uh, there's a guy, Liam, he was a recruiter in my industry, um, first person to believe that I was going to be something. Like, first recruiter that looked at me in the eyes and was like, if you keep doing what you're doing, dude, like, you're, you're, you're gonna go places. And nobody else had said that to me. Nobody- like, everybody else was like shutting doors on me left and right. And, and that's a hard, hard thing you have to deal with, is learning how to deal with rejection positively, or at least not negatively. Like, taking rejection in stride is something that you really have to kind of temper throughout the time of, of your, your post-boot camp experience, in my opinion. And funny enough, that that guy is somebody who I would go to a meetup and he'd be like, Demetrius, come here, you gotta meet blah blah blah, right? And like, that's that's where your power is. Your power is in knowledge of of of recognition. Uh, any type of recognition in your in your in your industry or your area like breeds recognition.",
+   "overCorrection": {
+    "oldWords": [
+     "Demetrius,"
+    ],
+    "newWords": [
+     "Domitrius,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 127,
+   "ms": 2445820,
+   "speaker": "Domitrius Clark",
+   "old": "Demetrius,",
+   "new": "Domitrius,",
+   "source": "seed",
+   "reason": "Speaker's name is spelled Domitrius.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "Demetrius,"
+   ],
+   "tokens": [
+    "Domitrius,"
+   ],
+   "segmentBefore": "So when somebody feels comfortable saying, oh, that's Demetrius, that guy is this or that, right? Or that person is this. Like, then now that, that person they just introduced you to has the power to do that same thing. And that is like- it's like a- it's like a- I almost said it's like a virus, and then I was like, that's just, just not the time.",
+   "overCorrection": {
+    "oldWords": [
+     "Demetrius,"
+    ],
+    "newWords": [
+     "Domitrius,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 97,
+   "ms": 1821332,
+   "speaker": "Domitrius Clark",
+   "old": "Purcell",
+   "new": "Porcello",
+   "source": "model-knowledge",
+   "reason": "Eve Porcello is the well-known developer educator being referenced.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 36,
+   "replaced": [
+    "Purcell"
+   ],
+   "tokens": [
+    "Porcello"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "content machine, dude. You're a content machine. You really are. Sorry to cut you off, but you need to be praised. Somebody, somebody get this man in a word. You and like Kent Content Dodds. Eve Purcell just put that on Twitter. Kent Content, you, you, it's crazy.",
+   "overCorrection": {
+    "oldWords": [
+     "Purcell"
+    ],
+    "newWords": [
+     "Porcello"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 178,
+   "ms": 3334670,
+   "speaker": "chantastic",
+   "old": "Demetrius Clark.",
+   "new": "Domitrius Clark.",
+   "source": "seed",
+   "reason": "The guest's name is spelled Domitrius Clark.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 11,
+   "replaced": [
+    "Demetrius",
+    "Clark."
+   ],
+   "tokens": [
+    "Domitrius",
+    "Clark."
+   ],
+   "segmentBefore": "This has been episode 93 of React Podcast with Chantastic and Demetrius Clark. Find the people and projects mentioned in this episode at reactpodcast.com/93. Thanks to our sponsor, Infinite Red. If you're stuck in a React or React Native project, tap the folks at Infinite Red for help. They'll teach you your way out of whatever problems you face. Visit reactpodcast.infinite.red to start a new project today and get 2 tickets to Chain React Con. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delpré. It was produced by Michael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": {
+    "oldWords": [
+     "Demetrius"
+    ],
+    "newWords": [
+     "Domitrius"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 163,
+   "ms": 3009530,
+   "speaker": "Domitrius Clark",
+   "old": "Code Newbie,",
+   "new": "CodeNewbie,",
+   "source": "seed",
+   "reason": "The community name is CodeNewbie, which the recogniser split into two words.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 11,
+   "replaced": [
+    "Code",
+    "Newbie,"
+   ],
+   "tokens": [
+    "CodeNewbie,"
+   ],
+   "segmentBefore": "that's another one of those pushes. So like, oh, I exact- Code Newbie, like It's first of all, it's insane how these like hashtag communities have built into these huge brand communities, like, you know, like #100DaysOfCode and things like that. Like, it's so— it's been— that was something that my first job I had really discussed with my, my founders. I was like, look, like, get involved in Twitter as a company and start to help people. Like, that is what you need to do. That is the way that you're gonna, you're gonna find success in what you want. That's the way that other people are going to help. Like we had we had been one of the first companies in Philly uh that were small that we brought on 3 boot camp graduates uh as apprentices. And part-time, we would bring them in, work on projects together, stuff like that. And that was one of the things that we had used very heavily in the beginning was those hashtag communities of #CodeNewbie, of #100DaysOfCode, and and things of that nature. It's so insane to be where we are now and see see them getting picked up by like dev.to and like",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 171,
+   "ms": 3217670,
+   "speaker": "Domitrius Clark",
+   "old": "@DemetriusClark",
+   "new": "@DomitriusClark",
+   "source": "notes",
+   "reason": "The Twitter handle is built from the guest's name, which is spelled Domitrius Clark.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "ceea1ce0ee",
+   "segment": 4,
+   "ms": 101720,
+   "time": "00:01:41",
+   "speaker": "chantastic",
+   "words": "geography nuggets",
+   "note": "Possibly misheard; the intended word is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8250aab86e",
+   "segment": 31,
+   "ms": 619371,
+   "time": "00:10:19",
+   "speaker": "Domitrius Clark",
+   "words": "working very harshly",
+   "note": "Likely 'closely', but the word is not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cf02e75615",
+   "segment": 67,
+   "ms": 1146574,
+   "time": "00:19:06",
+   "speaker": "Domitrius Clark",
+   "words": "NYCD.",
+   "note": "Possibly the bootcamp NYCDA (New York Code + Design Academy), which had a Philadelphia campus; verify the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "80af52a94e",
+   "segment": 89,
+   "ms": 1604694,
+   "time": "00:26:44",
+   "speaker": "Domitrius Clark",
+   "words": "Sean Bullock",
+   "note": "The startup partner's name is low-confidence and not in the notes; verify the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6e1ae30f73",
+   "segment": 143,
+   "ms": 2557023,
+   "time": "00:42:37",
+   "speaker": "Domitrius Clark",
+   "words": "Red Queen,",
+   "note": "Company name of first job is uncertain and low-confidence; verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ac13d5267b",
+   "segment": 178,
+   "ms": 3330640,
+   "time": "00:55:30",
+   "speaker": "chantastic",
+   "words": "Mikael Delpré. ... Michael Delport",
+   "note": "The editor/producer name is recognised inconsistently and is not in the seeds; check the correct spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0325138859",
+   "segment": 171,
+   "ms": 3224200,
+   "time": "00:53:44",
+   "speaker": "Domitrius Clark",
+   "words": "@DemetriusClark",
+   "note": "Confirm the exact Twitter handle and its casing.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:17:57.925Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

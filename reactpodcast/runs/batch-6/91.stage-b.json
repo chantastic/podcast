@@ -1,0 +1,240 @@
+{
+ "stage": "B",
+ "slug": "91",
+ "version": 1,
+ "stageA": {
+  "providerId": "97aa1319-0250-466e-bb21-c4b4aa4b0a96",
+  "fingerprint": "217c84919b56ef28ed69a601c384528cc126bf3f55568768c66b58bb673376ee",
+  "r2": "reactpodcast/transcripts/versions/91/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "aea055bf720e4781064a78eb388e01c2000579cce922ddbb08021b69a19ced27",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Dominic Nguyen",
+  "Storybook",
+  "Jest Snapshot Testing",
+  "Kurt Kemple",
+  "BackstopJS",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 91: Dominic Nguyen on Chromatic and Visual Regression Testing\n\nEpisode notes:\nDominic Nguyen joins us to talk about visual regression testing for design systems with chromatic — the important differences between snapshot testing and visual testing, why the component construct was the missing piece, and how chromatic gives teams confidence.\nChromatic’s free plan will be hitting shelfves next week.\nWe are ahead of it by just a few days.\nBut if you want to try it out today ,\nStart a 30-day trial and switch to the new, free plan next week.\nFeaturing\nDominic Nguyen — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nchromatic — Twitter , Website , Blog\nchroma — We build tools to help frontend developers build, test, and share UI components\nStorybook — An open source tool for developing UI components in isolation for React, Vue, and Angular\nWriting Stories in Storybook\natomic design by Brad Frost\nJest Snapshot Testing\nKurt Kemple\nBackstopJS\nchromatic 2.0 beta\nprettier\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nDominic Nguyen joins us to talk about visual regression testing for design systems with chromatic — the important differences between snapshot testing and visual testing, why the component construct was the missing piece, and how chromatic gives teams confidence.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 26104,
+  "outputTokens": 2619,
+  "usd": 0.1568,
+  "basis": "observed (52 runs)"
+ },
+ "usage": {
+  "input": 35513,
+  "output": 1228,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1666,
+ "runMs": 28378,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "4c030e05-c3e2-4db6-a618-8adb4493f21e",
+   "ms": 7910,
+   "usage": {
+    "input": 7521,
+    "output": 525,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "00459596-aafd-4c2e-af7d-8e93e0e2178d",
+   "ms": 4173,
+   "usage": {
+    "input": 8123,
+    "output": 225,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "92ca93dd-c368-45bd-8a79-7e7f4f53a6de",
+   "ms": 3855,
+   "usage": {
+    "input": 8446,
+    "output": 225,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "13a5ebd7-a1a1-4373-9813-b1e5a4b483de",
+   "ms": 2329,
+   "usage": {
+    "input": 8096,
+    "output": 69,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "19693c91-9826-46c9-bc0a-f1b1ff0cd02d",
+   "ms": 3865,
+   "usage": {
+    "input": 3327,
+    "output": 184,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 29,
+   "ms": 688003,
+   "speaker": "Dominic Nguyen",
+   "old": "Brad Foss,",
+   "new": "Brad Frost,",
+   "source": "notes",
+   "reason": "Speaker refers to Brad Frost, author of atomic design, listed in the notes.",
+   "confidence": 0.92,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 3,
+   "replaced": [
+    "Brad",
+    "Foss,"
+   ],
+   "tokens": [
+    "Brad",
+    "Frost,"
+   ],
+   "segmentBefore": "You bring up Brad Foss, but, uh, yeah, what he wrote a blog post a couple months ago that really describes how he uses Storybook and he uses Storybook in the same way that, that I just described. He's like, hey, I'm building these atomic components, but I'm also building, um, composite components and then, or uh using his terminology, like the molecules, the organisms, and, and the pages as well. So he's on, he's actually on the Storybook website as like, you know, testimonial for like someone cool that uses Storybook and, and is innovating in that way.",
+   "overCorrection": {
+    "oldWords": [
+     "Foss,"
+    ],
+    "newWords": [
+     "Frost,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 62102,
+   "speaker": "chantastic",
+   "old": "reactpodcast.infinitered.com",
+   "new": "reactpodcast.infinite.red",
+   "source": "notes",
+   "reason": "The sponsor URL in the episode notes is reactpodcast.infinite.red.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 153,
+   "replaced": [
+    "reactpodcast.infinitered.com"
+   ],
+   "tokens": [
+    "reactpodcast.infinite.red"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week we sit down with Dominic Nguyen and talk about visual regression testing for design systems with Chromatic. The important differences between snapshot testing and visual testing, why components were the missing piece, and how Chromatic can give your team confidence. First, a quick word from today's sponsor, Infinite Red. If you're building a React React or React Native app and you're feeling stuck, check out Infinite Red. They'll dive into your React or React Native project with a ton of industry knowledge and expertise and help you get out from behind whatever's blocking you. They have a unique approach where they teach you as you build together. They've taught tens of thousands of developers through open source and their annual React Native conference, Chain React. React Podcast listeners get 2 free tickets to Chain React in 2021 for referring or starting a new project. Visit reactpodcast.infinitered.com Infinite Red and build a beautiful, functional app today. Dominic, welcome to React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "reactpodcast.infinitered.com"
+    ],
+    "newWords": [
+     "reactpodcast.infinite.red"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "4fbdfa55f9",
+   "segment": 0,
+   "ms": 31487,
+   "time": "00:00:31",
+   "speaker": "chantastic",
+   "words": "React React or",
+   "note": "Low-confidence repeated word; possibly a stutter or a misrecognition.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "32d8c2fe72",
+   "segment": 49,
+   "ms": 1211334,
+   "time": "00:20:11",
+   "speaker": "Dominic Nguyen",
+   "words": "Backstop",
+   "note": "This may be BackstopJS from the seed list, but the speaker probably said just \"Backstop\", so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4f4bf4441a",
+   "segment": 80,
+   "ms": 2120300,
+   "time": "00:35:20",
+   "speaker": "chantastic",
+   "words": "Purline",
+   "note": "Low-confidence word; likely 'inline' or 'per-line' comments in GitHub, but unclear which.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9081f067f2",
+   "segment": 123,
+   "ms": 3255064,
+   "time": "00:54:15",
+   "speaker": "Dominic Nguyen",
+   "words": "some ascent,",
+   "note": "Possibly misheard; context unclear (maybe 'some ascent' vs 'some variant').",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:20:03.552Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

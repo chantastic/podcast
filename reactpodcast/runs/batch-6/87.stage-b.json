@@ -1,0 +1,411 @@
+{
+ "stage": "B",
+ "slug": "87",
+ "version": 1,
+ "stageA": {
+  "providerId": "a5ad46d5-c722-474f-8ac7-0ea77d6b7ccc",
+  "fingerprint": "0508fbd729ec82a83e86fa02e6bd30578e129f6affdf3960c01377278c0293d3",
+  "r2": "reactpodcast/transcripts/versions/87/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "3dbd9b7ff9d16f9c2b17596675d4c0ca377751ae6327ea7eb03c0527f5aac8c6",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Chris Biscardi",
+  "Gatsby",
+  "Wordpress",
+  "MDX",
+  "Slate",
+  "Netlify Functions",
+  "AWS Lambda",
+  "Joel Hooks",
+  "Maggie Appleton",
+  "Composable Gatsby Themes",
+  "Toast",
+  "JamStack",
+  "Service Worker API",
+  "NextJS",
+  "Snowpack",
+  "Rome",
+  "Rust",
+  "Rails",
+  "Babel",
+  "Sebastian McKenzie",
+  "Henry Zhu",
+  "GraphQL",
+  "RedwoodJS",
+  "gRPC",
+  "Azure",
+  "AWS Snowmobile",
+  "Refactoring UI",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 87: Chris Biscardi on a Post-Webpack Web Development\n\nEpisode notes:\nChris Biscardi and I talk about using the platform — what happened in the browser while we were webpacking all-the-things-in-js.\nWe talk about the future of JavaScript meta frameworks, a return to Rails, serverless provider lock-in, and the value of content creation in an economic downturn.\nFeaturing\nChris Biscardi — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nGatsby — build blazing fast websites and apps\nWordpress\nMDX — Markdown for the component era\nSlate — A customizable framework for building rich text editors\nNetlify Functions\nAWS Lambda\nParty Corgi Tank Top\nJoel Hooks on Twitter\nillustrated.dev — Illastrated Explanations & Notes by Maggie Appleton\n86: Maggie Appleton on the Power of Mental Models — last week’s episode with Maggie on illustrated.dev and the power of cognative metaphors\nComposable Gatsby Themes course on egghead\nBuild an App with React Suspense course on egghead\nShipping Sector, Toast, and more — Chris’ introduction post on removing Gatsby from his personal site\nsector on Twitter\nToast on GitHub\nJamStack\nwebpack\nrollup.js\nService Worker API\nNextJS\nSnowpack — Build web applications with less tooling and 10x faster iteration\nbabel-plugin-preval\nSVG use with External Referenc, Take 2 on CSS-TRICKS\nRome — an experimental JavaScript toolchain by the creator of Babel. A compiler,\nlinter, formatter, bundler, testing framework and more\nRust — A language empowering everyone to build reliable and efficient software\nRails — everything you need to build fantastic applications\nBabel — created by Sebastian McKenzie and maintained by Henry Zhu\nRails Resource verbage\nGraphQL — A query language for your API\nRedwoodJS — Bringing full-stack to the JAMstack\ngRPC on Wikipedia\nAzure — more than 100 services to build, deploy, and manage applications—in the cloud, on-premises, and at the edge\nAWS Snowmobile — Migrate or transport exabyte-scale data sets into and out of AWS\n#staythefuckhome on Twitter\nRefactoring UI — Learn how to design awesome UIs by yourself using specific tactics explained from a developer’s point-of-view\nfreeCodeCamp post COVID-19 on Twitter\n“be an investment, not an expense 💰” — Amy Hoy on Twitter\n:party-corgi: chat on Discord\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nChris Biscardi and I talk about using the platform — what happened in the browser while we were webpacking all-the-things-in-js.\nWe talk about the future of JavaScript meta frameworks, a return to Rails, serverless provider lock-in, and the value of content creation in an economic downturn.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 26356,
+  "outputTokens": 2579,
+  "usd": 0.157,
+  "basis": "observed (56 runs)"
+ },
+ "usage": {
+  "input": 36880,
+  "output": 2413,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1958,
+ "runMs": 40755,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "424b90d9-183f-43b4-a783-034382e5ccbb",
+   "ms": 10515,
+   "usage": {
+    "input": 8726,
+    "output": 763,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 4
+  },
+  {
+   "chunk": 1,
+   "requestId": "a84099f5-ab89-4428-a35b-b980c59b8d84",
+   "ms": 7550,
+   "usage": {
+    "input": 9930,
+    "output": 466,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "0af7ec33-5944-4fef-b89a-dd14599a2256",
+   "ms": 7101,
+   "usage": {
+    "input": 9583,
+    "output": 473,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "b5dda15a-af3b-406e-a511-fd84112a31c7",
+   "ms": 9483,
+   "usage": {
+    "input": 8641,
+    "output": 711,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 15,
+   "ms": 363190,
+   "speaker": "Chris Biscardi",
+   "old": "Sektah",
+   "new": "Sector",
+   "source": "notes",
+   "reason": "The speaker's editor tool is named Sector, as he says in segment 9 and the notes confirm.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 43,
+   "replaced": [
+    "Sektah"
+   ],
+   "tokens": [
+    "Sector"
+   ],
+   "segmentBefore": "Like sort of break. The data integrity is there. So, I can't force anybody to lose anything. Which is the most important part. Uh, and it works. So, yeah, I'm super excited about that. I think that the editor that I built for Sektah will eventually make it into the MDX core like open source repo.",
+   "overCorrection": {
+    "oldWords": [
+     "Sektah"
+    ],
+    "newWords": [
+     "Sector"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 75,
+   "ms": 1278940,
+   "speaker": "Chris Biscardi",
+   "old": "Lodable",
+   "new": "Loadable",
+   "source": "model-knowledge",
+   "reason": "The library is Loadable Components (@loadable/component); low-confidence misspelling.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 69,
+   "replaced": [
+    "Lodable"
+   ],
+   "tokens": [
+    "Loadable"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "And like that's not a bad approach for them. That's what they've chosen to do. But it does mean that when you want to do things like code split, or dynamic imports, that you're now using Webpack's entire system, right? You have to use that if you're going to do dynamic imports. Uh and even then, you have to use like third-party polyfill library-ish kind of things like uh Lodable Component, et cetera, uh to do the prerendering that Gatsby, et cetera, do.",
+   "overCorrection": {
+    "oldWords": [
+     "Lodable"
+    ],
+    "newWords": [
+     "Loadable"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 93,
+   "ms": 1468740,
+   "speaker": "Chris Biscardi",
+   "old": "pre-val,",
+   "new": "preval,",
+   "source": "notes",
+   "reason": "The notes list babel-plugin-preval; the speaker says 'preval' elsewhere in the same discussion.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 24,
+   "replaced": [
+    "pre-val,"
+   ],
+   "tokens": [
+    "preval,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "So, what do you do with that? Like I've solved this problem by using Babel to handle that. And like Kent made Babel plugin pre-val, right? Which allows you to run like a little script that gets pulled out of the file when you compile it. And then you still get this like single file and you turn the single file into another single file and then use it.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 146,
+   "ms": 2411464,
+   "speaker": "chantastic",
+   "old": "Webpack",
+   "new": "webpack",
+   "source": "seed",
+   "reason": "Seed list uses lowercase 'webpack' casing.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 94,
+   "replaced": [
+    "Webpack"
+   ],
+   "tokens": [
+    "webpack"
+   ],
+   "segmentBefore": "Yes. We'll link that for sure. And I'm gonna watch it. I'll be like, oh, man, that was dumb. Can I cut that out retroactively? Um, so then, um, but then serverless kind of like leapfrogged it. But at the same time, there's- when you do serverless, at least right now, it feels like you're kind of beholden to your serverless provider, right? Like you're using AWS as your platform. Or you're using, uh, you know, Cloudflare as your platform, Azure, like these become your platform in the same way that like Rails or Webpack or whatever are your platform for building code. Is that kind of like a safe understanding of it?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 208,
+   "ms": 3468990,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 189,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 87 of React Podcast with Chris Biscardi. Find the people and projects mentioned in this episode at reactpodcast.com/87. Thanks to our sponsor Infinite Red. If you're hopelessly stuck in a React or React Native project, tap Infinite Red for help. They'll teach you your way out of whatever whatever problems you face. Visit reactpodcast.infinite.red to start a new project today and get 2 tickets to Chain React Conf in 2021. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 17,
+   "ms": 367971,
+   "speaker": "Chris Biscardi",
+   "old": "IA",
+   "new": "iA",
+   "source": "model-knowledge",
+   "reason": "The product iA Writer is styled with a lowercase i.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 179,
+   "ms": 2837535,
+   "speaker": "Chris Biscardi",
+   "old": "an Egghead collection",
+   "new": "an egghead collection",
+   "source": "notes",
+   "reason": "The episode notes style the platform name as lowercase 'egghead'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.6) that is under the evidence bar"
+  },
+  {
+   "chunk": 3,
+   "segment": 182,
+   "ms": 2961060,
+   "speaker": "chantastic",
+   "old": "so Egghead is",
+   "new": "so egghead is",
+   "source": "notes",
+   "reason": "The episode notes style the platform name as lowercase 'egghead'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.6) that is under the evidence bar"
+  },
+  {
+   "chunk": 3,
+   "segment": 182,
+   "ms": 2961060,
+   "speaker": "chantastic",
+   "old": "for Egghead.",
+   "new": "for egghead.",
+   "source": "notes",
+   "reason": "The episode notes style the platform name as lowercase 'egghead'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.6) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a22d8a5585",
+   "segment": 43,
+   "ms": 717201,
+   "time": "00:11:57",
+   "speaker": "Chris Biscardi",
+   "words": "I have even Eve's GraphQL illustration",
+   "note": "Possibly a person's name, such as Eve Porcello; the phrasing is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ed2018404a",
+   "segment": 46,
+   "ms": 729550,
+   "time": "00:12:09",
+   "speaker": "chantastic",
+   "words": "kind of like uh host uh themes",
+   "note": "'host' may be a misrecognition, possibly 'post-Gatsby' or 'Gatsby'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fae50842c3",
+   "segment": 39,
+   "ms": 662954,
+   "time": "00:11:02",
+   "speaker": "Chris Biscardi",
+   "words": "I'm gonna have a birthday.",
+   "note": "Garbled low-confidence crosstalk; the intended words are unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1f95819799",
+   "segment": 40,
+   "ms": 663913,
+   "time": "00:11:03",
+   "speaker": "chantastic",
+   "words": "I'm gonna have the same sport.",
+   "note": "Garbled low-confidence crosstalk; the intended words are unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "23e15cfe1a",
+   "segment": 107,
+   "ms": 1622060,
+   "time": "00:27:02",
+   "speaker": "Chris Biscardi",
+   "words": "Just use use.",
+   "note": "Low-confidence 'use.'; the speaker may have said 'Just use it.' or 'Just use the platform', echoing the previous lines.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c1b4348259",
+   "segment": 162,
+   "ms": 2559010,
+   "time": "00:42:39",
+   "speaker": "chantastic",
+   "words": "we're already logged in",
+   "note": "Context about vendor lock-in suggests 'locked in'; the word is not low-confidence, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e856d5eeaf",
+   "segment": 161,
+   "ms": 2546780,
+   "time": "00:42:26",
+   "speaker": "Chris Biscardi",
+   "words": "How do we protect 18-wheelers",
+   "note": "Possibly a different verb (e.g. 'transport'); check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1d0e332a87",
+   "segment": 208,
+   "ms": 3456160,
+   "time": "00:57:36",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Check the spelling of the editor's name; it is not in the seeds or notes.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:24:29.086Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

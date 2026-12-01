@@ -1,0 +1,254 @@
+{
+ "stage": "B",
+ "slug": "90",
+ "version": 1,
+ "stageA": {
+  "providerId": "9204013b-f1e1-4ccb-9583-f12f0326396b",
+  "fingerprint": "83a23c4357591ba1128e2a543b1b4b9aea45dfbeb571348675d5222211b2495e",
+  "r2": "reactpodcast/transcripts/versions/90/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "a359a2489bb7166249232b15a350408a3ed92a84aa9f9dccbf0c5303549f27c7",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Max Stoiber",
+  "CodeIgniter",
+  "ExpressionEngine",
+  "Classic Showcase",
+  "CoffeeScript",
+  "Jeremy Ricketts",
+  "Zach Silveira",
+  "Jed Watson",
+  "Naman Goel",
+  "Spec Network",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 90: chantastic on Faith, Family, and Finding Your Place\n\nEpisode notes:\nThis week on React Podcast our guest is… me!\nMax Stoiber takes the host seat to ask about my journey from unemployment line to React Podcaster.\nNothing is off limits. We talk faith, family, cancer, death, and finding a place in tech…\nThanks Max for dreaming up this episode and convincing me to do it.\nFeaturing\nMax Stoiber — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nWaiting for Autumn — Memories of You on YouTube — A super embarrassing song and slideshow by by early 2000's emo band\nNow I know Forever, Waiting for Autumn on SoundCloud\nMy 1998 show choir picture on Twitter\nHow to build a blog engine in 15 minutes with Ruby on Rails\nCodeIgniter — A powerful PHP framework with a very small footprint\nExpressionEngine\nClassic Showcase — My first contract design and CMS\nHot Garbage Clean Code is Dead on YouTube\nember — A framework for ambitious\nweb developers\n136: Michael Chan - React Is Not a Rails Competitor on Full Stack Radio\nThinking in React , talking about one-way data flow\nPlanning Center Services LIVE 3.0 Announcement\nCoffeeScript — A little language that compiles into JavaScript\nCustom properties: CSS variables on MDN\nBird Call Review — My first podcast with Jeremy Ricketts\nOriginal React Podcast squad\nZach Silveira\nJed Watson\nNaman Goel\nMichael Jackson — Hosted React Podcast 1-17\nSpec Network — The incredible network that produces this very show\nBriefs with Chantastic\nKids and Death\nAmbition, The Liar\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nThis week on React Podcast our guest is… me!\nMax Stoiber takes the host seat to ask about my journey from unemployment line to React Podcaster.\nNothing is off limits. We talk faith, family, cancer, death, and finding a place in tech…\nThanks Max for dreaming up this episode and convincing me to do it.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23686,
+  "outputTokens": 2352,
+  "usd": 0.1418,
+  "basis": "observed (53 runs)"
+ },
+ "usage": {
+  "input": 32023,
+  "output": 1457,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1572,
+ "runMs": 29664,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "03ae8e01-68d2-4272-84ee-661b30826167",
+   "ms": 4619,
+   "usage": {
+    "input": 7823,
+    "output": 264,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "288243e6-8649-449a-9c5b-ac6e938daaae",
+   "ms": 7462,
+   "usage": {
+    "input": 8863,
+    "output": 500,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 4
+  },
+  {
+   "chunk": 2,
+   "requestId": "ce7765cd-8833-479a-a18d-63973f437ad0",
+   "ms": 8094,
+   "usage": {
+    "input": 7918,
+    "output": 580,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "5bf3dc27-c0a5-4955-9db3-22f9f60ec7c6",
+   "ms": 3219,
+   "usage": {
+    "input": 7419,
+    "output": 113,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 2110,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase as 'chantastic'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week on React Podcast, our guest is me. I'm joined by good friend Max Stoiber, who takes the hosting seat and asks me about my journey from unemployment line to tech industry, faith and family, and how I temper ambition. Before I hand it off to Max, let me tell you about our episode sponsor, Infinite Red. If you're building a React or React Native app and you're feeling stuck, check out Infinite Red. They'll dive into your React or React Native codebase, get you out of the muck, and get you back into a groove. They've helped hundreds of companies just like yours build beautiful, functional web and mobile apps, and they teach you as you build together. They've taught tens of thousands of developers through open source and their annual React Native conference, Chained. Chain React. You can get 2 free tickets to Chain React in 2021 by referring or starting a new project. Visit reactpodcast.infinite.red and build a beautiful, functional app today.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 66,
+   "ms": 2006498,
+   "speaker": "chantastic",
+   "old": "real",
+   "new": "Rails",
+   "source": "notes",
+   "reason": "Contrasted with 'React specific' after discussing their Rails apps, so this is Rails, not 'real'.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 334,
+   "replaced": [
+    "real"
+   ],
+   "tokens": [
+    "Rails"
+   ],
+   "segmentBefore": "Oh yeah, absolutely. And like, this is like the the big challenge of like CSS is like everything is like an implicit dependency. Right. And I, I understand. And like, I, I mean, I, I talked pretty early on about like, you know, the, you know, CSS-in-JS and like how cool it was to like encapsulate all that kind of stuff in, in CSS. And like, I believe all of that for React-specific applications, right? Like if you're building a React app, like, yeah, like it totally makes sense to have all that stuff in one place. But what does that mean for people who are like transitioning apps that are you know, 5, 7, 10 years old, right? Like, do you have to just do one big rewrite, you know, or like, do you, you know, track all of the pages that aren't React yet? You know, what happens after 5 years when like React isn't the new hotness anymore and like you decide that you want to write like an Elixir app or whatever. And like, I think like all of this stuff, like, like it, it hurts me a little bit, right? Like seeing people like replace one, one thing with another without like thinking about like, well, what is that? Like, what's the 10-year plan? Right. And you know, like what's the, like what's after React and like, how do we prepare for the thing that is like, not just the trend now and the way we like building apps now, but like when we're like, when we're a shop that just does like no-code, like what does that look like? And, um, yeah, I've been thinking a lot about that and I've, I've been depending, been depending a lot on like, you know, CSS variables, CSS grid. Like once we dropped IE11, it felt like CSS was now like a reasonable platform to start putting some of those things in that actually transcends framework. Like, you know, it's not real specific, it's not React specific. Like, you know, if we built an Elixir app tomorrow, like this would- this would- these things could be pulled over and used there as well.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "bfd3679f5b",
+   "segment": 40,
+   "ms": 1268340,
+   "time": "00:21:08",
+   "speaker": "chantastic",
+   "words": "bars",
+   "note": "Low confidence; probably 'borrows', but the phrase is garbled. Check the audio before changing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ae3e071aab",
+   "segment": 50,
+   "ms": 1558990,
+   "time": "00:25:58",
+   "speaker": "chantastic",
+   "words": "2017. 13,",
+   "note": "The date conflicts with the early React timeline (around 2013). The speaker may have said '2012, 13' or similar.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "041d54d26b",
+   "segment": 24,
+   "ms": 933570,
+   "time": "00:15:33",
+   "speaker": "chantastic",
+   "words": "built for",
+   "note": "Low confidence; might be 'billed for' (invoicing clients), which fits the context of freelance work.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "49545974c3",
+   "segment": 44,
+   "ms": 1431580,
+   "time": "00:23:51",
+   "speaker": "chantastic",
+   "words": "take no donations",
+   "note": "'no' is low confidence and contradicts the meaning. It may be 'online' or a misheard filler.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3cb07e451d",
+   "segment": 86,
+   "ms": 2431640,
+   "time": "00:40:31",
+   "speaker": "chantastic",
+   "words": "and maybe a resource on",
+   "note": "Possibly 'I'm a resource on'. Unclear, so left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "549b0e9fcb",
+   "segment": 86,
+   "ms": 2432450,
+   "time": "00:40:32",
+   "speaker": "chantastic",
+   "words": "I managed to meet up",
+   "note": "Possibly 'I managed a meetup'. Not marked low-confidence, and fixing it would change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e916290416",
+   "segment": 112,
+   "ms": 3385935,
+   "time": "00:56:25",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; spelling unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6612583cd6",
+   "segment": 104,
+   "ms": 3180160,
+   "time": "00:53:00",
+   "speaker": "chantastic",
+   "words": "tangential universe",
+   "note": "Possibly 'tangential' vs 'parallel'; not low-confidence, left as is.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:21:06.232Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

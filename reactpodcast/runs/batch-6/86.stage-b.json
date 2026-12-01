@@ -1,0 +1,308 @@
+{
+ "stage": "B",
+ "slug": "86",
+ "version": 1,
+ "stageA": {
+  "providerId": "7c3dd896-1748-4f83-bf7c-addd0f98fd5a",
+  "fingerprint": "990d39c1564b5bb4a16818ac3d68c979d776316041692bec516298d1bbd6c8e6",
+  "r2": "reactpodcast/transcripts/versions/86/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "116d047cfb68e67275f017810fbd5ea0c3d51ec2004ba6b98e0297482bf2c7ba",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Maggie Appleton",
+  "Myelination",
+  "Conceptual Metaphor Theory",
+  "George Lakoff",
+  "OneLook",
+  "The Phrase Thesaurus",
+  "Online Etymology Dictionary",
+  "Draw A Box",
+  "Procreate",
+  "Adobe Illustrator",
+  "Keyboard Maestro",
+  "Joel Hooks",
+  "Henry Zhu",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 86: Maggie Appleton on the Power of Mental Models\n\nEpisode notes:\nWe learn from Maggie Appleton about mental models, conceptual metaphor theory, culture, creative thinking, drawing a box, and how it all comes together in her incredible Egghead course artwork.\nFeaturing\nMaggie Appleton — Twitter , Website\nchantastic — Twitter , GitHub , Website\nLinks\negghead\nBuild an App with React Suspense — my suspense course on egghead\niconfactory\njustjavascript.com\nState Monad in JavaScript on egghead\nDeep Work: Rules for Focused Success in a Distracting World by Cal Newport — on Myelination\nConceptual Metaphor Theory on Wikipedia\nGeorge Lakoff on Wikipedia\nCultural anthropology on Wikipedia\nSketching and Logo Creation (with Maggie Appleton) — Learn With Jason\nLanguage Tools\nOneLook\nThe Phrase Thesaurus\nOnline Etymology Dictionary\n“Yes, and…” thinking on Wikipedia\nLateral thinking on Wikipedia\nPo (provocative operation)\nLateral Thinking: Creativity Step by Step by Edward de Bono\nDraw A Box\nHigher-order component on reactpatterns.com\nHigher-order function on eloquentjavascript.net\nTools\nProcreate for iPad\nAdobe Illustrator\nKeyboard Maestro\nillustrated.dev\nJoel Hooks\nMeat Planet — The Illustrated Notes\nMaggie Appleton on Open Source as a Gift on Maintainers Anonymous with Henry Zhu\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nWe learn from Maggie Appleton about mental models, conceptual metaphor theory, culture, creative thinking, drawing a box, and how it all comes together in her incredible Egghead course artwork.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23289,
+  "outputTokens": 2279,
+  "usd": 0.1387,
+  "basis": "observed (57 runs)"
+ },
+ "usage": {
+  "input": 32469,
+  "output": 1831,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1665,
+ "runMs": 34214,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "3789a280-9f10-4b84-b892-ad519511fe5a",
+   "ms": 5165,
+   "usage": {
+    "input": 8568,
+    "output": 292,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "856cb310-8910-4752-9b90-265d8c955834",
+   "ms": 5768,
+   "usage": {
+    "input": 8362,
+    "output": 367,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "793d78d2-4623-4f9c-87a1-b9dca0804090",
+   "ms": 4587,
+   "usage": {
+    "input": 8728,
+    "output": 247,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "adbb93c2-6a4a-49b4-a905-3416b4024a05",
+   "ms": 12323,
+   "usage": {
+    "input": 6811,
+    "output": 925,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 150,
+   "ms": 2798167,
+   "speaker": "chantastic",
+   "old": "illustrator.dev.",
+   "new": "illustrated.dev.",
+   "source": "notes",
+   "reason": "Maggie's site is illustrated.dev per the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 69,
+   "replaced": [
+    "illustrator.dev."
+   ],
+   "tokens": [
+    "illustrated.dev."
+   ],
+   "segmentBefore": "Well, you've, you've been incredibly prolific and uh I I just wanted to kind of illuminate some of the, the work that you have been doing and kind of point people to places where they can see more of, or of what you're doing, because the last year it just feels like you've really just knuckled down and started putting stuff out everywhere. Um, but you've, um, you started illustrator.dev. Uh, you're working with Dan on JavaScript or justjavascript.com. Um, you have videos on YouTube now. You had that chat with Jason. You're talking with me right now. Um, tell me kind of a little bit about like what your thinking is kind of going into this next phase where you're sharing a lot more about your process, your thinking, and then even just the the, the work itself.",
+   "overCorrection": {
+    "oldWords": [
+     "illustrator.dev."
+    ],
+    "newWords": [
+     "illustrated.dev."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 153,
+   "ms": 2847910,
+   "speaker": "Maggie Appleton",
+   "old": "illustrator.dev,",
+   "new": "illustrated.dev,",
+   "source": "notes",
+   "reason": "Maggie's site is illustrated.dev per the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "illustrator.dev,"
+   ],
+   "tokens": [
+    "illustrated.dev,"
+   ],
+   "segmentBefore": "And I think it's just taken me a while to, like, get over my own, you know, insecurities of, like, oh, I don't have anything to teach anyone, like, that sort of voice in your head. Um, so I'm working a lot more this year, especially focusing on illustrator.dev, which is like, yeah, visual explanations of programming things. But I'm definitely gonna start publishing more on there, um, blog posts that talk about my process, uh, and how, and how I think about all this stuff. Um, and I also want to start mixing in some articles that are like a mix of technology and anthropology. Uh, like I love digital anthropology. So looking at things like, you know, why does the economy of the internet work the way it does? Or like, I I was actually just talking to Henry Zhu, who who has um he runs a podcast about maintainers of open source projects, and he's the maintainer of Babel. I was talking to him about how open source software overlaps with gift economies, which is like an anthropological concept. So I'm starting to like play more with the interlap of those two. And so I'm looking at publishing more stories that explore those two worlds. Um, so yeah, so they'll expect to be a lot more of that, um, coming out, uh, on that. And then yeah, have the Dan project going on and I'm still continuing on with all the usual Egghead sketch notes and course stuff.",
+   "overCorrection": {
+    "oldWords": [
+     "illustrator.dev,"
+    ],
+    "newWords": [
+     "illustrated.dev,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 163,
+   "ms": 3057219,
+   "speaker": "Maggie Appleton",
+   "old": "illustrator.dev",
+   "new": "illustrated.dev",
+   "source": "notes",
+   "reason": "Maggie's site is illustrated.dev per the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 46,
+   "replaced": [
+    "illustrator.dev"
+   ],
+   "tokens": [
+    "illustrated.dev"
+   ],
+   "segmentBefore": "Sure. So I'm uh on Twitter too much. It's um @mappleton. So that's M Appleton S because everyone else had took every other version of my name. And then uh maggieappleton.com is more like a portfolio and has some of those illustrated notes up. And then illustrator.dev is programming and tech-specific notes. Um uh I think that's pretty much it. I have an Instagram, uh @maggieappleton. Um, uh, that's pretty much it. We don't need any more social media sites.",
+   "overCorrection": {
+    "oldWords": [
+     "illustrator.dev"
+    ],
+    "newWords": [
+     "illustrated.dev"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 163,
+   "ms": 3044970,
+   "speaker": "Maggie Appleton",
+   "old": "@mappleton.",
+   "new": "@mappletons.",
+   "source": "model-knowledge",
+   "reason": "She spells it out as M Appleton S; her handle is @mappletons.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "@mappleton."
+   ],
+   "tokens": [
+    "@mappletons."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Sure. So I'm uh on Twitter too much. It's um @mappleton. So that's M Appleton S because everyone else had took every other version of my name. And then uh maggieappleton.com is more like a portfolio and has some of those illustrated notes up. And then illustrated.dev is programming and tech-specific notes. Um uh I think that's pretty much it. I have an Instagram, uh @maggieappleton. Um, uh, that's pretty much it. We don't need any more social media sites.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 168,
+   "ms": 3153856,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase per the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 190,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 86 of React Podcast with Maggie Appleton. To find the people and projects mentioned in this episode, visit reactpodcast.com/86. Thanks to our sponsor Infinite Red. If you're hopelessly stuck in a React or React Native project, tap Infinite Red for help. They'll teach you your way out of whatever problem you face. Visit reactpodcast.infinite.red to start a new project today and get 2 tickets to Chain React Conf in 2021. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "a2d235cf64",
+   "segment": 0,
+   "ms": 100,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "way outside of your check out Infinite Red",
+   "note": "Words appear to be missing (likely 'comfort zone,'); the edit rules don't allow adding words, so this needs to be checked against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "32a087ede5",
+   "segment": 87,
+   "ms": 1667470,
+   "time": "00:27:47",
+   "speaker": "Maggie Appleton",
+   "words": "the teach Amanda fish phrase",
+   "note": "Likely 'teach a man to fish'; the fix would change the word count, so it was not edited. Please check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cfd63c9d62",
+   "segment": 117,
+   "ms": 2315940,
+   "time": "00:38:35",
+   "speaker": "Maggie Appleton",
+   "words": "incorrect perspective",
+   "note": "Low-confidence word; from context the speaker likely said \"in correct perspective\". It was not edited because splitting one word into two would change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5a94900d7f",
+   "segment": 150,
+   "ms": 2778129,
+   "time": "00:46:18",
+   "speaker": "chantastic",
+   "words": "Dan on JavaScript or justjavascript.com",
+   "note": "Possibly 'Dan on Just JavaScript'; would change word count, so left unedited.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:25:33.681Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

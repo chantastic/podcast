@@ -1,0 +1,331 @@
+{
+ "stage": "B",
+ "slug": "88",
+ "version": 1,
+ "stageA": {
+  "providerId": "70ab743a-1f29-44ec-a423-ab5f4701e125",
+  "fingerprint": "0ec4bccd94ef1abbd54cc3db14a9f0e8781d8db7e0a86fd48c4c032d88acd014",
+  "r2": "reactpodcast/transcripts/versions/88/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "cf5bab5c119704ac471a28d946f3e5a50a261639ffa3dfd36661581298879c75",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Adam Wathan",
+  "Refactoring UI",
+  "Utility-First",
+  "Laravel",
+  "Resistance",
+  "Test Driven Laravel",
+  "Reaper",
+  "Steve Schoger",
+  "Nathan Barry",
+  "ConvertKit",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 88: Adam Wathan on Making Your Own Money, Refactoring UI, and tailwindcss\n\nEpisode notes:\nAdam Wathan tells us what it takes to make your own money.\nHe’s a prolific author, podcaster, educator, open source creator, and true fullstack developer.\nHe shares a look into what it took to make Refactoring UI and Tailwind CSS smash hits.\nFeaturing\nAdam Wathan — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\ntailwindcss — A utility-first CSS framework for rapidly building custom designs\ntailwindui — Beautiful UI components, crafted by the creators of Tailwind CSS\nRefactoring UI — Design awesome UIs by yourself using specific tactics explained from a developer’s point-of-view\ntailwindui launch tweet\nUtility-First — description on tailwindcss.com\nVue.js — The Progressive JavaScript Framework\nLaravel — The PHP Framework for Web Artisans\nResistance — articles by author Steven Pressfield\nJustin Jackson on people like Adam Wathan\nTest Driven Laravel — A course by Adam Wathan\nReaper — A complete digital audio production application\nSteve Schoger\nRefactoring to Collections — Adam’s first book\nNathan Barry\nConvertKit\nFull Stack Radio episodes mentioned\n5: Ryan Singer - Jobs-to-be-Done and Product Design\n16: Kent Beck — Tiny Decisions and Emergent Design\n32: DHH - Building Basecamp 3 like a Porsche 911\n131: Ryan Singer - How Basecamp Builds Software\n112: Guillermo Rauch - Building Serverless Applications with Now\n126: James Long\n136: Michael Chan - React Is Not a Rails Competitor — IT ME!\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nAdam Wathan tells us what it takes to make your own money.\nHe’s a prolific author, podcaster, educator, open source creator, and true fullstack developer.\nHe shares a look into what it took to make Refactoring UI and Tailwind CSS smash hits.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 29214,
+  "outputTokens": 2864,
+  "usd": 0.1741,
+  "basis": "observed (55 runs)"
+ },
+ "usage": {
+  "input": 38950,
+  "output": 2327,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2023,
+ "runMs": 41268,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "7840585c-c8d8-4505-b28a-c7279edb148b",
+   "ms": 8491,
+   "usage": {
+    "input": 7307,
+    "output": 625,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "0b82ee65-c61c-495e-ab8e-a7ba4e986a8d",
+   "ms": 9167,
+   "usage": {
+    "input": 8278,
+    "output": 549,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "53471e02-9f5a-48f5-ac2d-e99f92991468",
+   "ms": 5392,
+   "usage": {
+    "input": 8532,
+    "output": 360,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "aaff9ef7-f3fd-439e-99e0-181c65847b71",
+   "ms": 5257,
+   "usage": {
+    "input": 9023,
+    "output": 313,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "6378f476-9b61-4762-beaf-2b56fb35943d",
+   "ms": 7162,
+   "usage": {
+    "input": 5810,
+    "output": 480,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 2110,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Today, Adam Wathan tells us what it takes to make your own money. He's a prolific author, podcaster, educator, open source creator, and true full stack developer. He shares a look into what it took to make Refactoring UI and Tailwind CSS smash hits. But first, let's talk about Infinite Red. If you're building a React or React Native app and you're feeling stuck, check out Infinite Red. They're pro unstuckers for React and React Native projects. They've helped hundreds of companies like yours build beautiful, functional web and mobile apps, and they teach you as you build together. They've taught tens of thousands of developers through open source and their annual React Native conference, Chain React. React Podcast listeners get 2 tickets to Chain React. React Conf in 2021 for referring or starting a new project. Visit reactpodcast.infinite.red and build a beautiful, functional app today. Adam Wathan, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 351401,
+   "speaker": "Adam Wathan",
+   "old": "a motion",
+   "new": "Emotion",
+   "source": "model-knowledge",
+   "reason": "Emotion is the CSS-in-JS library being contrasted with vanilla CSS in Vue; the recogniser split the name.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 92,
+   "replaced": [
+    "a",
+    "motion"
+   ],
+   "tokens": [
+    "Emotion"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "It's hard, right? Because I think um there's a good reason for it. There's so much power that you get from being able to do all your styles in JavaScript. But yeah, you're right. You're siloing it off into this, like if you build things with React, then all this stuff is accessible to you. But if you don't, then you have to find something else. So Like vanilla CSS is so much more popular in Vue, for example, than I think it is in React because like we can't use like a motion in Vue. Like I think you can, but like, you know, it's one of those things that like someone wrote in the documentation, like, yeah, it should work, I guess. Like we didn't write it in a way to specifically make it not work, but just no one does things that way. It's like, it's like saying, yes, if you use JSX in Vue, you can do this. But again, no one does that. So",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 26,
+   "ms": 1053000,
+   "speaker": "chantastic",
+   "old": "resistance",
+   "new": "Resistance",
+   "source": "seed",
+   "reason": "Refers to Steven Pressfield's concept of Resistance, which the episode notes link.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "resistance"
+   ],
+   "tokens": [
+    "Resistance"
+   ],
+   "segmentBefore": "What do you think it is about us that makes us want to like reach for the higher concepts constantly? Like, is it just dissatisfaction in having to do the work? Like, is it just, I guess, like as uh uh Steve Pressfield or Steven Pressfield says, like resistance Like, is that what it is or is it something more than that?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 110,
+   "ms": 3577400,
+   "speaker": "chantastic",
+   "old": "hit one graph for",
+   "new": "hit OneGraph for",
+   "source": "model-knowledge",
+   "reason": "Refers to the OneGraph service named earlier in the same segment; the recogniser split the name.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 34,
+   "replaced": [
+    "hit",
+    "one",
+    "graph",
+    "for"
+   ],
+   "tokens": [
+    "hit",
+    "OneGraph",
+    "for"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Well, you see stuff like OneGraph, which is like a a a collection of a lot of like open GraphQL APIs too. And it's like, okay, it's like every- like, am I just gonna hit one graph for like, you know, Stripe and data and like everything?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 118,
+   "ms": 3770040,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 187,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 88 of React Podcast with Adam Wathan. Find the people and projects mentioned in this episode reactpodcast.com/88. Thanks to our sponsor, Infinite Red. If you're hopelessly stuck in a React or React Native project, tap Infinite Red for help. They'll teach you your way out of whatever problem you face. Visit reactpodcast.infinite.red to start a new project today and get 2 tickets to Chain React Conf in 2021. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec. A network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "f6d322fa4f",
+   "segment": 4,
+   "ms": 152824,
+   "time": "00:02:32",
+   "speaker": "chantastic",
+   "words": "tailored,",
+   "note": "Possibly 'Tailwind UI' rather than 'tailored'; unclear without audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "99fd46dc6d",
+   "segment": 0,
+   "ms": 62274,
+   "time": "00:01:02",
+   "speaker": "chantastic",
+   "words": "Chain React. React Conf in 2021",
+   "note": "Sponsor read may be garbled; check what the conference name and year actually are.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f8889ce5dd",
+   "segment": 35,
+   "ms": 1405540,
+   "time": "00:23:25",
+   "speaker": "Adam Wathan",
+   "words": "had maybe like hate recording bands",
+   "note": "Low-confidence words; likely 'made me like hate recording bands', but the original wording is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f746cc3fef",
+   "segment": 32,
+   "ms": 1191530,
+   "time": "00:19:51",
+   "speaker": "chantastic",
+   "words": "defined the curve",
+   "note": "Low-confidence word 'defined'; the speaker may have said 'defied' or another word.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2f02267ebd",
+   "segment": 67,
+   "ms": 2234680,
+   "time": "00:37:14",
+   "speaker": "Adam Wathan",
+   "words": "Refactoring as an interesting example",
+   "note": "Low-confidence 'as' probably 'is' (or 'Refactoring UI's'); confirm by listening.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "173bf14510",
+   "segment": 91,
+   "ms": 2991990,
+   "time": "00:49:51",
+   "speaker": "Adam Wathan",
+   "words": "it has a base in a lot of",
+   "note": "Low-confidence run; could be 'it has baked in a lot of', but unclear without the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f22bf3b6ce",
+   "segment": 118,
+   "ms": 3757257,
+   "time": "01:02:37",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's name spelling is not confirmed by the seed list or notes.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:23:18.209Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

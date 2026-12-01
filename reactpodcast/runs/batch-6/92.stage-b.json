@@ -1,0 +1,304 @@
+{
+ "stage": "B",
+ "slug": "92",
+ "version": 1,
+ "stageA": {
+  "providerId": "acd0e654-924a-4c44-a80f-3d4e51712214",
+  "fingerprint": "f59d4e09fa8e6efa6abafffc1545c86e32195c726c7537262dda13408d4c1a8e",
+  "r2": "reactpodcast/transcripts/versions/92/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "3104aff760b384b76338ac16f8e02419bf5458436e55d7c2d28946883a4cee14",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Chance Strickland",
+  "Reach UI",
+  "ListBox Component",
+  "Tabs Component",
+  "Styling Reach UI",
+  "Ryan Florence",
+  "XState",
+  "David Khourshid",
+  "React Training",
+  "TypeScript",
+  "React useReducer Hook",
+  "Jared Palmer",
+  "Modulz",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 92: Chance Strickland on Reach UI and Building Composable Open Source\n\nEpisode notes:\nChance Strickland (@chancethedev) and chantastic talk about Reach UI and building flexible libraries for the web.\nThey talk about separation of logic with statecharts, the cascading complexity of accessibility, unopinionated approaches to styling, and the career effects of great open source.\nFeaturing\nChance Strickland — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReach UI — An accessible foundation of your React-based design system.\nListBox Component\nMenu Button Component\nTabs Component\nStyling Reach UI\nRyan Florence on Twitter\nstatecharts — a quick introduction\nXState by David Khourshid\n@xstate/fsm\nReact Training — Learn from the creators of React Router and Reach UI\nTypeScript — JavaScript that scales\nReact useReducer Hook\nlerna — A tool for managing JavaScript projects with multiple packages\ntsdx — Zero-config CLI for TypeScript package development by Jared Palmer\nModulz — The visual code editor\nChance The Developer Podcast\nRelated episodes\n83: David Khourshid on XState, Statecharts, and the Future of Designer—Coder Collaboration\n80: Daria Caraway on Building Considerate React Component APIs with TypeScript\n64: Chris Toomey on TypeScript, GraphQL, and Product Thinking\n41: Be Super with TypeScript and Jared Palmer. On the when, where, what, why, and how much of TypeScript in React\n5: Finite State Machines with David Khourshid\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nChance Strickland (@chancethedev) and chantastic talk about Reach UI and building flexible libraries for the web.\nThey talk about separation of logic with statecharts, the cascading complexity of accessibility, unopinionated approaches to styling, and the career effects of great open source.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 22087,
+  "outputTokens": 2214,
+  "usd": 0.1326,
+  "basis": "observed (51 runs)"
+ },
+ "usage": {
+  "input": 29041,
+  "output": 2033,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1568,
+ "runMs": 35999,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "5658fa3b-8840-487c-8e51-081c1c1d184f",
+   "ms": 7862,
+   "usage": {
+    "input": 7711,
+    "output": 575,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "df688b7e-81c3-4562-9b92-3667df526f0d",
+   "ms": 7290,
+   "usage": {
+    "input": 8303,
+    "output": 421,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "dfc0904b-798a-4bee-9639-e6a768dca7c6",
+   "ms": 6934,
+   "usage": {
+    "input": 8014,
+    "output": 422,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "7d91bda1-fba7-4b2f-ad94-0714dcab07a7",
+   "ms": 8245,
+   "usage": {
+    "input": 5013,
+    "output": 615,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 63325,
+   "speaker": "chantastic",
+   "old": "react.red. Podcast.infinite.red",
+   "new": "reactpodcast.infinite.red",
+   "source": "notes",
+   "reason": "The sponsor URL in the notes is reactpodcast.infinite.red; the recogniser split and garbled it.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 142,
+   "replaced": [
+    "react.red.",
+    "Podcast.infinite.red"
+   ],
+   "tokens": [
+    "reactpodcast.infinite.red"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week on React Podcast, we sit down with Chance Strickland, better known as Chance the Dev, to talk about Reach UI and building flexible, composable, open source libraries. We tackle the topics of accessibility, state charts, TypeScript, unopinionated styling, library packaging, and the career effects of great Before we dive in, I want to tell you about today's sponsor, Infinite Red. If you're building a React or React Native app and you're feeling stuck, check out Infinite Red. They'll come alongside you and get you back into a groove with your React or React Native project. They've taught tens of thousands of developers through open source and their annual React Native conference, Chain React. Start or refer a new project today and get 2 free tickets to Chain React Conf in 2021. Get started at react.red. Podcast.infinite.red and build a beautiful, functional app today. Chance Strickland, welcome to React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "react.red.",
+     "Podcast.infinite.red"
+    ],
+    "newWords": [
+     "reactpodcast.infinite.red"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 68,
+   "ms": 2857110,
+   "speaker": "chantastic",
+   "old": "reactpodcast.com infinite.red",
+   "new": "reactpodcast.infinite.red",
+   "source": "notes",
+   "reason": "Sponsor URL in notes is reactpodcast.infinite.red; recogniser split the domain.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 58,
+   "replaced": [
+    "reactpodcast.com",
+    "infinite.red"
+   ],
+   "tokens": [
+    "reactpodcast.infinite.red"
+   ],
+   "segmentBefore": "This has been episode 92 of React Podcast with me, chantastic, and Chance Strickland. Find the people and projects mentioned in this episode at reactpodcast.com/92. Thanks to our sponsor Infinite Red. If you're stuck in a React or React Native project, tap Infinite Red for help. They'll teach you your way out of whatever problem you face. Visit reactpodcast.com infinite.red to start a new project today and get 2 tickets to Chain React Conf in 2021. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes All of our episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": {
+    "oldWords": [
+     "reactpodcast.com",
+     "infinite.red"
+    ],
+    "newWords": [
+     "reactpodcast.infinite.red"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 100,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase, as in the seed list.",
+   "confidence": 0.5,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.5) that is under the evidence bar"
+  },
+  {
+   "chunk": 1,
+   "segment": 31,
+   "ms": 1134340,
+   "speaker": "Chance Strickland",
+   "old": ".CSS",
+   "new": ".CSS",
+   "source": "model-knowledge",
+   "reason": "placeholder",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "no change",
+   "noop": true
+  },
+  {
+   "chunk": 2,
+   "segment": 53,
+   "ms": 2199930,
+   "speaker": "Chance Strickland",
+   "old": "But Learn is",
+   "new": "But Lerna is",
+   "source": "notes",
+   "reason": "Speaker is referring to the Lerna monorepo tool mentioned earlier and in the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 3,
+   "segment": 68,
+   "ms": 2834340,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase as chantastic.",
+   "confidence": 0.5,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.5) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "c2ac9e160e",
+   "segment": 19,
+   "ms": 666798,
+   "time": "00:11:06",
+   "speaker": "Chance Strickland",
+   "words": "list box",
+   "note": "This may refer to the Reach UI ListBox component, but it reads as a generic description, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3f7d2e43d9",
+   "segment": 51,
+   "ms": 2168100,
+   "time": "00:36:08",
+   "speaker": "Chance Strickland",
+   "words": "our, ⟦our⟧ launch and dependencies",
+   "note": "\"launch\" may be a mishearing (possibly \"releases\" or \"versioning\"); unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6dffcbe814",
+   "segment": 54,
+   "ms": 2301930,
+   "time": "00:38:21",
+   "speaker": "chantastic",
+   "words": "a ⟦modern⟧ open source project",
+   "note": "Low-confidence word; could be \"major\" or similar.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "35ca52b64f",
+   "segment": 67,
+   "ms": 2832451,
+   "time": "00:47:12",
+   "speaker": "Chance Strickland",
+   "words": "I could been awesome.",
+   "note": "Low-confidence; likely \"It's been awesome\" but word count differs.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8403c32e5a",
+   "segment": 68,
+   "ms": 2890359,
+   "time": "00:48:10",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling not verifiable from seeds or notes.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:19:04.684Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

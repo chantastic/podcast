@@ -1,0 +1,206 @@
+{
+ "stage": "B",
+ "slug": "89",
+ "version": 1,
+ "stageA": {
+  "providerId": "c56e062b-8e2a-4904-95ac-2e2016a9cde6",
+  "fingerprint": "5d2179f75ff5ff970edd183fa2c72c3471a8a8683d9f3c8bf61b2b3c42b67b6a",
+  "r2": "reactpodcast/transcripts/versions/89/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "31e872c7240b320ec952755374d1f35817c18de6226c3361003d8ea609a4db6f",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Laurie Barth",
+  "Gatsby Team",
+  "Gatsby Cloud",
+  "Gatsby.js Tutorials",
+  "Svelte",
+  "React Hooks",
+  "React Concurrent Mode",
+  "Kim Maida",
+  "Lindsey Kopacz",
+  "Chris Biscardi",
+  "Gridsome",
+  "11ty",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 89: Laurie Barth on Building a Career in Tech\n\nEpisode notes:\nLaurie Barth joins us to talk about building a career you’ll love, networking you won’t hate, and a proven strategy to beat imposter syndrome.\nFeaturing\nLaurie Barth — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nThe test of a first-rate intelligence is the ability to hold two opposed ideas in the mind at the same time, and still retain the ability to function. One should […] be able to see that things are hopeless and yet be determined to make them otherwise — F. Scott Fitzgerald\nGatsby Team\nGatsby Cloud\nSo Good They Can’t Ignore You: Why Skills Trump Passion in the Quest for Work You Love by Cal Newport, on Amazon (“career capital”)\nHow to talk like an Engineer by Laurie, on YouTube\nGatsby.js Tutorials\n0. Set Up Your Development Environment\nSvelte\nReact Hooks\nReact Concurrent Mode\n“assume the reader has zero prior knowledge but infinite intelligence” quoted by Dan Abramov on Twitter\nHot Garbage Clean Code is Dead — by Me, on YouTube\nKim Maida\n“Hell yeah!” or “no” by Derek Sivers, from Anything You Want on Amazon\nLindsey Kopacz\nChris Biscardi\nImposter syndrome\nDunning-Kruger effect\nGridsome\n11ty\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nLaurie Barth joins us to talk about building a career you’ll love, networking you won’t hate, and a proven strategy to beat imposter syndrome.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 25822,
+  "outputTokens": 2549,
+  "usd": 0.1543,
+  "basis": "observed (54 runs)"
+ },
+ "usage": {
+  "input": 33914,
+  "output": 1480,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1653,
+ "runMs": 29676,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "fbf8b28d-7429-4659-b9bd-6b2a206b9676",
+   "ms": 5090,
+   "usage": {
+    "input": 7312,
+    "output": 303,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "158dc7be-0ee9-4b69-a47d-ac6b6f8497f6",
+   "ms": 5933,
+   "usage": {
+    "input": 9452,
+    "output": 364,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "83bec76d-f788-4d3d-a6e6-dc9388abb3fb",
+   "ms": 8242,
+   "usage": {
+    "input": 9635,
+    "output": 556,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "465f74f8-2a90-4b09-b0f6-827cf8c7c354",
+   "ms": 4698,
+   "usage": {
+    "input": 7515,
+    "output": 257,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 67,
+   "ms": 2561510,
+   "speaker": "Laurie Barth",
+   "old": "⟦Spittle⟧",
+   "new": "Spittel",
+   "source": "model-knowledge",
+   "reason": "Ali Spittel is a well-known DC-area developer and blogger; the surname is spelled Spittel.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "f521643169",
+   "segment": 0,
+   "ms": 31240,
+   "time": "00:00:31",
+   "speaker": "chantastic",
+   "words": "pro- stuckers",
+   "note": "Possibly 'pro unstuckers' in the sponsor read; unclear from the text, so check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6e024994a8",
+   "segment": 9,
+   "ms": 327280,
+   "time": "00:05:27",
+   "speaker": "Laurie Barth",
+   "words": "Due Arduino Due",
+   "note": "Likely 'Arduino Due' with a repeated word; check the audio before touching it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1db874ac1a",
+   "segment": 25,
+   "ms": 1034120,
+   "time": "00:17:14",
+   "speaker": "Laurie Barth",
+   "words": "like CS. And I was like, okay. ⟦But⟧ when did you learn CS?",
+   "note": "The speaker may have said 'CSS' rather than 'CS'. Check the audio before changing it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6d3670c743",
+   "segment": 67,
+   "ms": 2623322,
+   "time": "00:43:43",
+   "speaker": "Laurie Barth",
+   "words": "Ayesha",
+   "note": "Possibly Aisha Blake, a Gatsby colleague; spelling of the name is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "45a006a612",
+   "segment": 67,
+   "ms": 2621000,
+   "time": "00:43:41",
+   "speaker": "Laurie Barth",
+   "words": "Madeline",
+   "note": "Gatsby colleague's name; the spelling is unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8b40421b66",
+   "segment": 94,
+   "ms": 3314345,
+   "time": "00:55:14",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name isn't in the seeds or notes; check the spelling against the audio or show credits.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:22:06.952Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

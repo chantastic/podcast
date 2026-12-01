@@ -1,0 +1,713 @@
+{
+ "stage": "B",
+ "slug": "84",
+ "version": 1,
+ "stageA": {
+  "providerId": "88eaac97-1ba1-4f9b-b3ea-97096ae39f3f",
+  "fingerprint": "fffc728d9d02744c73ab6606044c91510b492f31dc3997983c0fdba76d2163d6",
+  "r2": "reactpodcast/transcripts/versions/84/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "f9e4bb56134135d4997a84d221db2d834b96cfa8b5616137e3e542207e6240dc",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Max Stoiber",
+  "Gatsby",
+  "Nik Graf",
+  "Jed Watson",
+  "Glen Maddern",
+  "CSS Modules",
+  "Bryn Jackson",
+  "Brian Lovin",
+  "Spec Network",
+  "Preact",
+  "Blocks UI",
+  "Brent Jackson",
+  "John Otander",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 84: Max Stoiber on Finding Luck in Open Source\n\nEpisode notes:\nWe sit down with Max Stoiber and find out what it takes to find luck in open source.\nMax is the creator of react-boilerploit and the co-creator of styled-components and spectrum.chat.\nFeaturing\nMax Stoiber — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nGitHub\nGatsby\nspectrum\nstyled-components\nreact-boilerplate\nleft-pad\nhackernews\nI want you to contribute to open source — Max's Talk at React Rally 2017\nStripe open source\nNik Graf\nJed Watson\nthinkmill\nGlen Maddern\nCSS Modules\ntagged-template literal\nstyled-components v4 announcement tweet\nMake it Work. Make it Right. Make it Fast — Kent Beck and UnixWay\nBryn Jackson\nBrian Lovin\nDesign Details podcast\nSpec Network\nPreact\nBlocks Announcement by John Otander\nBlocks UI\nReact Podcast with Sunil Pai\nBrent Jackson\nJohn Otander\n\nDescription:\nWe sit down with Max Stoiber and find out what it takes to find luck in open source.\nMax is the creator of react-boilerploit and the co-creator of styled-components and spectrum.chat.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 27848,
+  "outputTokens": 2708,
+  "usd": 0.1656,
+  "basis": "observed (59 runs)"
+ },
+ "usage": {
+  "input": 37990,
+  "output": 3321,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2184,
+ "runMs": 51536,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "901e8452-e697-4cf7-bffe-cbb2b3ef314e",
+   "ms": 8581,
+   "usage": {
+    "input": 8293,
+    "output": 654,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "40a80e25-d844-47af-9e78-85787d1e43ed",
+   "ms": 18990,
+   "usage": {
+    "input": 8693,
+    "output": 1510,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 11,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "6a94a562-cb59-437a-b4a4-05a6fadf3bbd",
+   "ms": 8768,
+   "usage": {
+    "input": 9080,
+    "output": 645,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "4f1335a4-8577-4c16-b0e3-a9fe7800efa4",
+   "ms": 5370,
+   "usage": {
+    "input": 8203,
+    "output": 357,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "886590b2-8be9-4b70-8bf1-b7d9163eee08",
+   "ms": 3328,
+   "usage": {
+    "input": 3721,
+    "output": 155,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 2110,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's name is styled lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Today we sit down with Max Stoiber and learn what it takes to find luck in open source. Max is the creator of React Boilerplate and the co-creator of styled-components and Spectrum.chat. So if there's anyone that knows this topic well, it's Max. Let's get to it. Max, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 136920,
+   "speaker": "Max Stoiber",
+   "old": "blocks",
+   "new": "Blocks",
+   "source": "seed",
+   "reason": "The product name Blocks (Blocks UI) is capitalised.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 111,
+   "replaced": [
+    "blocks"
+   ],
+   "tokens": [
+    "Blocks"
+   ],
+   "segmentBefore": "Hi, I'm Max. Um, I am @mxstbr basically everywhere on the internet. And I am most well known for creating React Boilerplate and styled-components. Um, if you're in the React ecosystem, you've probably at least heard of one of those projects. And I created both of them. Uh and right now, as as we're recording this, I'm still working at GitHub after they acquired my previous company called Spectrum, where we built a community platform for open source projects in the broadest sense of the word. And later this month, uh so by the time this episode airs, I'm gonna be working at Gatsby, uh where I'm gonna be working on blocks and Gatsby themes.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 49,
+   "ms": 980790,
+   "speaker": "Max Stoiber",
+   "old": "Nick said",
+   "new": "Nik said",
+   "source": "seed",
+   "reason": "Refers to Nik Graf, spelled Nik in the seed list.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 61,
+   "replaced": [
+    "Nick",
+    "said"
+   ],
+   "tokens": [
+    "Nik",
+    "said"
+   ],
+   "segmentBefore": "So yeah, I just missed it. Um, so I tried to make the best of it, and I like pinged a ton of people beforehand about, you know, when are they gonna come in, and like, can we hang out, and can we like, you know, grab coffee or whatever, so I could meet the most people I could. And then Nick said one of his, his, uh, acquaintances, one of his friends, Jed Watson, was flying in from Sydney to give a talk. And Jed Watson is the author of React-select and KeystoneJS and also a bunch of other open source packages. And so he's like, Nick's like, okay, I'm gonna meet Jed at this Mexican burrito place. Why don't you come join us and hang out? And so I go there and I start talking to Jed and Jed's super nice. Jed's a great guy. If you ever meet Jed, say hi for me because he's awesome.",
+   "overCorrection": {
+    "oldWords": [
+     "Nick"
+    ],
+    "newWords": [
+     "Nik"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 49,
+   "ms": 993630,
+   "speaker": "Max Stoiber",
+   "old": "Nick's like,",
+   "new": "Nik's like,",
+   "source": "seed",
+   "reason": "Refers to Nik Graf, spelled Nik in the seed list.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 107,
+   "replaced": [
+    "Nick's",
+    "like,"
+   ],
+   "tokens": [
+    "Nik's",
+    "like,"
+   ],
+   "segmentBefore": "So yeah, I just missed it. Um, so I tried to make the best of it, and I like pinged a ton of people beforehand about, you know, when are they gonna come in, and like, can we hang out, and can we like, you know, grab coffee or whatever, so I could meet the most people I could. And then Nik said one of his, his, uh, acquaintances, one of his friends, Jed Watson, was flying in from Sydney to give a talk. And Jed Watson is the author of React-select and KeystoneJS and also a bunch of other open source packages. And so he's like, Nick's like, okay, I'm gonna meet Jed at this Mexican burrito place. Why don't you come join us and hang out? And so I go there and I start talking to Jed and Jed's super nice. Jed's a great guy. If you ever meet Jed, say hi for me because he's awesome.",
+   "overCorrection": {
+    "oldWords": [
+     "Nick's"
+    ],
+    "newWords": [
+     "Nik's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 51,
+   "ms": 1012022,
+   "speaker": "Max Stoiber",
+   "old": "Nick got",
+   "new": "Nik got",
+   "source": "seed",
+   "reason": "Refers to Nik Graf and his Stripe open source fellowship.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "Nick",
+    "got"
+   ],
+   "tokens": [
+    "Nik",
+    "got"
+   ],
+   "segmentBefore": "And so I get talking with Jed and I, we're talking about how, about open source and how Nick got this open source fellowship at Stripe. And then I said something to the effect of, It's so awesome that he got it. I would love to work on open source full-time for a couple of months. And Jed goes, well, why don't you join my company and work on open source full-time? And I went-",
+   "overCorrection": {
+    "oldWords": [
+     "Nick"
+    ],
+    "newWords": [
+     "Nik"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 53,
+   "ms": 1073823,
+   "speaker": "Max Stoiber",
+   "old": "of Nick.",
+   "new": "of Nik.",
+   "source": "seed",
+   "reason": "Refers to Nik Graf, who invited him skiing.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 159,
+   "replaced": [
+    "of",
+    "Nick."
+   ],
+   "tokens": [
+    "of",
+    "Nik."
+   ],
+   "segmentBefore": "Yeah, yeah, exactly. He's like, he's picking them up from everywhere. Yeah. Jed's like looking for those kinds of people. And so he's like, I, I run a consultancy in Sydney. Why don't you why don't you join the company, more or less, and we'll just pay you to work on open source and maintain KeystoneJS, which is our our in-house CMS. So that's how I got my first actual job. That was my first real job where I was employed, um working for Thinkmill on open source, which was awesome. I thank I I I cannot thank Jed enough for for giving me that opportunity. Again, I got super lucky. I I met a guy who invited me to go skiing for reasons I don't I don't know. I have no- like, we didn't even know each other that well, but he was like, you like seeing, I like seeing, why don't you join? Which was super nice of Nick. And then he's like, you can come to San Francisco too. And so I flew to San Francisco and just by random chance, one of the like 50 people I met that week was Jed. And he just happened to feel like it was a great idea to hire somebody to work on their open source CMS.",
+   "overCorrection": {
+    "oldWords": [
+     "Nick."
+    ],
+    "newWords": [
+     "Nik."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 59,
+   "ms": 1294374,
+   "speaker": "Max Stoiber",
+   "old": "Nick's genius",
+   "new": "Nik's genius",
+   "source": "seed",
+   "reason": "Refers to Nik Graf.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "Nick's",
+    "genius"
+   ],
+   "tokens": [
+    "Nik's",
+    "genius"
+   ],
+   "segmentBefore": "Yeah. Um there there's another sort of strang of history here where I used React Boilerplate. Um, and that's that's that that was another one of Nick's genius suggestions. Um, Nick essentially told me that I could use the open source project to start speaking at conferences and to sort of present myself as an expert on React. Initially, that was to get recognition as sort of an expert on React, really to get clients, because at the time I was still working as a consultant and a freelancer. And so I sent in- I literally looked up every single programming conference that had anything to do with JavaScript, and I sent in the same proposal for a talk about React Boilerplate and sort of Architecting Large React Applications, I think is what the title is. And I sent- I must have sent like 75 or 100 CFPs.",
+   "overCorrection": {
+    "oldWords": [
+     "Nick's"
+    ],
+    "newWords": [
+     "Nik's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 59,
+   "ms": 1296323,
+   "speaker": "Max Stoiber",
+   "old": "Nick essentially",
+   "new": "Nik essentially",
+   "source": "seed",
+   "reason": "Refers to Nik Graf.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 30,
+   "replaced": [
+    "Nick",
+    "essentially"
+   ],
+   "tokens": [
+    "Nik",
+    "essentially"
+   ],
+   "segmentBefore": "Yeah. Um there there's another sort of strang of history here where I used React Boilerplate. Um, and that's that's that that was another one of Nik's genius suggestions. Um, Nick essentially told me that I could use the open source project to start speaking at conferences and to sort of present myself as an expert on React. Initially, that was to get recognition as sort of an expert on React, really to get clients, because at the time I was still working as a consultant and a freelancer. And so I sent in- I literally looked up every single programming conference that had anything to do with JavaScript, and I sent in the same proposal for a talk about React Boilerplate and sort of Architecting Large React Applications, I think is what the title is. And I sent- I must have sent like 75 or 100 CFPs.",
+   "overCorrection": {
+    "oldWords": [
+     "Nick"
+    ],
+    "newWords": [
+     "Nik"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 57,
+   "ms": 1184946,
+   "speaker": "Max Stoiber",
+   "old": "Thinkful",
+   "new": "Thinkmill",
+   "source": "notes",
+   "reason": "Jed's company is Thinkmill, named earlier in the transcript.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 164,
+   "replaced": [
+    "Thinkful"
+   ],
+   "tokens": [
+    "Thinkmill"
+   ],
+   "segmentBefore": "But you, you, you wouldn't know that there's a bar in there unless you knew it was there. And it's like this really- it's It's like this red-themed, like all the light is red, it's really dark. And I walk in and Glen is sitting there and I'm like, hey Glen, it's nice to meet you. I'm super excited, I love CSS modules. And so we get talking about CSS. And next thing I know, we're talking about CSS in JS because at the time that was starting to sort of grow in popularity. And Glen's like, yeah, I like CSS in JS, but I hate writing CSS as objects. And I wish somebody made a CSS in JS library that let me just write CSS how I'm used to. And I'm like, yeah, that sounds kind of like a good idea. Why don't we make that happen? And so the next day when we're less drunk, we we meet in in in the Thinkful office um and start— Jed, I, and Glen start working on what what that could look like and start sketching out sort of different APIs that could work or how we're gonna do this. And that's really how styled-components was invented. We just sat there and tried a bunch of different APIs. And then we stumbled upon, I don't even know how, like with 15 steps in between, we stumbled upon what the styled-components API looks like now. So if you, if you know, like the classic styled-components API of styled.div or styled.p or whatever, like that classic tag template literal styled-components API, we stumbled upon that and Glen built the first prototype of it that just was super hacky, but it worked. And we used it for like 5 minutes, looked at each other and went, this is it. Like, this is an amazing developer experience. Like we Love working like this. And that API, then we announced styled-components and then that took off. That's a different story. But so, yeah.",
+   "overCorrection": {
+    "oldWords": [
+     "Thinkful"
+    ],
+    "newWords": [
+     "Thinkmill"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 53,
+   "ms": 1070982,
+   "speaker": "Max Stoiber",
+   "old": "you like seeing,",
+   "new": "you like skiing,",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; the context is the skiing trip.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 145,
+   "replaced": [
+    "you",
+    "like",
+    "seeing,"
+   ],
+   "tokens": [
+    "you",
+    "like",
+    "skiing,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, yeah, exactly. He's like, he's picking them up from everywhere. Yeah. Jed's like looking for those kinds of people. And so he's like, I, I run a consultancy in Sydney. Why don't you why don't you join the company, more or less, and we'll just pay you to work on open source and maintain KeystoneJS, which is our our in-house CMS. So that's how I got my first actual job. That was my first real job where I was employed, um working for Thinkmill on open source, which was awesome. I thank I I I cannot thank Jed enough for for giving me that opportunity. Again, I got super lucky. I I met a guy who invited me to go skiing for reasons I don't I don't know. I have no- like, we didn't even know each other that well, but he was like, you like seeing, I like seeing, why don't you join? Which was super nice of Nik. And then he's like, you can come to San Francisco too. And so I flew to San Francisco and just by random chance, one of the like 50 people I met that week was Jed. And he just happened to feel like it was a great idea to hire somebody to work on their open source CMS.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 59,
+   "ms": 1288990,
+   "speaker": "Max Stoiber",
+   "old": "strang",
+   "new": "strand",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; the speaker later says 'different strand of history'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "strang"
+   ],
+   "tokens": [
+    "strand"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. Um there there's another sort of strang of history here where I used React Boilerplate. Um, and that's that's that that was another one of Nik's genius suggestions. Um, Nik essentially told me that I could use the open source project to start speaking at conferences and to sort of present myself as an expert on React. Initially, that was to get recognition as sort of an expert on React, really to get clients, because at the time I was still working as a consultant and a freelancer. And so I sent in- I literally looked up every single programming conference that had anything to do with JavaScript, and I sent in the same proposal for a talk about React Boilerplate and sort of Architecting Large React Applications, I think is what the title is. And I sent- I must have sent like 75 or 100 CFPs.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 58,
+   "ms": 1270220,
+   "speaker": "chantastic",
+   "old": "style components",
+   "new": "styled-components",
+   "source": "notes",
+   "reason": "The library name styled-components was split by the recogniser.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 97,
+   "replaced": [
+    "style",
+    "components"
+   ],
+   "tokens": [
+    "styled-components"
+   ],
+   "segmentBefore": "Yeah. I feel like that was, uh, that was really kind of the mark of when CSS-in-JS type stuff really started to, to shift. Right. And I feel like that was the first time that we'd, we'd seen that API. Um, and then that started to make its way into other libraries. And then like, I think like Emotion, maybe like a year or so later, kind of like came up on the scene and kind of brought some performance gains to to that idea. Um which as far as I understand, have like largely kind of— style components has largely come to parity with. And um it feels like that was kind of the moment where everything started to change a little bit in that space. And we started to have like much better conversations about what this would actually look like instead of just objects um on on JSX.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 55,
+   "ms": 1104871,
+   "speaker": "Max Stoiber",
+   "old": "CSS modules.",
+   "new": "CSS Modules.",
+   "source": "seed",
+   "reason": "Proper casing of the product name.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 51,
+   "replaced": [
+    "CSS",
+    "modules."
+   ],
+   "tokens": [
+    "CSS",
+    "Modules."
+   ],
+   "segmentBefore": "Again, hugely lucky, right? Like I just got super lucky. Yeah. And then I joined Thinkmill, which is Jed's company. Um, and I was hired to work on KeystoneJS, but I I did work on KeystoneJS a bunch, but that's also when I met Glen Maddern, who is the creator of CSS modules. 'Cause I was down in Sydney, 'cause they're they're based in Sydney, so I flew down to to Australia, 'cause who would turn down an invitation to fly to Australia? Like, you'd have to be, I don't know, not very smart to turn that down. And so I flew to Sydney, I hang I I hang out with Jed a bunch, and then Glen Maddern, who is the creator of CSS modules, also comes to Sydney. He lives in Melbourne, so it's not that far away for him. And Jed knows Glen, and so they go to a whiskey bar and he says I I should join. And so we go to this- I'll never forget this place. It's like this super hidden- like, you have to walk down some set of stairs into the cellar, and it's not even marked on the outside. You just walk in and it's like a Chinese whiskey bar. Yeah, they have like the best whiskey in Sydney.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 91,
+   "ms": 2151674,
+   "speaker": "Max Stoiber",
+   "old": "Glenn",
+   "new": "Glen",
+   "source": "seed",
+   "reason": "Glen Maddern co-created styled-components; the seed list spells his name 'Glen'.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 16,
+   "replaced": [
+    "Glenn"
+   ],
+   "tokens": [
+    "Glen"
+   ],
+   "segmentBefore": "So this is another funny luck story. After- so I was at Thinkmill, and I, uh, Glenn and I invented styled-components, and it started taking off. And then one day, um, a guy named Bryn Jackson reached out to me, um, and was like, hey, we're using styled-components, but we're having these issues in our app, and we're not sure how to resolve them. And I'd known Bryn I'd known of Bryn for a long time. Uh, Bryn is an awesome designer, um, and an awesome human. And he's, uh, he used to record the Design Details podcast, um,",
+   "overCorrection": {
+    "oldWords": [
+     "Glenn"
+    ],
+    "newWords": [
+     "Glen"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 97,
+   "ms": 2273570,
+   "speaker": "Max Stoiber",
+   "old": "ThinkNode",
+   "new": "Thinkmill",
+   "source": "notes",
+   "reason": "This is his former employer, already named Thinkmill in segment 91 and listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 170,
+   "replaced": [
+    "ThinkNode"
+   ],
+   "tokens": [
+    "Thinkmill"
+   ],
+   "segmentBefore": "and I went, wow, that would be super useful for the styled-components community and for the React boilerplate community. 'Cause we'd just been using, we'd sort of been using GitHub, but not really because it's sort of not the best app. And I wanted something that was search indexed and I wanted something that was sort of findable on Google. So I wouldn't end up answering the same questions every 5 minutes. And they started building that, but for their community. And I looked at the app and I was like, look, I'm gonna fix your issues, but what if we did this more general? What if we built this in a way where it's a platform for every open source community out there to talk to each other? And they looked at me and went, huh, that's interesting. And so we talked about it a bunch and then decided to make a company out of it. And so we founded Spectrum. And that's when I left my job at ThinkNode too. And so we started Spectrum. We raised a little bit of money so we could pay our bills and started working on Spectrum. And we turned it into a real thing. It exists. Um, people use it. Uh, I think we have about- nowadays, I think we have about 400 active communities on there.",
+   "overCorrection": {
+    "oldWords": [
+     "ThinkNode"
+    ],
+    "newWords": [
+     "Thinkmill"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 147,
+   "ms": 3453510,
+   "speaker": "Max Stoiber",
+   "old": "Bryn Jackson",
+   "new": "Brent Jackson",
+   "source": "seed",
+   "reason": "Brent Jackson (Blocks UI, Gatsby) is the colleague alongside John Otander; Bryn Jackson was his Spectrum co-founder.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 62,
+   "replaced": [
+    "Bryn",
+    "Jackson"
+   ],
+   "tokens": [
+    "Brent",
+    "Jackson"
+   ],
+   "segmentBefore": "There's like not that many companies that could do it, but if there's one company that's perfectly set up to do it, it's Gatsby. And it's true because they have all of the fundamental pieces in place. They have the expertise in that in that ecosystem. And I mean, the people on the team are brilliant. I'm gonna get to work with Bryn Jackson and John Otander, who are two of my favorite humans in the React ecosystem. They're super awesome. And that has me even more excited because they're super smart. And so I know whatever happens, we're gonna build a cool thing and it's gonna be awesome.",
+   "overCorrection": {
+    "oldWords": [
+     "Bryn"
+    ],
+    "newWords": [
+     "Brent"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 35,
+   "ms": 761180,
+   "speaker": "Max Stoiber",
+   "old": "React boilerplate,",
+   "new": "React Boilerplate,",
+   "source": "notes",
+   "reason": "The project name React Boilerplate is capitalised elsewhere in the transcript.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 50710,
+   "speaker": "chantastic",
+   "old": "wave",
+   "new": "WAV",
+   "source": "model-knowledge",
+   "reason": "Corrupted audio recording files are WAV files.",
+   "confidence": 0.55,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.55)"
+  },
+  {
+   "chunk": 2,
+   "segment": 83,
+   "ms": 1898292,
+   "speaker": "Max Stoiber",
+   "old": "styled-js",
+   "new": "stylesheet",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; the context refers to the old stylesheet engine being rewritten.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "1b547ef16c",
+   "segment": 19,
+   "ms": 429451,
+   "time": "00:07:09",
+   "speaker": "Max Stoiber",
+   "words": "Animate",
+   "note": "London internship company name; spelling uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b80dc639e5",
+   "segment": 53,
+   "ms": 1071576,
+   "time": "00:17:51",
+   "speaker": "Max Stoiber",
+   "words": "I like seeing,",
+   "note": "Likely 'skiing' (same as the preceding phrase), but it is not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a728da6432",
+   "segment": 57,
+   "ms": 1213570,
+   "time": "00:20:13",
+   "speaker": "Max Stoiber",
+   "words": "tag template literal",
+   "note": "The notes say 'tagged-template literal'; the speaker may have said 'tagged template'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1b91eea21a",
+   "segment": 83,
+   "ms": 1898292,
+   "time": "00:31:38",
+   "speaker": "Max Stoiber",
+   "words": "@PhilPL and @probablyup",
+   "note": "Check that these Twitter handles are rendered correctly (Phil Plückthun's handle may be @_philpl).",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "93baceb0ce",
+   "segment": 151,
+   "ms": 3510980,
+   "time": "00:58:30",
+   "speaker": "Max Stoiber",
+   "words": "build",
+   "note": "Low confidence; possibly 'feed' pictures (Instagram feed vs stories). Unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0890c5feb6",
+   "segment": 158,
+   "ms": 3616230,
+   "time": "01:00:16",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; verify spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2afbf3d84a",
+   "segment": 158,
+   "ms": 3617380,
+   "time": "01:00:17",
+   "speaker": "chantastic",
+   "words": "Sarah Jackson",
+   "note": "Producer name not in seeds or notes; verify spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:28:20.974Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
