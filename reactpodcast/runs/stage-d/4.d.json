@@ -1,0 +1,151 @@
+{
+ "stage": "D",
+ "slug": "4",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "04d3cf45e77853f7192017f5442e5308d8713c2e2f958cc246d4cd4ebaaf16ca",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 193,
+ "estimate": {
+  "inputTokens": 16126,
+  "outputTokens": 1000,
+  "usd": 0.0845
+ },
+ "usage": {
+  "input": 20096,
+  "output": 602,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0924,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Going full-time on Babel"
+  },
+  {
+   "start_ms": 130061,
+   "line": 10,
+   "title": "From Angular and JSCS to Babel"
+  },
+  {
+   "start_ms": 619728,
+   "line": 36,
+   "title": "Living in New York"
+  },
+  {
+   "start_ms": 1261076,
+   "line": 99,
+   "title": "Babel and the future of JavaScript"
+  },
+  {
+   "start_ms": 1705953,
+   "line": 123,
+   "title": "Babel and TypeScript"
+  },
+  {
+   "start_ms": 1896931,
+   "line": 135,
+   "title": "Babel and React"
+  },
+  {
+   "start_ms": 2242406,
+   "line": 160,
+   "title": "Babel minifier versus Uglify"
+  },
+  {
+   "start_ms": 2529960,
+   "line": 183,
+   "title": "Supporting Babel"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 54,
+   "title": "How TC39 works",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Babel",
+   "kind": "technology",
+   "mentions": 81
+  },
+  {
+   "name": "Henry Zhu",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "TC39",
+   "kind": "organization",
+   "mentions": 14
+  },
+  {
+   "name": "Patreon",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "Open Collective",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "JSCS",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "babel-eslint",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "stage presets",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Babel minifier",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Uglify",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Prepack",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 25
+  },
+  {
+   "name": "Behance",
+   "kind": "organization",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "open source sustainability",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Henry Zhu just left his job at Behance to work on Babel full time, funded through Patreon. He tells Michael Jackson how JSCS and babel-eslint led him to Babel, and how TC39 meetings work. They cover stage presets, TypeScript support, Prepack, Babel minifier versus Uglify, and how you can fund or contribute to Babel.",
+ "createdAt": "2026-12-01T08:57:38.052Z"
+}

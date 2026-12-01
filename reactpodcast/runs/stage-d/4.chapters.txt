@@ -1,0 +1,8 @@
+00:00:00 Going full-time on Babel
+00:02:10 From Angular and JSCS to Babel
+00:10:19 Living in New York
+00:21:01 Babel and the future of JavaScript
+00:28:25 Babel and TypeScript
+00:31:36 Babel and React
+00:37:22 Babel minifier versus Uglify
+00:42:09 Supporting Babel

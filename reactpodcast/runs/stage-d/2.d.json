@@ -1,0 +1,146 @@
+{
+ "stage": "D",
+ "slug": "2",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "49f51e798f1c7510a3508a37e333e61a5458288bfa29558b34d77906171bf7b8",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 166,
+ "estimate": {
+  "inputTokens": 12574,
+  "outputTokens": 1000,
+  "usd": 0.0703
+ },
+ "usage": {
+  "input": 15887,
+  "output": 592,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0754,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and the Reason meetup"
+  },
+  {
+   "start_ms": 383270,
+   "line": 29,
+   "title": "After.js and data fetching"
+  },
+  {
+   "start_ms": 787790,
+   "line": 61,
+   "title": "Moving from Flow to TypeScript"
+  },
+  {
+   "start_ms": 1038043,
+   "line": 82,
+   "title": "Formik, forms without the tears"
+  },
+  {
+   "start_ms": 1438940,
+   "line": 120,
+   "title": "React Functions and imperative APIs"
+  },
+  {
+   "start_ms": 1643810,
+   "line": 134,
+   "title": "Async rendering in React"
+  },
+  {
+   "start_ms": 2072539,
+   "line": 163,
+   "title": "Wrap-up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 9,
+   "title": "Razzle and universal JavaScript",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Jared Palmer",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Razzle",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "After.js",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Formik",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "React Router 4",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "server-side rendering",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Flow",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "React Functions",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "async rendering",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Next.js",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "code splitting",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "webpack",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Palmer Group",
+   "kind": "organization",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "render props",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Jared Palmer builds Razzle, a framework-agnostic build layer over webpack for server-rendered apps, and After.js for data fetching with React Router 4. He explains why his team moved from Flow to TypeScript and why Formik fits about 85% of forms. He and Michael Jackson cover React Functions and what async rendering and fetches in render mean for the ecosystem.",
+ "createdAt": "2026-12-01T08:55:52.765Z"
+}

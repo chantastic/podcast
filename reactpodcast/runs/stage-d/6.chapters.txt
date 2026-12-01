@@ -1,0 +1,9 @@
+00:00:00 The React team at Facebook
+00:05:32 Throwing promises for Suspense
+00:14:22 Movie demo and batched updates
+00:17:22 Timeouts, placeholders and error boundaries
+00:22:01 Rewriting error handling and testing
+00:27:29 Code is temporary, ideas persist
+00:32:20 Fiber and async rendering
+00:38:50 Shipping async mode and strict mode
+00:43:16 Shout outs and sign-off

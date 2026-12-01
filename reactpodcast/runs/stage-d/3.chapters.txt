@@ -1,0 +1,8 @@
+00:00:00 Introducing Dan Abramov
+00:04:05 Twitter reach and amplifying others
+00:06:47 Async React and the JSConf Iceland talk
+00:16:15 requestIdleCallback and scheduling work
+00:22:56 Strict mode and migrating to async
+00:28:49 Opportunities for the ecosystem
+00:31:09 Parcel and zero configuration
+00:34:27 Upcoming talks and goodbye

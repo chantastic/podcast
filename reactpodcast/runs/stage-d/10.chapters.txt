@@ -1,0 +1,8 @@
+00:00:00 From Catawiki to CodeSandbox
+00:05:05 npm support in the browser
+00:12:35 Traffic, hosting and DDoS attacks
+00:17:07 Shipping a simple MVP
+00:19:19 React, Elixir and code splitting
+00:24:33 Open source and business model
+00:28:07 Meetings versus writing code
+00:30:33 Shout out to Christian Alfoni

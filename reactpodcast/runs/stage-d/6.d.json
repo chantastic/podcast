@@ -1,0 +1,149 @@
+{
+ "stage": "D",
+ "slug": "6",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "adf82af519e807c82673df06cfcffeec6b64b782b5e7492499c61143f6edc97b",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 146,
+ "estimate": {
+  "inputTokens": 15500,
+  "outputTokens": 1000,
+  "usd": 0.082
+ },
+ "usage": {
+  "input": 18782,
+  "output": 635,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0878,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "The React team at Facebook"
+  },
+  {
+   "start_ms": 332170,
+   "line": 32,
+   "title": "Throwing promises for Suspense"
+  },
+  {
+   "start_ms": 862350,
+   "line": 58,
+   "title": "Movie demo and batched updates"
+  },
+  {
+   "start_ms": 1042879,
+   "line": 66,
+   "title": "Timeouts, placeholders and error boundaries"
+  },
+  {
+   "start_ms": 1321040,
+   "line": 77,
+   "title": "Rewriting error handling and testing"
+  },
+  {
+   "start_ms": 1649850,
+   "line": 91,
+   "title": "Code is temporary, ideas persist"
+  },
+  {
+   "start_ms": 1940320,
+   "line": 104,
+   "title": "Fiber and async rendering"
+  },
+  {
+   "start_ms": 2330100,
+   "line": 120,
+   "title": "Shipping async mode and strict mode"
+  },
+  {
+   "start_ms": 2596780,
+   "line": 138,
+   "title": "Shout outs and sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Andrew Clark",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "async mode",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "React Fiber",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "strict mode",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "error boundaries",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "React 16.3",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Dan's presentation",
+   "kind": "work",
+   "mentions": 7
+  },
+  {
+   "name": "Sebastian",
+   "kind": "person",
+   "mentions": 8
+  },
+  {
+   "name": "React Basic",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "React Metal",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Jordan Walke",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "fuzz testing",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "React Data team",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Flarnie",
+   "kind": "person",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Andrew Clark is building async rendering for React on Facebook's React core team. He defends throwing promises during render for Suspense and explains how placeholders, timeouts and batched updates work, how it parallels error boundaries, and how Fiber grew from Jordan Walke's React Metal. He also covers testing the rewrite, strict mode in 16.3, and the opt-in async mode rollout.",
+ "createdAt": "2026-12-01T08:59:23.192Z"
+}

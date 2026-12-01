@@ -1,0 +1,162 @@
+{
+ "stage": "D",
+ "slug": "5",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "4db841e924bf04cfaf0564f908843834c7d73dc2771973aae80ffd2fd5acb5f6",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 125,
+ "estimate": {
+  "inputTokens": 11556,
+  "outputTokens": 1000,
+  "usd": 0.0662
+ },
+ "usage": {
+  "input": 13853,
+  "output": 661,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0686,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Piano and web development"
+  },
+  {
+   "start_ms": 154981,
+   "line": 14,
+   "title": "Working on VS Live Share"
+  },
+  {
+   "start_ms": 405300,
+   "line": 31,
+   "title": "State machines in Live Share"
+  },
+  {
+   "start_ms": 589559,
+   "line": 42,
+   "title": "What is a state machine"
+  },
+  {
+   "start_ms": 914200,
+   "line": 56,
+   "title": "XState and visualization"
+  },
+  {
+   "start_ms": 1266480,
+   "line": 73,
+   "title": "Hierarchical and parallel states"
+  },
+  {
+   "start_ms": 1743810,
+   "line": 105,
+   "title": "React Automata and Storybook"
+  },
+  {
+   "start_ms": 1865810,
+   "line": 110,
+   "title": "State machines with Redux"
+  },
+  {
+   "start_ms": 2027390,
+   "line": 117,
+   "title": "Suspense and async rendering"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 83,
+   "title": "Formal verification and generated tests",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 122,
+   "title": "Where to find David",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "David Khourshid",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Finite state machines",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "XState",
+   "kind": "technology",
+   "mentions": 17
+  },
+  {
+   "name": "Statecharts",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "VS Live Share",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Automata",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "SCXML",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Redux",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Formal verification",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Boolean flags",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "TLA+",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Michele Bertoli",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Hierarchical and parallel states",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T08:58:32.623Z"
+}

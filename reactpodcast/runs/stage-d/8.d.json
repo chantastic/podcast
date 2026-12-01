@@ -1,0 +1,145 @@
+{
+ "stage": "D",
+ "slug": "8",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "6cbad9cdedfc2b366efc415dd46341c95e62cdc434ed66b8f7fc77becaf5819d",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 127,
+ "estimate": {
+  "inputTokens": 12346,
+  "outputTokens": 1000,
+  "usd": 0.0694
+ },
+ "usage": {
+  "input": 15126,
+  "output": 608,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0727,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Background and first open source"
+  },
+  {
+   "start_ms": 332890,
+   "line": 24,
+   "title": "Glamorous and React Primitives"
+  },
+  {
+   "start_ms": 878660,
+   "line": 57,
+   "title": "Animate Components and playback animations"
+  },
+  {
+   "start_ms": 1267900,
+   "line": 77,
+   "title": "Terminal in React"
+  },
+  {
+   "start_ms": 1588930,
+   "line": 91,
+   "title": "Redocx and custom React renderers"
+  },
+  {
+   "start_ms": 1976110,
+   "line": 108,
+   "title": "Making weird projects for fun"
+  },
+  {
+   "start_ms": 2238550,
+   "line": 122,
+   "title": "Guest suggestion and goodbye"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 29,
+   "title": "React Perf DevTool",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "react-perf-devtool",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "react-addons-perf",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "User Timing API",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Redocx",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Reconciler",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Terminal in React",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Animate Components",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Glamorous",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "React Primitives",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "async React",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "ReactPDF",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React Spring",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Hyper",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "custom React renderer",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Nitin Tulswani",
+   "kind": "person",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Nitin Tulswani builds weird, clever React tools, starting with react-perf-devtool, which fills the gap left when react-addons-perf was deprecated in React 16. He walks through its User Timing API and registerObserver design, then Animate Components, Terminal in React, and Redocx, a React Reconciler renderer for Word documents. You walk away with his case for building fun experiments.",
+ "createdAt": "2026-12-01T09:00:39.022Z"
+}

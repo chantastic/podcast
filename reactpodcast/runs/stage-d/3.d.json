@@ -1,0 +1,144 @@
+{
+ "stage": "D",
+ "slug": "3",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "bbd16af544b20360fa36c54daa03df6c7b35facaf8bc5c079be741ecfd14a161",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 119,
+ "estimate": {
+  "inputTokens": 11119,
+  "outputTokens": 1000,
+  "usd": 0.0645
+ },
+ "usage": {
+  "input": 13645,
+  "output": 646,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0675,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Introducing Dan Abramov"
+  },
+  {
+   "start_ms": 245388,
+   "line": 22,
+   "title": "Twitter reach and amplifying others"
+  },
+  {
+   "start_ms": 407800,
+   "line": 31,
+   "title": "Async React and the JSConf Iceland talk"
+  },
+  {
+   "start_ms": 975490,
+   "line": 58,
+   "title": "requestIdleCallback and scheduling work"
+  },
+  {
+   "start_ms": 1376790,
+   "line": 76,
+   "title": "Strict mode and migrating to async"
+  },
+  {
+   "start_ms": 1729320,
+   "line": 97,
+   "title": "Opportunities for the ecosystem"
+  },
+  {
+   "start_ms": 1869500,
+   "line": 105,
+   "title": "Parcel and zero configuration"
+  },
+  {
+   "start_ms": 2067420,
+   "line": 112,
+   "title": "Upcoming talks and goodbye"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Dan Abramov",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "async rendering",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "requestIdleCallback",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Fiber",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "strict mode",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 80
+  },
+  {
+   "name": "CPU and network constraints",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "pre-rendering",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "lifecycle hooks",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Create React App",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Parcel",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "zero configuration",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "JSConf Iceland talk",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Redux",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "React Hot Loader",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Dan Abramov thinks async rendering makes the React component model fundamentally more powerful. He explains how requestIdleCallback lets React schedule low-priority work, prerender hidden UI and adapt to CPU and network constraints, and how opt-in strict mode and async mode components ease migration across 50,000 Facebook components. He also praises Parcel and zero-configuration tools.",
+ "createdAt": "2026-12-01T08:56:45.433Z"
+}

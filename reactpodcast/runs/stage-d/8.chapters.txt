@@ -1,0 +1,7 @@
+00:00:00 Background and first open source
+00:05:32 Glamorous and React Primitives
+00:14:38 Animate Components and playback animations
+00:21:07 Terminal in React
+00:26:28 Redocx and custom React renderers
+00:32:56 Making weird projects for fun
+00:37:18 Guest suggestion and goodbye

@@ -1,0 +1,148 @@
+{
+ "stage": "D",
+ "slug": "10",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "9382db7ffe797cbaf65813865b9209f4b4041d225465044eb3decff8ebdcc5aa",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 116,
+ "estimate": {
+  "inputTokens": 11363,
+  "outputTokens": 1000,
+  "usd": 0.0655
+ },
+ "usage": {
+  "input": 14073,
+  "output": 628,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "replay": {
+  "originalCostUsd": 0.0689,
+  "originalCreatedAt": "2026-12-01T09:04:44.298Z"
+ },
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "From Catawiki to CodeSandbox"
+  },
+  {
+   "start_ms": 305510,
+   "line": 15,
+   "title": "npm support in the browser"
+  },
+  {
+   "start_ms": 755940,
+   "line": 36,
+   "title": "Traffic, hosting and DDoS attacks"
+  },
+  {
+   "start_ms": 1027810,
+   "line": 54,
+   "title": "Shipping a simple MVP"
+  },
+  {
+   "start_ms": 1159180,
+   "line": 59,
+   "title": "React, Elixir and code splitting"
+  },
+  {
+   "start_ms": 1473262,
+   "line": 78,
+   "title": "Open source and business model"
+  },
+  {
+   "start_ms": 1687141,
+   "line": 94,
+   "title": "Meetings versus writing code"
+  },
+  {
+   "start_ms": 1833400,
+   "line": 104,
+   "title": "Shout out to Christian Alfoni"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "CodeSandbox",
+   "kind": "technology",
+   "mentions": 46
+  },
+  {
+   "name": "Ives van Hoorne",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "npm",
+   "kind": "technology",
+   "mentions": 17
+  },
+  {
+   "name": "unpkg",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 37
+  },
+  {
+   "name": "Catawiki",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "Elixir",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "code splitting",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "CodeSandbox Live",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "CodeSandbox Patron",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Kubernetes",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Cloudflare",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Cerebral",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Christian Alfoni",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Ives van Hoorne is building CodeSandbox, an online code editor written in React, and started it out of boredom at university. He explains how it bundles npm dependencies in the browser with help from unpkg, survives DDoS attacks on Google Cloud and Kubernetes, and runs an Elixir backend. You also hear about route-based code splitting, the CodeSandbox Patron model, and selling to companies.",
+ "createdAt": "2026-12-01T09:10:40.051Z"
+}
