@@ -15,7 +15,7 @@ import { renderChaptersJson, renderChapterLines, PODCAST_CHAPTERS_VERSION } from
 import * as store from './store.js';
 import { callGateway, modelPricing, tokenCostUsd, modelTag } from './correct.js';
 
-export const CHAPTERS_PROMPT_VERSION = 'd2';
+export const CHAPTERS_PROMPT_VERSION = 'd3';
 export const CHAPTERS_JUDGE_VERSION = 'j2';
 export const TOPIC_KINDS = ['person', 'technology', 'organization', 'work', 'concept'];
 export const CHAPTER_DEFAULTS = { lineMs: 30000, minGapMs: 120000, minChapters: 3, maxChapters: 20, maxTitleChars: 60, maxTopics: 15, firstWithinMs: 60000, firstTitle: 'Introduction', maxOutputTokens: 2000, estOutputTokens: 1000, summaryMinChars: 80, summaryMaxChars: 400 };
@@ -53,7 +53,8 @@ Topics
 
 Summary
 - Two or three plain sentences saying what is actually discussed, for someone deciding whether to listen. Specific over general: name the things talked about.
-- Only what is said in the episode. No praise, no "in this episode", no questions, no first person.
+- Only what is said in the episode: every claim, number and name has to come from the transcript. No praise, no "in this episode", no questions, no first person.
+- If the show gives a voice below, write in it.
 - Use the spellings in the transcript. At most 400 characters.
 
 Return JSON only.`;
@@ -67,9 +68,10 @@ export const CHAPTER_SCHEMA = {
   },
 };
 
-export function chapterMessages({ title, lines }) {
+// style: the show's own voice for the summary (chapters.summaryStyle in its transcription settings), in plain words.
+export function chapterMessages({ title, lines, style }) {
   const body = lines.map((l) => `[${l.id}] ${clockTime(l.start_ms)} ${l.speaker}: ${l.text}`).join('\n');
-  return [{ role: 'system', content: CHAPTER_RULES }, { role: 'user', content: `Episode: ${title}\n\nTranscript:\n${body}` }];
+  return [{ role: 'system', content: CHAPTER_RULES }, { role: 'user', content: `Episode: ${title}\n\n${style ? `Voice for the summary (the show's house style; the rules above still hold, and the example is only for voice, not content):\n${style}\n\n` : ''}Transcript:\n${body}` }];
 }
 
 export function parseChapters(content) {
@@ -173,8 +175,9 @@ export const chaptersModel = (model) => `chapters:${model}`;
 export async function chaptersPlan(ctx, { slug, version, model, title, cues }) {
   const o = settingsOf(ctx.config);
   const lines = chapterLines(cues, o);
-  const messages = chapterMessages({ title, lines });
-  const key = await fingerprint({ stage: 'D', prompt: CHAPTERS_PROMPT_VERSION, rules: CHAPTER_RULES, schema: CHAPTER_SCHEMA, model, slug, version, title, lineMs: o.lineMs, lines: lines.map((l) => [l.start_ms, l.speaker, l.text]) });
+  const style = String(ctx.config.chapters?.summaryStyle || '').trim();
+  const messages = chapterMessages({ title, lines, style });
+  const key = await fingerprint({ stage: 'D', prompt: CHAPTERS_PROMPT_VERSION, rules: CHAPTER_RULES, schema: CHAPTER_SCHEMA, model, slug, version, title, style, lineMs: o.lineMs, lines: lines.map((l) => [l.start_ms, l.speaker, l.text]) });
   const input = messages.reduce((a, m) => a + estTokens(m.content), 0);
   const usd = round4(tokenCostUsd(modelPricing(ctx.config, model), { input, output: o.estOutputTokens }));
   return { settings: o, lines, messages, key, estimate: { inputTokens: input, outputTokens: o.estOutputTokens, usd } };

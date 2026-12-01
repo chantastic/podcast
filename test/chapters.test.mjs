@@ -124,7 +124,7 @@ describe('the stage (fake gateway, R2, D1)', () => {
   test('the same transcript again is free; new judging rules re-judge the stored answer', async () => {
     const h = harness();
     await runStageD(h.io, h.ctx, { ...args, budget: h.budget });
-    const again = await runStageD(h.io, { ...h.ctx, config: { ...config, chapters: { minGapMs: 600000 } } }, { ...args, budget: h.budget });
+    const again = await runStageD(h.io, { ...h.ctx, config: { ...config, chapters: { ...config.chapters, minGapMs: 600000 } } }, { ...args, budget: h.budget });
     assert.equal(h.sent.length, 1, 'no second call');
     assert.equal(again.replayed, true);
     assert.equal(again.doc.costUsd, 0);
@@ -132,6 +132,14 @@ describe('the stage (fake gateway, R2, D1)', () => {
     assert.deepEqual(again.doc.chapters, [], 'ten-minute spacing leaves two chapters, so none are written');
     assert.deepEqual(JSON.parse(h.media.get(`${args.base}.chapters.json`)).chapters, [], 'the earlier chapters file is overwritten');
     assert.equal(h.media.get(`${args.base}.chapters.txt`), '');
+  });
+  test('the show\'s voice for the summary is part of the question', async () => {
+    const plain = await chaptersPlan({ show, config: { ...config, chapters: {} } }, args);
+    const voiced = await chaptersPlan({ show, config: { ...config, chapters: { summaryStyle: 'Direct and upfront.' } } }, args);
+    assert.ok(!plain.messages[1].content.includes('Voice for the summary'));
+    assert.ok(voiced.messages[1].content.includes('Voice for the summary') && voiced.messages[1].content.includes('Direct and upfront.'));
+    assert.notEqual(plain.key, voiced.key, 'a new voice asks again');
+    assert.match(config.chapters.summaryStyle, /Direct and upfront/);
   });
   test('a corrected word is a new question', async () => {
     const a = await chaptersPlan({ show, config }, args);
