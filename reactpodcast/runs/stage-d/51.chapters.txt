@@ -1,0 +1,12 @@
+00:00:00 Intro and sponsor
+00:02:18 Speaking and metaphors
+00:07:03 Getting started in programming
+00:09:28 From Mendix to React and MobX
+00:17:21 Hooks and Suspense
+00:26:36 What Immer does
+00:32:31 Proxies and structural sharing
+00:36:33 Immer versus Immutable.js
+00:40:05 Writing readable reducers
+00:46:18 The story behind Immer
+00:52:50 Open source advice
+00:56:35 Talk to speakers at conferences
