@@ -37,9 +37,11 @@ export async function promoteEpisode(io, ctx, { slug, guid, stageA, c, d = null,
   if (!cues.length) throw new Error(`promote ${slug}: the staged transcript has no captions`);
   const chapters = d?.chapters?.length ? JSON.stringify(d.chapters.map(({ start_ms, title }) => ({ start_ms, title }))) : null;
   const topics = d?.topics?.length ? JSON.stringify(d.topics) : null;
-  const [live] = await db.all('SELECT r2_json_key, chapters, updated_at FROM transcripts WHERE show_id = ? AND slug = ?', [show.id, slug]);
+  const [live] = await db.all('SELECT r2_json_key, chapters, topics, updated_at FROM transcripts WHERE show_id = ? AND slug = ?', [show.id, slug]);
   const plan = { slug, version: stageA.version, model, renderKey: c.cKey, cues: cues.length, speakers: (c.named.speakers || []).map((s) => s.name), chapters: d?.chapters?.length || 0, topics: d?.topics?.length || 0, replaces: live ? (live.r2_json_key || 'the current live transcript') : null };
-  if (live?.r2_json_key === c.keys.json && (live.chapters ?? null) === chapters && !force) return { ...plan, status: 'already live' };
+  // Same render: nothing to do when its chapters and topics are the same too, or when none were passed in (a missing
+  // stage D record never wipes chapters that are already live for this render).
+  if (live?.r2_json_key === c.keys.json && !force && (!d || ((live.chapters ?? null) === chapters && (live.topics ?? null) === topics))) return { ...plan, status: 'already live' };
   if (dryRun) return { ...plan, status: 'would promote' };
 
   const t = iso(io.now());

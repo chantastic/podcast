@@ -94,6 +94,10 @@ describe('promote', () => {
     assert.deepEqual(JSON.parse(h.row().chapters), [{ start_ms: 0, title: 'Welcome' }, { start_ms: 360000, title: 'Why' }, { start_ms: 720000, title: 'How' }]);
     assert.deepEqual(JSON.parse(h.row().topics), d.topics);
     assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa'), { d }))).status, 'already live');
+    assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa')))).status, 'already live', 'a missing stage D record never wipes live chapters');
+    assert.ok(h.row().chapters);
+    assert.equal((await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa'), { d: { ...d, topics: [{ name: 'Redux', kind: 'technology', mentions: 2 }] } }))).status, 'promoted', 'topics alone changed');
+    await undoPromotion(h.io, h.ctx, { slug: '61' });
     await undoPromotion(h.io, h.ctx, { slug: '61' });
     assert.equal(h.row().chapters, null);
     assert.equal(h.row().r2_json_key, 'v/61/3.opus.aaa.json');

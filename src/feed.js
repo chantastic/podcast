@@ -181,8 +181,10 @@ const personTags = (people = []) => [...people.filter((p) => p.role === 'host'),
 // Chapters go after the notes as timestamp lines (apps read chapters from them). The notes are trimmed to leave
 // room, so a long description never cuts the chapters off.
 function feedItemNotes(show, env, episode, html, entities) {
-  const chapters = chaptersFeedHtml(episode.chapters);
-  const notes = trimFeedHtml(cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))), episodeUrl(env, episode), chapters ? Math.max(FEED_NOTES_MAX - chapters.length - 1, 1000) : FEED_NOTES_MAX);
+  // A chapters block too long to leave the notes 1,000 characters is left out here; the podcast:chapters tag still carries it.
+  const block = chaptersFeedHtml(episode.chapters);
+  const chapters = block.length <= FEED_NOTES_MAX - 1001 ? block : '';
+  const notes = trimFeedHtml(cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))), episodeUrl(env, episode), chapters ? FEED_NOTES_MAX - chapters.length - 1 : FEED_NOTES_MAX);
   return chapters ? `${notes}\n${chapters}` : notes;
 }
 
