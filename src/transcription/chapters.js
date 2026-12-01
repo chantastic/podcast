@@ -103,9 +103,16 @@ export function judgeAnswer(answer, lines, options = {}) {
   }
   // Players want the first chapter at zero. One that starts in the opening minute is moved there; otherwise the
   // opening gets a plain chapter of its own.
+  // The added chapter keeps the same rules as the rest: spacing (a first chapter closer than the minimum gap is moved
+  // instead), no repeated title, and the count limit.
   if (chapters.length) {
-    if (chapters[0].start_ms <= o.firstWithinMs) chapters[0].start_ms = 0;
-    else chapters.unshift({ start_ms: 0, line: 0, title: o.firstTitle, added: true });
+    if (chapters[0].start_ms <= Math.max(o.firstWithinMs, o.minGapMs - 1)) chapters[0].start_ms = 0;
+    else {
+      const twin = chapters.findIndex((k) => fold(k.title) === fold(o.firstTitle));
+      if (twin >= 0) chaptersRefused.push({ line: chapters[twin].line, title: chapters[twin].title, why: 'same title as the added opening chapter' }), chapters.splice(twin, 1);
+      chapters.unshift({ start_ms: 0, line: 0, title: o.firstTitle, added: true });
+      if (chapters.length > o.maxChapters) { const x = chapters.pop(); chaptersRefused.push({ line: x.line, title: x.title, why: `over ${o.maxChapters} chapters` }); }
+    }
   }
   let kept = chapters, note = null;
   if (chapters.length < o.minChapters) { kept = []; note = `only ${chapters.length} usable chapters (players need ${o.minChapters}); none written`; }
@@ -180,9 +187,8 @@ export async function runStageD(io, ctx, { slug, version, model, title, cues, ba
   const doc = { stage: 'D', slug, version, model, key: plan.key, prompt: CHAPTERS_PROMPT_VERSION, judge: CHAPTERS_JUDGE_VERSION, lines: plan.lines.length, estimate: plan.estimate,
     usage: answer.usage || null, costUsd: replay ? 0 : answer.costUsd, ...(replay ? { replay } : {}), ...judged, createdAt: io.now().toISOString() };
   await io.media.put(keys.record, JSON.stringify(doc, null, 1), 'application/json; charset=utf-8');
-  if (judged.chapters.length) {
-    await io.media.put(keys.chapters, renderChaptersJson(judged.chapters), 'application/json+chapters; charset=utf-8');
-    await io.media.put(keys.lines, `${renderChapterLines(judged.chapters)}\n`, 'text/plain; charset=utf-8');
-  } else { delete keys.chapters; delete keys.lines; }
+  // Always written, even empty: a stricter re-judge must not leave an earlier run's chapters at the same address.
+  await io.media.put(keys.chapters, renderChaptersJson(judged.chapters), 'application/json+chapters; charset=utf-8');
+  await io.media.put(keys.lines, judged.chapters.length ? `${renderChapterLines(judged.chapters)}\n` : '', 'text/plain; charset=utf-8');
   return { replayed: !!replay, doc, keys, plan };
 }

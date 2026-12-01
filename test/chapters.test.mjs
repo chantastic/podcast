@@ -40,6 +40,12 @@ describe('judging the answer', () => {
   test('the first chapter is always at zero', () => {
     const late = judgeAnswer({ topics: [], chapters: [{ line: lineAt(min(4)), title: 'Why Redwood' }, ...good.chapters.slice(2)] }, lines);
     assert.deepEqual(late.chapters[0], { start_ms: 0, line: 0, title: 'Introduction', added: true });
+    // The added chapter obeys the same rules: a first chapter under the minimum gap is moved, not preceded.
+    const close = judgeAnswer({ topics: [], chapters: [{ line: lineAt(min(2)), title: 'Why Redwood' }, ...good.chapters.slice(2)] }, lines, { minGapMs: 300000 });
+    assert.deepEqual([close.chapters[0].start_ms, close.chapters[0].title], [0, 'Why Redwood']);
+    const twin = judgeAnswer({ topics: [], chapters: [{ line: lineAt(min(4)), title: 'Why Redwood' }, { line: lineAt(min(8)), title: 'introduction' }, ...good.chapters.slice(2)] }, lines, { maxChapters: 3 });
+    assert.deepEqual(twin.chapters.map((c) => c.title), ['Introduction', 'Why Redwood', 'GraphQL and Prisma']);
+    assert.deepEqual(twin.chaptersRefused.map((c) => c.why), ['over 3 chapters', 'same title as the added opening chapter']);
     const near = judgeAnswer({ topics: [], chapters: [{ line: 1, title: 'Welcome' }, ...good.chapters.slice(1)] }, lines);
     assert.equal(near.chapters[0].start_ms, 0);
   });
@@ -104,7 +110,8 @@ describe('the stage (fake gateway, R2, D1)', () => {
     assert.equal(again.doc.costUsd, 0);
     assert.deepEqual(h.spent, [0.09]);
     assert.deepEqual(again.doc.chapters, [], 'ten-minute spacing leaves two chapters, so none are written');
-    assert.ok(!again.keys.chapters);
+    assert.deepEqual(JSON.parse(h.media.get(`${args.base}.chapters.json`)).chapters, [], 'the earlier chapters file is overwritten');
+    assert.equal(h.media.get(`${args.base}.chapters.txt`), '');
   });
   test('a corrected word is a new question', async () => {
     const a = await chaptersPlan({ show, config }, args);

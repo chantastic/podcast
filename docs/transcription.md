@@ -245,6 +245,8 @@ else. Staged only: nothing here reaches the site or the feed until promotion exi
   toward the same run and month caps; it is recorded in `transcript_corrections` with the model written as
   `chapters:<model>` so stage B's estimates do not learn from it.
 - **Run:** `node scripts/transcribe.mjs chapters 61 51 67 [--dry-run]`. Needs a current stage B for the episode.
+  `--dry-run` sends nothing to the model. It does re-render the stage C files, which is free and writes the same
+  content to the same content-hashed names.
 
 Kept general on purpose: no show-specific rules, no title style beyond "short, in the speakers' words".
 
