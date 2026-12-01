@@ -250,7 +250,7 @@ async function promote(args, { undo = false } = {}) {
         if (!d && args.chapters && !args.dryRun) {
           x.llmKey = process.env[ctx.config.correction.gateway.keyEnv];
           budget ||= await budgetFor(x, ctx, args.maxUsd != null ? Number(args.maxUsd) : undefined);
-          d = (await runStageD(x, ctx, { slug, version: b.plan.v.version, model: ctx.config.chapters?.model || ctx.config.correction.model, title: input.episode.title, cues: c.cues, base, budget })).doc;
+          d = (await runStageD(x, ctx, { slug, version: b.plan.v.version, model: ctx.config.chapters?.model || ctx.config.correction.model, title: input.episode.title, cues: c.cues, intro: input.episode.summary, base, budget })).doc;
         }
         const e = await episodeGuid(x, ctx, slug);
         out.push(await promoteEpisode(x, ctx, { slug, guid: e.guid, stageA: b.plan.v, c, d, model, who: args.who ? String(args.who) : null, force: !!args.force, dryRun: !!args.dryRun }));
@@ -418,7 +418,7 @@ async function chapters(args) {
     try {
       const b = await cachedStageB(x, ctx, { slug, version: args.version ? Number(args.version) : null, model: args.correctionModel || ctx.config.correction.model, input });
       const c = await runStageC(x, ctx, { slug, input, stageA: b.plan.v, stageB: b.doc, model: b.doc.model, title: input.episode.title });
-      const d = { slug, version: b.plan.v.version, model, title: input.episode.title, cues: c.cues };
+      const d = { slug, version: b.plan.v.version, model, title: input.episode.title, cues: c.cues, intro: input.episode.summary };
       if (args.dryRun) {
         const plan = await chaptersPlan(ctx, d);
         const stored = !!(await x.media.get(`${ctx.show.r2Prefix}transcripts/versions/${slug}/${d.version}/chapters/${modelTag(model)}-${plan.key.slice(0, 16)}.answer.json`));

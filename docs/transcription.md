@@ -238,6 +238,9 @@ else. Staged until the episode is promoted (see Promotion).
   **Voice** is per show: `chapters.summaryStyle` in the show's transcription settings, in plain words, with an
   example if that helps. It shapes how the summary reads; the checks above do not change. Changing it asks the model
   again (a new question).
+  **What it builds on:** the episode's opening lines (usually the host's spoken intro, already in the transcript)
+  and the episode's stored summary, the intro the host wrote. The written intro is passed without links; the
+  summary should build on it, not copy it, and names in it count as known for the name check.
 - **What code checks.** Chapters: the line exists, they run in order, at least 2 minutes apart, title at most 60
   characters, no repeated titles, at most 20. The first chapter is always at zero (moved there if it starts in the
   opening minute; otherwise an "Introduction" chapter is added). Fewer than 3 usable chapters writes none, since players

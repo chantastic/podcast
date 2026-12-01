@@ -15,7 +15,7 @@ import { renderChaptersJson, renderChapterLines, PODCAST_CHAPTERS_VERSION } from
 import * as store from './store.js';
 import { callGateway, modelPricing, tokenCostUsd, modelTag } from './correct.js';
 
-export const CHAPTERS_PROMPT_VERSION = 'd3';
+export const CHAPTERS_PROMPT_VERSION = 'd4';
 export const CHAPTERS_JUDGE_VERSION = 'j2';
 export const TOPIC_KINDS = ['person', 'technology', 'organization', 'work', 'concept'];
 export const CHAPTER_DEFAULTS = { lineMs: 30000, minGapMs: 120000, minChapters: 3, maxChapters: 20, maxTitleChars: 60, maxTopics: 15, firstWithinMs: 60000, firstTitle: 'Introduction', maxOutputTokens: 2000, estOutputTokens: 1000, summaryMinChars: 80, summaryMaxChars: 400 };
@@ -54,7 +54,7 @@ Topics
 Summary
 - Two or three plain sentences saying what is actually discussed, for someone deciding whether to listen. Specific over general: name the things talked about.
 - Only what is said in the episode: every claim, number and name has to come from the transcript. No praise, no "in this episode", no questions, no first person.
-- If the show gives a voice below, write in it.
+- If the show gives a voice below, write in it. The episode's opening lines are usually the host's spoken intro: take the framing from there and from the written intro, if one is given.
 - Use the spellings in the transcript. At most 400 characters.
 
 Return JSON only.`;
@@ -69,9 +69,10 @@ export const CHAPTER_SCHEMA = {
 };
 
 // style: the show's own voice for the summary (chapters.summaryStyle in its transcription settings), in plain words.
-export function chapterMessages({ title, lines, style }) {
+// intro: what the host already wrote about this episode (its stored summary). It shows what they chose to lead with.
+export function chapterMessages({ title, lines, style, intro }) {
   const body = lines.map((l) => `[${l.id}] ${clockTime(l.start_ms)} ${l.speaker}: ${l.text}`).join('\n');
-  return [{ role: 'system', content: CHAPTER_RULES }, { role: 'user', content: `Episode: ${title}\n\n${style ? `Voice for the summary (the show's house style; the rules above still hold, and the example is only for voice, not content):\n${style}\n\n` : ''}Transcript:\n${body}` }];
+  return [{ role: 'system', content: CHAPTER_RULES }, { role: 'user', content: `Episode: ${title}\n\n${style ? `Voice for the summary (the show's house style; the rules above still hold, and the example is only for voice, not content):\n${style}\n\n` : ''}${intro ? `The host's own written intro for this episode. It shows what they chose to lead with and how they say it. Build on it; do not copy it, and say what the conversation covers that it leaves out:\n${intro}\n\n` : ''}Transcript:\n${body}` }];
 }
 
 export function parseChapters(content) {
@@ -172,21 +173,22 @@ export const chaptersAnswerKey = (show, slug, version, model, key) => `${show.r2
 // cost estimates, which learn from past runs of a model, never read these rows.
 export const chaptersModel = (model) => `chapters:${model}`;
 
-export async function chaptersPlan(ctx, { slug, version, model, title, cues }) {
+export async function chaptersPlan(ctx, { slug, version, model, title, cues, intro = '' }) {
   const o = settingsOf(ctx.config);
   const lines = chapterLines(cues, o);
   const style = String(ctx.config.chapters?.summaryStyle || '').trim();
-  const messages = chapterMessages({ title, lines, style });
-  const key = await fingerprint({ stage: 'D', prompt: CHAPTERS_PROMPT_VERSION, rules: CHAPTER_RULES, schema: CHAPTER_SCHEMA, model, slug, version, title, style, lineMs: o.lineMs, lines: lines.map((l) => [l.start_ms, l.speaker, l.text]) });
+  intro = String(intro || '').replace(/\bhttps?:\/\/\S+/g, '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim().slice(0, 1500);
+  const messages = chapterMessages({ title, lines, style, intro });
+  const key = await fingerprint({ stage: 'D', prompt: CHAPTERS_PROMPT_VERSION, rules: CHAPTER_RULES, schema: CHAPTER_SCHEMA, model, slug, version, title, style, intro, lineMs: o.lineMs, lines: lines.map((l) => [l.start_ms, l.speaker, l.text]) });
   const input = messages.reduce((a, m) => a + estTokens(m.content), 0);
   const usd = round4(tokenCostUsd(modelPricing(ctx.config, model), { input, output: o.estOutputTokens }));
-  return { settings: o, lines, messages, key, estimate: { inputTokens: input, outputTokens: o.estOutputTokens, usd } };
+  return { settings: o, lines, messages, key, intro, estimate: { inputTokens: input, outputTokens: o.estOutputTokens, usd } };
 }
 
 // base: the stage C file stem (keys.json without ".json"), so the chapters sit beside the captions they belong to.
-export async function runStageD(io, ctx, { slug, version, model, title, cues, base, force = false, budget }) {
+export async function runStageD(io, ctx, { slug, version, model, title, cues, intro = '', base, force = false, budget }) {
   const { show, config } = ctx;
-  const plan = await chaptersPlan(ctx, { slug, version, model, title, cues });
+  const plan = await chaptersPlan(ctx, { slug, version, model, title, cues, intro });
   const k = { showId: show.id, slug, version, model: chaptersModel(model), cacheKey: plan.key };
   const answerKey = chaptersAnswerKey(show, slug, version, model, plan.key);
   const t0 = Date.now();
@@ -210,7 +212,8 @@ export async function runStageD(io, ctx, { slug, version, model, title, cues, ba
     await store.finishCorrection(io.db, k, { status: 'completed', costUsd, inputTokens: res.usage.input, outputTokens: res.usage.output, runMs: Date.now() - t0, r2Key: answerKey }, io.now());
     if (budget) budget.spend(costUsd);
   }
-  const judged = judgeAnswer(answer, plan.lines, { ...plan.settings, title });
+  // A name the host wrote in their own intro is as good as one said aloud.
+  const judged = judgeAnswer(answer, plan.lines, { ...plan.settings, title: `${title} ${plan.intro}` });
   const keys = { record: `${base}.d.json`, chapters: `${base}.chapters.json`, lines: `${base}.chapters.txt` };
   const doc = { stage: 'D', slug, version, model, key: plan.key, prompt: CHAPTERS_PROMPT_VERSION, judge: CHAPTERS_JUDGE_VERSION, lines: plan.lines.length, estimate: plan.estimate,
     usage: answer.usage || null, costUsd: replay ? 0 : answer.costUsd, ...(replay ? { replay } : {}), ...judged, createdAt: io.now().toISOString() };
