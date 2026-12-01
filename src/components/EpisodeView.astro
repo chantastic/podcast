@@ -27,8 +27,7 @@ const transcriptInner = transcript
 <h2 id="chapters">Chapters</h2>
 <Fragment set:html={chapterList} />
 <style is:inline>.chapters{list-style:none;padding:0}.chapters li{margin:.3em 0}.chapters .t{color:var(--mut);font-variant-numeric:tabular-nums;text-decoration:none;margin-right:.5em}</style>
-</section>}
-{related.map((g) => <section class="related">
+</section>}{related.map((g) => <section class="related">
 <h2>More with <a href={personPath(g)}>{g.name}</a></h2>
 <ul>{g.episodes.map((x) => <li><a href={episodePath(x)}>{x.title}</a> <span class="meta">· {fmtDate(x.publishedAt)}</span></li>)}</ul>
 </section>)}
