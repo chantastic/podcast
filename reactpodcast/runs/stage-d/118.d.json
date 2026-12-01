@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "118",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "6c8836c0b0827a3055aa091673a03fe15d64ba3d2b1a283d0af25d60d0f4996a",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 262,
+ "estimate": {
+  "inputTokens": 20244,
+  "outputTokens": 1000,
+  "usd": 0.101
+ },
+ "usage": {
+  "input": 24611,
+  "output": 679,
+  "cacheRead": 0
+ },
+ "costUsd": 0.112,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 162010,
+   "line": 7,
+   "title": "React is Fiction talk"
+  },
+  {
+   "start_ms": 345910,
+   "line": 17,
+   "title": "Apollo Client DevTools rewrite"
+  },
+  {
+   "start_ms": 726880,
+   "line": 58,
+   "title": "Architecture and codebase health"
+  },
+  {
+   "start_ms": 1130510,
+   "line": 79,
+   "title": "The tooltip problem"
+  },
+  {
+   "start_ms": 1287340,
+   "line": 89,
+   "title": "Show, don't tell"
+  },
+  {
+   "start_ms": 1570010,
+   "line": 109,
+   "title": "Prop smells and anti-patterns"
+  },
+  {
+   "start_ms": 1734500,
+   "line": 122,
+   "title": "Children over components as props"
+  },
+  {
+   "start_ms": 2456880,
+   "line": 173,
+   "title": "DRY avoids communication"
+  },
+  {
+   "start_ms": 3074050,
+   "line": 217,
+   "title": "Feeling your feelings"
+  },
+  {
+   "start_ms": 3476610,
+   "line": 247,
+   "title": "Where to find Jenn"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 257,
+   "title": "Outro",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Jenn Creighton",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "Composition",
+   "kind": "concept",
+   "mentions": 16
+  },
+  {
+   "name": "React is Fiction",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Show, don't tell",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "apropcalypse",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "DRY",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "Apollo Client DevTools",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Apollo GraphQL",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Anti-patterns",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Front-end architecture",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Your Emotions Are Not an Anti-Pattern",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Sandi Metz",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Tooltips",
+   "kind": "concept",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "React children",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Component ownership",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Jenn Creighton thinks DRY code is often a strategy to avoid communication. She and chantastic cover her Apollo Client DevTools rewrite, show-don't-tell from writing, why instructional props, switch statements and components-as-props lead to the apropcalypse, and why children beat locked-down layouts and modals. You walk away with an emotional first-aid kit for the pain of revision.",
+ "createdAt": "2026-12-01T08:38:29.825Z"
+}

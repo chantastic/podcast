@@ -1,0 +1,12 @@
+00:00:00 Intro and sponsors
+00:02:48 Getting into accessibility
+00:06:32 Shining accessibility examples
+00:09:45 Education over code
+00:15:03 What shift left means
+00:17:06 Persuading organizations
+00:24:03 Usability testing with disabled users
+00:33:41 Leaving Gatsby to go independent
+00:38:47 Friction for women in tech
+00:45:04 Migrating toward your dream role
+00:47:38 Where to learn accessibility
+00:51:20 Finding Marcy and sign-off

@@ -1,0 +1,169 @@
+{
+ "stage": "D",
+ "slug": "120",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "246c9c7dfa1575dab88a2e5ad59307eba797adae343502ceaee267a2bfb11c42",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 323,
+ "estimate": {
+  "inputTokens": 22344,
+  "outputTokens": 1000,
+  "usd": 0.1094
+ },
+ "usage": {
+  "input": 28861,
+  "output": 694,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1293,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 203250,
+   "line": 8,
+   "title": "React domain name war chest"
+  },
+  {
+   "start_ms": 672610,
+   "line": 65,
+   "title": "Early days of React"
+  },
+  {
+   "start_ms": 872430,
+   "line": 80,
+   "title": "First React conferences"
+  },
+  {
+   "start_ms": 1302870,
+   "line": 146,
+   "title": "From Egghead to tylermcginnis.com"
+  },
+  {
+   "start_ms": 1452680,
+   "line": 155,
+   "title": "Mormon missions and teaching"
+  },
+  {
+   "start_ms": 1767310,
+   "line": 180,
+   "title": "Discipline and making decisions"
+  },
+  {
+   "start_ms": 2227210,
+   "line": 219,
+   "title": "Consistency, envy, and slow growth"
+  },
+  {
+   "start_ms": 2402200,
+   "line": 231,
+   "title": "Embracing that you suck"
+  },
+  {
+   "start_ms": 2796170,
+   "line": 260,
+   "title": "Working in quiet"
+  },
+  {
+   "start_ms": 2962160,
+   "line": 274,
+   "title": "What ui.dev is building"
+  },
+  {
+   "start_ms": 3231707,
+   "line": 300,
+   "title": "Black Friday and wrap-up"
+  },
+  {
+   "start_ms": 3366450,
+   "line": 318,
+   "title": "Credits and sponsors"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "ui.dev",
+   "kind": "organization",
+   "mentions": 14
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 78
+  },
+  {
+   "name": "React Europe",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Redux",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Dan Abramov",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Mormon missions",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Seth Godin",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "The War of Art",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Wes Bos",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "Merrick Christensen",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "Ironman",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Domain names",
+   "kind": "concept",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Tyler McGinnis thinks the secret to success is finding smart people and copying them. He and chantastic revisit early React: React Week, React Europe 2015 and Dan's Redux talk. He credits his Mormon mission for his teaching and discipline, and shows how ui.dev is adding weekly expert events, a community and a TypeScript course by Alex Anderson to its courses.",
+ "createdAt": "2026-12-01T08:40:37.162Z"
+}

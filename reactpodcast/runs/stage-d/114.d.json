@@ -1,0 +1,184 @@
+{
+ "stage": "D",
+ "slug": "114",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "cfb393a9d0cdea79e5e490e5a26fae6abbbd3641cc4086efee47c249253e4467",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 212,
+ "estimate": {
+  "inputTokens": 24264,
+  "outputTokens": 1000,
+  "usd": 0.1171
+ },
+ "usage": {
+  "input": 29163,
+  "output": 811,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1329,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 169600,
+   "line": 6,
+   "title": "React 17 and SemVer as social contract"
+  },
+  {
+   "start_ms": 455140,
+   "line": 29,
+   "title": "Why write The Coding Career Handbook"
+  },
+  {
+   "start_ms": 787410,
+   "line": 41,
+   "title": "Degrees of learning in public"
+  },
+  {
+   "start_ms": 1102310,
+   "line": 60,
+   "title": "Dealing with haters"
+  },
+  {
+   "start_ms": 1350670,
+   "line": 72,
+   "title": "Junior to senior beyond coding"
+  },
+  {
+   "start_ms": 1564350,
+   "line": 82,
+   "title": "Migrations, persuasion and feature flags"
+  },
+  {
+   "start_ms": 1822380,
+   "line": 95,
+   "title": "Behavior and evaluating technologies"
+  },
+  {
+   "start_ms": 2093113,
+   "line": 107,
+   "title": "Apprenticeships and stupid question safe harbor"
+  },
+  {
+   "start_ms": 2379070,
+   "line": 120,
+   "title": "Curating sources and borrowing credibility"
+  },
+  {
+   "start_ms": 2582660,
+   "line": 128,
+   "title": "Pick up what they put down"
+  },
+  {
+   "start_ms": 2927248,
+   "line": 143,
+   "title": "Big L notation and summarizing"
+  },
+  {
+   "start_ms": 3220894,
+   "line": 164,
+   "title": "The operating system of you"
+  },
+  {
+   "start_ms": 3691000,
+   "line": 184,
+   "title": "Habits, systems over goals and happiness"
+  },
+  {
+   "start_ms": 3862150,
+   "line": 198,
+   "title": "Where to get the book"
+  },
+  {
+   "start_ms": 4036540,
+   "line": 209,
+   "title": "Outro"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "The Coding Career Handbook",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Learn in Public",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Shawn Swyx Wang",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "junior to senior transition",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "engineering career ladders",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Pick up what they put down",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "operating system of you",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "stupid question safe harbor",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Big L Notation",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "feature flags",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Paul Graham",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "SemVer",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Lindy Effect",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "James Clear",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "freeCodeCamp",
+   "kind": "organization",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Shawn Swyx Wang thinks 75% of how engineers are judged has nothing to do with code. He and chantastic dig into The Coding Career Handbook: degrees of learning in public, Paul Graham's hierarchy for dealing with haters, the stupid question safe harbor, pick up what they put down, and Big L. You get his operating system of you model, with drive as the kernel.",
+ "createdAt": "2026-12-01T08:35:27.388Z"
+}

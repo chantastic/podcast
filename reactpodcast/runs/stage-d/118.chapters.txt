@@ -1,0 +1,11 @@
+00:00:00 Intro and sponsors
+00:02:42 React is Fiction talk
+00:05:45 Apollo Client DevTools rewrite
+00:12:06 Architecture and codebase health
+00:18:50 The tooltip problem
+00:21:27 Show, don't tell
+00:26:10 Prop smells and anti-patterns
+00:28:54 Children over components as props
+00:40:56 DRY avoids communication
+00:51:14 Feeling your feelings
+00:57:56 Where to find Jenn

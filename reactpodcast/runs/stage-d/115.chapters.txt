@@ -1,0 +1,13 @@
+00:00:00 Intro and sponsors
+00:02:21 From React web to React Native
+00:06:35 React Native as a browser
+00:12:00 Why write principles now
+00:18:00 Teams organized around features
+00:23:48 Platforms React Native targets
+00:26:25 Native experience
+00:32:09 Massive scale and Expo
+00:37:47 Hermes and Fabric
+00:46:30 Developer velocity and OTA updates
+00:52:10 Every platform and Microsoft
+00:58:27 Declarative UI
+01:06:11 Wrap-up and sign-off

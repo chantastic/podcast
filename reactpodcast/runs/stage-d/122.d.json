@@ -1,0 +1,171 @@
+{
+ "stage": "D",
+ "slug": "122",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "6ae75cc998d484f2bb2e48b603df9ff8bf00229f8656ac6243be024de36f66d1",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 151,
+ "estimate": {
+  "inputTokens": 18493,
+  "outputTokens": 1000,
+  "usd": 0.094
+ },
+ "usage": {
+  "input": 21506,
+  "output": 684,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0997,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 172670,
+   "line": 7,
+   "title": "Moving DevReach online to Twitch"
+  },
+  {
+   "start_ms": 582270,
+   "line": 23,
+   "title": "Presenting to no audience"
+  },
+  {
+   "start_ms": 796815,
+   "line": 34,
+   "title": "Building community and getting people live"
+  },
+  {
+   "start_ms": 1219170,
+   "line": 54,
+   "title": "A different skill set for streaming"
+  },
+  {
+   "start_ms": 1550140,
+   "line": 69,
+   "title": "Getting started with streaming"
+  },
+  {
+   "start_ms": 1787640,
+   "line": 80,
+   "title": "StreamYard versus OBS setups"
+  },
+  {
+   "start_ms": 2085200,
+   "line": 94,
+   "title": "Standing out in a crowded space"
+  },
+  {
+   "start_ms": 2490870,
+   "line": 115,
+   "title": "The economics of streaming"
+  },
+  {
+   "start_ms": 2846160,
+   "line": 130,
+   "title": "Free versus paid open source"
+  },
+  {
+   "start_ms": 2974970,
+   "line": 135,
+   "title": "Where to find TJ"
+  },
+  {
+   "start_ms": 3178440,
+   "line": 146,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 138,
+   "title": "The future of remote events",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "TJ VanToll",
+   "kind": "person",
+   "mentions": 5
+  },
+  {
+   "name": "DevReach",
+   "kind": "work",
+   "mentions": 10
+  },
+  {
+   "name": "Twitch",
+   "kind": "technology",
+   "mentions": 42
+  },
+  {
+   "name": "React Wednesdays",
+   "kind": "work",
+   "mentions": 7
+  },
+  {
+   "name": "online conferences",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "StreamYard",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "OBS",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Progress",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "COVID",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Cassidy Williams",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "personal brand",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "open source software",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Kahoot",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "live streaming",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "community building",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "TJ VanToll thinks most online conferences fail because they stream an in-person format over Zoom. He moved DevReach to live Twitch with a host pairing alongside each speaker, and shares what he learned from React Wednesdays: time slots, calendar invites, StreamYard over OBS. You get advice on starting to stream, finding your angle, and building a public artifact beyond your job.",
+ "createdAt": "2026-12-01T08:42:40.948Z"
+}

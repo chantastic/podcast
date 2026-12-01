@@ -1,0 +1,160 @@
+{
+ "stage": "D",
+ "slug": "119",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "804babb4dca6e029fb84581c7a693271842d794afafb964971ba2c97b55d5a48",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 182,
+ "estimate": {
+  "inputTokens": 18244,
+  "outputTokens": 1000,
+  "usd": 0.093
+ },
+ "usage": {
+  "input": 22060,
+  "output": 678,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1018,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 216180,
+   "line": 18,
+   "title": "Full-time open source beyond code"
+  },
+  {
+   "start_ms": 498490,
+   "line": 32,
+   "title": "Working in Public project types"
+  },
+  {
+   "start_ms": 964030,
+   "line": 59,
+   "title": "Limits, Hacktoberfest and the Sabbath"
+  },
+  {
+   "start_ms": 1266550,
+   "line": 71,
+   "title": "Quitting Adobe and fundraising"
+  },
+  {
+   "start_ms": 1622530,
+   "line": 87,
+   "title": "Virtues of a community"
+  },
+  {
+   "start_ms": 2182220,
+   "line": 117,
+   "title": "Hope in Source podcast"
+  },
+  {
+   "start_ms": 2632390,
+   "line": 140,
+   "title": "Cities, people and organic open source"
+  },
+  {
+   "start_ms": 2879480,
+   "line": 152,
+   "title": "Excarnation and mind-body dualism"
+  },
+  {
+   "start_ms": 3202630,
+   "line": 167,
+   "title": "Where to find Henry"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 177,
+   "title": "Sign-off and sponsors",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Babel",
+   "kind": "technology",
+   "mentions": 22
+  },
+  {
+   "name": "Henry Zhu",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Working in Public",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Nadia Eghbal",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Hope in Source",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "open source community",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Hacktoberfest",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Sabbath",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Jane Jacobs",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Larry Wall",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Ivan Illich",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "excarnation",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Adobe",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "SQLite",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "mind-body dualism",
+   "kind": "concept",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Henry Zhu has maintained Babel full time for over two years since quitting Adobe. He tells chantastic how fundraising and community work outweigh code, using Nadia Eghbal's stadium model, Hacktoberfest and the Sabbath to argue for limits. He covers his Hope in Source podcast, Jane Jacobs on cities, Ivan Illich and excarnation, and why you should remember the humans behind your dependencies.",
+ "createdAt": "2026-12-01T08:39:32.864Z"
+}

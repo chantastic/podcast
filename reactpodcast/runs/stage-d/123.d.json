@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "123",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "dee490f36435d61222dc4041e49beec00bef8a8e2b0930e5a2032658a58ef07c",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 213,
+ "estimate": {
+  "inputTokens": 19966,
+  "outputTokens": 1000,
+  "usd": 0.0999
+ },
+ "usage": {
+  "input": 24156,
+  "output": 706,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1107,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 196430,
+   "line": 7,
+   "title": "Tech joke videos and TikTok"
+  },
+  {
+   "start_ms": 683900,
+   "line": 42,
+   "title": "2020 plans and getting laid off"
+  },
+  {
+   "start_ms": 980280,
+   "line": 60,
+   "title": "Job hunting and interviews"
+  },
+  {
+   "start_ms": 1182340,
+   "line": 69,
+   "title": "Joining the Netlify team"
+  },
+  {
+   "start_ms": 1577060,
+   "line": 88,
+   "title": "Remotely Interesting and mob programming"
+  },
+  {
+   "start_ms": 1973940,
+   "line": 116,
+   "title": "Go on the Go Kickstarter"
+  },
+  {
+   "start_ms": 2333890,
+   "line": 143,
+   "title": "Pokémon Go and Pokémon memories"
+  },
+  {
+   "start_ms": 2613460,
+   "line": 156,
+   "title": "Running the newsletter"
+  },
+  {
+   "start_ms": 3119800,
+   "line": 185,
+   "title": "Staying motivated and community"
+  },
+  {
+   "start_ms": 3276230,
+   "line": 194,
+   "title": "Where to find Cassidy and goodbye"
+  },
+  {
+   "start_ms": 3443140,
+   "line": 208,
+   "title": "Outro and sponsors"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Cassidy Williams",
+   "kind": "person",
+   "mentions": 6
+  },
+  {
+   "name": "Netlify",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "React Training",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "Go on the Go",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Make 100",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Kickstarter",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "mob programming",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "pair programming",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Go",
+   "kind": "work",
+   "mentions": 33
+  },
+  {
+   "name": "Remotely Interesting",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "JAMstack Explorers",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Pokémon Go",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "TikTok",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Sarah Drasner",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "technical interviews",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Cassidy Williams planned 2020 as her last big conference-travel year. Then the pandemic canceled her talks, React Training laid off its staff and she landed on Netlify's Developer Experience team. She shares how mob programming built JAMstack Explorers, why her Go on the Go Kickstarter lost its suppliers, and how her newsletter puts readers' interview answers in front of employers.",
+ "createdAt": "2026-12-01T08:43:44.056Z"
+}

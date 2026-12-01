@@ -1,0 +1,180 @@
+{
+ "stage": "D",
+ "slug": "121",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "42b8e42ed4a93e2026cab6059d4a566d92b749b5898bf9e394d896fc04151dd9",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 170,
+ "estimate": {
+  "inputTokens": 18430,
+  "outputTokens": 1000,
+  "usd": 0.0937
+ },
+ "usage": {
+  "input": 21897,
+  "output": 808,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1037,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 165040,
+   "line": 7,
+   "title": "Working with Google AMP and Chrome"
+  },
+  {
+   "start_ms": 366450,
+   "line": 18,
+   "title": "Next.js Conf announcements"
+  },
+  {
+   "start_ms": 614210,
+   "line": 29,
+   "title": "Versioning without breaking changes"
+  },
+  {
+   "start_ms": 879490,
+   "line": 43,
+   "title": "Building the conference platform"
+  },
+  {
+   "start_ms": 1132190,
+   "line": 54,
+   "title": "Simpler Link href"
+  },
+  {
+   "start_ms": 1428580,
+   "line": 67,
+   "title": "Image component and Web Vitals"
+  },
+  {
+   "start_ms": 1935070,
+   "line": 89,
+   "title": "On-demand image optimization and WebP"
+  },
+  {
+   "start_ms": 2286080,
+   "line": 105,
+   "title": "Deployment targets and Vercel"
+  },
+  {
+   "start_ms": 2488770,
+   "line": 115,
+   "title": "Static and dynamic rendering"
+  },
+  {
+   "start_ms": 2614050,
+   "line": 121,
+   "title": "Fast refresh and internationalized routing"
+  },
+  {
+   "start_ms": 2908030,
+   "line": 133,
+   "title": "Next.js Analytics"
+  },
+  {
+   "start_ms": 3076030,
+   "line": 139,
+   "title": "Chrome team collaboration and ecosystem impact"
+  },
+  {
+   "start_ms": 3498620,
+   "line": 156,
+   "title": "Where to learn more"
+  },
+  {
+   "start_ms": 3623360,
+   "line": 165,
+   "title": "Outro"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Next.js 10",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "Next.js Image component",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Core Web Vitals",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Vercel",
+   "kind": "organization",
+   "mentions": 10
+  },
+  {
+   "name": "Google Chrome team",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Next.js Conf",
+   "kind": "work",
+   "mentions": 6
+  },
+  {
+   "name": "WebP",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "Cumulative Layout Shift",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Largest Contentful Paint",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "Next.js Analytics",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "webpack",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "fast refresh",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "incremental static generation",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Next.js Commerce",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Semantic versioning",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Tim Neutkens shows what Next.js 10 does without a single breaking change. He and chantastic cover the new Image component, on-demand WebP conversion, srcset resizing, Core Web Vitals, href-only Link routing, and building Next.js Conf for 70,000 signups on Vercel. You also hear how the Google Chrome team's webpack chunking work cut JavaScript 30 to 70%, plus fast refresh and Next.js Analytics.",
+ "createdAt": "2026-12-01T08:41:40.320Z"
+}

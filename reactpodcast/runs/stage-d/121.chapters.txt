@@ -1,0 +1,15 @@
+00:00:00 Intro and sponsors
+00:02:45 Working with Google AMP and Chrome
+00:06:06 Next.js Conf announcements
+00:10:14 Versioning without breaking changes
+00:14:39 Building the conference platform
+00:18:52 Simpler Link href
+00:23:48 Image component and Web Vitals
+00:32:15 On-demand image optimization and WebP
+00:38:06 Deployment targets and Vercel
+00:41:28 Static and dynamic rendering
+00:43:34 Fast refresh and internationalized routing
+00:48:28 Next.js Analytics
+00:51:16 Chrome team collaboration and ecosystem impact
+00:58:18 Where to learn more
+01:00:23 Outro

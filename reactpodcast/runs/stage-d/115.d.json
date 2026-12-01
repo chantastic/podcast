@@ -1,0 +1,175 @@
+{
+ "stage": "D",
+ "slug": "115",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "880209d2f1c838c39ea586658ecbbcba63a70fc0f6eab85e4483a031926cfa29",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 226,
+ "estimate": {
+  "inputTokens": 22255,
+  "outputTokens": 1000,
+  "usd": 0.109
+ },
+ "usage": {
+  "input": 25585,
+  "output": 706,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1165,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 141180,
+   "line": 5,
+   "title": "From React web to React Native"
+  },
+  {
+   "start_ms": 395200,
+   "line": 17,
+   "title": "React Native as a browser"
+  },
+  {
+   "start_ms": 720910,
+   "line": 33,
+   "title": "Why write principles now"
+  },
+  {
+   "start_ms": 1080040,
+   "line": 53,
+   "title": "Teams organized around features"
+  },
+  {
+   "start_ms": 1428860,
+   "line": 73,
+   "title": "Platforms React Native targets"
+  },
+  {
+   "start_ms": 1585870,
+   "line": 83,
+   "title": "Native experience"
+  },
+  {
+   "start_ms": 1929890,
+   "line": 99,
+   "title": "Massive scale and Expo"
+  },
+  {
+   "start_ms": 2267470,
+   "line": 116,
+   "title": "Hermes and Fabric"
+  },
+  {
+   "start_ms": 2790430,
+   "line": 145,
+   "title": "Developer velocity and OTA updates"
+  },
+  {
+   "start_ms": 3130310,
+   "line": 164,
+   "title": "Every platform and Microsoft"
+  },
+  {
+   "start_ms": 3507050,
+   "line": 185,
+   "title": "Declarative UI"
+  },
+  {
+   "start_ms": 3971790,
+   "line": 213,
+   "title": "Wrap-up and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 190,
+   "title": "Desktop, web and what's next",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 137
+  },
+  {
+   "name": "Eli White",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 43
+  },
+  {
+   "name": "Microsoft",
+   "kind": "organization",
+   "mentions": 12
+  },
+  {
+   "name": "Hermes",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Fabric",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Expo",
+   "kind": "organization",
+   "mentions": 8
+  },
+  {
+   "name": "Code Push",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Messenger Desktop",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Electron",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Flutter",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "native experience",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "developer velocity",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "declarative UI",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "learn once, write anywhere",
+   "kind": "concept",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Eli White leads React Native at Facebook by five principles: native experience, massive scale, developer velocity, every platform and declarative UI. He trades developer experience for user experience and explains Hermes, Fabric, Code Push and Expo. He shares how Facebook teams form around features and why Messenger Desktop moved off Electron to React Native for Windows and Mac with Microsoft.",
+ "createdAt": "2026-12-01T08:36:28.919Z"
+}
