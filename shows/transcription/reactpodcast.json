@@ -18,8 +18,8 @@
     "webpack"
   ],
   "caps": {
-    "runUsd": 6.23,
-    "monthUsd": 25,
+    "runUsd": 10.00,
+    "monthUsd": 65.00,
     "maxEpisodesPerRun": 10
   },
   "pricing": {
