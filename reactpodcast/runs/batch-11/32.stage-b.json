@@ -1,0 +1,206 @@
+{
+ "stage": "B",
+ "slug": "32",
+ "version": 2,
+ "stageA": {
+  "providerId": "66f28879-a0e0-4b1a-87c2-1712855f03ae",
+  "fingerprint": "d2a13a503e1ec7932caa0dd3520ecac0c01ee1332d0908ecba8801291d5c19ab",
+  "r2": "reactpodcast/transcripts/versions/32/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "12f8c1ae9ce0e861222ac55b62aea53edd5702a146e094b44707ac9c89a04a6c",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Vincent Riemer",
+  "808 Day",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 32: Steal the Platform with Vincent Riemer\n\nEpisode notes:\nVincent Riemer is the creator of io808.com and react-native-dom. He loves working on projects that challenge assumptions and inspire play. Chantastic asks him about his shoes, the inspiration behind and execution of io808.com and his mad scientist adventures with react-native-dom. They discuss the importance of exploration, the worthlessness of linters, and how to steal the platform.\nFeaturing\nVincent Riemer — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nRoland 808 shoes, by Puma\n808 Day\nio808.com\nSequencing Audio Using React and the Web Audio API - Vincent Riemer & Bruce Lane at React Amsterdam 2017\nreact-native-dom\nBridging React Native Back to its Roots - Vincent Riemer at React Europe 2018\n* react-native-web\n\nDescription:\nVincent Riemer is the creator of io808.com and react-native-dom. He loves working on projects that challenge assumptions and inspire play. Chantastic asks him about his shoes, the inspiration behind and execution of io808.com and his mad scientist adventures with react-native-dom. They discuss the importance of exploration, the worthlessness of linters, and how to steal the platform.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 15485,
+  "outputTokens": 1441,
+  "usd": 0.0908,
+  "basis": "observed (105 runs)"
+ },
+ "usage": {
+  "input": 23182,
+  "output": 879,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1103,
+ "runMs": 21858,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "f901c126-589f-4fc4-a09f-b7a5bc076183",
+   "ms": 6248,
+   "usage": {
+    "input": 8545,
+    "output": 379,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "76cbf51f-ec17-48e7-acdc-83805d299a9b",
+   "ms": 2517,
+   "usage": {
+    "input": 8734,
+    "output": 97,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "83c19232-78a9-47ce-92d6-14d132d6d2e3",
+   "ms": 6351,
+   "usage": {
+    "input": 5903,
+    "output": 403,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 219,
+   "ms": 1563659,
+   "speaker": "Vincent Riemer",
+   "old": "yoga",
+   "new": "Yoga",
+   "source": "model-knowledge",
+   "reason": "Yoga is Facebook's layout engine, a proper noun (spelled Yoga later in segment 231).",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "yoga"
+   ],
+   "tokens": [
+    "Yoga"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. I mean, like, who honestly thinks it's a good idea to compile yoga to WebAssembly for layout on a platform that has flexbox?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 319,
+   "ms": 2291789,
+   "speaker": "chantastic",
+   "old": "Lory",
+   "new": "Laurie",
+   "source": "model-knowledge",
+   "reason": "npm co-founder Laurie Voss, misspelled by the recogniser.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "Lory"
+   ],
+   "tokens": [
+    "Laurie"
+   ],
+   "segmentBefore": "costs of this weekly show. That's all I have for you this week, but do not miss next week. I have a very special episode with Lory Voss of npm. We got to sit down after his talk at JSConf in back in August, and I'm finally able to share it with you. So I think you'll really like that one. We'll be in your ears again next week talking about npm and the future of JavaScript.",
+   "overCorrection": {
+    "oldWords": [
+     "Lory"
+    ],
+    "newWords": [
+     "Laurie"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 100,
+   "speaker": "chantastic",
+   "old": "IO88,",
+   "new": "io-808,",
+   "source": "notes",
+   "reason": "The recogniser dropped the zero from the project name io-808 (io808.com).",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "2d106a41ea",
+   "segment": 76,
+   "ms": 638210,
+   "time": "00:10:38",
+   "speaker": "chantastic",
+   "words": "it would ⟦fuse⟧ it up",
+   "note": "Low-confidence word; the speaker may have said 'queue' (scheduling the next pattern), but this is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5b2aafc13b",
+   "segment": 46,
+   "ms": 449250,
+   "time": "00:07:29",
+   "speaker": "chantastic",
+   "words": "And so ⟦it⟧ sounds that people love.",
+   "note": "The phrase seems garbled and may be misheard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fa940a1905",
+   "segment": 311,
+   "ms": 2211520,
+   "time": "00:36:51",
+   "speaker": "Vincent Riemer",
+   "words": "not built here syndrome",
+   "note": "The usual phrase is \"not invented here syndrome\"; \"built\" is low-confidence, but the speaker may really have said \"built\".",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:40:09.975Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

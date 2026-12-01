@@ -1,0 +1,161 @@
+{
+ "stage": "B",
+ "slug": "38",
+ "version": 2,
+ "stageA": {
+  "providerId": "a343940a-de39-4685-aede-feea09c62bcd",
+  "fingerprint": "fb63620ec68d0a51247d2118e743da31ef676009dc06d607eb78f66a55f3b116",
+  "r2": "reactpodcast/transcripts/versions/38/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "71e354456af9f4e3a824b9b45cf036dc42699d23ba94da7ea99a48a01e7e13ed",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Kyle Shevlin",
+  "secondCareerDevs",
+  "Reactiflux",
+  "Linode",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 38: Learn to Learn with Kyle Shevlin. Building a great career, finding your tribe, learning how to learn, and shipping your side projects.\n\nEpisode notes:\nKyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer.\nChantastic asks Kyle about his experience breaking into web development, how he navigated the early portion of his career, and the inspiration behind his show secondCareerDevs.\nThey discuss the importance of finding your community, learning how to learn, and how to make progress on your side projects by live streaming your work.\nFeaturing\nKyle Shevlin — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nsecondCareerDevs — Roads less traveled and the lessons learned along the way.\nchantastic on secondCareerDevs — Home Grown Accountant to Software Engineer\nData Structures and Algorithms in JavaScript — Kyle's Egghead course\nReactiflux — React discord server\nTribes by Seth Godin — We Need You to Lead Us\nMore Than You Asked For — Kyles Twitch channel\nGiving the iPad a Full-Time Job — How I setup my iPad for dev work using linode.\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\n\nDescription:\nKyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer.\nChantastic asks Kyle about his experience breaking into web development, how he navigated the early portion of his career, and the inspiration behind his show secondCareerDevs.\nThey discuss the importance of finding your community, learning how to learn, and how to make progress on your side projects by live streaming your work.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 16141,
+  "outputTokens": 1509,
+  "usd": 0.0947,
+  "basis": "observed (99 runs)"
+ },
+ "usage": {
+  "input": 21411,
+  "output": 669,
+  "cacheRead": 0
+ },
+ "costUsd": 0.099,
+ "runMs": 17318,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0981565d-605e-42a1-aba9-ce4bb7435ba8",
+   "ms": 4329,
+   "usage": {
+    "input": 6881,
+    "output": 246,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "821ef1ca-5f6a-4bda-9750-353d60482f74",
+   "ms": 1826,
+   "usage": {
+    "input": 7985,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "ffa6b3be-acdc-49bc-b881-d93a0d70bf33",
+   "ms": 6142,
+   "usage": {
+    "input": 6545,
+    "output": 407,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 69,
+   "ms": 2057767,
+   "speaker": "Kyle Shevlin",
+   "old": "Matthews",
+   "new": "Mathews",
+   "source": "model-knowledge",
+   "reason": "Gatsby founder Kyle Mathews spells his surname with one 't'.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 28,
+   "replaced": [
+    "Matthews"
+   ],
+   "tokens": [
+    "Mathews"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "you know, I- the other day I did a stream of converting my blog from WordPress to Gatsby, and a lot of the Gatsby team joined. Uh, Kyle Matthews was in there, Jason Lengstorf was in there, Chris Biscardi, who's worked on Gatsby forever, was in there. And I ran into this bug and it took me 45 minutes, and all it was was literally basically an indentation error. I had put one parenthesis in the wrong place because I didn't like realize where it was supposed to be. And yeah, and uh those render props, man, they'll",
+   "overCorrection": {
+    "oldWords": [
+     "Matthews"
+    ],
+    "newWords": [
+     "Mathews"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "62cfc985a2",
+   "segment": 78,
+   "ms": 2247370,
+   "time": "00:37:27",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor's name spelling is uncertain; confirm against the show credits.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "44b1cf53ba",
+   "segment": 77,
+   "ms": 2137320,
+   "time": "00:35:37",
+   "speaker": "Kyle Shevlin",
+   "words": "Trevor Brindle",
+   "note": "Name spelling is uncertain; confirm against the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:34:29.495Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "stage": "B",
+ "slug": "39",
+ "version": 2,
+ "stageA": {
+  "providerId": "c94e7120-cd7e-4f7d-9a6c-9abd732860f8",
+  "fingerprint": "b0c3f635f1d93524130e45e08e0e9814311a71c05693ed8de9b7ee6327129bae",
+  "r2": "reactpodcast/transcripts/versions/39/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "add2a8700661fe4fc3f5481276bba5d0b48f4ce95623723a57ee545bb717fdf0",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Kyle Shevlin",
+  "secondCareerDevs",
+  "Webflow",
+  "Vlad Magdalin",
+  "Linode",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 39: Take Your Time with Kyle Shevlin. On healing from burnout, interviewing as a senior dev, building your brand, knowing your worth, and overcoming the desire for more.\n\nEpisode notes:\nKyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer.\nChantastic asks Kyle about his experience healing from burnout, identifying his value, interviewing as a senior developer, and evaluating team fit.\nThey discuss the importance of networking, brand building, managing your energy, fighting the desire for more, and weaving it all together.\nFeaturing\nKyle Shevlin — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nsecondCareerDevs — Roads less traveled and the lessons learned along the way.\nchantastic on secondCareerDevs — Home Grown Accountant to Software Engineer\nData Structures and Algorithms in JavaScript — Kyle's Egghead course\nWebflow — The awesome partnership that Kyle landed on\nVlad Magdalin — The Co-founder and CEO of Webflow\nAgreeableness: Big Five personality test\nHedonic treadmill\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\n\nDescription:\nKyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer.\nChantastic asks Kyle about his experience healing from burnout, identifying his value, interviewing as a senior developer, and evaluating team fit.\nThey discuss the importance of networking, brand building, managing your energy, fighting the desire for more, and weaving it all together.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 13976,
+  "outputTokens": 1307,
+  "usd": 0.082,
+  "basis": "observed (98 runs)"
+ },
+ "usage": {
+  "input": 19055,
+  "output": 1195,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1001,
+ "runMs": 24228,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "11b8e81c-ae30-4f94-9ed5-d04bc5f90901",
+   "ms": 7811,
+   "usage": {
+    "input": 7257,
+    "output": 493,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 4
+  },
+  {
+   "chunk": 1,
+   "requestId": "2da3294e-7672-4a2d-b371-411fa37fdcf4",
+   "ms": 5006,
+   "usage": {
+    "input": 7868,
+    "output": 314,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "24d67c6b-b5a6-43dc-b258-2566f97d4ed7",
+   "ms": 6240,
+   "usage": {
+    "input": 3930,
+    "output": 388,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 64,
+   "ms": 1917980,
+   "speaker": "chantastic",
+   "old": "spectrum.com/specfm/reactpodcast.",
+   "new": "spectrum.chat/specfm/reactpodcast.",
+   "source": "model-knowledge",
+   "reason": "Spectrum community URLs used the spectrum.chat domain.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "2128d5d329",
+   "segment": 0,
+   "ms": 180,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "experienced networked ⟦I⟧ think",
+   "note": "Possibly 'experienced network dev. I think' or 'experienced developer'; unclear audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f54a900e93",
+   "segment": 0,
+   "ms": 52767,
+   "time": "00:00:52",
+   "speaker": "chantastic",
+   "words": "358. 38.",
+   "note": "Likely a false start before '38'; verify what the speaker actually said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6358bc28d2",
+   "segment": 13,
+   "ms": 626710,
+   "time": "00:10:26",
+   "speaker": "Kyle Shevlin",
+   "words": "fraud phone screening",
+   "note": "'fraud' seems odd; possibly 'first' phone screening.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0fe2f733f3",
+   "segment": 3,
+   "ms": 268340,
+   "time": "00:04:28",
+   "speaker": "Kyle Shevlin",
+   "words": "Malcolm Gladwell's work",
+   "note": "Big Five reference; confirm the name the speaker said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3e4fcf9bfd",
+   "segment": 28,
+   "ms": 1073237,
+   "time": "00:17:53",
+   "speaker": "chantastic",
+   "words": "being set unsatisfied",
+   "note": "Low-confidence 'set' may be a false start for 'satisfied'; unclear from the text alone.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "10c9195453",
+   "segment": 47,
+   "ms": 1756990,
+   "time": "00:29:16",
+   "speaker": "Kyle Shevlin",
+   "words": "round golf",
+   "note": "Likely 'round of golf'. A word may be missing, so check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e6e32c00e6",
+   "segment": 39,
+   "ms": 1392040,
+   "time": "00:23:12",
+   "speaker": "Kyle Shevlin",
+   "words": "Matt Lumpkin",
+   "note": "This name is not in the seeds or notes, so its spelling should be checked against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "56433574a1",
+   "segment": 64,
+   "ms": 1952266,
+   "time": "00:32:32",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The spelling of the spec.fm editor's name is uncertain and may be Michael rather than Mikael.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:33:44.945Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "stage": "B",
+ "slug": "31",
+ "version": 2,
+ "stageA": {
+  "providerId": "3ea7065a-59b7-4d3a-ad84-9c57636edfcf",
+  "fingerprint": "d48ba93bb4431eb3797290d474615d5578b679b215405775415b69b77396806a",
+  "r2": "reactpodcast/transcripts/versions/31/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "db861336bd35e501276fd9d404caeff4311fc4ed233a4748782d36f5f7087b15",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Ryan Florence",
+  "Component Lifecycle Changes",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 31: Hooks are Mixins with Ryan Florence\n\nEpisode notes:\nRyan Florence is the co-creator of React Router and creator of accessibility-first React libraries Reach Router and Reach UI. Chantastic sits with him to talk about Hooks on the night before they're announced. They talk about React's API growth, if Suspense has taken React to framework-land, what caches and resources mean for developers, and the rebirth of mixins as Hooks.\nFeaturing\nRyan Florence — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nReact Holiday\nSeason 2 started last week.\nSign up here !\nLinks\nRyan's Tweet response to how React is changing\nReact lazy and memo announcement\nHooks announcement\nDan's and Sophie's talk \"React Today and Tomorrow\"\nreact-cache\nComponent Lifecycle Changes\nHooks docs\n\"Mixins are the future of React\" — @dan_abramov\nRyan's talk \"90% Cleaner React with Hooks\"\n\nDescription:\nRyan Florence is the co-creator of React Router and creator of accessibility-first React libraries Reach Router and Reach UI. Chantastic sits with him to talk about Hooks on the night before they're announced. They talk about React's API growth, if Suspense has taken React to framework-land, what caches and resources mean for developers, and the rebirth of mixins as Hooks.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 18714,
+  "outputTokens": 1737,
+  "usd": 0.1096,
+  "basis": "observed (106 runs)"
+ },
+ "usage": {
+  "input": 27143,
+  "output": 1676,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1421,
+ "runMs": 30613,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "992d5abf-44c7-46b3-a391-0b31041b9f52",
+   "ms": 7684,
+   "usage": {
+    "input": 7996,
+    "output": 530,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "711456c2-1316-415e-acb8-2850d9f76728",
+   "ms": 9732,
+   "usage": {
+    "input": 8302,
+    "output": 727,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "ea39e82a-4496-4b17-8191-4ee49209d805",
+   "ms": 3593,
+   "usage": {
+    "input": 8344,
+    "output": 192,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "97d7f9d7-54c5-45fe-8c3f-94ed509da00c",
+   "ms": 3932,
+   "usage": {
+    "input": 2501,
+    "output": 227,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 110,
+   "ms": 1309454,
+   "speaker": "chantastic",
+   "old": "Sebastien",
+   "new": "Sebastian",
+   "source": "model-knowledge",
+   "reason": "Sebastian Markbåge's first name is spelled Sebastian.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "Sebastien"
+   ],
+   "tokens": [
+    "Sebastian"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "He's- oh, he's very calming. We- you know, Sebastien comes up in this podcast a lot, and no one knows how to pronounce his name correctly.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 114,
+   "ms": 1323598,
+   "speaker": "chantastic",
+   "old": "Sebastien",
+   "new": "Sebastian",
+   "source": "model-knowledge",
+   "reason": "Sebastian Markbåge's first name is spelled Sebastian.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 11,
+   "replaced": [
+    "Sebastien"
+   ],
+   "tokens": [
+    "Sebastian"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "everyone is always like, oh yeah, you know, that talk by Sebastien Marc- I'm saying his name wrong, and I have to edit it out every time.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 119,
+   "ms": 1360740,
+   "speaker": "Ryan Florence",
+   "old": "Sebastien's",
+   "new": "Sebastian's",
+   "source": "model-knowledge",
+   "reason": "Sebastian Markbåge's first name is spelled Sebastian.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 81,
+   "replaced": [
+    "Sebastien's"
+   ],
+   "tokens": [
+    "Sebastian's"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "I- so before I do any sales calls with anybody, um, if they don't have like a, uh, English name that I know how to pronounce, uh, I always go on YouTube and like search, search for names, and there's all these videos to how to pronounce it, and I'll sit there and practice it before I'm on my sales call with the person. And uh and then one day I was like, wait, I don't know how to really pronounce Sebastien's last name. So I, I wasn't doing a sales call with him, but I don't know what I would sell him. Do you want me to train you on React? Um, but anyway, I still couldn't quite get it in there too because it sounded like there was a T at the end. It was like Marc Bogut.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien's"
+    ],
+    "newWords": [
+     "Sebastian's"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 180,
+   "speaker": "chantastic",
+   "old": "ReactiFlux,",
+   "new": "Reactiflux,",
+   "source": "model-knowledge",
+   "reason": "The Slack community's name is styled 'Reactiflux'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "d0b800e719",
+   "segment": 20,
+   "ms": 300395,
+   "time": "00:05:00",
+   "speaker": "chantastic",
+   "words": "like, React to Take the Wheel",
+   "note": "Low-confidence words in a post title, possibly 'Let React Take the Wheel'; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "aae27f4734",
+   "segment": 0,
+   "ms": 180,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "React. ReactiFlux",
+   "note": "The low-confidence 'React.' may be a false start before Reactiflux; left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "319540d946",
+   "segment": 78,
+   "ms": 1109400,
+   "time": "00:18:29",
+   "speaker": "chantastic",
+   "words": "DKPiano's",
+   "note": "Possibly a misheard person's name or handle; could not confirm who it refers to.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6b9e93a5e5",
+   "segment": 126,
+   "ms": 1408057,
+   "time": "00:23:28",
+   "speaker": "chantastic",
+   "words": "Donovan",
+   "note": "Possibly a reference to the community member Donovan; could not verify the name or its spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4782e91dbe",
+   "segment": 224,
+   "ms": 2654287,
+   "time": "00:44:14",
+   "speaker": "Speaker C",
+   "words": "Vincent Reimer",
+   "note": "Guest name for the next episode is not in the seeds or notes; the spelling may be 'Riemer'. Verify against the episode audio or the next episode title.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:41:10.450Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

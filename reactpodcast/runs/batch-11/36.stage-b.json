@@ -1,0 +1,285 @@
+{
+ "stage": "B",
+ "slug": "36",
+ "version": 2,
+ "stageA": {
+  "providerId": "4cb4270e-88cb-4c0c-903e-c5c6d72010d7",
+  "fingerprint": "ede9450b51cb36fd41a23838a95eb658e1c503b7fd213fd6295608c403c96498",
+  "r2": "reactpodcast/transcripts/versions/36/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "1fba5202b1a6e24ee6bb8990b7a6351c71b6fb27eec9ae056e8ce454387a86e9",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "swyx",
+  "Shawn Swyx Wang",
+  "Shawn Wang",
+  "React Conf 2018",
+  "JAMstack_conf_nyc",
+  "Netlify",
+  "Popmotion",
+  "Pose",
+  "React Hooks",
+  "React Suspense",
+  "Crazy React Asians",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 36: Be Wrong with Shawn Swyx Wang. On what's new in React, how best to learn, and what's going on in r/reactjs\n\nEpisode notes:\nShawn Swyx Wang moderates and organizes r/reactjs on Reddit.\nHe also works on developer experience at Netlify.\nShawn is a voracious learner and loves to share what he's learning and believes that everyone — regardless of experience — should \"learn in public\".\nChantastic asks him about what's new in React and how r/reactjs is helping developers learn React, get connected in the community, and find jobs.\nThey discuss strategies for being a lifelong learner, how to get started in React, the growth of React's API surface area, Hooks, Suspense, Concurrent Mode, designing APIs, and the future of React.\nFeaturing\nswyx — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReact Conf 2018\nJAMstack_conf_nyc\nNetlify\nPopmotion and Pose\nReact Podcast Interview with Matt Perry on Popmotion\nReact Hooks\nReact Suspense\nscheduler\nreact-cache\nr/reactjs\nStructure and Interpretation of Computer Programs Book\nfreeCodeCamp React curriculum\nCrazy React Asians\nSwyx and Chantastic talking Suspense on YouTube\n\nDescription:\nShawn Swyx Wang moderates and organizes r/reactjs on Reddit.\nHe also works on developer experience at Netlify.\nShawn is a voracious learner and loves to share what he's learning and believes that everyone — regardless of experience — should \"learn in public\".\nChantastic asks Shawn about what's new in React and how r/reactjs is helping developers learn React, get connected in the community, and find jobs.\nThey discuss strategies for being a lifelong learner, how to get started in React, the growth of React's API surface area, Hooks, Suspense, Concurrent Mode, designing APIs, and the future of React.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 17535,
+  "outputTokens": 1635,
+  "usd": 0.1028,
+  "basis": "observed (101 runs)"
+ },
+ "usage": {
+  "input": 25235,
+  "output": 1802,
+  "cacheRead": 0
+ },
+ "costUsd": 0.137,
+ "runMs": 32669,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "36550a8e-9bb9-43f1-ad8c-c9e42d1abe5e",
+   "ms": 7846,
+   "usage": {
+    "input": 8920,
+    "output": 542,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "38a54a68-881e-4514-8e04-265acdc12f4d",
+   "ms": 12045,
+   "usage": {
+    "input": 9353,
+    "output": 856,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "5895ea54-0a7e-4c56-add3-d9b26a2aaf37",
+   "ms": 6915,
+   "usage": {
+    "input": 6962,
+    "output": 404,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 49,
+   "ms": 862297,
+   "speaker": "swyx",
+   "old": "Sebastien",
+   "new": "Sebastian",
+   "source": "model-knowledge",
+   "reason": "The React core team member Sebastian Markbåge spells his first name 'Sebastian'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 19,
+   "replaced": [
+    "Sebastien"
+   ],
+   "tokens": [
+    "Sebastian"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "And then they drop this out of the the blue and it's just like, wow. Um, and obviously that's Sebastien uh working for, for, for you. Um, but with hooks, I think it's more about like encouraging, uh, you to think about uh a more functional form of what React is. And um it's funny because like my first React job, uh uh my boss was someone who came from the Java world, and he said he liked React because it was object-oriented with all the classes.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien"
+    ],
+    "newWords": [
+     "Sebastian"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 63,
+   "ms": 1063680,
+   "speaker": "swyx",
+   "old": "walk",
+   "new": "Walke",
+   "source": "model-knowledge",
+   "reason": "Jordan Walke is the creator of React, which fits 'he knew this 4 years ago'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "walk"
+   ],
+   "tokens": [
+    "Walke"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "And it just blows my mind that, um, Jordan walk knew this. He knew this 4 years ago, um, when people were like, what's the future of React? Like, he was like, yeah, we'll probably get async rendering. And, and he said that 4 years ago, and he like- I don't know, right? These guys come from a different planet. Um, and, and, uh, I'm just glad- I think, I think we're learning a lot, right, as we, as we follow along. Yeah. So I think, uh, one of the things I actually tweeted out, uh, a while ago when I was like learning the internals of React and just looking, looking at like the way they think about things and the way they make decisions on APIs is it gives you a framework for looking at other problems that are not nothing to do with React, but just like good architecture, good programming, good API design. Um, and so I I appreciate that. React is React is uh a religion, uh more um and and and a lifestyle.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 89,
+   "ms": 1461589,
+   "speaker": "swyx",
+   "old": "our React.js",
+   "new": "r/reactjs",
+   "source": "notes",
+   "reason": "Swyx is describing the subreddit he moderates; the recogniser split r/reactjs into two words.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "our",
+    "React.js"
+   ],
+   "tokens": [
+    "r/reactjs"
+   ],
+   "segmentBefore": "Yeah, I like to say that in, in the, our React.js community, uh, we help people get started in React and then help people get jobs in React and everything in between. Is, is a nice, uh, marketing tagline.",
+   "overCorrection": {
+    "oldWords": [
+     "React.js"
+    ],
+    "newWords": [
+     "r/reactjs"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 17,
+   "ms": 224230,
+   "speaker": "swyx",
+   "old": "full stack academy",
+   "new": "Fullstack Academy",
+   "source": "model-knowledge",
+   "reason": "Fullstack Academy is the well-known New York coding bootcamp; the recogniser split its name.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 93,
+   "ms": 1526806,
+   "speaker": "swyx",
+   "old": "ReactiFlux, uh, with",
+   "new": "Reactiflux",
+   "source": "model-knowledge",
+   "reason": "Reactiflux is the name of the React chat community.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 1,
+   "segment": 93,
+   "ms": 1526806,
+   "speaker": "swyx",
+   "old": "ReactiFlux,",
+   "new": "Reactiflux,",
+   "source": "model-knowledge",
+   "reason": "Reactiflux is the name of the React chat community.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "old text matches more than once in the segment"
+  }
+ ],
+ "listens": [
+  {
+   "id": "79b12befe5",
+   "segment": 85,
+   "ms": 1371190,
+   "time": "00:22:51",
+   "speaker": "swyx",
+   "words": "React Fusion",
+   "note": "Confirm the name of the Prepack plus React project being referenced.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "df6af272c1",
+   "segment": 91,
+   "ms": 1473320,
+   "time": "00:24:33",
+   "speaker": "swyx",
+   "words": "Dan ⟦picked,⟧",
+   "note": "Low-confidence word; unclear what was said about Dan making him a mod.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8bb5cb05c9",
+   "segment": 150,
+   "ms": 2321000,
+   "time": "00:38:41",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Spec.fm producer's first name was low-confidence, and its spelling can't be confirmed from the seeds or notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b41dde1b49",
+   "segment": 141,
+   "ms": 2210350,
+   "time": "00:36:50",
+   "speaker": "swyx",
+   "words": "Godwin's Law",
+   "note": "The law described here is Cunningham's Law, but the speaker may really have said Godwin's; left as is.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:36:29.986Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

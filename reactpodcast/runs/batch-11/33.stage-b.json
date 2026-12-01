@@ -1,0 +1,400 @@
+{
+ "stage": "B",
+ "slug": "33",
+ "version": 2,
+ "stageA": {
+  "providerId": "5e189c43-045a-4775-8f7a-4d5c112c6114",
+  "fingerprint": "dd113100bd00f49901b8439804da3e8720d54c2de34e07646fe692abf32bc756",
+  "r2": "reactpodcast/transcripts/versions/33/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "f115b6945b9b0eb694e79d76155f31851c08ea7c2aa2ea0c57fc1c0451281e03",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Laurie Voss",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 33: Transcendence and the Future of React with Laurie Voss\n\nEpisode notes:\nLaurie Voss is the Co-founder/COO of npm. He’s traveling the world and telling developers about npm and the future of JavaScript. Chantastic asks about his bold predictions for 2019, what the future brings for React, and how React could beat web components. They talk about fresh npm commands and security features, why teams are picking Vue or Ember, some sad truths about maintaining a diverse company, and the lgbtq.technology slack.\nFeaturing\nLaurie Voss — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nThis year in JavaScript: 2018 in review and npm’s predictions for 2019 on the npm blog\nnpm and the future of JavaScript at JSConfUS 2018 (video)\nnpm and the future of JavaScript at NEJS CONF 2018 (video)\nlgbtq.technology\nnpm audit and npm audit fix\nnpm ci\nnpm private account and org pricing\nnpm enterprise\n\nDescription:\nLaurie Voss is the Co-founder/COO of npm. He’s traveling the world and telling developers about npm and the future of JavaScript. Chantastic asks about his bold predictions for 2019, what the future brings for React, and how React could beat web components. They talk about fresh npm commands and security features, why teams are picking Vue or Ember, some sad truths about maintaining a diverse company, and the lgbtq.community slack.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21186,
+  "outputTokens": 1968,
+  "usd": 0.1241,
+  "basis": "observed (104 runs)"
+ },
+ "usage": {
+  "input": 28178,
+  "output": 2126,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1552,
+ "runMs": 35660,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "00f6f0e8-5933-4baa-852d-777cd739a22f",
+   "ms": 7373,
+   "usage": {
+    "input": 7481,
+    "output": 498,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "6ca772c3-87f1-4b17-93e4-454fa93aad7f",
+   "ms": 6952,
+   "usage": {
+    "input": 8142,
+    "output": 517,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "0db236d9-41bc-4365-9d93-1ccb9826a2ee",
+   "ms": 12226,
+   "usage": {
+    "input": 8670,
+    "output": 936,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "8b5ec046-7f71-4811-9b8b-b679ed0ba8bf",
+   "ms": 3696,
+   "usage": {
+    "input": 3885,
+    "output": 175,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 28,
+   "ms": 516280,
+   "speaker": "chantastic",
+   "old": "NPM",
+   "new": "npm",
+   "source": "seed",
+   "reason": "Product name is styled lowercase as npm.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "NPM"
+   ],
+   "tokens": [
+    "npm"
+   ],
+   "segmentBefore": "Crazy. In your talk, you talk about how NPM had started originally as the Node Package Manager.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 30,
+   "ms": 524685,
+   "speaker": "chantastic",
+   "old": "NPM",
+   "new": "npm",
+   "source": "seed",
+   "reason": "Product name is styled lowercase as npm.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "NPM"
+   ],
+   "tokens": [
+    "npm"
+   ],
+   "segmentBefore": "Right. And how that is shifting, and the majority of users of NPM are using it to make web applications.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 33,
+   "ms": 534309,
+   "speaker": "Laurie Voss",
+   "old": "NPM",
+   "new": "npm",
+   "source": "seed",
+   "reason": "Product name is styled lowercase as npm.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "NPM"
+   ],
+   "tokens": [
+    "npm"
+   ],
+   "segmentBefore": "So the the stats are 93% of people who use NPM are using uh are using it to write code for the browser. That's not us guessing. That's us running a survey of 16,000 people and asking them, what are you up to? In that same group, 70% say they are writing some server-side code, but the focus for most people is frontend applications. And that is a total reversal of how npm thought it was going to be.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 53,
+   "ms": 1224369,
+   "speaker": "Laurie Voss",
+   "old": "Mirovich",
+   "new": "Meyerovich",
+   "source": "model-knowledge",
+   "reason": "The study of programming language adoption is by Leo Meyerovich.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 423,
+   "replaced": [
+    "Mirovich"
+   ],
+   "tokens": [
+    "Meyerovich"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Sure, I can make the uncontroversial ones. Um the the most the most uncontroversial one is that no framework is going to last forever. Uh I My examples were Backbone and jQuery. People like to hate on jQuery now. jQuery was an amazing, amazing invention that completely changed the way that we use the web and that we program the web. And people sort of say that, you know, oh, jQuery is dead now. jQuery isn't dead now. jQuery transcended, right? Like document selectors. jQuery invented those and they're part of the browser now. jQuery was so useful. We built it into the browser and we didn't need the- we didn't need jQuery anymore because now it's in everything. Yeah. But jQuery, the library, uh its heyday was only about 4 or 5 years. Um Backbone had a similar lifespan. React is 3.5 or 4 years into into that cycle right now. Um and I think the most interesting thing about React is that it has the potential to do what jQuery did. It has the potential to transcend rather than decay. Because what tends to happen with frameworks is people use a framework, they love a framework, they learn from the framework, and they build a better version of that framework or a new framework that learns from the mis- mistakes of the last one, and the new one takes off. And the old framework doesn't fall off of a cliff. People continue to use, you know, continue to maintain applications written in the previous framework, but they slowly retire those applications. And as a result, the usage for that, um, for that library slowly decays, and the new one begins to take off. And like, by default, that will happen to React too. By default, that happens to every library. Yeah. But there is a sort of escape clause, which is if React is so useful that we build it into browsers in the way that we built jQuery into browsers. If the component model that React has introduced becomes a first-class construct to browser manufacturers, which is not impossible, then React could do what jQuery did and just sort of like, you know, ascend into the pantheon of like, it's web technology now. We don't even think of it as a library. And the thing that could do that for React is if React is- if React components are truly reusable. So one of the things, the other things that I mentioned in the talk is this study by Leo Mirovich of uh um programming language selection. He studied academically why people pick what programming languages they pick. Um you know is it because they like the features, they like the language, they love the performance, their you know their boss tells them that they have to, you know what are all the possible reasons? Um and over and above anything else was there was a library in that language that helped me do it. People will pick a language because of the libraries, not the way other way around. That goes a long way to explaining JavaScript's success because npm is so big these days that people are being driven into JavaScript, sometimes against their will, just because there's so many npm libraries that help them do what they want to do. If React components are truly reusable, if it becomes the pattern that people start putting websites together not by writing a bunch of HTML, but by installing a bunch of reusable React components and and starting to glue them together at a higher level of abstraction, there could become this sort of gravity well of really useful reusable React components that keep more people sucking more people into React. They'll write more components. This ever-growing library of components will become unstoppable and nobody will ever stop using React. That could happen. The odds are against it. Sure. But it is- it is- I would say that if it doesn't happen in the next 18 months, it won't happen.",
+   "overCorrection": {
+    "oldWords": [
+     "Mirovich"
+    ],
+    "newWords": [
+     "Meyerovich"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 81,
+   "ms": 1958180,
+   "speaker": "Laurie Voss",
+   "old": "Lyft Security",
+   "new": "Lift Security",
+   "source": "model-knowledge",
+   "reason": "The security company npm acquired (Adam Baldwin's firm) is ^Lift Security, not Lyft.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 373,
+   "replaced": [
+    "Lyft",
+    "Security"
+   ],
+   "tokens": [
+    "Lift",
+    "Security"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Uh, in the same set of survey data that we have been basing the rest of this talk on, we asked people a lot of questions about security. Um, and uh, something like 77% of people said that they were concerned about the security of the open source packages they use. That's not really surprising. Everyone should be concerned about security. Um, but 52% of people said that the tools that they use, uh, the tools available, um, to judge the security of open source software were not good enough. And that's not great. It's that that's that doesn't mean like oh, it's too hard or it's too much trouble. They were like, the the tools don't exist, was the message. Since the very beginning of npm Inc. in 2014, we were like, and one day we should start getting into package security. And it was becoming a bigger and bigger problem that we couldn't hand wave away. And we were like, okay, this is going to be really, really expensive, but we are going to have to become a security company as well. That was not the plan. We had a plan that was gonna get us to profitability. It was gonna be great and we had to be like, actually, no, we're gonna have to take a bunch of our money. We're gonna have to buy a security company, uh and we're going to have to become a security company. And it is going to push the whole plan out by a couple more years because it turns out security is too important to wait. So that's what we did. Luckily, we had— uh there was a company sitting there, the perfect company to buy, uh Lift Security, who'd been our security auditors since the beginning of npm Inc. Adam Baldwin in particular was a, uh you know, like a personal friend to us as well as a really leading light in JavaScript security. And he'd also been sort of like batting down the door for a couple of years going, this is really stupid that I'm outside of npm. We were like, we agree, but you're really expensive. Um, but eventually we figured it out. Yeah. And so now now Lyft Security is part of npm Inc. Um, and we've turned a bunch of of uh Lyft's products into uh just features of npm, which is honestly what they always should have been.",
+   "overCorrection": {
+    "oldWords": [
+     "Lyft"
+    ],
+    "newWords": [
+     "Lift"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 81,
+   "ms": 1962726,
+   "speaker": "Laurie Voss",
+   "old": "Lyft's",
+   "new": "Lift's",
+   "source": "model-knowledge",
+   "reason": "Same company, ^Lift Security; the recogniser used the ride-share spelling.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 389,
+   "replaced": [
+    "Lyft's"
+   ],
+   "tokens": [
+    "Lift's"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Uh, in the same set of survey data that we have been basing the rest of this talk on, we asked people a lot of questions about security. Um, and uh, something like 77% of people said that they were concerned about the security of the open source packages they use. That's not really surprising. Everyone should be concerned about security. Um, but 52% of people said that the tools that they use, uh, the tools available, um, to judge the security of open source software were not good enough. And that's not great. It's that that's that doesn't mean like oh, it's too hard or it's too much trouble. They were like, the the tools don't exist, was the message. Since the very beginning of npm Inc. in 2014, we were like, and one day we should start getting into package security. And it was becoming a bigger and bigger problem that we couldn't hand wave away. And we were like, okay, this is going to be really, really expensive, but we are going to have to become a security company as well. That was not the plan. We had a plan that was gonna get us to profitability. It was gonna be great and we had to be like, actually, no, we're gonna have to take a bunch of our money. We're gonna have to buy a security company, uh and we're going to have to become a security company. And it is going to push the whole plan out by a couple more years because it turns out security is too important to wait. So that's what we did. Luckily, we had— uh there was a company sitting there, the perfect company to buy, uh Lift Security, who'd been our security auditors since the beginning of npm Inc. Adam Baldwin in particular was a, uh you know, like a personal friend to us as well as a really leading light in JavaScript security. And he'd also been sort of like batting down the door for a couple of years going, this is really stupid that I'm outside of npm. We were like, we agree, but you're really expensive. Um, but eventually we figured it out. Yeah. And so now now Lift Security is part of npm Inc. Um, and we've turned a bunch of of uh Lyft's products into uh just features of npm, which is honestly what they always should have been.",
+   "overCorrection": {
+    "oldWords": [
+     "Lyft's"
+    ],
+    "newWords": [
+     "Lift's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 98,
+   "ms": 2408410,
+   "speaker": "chantastic",
+   "old": "LGBTQ.Tech,",
+   "new": "lgbtq.technology,",
+   "source": "notes",
+   "reason": "The episode notes give the Slack's domain as lgbtq.technology.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 65,
+   "replaced": [
+    "LGBTQ.Tech,"
+   ],
+   "tokens": [
+    "lgbtq.technology,"
+   ],
+   "segmentBefore": "So we're gonna wrap up in just a second, but I wanted to ask you about a community that you started. One of my hopes for this show is that as people learn about open source communities or Slack communities, they'd be able to find safe places to communicate, share their experiences, hear from other developers that maybe had shared experiences. And uh you started LGBTQ.Tech, and uh it's a Slack group. Yep. And um yeah, can you tell me more about that?",
+   "overCorrection": {
+    "oldWords": [
+     "LGBTQ.Tech,"
+    ],
+    "newWords": [
+     "lgbtq.technology,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 99,
+   "ms": 2419383,
+   "speaker": "Laurie Voss",
+   "old": "LGBTQ.Tech,",
+   "new": "lgbtq.technology,",
+   "source": "notes",
+   "reason": "The episode notes give the Slack's domain as lgbtq.technology.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "LGBTQ.Tech,"
+   ],
+   "tokens": [
+    "lgbtq.technology,"
+   ],
+   "segmentBefore": "Um, the funny thing about LGBTQ.Tech, the LGBTQ Slack, as we usually call it, is that it was almost entirely an accident. Um, one of the, one of the things that I've done in my life repeatedly is formed online spaces for queer geeks. It's just the thing that I do. I used to— I, I still own, in fact, a domain called gaygeeks.org where I created a forum which was like specifically for that. Um, and there were a bunch of other times that I've done this in my career in the last 20 years. And so it was almost an afterthought in like 2014. I was like, huh, this Slack thing seems to be working off. And in fact, it was literally because Slack had added the feature of being able to have multiple Slack groups in the client at the same time. Oh yeah, yeah. And I was like, oh well, I'm only in one Slack and I want to see what that feature looks like. What Slack should I create? I know, I'll create a Queer Slack. I tweeted, if I created a Queer Slack, would anybody join? And immediately like 200 people were like, yeah, obviously we would. And so I created it mostly just to see what the Slack client looked like. With 2 slacks in it, and now there's like 4,000 people.",
+   "overCorrection": {
+    "oldWords": [
+     "LGBTQ.Tech,"
+    ],
+    "newWords": [
+     "lgbtq.technology,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 63,
+   "ms": 1522560,
+   "speaker": "Laurie Voss",
+   "old": "mark- key",
+   "new": "marquee",
+   "source": "model-knowledge",
+   "reason": "The recogniser split the deprecated HTML marquee tag into two words.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 99,
+   "ms": 2417270,
+   "speaker": "Laurie Voss",
+   "old": "working",
+   "new": "taking",
+   "source": "model-knowledge",
+   "reason": "In context the low-confidence word is 'taking', as in 'this Slack thing seems to be taking off'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "5190ef4611",
+   "segment": 61,
+   "ms": 1511124,
+   "time": "00:25:11",
+   "speaker": "Laurie Voss",
+   "words": "Native Modules proposal",
+   "note": "The proposal name for direct DOM access from WebAssembly may be something else, such as host bindings or interface types; the speaker himself was unsure.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6a45bbf420",
+   "segment": 98,
+   "ms": 2386190,
+   "time": "00:39:46",
+   "speaker": "chantastic",
+   "words": "LGBTQ.Tech",
+   "note": "Check whether the speaker says 'dot technology' or just 'Tech'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0f5aaf133b",
+   "segment": 132,
+   "ms": 2837800,
+   "time": "00:47:17",
+   "speaker": "chantastic",
+   "words": "reactpodcast.com/13",
+   "note": "Episode title says 33; the URL number may be misheard (33 vs 13).",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:39:20.757Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

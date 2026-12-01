@@ -1,0 +1,243 @@
+{
+ "stage": "B",
+ "slug": "40",
+ "version": 2,
+ "stageA": {
+  "providerId": "ad29f351-1eb9-43f2-819d-1fbe66bfd0a9",
+  "fingerprint": "fc72c93c3612368762ce4918c2063faac52ee0b07301afdf56db595c4797fbbb",
+  "r2": "reactpodcast/transcripts/versions/40/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "357576dcc50ec381507c4509402944d1a14a40aab2716b0c08ff642a5246fd3d",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Cassidy Williams",
+  "GraphQL",
+  "Apollo Client",
+  "Kelly Hoey",
+  "Kimberly Bryant",
+  "Professor Sue Black",
+  "CKEYS",
+  "Linode",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 40: Lift as you Climb with Cassidy Williams. On React, Redux, and GraphQL at CodePen, teaching, @smkmeetup, following your dreams (literally), and building your dream network.\n\nEpisode notes:\nCassidy Williams is a Senior Software Engineer CodePen in Seattle — using React, Redux, GraphQL, and Apollo Client to build the frontend of CodePen and CodePen Projects.\nChantastic asks about building a startup on a plane, maximizing side hustle effort, the importance of networking, and what it's like to meet your heroes.\nThey discuss tips for getting great advice from smart people, building passive income, finding safe workplaces, and what it looks like to lift as you climb.\nFeaturing\nCassidy Williams — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nGraphQL\nApollo Client\nBritish Airways' In-Flight Hackathon Spawns Solutions To The Engineering Crunch — TechCrunch article on Ungrounded \"Innovation Lab In The Sky\" and AdvisHer.\nKelly Hoey\nKimberly Bryant — founder of Black Girls Code .\nProfessor Sue Black\nBuilding Your Dream Network: Forging Powerful Relationships in a Hyper-Connected World — by J. Kelly Hoey\n@smkmeetup — Seattle Mechanical Keyboard Meetup\nCKEYS — Keyboards and Workshops\nMassdrop x Hasbro Scrabble Keyboard\nJavaScript and React for Developers: Master the Essentials — Cassidy's Udemy course.\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\n\nDescription:\nCassidy Williams is a Senior Software Engineer CodePen in Seattle — using React, Redux, GraphQL, and Apollo Client to build the frontend of CodePen and CodePen Projects.\nChantastic asks about building a startup on a plane, maximizing side hustle effort, the importance of networking, and what it's like to meet your heroes.\nThey discuss tips for getting great advice from smart people, building passive income, finding safe workplaces, and what it looks like to lift as you climb.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 20454,
+  "outputTokens": 1919,
+  "usd": 0.1202,
+  "basis": "observed (97 runs)"
+ },
+ "usage": {
+  "input": 28322,
+  "output": 1119,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1357,
+ "runMs": 24242,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "c3caaf80-e4bc-4f5b-a687-9bd83d055083",
+   "ms": 4698,
+   "usage": {
+    "input": 8045,
+    "output": 263,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "52cdbf61-4bc0-43d4-8468-49297bf77afe",
+   "ms": 5881,
+   "usage": {
+    "input": 8749,
+    "output": 423,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "25b56f05-2f33-425e-81b6-22594858fe54",
+   "ms": 5318,
+   "usage": {
+    "input": 7980,
+    "output": 244,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "bbd23983-aafc-43fe-afd0-e470df038f60",
+   "ms": 3270,
+   "usage": {
+    "input": 3548,
+    "output": 189,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 198410,
+   "speaker": "chantastic",
+   "old": "advisor,",
+   "new": "AdvisHer,",
+   "source": "notes",
+   "reason": "Cassidy's funded startup was AdvisHer, per the episode notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 154,
+   "replaced": [
+    "advisor,"
+   ],
+   "tokens": [
+    "AdvisHer,"
+   ],
+   "segmentBefore": "So, you are a person online that I just- I love your energy. Um, I know this is the first time that we've we've had a chance to talk. But you are like an inspiration to me because you just- you have like this really like happy energy. You're always doing these things that are that are interesting and um kind of like maintaining some level of sanity. It appears from the outside at least. And um yeah, you've just you've just done a lot. You um have like a lot of things that like I aspire to do. Like you've you've done TED Talks, uh or done a TEDx Talk. Uh you are listed Glamour's 35 Under 35. I'm out of that. They they probably wouldn't have called me anyway as a guy. Um but uh you've worked at Microsoft, Intuit, Venmo, Amazon. You um developed and received funding for your own idea, advisor, and um shipped an officially licensed Scrabble keyboard. Like, you're all over the place and like you seem to like be able to like keep it all together. First of all, just like, how do you do it? Do you have like a a secret trick, like a magic trick that-",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 46,
+   "ms": 988948,
+   "speaker": "chantastic",
+   "old": "AdviseHer.",
+   "new": "AdvisHer.",
+   "source": "notes",
+   "reason": "The project name is spelled AdvisHer in the episode notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "AdviseHer."
+   ],
+   "tokens": [
+    "AdvisHer."
+   ],
+   "segmentBefore": "That's amazing. So now the thing that you built was AdviseHer.",
+   "overCorrection": {
+    "oldWords": [
+     "AdviseHer."
+    ],
+    "newWords": [
+     "AdvisHer."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 136,
+   "ms": 2441940,
+   "speaker": "chantastic",
+   "old": "AdviseHer",
+   "new": "AdvisHer",
+   "source": "notes",
+   "reason": "The episode notes spell the project name as AdvisHer.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "AdviseHer"
+   ],
+   "tokens": [
+    "AdvisHer"
+   ],
+   "segmentBefore": "Awesome. Um, you had in your idea for AdviseHer was this idea of developing um women in STEM. Learning. And I'm curious, in today, like, where we're at today, do you have advice for how to support and develop women in engineering and companies?",
+   "overCorrection": {
+    "oldWords": [
+     "AdviseHer"
+    ],
+    "newWords": [
+     "AdvisHer"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 73,
+   "ms": 1465700,
+   "speaker": "Cassidy Williams",
+   "old": "me",
+   "new": "meet",
+   "source": "model-knowledge",
+   "reason": "The low-confidence word in \"Let's me tomorrow\" is clearly \"meet\", given the context of asking for coffee.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "beb340642d",
+   "segment": 49,
+   "ms": 992660,
+   "time": "00:16:32",
+   "speaker": "Cassidy Williams",
+   "words": "Kimberly Black",
+   "note": "The speaker misspoke and then corrected herself to Kimberly Bryant, so this is left as spoken.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9b21b5dacb",
+   "segment": 144,
+   "ms": 2713540,
+   "time": "00:45:13",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:32:52.767Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "stage": "B",
+ "slug": "34",
+ "version": 2,
+ "stageA": {
+  "providerId": "ddd9513b-b179-4fab-8bbe-faf95af27ffe",
+  "fingerprint": "fc481ca4513dd44054a1ef060cc58cf5a58354bd764e7dce406ec52f9d0f165a",
+  "r2": "reactpodcast/transcripts/versions/34/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "c0f79a01ed99b947126f200284666dc4c4c72a45ac5d0ee54b3c2e637b900446",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jen Luker",
+  "Chrome",
+  "Firefox",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 34: Just Use a Button with Jen Luker\n\nEpisode notes:\nJen Luker is a lead software engineer at Formidable Labs, keynote speaker, host of @BookBytesFM, and expert knitter. Chantastic asks her about the Fiber Arts Corner at React Conf, the history that textiles and programming share, and how we can make our apps more accessible.\nFeaturing\nJen Luker — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nFiber Arts Circle on Periscope\nJacquard loom on Wikipedia\n99% Invisible Podcast Kids: Articles of Interest #1 — discussing Jacquard Loom and connection to software\nKnitting Is Coding | Lindiwe Matlali | TEDxBeaconStreet\nAccessibility: Beyond the Basics — Jen's talk on accessibility\nChain React 2018: Be a React Native A11y — Jen's talk on accessibility in React Native\nAxe Developer Tools by Deque — Chrome , Firefox\nHusky: Git hooks made easy\neslint-plugin-jsx-a11y\neslint-plugin-react-native-a11y\n\nDescription:\nJen Luker is a lead software engineer at Formidable Labs, keynote speaker, host of @BookBytesFM, and expert knitter. Chantastic asks her about the Fiber Arts Corner at React Conf, the history that textiles and programming share, and how we can make our apps more accessible.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 15035,
+  "outputTokens": 1401,
+  "usd": 0.0882,
+  "basis": "observed (103 runs)"
+ },
+ "usage": {
+  "input": 21141,
+  "output": 698,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0985,
+ "runMs": 19077,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "01726a89-dd17-4d6d-8f54-c8dd19752b56",
+   "ms": 1454,
+   "usage": {
+    "input": 8167,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "da80814b-5e71-46ea-9d90-c79215098632",
+   "ms": 6132,
+   "usage": {
+    "input": 7827,
+    "output": 394,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "3032024a-8201-44e4-a71f-4cecc843283a",
+   "ms": 6007,
+   "usage": {
+    "input": 5147,
+    "output": 288,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  }
+ ],
+ "applied": [],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": -1,
+   "ms": null,
+   "speaker": null,
+   "old": "_",
+   "new": "",
+   "source": "model-knowledge",
+   "reason": "",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "unknown segment"
+  }
+ ],
+ "listens": [
+  {
+   "id": "153a705d7c",
+   "segment": 133,
+   "ms": 1422480,
+   "time": "00:23:42",
+   "speaker": "Jen Luker",
+   "words": "webhooks",
+   "note": "Husky uses Git hooks; the speaker may have said 'Git hooks' and been misrecognised. Check the audio before changing anything.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7d7e8cea03",
+   "segment": 161,
+   "ms": 1641950,
+   "time": "00:27:21",
+   "speaker": "Jen Luker",
+   "words": "World Trade Organization",
+   "note": "The 15% disability figure comes from the World Health Organization. The speaker may have misspoken, or this may be a mishearing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "380cccde89",
+   "segment": 161,
+   "ms": 1648820,
+   "time": "00:27:28",
+   "speaker": "Jen Luker",
+   "words": "census owners",
+   "note": "This phrase is odd and may be a misrecognition (e.g. 'census answerers' or 'census respondents').",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:38:17.302Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

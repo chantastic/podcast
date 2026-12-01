@@ -1,0 +1,206 @@
+{
+ "stage": "B",
+ "slug": "35",
+ "version": 2,
+ "stageA": {
+  "providerId": "a20d5c7b-79e2-4386-af94-0cf31c3906e5",
+  "fingerprint": "63b2960ba0720e814bcaf0a6c7074794bef3e3e4d42da7acf5edc2ba71852911",
+  "r2": "reactpodcast/transcripts/versions/35/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "a6195bab0f4fe70fd62609b448090d840058cf830acf58f252f9e217517593c8",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Matt Perry",
+  "Popmotion",
+  "Pose",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 35: Make the Web Look Great with Matt Perry. On declarative animation, open source management, and importance of the open web\n\nEpisode notes:\nMatt Perry is the developer behind Popmotion, a declarative animation library for the web. Chantastic asks his inspiration for Popmotion, the difficulties of maintaining a low-level open source library, what he thinks declarative APIs might look like in the future. Their discussion goes all over the place. You kinda just have to listen…\nFeaturing\nMatt Perry — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nPopmotion — Simple libraries for delightful interfaces\nPose — A truly simple animation library for React, React Native, and Vue\nThe Path To A Declaratively Animated Future - Matt Perry - React Conf 2018\n\nDescription:\nMatt Perry is the developer behind Popmotion, a declarative animation library for the web. Chantastic asks his inspiration for Popmotion, the difficulties of maintaining a low-level open source library, what he thinks declarative APIs might look like in the future. Their discussion goes all over the place. You kinda just have to listen…",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19339,
+  "outputTokens": 1806,
+  "usd": 0.1135,
+  "basis": "observed (102 runs)"
+ },
+ "usage": {
+  "input": 28092,
+  "output": 1386,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1401,
+ "runMs": 29112,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0a4cf86e-9f10-448f-9f43-c1ca6442a450",
+   "ms": 6988,
+   "usage": {
+    "input": 8222,
+    "output": 449,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "8a1fafd7-526b-484f-afae-d67c96046489",
+   "ms": 5717,
+   "usage": {
+    "input": 8356,
+    "output": 319,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "a3c162da-e04b-4d1e-a153-3a8e94b67ba4",
+   "ms": 8150,
+   "usage": {
+    "input": 8346,
+    "output": 545,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  },
+  {
+   "chunk": 3,
+   "requestId": "6e11c47f-5628-4e98-92b2-efc07ba7d600",
+   "ms": 2532,
+   "usage": {
+    "input": 3168,
+    "output": 73,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 197,
+   "ms": 2639210,
+   "speaker": "Matt Perry",
+   "old": "you'll you saying",
+   "new": "you'll be saying",
+   "source": "model-knowledge",
+   "reason": "Low-confidence 'you' is clearly 'be' in 'what you'll be saying'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a0675e20b8",
+   "segment": 51,
+   "ms": 632284,
+   "time": "00:10:32",
+   "speaker": "Matt Perry",
+   "words": "Vue is in I-E-U.",
+   "note": "Likely 'view, as in V-I-E-W' (contrasting with 'Vue V-U-E'); low-confidence words, so this needs checking against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "72042c0a18",
+   "segment": 61,
+   "ms": 800360,
+   "time": "00:13:20",
+   "speaker": "Matt Perry",
+   "words": "Pose and React Animated are the engines",
+   "note": "The context suggests the speaker may have said 'Popmotion and React Animated are the engines', since the next clause calls Pose the brain. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7e453e678c",
+   "segment": 127,
+   "ms": 1656140,
+   "time": "00:27:36",
+   "speaker": "Matt Perry",
+   "words": "make the user a part of even tweens",
+   "note": "Unclear phrase with a low-confidence word; the speaker may have said something like 'make velocity a part of tweens'. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2b798d7ed4",
+   "segment": 139,
+   "ms": 1886251,
+   "time": "00:31:26",
+   "speaker": "Matt Perry",
+   "words": "root transitions",
+   "note": "Almost certainly 'route transitions' (React Router / Reach Router), but the words are not marked low-confidence, so they were not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0e94223e76",
+   "segment": 141,
+   "ms": 1890450,
+   "time": "00:31:30",
+   "speaker": "Matt Perry",
+   "words": "when the root hasn't loaded, the incoming root",
+   "note": "Likely 'route' rather than 'root'; not marked low-confidence, so left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2bb5239e3f",
+   "segment": 151,
+   "ms": 2077920,
+   "time": "00:34:37",
+   "speaker": "Matt Perry",
+   "words": "take a lick.",
+   "note": "Low-confidence phrase; the intended expression is unclear (possibly 'take a joke').",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7df8f88cfc",
+   "segment": 199,
+   "ms": 2656363,
+   "time": "00:44:16",
+   "speaker": "Matt Perry",
+   "words": "next",
+   "note": "\"next to you've got\" may be misheard (e.g. \"when you've got\"); low confidence and ambiguous.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:37:28.870Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}
