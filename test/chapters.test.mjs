@@ -141,6 +141,20 @@ describe('the stage (fake gateway, R2, D1)', () => {
     assert.notEqual(plain.key, voiced.key, 'a new voice asks again');
     assert.match(config.chapters.summaryStyle, /Direct and upfront/);
   });
+  test('the host\'s written intro informs the summary, and its names count as known', async () => {
+    const intro = 'Tom Preston-Werner is building a full-stack framework. https://example.com/x See Jamstack.';
+    const plan = await chaptersPlan({ show, config }, { ...args, intro });
+    assert.ok(plan.messages[1].content.includes("The host's own written intro") && plan.messages[1].content.includes('Tom Preston-Werner is building'));
+    assert.ok(!plan.messages[1].content.includes('https://'), 'links are left out');
+    assert.notEqual(plan.key, (await chaptersPlan({ show, config }, args)).key);
+    const h = harness();
+    const said = 'The guest answers twenty questions about Redwood, and explains where Jamstack fits with GraphQL and Prisma today.';
+    h.io.fetch = async () => new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ ...answer, summary: said }) } }], usage: {} }));
+    assert.equal((await runStageD(h.io, h.ctx, { ...args, intro })).doc.summary, said, 'Jamstack is only in the intro');
+    const h2 = harness();
+    h2.io.fetch = h.io.fetch;
+    assert.match((await runStageD(h2.io, h2.ctx, args)).doc.summaryRefused, /Jamstack/);
+  });
   test('a corrected word is a new question', async () => {
     const a = await chaptersPlan({ show, config }, args);
     const b = await chaptersPlan({ show, config }, { ...args, cues: cues.map((c, i) => (i === 5 ? { ...c, text: 'Changed.' } : c)) });
