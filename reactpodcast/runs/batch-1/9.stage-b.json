@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "a378f3dc8a06b28fbbc9916dbbf11cccda400936514b5cad6137ba4b4928f00b",
+ "cacheKey": "382aac0cc5b62339931712b401d53b8a05171be924e11afdf1f3fff66292d70c",
  "seeds": [
   "Michael Jackson",
   "Kye Hohenberger",
@@ -40,9 +40,9 @@
  "estimate": {
   "chunks": 4,
   "inputTokens": 23197,
-  "outputTokens": 2634,
-  "usd": 0.1455,
-  "basis": "observed (23 runs)"
+  "outputTokens": 2341,
+  "usd": 0.1396,
+  "basis": "observed (40 runs)"
  },
  "usage": {
   "input": 0,
@@ -50,7 +50,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3050,
+ "runMs": 2568,
  "calls": [
   {
    "chunk": 0,
@@ -832,12 +832,12 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T20:46:52.609Z",
+ "createdAt": "2026-12-01T01:59:23.095Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 110,
+  "dictionaryTerms": 111,
   "showPeople": 99
  },
  "replay": {

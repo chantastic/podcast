@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "4ec5a4b969d8cce3c7c26243301ae3bb31f096d8e1d2c5fe59e757e8ecee8bac",
+ "cacheKey": "2253b6ec029f2a47cf68fe6860041bf857cd520303c86a34cdc1f1640743680a",
  "seeds": [
   "Michael Jackson",
   "chantastic",
@@ -41,10 +41,10 @@
  "evidence": "Title: 14: VX and D3 Charting with Harrison Shoff\n\nEpisode notes:\nMichael, Michael, and Harrison talk VX, Charting with D3, Airbnb engineering, and designing unopinionated component in React.\nFeaturing\nHarrison Shoff — Twitter , GitHub , Medium\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nvx | visualization components\nMy Airbnb story\nReasonML\nReact Sketch.app\nreact-dates\n\nDescription:\nMichael, Michael, and Harrison talk VX, Charting with D3, Airbnb engineering, and designing unopinionated component APIs in React.",
  "estimate": {
   "chunks": 3,
-  "inputTokens": 14612,
-  "outputTokens": 1660,
-  "usd": 0.0916,
-  "basis": "observed (23 runs)"
+  "inputTokens": 14669,
+  "outputTokens": 1471,
+  "usd": 0.0881,
+  "basis": "observed (41 runs)"
  },
  "usage": {
   "input": 0,
@@ -52,7 +52,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3628,
+ "runMs": 2551,
  "calls": [
   {
    "chunk": 0,
@@ -145,7 +145,7 @@
    "chunk": 2,
    "segment": 66,
    "ms": 1826563,
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "old": "John Gold",
    "new": "Jon Gold",
    "source": "model-knowledge",
@@ -178,7 +178,7 @@
    "chunk": 2,
    "segment": 66,
    "ms": 1860110,
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "old": "React-dates,",
    "new": "react-dates,",
    "source": "notes",
@@ -235,7 +235,7 @@
    "segment": 29,
    "ms": 534196,
    "time": "00:08:54",
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "words": "some other Rails services",
    "note": "Low-confidence word; the speaker may have said a different language or framework here (e.g. Ruby).",
    "model": "claude-opus-5-5"
@@ -255,7 +255,7 @@
    "segment": 23,
    "ms": 447258,
    "time": "00:07:27",
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "words": "a local DB",
    "note": "Possibly misheard (e.g. 'relational DB'); check the audio.",
    "model": "claude-opus-5-5"
@@ -275,7 +275,7 @@
    "segment": 46,
    "ms": 1259280,
    "time": "00:20:59",
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "words": "Jason Jason Brown",
    "note": "Check whether the name is doubled or is a stutter; the person is likely Jason Brown.",
    "model": "claude-opus-5-5"
@@ -285,7 +285,7 @@
    "segment": 35,
    "ms": 851330,
    "time": "00:14:11",
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "words": "D3 in the DOM",
    "note": "The low-confidence word 'in' may be 'and'.",
    "model": "claude-opus-5-5"
@@ -295,7 +295,7 @@
    "segment": 66,
    "ms": 1855470,
    "time": "00:30:55",
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "words": "Maya uh W here",
    "note": "Likely Maja Wichrowska, the author of react-dates. The surname seems garbled; check the audio.",
    "model": "claude-opus-5-5"
@@ -305,18 +305,18 @@
    "segment": 72,
    "ms": 1940010,
    "time": "00:32:20",
-   "speaker": "Speaker B",
+   "speaker": "Harrison Shoff",
    "words": "faux-query,",
    "note": "Unclear name for an internal date picker. Check how it is pronounced.",
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T20:49:41.439Z",
+ "createdAt": "2026-12-01T02:02:06.988Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 110,
+  "dictionaryTerms": 111,
   "showPeople": 99
  },
  "replay": {

@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "9c12b8326e4d58d7f27fa3db7511a2d15e57fdd5d5b2779b69ea8e7e76f401d2",
+ "cacheKey": "2a91645d4cf0433362ad034b50640d174ba3071472c0a3502b0b709e38a705dd",
  "seeds": [
   "Michael Jackson",
   "Nitin Tulswani",
@@ -39,9 +39,9 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 15214,
-  "outputTokens": 1728,
-  "usd": 0.0954,
-  "basis": "observed (23 runs)"
+  "outputTokens": 1536,
+  "usd": 0.0916,
+  "basis": "observed (40 runs)"
  },
  "usage": {
   "input": 0,
@@ -49,7 +49,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3160,
+ "runMs": 2555,
  "calls": [
   {
    "chunk": 0,
@@ -343,12 +343,12 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T20:46:19.338Z",
+ "createdAt": "2026-12-01T01:58:52.342Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 110,
+  "dictionaryTerms": 111,
   "showPeople": 99
  },
  "replay": {

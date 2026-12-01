@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "e1cfaa0b0f0802b9f5aaa136ad7d05c3e70d2ba04a67f23554a2d47a9009035c",
+ "cacheKey": "cf7ffa988116e0acc67cb08aab8d844f22c0312822e26d8b97fd4cc64a0032eb",
  "seeds": [
   "Michael Jackson",
   "Ives van Hoorne",
@@ -41,9 +41,9 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 13781,
-  "outputTokens": 1565,
-  "usd": 0.0864,
-  "basis": "observed (23 runs)"
+  "outputTokens": 1391,
+  "usd": 0.0829,
+  "basis": "observed (40 runs)"
  },
  "usage": {
   "input": 0,
@@ -51,7 +51,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3094,
+ "runMs": 2486,
  "calls": [
   {
    "chunk": 0,
@@ -779,12 +779,12 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T20:47:26.570Z",
+ "createdAt": "2026-12-01T01:59:53.097Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 110,
+  "dictionaryTerms": 111,
   "showPeople": 99
  },
  "replay": {

@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "d0fdcbb3cc2ff89f9c89c8eae3496e4a2c0c47212628c78d220eb0abb5061ba0",
+ "cacheKey": "4768f67791d07d3fa7de0ba6f06062501d0f1eab476da8cf341585e1c49c251d",
  "seeds": [
   "Michael Jackson",
   "Henry Zhu",
@@ -40,9 +40,9 @@
  "estimate": {
   "chunks": 4,
   "inputTokens": 19785,
-  "outputTokens": 2247,
-  "usd": 0.1241,
-  "basis": "observed (23 runs)"
+  "outputTokens": 1997,
+  "usd": 0.1191,
+  "basis": "observed (40 runs)"
  },
  "usage": {
   "input": 0,
@@ -50,7 +50,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3004,
+ "runMs": 2601,
  "calls": [
   {
    "chunk": 0,
@@ -270,12 +270,12 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T20:43:59.655Z",
+ "createdAt": "2026-12-01T01:56:48.303Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 110,
+  "dictionaryTerms": 111,
   "showPeople": 99
  },
  "replay": {

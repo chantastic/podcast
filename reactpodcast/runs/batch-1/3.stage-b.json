@@ -17,7 +17,7 @@
   "modelKnowledgeMinConfidence": 0.9,
   "maxOutputTokens": 10000
  },
- "cacheKey": "4233142a4fe508708ec4667c80a882c77eb718d1b673c6b049bf788b574ad9c8",
+ "cacheKey": "3416732b49d1d5ef92ed509a5f3dbc763321e66808c34f198ccb52981979c19f",
  "seeds": [
   "Michael Jackson",
   "Dan Abramov",
@@ -42,9 +42,9 @@
  "estimate": {
   "chunks": 3,
   "inputTokens": 14659,
-  "outputTokens": 1665,
-  "usd": 0.0919,
-  "basis": "observed (23 runs)"
+  "outputTokens": 1480,
+  "usd": 0.0882,
+  "basis": "observed (40 runs)"
  },
  "usage": {
   "input": 0,
@@ -52,7 +52,7 @@
   "cacheRead": 0
  },
  "costUsd": 0,
- "runMs": 3150,
+ "runMs": 2568,
  "calls": [
   {
    "chunk": 0,
@@ -160,12 +160,12 @@
    "model": "claude-opus-5-5"
   }
  ],
- "createdAt": "2026-11-30T20:43:25.090Z",
+ "createdAt": "2026-12-01T01:56:17.532Z",
  "validation": {
   "validator": "v6",
   "soundsAlikeMin": 0.75,
   "dictionaryMin": 0.6,
-  "dictionaryTerms": 110,
+  "dictionaryTerms": 111,
   "showPeople": 99
  },
  "replay": {
