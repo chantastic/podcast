@@ -18,7 +18,7 @@ const LIST_COLS = `e.number, e.guid, e.title, e.pub_date, e.published_at, e.dura
 export async function listEpisodes(db, showId, { full = false } = {}) {
   const sql = full
     ? `SELECT e.*, (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript, t.r2_vtt_key AS transcript_vtt_key,
-         t.updated_at AS transcript_updated_at, t.chapters AS transcript_chapters
+         t.updated_at AS transcript_updated_at
        FROM episodes e
        LEFT JOIN transcripts t ON t.show_id = e.show_id AND t.slug = e.slug
        WHERE e.show_id = ? ORDER BY e.published_at DESC`
@@ -26,7 +26,13 @@ export async function listEpisodes(db, showId, { full = false } = {}) {
        LEFT JOIN transcripts t ON t.show_id = e.show_id AND t.slug = e.slug
        WHERE e.show_id = ? ORDER BY e.published_at DESC`;
   const { results } = await db.prepare(sql).bind(showId).all();
-  return results.map((r) => (full ? ROW(r) : { ...ROW(r), transcriptHtml: r.has_transcript ? true : null }));
+  // Chapters (migration 0011) are read apart from the main query, so a database that does not have the column yet
+  // still serves the feed, just without chapters.
+  let chapters = new Map();
+  if (full) {
+    try { chapters = new Map((await db.prepare('SELECT slug, chapters FROM transcripts WHERE show_id = ? AND chapters IS NOT NULL').bind(showId).all()).results.map((r) => [r.slug, r.chapters])); } catch { /* column not there yet */ }
+  }
+  return results.map((r) => (full ? ROW({ ...r, transcript_chapters: chapters.get(r.slug) }) : { ...ROW(r), transcriptHtml: r.has_transcript ? true : null }));
 }
 
 export async function getEpisode(db, showId, slug) {
