@@ -68,6 +68,7 @@
     {"term": "npm"},
     {"term": "webpack"},
     {"term": "JAMstack"},
+    {"term": "Mikhail Delport", "variants": ["Mikael Delport", "Michael Delport", "Mikhael Delport"]},
     {"term": "left-pad", "variants": ["leftpad"]},
     {"term": "C#", "variants": ["C# sharp"]},
     {"term": "F#", "variants": ["F# sharp"]},
