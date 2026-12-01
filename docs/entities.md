@@ -22,6 +22,22 @@ A person's or sponsor's name/links/CTA are edited once and every episode page an
 `src/notes.js` is the one renderer for episode-page notes and the feed's `<description>` / `<content:encoded>`;
 `shows/reactpodcast.json` sets `"notesFromEntities": true`.
 
+**The page and the player draw the same records differently** (since 2026-12-01).
+
+| | Episode page | In-player (feed `<description>` / `<content:encoded>`, `feedItemNotes` in `src/feed.js`) |
+|---|---|---|
+| People | cards: photo, name linked to the person page, role, links | not in the text; `<podcast:person>` tags carry name, role, page and photo |
+| Links section | full list | left out; one written-out address for the episode page |
+| Intro | as written | the intro written into the notes; without one, the stored summary; a generated summary (stage D) goes first |
+| Chapters | list that seeks the player | `00:00:00 Title` lines, plus `<podcast:chapters>` |
+| Other sections (News!, Announcements) | shown | kept, after the page address; first to go over the cap |
+| Sponsors | as composed | kept, every link shown as its full `https://` address |
+
+Why: podcast apps show plain text in a narrow pane and are unreliable with anchors (Apple Podcasts in particular),
+but nearly all of them link a written-out address. So the player gets what helps someone decide to listen, one
+address to tap for everything else, and the links sponsors paid for. Over the 4,000-character cap the other sections
+go first, then the intro is trimmed; the page address, chapters and sponsors are never cut.
+
 - **Stored notes carry no credits or sponsor reads.** `node scripts/strip-entity-notes.mjs reactpodcast`
   (src/notes-strip.js) removed them from `episodes.json` and left `<!--featuring-->` / `<!--sponsors-->` slots
   where they were; `data/reactpodcast/notes-strip-log.json` lists every removal. It is idempotent; re-run it

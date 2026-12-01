@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { entitiesFromJson } from '../src/entities-json.js';
 import { stripDiscordPromo } from '../src/notes.js';
-import { buildFeed, feedItemNotes, summaryFeedHtml, feedTranscriptFooter, FEED_NOTES_MAX } from '../src/feed.js';
+import { buildFeed, feedItemNotes, summaryFeedHtml, writtenOutLinks, FEED_NOTES_MAX } from '../src/feed.js';
 import { chaptersFeedHtml } from '../src/chapters.js';
 
 const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));
@@ -52,58 +52,63 @@ test('stripDiscordPromo keeps a Links-section Discord URL (episode 117 Redwood)'
   assert.match(out, /<a href="https:\/\/discord\.com\/invite\/jjSYEQd">Discord<\/a>/);
 });
 
-test('feed description order is summary, Featuring, Chapters, Links, Sponsors, transcript link', () => {
+test('in-player notes: summary, intro, one written-out page address, chapters, sponsors with written-out links', () => {
   const e = { ...byNum(117), chapters, transcriptSummary: summary, hasTranscript: true };
   const xml = buildFeed(show, env, [e], { entities });
   const it = item(xml, 117);
   const desc = cdata(it, 'description');
-  const content = cdata(it, 'content:encoded');
-  assert.equal(desc, content, 'description and content:encoded stay on the same builder');
+  assert.equal(desc, cdata(it, 'content:encoded'), 'description and content:encoded stay on the same builder');
   assert.equal(desc, feedItemNotes(show, env, e, e.descriptionHtml, entities));
 
-  const [sumAt, featAt, chAt, linksAt, spAt, trAt] = indexes(desc, [
-    `<p>${summary}</p>`,
-    '<h2>Featuring</h2>',
-    '<h2>Chapters</h2>',
-    '<h2>Links</h2>',
-    '<h2>Sponsors</h2>',
-    'https://chantastic.fm/episodes/117#transcript',
-  ]);
-  assert.ok(sumAt < featAt && featAt < chAt && chAt < linksAt && linksAt < spAt && spAt < trAt, JSON.stringify({ sumAt, featAt, chAt, linksAt, spAt, trAt }));
-  assert.ok(desc.startsWith(`<p>${summary}</p>`), 'summary is first and has no header');
-  assert.doesNotMatch(desc.slice(0, desc.indexOf('<h2>Featuring</h2>')), /<h[1-6]/);
+  const page = '<p>Links, people and transcript: <a href="https://chantastic.fm/episodes/117">https://chantastic.fm/episodes/117</a></p>';
+  const [sumAt, pageAt, chAt, spAt] = indexes(desc, [`<p>${summary}</p>`, page, '<h2>Chapters</h2>', '<h2>Sponsors</h2>']);
+  assert.ok(sumAt === 0 && sumAt < pageAt && pageAt < chAt && chAt < spAt, JSON.stringify({ sumAt, pageAt, chAt, spAt }));
   assert.ok(desc.includes('00:00:00 Welcome') && desc.includes('00:20:00 GraphQL &lt;and&gt; Prisma'));
-  assert.match(desc, /<p>Transcript: <a href="https:\/\/chantastic\.fm\/episodes\/117#transcript">https:\/\/chantastic\.fm\/episodes\/117#transcript<\/a><\/p>$/);
-  assert.doesNotMatch(desc, /<h3>Discord<\/h3>/);
-  assert.doesNotMatch(desc, /discord\.gg\/dx7ZWCy/);
-  assert.match(desc, /<a href="https:\/\/discord\.com\/invite\/jjSYEQd">Discord<\/a>/);
+  // The people list and the Links section are on the episode page, not in the player.
+  assert.doesNotMatch(desc, /<h2>Featuring<\/h2>|<h2>Links<\/h2>/);
+  assert.doesNotMatch(desc, /twitter\.com\/mojombo|discord\.com\/invite|github\.com\/redwoodjs/);
+  // A sponsor's link shows its full address, so it is tappable where anchors are not.
+  assert.ok(desc.includes('<a href="https://aws.amazon.com/amplify/">https://aws.amazon.com/amplify/</a>'));
+  assert.doesNotMatch(desc, />aws\.amazon\.com\/amplify</);
+  assert.doesNotMatch(desc, /<h3>Discord<\/h3>|discord\.gg\/dx7ZWCy/);
   // itunes:summary stays the stored episode summary, not the stage D paragraph.
-  assert.ok(it.includes(`<itunes:summary>`));
   assert.equal(it.includes(e.summary), true);
   assert.equal((it.match(/<guid[^>]*>295ab005-6933-4b49-8a0b-841e7931ba76<\/guid>/) || []).length, 1);
 });
 
-test('episodes without summary, chapters, or a transcript omit those parts and keep Featuring, Links, Sponsors', () => {
-  const e = byNum(116);
-  const withoutTr = { ...e, transcriptHtml: null, hasTranscript: false, chapters: null, transcriptSummary: null };
-  const desc = feedItemNotes(show, env, withoutTr, withoutTr.descriptionHtml, entities);
-  assert.doesNotMatch(desc, /<h2>Chapters<\/h2>/);
-  assert.doesNotMatch(desc, /#transcript/);
-  assert.doesNotMatch(desc, /<h3>Discord<\/h3>/);
-  assert.doesNotMatch(desc, /discord\.gg\/dx7ZWCy/);
-  const [newsAt, featAt, linksAt, spAt] = indexes(desc, ['<h2>News!</h2>', '<h2>Featuring</h2>', '<h2>Links</h2>', '<h2>Sponsors</h2>']);
-  assert.ok(newsAt < featAt && featAt < linksAt && linksAt < spAt);
-  assert.ok(desc.startsWith('<h2>News!</h2>'));
+test('the intro is the one written into the notes; without one, the stored summary; never a list of links', () => {
+  const notes = (n, extra = {}) => { const e = { ...byNum(n), hasTranscript: false, chapters: null, transcriptSummary: null, ...extra }; return feedItemNotes(show, env, e, e.contentHtml || e.descriptionHtml, entities); };
+  assert.ok(notes(61).startsWith('<p>This week we sit down with Phani Raju.</p>'), 'written into the notes');
+  assert.ok(notes(117).startsWith('<p>Tom Preston-Werner is building a full-stack framework for React and GraphQL developers.<br>'), 'from the stored summary');
+  assert.ok(notes(117, { transcriptSummary: summary }).startsWith(`<p>${summary}</p>\n<p>Links`), 'a generated summary stands in for a missing intro');
+  const e99 = notes(99);
+  assert.ok(e99.startsWith('<p>Michael Jackson and Ryan Florence join chantastic'), '99 opens with a bare list of links; it is left for the page');
+  assert.doesNotMatch(e99, /remix\.run|<ul>/);
 });
 
-test('a transcript link is added only when the episode has a transcript; 116 with one gets it at the end', () => {
-  const withTr = { ...byNum(116), hasTranscript: true };
-  const without = { ...byNum(116), transcriptHtml: null, hasTranscript: false };
-  const yes = feedItemNotes(show, env, withTr, withTr.descriptionHtml, entities);
-  const no = feedItemNotes(show, env, without, without.descriptionHtml, entities);
-  assert.ok(yes.endsWith(feedTranscriptFooter('https://chantastic.fm/episodes/116')));
-  assert.equal(no.includes('#transcript'), false);
-  assert.equal(yes.startsWith(no), true);
+test('other sections stay, after the page address; no transcript means the line does not promise one', () => {
+  const e = { ...byNum(116), transcriptHtml: null, hasTranscript: false, chapters: null, transcriptSummary: null };
+  const desc = feedItemNotes(show, env, e, e.descriptionHtml, entities);
+  const [pageAt, newsAt, spAt] = indexes(desc, ['<p>Links and people: <a href="https://chantastic.fm/episodes/116">https://chantastic.fm/episodes/116</a></p>', '<h2>News!</h2>', '<h2>Sponsors</h2>']);
+  assert.ok(pageAt < newsAt && newsAt < spAt);
+  assert.doesNotMatch(desc, /<h2>Chapters<\/h2>|transcript|<h2>Featuring|<h2>Links/);
+  const withTr = feedItemNotes(show, env, { ...e, hasTranscript: true }, e.descriptionHtml, entities);
+  assert.ok(withTr.includes('<p>Links, people and transcript: <a href="https://chantastic.fm/episodes/116">'));
+});
+
+test('writtenOutLinks: link text that is not the address keeps its words and gains the address', () => {
+  assert.equal(writtenOutLinks('<p>Try <a href="https://retool.com/x?a=1&amp;b=2">Retool</a> today. <a href="https://www.g2i.co/">g2i.co</a> <a href="/episodes/1">one</a></p>'),
+    '<p>Try Retool (<a href="https://retool.com/x?a=1&amp;b=2">https://retool.com/x?a=1&amp;b=2</a>) today. <a href="https://www.g2i.co/">https://www.g2i.co/</a> <a href="/episodes/1">one</a></p>');
+});
+
+test('over the cap: other sections go first, then the intro is trimmed; page address, chapters and sponsors stay', () => {
+  const e = { ...byNum(116), chapters, hasTranscript: true };
+  const long = `<p>${'word '.repeat(1200)}</p>\n<h2>News!</h2>\n<p>${'news '.repeat(300)}</p>\n<h2>Sponsors</h2>\n<p>Sponsor line.</p>`;
+  const desc = feedItemNotes({ ...show, notesFromEntities: false }, env, e, long, entities);
+  assert.ok(desc.length < FEED_NOTES_MAX, String(desc.length));
+  assert.doesNotMatch(desc, /<h2>News!<\/h2>/);
+  assert.ok(desc.includes('https://chantastic.fm/episodes/116</a></p>') && desc.includes('00:20:00 GraphQL') && desc.endsWith('<p>Sponsor line.</p>'));
+  assert.ok(desc.startsWith('<p>word word'));
 });
 
 test('description and content:encoded stay consistent, under the cap, and GUIDs are unchanged', () => {
