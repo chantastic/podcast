@@ -1,0 +1,489 @@
+{
+ "stage": "B",
+ "slug": "110",
+ "version": 1,
+ "stageA": {
+  "providerId": "cb677bda-601a-47e6-a238-99f06135c323",
+  "fingerprint": "acfb922497505e599d3dfec6c95669235c36a5e15196ec44104c37794e47f5e2",
+  "r2": "reactpodcast/transcripts/versions/110/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "c35129bce42dd96795eec270c70bbb5ba52a788e8acc21e3438cfcb8f6b3fdfd",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Sam Selikoff",
+  "Frontend First",
+  "EmberMap",
+  "NextJS",
+  "Mirage",
+  "Firebase",
+  "Hasura",
+  "JSON API",
+  "Sam's Recipe Site",
+  "Netlify Auth",
+  "Firebase Auth",
+  "Infinite Red",
+  "imgix",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 110: Sam Selikoff on Finding a Full Stack React\n\nEpisode notes:\nNews!\nWe have a YouTube channel for React Podcast 🥳\nWatch the livestream of this chat with Sam and Subscribe for future chats!\nFeaturing\nSam Selikoff — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nFrontend First Podcast with Sam Selikoff and Ryan Toronto\nEmberMap — videos for professional Ember.js developers\nNextJS\nMirage — Build complete frontend features, even if your API doesn't exist\nFirebase\nHasura\nJSON API\nSam's Recipe Site\nNetlify Auth\nFirebase Auth\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nimgix\nimgix delivers sharp, snappy images with powerful image processing and a simple API, on a global CDN. imgix.com\n\nDescription:\nSam Selikoff and chantastic dissect the challenges of transitioning from bundled, batteries-included frameworks (like Rails) to unbundled, choose your own adventures frameworks like React.\nThey discuss the virtues of full stack frameworks, common pitfalls found when building your own framework, and the great tooling that's emerging to fill gaps in authentication, data storage, and developer-designer experience…",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 29301,
+  "outputTokens": 2764,
+  "usd": 0.1725,
+  "basis": "observed (120 runs)"
+ },
+ "usage": {
+  "input": 38997,
+  "output": 3364,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2233,
+ "runMs": 54315,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "e6c3e749-cfa0-4215-bf11-687e98e3f385",
+   "ms": 10496,
+   "usage": {
+    "input": 7755,
+    "output": 779,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "75be69a1-5127-4c65-8506-35c0fd1074bc",
+   "ms": 13170,
+   "usage": {
+    "input": 8381,
+    "output": 929,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "ce689208-c6a3-4e3d-beeb-d5002dccbbcd",
+   "ms": 7346,
+   "usage": {
+    "input": 8910,
+    "output": 421,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "d4f441c9-faf8-4cb8-9730-cd750f565197",
+   "ms": 10242,
+   "usage": {
+    "input": 10304,
+    "output": 734,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 4,
+   "requestId": "c363164b-46ed-4d5c-8171-c77c9a0b5dfa",
+   "ms": 7159,
+   "usage": {
+    "input": 3647,
+    "output": 501,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 21,
+   "ms": 822961,
+   "speaker": "Sam Selikoff",
+   "old": "Yehua Katz",
+   "new": "Yehuda Katz",
+   "source": "model-knowledge",
+   "reason": "Well-known Ember co-creator Yehuda Katz misrecognised.",
+   "confidence": 0.92,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 190,
+   "replaced": [
+    "Yehua",
+    "Katz"
+   ],
+   "tokens": [
+    "Yehuda",
+    "Katz"
+   ],
+   "segmentBefore": "Yeah. And like, I do love Apple. Like, I'm a huge Apple fanboy. Like, yeah, same. And, and so I love the idea of like a polished product that's like closed in a sense for the, for the sake of convenience and for the sake of like interoperability. But there is something about, you know, the open source stuff that I also really love. And, um, you know, I learned so much at the beginning of my career through open source. I realized very quickly that open source is the best way to level up as a developer because all the best practices just bubble to the top. Like bad practices can't really withstand, you know, thousands of developers looking at them. So if your question is how to organize code or how to do testing or how to build a 12-factor app, blah, blah, blah, like you're just gonna learn all this stuff. And then if you're at a company that doesn't do this stuff, you're just gonna like zoom ahead of them. And so, you know, that was just- and I just learned so much from, you know, Yehua Katz and all these other leaders in the OSS world that, um, that, that's kind of why I fell in love with it. So it'd be tough for me to, to, you know, it'd be interesting to, to give SwiftUI a try and, and all that stuff. But, um, there's just so many cool people in like web tech, right? So",
+   "overCorrection": {
+    "oldWords": [
+     "Yehua"
+    ],
+    "newWords": [
+     "Yehuda"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 270487,
+   "speaker": "Sam Selikoff",
+   "old": "Jameson",
+   "new": "Jamison",
+   "source": "model-knowledge",
+   "reason": "JavaScript Jabber panelist Jamison Dance.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 53,
+   "replaced": [
+    "Jameson"
+   ],
+   "tokens": [
+    "Jamison"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Definitely. So like I got basically into programming around 2012 and was in Boston and found Ember through Dockyard. And, um, that's kind of when I went all in on Ember for, for a while. And around that time, you know, Ryan Florence, and then like the folks on JavaScript Jabber, like uh Jameson and all all these people. And and I think you were in that that crew, like you all kind of knew each other, like uh Brandon Hayes, like all all these people kind of knew each other and were writing about frontend JavaScript online, were like circling around. And I got in just like a year late and I never saw a lot of those people uh at the actual conference, even though I've had lots of interactions with them uh since online. So it's kind of funny, like the world felt a lot smaller back then, you know.",
+   "overCorrection": {
+    "oldWords": [
+     "Jameson"
+    ],
+    "newWords": [
+     "Jamison"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 261060,
+   "speaker": "Sam Selikoff",
+   "old": "Dockyard.",
+   "new": "DockYard.",
+   "source": "model-knowledge",
+   "reason": "The Boston Ember consultancy is styled DockYard.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "Dockyard."
+   ],
+   "tokens": [
+    "DockYard."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Definitely. So like I got basically into programming around 2012 and was in Boston and found Ember through Dockyard. And, um, that's kind of when I went all in on Ember for, for a while. And around that time, you know, Ryan Florence, and then like the folks on JavaScript Jabber, like uh Jamison and all all these people. And and I think you were in that that crew, like you all kind of knew each other, like uh Brandon Hayes, like all all these people kind of knew each other and were writing about frontend JavaScript online, were like circling around. And I got in just like a year late and I never saw a lot of those people uh at the actual conference, even though I've had lots of interactions with them uh since online. So it's kind of funny, like the world felt a lot smaller back then, you know.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 53,
+   "ms": 1647054,
+   "speaker": "Sam Selikoff",
+   "old": "Sebastien, Mark Bagge,",
+   "new": "Sebastian Markbåge,",
+   "source": "model-knowledge",
+   "reason": "React core team member Sebastian Markbåge's name was split and misspelled by the recogniser.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 308,
+   "replaced": [
+    "Sebastien,",
+    "Mark",
+    "Bagge,"
+   ],
+   "tokens": [
+    "Sebastian",
+    "Markbåge,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yeah, I, I think, um, I mean, I'm a huge fan of Rails too, and I think DHH does a really good job of being clear about his values and articulating like why he does the things he does. If folks are interested in this part of the conversation, I made a YouTube video called React as a Programming Language for UIs, where I basically talk about this. Because when I um started learning React, I was frustrated that I felt like I was using a tool that was way too low level for building an app, and I wanted something that you know, was gonna get me farther, faster. But I think if you go back and look at why React was created and the problems it was trying to solve and the values of the people who work on React, it starts to make a lot more sense. So sure, I'm like you, I share a lot of those values that, that DHH has talked about, you know, the Apple-like values of like a cohesive story. But honestly, like really over the last year of just trying to let go of some of those biases and like really just like let myself say Okay, what if I just- it's gonna be lower level, but like you have these moments where you have a reference point in the past where you're working on a Rails app and like you're typing has_many, you're typing like this Rails DSL to like get something to work. And it's not- you're not coding. You basically can build a Rails app without coding. It's like, yeah, it's like a DSL for building apps and you just look at the docs and you do it and it's incredible how far you can get without knowing how anything works. And when you listen to Sebastien, Mark Bagge, or Dan Abramov talk about React, that's not how they think about React at all. Uh, they actually say like, uh, Dan said this thing that, that he, he said, I like hooks because they actually expose more of what React really is. So the idea is like, we want to give you more power and um give you like sharper primitives because, um, you know, while higher level APIs can be more powerful, and let you do more without understanding it. There are those times where you run into those cases, you have no idea what's going on, and you're like, I just want to write some code, you know? Yeah. So that was the idea behind that video anyways. But I see it come up again and again. Yeah. And I, I have that resistance in myself where I say, you know, um, why isn't this just done for me? Like, why isn't there a 404 page built in and I have to learn how to do this? Like, you know, Laravel is another example. Laravel came out of you know, who who would have thought like a new PHP framework would come out, right, and have more like popularity than Rails in like the 2010s, you know. But but again, if you listen to the values of of Taylor, they're gonna sound a lot like the values of DHH, and um it's very batteries included. So I think it's important to to understand the values of the of the people that that made the tool that you're using and understand the problems it was designed to solve. Because that's gonna- that's gonna be how you get the most out of it.",
+   "overCorrection": {
+    "oldWords": [
+     "Sebastien,",
+     "Mark",
+     "Bagge,"
+    ],
+    "newWords": [
+     "Sebastian",
+     "Markbåge,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 56,
+   "ms": 1775210,
+   "speaker": "chantastic",
+   "old": "Sean",
+   "new": "Shawn",
+   "source": "model-knowledge",
+   "reason": "Swyx's real name is Shawn Wang; the recogniser misspelled his first name.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 3,
+   "replaced": [
+    "Sean"
+   ],
+   "tokens": [
+    "Shawn"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Um, yeah. Now Sean Wang, um, Swyx online, he kind of talks about how And I don't know, I, I don't know if he was just like retweeting this or whatever, but I know that I heard it from him, this idea that, you know, React is a very like low-level type of library and we're, we're starting to see like distributions almost of it. So you have like Next, you have Gatsby, you have like other things that are kind of like taking that low-level thing and actually turning it into a framework. Um, I guess, you know, like Blitz and Redwood are also kind of like in that space where it's like we're trying to make more and more of that, or I guess to use the language we've been talking about, like rebundling, right? And bundling, part of that. Yeah. Um, and I'm kind of curious, like, how do you feel about like some of the things that have been coming to place? I know that you've been using, um, Next a lot. Like, does it get you- does it feel like it strikes the right balance, or would you still like to see more of those like concepts, kind of like, you know, Rails has like the the really strict application design concepts.",
+   "overCorrection": {
+    "oldWords": [
+     "Sean"
+    ],
+    "newWords": [
+     "Shawn"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 97,
+   "ms": 3486680,
+   "speaker": "Sam Selikoff",
+   "old": "Ember Map",
+   "new": "EmberMap",
+   "source": "seed",
+   "reason": "The recogniser split the podcast's former name, EmberMap.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 16,
+   "replaced": [
+    "Ember",
+    "Map"
+   ],
+   "tokens": [
+    "EmberMap"
+   ],
+   "segmentBefore": "Yeah, definitely. So Frontend First is our podcast. It, you might find old episodes called the Ember Map Podcast, cuz that's what it used to be called. But as we started talking more about this other stuff broadly, we renamed it to Frontend First. So that's over at frontendfirst.fm. And we're also on YouTube as well because we do like videos of ourselves talking. Um, and then, uh, yeah, I've been like kind of spending a lot of my time lately on my personal YouTube channel. That's just youtube.com/samselikoff. And I'm— I was trying to make a video a week. I did that for a while and then I took a break, but I'm gonna— that's gonna be my goal. And I'm gonna try to get into like smaller videos so it's more sustainable. And also I think it's just better. Um, yeah, but this last one was like the opposite of that. I was like, all right, my next video is gonna be under 5 minutes. Of course, it's like a 27-minute vlog style thing, but I was just having some fun with it.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 104,
+   "ms": 3588073,
+   "speaker": "chantastic",
+   "old": "and Chantastic.",
+   "new": "and chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "and",
+    "Chantastic."
+   ],
+   "tokens": [
+    "and",
+    "chantastic."
+   ],
+   "segmentBefore": "Yeah, thank you. This has been episode 110 of React Podcast with Sam Selikoff and Chantastic. For show notes, visit reactpodcast.com/110. Thanks to this week's sponsors, Infinite Red and imgix. Infinite Red have been designing, building, and shipping quality apps for for 10 years and make their expertise and industry connections available to you. Infinite Red will give you $750 to start or refer a new project. Get their expert help by visiting reactpodcast.infinite.red. Unprocessed images kill performance. imgix helps you deliver sharp, snappy images to customers with powerful image processing and simple API delivered on a global CDN. Follow the lead of Unsplash, Kickstarter, and Prismic, who use imgix because they know the importance of image optimization to user experience. Get a $300 account credit at imgix.com/reactpodcast. That's imgix, I-M-G-I-X, .com/reactpodcast. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec. A network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 104,
+   "ms": 3690742,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 246,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "Yeah, thank you. This has been episode 110 of React Podcast with Sam Selikoff and chantastic. For show notes, visit reactpodcast.com/110. Thanks to this week's sponsors, Infinite Red and imgix. Infinite Red have been designing, building, and shipping quality apps for for 10 years and make their expertise and industry connections available to you. Infinite Red will give you $750 to start or refer a new project. Get their expert help by visiting reactpodcast.infinite.red. Unprocessed images kill performance. imgix helps you deliver sharp, snappy images to customers with powerful image processing and simple API delivered on a global CDN. Follow the lead of Unsplash, Kickstarter, and Prismic, who use imgix because they know the importance of image optimization to user experience. Get a $300 account credit at imgix.com/reactpodcast. That's imgix, I-M-G-I-X, .com/reactpodcast. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec. A network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 255140,
+   "speaker": "Sam Selikoff",
+   "old": "Brandon Hayes,",
+   "new": "Brandon Hays,",
+   "source": "model-knowledge",
+   "reason": "Ember community member Brandon Hays is spelled Hays.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 69,
+   "ms": 2678580,
+   "speaker": "Sam Selikoff",
+   "old": "next approach",
+   "new": "Next approach",
+   "source": "model-knowledge",
+   "reason": "This refers to Next.js/Vercel's stale-while-revalidate approach (SWR) extracted from their dashboard, so it is a proper noun.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "df1367dbf1",
+   "segment": 0,
+   "ms": 152878,
+   "time": "00:02:32",
+   "speaker": "chantastic",
+   "words": "Infinite Red Infinite have",
+   "note": "Possible doubled or misheard words in the sponsor read; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c9194cc387",
+   "segment": 0,
+   "ms": 100,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "Frontend First.fm",
+   "note": "Likely the domain frontendfirst.fm; confirm against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ef051343a5",
+   "segment": 40,
+   "ms": 1060700,
+   "time": "00:17:40",
+   "speaker": "chantastic",
+   "words": "full-stack frameworks like, um, React",
+   "note": "From the context, the speaker probably meant Rails here; it could be a slip of the tongue, so check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d5967ffc3a",
+   "segment": 35,
+   "ms": 1028659,
+   "time": "00:17:08",
+   "speaker": "Sam Selikoff",
+   "words": "Brandon and Chris",
+   "note": "Names of the company founders are unverified; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "bebbbbbdfd",
+   "segment": 57,
+   "ms": 1983570,
+   "time": "00:33:03",
+   "speaker": "Sam Selikoff",
+   "words": "React Image Component",
+   "note": "Low-confidence words; possibly a specific library name (e.g. react-image). Check the audio before changing anything.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7187b56138",
+   "segment": 68,
+   "ms": 2660131,
+   "time": "00:44:20",
+   "speaker": "chantastic",
+   "words": "maybe by like 2020",
+   "note": "The recording is from September 2020, so the speaker may have said 2021 or a later year.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0ba1237bf2",
+   "segment": 73,
+   "ms": 2762030,
+   "time": "00:46:02",
+   "speaker": "Sam Selikoff",
+   "words": "user.post.create",
+   "note": "In ActiveRecord this would likely be user.posts.create; check what was actually said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "81004caa8a",
+   "segment": 104,
+   "ms": 3678070,
+   "time": "01:01:18",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling is unverified; not in seeds or notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ea9976ce0b",
+   "segment": 101,
+   "ms": 3563462,
+   "time": "00:59:23",
+   "speaker": "Sam Selikoff",
+   "words": "and be fun time",
+   "note": "Low-confidence 'and'; likely 'it'd' or similar, but unclear.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:30:07.079Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

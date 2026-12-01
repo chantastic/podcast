@@ -1,0 +1,337 @@
+{
+ "stage": "B",
+ "slug": "112",
+ "version": 1,
+ "stageA": {
+  "providerId": "a5a2e4e9-3834-44d5-b820-6a29e9cff648",
+  "fingerprint": "ca50e4690f7f293b7888a4f106ba7f744d5c374251f0ba7cf9f8e7d3c192ee46",
+  "r2": "reactpodcast/transcripts/versions/112/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "163cd9e4ddd10ea3a8e11c276ee988ca883dd955e66c9b312193b374e3aff631",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Kent C. Dodds",
+  "Epic React Podcast",
+  "KCD Discord",
+  "KCD Learning Clubs",
+  "Infinite Red",
+  "imgix",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 112: Kent C. Dodds on Epic React\n\nEpisode notes:\nNews!\nWe have a YouTube channel for React Podcast 🥳\nWatch the livestream of this chat with Kent and Subscribe for future chats!\nFeaturing\nKent C. Dodds — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nEpic React by Kent C. Dodds — Confidently Ship Well-Architected Production Ready React Apps Like a Pro. 30% off when this episode goes live.\nEpic React Podcast with Kent C. Dodds and chantastic\nTesting Library — Simple and complete testing utilities that encourage good testing practices\nThe Beginner's Guide to React by Kent C. Dodds. Free on egghead\nAdvanced React Component Patterns by Kent C. Dodds. on egghead\nKCD Discord\nKCD Learning Clubs\nRelated React Podcast episodes\n47: Develop Your Career with Kent C. Dodds\n21: Delete Your Components with Kent C. Dodds\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nimgix\nimgix delivers sharp, snappy images with powerful image processing and a simple API, on a global CDN. imgix.com\n\nDescription:\nKent C. Dodds spills the tea on his latest course, workshop, masterclass, creation Epic React.\nHe shares what he's learned as a React educator and why *how* you learn is even more important than *what* you learn.\nWhen you finish this episode and think \"wow, I wish there were 8 more hours of content just like this!\", you're in luck.\nKent and I recorded a new podcast series for Epic React.\nYou can listen to all 9 episodes, for free, at epicreact.dev/podcast.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 26715,
+  "outputTokens": 2520,
+  "usd": 0.1573,
+  "basis": "observed (120 runs)"
+ },
+ "usage": {
+  "input": 0,
+  "output": 0,
+  "cacheRead": 0
+ },
+ "costUsd": 0,
+ "runMs": 2781,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "616fa73e-63cb-41e1-8930-f31e37d373c6",
+   "ms": 6956,
+   "usage": {
+    "input": 7152,
+    "output": 474,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "e77ec166-0148-4139-8b72-f89d3f95580c",
+   "ms": 6343,
+   "usage": {
+    "input": 8999,
+    "output": 410,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "dbb7943b-1b40-4eb2-9838-4826ae1c8dc9",
+   "ms": 4573,
+   "usage": {
+    "input": 6544,
+    "output": 261,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "87afa68a-98c6-47d0-af40-72efe7ab4427",
+   "ms": 223515,
+   "usage": {
+    "input": 8813,
+    "output": 69,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "1293474a-ea93-44b8-bdce-fee8cf2b2f84",
+   "ms": 27678,
+   "usage": {
+    "input": 4189,
+    "output": 492,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 14,
+   "ms": 662213,
+   "speaker": "chantastic",
+   "old": "new ⟦epic⟧ React",
+   "new": "new Epic React",
+   "source": "seed",
+   "reason": "Product name Epic React should be capitalised.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 123,
+   "replaced": [
+    "new",
+    "epic",
+    "React"
+   ],
+   "tokens": [
+    "new",
+    "Epic",
+    "React"
+   ],
+   "segmentBefore": "Yeah, so it's been you know, years of you actually educating and training people directly with React. And I'm I'm curious, you know, why why now, right? Like, so you have uh you've been doing all this kind of stuff, you've been training, you have, you know, a couple of products already, you know, that people can, um, you know, learn React from you in certain ways. But I'm kind of curious, like, you know, why is now the best time for Epic React? And also, like, how is it different from some of the other things that you've done? How have you learned from kind of all of these experiences that you've had um training to like, you know, bring this like new epic React thing to life?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 15,
+   "ms": 667430,
+   "speaker": "Kent C. Dodds",
+   "old": "beginner's guide to React",
+   "new": "Beginner's Guide to React",
+   "source": "notes",
+   "reason": "Course title as given in the episode notes.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "beginner's",
+    "guide",
+    "to",
+    "React"
+   ],
+   "tokens": [
+    "Beginner's",
+    "Guide",
+    "to",
+    "React"
+   ],
+   "segmentBefore": "Yeah, that's such a great question. So like, um, I, I have the beginner's guide to React on egghead. I have, um, advanced React patterns on egghead. Um, I have refactoring to hooks on egghead. So I could just like make a website that's like, all right, take this course and then take this course and then take this course and then, you know, whatever. Um, so Yeah, the the reason now is the time is because I feel like now should have been like years ago. Um, I the the cool thing about Epic React is just like with uh testing JavaScript, um I'm planning on keeping it fresh and updated over, you know, the course of the the years as long as um that's useful, uh and as long as I'm into it, which is probably for a long time. So the the benefit of uh doing Epic React on top of, like, or instead of just making a website that says, \"Go take these courses,\" is because it really brings everything together in a nice way to weave people through in a process that I think will be more effective for their learning, yeah, their learning process. And also, Epic React is, like, vastly different from any other type of recorded instructional material I've ever made. It might be like a little bit more uh similar to Frontend Masters in some ways because it is like more of a workshop-based type thing, but even then it's it's still quite a bit different. One of the things that I really try to do as part of um effective teaching is to make sure that I'm not wasting people's time. Uh I don't mind taking people's time, but I I I want to take that and turn it into something and give it back to them in the form of just beautiful amount of knowledge. And um and if I, you know, take more than I give back, then that's not a fair trade, right? So I, um with Epic React, I've really tried hard to make sure that um I can give you something really quickly um that you can apply in your day job. So anyway, it is different from Egghead, which is like very much that way. Let's just like jump into it. Let me go through it. Okay. Now, What, what do I do next? Like, whereas with Epic React, it's like, okay, so here, here's the problem that we're trying to solve, go and solve it. Um, and I, I give you a very clear step-by-step process to accomplish that with uh documentation on like, here, here are the things that you're gonna need to go look at, and I expect you to, uh, you know, click on links and, and go Google things and everything like you're at a regular job. Um, you know, this is practice, this is like what we do for reals. Um, and so, yeah, here's here's what we're actually uh trying to accomplish, uh the problem that you're trying to solve. I'll kind of walk you through it in code comments and stuff. And then when you're done, when your brain is in the right headspace to learn this stuff, then you come and watch me do it. Um, and this is this is the key difference from the like anything else that I've seen.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 27,
+   "ms": 1363940,
+   "speaker": "Kent C. Dodds",
+   "old": "Epic React Dev,",
+   "new": "epicreact.dev,",
+   "source": "notes",
+   "reason": "The speaker is naming the course website, which the notes give as epicreact.dev.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 378,
+   "replaced": [
+    "Epic",
+    "React",
+    "Dev,"
+   ],
+   "tokens": [
+    "epicreact.dev,"
+   ],
+   "segmentBefore": "For real. Like, I actually feel guilty sometimes when people ask me a question and I just give them a link to my blog. It's like, maybe you should have just read my entire blog. Uh, yeah, absolutely. I, I think, um, when, when you just, um, ask a question in a Discord channel that has, you know, 4,000 people in it, um, then yeah, there are helpful people who will be there and and you know and and try to help. But when there are 4,000 people in there, those helpful people can get kind of like tired, you know. And and especially when that helpful person is myself, I I can relate to myself very well and I get tired. Um and so by by grouping people into these groups of 10, none of them has to be an expert on any of this. Um we we have the club captain and that's just the person who put it together and they just make sure the meetings happen. Um, the meetings don't even have to happen. Like you can just do all all asynchronously. But we, the important thing is that you're in a a smaller group and you get to know each other. And if they're like, you bounce off, you know, the like quote unquote easy questions off of each other and and you struggle through it together. And then if there's anything that is just beyond any of your pay grade, then you can, you know, upgrade to to the bigger community and and then like the bigger community. Community can help you out. And I also um I am doing these office hours where every Monday and Thursday I'm just available to anybody for an hour. Uh and so like you just come join a Zoom chat. Um they're all recorded, uh streamed on YouTube. And uh I just will answer any question. So like you're in a learning club, um and you you know bounce around some ideas, but you're stuck, then come bring it to me. Screen share, show me the code that you're you're questioning. Like People are already doing this and it's been awesome. So, um, yeah, these this learning club, I think that if you're gonna take Epic React Dev, you're gonna be blown away by how much you learn and how effective it is at helping you remember stuff. But if you do it with a learning club, then you will be blown away and you will have 9 other friends who are also blown away with you. And, uh, and maybe you'll start a company together or something. I don't know. But, but, uh, like already We only have a couple of learning clubs. Epic React isn't released yet. So they're doing other things. And already people are telling me that this has just been a game changer for their, their learning and retention. So I'm really, I'm happy with this. This is a good thing.",
+   "overCorrection": {
+    "oldWords": [
+     "Epic",
+     "React",
+     "Dev,"
+    ],
+    "newWords": [
+     "epicreact.dev,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 61,
+   "ms": 3183569,
+   "speaker": "Kent C. Dodds",
+   "old": "kencddodds.com/blog",
+   "new": "kentcdodds.com/blog",
+   "source": "model-knowledge",
+   "reason": "Kent C. Dodds' blog domain is kentcdodds.com; the recogniser misspelled it.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 2,
+   "replaced": [
+    "kencddodds.com/blog"
+   ],
+   "tokens": [
+    "kentcdodds.com/blog"
+   ],
+   "segmentBefore": "Yeah, so kencddodds.com/blog is where my blog's at. I've got, I think, like 170 blog posts or something like that. Um, so plenty plenty of reading material. Probably write a book eventually. Um, and uh Twitter is @KentCDodds.",
+   "overCorrection": {
+    "oldWords": [
+     "kencddodds.com/blog"
+    ],
+    "newWords": [
+     "kentcdodds.com/blog"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 15,
+   "ms": 664260,
+   "speaker": "Kent C. Dodds",
+   "old": "from Egghead,",
+   "new": "from egghead,",
+   "source": "notes",
+   "reason": "The platform is styled 'egghead' in the notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.6) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "bc81f64b98",
+   "segment": 31,
+   "ms": 1437690,
+   "time": "00:23:57",
+   "speaker": "Kent C. Dodds",
+   "words": "people ⟦see.⟧",
+   "note": "This likely should be \"to see\", but no words can be added. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "09f16005c9",
+   "segment": 36,
+   "ms": 1813749,
+   "time": "00:30:13",
+   "speaker": "chantastic",
+   "words": "inter- verbalized",
+   "note": "Low-confidence fragment; the speaker may have said 'internalized' or restarted the word 'verbalized'. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2c84ce040c",
+   "segment": 42,
+   "ms": 2070090,
+   "time": "00:34:30",
+   "speaker": "chantastic",
+   "words": "Vim Tutor",
+   "note": "Probably the tool 'vimtutor'. 'Vim' was low-confidence; confirm the audio before changing the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9b35548529",
+   "segment": 47,
+   "ms": 2697911,
+   "time": "00:44:57",
+   "speaker": "Kent C. Dodds",
+   "words": "sick good",
+   "note": "Possibly \"sick good\" as spoken slang or a mishearing; unclear, so left unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "66f578c599",
+   "segment": 57,
+   "ms": 3169030,
+   "time": "00:52:49",
+   "speaker": "Kent C. Dodds",
+   "words": "epicreactdev.com",
+   "note": "Unclear whether Kent said 'epicreactdev.com' or a different alternate domain; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2a42c50bd6",
+   "segment": 66,
+   "ms": 3285599,
+   "time": "00:54:45",
+   "speaker": "chantastic",
+   "words": "seven $750",
+   "note": "'seven $750' seems garbled; the intended amount needs checking against the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:16:20.903Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ },
+ "replay": {
+  "proposalKey": "2ff709ce2327598071f9705b8204e447c130f1b91ffd5c846e6beab9e7b827b0",
+  "from": "proposals",
+  "originalCostUsd": 0.1769,
+  "originalCreatedAt": "2026-11-30T23:33:07.884Z"
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "stage": "B",
+ "slug": "108",
+ "version": 1,
+ "stageA": {
+  "providerId": "4a9863ef-3a78-41d7-9402-36d742635f13",
+  "fingerprint": "0987fca73b69c81b9f95be8a1e37b9b014ce4c7da998bdd3846b7150730fa6c1",
+  "r2": "reactpodcast/transcripts/versions/108/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "50af681b8c5842005b41ce5e9f0387307ddcef5c3190dd553cf07c41c701400d",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Vaidehi Joshi",
+  "React Component Patterns",
+  "Retool",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 108: Vaidehi Joshi on Building BaseCS\n\nEpisode notes:\nFeaturing\nVaidehi Joshi — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nbasecs.org — Exploring the basics of computer science, every Monday, for a year\nbaseds.org — Exploring the basics of distributed systems, every alternate Wednesday, for a year\nReact Component Patterns by chantastic (2017 — when I still used \"dumb\" inappropriately)\nBits, Binary, and Bytes — basecs podcast where Vaidehi and Saron Yitbarek talk binary\nCompressing Radix Trees Without (Too Many) Tears — The most difficult post in the series\nVaidehi on dev.to\nBaseCS Video series and dev.to\nBaseCS Season 2 series on dev.to\nByte Sized Season 1 series on dev.to\nSponsors\nRetool\nBuild internal tools, remarkably fast, with Retool. Connect to anything with an API, drag and drop React components, and write JS anywhere. retool.com/reactpodcast\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nVaidehi Joshi tells us about building BaseCS — a fun and approachable exploration of computer science.\nVaidehi is a hero of mine and I'm delighted to share this conversation. We talk about making yourself to do the work , never selling yourself short, and handling negative feedback with grace…",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21339,
+  "outputTokens": 2021,
+  "usd": 0.1258,
+  "basis": "observed (121 runs)"
+ },
+ "usage": {
+  "input": 29062,
+  "output": 2134,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1589,
+ "runMs": 35092,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "d3663408-cfc3-4218-8038-e86e3a622971",
+   "ms": 11198,
+   "usage": {
+    "input": 7741,
+    "output": 871,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "aa8d5b18-ab08-4573-9930-eb31690f8752",
+   "ms": 4271,
+   "usage": {
+    "input": 8277,
+    "output": 234,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "7a474ca0-0cc2-4685-94f6-8c9d9c2c15b9",
+   "ms": 6715,
+   "usage": {
+    "input": 8083,
+    "output": 495,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "4fc450f1-9a13-4064-a8d0-d56d256a4a96",
+   "ms": 7535,
+   "usage": {
+    "input": 4961,
+    "output": 534,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 154321,
+   "speaker": "chantastic",
+   "old": "reactpodcast.infinitered.com.",
+   "new": "reactpodcast.infinite.red.",
+   "source": "notes",
+   "reason": "Sponsor URL in notes is reactpodcast.infinite.red.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 346,
+   "replaced": [
+    "reactpodcast.infinitered.com."
+   ],
+   "tokens": [
+    "reactpodcast.infinite.red."
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. This week, Vaidehi Joshi tells us about creating BaseCS, a fun and approachable exploration of computer science. Now, Vaidehi is a hero of mine. I'm just delighted to be sharing this conversation with you where we talk about never selling yourself short, Forcing yourself to do the work and handling negative feedback. Uh if you don't follow Vaidehi uh everywhere after this, I just don't even understand you. This episode is sponsored by Infinite Red and Retool. Retool helps you build internal tools remarkably fast, like super fast. Wanna see just how fast? Go right now to retool.com/reactpodcast. Now, internal tools. I bet you have experience with a few internal tools, and I'm guessing that experience is bad. Yeah, polished internal tools are never a priority for businesses, which is a real shame. Internal tools are where we fix problems, delight customers with fantastic support, and avoid those pesky requests to just change this field in the database. Internal tools don't have to win awards, but they should be good, complete, reliable, and fast to build. With Retool, you get all of that. Retool is a drag-and-drop interface creator for engineers. It empowers you to build the internal tools you need in hours, not days, and gets you back to diligently obsessing over public-facing features. Connect Retool directly to any API or database, then drag the resulting elements right onto the canvas. It's brilliant. To get started, visit retool.com/reactpodcast. Retool, the fastest way to build internal tools. Infinite Red gives you access to developers that know the direction that React and React Native are headed. This is a superpower. Because it means you get to spend more time delighting customers and less time debating, evaluating, and switching to and from the latest state management library hotness. Infinite Red have been designing, building, and shipping quality apps for 10 years and offer their expertise and industry connection to you. Infinite Red will give you $750 for starting or referring a new project. So to get expert help from Infinite Red, visit reactpodcast.infinitered.com. Infinite Red. Vaidehi, welcome to React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "reactpodcast.infinitered.com."
+    ],
+    "newWords": [
+     "reactpodcast.infinite.red."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 24,
+   "ms": 390551,
+   "speaker": "chantastic",
+   "old": "about baseCS,",
+   "new": "about BaseCS,",
+   "source": "notes",
+   "reason": "Project name is styled BaseCS in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 43,
+   "replaced": [
+    "about",
+    "baseCS,"
+   ],
+   "tokens": [
+    "about",
+    "BaseCS,"
+   ],
+   "segmentBefore": "Well, you have created just this really brilliant, approachable program for learning uh computer science concepts. And that's what I wanna talk with you about today. I'm really excited to to talk with you about it. Um, but before we talk about, talk about baseCS, I wanna, I wanna get a picture of like what your career was like before you embarked on this baseCS journey and kind of what that moment that sparked the idea was.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 24,
+   "ms": 398323,
+   "speaker": "chantastic",
+   "old": "this baseCS journey",
+   "new": "this BaseCS journey",
+   "source": "notes",
+   "reason": "Project name is styled BaseCS in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 63,
+   "replaced": [
+    "this",
+    "baseCS",
+    "journey"
+   ],
+   "tokens": [
+    "this",
+    "BaseCS",
+    "journey"
+   ],
+   "segmentBefore": "Well, you have created just this really brilliant, approachable program for learning uh computer science concepts. And that's what I wanna talk with you about today. I'm really excited to to talk with you about it. Um, but before we talk about, talk about BaseCS, I wanna, I wanna get a picture of like what your career was like before you embarked on this baseCS journey and kind of what that moment that sparked the idea was.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 25,
+   "ms": 408524,
+   "speaker": "Vaidehi Joshi",
+   "old": "starting baseCS,",
+   "new": "starting BaseCS,",
+   "source": "notes",
+   "reason": "Project name is styled BaseCS in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "starting",
+    "baseCS,"
+   ],
+   "tokens": [
+    "starting",
+    "BaseCS,"
+   ],
+   "segmentBefore": "That is a great question. So let me think back. When I was starting baseCS, it was, I actually started the project January 1st, 2017. Uh, because I do all my projects on a year-long basis because I like to commit to things, but not too much. I just commit for 365 days. That's it. Um, but so it was 2016. Um, I, at some point early in the year, I was looking to switch jobs and I, I basically was at my first, uh, dev job, uh, a little bit more than a year. Um, and I learned a lot, but I, I kind of felt a little bit, uh, stuck because I think there's like, there's a certain point when you're learning to code, whether you did it through a bootcamp like I did, or you went, you know, through a degree program or you taught yourself, like you learn a lot and you learn a lot at the beginning very quickly. And then at some point things start to get a little bit harder because now you're sort of teaching yourself a different way of thinking and It's like you're gonna run into some concepts that are more complicated. Um and even if you're really excited and enthusiastic about it, everybody learns that and approaches that differently. And so for me, the thing that I kept coming up against was all these computer science terms and problems and concepts. And I would be in rooms and conversations where people would talk about it, and I would sort of just nod and be like, I guess everybody knows about this, but I don't. And I would just nod like, yeah, totally. And then I would go home and be like, what is this thing? And I figured I could go as far as I could without really understanding it because it never really blocked me until probably a year into my career. And then I went to interview for another job and they asked me a computer science problem and they asked me to code it in a language I didn't even know. And amazingly, that was not the scary part for me. I was just like, wait, you need to explain this problem to me. This is this is like not something I'm familiar with. And it seemed very intimidating. Um, but the only thing I knew to do was to like teach myself that, because I was never gonna use it at work, but apparently I somehow needed to know it. So it was up to me to fill in the gaps. And that's sort of what was the impetus for, um, teaching myself computer science, because I realized very quickly I didn't know it. It seemed like everybody else did, and I had to figure out a way to, you know, put myself at the table where I also knew what everyone was talking about. And so that's when I started like looking for resources to help me learn like fundamental concepts. Like, I mean, I'm talking like, what is binary? I don't even, I didn't even know. I was just like, I don't know, zeros and ones and like, yeah, like spoiler alert. Yes. But like also like why and how does it work and stuff? Um, and so I would look for resources and they were like, there was nothing that was approachable to me at where I was. So I had to basically go find all these more complicated resources, read them, and try to distill it down to the actual concept. And while I was sort of doing that, I was like, well, why don't I just write this down as I go along? Maybe I'll use it later. And that's sort of how baseCS was born, just like for my sheer will of like trying to understand it and like hoping that it would be useful sometime down the road.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 25,
+   "ms": 594539,
+   "speaker": "Vaidehi Joshi",
+   "old": "how baseCS was",
+   "new": "how BaseCS was",
+   "source": "notes",
+   "reason": "Project name is styled BaseCS in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 632,
+   "replaced": [
+    "how",
+    "baseCS",
+    "was"
+   ],
+   "tokens": [
+    "how",
+    "BaseCS",
+    "was"
+   ],
+   "segmentBefore": "That is a great question. So let me think back. When I was starting BaseCS, it was, I actually started the project January 1st, 2017. Uh, because I do all my projects on a year-long basis because I like to commit to things, but not too much. I just commit for 365 days. That's it. Um, but so it was 2016. Um, I, at some point early in the year, I was looking to switch jobs and I, I basically was at my first, uh, dev job, uh, a little bit more than a year. Um, and I learned a lot, but I, I kind of felt a little bit, uh, stuck because I think there's like, there's a certain point when you're learning to code, whether you did it through a bootcamp like I did, or you went, you know, through a degree program or you taught yourself, like you learn a lot and you learn a lot at the beginning very quickly. And then at some point things start to get a little bit harder because now you're sort of teaching yourself a different way of thinking and It's like you're gonna run into some concepts that are more complicated. Um and even if you're really excited and enthusiastic about it, everybody learns that and approaches that differently. And so for me, the thing that I kept coming up against was all these computer science terms and problems and concepts. And I would be in rooms and conversations where people would talk about it, and I would sort of just nod and be like, I guess everybody knows about this, but I don't. And I would just nod like, yeah, totally. And then I would go home and be like, what is this thing? And I figured I could go as far as I could without really understanding it because it never really blocked me until probably a year into my career. And then I went to interview for another job and they asked me a computer science problem and they asked me to code it in a language I didn't even know. And amazingly, that was not the scary part for me. I was just like, wait, you need to explain this problem to me. This is this is like not something I'm familiar with. And it seemed very intimidating. Um, but the only thing I knew to do was to like teach myself that, because I was never gonna use it at work, but apparently I somehow needed to know it. So it was up to me to fill in the gaps. And that's sort of what was the impetus for, um, teaching myself computer science, because I realized very quickly I didn't know it. It seemed like everybody else did, and I had to figure out a way to, you know, put myself at the table where I also knew what everyone was talking about. And so that's when I started like looking for resources to help me learn like fundamental concepts. Like, I mean, I'm talking like, what is binary? I don't even, I didn't even know. I was just like, I don't know, zeros and ones and like, yeah, like spoiler alert. Yes. But like also like why and how does it work and stuff? Um, and so I would look for resources and they were like, there was nothing that was approachable to me at where I was. So I had to basically go find all these more complicated resources, read them, and try to distill it down to the actual concept. And while I was sort of doing that, I was like, well, why don't I just write this down as I go along? Maybe I'll use it later. And that's sort of how baseCS was born, just like for my sheer will of like trying to understand it and like hoping that it would be useful sometime down the road.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 94,
+   "ms": 2093369,
+   "speaker": "chantastic",
+   "old": "Base CS",
+   "new": "BaseCS",
+   "source": "notes",
+   "reason": "Recogniser split the show name BaseCS.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 54,
+   "replaced": [
+    "Base",
+    "CS"
+   ],
+   "tokens": [
+    "BaseCS"
+   ],
+   "segmentBefore": "Well, I want to, um, ask you about, you were talking about how different learners learn in different ways. And I'm absolutely one of those people. I have a hard time. Uh reading long blog posts. And so I appreciate the illustrations, but I also appreciate um the conversation that you're having on the Base CS podcast. Uh so I'd love to know, how did that come about? Um how did you uh meet Sauron and start doing that show together? I I I it's my favorite way to consume the material that you're you're creating. Uh so how did it how did it get started?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 94,
+   "ms": 2100499,
+   "speaker": "chantastic",
+   "old": "Sauron",
+   "new": "Saron",
+   "source": "notes",
+   "reason": "Co-host is Saron Yitbarek per notes.",
+   "confidence": 0.92,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 73,
+   "replaced": [
+    "Sauron"
+   ],
+   "tokens": [
+    "Saron"
+   ],
+   "segmentBefore": "Well, I want to, um, ask you about, you were talking about how different learners learn in different ways. And I'm absolutely one of those people. I have a hard time. Uh reading long blog posts. And so I appreciate the illustrations, but I also appreciate um the conversation that you're having on the BaseCS podcast. Uh so I'd love to know, how did that come about? Um how did you uh meet Sauron and start doing that show together? I I I it's my favorite way to consume the material that you're you're creating. Uh so how did it how did it get started?",
+   "overCorrection": {
+    "oldWords": [
+     "Sauron"
+    ],
+    "newWords": [
+     "Saron"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 96,
+   "ms": 2257860,
+   "speaker": "chantastic",
+   "old": "Sauron's",
+   "new": "Saron's",
+   "source": "notes",
+   "reason": "Co-host is Saron Yitbarek per notes.",
+   "confidence": 0.92,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 39,
+   "replaced": [
+    "Sauron's"
+   ],
+   "tokens": [
+    "Saron's"
+   ],
+   "segmentBefore": "Yeah, I love, I love the different formats because something that I really appreciate about the BaseCS podcast format is that I really like that discussion, I guess, because it feels a little bit more like, um, you know, Sauron's kind of playing the role of like the questions that I would ask, right? Like, I don't, I don't fully understand, so like, you know, flesh this out for me. Or like, wait, what about this case? You know, kind of like, kind of poking at it. And I know that for me, that's something that, that is hard about written content is that I wanna kind of like interact or like poke at it. And it's, it's just like a little bit harder to do that And I remember the moment that I was hooked is I think it was like one of the first episodes and you were talking about binary and, uh, you were asking her like, what, what number comes after like 9? I think.",
+   "overCorrection": {
+    "oldWords": [
+     "Sauron's"
+    ],
+    "newWords": [
+     "Saron's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 95,
+   "ms": 2188558,
+   "speaker": "Vaidehi Joshi",
+   "old": "baseCS",
+   "new": "BaseCS",
+   "source": "notes",
+   "reason": "Correct casing of the project name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 252,
+   "replaced": [
+    "baseCS"
+   ],
+   "tokens": [
+    "BaseCS"
+   ],
+   "segmentBefore": "Yeah, uh the story behind it is really funny. I think probably A little bit halfway through the year that I was writing BaseCS back in 2017, Saron reached out to me, um, and she was like, so let's, let's chat about this BaseCS thing. And she was like, to be honest, the first time you said you were gonna do this, I was like, oh, that's a cute idea. But then you actually wrote every single week and I was like amazed. You actually like went through with it and your, your stuff is really good. And I was like, yes, I am nothing if not. A person who schedules. It's on my calendar, I will do it. Um, well, most of the time. But she basically brought the idea to me of um presenting the the content in audio format. And the idea being that she has this whole community of code newbies, of people who, you know, entered with a non-traditional background or who are teaching themselves how to code. And I have this whole community of people who want to learn computer science. And I had the content, And she had this entire audience and her audience could benefit from my content. And a lot of the people who were using my content, my content were in her audience. And so what we realized is that if we took my content and her amazing production and podcasting skills, we could create sort of a new reborn version of baseCS that is in auditory format. And in doing that, we actually found a whole third group of people, which is people who learn technical concepts through, through audio, which we didn't actually even think about that part. We were just thinking about our own two communities. But then it turns out there's like this interesting intersection at the Venn diagram of our two communities, which is people- like, for example, we had one listener who was blind, and for him, the BaseCS Podcast was like awesome because he now had a way of consuming this content that often is very visual, including my own posts, which are very visual. So it was kind of cool to take it into a new form. And I did a similar thing with videos too, because there are some people who, you know, need both auditory and visual, um, combined and like having the videos kind of helps because you get both of those. Um, and that was something I did with, uh, the dev.to community and it was pretty cool to be able to bring the BaseCS content to life in video format as well.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 103,
+   "ms": 2468899,
+   "speaker": "Vaidehi Joshi",
+   "old": "Vase CS",
+   "new": "BaseCS",
+   "source": "notes",
+   "reason": "Misheard and split project name BaseCS.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 295,
+   "replaced": [
+    "Vase",
+    "CS"
+   ],
+   "tokens": [
+    "BaseCS"
+   ],
+   "segmentBefore": "I'm kind of like, that was wild. I don't understand why I thought I could do that and why I did that. And also, how did I manage to do it? Like, but I, I, my desperation to understand is like what drove me to do it. And yeah, I think it's interesting because I think, um, a lot of people will underestimate like what they're capable of learning or doing. Um, and you, we see that a lot in tech, right, where people will build things that They're like, I just really wanted to build this thing that didn't exist. And now it's turned into like this huge project or it's turned into this company, or I built this framework because I didn't- I needed a tool for a job and now it's this open source project and all these people are using it. And I think if we're driven enough to do something, um, and we have the grit to get through the hard parts, 'cause there are a lot of hard parts, it's pretty cool to come out the other side. Um, and see what manifests. And it's- I think another thing worth noting is like you should never go into it with the intention of like, I'm gonna write this series and then have a podcast and then like, you know, do this project. I'm gonna get paid all this money. Like that- those never end up being a good foundation. Like if you have an idea and you have like the discipline to do it, you are actually way more well-equipped, I think, than, than we think we are. Um, and it's pretty cool like to look back on it now It's been almost 3 full years since I started Vase CS and like,",
+   "overCorrection": {
+    "oldWords": [
+     "Vase",
+     "CS"
+    ],
+    "newWords": [
+     "BaseCS"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 61,
+   "ms": 1321791,
+   "speaker": "Vaidehi Joshi",
+   "old": "ACS.",
+   "new": "BaseCS.",
+   "source": "notes",
+   "reason": "The speaker is referring to her project BaseCS; 'ACS' is a low-confidence mishearing.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.75) that does not sound like the original"
+  },
+  {
+   "chunk": 3,
+   "segment": 119,
+   "ms": 2831010,
+   "speaker": "Vaidehi Joshi",
+   "old": "Baseds is",
+   "new": "BaseDS is",
+   "source": "notes",
+   "reason": "The series name uses the BaseDS casing, matching the host's usage in segment 118 and the BaseCS naming.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 3,
+   "segment": 126,
+   "ms": 2933210,
+   "speaker": "chantastic",
+   "old": "and Chantastic.",
+   "new": "and chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase in the seed list.",
+   "confidence": 0.55,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.55) that is under the evidence bar"
+  },
+  {
+   "chunk": 3,
+   "segment": 126,
+   "ms": 2933210,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase in the seed list.",
+   "confidence": 0.55,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.55) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "47c493b6c9",
+   "segment": 35,
+   "ms": 781707,
+   "time": "00:13:01",
+   "speaker": "Vaidehi Joshi",
+   "words": "Linkless",
+   "note": "Likely 'linked lists' / 'a linked list' (data structure post); word-count change not permitted, please verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c4188f105e",
+   "segment": 126,
+   "ms": 3024769,
+   "time": "00:50:24",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T07:31:11.690Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}
