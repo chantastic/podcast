@@ -1,0 +1,11 @@
+00:00:00 Intro and sponsors
+00:02:24 This Is a Talk About You
+00:06:19 From consultancy to Foam
+00:11:36 Associative versus categorical note-taking
+00:17:50 Backlinks and digital gardens
+00:24:09 Foam as an IDE for thoughts
+00:28:36 Graph view and Markdown as data
+00:38:14 Community and inclusive open source
+00:41:55 Burnout and the bigger mission
+00:45:37 Foam's future and contributing
+00:52:23 Wrap-up and sponsors

@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "108",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "36b651770f25a98d944a936d66e5f5b830412bf7db278d811d0b3112192d0d8d",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 187,
+ "estimate": {
+  "inputTokens": 17178,
+  "outputTokens": 1000,
+  "usd": 0.0887
+ },
+ "usage": {
+  "input": 21000,
+  "output": 694,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0979,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 166740,
+   "line": 7,
+   "title": "Coming back from sabbatical"
+  },
+  {
+   "start_ms": 373840,
+   "line": 30,
+   "title": "How BaseCS started"
+  },
+  {
+   "start_ms": 913130,
+   "line": 60,
+   "title": "The name and the illustrations"
+  },
+  {
+   "start_ms": 1167800,
+   "line": 77,
+   "title": "Negative feedback and gatekeeping"
+  },
+  {
+   "start_ms": 1401340,
+   "line": 90,
+   "title": "Success stories"
+  },
+  {
+   "start_ms": 1661750,
+   "line": 106,
+   "title": "Computer science for frontend developers"
+  },
+  {
+   "start_ms": 2076669,
+   "line": 132,
+   "title": "The BaseCS Podcast with Saron"
+  },
+  {
+   "start_ms": 2335510,
+   "line": 144,
+   "title": "Grit and almost giving up"
+  },
+  {
+   "start_ms": 2590240,
+   "line": 163,
+   "title": "Writing and teaching in tech"
+  },
+  {
+   "start_ms": 2819820,
+   "line": 173,
+   "title": "Where to find Vaidehi"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 183,
+   "title": "Sign-off and sponsors",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "BaseCS",
+   "kind": "work",
+   "mentions": 23
+  },
+  {
+   "name": "Vaidehi Joshi",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "BaseCS Podcast",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Big O notation",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "Saron",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "computer science",
+   "kind": "concept",
+   "mentions": 23
+  },
+  {
+   "name": "binary",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "Medium",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "DOM",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Radix trees",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "BaseDS",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "distributed systems",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "DEV.to",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "sabbatical",
+   "kind": "concept",
+   "mentions": 7
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "gatekeeping",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Vaidehi Joshi is building BaseCS, free illustrated computer science writing she started on January 1st, 2017 by committing to one post a week for a year. She tells chantastic about the interview that exposed her gaps, the 1% of negative feedback, and nearly quitting over radix trees. You also get how trees, ASTs and Big O matter to frontend developers, and the BaseCS Podcast with Saron.",
+ "createdAt": "2026-12-01T17:48:07.723Z"
+}

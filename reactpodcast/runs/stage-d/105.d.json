@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "105",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "bcbfb044d188086e40db258ab433552137833af419b413ee491895774e07a1a2",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 201,
+ "estimate": {
+  "inputTokens": 18548,
+  "outputTokens": 1000,
+  "usd": 0.0942
+ },
+ "usage": {
+  "input": 22364,
+  "output": 680,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1031,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red sponsor"
+  },
+  {
+   "start_ms": 123287,
+   "line": 6,
+   "title": "From Rails and Meteor to Chromatic"
+  },
+  {
+   "start_ms": 289820,
+   "line": 18,
+   "title": "How Storybook came to Chromatic"
+  },
+  {
+   "start_ms": 506640,
+   "line": 29,
+   "title": "What Storybook and stories are"
+  },
+  {
+   "start_ms": 700771,
+   "line": 43,
+   "title": "Stories as tests and documentation"
+  },
+  {
+   "start_ms": 1049730,
+   "line": 56,
+   "title": "Args and controls preview"
+  },
+  {
+   "start_ms": 1300280,
+   "line": 70,
+   "title": "Storybook Server for Rails"
+  },
+  {
+   "start_ms": 1776360,
+   "line": 102,
+   "title": "Composition of Storybooks"
+  },
+  {
+   "start_ms": 2331900,
+   "line": 141,
+   "title": "Writing stories with args"
+  },
+  {
+   "start_ms": 2728500,
+   "line": 162,
+   "title": "Essential add-ons"
+  },
+  {
+   "start_ms": 3082034,
+   "line": 188,
+   "title": "Getting involved and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 174,
+   "title": "Component-driven development future",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Storybook",
+   "kind": "technology",
+   "mentions": 87
+  },
+  {
+   "name": "Storybook 6",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Tom Coleman",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Chromatic",
+   "kind": "organization",
+   "mentions": 32
+  },
+  {
+   "name": "args",
+   "kind": "concept",
+   "mentions": 24
+  },
+  {
+   "name": "controls",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Composition",
+   "kind": "concept",
+   "mentions": 10
+  },
+  {
+   "name": "component-driven development",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Storybook Server",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Rails",
+   "kind": "technology",
+   "mentions": 17
+  },
+  {
+   "name": "Meteor",
+   "kind": "technology",
+   "mentions": 16
+  },
+  {
+   "name": "Knobs",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Actions add-on",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Arunoda",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "John Palmer",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: Storybook-only",
+ "createdAt": "2026-12-01T17:51:27.819Z"
+}

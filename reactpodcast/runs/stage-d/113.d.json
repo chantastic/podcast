@@ -1,0 +1,181 @@
+{
+ "stage": "D",
+ "slug": "113",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "829632f79554b616266ee1f1315d7200c9ec1d44247b80cf7d55ffeaa3bda568",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 258,
+ "estimate": {
+  "inputTokens": 20015,
+  "outputTokens": 1000,
+  "usd": 0.1001
+ },
+ "usage": {
+  "input": 24839,
+  "output": 767,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1147,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 194980,
+   "line": 8,
+   "title": "What DIM is"
+  },
+  {
+   "start_ms": 396081,
+   "line": 18,
+   "title": "Origins with Kyle and the Bungie API"
+  },
+  {
+   "start_ms": 832920,
+   "line": 52,
+   "title": "Burnout, Ben, and moving to React"
+  },
+  {
+   "start_ms": 1261440,
+   "line": 83,
+   "title": "The codebase and mobile experience"
+  },
+  {
+   "start_ms": 1461000,
+   "line": 96,
+   "title": "PWAs and app stores"
+  },
+  {
+   "start_ms": 1752220,
+   "line": 113,
+   "title": "CI/CD and the Bungie manifest"
+  },
+  {
+   "start_ms": 1899757,
+   "line": 122,
+   "title": "Wish lists and thumbs up"
+  },
+  {
+   "start_ms": 2116200,
+   "line": 138,
+   "title": "Features that didn't pan out"
+  },
+  {
+   "start_ms": 2388960,
+   "line": 172,
+   "title": "Money, payouts, and patches"
+  },
+  {
+   "start_ms": 2720550,
+   "line": 198,
+   "title": "The third-party developer community"
+  },
+  {
+   "start_ms": 2943090,
+   "line": 213,
+   "title": "Twitch extensions and ARGs"
+  },
+  {
+   "start_ms": 3340860,
+   "line": 240,
+   "title": "Discord and getting involved"
+  },
+  {
+   "start_ms": 3496170,
+   "line": 252,
+   "title": "React Summit giveaway and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 149,
+   "title": "Deleting items via the API",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Rick Casey",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Destiny",
+   "kind": "work",
+   "mentions": 34
+  },
+  {
+   "name": "Bungie",
+   "kind": "organization",
+   "mentions": 21
+  },
+  {
+   "name": "Open Collective",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "PWA",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 38
+  },
+  {
+   "name": "AngularJS",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Bungie API",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Service worker",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Travis CI",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Twitch extensions",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Guardian Theater",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Burnout",
+   "kind": "concept",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "DIM (Destiny Item Manager)",
+   "kind": "work",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Open source funding",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Rick Casey runs DIM, an open source Destiny companion with a million unique users a month. He tells chantastic how it grew from a spaghetti-code proof of concept, moved from AngularJS to React, ships as a PWA, and funds 8 contributors and translators on about 17,000 a year via Open Collective. You get his take on burnout, the Bungie API, and Twitch extensions.",
+ "createdAt": "2026-12-01T17:42:47.043Z"
+}

@@ -1,0 +1,11 @@
+00:00:00 Intro and sponsor
+00:03:18 Why not React best practices
+00:06:42 Opinionated frameworks and hooks
+00:14:34 Large apps and CI at CodeSandbox
+00:22:19 Folder structure and naming components
+00:31:26 State management and Overmind
+00:37:37 Project starters
+00:45:25 Deployment with Netlify or Zeit
+00:48:41 How the book is built
+00:54:04 Purchase parity power pricing
+01:02:01 Wrap up and sponsor

@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsors
+00:03:00 Catching up on hooks
+00:10:25 Struggle before the solution
+00:17:06 Learning clubs on Discord
+00:23:16 Prerequisites and workshop lineup
+00:28:38 Fundamentals and appeasing linters
+00:37:05 Why React
+00:47:49 Pricing and where to go
+00:50:08 Learning through teaching
+00:53:42 Sponsors and sign-off

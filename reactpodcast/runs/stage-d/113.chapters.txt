@@ -1,0 +1,14 @@
+00:00:00 Intro and sponsors
+00:03:14 What DIM is
+00:06:36 Origins with Kyle and the Bungie API
+00:13:52 Burnout, Ben, and moving to React
+00:21:01 The codebase and mobile experience
+00:24:21 PWAs and app stores
+00:29:12 CI/CD and the Bungie manifest
+00:31:39 Wish lists and thumbs up
+00:35:16 Features that didn't pan out
+00:39:48 Money, payouts, and patches
+00:45:20 The third-party developer community
+00:49:03 Twitch extensions and ARGs
+00:55:40 Discord and getting involved
+00:58:16 React Summit giveaway and sign-off

@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsors
+00:02:57 EmberConf days and teaching background
+00:08:51 Why build on the web
+00:16:46 Learning React after Ember
+00:22:16 Bundling and unbundling frameworks
+00:29:34 Next, Blitz and Redwood
+00:37:53 Data is the hardest part
+00:48:30 Hasura, Firebase and auth
+00:53:38 Mirage API mocking
+00:57:55 Frontend First and YouTube

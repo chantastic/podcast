@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "107",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "04e7dfa3f6a65267269d642827a5e0ac713917751135ded9c9c3ed3398249c40",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 456,
+ "estimate": {
+  "inputTokens": 23784,
+  "outputTokens": 1000,
+  "usd": 0.1151
+ },
+ "usage": {
+  "input": 31805,
+  "output": 701,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1412,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 198160,
+   "line": 19,
+   "title": "Why not React best practices"
+  },
+  {
+   "start_ms": 402390,
+   "line": 40,
+   "title": "Opinionated frameworks and hooks"
+  },
+  {
+   "start_ms": 874990,
+   "line": 90,
+   "title": "Large apps and CI at CodeSandbox"
+  },
+  {
+   "start_ms": 1339570,
+   "line": 153,
+   "title": "Folder structure and naming components"
+  },
+  {
+   "start_ms": 1886270,
+   "line": 207,
+   "title": "State management and Overmind"
+  },
+  {
+   "start_ms": 2257300,
+   "line": 246,
+   "title": "Project starters"
+  },
+  {
+   "start_ms": 2725300,
+   "line": 306,
+   "title": "Deployment with Netlify or Zeit"
+  },
+  {
+   "start_ms": 2921610,
+   "line": 338,
+   "title": "How the book is built"
+  },
+  {
+   "start_ms": 3244290,
+   "line": 380,
+   "title": "Purchase parity power pricing"
+  },
+  {
+   "start_ms": 3721790,
+   "line": 427,
+   "title": "Wrap up and sponsor"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Third time on the show",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "The Opinionated Guide to React",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Sara Vieira",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "purchase parity power",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "CodeSandbox",
+   "kind": "organization",
+   "mentions": 29
+  },
+  {
+   "name": "useEffect",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "Overmind",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "React DevTools",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "CI",
+   "kind": "concept",
+   "mentions": 13
+  },
+  {
+   "name": "Gatsby",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "Next.js",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Create React App",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Puppeteer",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Netlify",
+   "kind": "organization",
+   "mentions": 10
+  },
+  {
+   "name": "Zeit",
+   "kind": "organization",
+   "mentions": 8
+  },
+  {
+   "name": "Spotify",
+   "kind": "organization",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Sara Vieira wrote The Opinionated Guide to React because she doesn't believe in best practices. She and chantastic cover useEffect pitfalls, CI at CodeSandbox, naming components for the React DevTools, Overmind for state, and when to pick Create React App, Next or Gatsby. She shows how she builds the book with Gatsby, Puppeteer and Calibre, and prices it per country using Spotify prices.",
+ "createdAt": "2026-12-01T17:49:12.530Z"
+}
