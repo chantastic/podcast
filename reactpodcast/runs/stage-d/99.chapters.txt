@@ -1,0 +1,11 @@
+00:00:00 Intro and Infinite Red sponsor
+00:02:09 What is Remix
+00:08:27 Turbolinks, PJAX and Rails inspiration
+00:16:35 Owning more of the stack
+00:20:56 Focus management and accessibility
+00:27:26 Suspense and loading experiences
+00:38:20 HTTP caching lessons from unpkg
+00:51:53 Headless CMSs and target apps
+00:54:14 React Router v6 and file system routing
+00:58:57 Route preload and nested data
+01:07:54 Sign-off

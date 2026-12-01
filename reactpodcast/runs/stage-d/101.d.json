@@ -1,0 +1,162 @@
+{
+ "stage": "D",
+ "slug": "101",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "41c55fb0748529815fb72f2eb89a5f4fb00f608aaa0f7e2fe810eb0f891f09c0",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 249,
+ "estimate": {
+  "inputTokens": 17186,
+  "outputTokens": 1000,
+  "usd": 0.0887
+ },
+ "usage": {
+  "input": 22329,
+  "output": 702,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1034,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 162630,
+   "line": 10,
+   "title": "Make React Apps and learning by building"
+  },
+  {
+   "start_ms": 649050,
+   "line": 52,
+   "title": "Pre-release and validating early"
+  },
+  {
+   "start_ms": 985950,
+   "line": 81,
+   "title": "Streaming and recording course content"
+  },
+  {
+   "start_ms": 1274890,
+   "line": 101,
+   "title": "Getting started and early Scotch"
+  },
+  {
+   "start_ms": 1650620,
+   "line": 137,
+   "title": "Editorial role and the static redesign"
+  },
+  {
+   "start_ms": 1920470,
+   "line": 159,
+   "title": "Monetizing a blog"
+  },
+  {
+   "start_ms": 2097109,
+   "line": 180,
+   "title": "Selling Scotch to DigitalOcean"
+  },
+  {
+   "start_ms": 2560040,
+   "line": 211,
+   "title": "Cutting 20 apps in half"
+  },
+  {
+   "start_ms": 2929530,
+   "line": 239,
+   "title": "Live coding and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 217,
+   "title": "JAMstack, no-code and AI tools",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "make-react-apps.com",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Scotch.io",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "DigitalOcean",
+   "kind": "organization",
+   "mentions": 8
+  },
+  {
+   "name": "React Hooks",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "useEffect",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "pre-release",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "sponsorships",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Laravel",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "JSON Web Token",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Cloudflare",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "JAMstack",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "JavaScript 30",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "BuySellAds",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "deliberate practice",
+   "kind": "concept",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "blog monetization",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: Sev, JWT",
+ "createdAt": "2026-12-01T18:02:03.527Z"
+}

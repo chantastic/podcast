@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsor
+00:05:52 Why jQuery changed the web
+00:11:16 Learning by teaching
+00:16:16 Being T-shaped and React's future
+00:21:28 What serverless means for frontend
+00:28:11 Learning AWS on the job
+00:35:26 AWS Cloud Development Kit course
+00:38:39 End-to-end testing with Cypress
+00:46:11 Less-code future and stable React
+00:49:05 Where to find Tomasz

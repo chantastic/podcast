@@ -1,0 +1,12 @@
+00:00:00 Intro and sponsors
+00:02:18 Writing and rewriting Learning React
+00:10:34 Hooks and functional fundamentals
+00:16:12 What stood the test of time
+00:20:25 TypeScript and teaching in isolation
+00:24:36 Classes, lifecycle, and what was cut
+00:30:15 Render props and higher-order components
+00:34:42 Working together from comedy to code
+00:40:05 Getting into tech and gatekeeping
+00:47:51 Real-time apps and streaming
+00:50:04 Moon Highway and GraphQL is for Everyone
+00:52:27 Sign-off

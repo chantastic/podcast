@@ -1,0 +1,155 @@
+{
+ "stage": "D",
+ "slug": "94",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "a269383d381123dcf03f98863c9cf4435935ae496ad481dfbc38d33e31672500",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 217,
+ "estimate": {
+  "inputTokens": 17571,
+  "outputTokens": 1000,
+  "usd": 0.0903
+ },
+ "usage": {
+  "input": 21689,
+  "output": 654,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0998,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 155500,
+   "line": 14,
+   "title": "Moving from Pose to Framer"
+  },
+  {
+   "start_ms": 649870,
+   "line": 42,
+   "title": "What Magic Motion is"
+  },
+  {
+   "start_ms": 1001530,
+   "line": 64,
+   "title": "Product requirements and fear-driven development"
+  },
+  {
+   "start_ms": 1533830,
+   "line": 95,
+   "title": "Full stack correction for FLIP"
+  },
+  {
+   "start_ms": 2210290,
+   "line": 148,
+   "title": "React first, Vue dropped"
+  },
+  {
+   "start_ms": 2553881,
+   "line": 171,
+   "title": "What React could improve"
+  },
+  {
+   "start_ms": 2761710,
+   "line": 185,
+   "title": "Open source at a company"
+  },
+  {
+   "start_ms": 2945083,
+   "line": 196,
+   "title": "Future of web animation and 3D"
+  },
+  {
+   "start_ms": 3120280,
+   "line": 208,
+   "title": "Wrap up"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Magic Motion",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "Framer Motion",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "Matt Perry",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Framer",
+   "kind": "organization",
+   "mentions": 43
+  },
+  {
+   "name": "AnimateSharedLayout",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "FLIP",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "full stack correction",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "shared layout transitions",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "fear-driven development",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Pose",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Popmotion",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 34
+  },
+  {
+   "name": "AnimatePresence",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Magic Move",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "react-three-fiber",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: React-first",
+ "createdAt": "2026-12-01T18:10:53.868Z"
+}

@@ -1,0 +1,160 @@
+{
+ "stage": "D",
+ "slug": "99",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "49dd20e92fb7508ab856ef5df77c67d1baf5e5c1bf7d17525ef225358fa899ba",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 264,
+ "estimate": {
+  "inputTokens": 23458,
+  "outputTokens": 1000,
+  "usd": 0.1138
+ },
+ "usage": {
+  "input": 28678,
+  "output": 680,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1283,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red sponsor"
+  },
+  {
+   "start_ms": 129730,
+   "line": 7,
+   "title": "What is Remix"
+  },
+  {
+   "start_ms": 507520,
+   "line": 31,
+   "title": "Turbolinks, PJAX and Rails inspiration"
+  },
+  {
+   "start_ms": 995710,
+   "line": 71,
+   "title": "Owning more of the stack"
+  },
+  {
+   "start_ms": 1256310,
+   "line": 87,
+   "title": "Focus management and accessibility"
+  },
+  {
+   "start_ms": 1646960,
+   "line": 107,
+   "title": "Suspense and loading experiences"
+  },
+  {
+   "start_ms": 2300840,
+   "line": 148,
+   "title": "HTTP caching lessons from unpkg"
+  },
+  {
+   "start_ms": 3113450,
+   "line": 198,
+   "title": "Headless CMSs and target apps"
+  },
+  {
+   "start_ms": 3254540,
+   "line": 212,
+   "title": "React Router v6 and file system routing"
+  },
+  {
+   "start_ms": 3537680,
+   "line": 232,
+   "title": "Route preload and nested data"
+  },
+  {
+   "start_ms": 4074520,
+   "line": 261,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Remix",
+   "kind": "technology",
+   "mentions": 49
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 30
+  },
+  {
+   "name": "Michael Jackson",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Turbolinks",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 20
+  },
+  {
+   "name": "HTTP caching",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "unpkg",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "server rendering",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "nested routes",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "focus management",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Rails",
+   "kind": "technology",
+   "mentions": 16
+  },
+  {
+   "name": "Ember",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "useLocationPending",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "route preload",
+   "kind": "concept",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T18:04:15.731Z"
+}

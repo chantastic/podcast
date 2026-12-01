@@ -1,0 +1,169 @@
+{
+ "stage": "D",
+ "slug": "96",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "9dcec4e859895b9027a796e8b3ab2d382ef3d6ba619c3838548c2a7d54c58a7f",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 284,
+ "estimate": {
+  "inputTokens": 19582,
+  "outputTokens": 1000,
+  "usd": 0.0983
+ },
+ "usage": {
+  "input": 24712,
+  "output": 735,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1135,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red"
+  },
+  {
+   "start_ms": 154550,
+   "line": 12,
+   "title": "Launch night at JSConf"
+  },
+  {
+   "start_ms": 740320,
+   "line": 64,
+   "title": "Regrouping after the backlash"
+  },
+  {
+   "start_ms": 1089350,
+   "line": 90,
+   "title": "Rethinking Best Practices talk"
+  },
+  {
+   "start_ms": 1530130,
+   "line": 122,
+   "title": "Doom 3 and the virtual DOM"
+  },
+  {
+   "start_ms": 1690140,
+   "line": 133,
+   "title": "Lessons on messaging and empathy"
+  },
+  {
+   "start_ms": 1858643,
+   "line": 143,
+   "title": "Open sourcing and licensing"
+  },
+  {
+   "start_ms": 2172820,
+   "line": 167,
+   "title": "CommonJS, webpack, and luck"
+  },
+  {
+   "start_ms": 2536760,
+   "line": 199,
+   "title": "Building Instagram.com with React"
+  },
+  {
+   "start_ms": 2802410,
+   "line": 216,
+   "title": "Class components versus hooks"
+  },
+  {
+   "start_ms": 3082630,
+   "line": 247,
+   "title": "TypeScript tooling and WASM"
+  },
+  {
+   "start_ms": 3263100,
+   "line": 265,
+   "title": "Smyte and trust and safety"
+  },
+  {
+   "start_ms": 3414050,
+   "line": 281,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Pete Hunt",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 70
+  },
+  {
+   "name": "Rethinking Best Practices",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "JSX",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "separation of concerns",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 31
+  },
+  {
+   "name": "Jordan Walke",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Tom Occhino",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "webpack",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "CommonJS",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Instagram.com",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "virtual DOM",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "hooks",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "TypeScript compiler API",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Smyte",
+   "kind": "organization",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Pete Hunt recounts launching React at JSConf to a Twitter backlash over JSX. He shares how he took the JSConf EU keynote, Rethinking Best Practices, and won people over by meeting them where they were. He and chantastic cover the BSD patents license, betting on CommonJS and webpack at Instagram.com, his worries about hooks, and why you should build tools on the TypeScript compiler API.",
+ "createdAt": "2026-12-01T18:08:44.333Z"
+}

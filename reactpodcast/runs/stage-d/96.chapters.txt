@@ -1,0 +1,13 @@
+00:00:00 Intro and Infinite Red
+00:02:34 Launch night at JSConf
+00:12:20 Regrouping after the backlash
+00:18:09 Rethinking Best Practices talk
+00:25:30 Doom 3 and the virtual DOM
+00:28:10 Lessons on messaging and empathy
+00:30:58 Open sourcing and licensing
+00:36:12 CommonJS, webpack, and luck
+00:42:16 Building Instagram.com with React
+00:46:42 Class components versus hooks
+00:51:22 TypeScript tooling and WASM
+00:54:23 Smyte and trust and safety
+00:56:54 Sign-off

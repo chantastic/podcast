@@ -1,0 +1,172 @@
+{
+ "stage": "D",
+ "slug": "100",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "fb5d47a079ad19fe903c7e4ff67521dbbdc8db19edc7f59ed8ff58fdf4dc8519",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 259,
+ "estimate": {
+  "inputTokens": 17558,
+  "outputTokens": 1000,
+  "usd": 0.0902
+ },
+ "usage": {
+  "input": 22386,
+  "output": 731,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1042,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Episode 100 intro and sponsors"
+  },
+  {
+   "start_ms": 142864,
+   "line": 5,
+   "title": "COVID and React Training layoffs"
+  },
+  {
+   "start_ms": 551620,
+   "line": 41,
+   "title": "Remix as the long-term plan"
+  },
+  {
+   "start_ms": 786950,
+   "line": 69,
+   "title": "Charging for open source"
+  },
+  {
+   "start_ms": 1307630,
+   "line": 119,
+   "title": "Remix licensing model"
+  },
+  {
+   "start_ms": 1613640,
+   "line": 147,
+   "title": "1.2 million React Router users"
+  },
+  {
+   "start_ms": 1765730,
+   "line": 161,
+   "title": "Building hype with a newsletter"
+  },
+  {
+   "start_ms": 2225110,
+   "line": 188,
+   "title": "Feedback from subscribers"
+  },
+  {
+   "start_ms": 2392010,
+   "line": 199,
+   "title": "Building the other half of apps"
+  },
+  {
+   "start_ms": 2574500,
+   "line": 215,
+   "title": "Scratching their own itch"
+  },
+  {
+   "start_ms": 2765341,
+   "line": 237,
+   "title": "Where to follow Remix"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 126,
+   "title": "Other paid software examples",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 255,
+   "title": "Sign-off and sponsors",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Remix",
+   "kind": "technology",
+   "mentions": 45
+  },
+  {
+   "name": "React Training",
+   "kind": "organization",
+   "mentions": 9
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "COVID",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "Adam Wathan",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Tailwind UI",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Shadowbox",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Reach UI",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Sidekiq",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Unreal Engine",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Newsletter",
+   "kind": "concept",
+   "mentions": 10
+  },
+  {
+   "name": "ag-Grid",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "HTTP caching",
+   "kind": "concept",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Open core licensing",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Open source sustainability",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: MIT-licensed",
+ "createdAt": "2026-12-01T18:03:10.242Z"
+}

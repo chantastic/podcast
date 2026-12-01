@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsor
+00:02:35 Moving from Pose to Framer
+00:10:49 What Magic Motion is
+00:16:41 Product requirements and fear-driven development
+00:25:33 Full stack correction for FLIP
+00:36:50 React first, Vue dropped
+00:42:33 What React could improve
+00:46:01 Open source at a company
+00:49:05 Future of web animation and 3D
+00:52:00 Wrap up

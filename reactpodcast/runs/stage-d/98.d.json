@@ -1,0 +1,180 @@
+{
+ "stage": "D",
+ "slug": "98",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "8465f8fcc7803533d04fa354bc6de6beaf072bcd473330894fb5ad2e74db8b54",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 161,
+ "estimate": {
+  "inputTokens": 20443,
+  "outputTokens": 1000,
+  "usd": 0.1018
+ },
+ "usage": {
+  "input": 24711,
+  "output": 773,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1143,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 405190,
+   "line": 25,
+   "title": "Passion versus doing the work"
+  },
+  {
+   "start_ms": 547252,
+   "line": 31,
+   "title": "Learning to code on a grudge"
+  },
+  {
+   "start_ms": 806992,
+   "line": 44,
+   "title": "Flash dies, Angular arrives"
+  },
+  {
+   "start_ms": 1147203,
+   "line": 60,
+   "title": "Selling sketchnotes and the first videos"
+  },
+  {
+   "start_ms": 1465254,
+   "line": 76,
+   "title": "Bringing in other instructors"
+  },
+  {
+   "start_ms": 1593260,
+   "line": 82,
+   "title": "The support role and anarchy octopus"
+  },
+  {
+   "start_ms": 1850660,
+   "line": 96,
+   "title": "Productive dissatisfaction and JFDI"
+  },
+  {
+   "start_ms": 2108950,
+   "line": 108,
+   "title": "Pain, dream, fix copywriting"
+  },
+  {
+   "start_ms": 2238550,
+   "line": 113,
+   "title": "Egghead as a record label"
+  },
+  {
+   "start_ms": 2651620,
+   "line": 131,
+   "title": "Entrepreneurship and Wes Bos money"
+  },
+  {
+   "start_ms": 2964140,
+   "line": 143,
+   "title": "Just JavaScript and second brains"
+  },
+  {
+   "start_ms": 3149590,
+   "line": 152,
+   "title": "Where to follow Joel"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 2,
+   "title": "Rich Dad Poor Dad and money",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 158,
+   "title": "Outro",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 29
+  },
+  {
+   "name": "Joel Hooks",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "30x500",
+   "kind": "work",
+   "mentions": 5
+  },
+  {
+   "name": "John Lindquist",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Amy Hoy",
+   "kind": "person",
+   "mentions": 5
+  },
+  {
+   "name": "Alex Hillman",
+   "kind": "person",
+   "mentions": 5
+  },
+  {
+   "name": "passion",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "JFDI",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "pain, dream, fix",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Flash",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Angular",
+   "kind": "technology",
+   "mentions": 14
+  },
+  {
+   "name": "Kent C. Dodds",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Building a Second Brain",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Wes Bos",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "Derek Sivers",
+   "kind": "person",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Joel Hooks built egghead.io out of a grudge, a $50 video bundle and a Rails site made in 2 weeks. He and chantastic talk about doing the work over passion, Flash's death, 30x500 and treating instructors as clients, Egghead as a record label. You get pain, dream, fix copywriting, JFDI, and why he bets on Building a Second Brain.",
+ "createdAt": "2026-12-01T18:05:29.480Z"
+}

@@ -1,0 +1,164 @@
+{
+ "stage": "D",
+ "slug": "102",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "80a407348d6518349b83e739cb06781ebd9a3b09904234e2b4014478794d9389",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 171,
+ "estimate": {
+  "inputTokens": 18682,
+  "outputTokens": 1000,
+  "usd": 0.0947
+ },
+ "usage": {
+  "input": 21643,
+  "output": 692,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1004,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 138080,
+   "line": 5,
+   "title": "Writing and rewriting Learning React"
+  },
+  {
+   "start_ms": 634380,
+   "line": 31,
+   "title": "Hooks and functional fundamentals"
+  },
+  {
+   "start_ms": 972980,
+   "line": 48,
+   "title": "What stood the test of time"
+  },
+  {
+   "start_ms": 1225320,
+   "line": 61,
+   "title": "TypeScript and teaching in isolation"
+  },
+  {
+   "start_ms": 1476180,
+   "line": 72,
+   "title": "Classes, lifecycle, and what was cut"
+  },
+  {
+   "start_ms": 1815180,
+   "line": 97,
+   "title": "Render props and higher-order components"
+  },
+  {
+   "start_ms": 2082110,
+   "line": 111,
+   "title": "Working together from comedy to code"
+  },
+  {
+   "start_ms": 2405550,
+   "line": 126,
+   "title": "Getting into tech and gatekeeping"
+  },
+  {
+   "start_ms": 2871210,
+   "line": 146,
+   "title": "Real-time apps and streaming"
+  },
+  {
+   "start_ms": 3004020,
+   "line": 155,
+   "title": "Moon Highway and GraphQL is for Everyone"
+  },
+  {
+   "start_ms": 3147263,
+   "line": 167,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Learning React",
+   "kind": "work",
+   "mentions": 6
+  },
+  {
+   "name": "Eve Porcello",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Alex Banks",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 59
+  },
+  {
+   "name": "hooks",
+   "kind": "technology",
+   "mentions": 14
+  },
+  {
+   "name": "functional programming",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "render props",
+   "kind": "concept",
+   "mentions": 15
+  },
+  {
+   "name": "higher-order components",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "webpack",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "O'Reilly",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "Moon Highway",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "streaming",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "GraphQL is for Everyone",
+   "kind": "work",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Eve Porcello and Alex Banks rewrote Learning React for 2020, with hooks, function components and no front-loaded webpack. They tell chantastic why classes became sidebars, why TypeScript waits until later and why render props still earn their place in list components. They also cover meeting at Second City, running Moon Highway together and why real-time apps and streaming come next.",
+ "createdAt": "2026-12-01T18:00:53.357Z"
+}

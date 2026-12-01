@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "95",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "9609e4790e1def9354a4d7eee709b0c65a0961fbe66065a58d26f983e47b9fd4",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 194,
+ "estimate": {
+  "inputTokens": 16463,
+  "outputTokens": 1000,
+  "usd": 0.0859
+ },
+ "usage": {
+  "input": 20551,
+  "output": 680,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0958,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 368580,
+   "line": 23,
+   "title": "Ship small, ship often"
+  },
+  {
+   "start_ms": 583010,
+   "line": 42,
+   "title": "Grid Critters and going independent"
+  },
+  {
+   "start_ms": 882320,
+   "line": 66,
+   "title": "Trying things across a career"
+  },
+  {
+   "start_ms": 1162364,
+   "line": 86,
+   "title": "Why games teach better"
+  },
+  {
+   "start_ms": 1639510,
+   "line": 115,
+   "title": "Getting unstuck and leveling up"
+  },
+  {
+   "start_ms": 1861700,
+   "line": 127,
+   "title": "Deliberate practice and sleep"
+  },
+  {
+   "start_ms": 2365600,
+   "line": 155,
+   "title": "Learning by copying the masters"
+  },
+  {
+   "start_ms": 2547390,
+   "line": 164,
+   "title": "Bullish on web standards"
+  },
+  {
+   "start_ms": 2765780,
+   "line": 181,
+   "title": "Where to find Dave and wrap-up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "From HTML forms to Flexbox Zombies",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 120,
+   "title": "Art, artists and Service Workies",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "mastery.games",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "Flexbox Zombies",
+   "kind": "work",
+   "mentions": 6
+  },
+  {
+   "name": "Grid Critters",
+   "kind": "work",
+   "mentions": 5
+  },
+  {
+   "name": "CSS Grid",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Flexbox",
+   "kind": "technology",
+   "mentions": 27
+  },
+  {
+   "name": "deliberate practice",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "intrinsic motivation",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Service Workies",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "service workers",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Why We Sleep",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Finish",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "web standards",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "StarCraft",
+   "kind": "work",
+   "mentions": 5
+  },
+  {
+   "name": "Mozilla",
+   "kind": "organization",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "sleep and learning",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Dave Geddes quit a well-paid job after 300 signups for Flexbox Zombies and now builds games that teach web standards at mastery.games. He shares how Grid Critters sold, why games skip straight to intrinsic motivation, and how Google funded Service Workies. You get his formula for mastery: deliberate practice plus sleep, one thing at a time, and copying master layouts like Overwatch.",
+ "createdAt": "2026-12-01T18:09:48.837Z"
+}
