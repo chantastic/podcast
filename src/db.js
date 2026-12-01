@@ -67,6 +67,7 @@ export async function getTranscript(db, showId, slug) {
     audioDurationSeconds: r.audio_duration_seconds,
     chapters: parseJson(r.chapters) || [],
     topics: parseJson(r.topics) || [],
+    summary: r.summary || null,
   };
 }
 

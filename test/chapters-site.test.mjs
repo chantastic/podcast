@@ -62,4 +62,6 @@ test('structured data: topics as keywords and named things, chapters as clips', 
   assert.ok(/episodes\/[^"]*#t=06:00"/.test(ld));
   assert.equal(JSON.stringify(episodeLd(show, e, {})), JSON.stringify(episodeLd(show, e, { chapters: [], topics: [] })), 'none: unchanged');
   assert.ok(!JSON.stringify(episodeLd(show, e, {})).includes('hasPart'));
+  assert.ok(JSON.stringify(episodeLd(show, e, { summary: 'What it covers.' })).includes('"abstract":"What it covers."'));
+  assert.ok(!JSON.stringify(episodeLd(show, e, {})).includes('abstract'));
 });

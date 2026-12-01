@@ -15,7 +15,7 @@ const transcriptInner = transcript
   ? renderTranscriptHtml(transcript.segments, { speakers: transcript.speakers })
   : (e.transcriptHtml ? `<div class="transcript">\n${withSeekableTimestamps(canonicalizeLinks(show, e.transcriptHtml))}\n</div>` : '');
 ---
-<Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={metaDescription(e.summary || e.subtitle || show.description)} path={path} ld={LD.episodeLd(show, e, { people, sponsors, chapters: transcript?.chapters, topics: transcript?.topics })} image={imageUrl(show, env, e)}>
+<Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={metaDescription(e.summary || e.subtitle || show.description)} path={path} ld={LD.episodeLd(show, e, { people, sponsors, chapters: transcript?.chapters, topics: transcript?.topics, summary: transcript?.summary })} image={imageUrl(show, env, e)}>
 <article>
 <h1>{e.title}</h1>
 <div class="meta">Episode {e.number} · {fmtDate(e.publishedAt)} · {e.duration}</div>
@@ -23,7 +23,7 @@ const transcriptInner = transcript
 <audio id="episode-audio" controls preload="none" src={audio}></audio><button type="button" class="play" data-play data-seek data-src={audio} data-title={e.title} data-href={path} hidden>Play episode</button>
 <p class="meta"><a href={audio} download>Download MP3</a>{showTranscript && <Fragment> · <a href="#transcript">Jump to transcript</a></Fragment>}</p>
 <div class="notes" set:html={dropRelatedLinks(canonicalizeLinks(show, composeNotes(show, e.contentHtml || e.descriptionHtml || '', { people, sponsors })), related, [show.environments.production.siteOrigin, env.siteOrigin])}></div>
-{chapterList && <section class="chapters-block">
+{transcript?.summary && <section class="about"><h2 id="about">What we cover</h2><p>{transcript.summary}</p></section>}{chapterList && <section class="chapters-block">
 <h2 id="chapters">Chapters</h2>
 <Fragment set:html={chapterList} />
 <style is:inline>.chapters{list-style:none;padding:0}.chapters li{margin:.3em 0}.chapters .t{color:var(--mut);font-variant-numeric:tabular-nums;text-decoration:none;margin-right:.5em}</style>

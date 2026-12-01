@@ -5,7 +5,7 @@
   "description": "Stored in R2 at <prefix>transcripts/versions/<slug>/<v>.<model>.<hash>.d.json by runStageD in src/transcription/chapters.js, beside the stage C files it was made from. chapters start at a line of the transcript (the model points at a line; code reads the time). topics are names said in the episode. Staged only; nothing here is live or in the feed.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["stage", "slug", "version", "model", "key", "prompt", "judge", "lines", "estimate", "usage", "costUsd", "chapters", "chaptersRefused", "topics", "topicsRefused", "createdAt"],
+  "required": ["stage", "slug", "version", "model", "key", "prompt", "judge", "lines", "estimate", "usage", "costUsd", "chapters", "chaptersRefused", "topics", "topicsRefused", "summary", "createdAt"],
   "properties": {
     "stage": { "const": "D" },
     "slug": { "type": "string", "minLength": 1 },
@@ -23,6 +23,8 @@
     "chaptersRefused": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["line", "title", "why"], "properties": { "line": { "type": ["integer", "null"] }, "title": { "type": ["string", "null"] }, "why": { "type": "string" } } } },
     "topics": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["name", "kind", "mentions"], "properties": { "name": { "type": "string", "minLength": 1 }, "kind": { "enum": ["person", "technology", "organization", "work", "concept"] }, "mentions": { "type": "integer", "minimum": 1 } } } },
     "topicsRefused": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["name", "kind", "why"], "properties": { "name": { "type": ["string", "null"] }, "kind": { "type": ["string", "null"] }, "why": { "type": "string" } } } },
+    "summary": { "type": ["string", "null"], "description": "Two or three sentences on what is discussed, or null when the model's summary was refused." },
+    "summaryRefused": { "type": "string" },
     "note": { "type": "string" },
     "createdAt": { "type": "string" }
   }

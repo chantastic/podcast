@@ -3,7 +3,7 @@
 // that line, so a chapter can only start where something was actually said.
 //
 //   cues (stage C) -> chapterLines: the same speaker's sentences joined into lines of about half a minute
-//   -> one schema-constrained call: { chapters: [{ line, title }], topics: [{ name, kind }] }
+//   -> one schema-constrained call: { chapters: [{ line, title }], topics: [{ name, kind }], summary }
 //   -> judgeAnswer: lines must exist and run in order, titles short, chapters spaced out; topics must be said in the
 //      episode. Anything else is refused and listed, never repaired.
 //
@@ -15,10 +15,10 @@ import { renderChaptersJson, renderChapterLines, PODCAST_CHAPTERS_VERSION } from
 import * as store from './store.js';
 import { callGateway, modelPricing, tokenCostUsd, modelTag } from './correct.js';
 
-export const CHAPTERS_PROMPT_VERSION = 'd1';
-export const CHAPTERS_JUDGE_VERSION = 'j1';
+export const CHAPTERS_PROMPT_VERSION = 'd2';
+export const CHAPTERS_JUDGE_VERSION = 'j2';
 export const TOPIC_KINDS = ['person', 'technology', 'organization', 'work', 'concept'];
-export const CHAPTER_DEFAULTS = { lineMs: 30000, minGapMs: 120000, minChapters: 3, maxChapters: 20, maxTitleChars: 60, maxTopics: 15, firstWithinMs: 60000, firstTitle: 'Introduction', maxOutputTokens: 2000, estOutputTokens: 900 };
+export const CHAPTER_DEFAULTS = { lineMs: 30000, minGapMs: 120000, minChapters: 3, maxChapters: 20, maxTitleChars: 60, maxTopics: 15, firstWithinMs: 60000, firstTitle: 'Introduction', maxOutputTokens: 2000, estOutputTokens: 1000, summaryMinChars: 80, summaryMaxChars: 400 };
 const round4 = (n) => Math.round(n * 10000) / 10000;
 const estTokens = (s) => Math.ceil(String(s).length / 3.5);
 
@@ -38,7 +38,7 @@ export function chapterLines(cues, { lineMs = CHAPTER_DEFAULTS.lineMs } = {}) {
   return lines;
 }
 
-export const CHAPTER_RULES = `You mark chapters and topics in a podcast episode. You get the transcript as numbered lines: [line] time speaker: text.
+export const CHAPTER_RULES = `You mark chapters and topics in a podcast episode and summarise it. You get the transcript as numbered lines: [line] time speaker: text.
 
 Chapters
 - A chapter starts where the conversation moves to a new subject. Point at the line where it starts; never write a time.
@@ -51,11 +51,17 @@ Topics
 - Use the spelling in the transcript. Only things said in the episode. Leave out passing mentions.
 - At most 15, most important first.
 
+Summary
+- Two or three plain sentences saying what is actually discussed, for someone deciding whether to listen. Specific over general: name the things talked about.
+- Only what is said in the episode. No praise, no "in this episode", no questions, no first person.
+- Use the spellings in the transcript. At most 400 characters.
+
 Return JSON only.`;
 
 export const CHAPTER_SCHEMA = {
-  type: 'object', additionalProperties: false, required: ['chapters', 'topics'],
+  type: 'object', additionalProperties: false, required: ['chapters', 'topics', 'summary'],
   properties: {
+    summary: { type: 'string' },
     chapters: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['line', 'title'], properties: { line: { type: 'integer' }, title: { type: 'string' } } } },
     topics: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['name', 'kind'], properties: { name: { type: 'string' }, kind: { type: 'string', enum: TOPIC_KINDS } } } },
   },
@@ -72,7 +78,7 @@ export function parseChapters(content) {
   if (fence) s = fence[1];
   const a = s.indexOf('{'), b = s.lastIndexOf('}');
   const j = JSON.parse(a >= 0 ? s.slice(a, b + 1) : s);
-  return { chapters: Array.isArray(j.chapters) ? j.chapters : [], topics: Array.isArray(j.topics) ? j.topics : [] };
+  return { chapters: Array.isArray(j.chapters) ? j.chapters : [], topics: Array.isArray(j.topics) ? j.topics : [], summary: typeof j.summary === 'string' ? j.summary : '' };
 }
 
 const fold = (s) => String(s ?? '').toLowerCase().replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim();
@@ -82,6 +88,27 @@ export function mentions(text, name) {
   const n = fold(name);
   if (!n) return 0;
   return (fold(text).match(new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(n)}(?![\\p{L}\\p{N}])`, 'gu')) || []).length;
+}
+
+// A summary is kept only if it is the right size, one plain paragraph, and every name in it (a capitalised word that
+// does not start a sentence) is said in the episode or is in its title. Otherwise there is none, with the reason.
+export function judgeSummary(summary, text, title = '', options = {}) {
+  const o = { ...CHAPTER_DEFAULTS, ...options };
+  const s = String(summary ?? '').replace(/\s+/g, ' ').trim();
+  if (!s) return { summary: null, summaryRefused: 'empty' };
+  if (s.length < o.summaryMinChars) return { summary: null, summaryRefused: `under ${o.summaryMinChars} characters` };
+  if (s.length > o.summaryMaxChars) return { summary: null, summaryRefused: `over ${o.summaryMaxChars} characters` };
+  if (/[*_#`<>\[\]]|https?:/.test(s)) return { summary: null, summaryRefused: 'markup or a link' };
+  const source = `${title} ${text}`;
+  const words = s.split(' ');
+  const unknown = [];
+  words.forEach((w, i) => {
+    const core = w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}#+]+$/gu, '').replace(/['\u2019]s$/u, '');
+    const startsSentence = i === 0 || /[.!?]["')\u201d]?$/.test(words[i - 1]);
+    if (core && /^\p{Lu}/u.test(core) && !startsSentence && !mentions(source, core)) unknown.push(core);
+  });
+  if (unknown.length) return { summary: null, summaryRefused: `names not said in the episode: ${[...new Set(unknown)].join(', ')}` };
+  return { summary: s };
 }
 
 // Code's verdict on the model's answer. Returns what is kept and, with a reason, what is not.
@@ -129,7 +156,7 @@ export function judgeAnswer(answer, lines, options = {}) {
     else if (topics.length >= o.maxTopics) topicsRefused.push({ name, kind: t.kind, why: `over ${o.maxTopics} topics` });
     else topics.push({ name, kind: t.kind, mentions: said });
   }
-  return { chapters: kept, chaptersRefused, topics, topicsRefused, ...(note ? { note } : {}) };
+  return { chapters: kept, chaptersRefused, topics, topicsRefused, ...judgeSummary(answer.summary, text, o.title, o), ...(note ? { note } : {}) };
 }
 
 // ---------- exporters ----------
@@ -180,7 +207,7 @@ export async function runStageD(io, ctx, { slug, version, model, title, cues, ba
     await store.finishCorrection(io.db, k, { status: 'completed', costUsd, inputTokens: res.usage.input, outputTokens: res.usage.output, runMs: Date.now() - t0, r2Key: answerKey }, io.now());
     if (budget) budget.spend(costUsd);
   }
-  const judged = judgeAnswer(answer, plan.lines, plan.settings);
+  const judged = judgeAnswer(answer, plan.lines, { ...plan.settings, title });
   const keys = { record: `${base}.d.json`, chapters: `${base}.chapters.json`, lines: `${base}.chapters.txt` };
   const doc = { stage: 'D', slug, version, model, key: plan.key, prompt: CHAPTERS_PROMPT_VERSION, judge: CHAPTERS_JUDGE_VERSION, lines: plan.lines.length, estimate: plan.estimate,
     usage: answer.usage || null, costUsd: replay ? 0 : answer.costUsd, ...(replay ? { replay } : {}), ...judged, createdAt: io.now().toISOString() };

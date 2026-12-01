@@ -427,7 +427,7 @@ async function chapters(args) {
         continue;
       }
       const r = await runStageD(x, ctx, { ...d, base: c.keys.json.replace(/\.json$/, ''), force: !!args.force, budget });
-      summary.push({ slug, version: d.version, model, replayed: r.replayed, costUsd: r.doc.costUsd, chapters: r.doc.chapters.length, chaptersRefused: r.doc.chaptersRefused, topics: r.doc.topics.map((t) => t.name), topicsRefused: r.doc.topicsRefused, note: r.doc.note,
+      summary.push({ slug, version: d.version, model, replayed: r.replayed, costUsd: r.doc.costUsd, chapters: r.doc.chapters.length, chaptersRefused: r.doc.chaptersRefused, topics: r.doc.topics.map((t) => t.name), topicsRefused: r.doc.topicsRefused, summary: r.doc.summary, summaryRefused: r.doc.summaryRefused, note: r.doc.note,
         description: renderChapterLines(r.doc.chapters), files: Object.fromEntries(Object.entries(r.keys).map(([k, v]) => [k, `${ctx.show.environments.production.mediaOrigin}/${v}`])) });
     } catch (e) { summary.push({ slug, model, error: e.message }); }
   }
