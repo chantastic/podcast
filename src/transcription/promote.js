@@ -48,6 +48,9 @@ export async function promoteEpisode(io, ctx, { slug, guid, stageA, c, model = n
     if (live) await db.run(`UPDATE transcript_promotions SET had_live = 1, ${PREV.map((col) => `prev_${col} = (SELECT ${col} FROM transcripts WHERE show_id = ? AND slug = ?)`).join(', ')} WHERE id = ?`, [...PREV.flatMap(() => [show.id, slug]), id]);
     await setLarge(db, id, 'text', cues.map((x) => x.text).join(' '));
     await setLarge(db, id, 'segments', JSON.stringify(cues));
+    // Marked first: if the connection drops right after the switch, undo still finds this promotion. If the switch
+    // itself fails, the row is marked failed below and the live transcript is untouched.
+    await db.run("UPDATE transcript_promotions SET status = 'promoted', promoted_at = ? WHERE id = ?", [t, id]);
     // The switch: one statement.
     await db.run(`INSERT INTO transcripts (show_id, slug, guid, ${LIVE.join(', ')}, created_at, updated_at)
       SELECT show_id, slug, ?, ${LIVE.join(', ')}, ?, ? FROM transcript_promotions WHERE id = ?
@@ -56,7 +59,6 @@ export async function promoteEpisode(io, ctx, { slug, guid, stageA, c, model = n
     await db.run("UPDATE transcript_promotions SET status = 'failed' WHERE id = ?", [id]);
     throw err;
   }
-  await db.run("UPDATE transcript_promotions SET status = 'promoted', promoted_at = ? WHERE id = ?", [t, id]);
   await db.run('UPDATE transcript_versions SET promoted_at = ?, updated_at = ? WHERE show_id = ? AND slug = ? AND version = ?', [t, t, show.id, slug, stageA.version]);
   io.log?.({ transcribe: 'promoted', slug, version: stageA.version, promotion: id });
   return { ...plan, status: 'promoted', promotion: id, at: t };
