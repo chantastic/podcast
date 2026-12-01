@@ -10,6 +10,7 @@ const ROW = (r) => ({
   updatedAt: r.updated_at ?? null,
   transcriptUpdatedAt: r.transcript_updated_at ?? null,
   chapters: parseJson(r.transcript_chapters) || null,
+  transcriptSummary: r.transcript_summary ?? null,
 });
 const LIST_COLS = `e.number, e.guid, e.title, e.pub_date, e.published_at, e.duration, e.duration_seconds, e.slug, e.audio_key, e.audio_type,
   (e.transcript_html IS NOT NULL OR t.slug IS NOT NULL) AS has_transcript,
@@ -28,11 +29,16 @@ export async function listEpisodes(db, showId, { full = false } = {}) {
   const { results } = await db.prepare(sql).bind(showId).all();
   // Chapters (migration 0011) are read apart from the main query, so a database that does not have the column yet
   // still serves the feed, just without chapters.
-  let chapters = new Map();
+  let extra = new Map();
   if (full) {
-    try { chapters = new Map((await db.prepare('SELECT slug, chapters FROM transcripts WHERE show_id = ? AND chapters IS NOT NULL').bind(showId).all()).results.map((r) => [r.slug, r.chapters])); } catch { /* column not there yet */ }
+    try {
+      extra = new Map((await db.prepare('SELECT slug, chapters, summary FROM transcripts WHERE show_id = ?').bind(showId).all()).results.map((r) => [r.slug, r]));
+    } catch {
+      // summary (migration 0012) or chapters (0011) may not be there yet; still serve the feed.
+      try { extra = new Map((await db.prepare('SELECT slug, chapters FROM transcripts WHERE show_id = ? AND chapters IS NOT NULL').bind(showId).all()).results.map((r) => [r.slug, { chapters: r.chapters }])); } catch { /* columns not there yet */ }
+    }
   }
-  return results.map((r) => (full ? ROW({ ...r, transcript_chapters: chapters.get(r.slug) }) : { ...ROW(r), transcriptHtml: r.has_transcript ? true : null }));
+  return results.map((r) => (full ? ROW({ ...r, transcript_chapters: extra.get(r.slug)?.chapters, transcript_summary: extra.get(r.slug)?.summary ?? null }) : { ...ROW(r), transcriptHtml: r.has_transcript ? true : null }));
 }
 
 export async function getEpisode(db, showId, slug) {

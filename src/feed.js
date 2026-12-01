@@ -1,7 +1,7 @@
 import { esc, cdata } from './xml.js';
 import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks, personImageUrl } from './urls.js';
-import { composeNotes, notesFromEntities } from './notes.js';
-import { transcriptMediaKey } from './transcripts.js';
+import { composeNotes, notesFromEntities, h2Sections, isFeaturing } from './notes.js';
+import { transcriptMediaKey, hasTranscript } from './transcripts.js';
 import { chaptersFeedHtml, usableChapters, chaptersMediaKey, CHAPTERS_TYPE } from './chapters.js';
 
 // RFC 2822 UTC, matching existing <lastBuildDate> style. HTTP Last-Modified uses GMT (toUTCString).
@@ -139,11 +139,11 @@ function cutAtWord(html, budget) {
   return dropTrailingHeadings(prefix);
 }
 
-export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX) {
+export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX, { footer = true } = {}) {
   if (!html || html.length < max) return html;
-  const suffix = `\n${feedNotesFooter(pageUrl)}`;
+  const suffix = footer ? `\n${feedNotesFooter(pageUrl)}` : '';
   const budget = max - suffix.length - 1; // total must stay strictly under max
-  if (budget < 1) return suffix.trim();
+  if (budget < 1) return suffix ? suffix.trim() : '';
 
   const stack = [];
   let best = '';
@@ -177,17 +177,85 @@ export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX) {
 
 const personTags = (people = []) => [...people.filter((p) => p.role === 'host'), ...people.filter((p) => p.role === 'guest')];
 
-// Same notes as the episode page (src/notes.js), then the feed-only cleanup and 4,000-character trim.
-// Chapters go after the notes as timestamp lines (apps read chapters from them). The notes are trimmed to leave
-// room, so a long description never cuts the chapters off.
-function feedItemNotes(show, env, episode, html, entities) {
-  // A chapters block too long to leave the notes 1,000 characters is left out here; the podcast:chapters tag still carries it.
-  const block = chaptersFeedHtml(episode.chapters);
-  const chapters = block.length <= FEED_NOTES_MAX - 1001 ? block : '';
-  const notes = trimFeedHtml(cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))), episodeUrl(env, episode), chapters ? FEED_NOTES_MAX - chapters.length - 1 : FEED_NOTES_MAX);
-  return chapters ? `${notes}\n${chapters}` : notes;
+// Feed item description / content:encoded. Order is summary (no header), Featuring, Chapters,
+// remaining notes (Links and anything else), Sponsors, then a transcript link when the episode
+// has a promoted/live transcript. Same HTML is used for <description> and <content:encoded>.
+// Notes are trimmed to leave room for chapters and the transcript link, so a long description
+// never cuts those off; the podcast:chapters tag still carries chapters if the block is omitted.
+const joinBlocks = (blocks) => blocks.map((b) => (b || '').replace(/^\s+|\s+$/g, '')).filter(Boolean).join('\n');
+
+function splitNotes(html) {
+  if (!html) return { before: '', featuring: '', after: '' };
+  const feat = h2Sections(html).find((s) => isFeaturing(s.title));
+  if (!feat) return { before: html, featuring: '', after: '' };
+  return {
+    before: html.slice(0, feat.start),
+    featuring: html.slice(feat.start, feat.end),
+    after: html.slice(feat.end),
+  };
 }
 
+export function summaryFeedHtml(summary) {
+  const text = String(summary || '').trim();
+  return text ? `<p>${esc(text)}</p>` : '';
+}
+
+export function feedTranscriptFooter(pageUrl) {
+  const href = `${pageUrl}#transcript`;
+  return `<p>Transcript: <a href="${esc(href)}">${esc(href)}</a></p>`;
+}
+
+export function feedItemNotes(show, env, episode, html, entities) {
+  const pageUrl = episodeUrl(env, episode);
+  const composed = html ? cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))) : '';
+  const { before, featuring, after } = splitNotes(composed);
+  const summary = summaryFeedHtml(episode?.transcriptSummary);
+  const block = chaptersFeedHtml(episode?.chapters);
+  // A chapters block too long to leave the notes 1,000 characters is left out here; the podcast:chapters tag still carries it.
+  const chapters = block.length && block.length <= FEED_NOTES_MAX - 1001 ? block : '';
+  const transcript = hasTranscript(episode) ? feedTranscriptFooter(pageUrl) : '';
+  const footer = feedNotesFooter(pageUrl);
+  const assemble = (pre, post, withFooter = false) => joinBlocks([summary, pre, featuring, chapters, post, withFooter ? footer : '', transcript]);
+  const full = assemble(before, after, false);
+  if (full.length < FEED_NOTES_MAX) return full || composed || html || '';
+
+  const cut = (s, max) => (s ? trimFeedHtml(s, pageUrl, Math.max(max, 2), { footer: false }) : '');
+  const pack = (pre, post) => assemble(pre, post, true);
+
+  // Prefer trimming trailing notes (Links, Sponsors) so the opening credits and chapters stay intact.
+  if (after) {
+    let maxV = after.length;
+    for (let i = 0; i < 8; i++) {
+      const t = cut(after, maxV);
+      const out = pack(before, t);
+      if (out.length < FEED_NOTES_MAX) return out;
+      const overflow = out.length - (FEED_NOTES_MAX - 1);
+      if (t.length <= overflow) break;
+      maxV = t.length - overflow;
+    }
+  }
+
+  // Still over: trim the preamble too (Featuring / Chapters / transcript stay).
+  const shrinkPre = (keptPost) => {
+    if (!before) return pack('', keptPost).length < FEED_NOTES_MAX ? pack('', keptPost) : null;
+    let maxV = before.length;
+    for (let i = 0; i < 8; i++) {
+      const t = cut(before, maxV);
+      const out = pack(t, keptPost);
+      if (out.length < FEED_NOTES_MAX) return out;
+      const overflow = out.length - (FEED_NOTES_MAX - 1);
+      if (!t || t.length <= overflow) break;
+      maxV = t.length - overflow;
+    }
+    return null;
+  };
+  for (const keptPost of after ? [cut(after, Math.max(2, Math.floor(after.length / 4))), ''] : ['']) {
+    const out = shrinkPre(keptPost);
+    if (out) return out;
+  }
+  const fallback = assemble('', '', true);
+  return fallback.length < FEED_NOTES_MAX ? fallback : assemble('', '', false);
+}
 
 // Builds the RSS 2.0 feed. Item GUIDs, pubDates, titles and durations are emitted verbatim
 // from the stored episode records; never regenerate them.

@@ -97,5 +97,5 @@
     },
     "notes": "Episode patterns (/N, /episodes/N-TOKEN, /episodes/N/) and WordPress-era patterns are handled in src/redirects.js using episode numbers from the database."
   },
-  "feedUpdatedAt": "Sun, 29 Nov 2026 19:00:00 +0000"
+  "feedUpdatedAt": "Tue, 01 Dec 2026 05:15:00 +0000"
 }

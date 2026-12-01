@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { DatabaseSync } from 'node:sqlite';
-import { composeNotes, creditsHtml, h2Sections, notesFromEntities, FEATURING_SLOT, SPONSORS_SLOT } from '../src/notes.js';
+import { composeNotes, creditsHtml, h2Sections, notesFromEntities, stripDiscordPromo, FEATURING_SLOT, SPONSORS_SLOT } from '../src/notes.js';
 import { stripStoredNotes } from '../src/notes-strip.js';
 import { buildFeed, FEED_NOTES_MAX } from '../src/feed.js';
 
@@ -28,8 +28,8 @@ const count = (s, re) => (s.match(re) || []).length;
 
 test('the show renders notes from entities', () => assert.equal(notesFromEntities(show), true));
 
-test('with the flag off, composeNotes returns the stored notes byte for byte (all episodes, both fields)', () => {
-  for (const e of eps) for (const h of [e.contentHtml, e.descriptionHtml]) assert.equal(composeNotes(off, h, ctx(e)), h, `episode ${e.number}`);
+test('with the flag off, composeNotes returns the stored notes byte for byte, except the Discord promo is stripped', () => {
+  for (const e of eps) for (const h of [e.contentHtml, e.descriptionHtml]) assert.equal(composeNotes(off, h, ctx(e)), stripDiscordPromo(h), `episode ${e.number}`);
   for (const h of [null, undefined, '']) assert.equal(composeNotes(show, h, ctx(eps[0])), h);
 });
 
@@ -77,7 +77,10 @@ test('sponsor reads become one normalized CTA each; non-sponsor promos and other
   assert.equal(count(out, /<h2>Sponsors<\/h2>/g), 1);
   assert.ok(out.includes(`<h3>Retool</h3>\n<p>${ctas.retool.cta.replace(/&/g, '&amp;')} <a href="https://retool.com/reactpodcast">retool.com/reactpodcast</a></p>`));
   assert.doesNotMatch(out, /Get 30% off for 6 months/);
-  assert.match(out, /<h3>Discord<\/h3>/);
+  assert.doesNotMatch(out, /<h3>Discord<\/h3>/);
+  assert.doesNotMatch(out, /discord\.gg\/dx7ZWCy/);
+  assert.doesNotMatch(out, /Listeners of React Podcast are chatting on Discord/);
+  assert.match(out, /Cassidy Williams/);
   const rdb = page(66);
   assert.equal(count(rdb, /<h2>Spons/g), 1);
   assert.ok(rdb.indexOf('<h3>Toptal</h3>') < rdb.indexOf('Get 15% off React Day Berlin'), 'CTAs where the reads were, the React Day Berlin offer after them');
@@ -105,10 +108,31 @@ test('company and organisation links moved from the credits into Links', () => {
 });
 
 test('content that sat under Featuring stays, after the generated list', () => {
-  for (const [n, s] of [[67, "<h3>Swizec's projects</h3>"], [85, '<h3>React Suspense Course</h3>'], [117, '<h3>Discord</h3>']]) {
+  for (const [n, s] of [[67, "<h3>Swizec's projects</h3>"], [85, '<h3>React Suspense Course</h3>']]) {
     const o = page(n);
     assert.ok(o.indexOf('<h2>Featuring</h2>') < o.indexOf(s) && o.indexOf(s) < (o.indexOf('<h2>Links</h2>') + 1 || Infinity), `episode ${n}`);
   }
+});
+
+test('the show-wide Discord promo is stripped from page notes; a Links-section Discord link is kept', () => {
+  for (const n of [116, 117, 118, 119, 120, 121, 122, 123]) {
+    const o = page(n);
+    assert.doesNotMatch(o, /<h3>Discord<\/h3>/, `episode ${n} promo heading`);
+    assert.doesNotMatch(o, /discord\.gg\/dx7ZWCy/, `episode ${n} invite`);
+    assert.doesNotMatch(o, /Listeners of React Podcast are chatting on Discord/, `episode ${n} chatting copy`);
+    assert.doesNotMatch(o, /Join the discussion(?: in)? Discord/, `episode ${n} join copy`);
+  }
+  const e117 = page(117);
+  assert.match(e117, /<a href="https:\/\/discord\.com\/invite\/jjSYEQd">Discord<\/a>/);
+  for (const [n, re] of [
+    [38, /React discord server/],
+    [87, /on Discord/],
+    [93, /Party Corgi Network/],
+    [104, /Foam Discord/],
+    [111, /Party Corgi Network Discord/],
+    [112, /KCD Discord/],
+    [113, /DIM Discord/],
+  ]) assert.match(page(n), re, `episode ${n} keeps its Links Discord mention`);
 });
 
 test('stripStoredNotes: credits, company links, sponsor reads; other content and non-sponsors stay', () => {

@@ -49,8 +49,15 @@ test('feed: long notes are trimmed to make room, never the chapters', () => {
   const long = eps.map((e) => (e.number === 117 ? { ...e, chapters, descriptionHtml: `<p>${'word '.repeat(2000)}</p>`, contentHtml: null } : e));
   const it = item(buildFeed(show, env, long, { entities }), 117);
   const desc = it.match(/<description><!\[CDATA\[([\s\S]*?)\]\]><\/description>/)[1];
-  assert.ok(desc.length <= FEED_NOTES_MAX, String(desc.length));
-  assert.ok(desc.endsWith('00:20:00 GraphQL &lt;and&gt; Prisma</p>'));
+  assert.ok(desc.length < FEED_NOTES_MAX, String(desc.length));
+  const chaptersHtml = '<h2>Chapters</h2>\n<p>00:00:00 Welcome<br>\n00:06:00 Why Redwood &amp; friends<br>\n00:20:00 GraphQL &lt;and&gt; Prisma</p>';
+  assert.ok(desc.includes(chaptersHtml), 'chapters block is intact');
+  const chAt = desc.indexOf(chaptersHtml);
+  const featAt = desc.indexOf('<h2>Featuring</h2>');
+  const footerAt = desc.indexOf('Full show notes:');
+  if (featAt >= 0) assert.ok(featAt < chAt, 'chapters come after Featuring');
+  if (footerAt >= 0) assert.ok(chAt < footerAt, 'chapters come before the trim footer');
+  assert.ok(desc.includes('Full show notes:'), 'long notes still get a footer');
 });
 
 test('structured data: topics as keywords and named things, chapters as clips', () => {
