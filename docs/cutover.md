@@ -57,6 +57,15 @@ Current records (recreate first so nothing breaks while nameservers propagate):
 ## 5. Directories
 - [ ] **Apple Podcasts Connect** (id 1341969432): the 301 + `itunes:new-feed-url` migrate it automatically; the show name becomes
       chantastic.fm on refresh. Confirm the feed URL under Show → Availability/RSS shows https://chantastic.fm/feed.xml and "Refresh feed". Check that no episodes duplicated.
+- [ ] **Apple Podcasts Connect: use our transcripts.** Apple shows its own auto-generated transcript unless told otherwise.
+      Show → Availability tab → Transcripts → choose the option to display transcripts you provide. Apple then reads the
+      feed's `<podcast:transcript>` tags (it prefers the VTT, which carries speaker names). Do this after the feed
+      has moved (above), and ideally after the corrected transcripts are live for the whole catalog
+      (`node scripts/transcribe.mjs promote ...`, docs/transcription.md): episodes not yet promoted would show their
+      older, uncorrected transcript. Then open two or three episodes in the Apple Podcasts app and check that the
+      transcript has speaker names and the corrected spellings (e.g. "chantastic", guest names). Apple can take a
+      day or more to pick up a provided transcript.
+      Spotify does not read feed transcripts (it makes its own for some shows); nothing to do there.
 - [ ] **Spotify for Creators**: claim/“switch hosting provider” to the new RSS (code goes to the owner email) or confirm it followed the 301.
 - [ ] **Amazon Music / Audible podcasters** (podcasters.amazon.com): update RSS URL or confirm the redirect was picked up.
 - [ ] **Podcast Index**: search podcastindex.org for the show; confirm the new URL and `podcast:guid` 7b52726f-4fe8-525e-9e5d-8e9320f34a3e;
