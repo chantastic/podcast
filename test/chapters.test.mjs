@@ -124,7 +124,7 @@ describe('the stage (fake gateway, R2, D1)', () => {
   test('the same transcript again is free; new judging rules re-judge the stored answer', async () => {
     const h = harness();
     await runStageD(h.io, h.ctx, { ...args, budget: h.budget });
-    const again = await runStageD(h.io, { ...h.ctx, config: { ...config, chapters: { minGapMs: 600000 } } }, { ...args, budget: h.budget });
+    const again = await runStageD(h.io, { ...h.ctx, config: { ...config, chapters: { ...config.chapters, minGapMs: 600000 } } }, { ...args, budget: h.budget });
     assert.equal(h.sent.length, 1, 'no second call');
     assert.equal(again.replayed, true);
     assert.equal(again.doc.costUsd, 0);
