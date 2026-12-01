@@ -14,6 +14,8 @@
 //   node scripts/transcribe.mjs chapters 61 51 67 [--model M] [--version N] [--max-usd 1] [--dry-run] [--force]
 //                                                                                         stage D: chapters + topics from the stage C result (needs a current stage B; one model call, stored)
 //   node scripts/transcribe.mjs render 51 [--model M] [--version N]                        stage C only (pins), no API cost
+//   node scripts/transcribe.mjs promote 114 115 [--dry-run] [--who chan] [--force]         put the staged transcript live (needs migration 0010)
+//   node scripts/transcribe.mjs unpromote 114 [--dry-run]                                 take the last promotion back
 //   node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "..." [--scope show]   -> re-runs A, B, C
 //   node scripts/transcribe.mjs fix note 67 "Packt" [--href URL] --who chan --why "..."      -> re-runs B, C
 //   node scripts/transcribe.mjs fix pin 51 24:59 "because um, you" "because um, with MobX you" --who chan --why "..."  -> C
@@ -21,7 +23,7 @@
 //   node scripts/transcribe.mjs fix remove <id> --who chan --why "..."   # deactivate a fix; stale from the same stage as adding it\n//   node scripts/transcribe.mjs fixes [51]  |  stale
 //   node scripts/transcribe.mjs diff 61 [--version N] [--expect "Phani Raju" ...] [--out dir]   live vs draft report (review only)
 //
-// Nothing here writes the live `transcripts` table. --show <id> picks the show (default reactpodcast).
+// Only promote/unpromote write the live `transcripts` table. --show <id> picks the show (default reactpodcast).
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { cliIo } from './transcribe-io.mjs';
@@ -33,6 +35,7 @@ import * as store from '../src/transcription/store.js';
 import { compare, ts } from '../src/transcription/diff.js';
 import { runStageB, runStageC, budgetFor, estimateCorrection, correctionPlan, wordSegments, modelTag } from '../src/transcription/correct.js';
 import { runChecks } from '../src/transcription/checks.js';
+import { promoteEpisode, undoPromotion } from '../src/transcription/promote.js';
 import { runStageD, chaptersPlan, renderChapterLines } from '../src/transcription/chapters.js';
 
 const root = new URL('../', import.meta.url);
@@ -216,9 +219,38 @@ export function renderReport(r) {
 }
 
 // Promotion of a stage C output to the live row is not part of this step (nothing is promoted until Chan approves).
-async function promote() {
-  throw new Error('promote: not available in the staged workflow yet. Stage C output is staged only; promotion is added after Chan approves the full run.');
+// Put the staged transcript live (src/transcription/promote.js). Needs a current stage B; re-renders stage C (free)
+// so what goes live is exactly what the current rules, dictionary and pins produce.
+async function promote(args, { undo = false } = {}) {
+  const ctx = context(args);
+  const x = io(ctx.show);
+  const model = args.model || ctx.config.correction.model;
+  const list = nums(args);
+  if (!list.length) throw new Error('give episode numbers');
+  const out = [];
+  if (undo) {
+    for (const ep of list) {
+      try { const e = await episodeGuid(x, ctx, ep); out.push(await undoPromotion(x, ctx, { slug: e.slug, dryRun: !!args.dryRun })); }
+      catch (e) { out.push({ slug: String(ep), error: e.message }); }
+    }
+  } else {
+    const { inputs, missing } = await loadInputsD1(x.db, ctx.show.id, list);
+    if (missing.length) throw new Error(`no such episode: ${missing.join(', ')}`);
+    for (const input of inputs) {
+      const slug = input.episode.slug;
+      try {
+        const b = await cachedStageB(x, ctx, { slug, version: args.version ? Number(args.version) : null, model, input });
+        const c = await runStageC(x, ctx, { slug, input, stageA: b.plan.v, stageB: b.doc, model, title: input.episode.title });
+        if (c.pins.stale.length && !args.force) throw new Error(`${c.pins.stale.length} pinned correction(s) no longer line up; fix or remove them, or pass --force`);
+        const e = await episodeGuid(x, ctx, slug);
+        out.push(await promoteEpisode(x, ctx, { slug, guid: e.guid, stageA: b.plan.v, c, model, who: args.who ? String(args.who) : null, force: !!args.force, dryRun: !!args.dryRun }));
+      } catch (e) { out.push({ slug, error: e.message }); }
+    }
+  }
+  console.log(JSON.stringify({ [undo ? 'undone' : 'promoted']: out.filter((r) => r.status === (undo ? 'undone' : 'promoted')).length, dryRun: !!args.dryRun, episodes: out }, null, 1));
+  if (out.some((r) => r.error)) process.exitCode = 1;
 }
+const unpromote = (args) => promote(args, { undo: true });
 
 const parseFixArgs = (args) => { if (!args.who || !args.why) throw new Error('every fix needs --who and --why'); return { who: String(args.who), why: String(args.why) }; };
 
@@ -408,7 +440,7 @@ export function renderCorrectionReport(r) {
   return L.join('\n');
 }
 
-const COMMANDS = { seeds, estimate, run, sync, status, diff, promote, correct, render, chapters, fix, fixes: fixesCmd, stale: staleCmd };
+const COMMANDS = { seeds, estimate, run, sync, status, diff, promote, unpromote, correct, render, chapters, fix, fixes: fixesCmd, stale: staleCmd };
 if (import.meta.url === `file://${process.argv[1]}`) {
   const args = parseArgs(process.argv.slice(2));
   const cmd = COMMANDS[args._[0]];
