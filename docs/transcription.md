@@ -11,6 +11,7 @@ The live `transcripts` row is kept as the previous version (rollback) and is not
 | A | AssemblyAI transcription with the lean seed list (`run`/`sync`) | audio hash + seeds + model + request params | a seed fix |
 | B | LLM correction pass: model proposes edits, code validates and applies them (`correct`) | stage A result + seeds + notes evidence + model + prompt version + chunk size + thresholds | a seed or note fix |
 | C | pins, then VTT/Markdown/HTML/JSON render (`correct`/`render`) | (always re-runs, no API cost; file names carry a content hash) | any fix |
+| D | chapters and topics: model points at transcript lines, code checks and writes them (`chapters`) | the stage C text + model + prompt version | anything that changes the text |
 
 R2 keeps the raw AssemblyAI JSON (`versions/<slug>/<v>.json`), the stage B edit list (`versions/<slug>/<v>/correct/<model>-<key>.json`)
 and the stage C files (`versions/<slug>/<v>.<model>.<hash>.{vtt,md,html,json}`). Staged objects under `transcripts/versions/`
@@ -219,6 +220,33 @@ A new format is one more entry in `EXPORTERS`. Stage C writes all of them next t
 
 The stage C json holds both `segments` (turns) and `cues`. The live `/media/.../transcripts/<slug>.vtt` route still
 renders from the turns stored in D1; promotion has to carry the cues across (not built yet).
+
+## Chapters and topics (stage D)
+
+`src/transcription/chapters.js`. One model call per episode on the corrected transcript (stage C), after everything
+else. Staged only: nothing here reaches the site or the feed until promotion exists.
+
+- **What the model sees.** The caption sentences joined into numbered lines: one speaker per line, at most half a
+  minute each. A long answer still offers a chapter start every 30 seconds.
+- **What it returns** (schema-constrained): `chapters: [{ line, title }]` and `topics: [{ name, kind }]`. It never
+  writes a time. Code reads the time off the line, so a chapter can only start where something was said.
+- **What code checks.** Chapters: the line exists, they run in order, at least 2 minutes apart, title at most 60
+  characters, no repeated titles, at most 20. The first chapter is always at zero (moved there if it starts in the
+  opening minute; otherwise an "Introduction" chapter is added). Fewer than 3 usable chapters writes none, since players
+  ignore fewer. Topics: the name must be said in the episode, whole words, any casing; at most 15. What fails is
+  listed with a reason in the record and never repaired.
+- **Files**, beside the stage C files: `.d.json` (the record, `schemas/transcript-stage-d.schema.json`),
+  `.chapters.json` (Podcasting 2.0 chapters, for `<podcast:chapters>`), `.chapters.txt` (`00:00:00 Title` lines for
+  the description, which Apple Podcasts, Spotify and YouTube read).
+- **Cost and replay.** About 10 cents an episode with Opus (roughly 25,000 tokens in, under 1,000 out). The answer
+  is stored once per question (the lines, the model, the rules), so running again is free, and changing the checks
+  (`chapters` in the show's transcription settings: `minGapMs`, `maxChapters`, `maxTopics`...) re-judges the stored
+  answer for nothing. A corrected word or a pin changes the lines, so that episode is asked again. Spend counts
+  toward the same run and month caps; it is recorded in `transcript_corrections` with the model written as
+  `chapters:<model>` so stage B's estimates do not learn from it.
+- **Run:** `node scripts/transcribe.mjs chapters 61 51 67 [--dry-run]`. Needs a current stage B for the episode.
+
+Kept general on purpose: no show-specific rules, no title style beyond "short, in the speakers' words".
 
 ## Fixes (inputs)
 ```sh
