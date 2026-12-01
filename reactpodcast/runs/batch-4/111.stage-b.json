@@ -1,0 +1,204 @@
+{
+ "stage": "B",
+ "slug": "111",
+ "version": 1,
+ "stageA": {
+  "providerId": "ea3e30f3-08f3-495c-89e7-404006fd3f31",
+  "fingerprint": "3855da575b614e3842a4741d5e2728ad46f0f0c99765732e03c20066c5bad6a9",
+  "r2": "reactpodcast/transcripts/versions/111/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0c1eaec7a73084c9ed43716632f2f1585097f00f4016c36c5f30b370cc49884e",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Chris Biscardi",
+  "Party Corgi Podcast",
+  "CodeNewbie",
+  "Knoword",
+  "Trevor Blades",
+  "Infinite Red",
+  "imgix",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 111: Chris Biscardi on Building Online Community\n\nEpisode notes:\nNews!\nWe have a YouTube channel for React Podcast 🥳\nWatch the livestream of this chat with Chris and Subscribe for future chats!\nFeaturing\nChris Biscardi — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nParty Corgi Network Discord\nParty Corgi Podcast\nCodeNewbie\nUsing a dSLR as a Webcam for Live Streaming by Joel Hooks\nKnoword by Trevor Blades\nRelated React Podcast episodes\n50: Code and Trust with Saron Yitbarek\n62: Chris Biscardi on Gatsby Themes and Developing a Content Pipeline\n87: Chris Biscardi on a Post-Webpack Web Development\n91: Dominic Nguyen on Chromatic and Visual Regression Testing\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nimgix\nimgix delivers sharp, snappy images with powerful image processing and a simple API, on a global CDN. imgix.com\n\nDescription:\nFriend of the show Chris Biscardi and I talk about building community in a pandemic-ruled world.\nChris shares all the great things happening on Party Corgi Network — a community of practice — and they touch on the topics of Discord, live streaming, community management, and why you need to be what you want to see in community…",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 18968,
+  "outputTokens": 1940,
+  "usd": 0.1147,
+  "basis": "observed (34 runs)"
+ },
+ "usage": {
+  "input": 25591,
+  "output": 1025,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1229,
+ "runMs": 23673,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "e062d6b3-4291-4482-ba8f-dd0339784d71",
+   "ms": 4712,
+   "usage": {
+    "input": 7707,
+    "output": 228,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "94d0403f-eada-4bf8-a246-1777f48d6ecd",
+   "ms": 4291,
+   "usage": {
+    "input": 9043,
+    "output": 250,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "c5d39f50-002d-44a5-acd5-7436eb5120d5",
+   "ms": 8125,
+   "usage": {
+    "input": 8841,
+    "output": 547,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 22,
+   "ms": 687832,
+   "speaker": "chantastic",
+   "old": "Suran Barak",
+   "new": "Saron Yitbarek",
+   "source": "notes",
+   "reason": "CodeNewbie founder Saron Yitbarek, listed in related episodes in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 23,
+   "replaced": [
+    "Suran",
+    "Barak"
+   ],
+   "tokens": [
+    "Saron",
+    "Yitbarek"
+   ],
+   "segmentBefore": "Yeah. You know, it's I I've heard this reinforced kind of over and over again. Um, you know, when we talked with uh Suran Barak about maybe like a year and a half ago, I'm talking about kind of CodeNewbie and how it started. Um, and then also, um, I mean, I've never had the privilege of of of talking with him, but His name slips in my mind right now.",
+   "overCorrection": {
+    "oldWords": [
+     "Suran",
+     "Barak"
+    ],
+    "newWords": [
+     "Saron",
+     "Yitbarek"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 118,
+   "ms": 2436197,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is written in lowercase in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 111 of React Podcast with Chris Biscardi and Chantastic. For show notes, visit reactpodcast.com/111. Thanks again to this week's sponsors, imgix and Infinite Red. Unprocessed images kill performance. imgix helps you deliver sharp, snappy images to customers with powerful image processing and a simple API, delivered on a global CDN. Follow the lead of Unsplash, Kickstarter, and Prismic, who use imgix because they know the importance of image optimization for user experience. Get a $300 account credit at imgix.com/reactpodcast. That's imgix, I-M-G-I-X, .com/reactpodcast. Infinite Red have been designing, building, and shipping quality apps for 10 years and make their expertise in industry connections available to you. Infinite Red will give you $750 to start or refer a new project. Get expert help from Infinite Red by visiting reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 101,
+   "ms": 2246410,
+   "speaker": "Chris Biscardi",
+   "old": "React to Flux,",
+   "new": "Reactiflux,",
+   "source": "model-knowledge",
+   "reason": "Reactiflux is the React community that famously moved from Slack to Discord; the recogniser split the name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "5849a3c47a",
+   "segment": 72,
+   "ms": 1721728,
+   "time": "00:28:41",
+   "speaker": "chantastic",
+   "words": "a lot of people will,",
+   "note": "Possibly 'well,' rather than 'will,'; unclear from context.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2621483e16",
+   "segment": 111,
+   "ms": 2400560,
+   "time": "00:40:00",
+   "speaker": "Chris Biscardi",
+   "words": "all the tumblers",
+   "note": "This may be a community-specific nickname for Party Corgi members; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:59:36.669Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

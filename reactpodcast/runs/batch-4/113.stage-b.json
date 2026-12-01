@@ -1,0 +1,1126 @@
+{
+ "stage": "B",
+ "slug": "113",
+ "version": 1,
+ "stageA": {
+  "providerId": "b784bdad-fef0-402f-acfb-f2fa61df5aec",
+  "fingerprint": "66b92cc459f43854e4221b81c6c009bc21f9a9cf5f7cca283b848d84c49de840",
+  "r2": "reactpodcast/transcripts/versions/113/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "17d0ee9dfa3a6d8c22e2a2d89e73e1454fcbf219a7c0dfd84d01b0ca8b8fd03f",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Rick Casey",
+  "DIM Discord",
+  "Ben Hollis",
+  "Kyle Shay",
+  "Dave Solomon",
+  "AWS Amplify",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 113: Rick Casey on Building DIM (Destiny Item Manager)\n\nEpisode notes:\nNews!\nWe have a YouTube channel for React Podcast 🥳\nWatch the livestream of this chat with Rick and Subscribe for future chats!\nFeaturing\nRick Casey — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nDIM — Destiny Item Manager — Control Your Items Your Way\nDIM on GitHub\nDIM on open collective\nDIM Discord\nbungie.net API\nBen Hollis\nKyle Shay\nDave Solomon\nSponsors\nAWS Amplify\nAWS Amplify is the fastest, easiest way to build web and mobile apps that scale. aws.amazon.com/amplify\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nRick Casey shares what he's learned building, managing, funding an open source project over 8 million users.\nThe app is Destiny Item Manager — a companion to Bungie's wildly popular looter-shooter Destiny.\nIf you play Destiny, you've surely used this or scene it on stream.\nBut even if you're not a gamer you'll learn a lot about what it takes to manage and succeed with open source at this scale.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25567,
+  "outputTokens": 2510,
+  "usd": 0.1525,
+  "basis": "observed (33 runs)"
+ },
+ "usage": {
+  "input": 35854,
+  "output": 5157,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2466,
+ "runMs": 74206,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "55625f7f-49a5-47ea-9233-9fa0e84d7218",
+   "ms": 11241,
+   "usage": {
+    "input": 7441,
+    "output": 831,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "7c96fd1b-4e0f-4e5f-8005-54d486a35d23",
+   "ms": 9439,
+   "usage": {
+    "input": 8216,
+    "output": 671,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "77d206ce-2d4a-4a08-9d3d-2624b2287661",
+   "ms": 22710,
+   "usage": {
+    "input": 9207,
+    "output": 1833,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 15,
+   "listen": 4
+  },
+  {
+   "chunk": 3,
+   "requestId": "09ed690f-0feb-4594-bb13-fcf06e94a0ce",
+   "ms": 13575,
+   "usage": {
+    "input": 7613,
+    "output": 1033,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 3
+  },
+  {
+   "chunk": 4,
+   "requestId": "248df375-f951-4344-8c7c-aff9b30fc6ec",
+   "ms": 10957,
+   "usage": {
+    "input": 3377,
+    "output": 789,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 2110,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. In this episode of React Podcast, Rick Casey shares what he's learned about building, managing, and funding an open source project with a massive user base. Over 8 million users, to be more specific. The app is Destiny Item Manager, a companion to Bungie's wildly popular looter shooter Destiny, which I've mentioned more than a couple times on this show. If you play Destiny, you've surely used this app or seen it on stream. But even if you're not a gamer, you'll learn a lot about what it takes to manage and succeed with open source at this scale. Be sure to stay tuned to the end of this episode where we'll tell you how to get a free ticket to this year's React Summit. This episode is sponsored by AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. I bet that you're already using at least one AWS service to support customers today, so you're already familiar with the seemingly limitless offerings of AWS. But if you're like me, you're not always enticed by raw capability. You're looking for something that is tailor-made for for the job at hand? Well, AWS has a collection of services and tools specifically curated for full-stack web and mobile app development. It's called AWS Amplify. AWS Amplify is all the power and scale of AWS tailored to the specific needs of cloud-based web and mobile products. Use it to spin up hosting, storage, authentication, manage GraphQL or REST APIs, serverless functions, and so much more. You can start using AWS Amplify for free. There's a generous free tier and you only pay for additional services that you use as your app scales. It's great. Visit awsamplify.info/react to find a quick tutorial for React developers like us. That's awsamplify.info/react. Working with Infinite Red gives you access to developers who know React React Native inside and out. It's a superpower. It means you spend more time delighting customers with robust quality software and less time trying to divine the direction of the evasive concurrent mode and Suspense APIs and how they may or may not affect your code long-term. Infinite Red have been designing, building, and shipping quality apps for 10 years, and they make their expertise and industry connections available to you. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help at reactpodcast.infinite.red. Rick Casey, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 217806,
+   "speaker": "chantastic",
+   "old": "Dim.",
+   "new": "DIM.",
+   "source": "seed",
+   "reason": "Destiny Item Manager is styled DIM.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 77,
+   "replaced": [
+    "Dim."
+   ],
+   "tokens": [
+    "DIM."
+   ],
+   "segmentBefore": "So, I am super excited to have you on. And um honestly, so my son doesn't give a crap about React Podcast. He's 10. And uh he he has no idea what the show's about. Why anyone should ever care about like a programming language or whatever. But I told him to- I told him yesterday, I was like, dude, you're not gonna believe who I'm uh I'm talking with. I'm talking with the guy who made Dim. And he was like, what? I'm gonna have to listen. It's that's so awesome.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 239810,
+   "speaker": "chantastic",
+   "old": "Dim",
+   "new": "DIM",
+   "source": "seed",
+   "reason": "Destiny Item Manager is styled DIM.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 55,
+   "replaced": [
+    "Dim"
+   ],
+   "tokens": [
+    "DIM"
+   ],
+   "segmentBefore": "So it's like a totally— um this will be a kind of like a fun experience for me. But for our audience who's like maybe more accustomed to like just strictly kind of like programming or technology or like whatever. Uh I was hoping that you could give us a high-level overview of like what Dim is and like what value that it provides to um the Destiny game playing community.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 5,
+   "ms": 247200,
+   "speaker": "Rick Casey",
+   "old": "Dim's",
+   "new": "DIM's",
+   "source": "seed",
+   "reason": "Destiny Item Manager is styled DIM.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 1,
+   "replaced": [
+    "Dim's"
+   ],
+   "tokens": [
+    "DIM's"
+   ],
+   "segmentBefore": "Yeah, Dim's a it's a a web app that uh interfaces with an API provided by Bungie, who makes a video game called Destiny. And Destiny's a shooter. You uh explore the world, taking on, you know, bosses to collect loot. And you uh want to equip that loot, you want to move that loot between characters, um but then you also want to understand how good that loot that you've earned is.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 276410,
+   "speaker": "Rick Casey",
+   "old": "Dim",
+   "new": "DIM",
+   "source": "seed",
+   "reason": "Destiny Item Manager is styled DIM.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 3,
+   "replaced": [
+    "Dim"
+   ],
+   "tokens": [
+    "DIM"
+   ],
+   "segmentBefore": "And so, so Dim fills that space by allowing you to create loadouts, which are like collections of loot. To, you know, for specific activities and to understand the quality of it. Um, and to actually, you can leave notes about it to share with other people in the community to let them know, uh, whether like this is very desirable, this particular role is desirable. Um, you know, but just to kind of sum it all up to, it's just we try to make the player more productive with their time playing Destiny. You know, we all come in end of our work days, kids are put to bed, and I got like an hour, maybe 2, to play video games. And I don't want to spend time picking out what to wear or finding a gun that's on another character and changing characters, because all that would take about 15 minutes. You know, we could do it in 30 seconds with drag and drop on a computer or just on a, on a phone, right? So we're gonna get you in the game playing, and we're gonna keep you in the game until it's time to go to bed. And so that's what it is. That's what like we're a player productivity device.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 18,
+   "ms": 604986,
+   "speaker": "chantastic",
+   "old": "Dim",
+   "new": "DIM",
+   "source": "seed",
+   "reason": "Destiny Item Manager is styled DIM.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 36,
+   "replaced": [
+    "Dim"
+   ],
+   "tokens": [
+    "DIM"
+   ],
+   "segmentBefore": "Wow. You know, so now 5 years ago, so this was in like the Destiny 1 time? Like, okay, wild. So the game's actually changed quite a bit since, since then. Is there still support in Dim for Destiny 1, or is it all kind of like Destiny 2 at this point?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 69,
+   "ms": 1490800,
+   "speaker": "Rick Casey",
+   "old": "Den",
+   "new": "DIM",
+   "source": "notes",
+   "reason": "Misheard project name DIM (Destiny Item Manager).",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 1,
+   "replaced": [
+    "Den"
+   ],
+   "tokens": [
+    "DIM"
+   ],
+   "segmentBefore": "And Den traditionally has not been in those. In the past year, uh Google Play Store and Microsoft Store have made it uh pretty easy to add PWAs to their app stores. So they build wrappers around the the the web interface. And then we host them. So APKs are being hosted inside the Play Store, Microsoft with their own container format, but they act just like the web browser. They take the updates as we push them out with our- you know, the service workers are watching, they take the updates, do the trigger. So we don't actually have to update the stores unless we do something to the APK. The apps just upgrade. But what that has done for us though is just, you know, that we're now a part of that search. You type in DIM or Destiny Item Manager in Google Play, hey, we're there now. You know, uh, so it, it, you know, most people are on their couches and not near their PCs, you know. So we, we really needed that, um, footprint to, to make DIM more accessible to people. Um, I will say by far, you know, DIM is great for like moving items on mobile. Yeah, our significant features in terms of our loadout optimizer or comparing the items you have, those do best on tablet or desktop where you have much more screen estate to kind of get into the stats and details.",
+   "overCorrection": {
+    "oldWords": [
+     "Den"
+    ],
+    "newWords": [
+     "DIM"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 79,
+   "ms": 1777526,
+   "speaker": "Rick Casey",
+   "old": "Bungee",
+   "new": "Bungie",
+   "source": "notes",
+   "reason": "Game developer name is Bungie, per the episode notes.",
+   "confidence": 0.95,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 77,
+   "replaced": [
+    "Bungee"
+   ],
+   "tokens": [
+    "Bungie"
+   ],
+   "segmentBefore": "Yeah, there would be a significant drag in getting releases out for us. So we use CI/CD from Travis.org. Um, you know, another thing that you can kind of learn and get your hands around when you check out our open source, uh, you know, our our our website. Um, you know, you can see how we handle CI/CD and and take, you know, we have an action that monitors the manifest, which is the database that Bungee provides. And whenever the manifest updates, we know that there's new updates out there so we we can trigger a build that has a series of events that occurs, you know, because we have libraries that we publish to share TypeScript definitions with other third-party products, you know, some of our our our competitors, you know.",
+   "overCorrection": {
+    "oldWords": [
+     "Bungee"
+    ],
+    "newWords": [
+     "Bungie"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 74,
+   "ms": 1662050,
+   "speaker": "chantastic",
+   "old": "destinyitemanager.com.",
+   "new": "destinyitemmanager.com.",
+   "source": "model-knowledge",
+   "reason": "The DIM site domain is destinyitemmanager.com.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 39,
+   "replaced": [
+    "destinyitemanager.com."
+   ],
+   "tokens": [
+    "destinyitemmanager.com."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, the walled gardens. And, um, but it's also, you know, unlike an app that lives just in the store, is accessible like anywhere. Like that's my favorite thing about like Dim is like I went to, you know, destinyitemanager.com. I like logged in with Bungie and I was in, right? Like it, like on all my devices, it was like just super easy. I didn't have to download an app. Like I love PWAs. Um, they're the best.",
+   "overCorrection": {
+    "oldWords": [
+     "destinyitemanager.com."
+    ],
+    "newWords": [
+     "destinyitemmanager.com."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 81,
+   "ms": 1827633,
+   "speaker": "Rick Casey",
+   "old": "Dim,",
+   "new": "DIM,",
+   "source": "notes",
+   "reason": "Product name is DIM (Destiny Item Manager).",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 98,
+   "replaced": [
+    "Dim,"
+   ],
+   "tokens": [
+    "DIM,"
+   ],
+   "segmentBefore": "we we make some of our libraries accessible to them because we kind of fill in some of the gaps in the data that are not covered by the what's provided by Bungie. Um, you know, so that's some of the contributions that we make that we, you know, we provide through npm. Um, but yeah, so we use uh Travis CI/CD to to trigger those builds, and then your next time you load the the native app container, it updates, and you got you'll get a little indicator in the top left-hand corner says, time to update, Dim, something new is waiting for you. Yeah, you know, so we use uh service worker you know, from our perspective, we cache locally with a service worker so that way you can start the app, it's very quick, and you're gonna have the last experience ready to go immediately. Um, you know, if our site's ever down, service worker's still gonna run because it's all cached locally, and you're just communicating with Bungie's API. Like, you're not going through our servers.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 83,
+   "ms": 1871530,
+   "speaker": "Rick Casey",
+   "old": "of Dim running",
+   "new": "of DIM running",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "of",
+    "Dim",
+    "running"
+   ],
+   "tokens": [
+    "of",
+    "DIM",
+    "running"
+   ],
+   "segmentBefore": "your data is private, you know, we don't care about that. Um, and in fact, that's not uncommon to see people fork our site or pull our code and run that site locally on their machines. Uh, you know, I mentioned, you know, we, we see uh examples of Dim running in China.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 85,
+   "ms": 1876324,
+   "speaker": "Rick Casey",
+   "old": "hosting Dim,",
+   "new": "hosting DIM,",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "hosting",
+    "Dim,"
+   ],
+   "tokens": [
+    "hosting",
+    "DIM,"
+   ],
+   "segmentBefore": "Off of different sites, you know, people are hosting Dim, uh, uh, you know, for, for, for themselves or for their clan, you know. And that's great, doesn't bother us, we love it, uh, we make it available. You know, the, the official one is on, you know, our, our URL, but you're all more than welcome to take our code and download it, run npm or yarn and start it up, and you, you'd be running Dim locally, you know.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 85,
+   "ms": 1898097,
+   "speaker": "Rick Casey",
+   "old": "running Dim locally,",
+   "new": "running DIM locally,",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 76,
+   "replaced": [
+    "running",
+    "Dim",
+    "locally,"
+   ],
+   "tokens": [
+    "running",
+    "DIM",
+    "locally,"
+   ],
+   "segmentBefore": "Off of different sites, you know, people are hosting DIM, uh, uh, you know, for, for, for themselves or for their clan, you know. And that's great, doesn't bother us, we love it, uh, we make it available. You know, the, the official one is on, you know, our, our URL, but you're all more than welcome to take our code and download it, run npm or yarn and start it up, and you, you'd be running Dim locally, you know.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 87,
+   "ms": 1986740,
+   "speaker": "Rick Casey",
+   "old": "Den?",
+   "new": "DIM?",
+   "source": "notes",
+   "reason": "Misheard product name DIM.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 103,
+   "replaced": [
+    "Den?"
+   ],
+   "tokens": [
+    "DIM?"
+   ],
+   "segmentBefore": "I'm gonna go back just a little bit. I was looking on Reddit one day and I saw an app called Destiny Percolator, I think it was called. Okay. It was made by developers, 48K, like 48,000 lines of code. I was like, that's a programmer. I'm gonna talk to that guy. So I reached out to him. I said, hey, I really like your, your, your, the feature you built. You're telling people what's great. I think, you know, you're, you know, that's, that would be really useful in the community. Why don't you join us and build that feature in a Den? And I would give you an instant community. And that's the value-add that we want to provide to programmers.",
+   "overCorrection": {
+    "oldWords": [
+     "Den?"
+    ],
+    "newWords": [
+     "DIM?"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 89,
+   "ms": 2000316,
+   "speaker": "Rick Casey",
+   "old": "Dim because",
+   "new": "DIM because",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 19,
+   "replaced": [
+    "Dim",
+    "because"
+   ],
+   "tokens": [
+    "DIM",
+    "because"
+   ],
+   "segmentBefore": "You know, folks that are out there building very useful, unique experiences we would love to have them in Dim because we have users, you know, we have a million unique users a month.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 98,
+   "ms": 2125650,
+   "speaker": "chantastic",
+   "old": "into Dim but",
+   "new": "into DIM but",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 37,
+   "replaced": [
+    "into",
+    "Dim",
+    "but"
+   ],
+   "tokens": [
+    "into",
+    "DIM",
+    "but"
+   ],
+   "segmentBefore": "Yeah. Now I know this is kind of like a passion project, so like, do you, do you feel like there's just this great divide of like things that you would love to be able to introduce into Dim but just like a severe lack of time?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 103,
+   "ms": 2184450,
+   "speaker": "Rick Casey",
+   "old": "hey Dim,",
+   "new": "hey DIM,",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "hey",
+    "Dim,"
+   ],
+   "tokens": [
+    "hey",
+    "DIM,"
+   ],
+   "segmentBefore": "Um, we tried to do voice activation and a long time ago, you know, hey Dim, you know, equip my, you know, Whisper.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 108,
+   "ms": 2235410,
+   "speaker": "chantastic",
+   "old": "this Bungee API,",
+   "new": "this Bungie API,",
+   "source": "notes",
+   "reason": "Company name is Bungie.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "this",
+    "Bungee",
+    "API,"
+   ],
+   "tokens": [
+    "this",
+    "Bungie",
+    "API,"
+   ],
+   "segmentBefore": "Yeah, well, I'm kind of curious, you know, you're working day in and day out on this, uh, this Bungee API, and you've, you've found ways to like kind of extend it to, to add functionality that is is important to the people who are consuming it. Um, are there things that you wish existed in the Bungee API that you could take advantage of that are just like you can't do from the outside?",
+   "overCorrection": {
+    "oldWords": [
+     "Bungee"
+    ],
+    "newWords": [
+     "Bungie"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 108,
+   "ms": 2247225,
+   "speaker": "chantastic",
+   "old": "the Bungee API",
+   "new": "the Bungie API",
+   "source": "notes",
+   "reason": "Company name is Bungie.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 56,
+   "replaced": [
+    "the",
+    "Bungee",
+    "API"
+   ],
+   "tokens": [
+    "the",
+    "Bungie",
+    "API"
+   ],
+   "segmentBefore": "Yeah, well, I'm kind of curious, you know, you're working day in and day out on this, uh, this Bungie API, and you've, you've found ways to like kind of extend it to, to add functionality that is is important to the people who are consuming it. Um, are there things that you wish existed in the Bungee API that you could take advantage of that are just like you can't do from the outside?",
+   "overCorrection": {
+    "oldWords": [
+     "Bungee"
+    ],
+    "newWords": [
+     "Bungie"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 119,
+   "ms": 2352519,
+   "speaker": "Rick Casey",
+   "old": "then Dim moved",
+   "new": "then DIM moved",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 33,
+   "replaced": [
+    "then",
+    "Dim",
+    "moved"
+   ],
+   "tokens": [
+    "then",
+    "DIM",
+    "moved"
+   ],
+   "segmentBefore": "At one point, a long time ago, there used to be a bug that if you were- if you were pressing the delete operation and it started the, the 3-second, you know, and then Dim moved something-",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 125,
+   "ms": 2369170,
+   "speaker": "Rick Casey",
+   "old": "Dim deleted",
+   "new": "DIM deleted",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "Dim",
+    "deleted"
+   ],
+   "tokens": [
+    "DIM",
+    "deleted"
+   ],
+   "segmentBefore": "and that was another source of, hey, Dim deleted my thing.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 135,
+   "ms": 2538320,
+   "speaker": "Rick Casey",
+   "old": "this Dim thing",
+   "new": "this DIM thing",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 54,
+   "replaced": [
+    "this",
+    "Dim",
+    "thing"
+   ],
+   "tokens": [
+    "this",
+    "DIM",
+    "thing"
+   ],
+   "segmentBefore": "you know, and this is one of the few places you can do that. I mean, just let you know, for myself, right, it's 2015, I was 36 and thinking, I really want to do something one day that's big, you know, that- yeah, it makes a difference, you know. And then, you know, this Dim thing happened and I'm like, all right, I'm gonna go all in. And I'm like working until 2 AM trying to like maintain this thing and grow it. And it's all just- I mean, we were making maybe 3,000 a year at that point, you know. It was just like, hey, you know, nice dinner money, let's go out to eat this month, right? Um, and that was between like me and Uthral. And now we have many more people contributing. And so, uh, one year we took all the money and we flew everybody to Seattle for a trip. And so I flew them and their spouses. We stayed at a hotel, we went for a day hike, we got to tour Bungie, you know. So we created a great experience, which is invaluable of itself, right? Where we all got to meet finally after working together for so long, you know, and have that kind of really cool moment where it's like, I know everything about you I've never shook your hand.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 139,
+   "ms": 2642304,
+   "speaker": "Rick Casey",
+   "old": "represent Dim.",
+   "new": "represent DIM.",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 71,
+   "replaced": [
+    "represent",
+    "Dim."
+   ],
+   "tokens": [
+    "represent",
+    "DIM."
+   ],
+   "segmentBefore": "Here, take this, you know. Go and take it, have a good time, and, you know, survive the pandemic. Yeah, so we did that. It's like just a one-time- let's liquidate the money. And, you know, we still- we have a cash, we have a reserve for maintaining the servers. Um, and, you know, if we- if once conventions start, we hold the reserve for sending somebody to the cons to represent Dim.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 147,
+   "ms": 2684179,
+   "speaker": "Rick Casey",
+   "old": "building Dim.",
+   "new": "building DIM.",
+   "source": "notes",
+   "reason": "Product name casing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 15,
+   "replaced": [
+    "building",
+    "Dim."
+   ],
+   "tokens": [
+    "building",
+    "DIM."
+   ],
+   "segmentBefore": "And so I wanted to make something that kind of respected the crew that was building Dim.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 151,
+   "ms": 2716970,
+   "speaker": "Rick Casey",
+   "old": "Dim,",
+   "new": "DIM,",
+   "source": "notes",
+   "reason": "The product name is styled DIM (Destiny Item Manager) in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 23,
+   "replaced": [
+    "Dim,"
+   ],
+   "tokens": [
+    "DIM,"
+   ],
+   "segmentBefore": "because it's not, you know, I may do a lot of the talking, but it's, you know, the contributions of many have created Dim, um, and made it become what it is today.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 152,
+   "ms": 2734304,
+   "speaker": "chantastic",
+   "old": "love Dim.",
+   "new": "love DIM.",
+   "source": "notes",
+   "reason": "The product name is styled DIM in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 53,
+   "replaced": [
+    "love",
+    "Dim."
+   ],
+   "tokens": [
+    "love",
+    "DIM."
+   ],
+   "segmentBefore": "Yeah, I, you know, I, you can see how that really like kind of that value extends because, you know, even when we fired up this chat, like it was like a ton of people just like came in to be like, oh my gosh, like, Goose, you're amazing. Like, I love, I love Dim. Like, Dim's amazing. And, um, I, I love that community atmosphere. I think that's something that I've always like struggled with trying to like figure out, but it's very clear that this was a vision of yours, like, from the very beginning to try to find like-minded people, connect them to users, and just make something that- make a space where a lot of people with these two kind of common interests were able to, um, kind of enjoy a very vibrant community.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 152,
+   "ms": 2735190,
+   "speaker": "chantastic",
+   "old": "Dim's",
+   "new": "DIM's",
+   "source": "notes",
+   "reason": "The product name is styled DIM in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 56,
+   "replaced": [
+    "Dim's"
+   ],
+   "tokens": [
+    "DIM's"
+   ],
+   "segmentBefore": "Yeah, I, you know, I, you can see how that really like kind of that value extends because, you know, even when we fired up this chat, like it was like a ton of people just like came in to be like, oh my gosh, like, Goose, you're amazing. Like, I love, I love DIM. Like, Dim's amazing. And, um, I, I love that community atmosphere. I think that's something that I've always like struggled with trying to like figure out, but it's very clear that this was a vision of yours, like, from the very beginning to try to find like-minded people, connect them to users, and just make something that- make a space where a lot of people with these two kind of common interests were able to, um, kind of enjoy a very vibrant community.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 163,
+   "ms": 3011700,
+   "speaker": "Rick Casey",
+   "old": "Dim.",
+   "new": "DIM.",
+   "source": "notes",
+   "reason": "The product name is styled DIM in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 41,
+   "replaced": [
+    "Dim."
+   ],
+   "tokens": [
+    "DIM."
+   ],
+   "segmentBefore": "Kind of looping back a little bit, talking about the- what you take away from working on open source project. Um, I got recognized by the developers at Gearbox who were working on Borderlands because of the work I did on Dim. And I got brought on to a project. They were building a Twitch extension that interfaced with the game to allow streamers to have these experiences with viewers and vice versa. Um, that that had these tangible effects uh within the game world. Um and I think that's a big place to really be investing, is bringing together that, that the viewer experience and the streamer experience and creating this, this, this uh new ways of interaction. Um I kind of see it as streamer versus viewer in some ways, where you can create these kind of moments of back and forth battling, you know. Uh the example of having in Borderlands was, um, the Twitch extension allowed uh people to empower a particular enemy that they were battling with and level it up and strengthen it and really challenge the streamer to, uh, yeah, that experience. And I thought that was great, and I really enjoyed working on that project, uh, and, uh, I just- I want to see more of that, you know, deep integration, uh, in the game to, to, to just let people have new experiences that are, that are kind of outside of that. Like, what can I do when I'm not in front of the couch?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 182,
+   "ms": 3347141,
+   "speaker": "chantastic",
+   "old": "Dim,",
+   "new": "DIM,",
+   "source": "notes",
+   "reason": "The product name is styled DIM in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 22,
+   "replaced": [
+    "Dim,"
+   ],
+   "tokens": [
+    "DIM,"
+   ],
+   "segmentBefore": "Well, hey, this has been super fun. Thank you so much for telling me about your experience, um, just, you know, building Dim, building the community around that and kind of your vision for uh community uh in in both realms, both gaming and software. It's kind of our- the end of our time today, but is there anything that you want to, like, you know, pitch or let people know about, um, so that they could get involved in kind of either side of this community you're building?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 185,
+   "ms": 3383850,
+   "speaker": "Rick Casey",
+   "old": "Dim",
+   "new": "DIM",
+   "source": "notes",
+   "reason": "The product name is styled DIM in the notes.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 29,
+   "replaced": [
+    "Dim"
+   ],
+   "tokens": [
+    "DIM"
+   ],
+   "segmentBefore": "that's a great place to join us. We have a developer channel, support channel, a general channel, so we can all chat with other folks, learn how to use Dim to its greatest ability. Um, we could do a lot for you. Some of it is pretty accessible, others takes a little skill. You'll have to build it up. Um, we crave new developers all the time. Um, definitely people that are interested in, you know, growing their skill set, wanting to network with other developers, which I think is for me the best part of all this is just networking and not even the hardcore skills. I mean, just, just meeting people, learning from their experiences. You can't get that out of, you know, just watching YouTube videos about technology. You know, you, you, you need to share the war stories. Um, I think that's super important, and it's been the best thing that I've taken away from this entire experience is the networking.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 192,
+   "ms": 3499195,
+   "speaker": "chantastic",
+   "old": "with Chantastic and",
+   "new": "with chantastic and",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase per seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "with",
+    "Chantastic",
+    "and"
+   ],
+   "tokens": [
+    "with",
+    "chantastic",
+    "and"
+   ],
+   "segmentBefore": "You've been listening to episode 113 of React Podcast with Chantastic and guest Rick Casey. For show notes, visit reactpodcast.com/113. A transcript for this episode was sponsored by Kent C. Dodds. Thanks, Kent. We'll let you know on Twitter when it goes live. Would you like a free full access ticket to React Summit next week? Make a media snippet of your favorite section of today's show, post it on Twitter, and tag us @reactpodcast. We'll pick one of you at random on October 9th and give you a free full access ticket to React Summit on October 15th and 16th. React Summit is the biggest React conference worldwide. So big, in fact, that cyberspace was the only place that could hold everyone. It's 2 days, 2 tracks with 30 speakers and an estimated 25,000 attendees. Some of my favorite guests from React Podcast are speaking this year, including Paris Athena, Max Stoiber, Sarah Vieira, Kent C. Dodds, Jen Luker, Tomasz Wilkomi, Michelle Estrada, and Nader Dabit. Check it out at reactsummit.com. Thanks to our sponsors, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST APIs, serverless functions, and more at awsamplify.info/react. That's awsamplify.info/react. Infinite Red have been designing, building, and shipping quality apps for 10 years and make their expertise and industry connections available to you. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help from the fabulous folks at Infinite Red. Visit reactpodcast.infinite.red. That's reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 192,
+   "ms": 3656325,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase per seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 393,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "You've been listening to episode 113 of React Podcast with chantastic and guest Rick Casey. For show notes, visit reactpodcast.com/113. A transcript for this episode was sponsored by Kent C. Dodds. Thanks, Kent. We'll let you know on Twitter when it goes live. Would you like a free full access ticket to React Summit next week? Make a media snippet of your favorite section of today's show, post it on Twitter, and tag us @reactpodcast. We'll pick one of you at random on October 9th and give you a free full access ticket to React Summit on October 15th and 16th. React Summit is the biggest React conference worldwide. So big, in fact, that cyberspace was the only place that could hold everyone. It's 2 days, 2 tracks with 30 speakers and an estimated 25,000 attendees. Some of my favorite guests from React Podcast are speaking this year, including Paris Athena, Max Stoiber, Sarah Vieira, Kent C. Dodds, Jen Luker, Tomasz Wilkomi, Michelle Estrada, and Nader Dabit. Check it out at reactsummit.com. Thanks to our sponsors, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST APIs, serverless functions, and more at awsamplify.info/react. That's awsamplify.info/react. Infinite Red have been designing, building, and shipping quality apps for 10 years and make their expertise and industry connections available to you. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help from the fabulous folks at Infinite Red. Visit reactpodcast.infinite.red. That's reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 192,
+   "ms": 3555608,
+   "speaker": "chantastic",
+   "old": "Tomasz Wilkomi,",
+   "new": "Tomasz Łakomy,",
+   "source": "model-knowledge",
+   "reason": "Tomasz Łakomy is a known React Summit speaker and React Podcast guest.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 160,
+   "replaced": [
+    "Tomasz",
+    "Wilkomi,"
+   ],
+   "tokens": [
+    "Tomasz",
+    "Łakomy,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "You've been listening to episode 113 of React Podcast with chantastic and guest Rick Casey. For show notes, visit reactpodcast.com/113. A transcript for this episode was sponsored by Kent C. Dodds. Thanks, Kent. We'll let you know on Twitter when it goes live. Would you like a free full access ticket to React Summit next week? Make a media snippet of your favorite section of today's show, post it on Twitter, and tag us @reactpodcast. We'll pick one of you at random on October 9th and give you a free full access ticket to React Summit on October 15th and 16th. React Summit is the biggest React conference worldwide. So big, in fact, that cyberspace was the only place that could hold everyone. It's 2 days, 2 tracks with 30 speakers and an estimated 25,000 attendees. Some of my favorite guests from React Podcast are speaking this year, including Paris Athena, Max Stoiber, Sarah Vieira, Kent C. Dodds, Jen Luker, Tomasz Wilkomi, Michelle Estrada, and Nader Dabit. Check it out at reactsummit.com. Thanks to our sponsors, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST APIs, serverless functions, and more at awsamplify.info/react. That's awsamplify.info/react. Infinite Red have been designing, building, and shipping quality apps for 10 years and make their expertise and industry connections available to you. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help from the fabulous folks at Infinite Red. Visit reactpodcast.infinite.red. That's reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": {
+    "oldWords": [
+     "Wilkomi,"
+    ],
+    "newWords": [
+     "Łakomy,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 192,
+   "ms": 3552680,
+   "speaker": "chantastic",
+   "old": "Sarah Vieira,",
+   "new": "Sara Vieira,",
+   "source": "model-knowledge",
+   "reason": "The speaker Sara Vieira spells her first name without an h.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 153,
+   "replaced": [
+    "Sarah",
+    "Vieira,"
+   ],
+   "tokens": [
+    "Sara",
+    "Vieira,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "You've been listening to episode 113 of React Podcast with chantastic and guest Rick Casey. For show notes, visit reactpodcast.com/113. A transcript for this episode was sponsored by Kent C. Dodds. Thanks, Kent. We'll let you know on Twitter when it goes live. Would you like a free full access ticket to React Summit next week? Make a media snippet of your favorite section of today's show, post it on Twitter, and tag us @reactpodcast. We'll pick one of you at random on October 9th and give you a free full access ticket to React Summit on October 15th and 16th. React Summit is the biggest React conference worldwide. So big, in fact, that cyberspace was the only place that could hold everyone. It's 2 days, 2 tracks with 30 speakers and an estimated 25,000 attendees. Some of my favorite guests from React Podcast are speaking this year, including Paris Athena, Max Stoiber, Sarah Vieira, Kent C. Dodds, Jen Luker, Tomasz Łakomy, Michelle Estrada, and Nader Dabit. Check it out at reactsummit.com. Thanks to our sponsors, AWS Amplify and Infinite Red. AWS Amplify is the fastest, easiest way to develop web and mobile apps that scale. Learn how to get your React app into the AWS cloud with hosting, authentication, storage, managed GraphQL or REST APIs, serverless functions, and more at awsamplify.info/react. That's awsamplify.info/react. Infinite Red have been designing, building, and shipping quality apps for 10 years and make their expertise and industry connections available to you. Infinite Red will give you $750 when you start or refer a new project. Get expert React and React Native help from the fabulous folks at Infinite Red. Visit reactpodcast.infinite.red. That's reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": {
+    "oldWords": [
+     "Sarah"
+    ],
+    "newWords": [
+     "Sara"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "859e92729c",
+   "segment": 13,
+   "ms": 506930,
+   "time": "00:08:26",
+   "speaker": "Rick Casey",
+   "words": "Utral Kyle",
+   "note": "Likely the original DIM creator (Kyle Shay in the notes) or his online handle; unclear what was said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "db69ee4768",
+   "segment": 63,
+   "ms": 1376170,
+   "time": "00:22:56",
+   "speaker": "Rick Casey",
+   "words": "48K Locks, Delphi, Nev",
+   "note": "Likely contributor handles; spelling uncertain, verify against the DIM GitHub contributors.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a592cef12f",
+   "segment": 87,
+   "ms": 1967520,
+   "time": "00:32:47",
+   "speaker": "Rick Casey",
+   "words": "48K, like 48,000 lines",
+   "note": "Likely the developer handle 48klocs; verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b4319bc274",
+   "segment": 93,
+   "ms": 2012235,
+   "time": "00:33:32",
+   "speaker": "Rick Casey",
+   "words": "PandaPacks, Mercules",
+   "note": "Community weapon reviewers, possibly pandapaxxy and Mercules904; verify spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e54a291c3c",
+   "segment": 135,
+   "ms": 2558419,
+   "time": "00:42:38",
+   "speaker": "Rick Casey",
+   "words": "Uthral.",
+   "note": "Name of co-maintainer unclear; verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "204dbd7b13",
+   "segment": 87,
+   "ms": 1957830,
+   "time": "00:32:37",
+   "speaker": "Rick Casey",
+   "words": "Destiny Percolator",
+   "note": "App name uncertain; verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0409196dcd",
+   "segment": 155,
+   "ms": 2779490,
+   "time": "00:46:19",
+   "speaker": "Rick Casey",
+   "words": "the ⟦low,⟧ the, the ⟦Loli⟧ Dev",
+   "note": "This is likely the name of a Destiny community app or developer, possibly misrecognised. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "45a9a8717a",
+   "segment": 155,
+   "ms": 2803494,
+   "time": "00:46:43",
+   "speaker": "Rick Casey",
+   "words": "The Redux, the Redux crew for their, their Crucible app.",
+   "note": "\"Redux\" may be a misheard name of a Destiny Crucible app team, such as Destiny Tracker. Verify before editing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "057982e6f7",
+   "segment": 152,
+   "ms": 2720550,
+   "time": "00:45:20",
+   "speaker": "chantastic",
+   "words": "Goose, you're amazing",
+   "note": "This may be Rick Casey's community handle. Check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c28f85b4f6",
+   "segment": 192,
+   "ms": 3496170,
+   "time": "00:58:16",
+   "speaker": "chantastic",
+   "words": "Paris Athena",
+   "note": "This speaker name is unverified and may be misrecognised.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "81e4af6ba8",
+   "segment": 192,
+   "ms": 3496170,
+   "time": "00:58:16",
+   "speaker": "chantastic",
+   "words": "Michelle Estrada",
+   "note": "The first name is low-confidence and the speaker name is unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c2506452b4",
+   "segment": 192,
+   "ms": 3643660,
+   "time": "01:00:43",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's name spelling is unverified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-11-30T23:28:03.403Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

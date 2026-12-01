@@ -1,0 +1,279 @@
+{
+ "stage": "B",
+ "slug": "109",
+ "version": 1,
+ "stageA": {
+  "providerId": "72571726-7f72-4a53-b2ff-ebe3603e4e0f",
+  "fingerprint": "07400165b2bc7db2cefb83c86033417a46073d380c90bda8459080649fc3fb2d",
+  "r2": "reactpodcast/transcripts/versions/109/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "2d185aba4fc22aeb90bb29ef8ce18593ecc4f7b36cc3d0ac1f29e67dcac167ec",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Gant Laborde",
+  "Not Hotdog",
+  "AutoML",
+  "Retool",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 109: Gant Laborde on Machine Learning\n\nEpisode notes:\nNews!\nWe have a YouTube channel for React Podcast 🥳\nWatch the livestream of this chat with Gant and Subscribe for future videos!\nFeaturing\nGant Laborde — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nImprove Your Virtual Setup — Sound by Gant\nImprove Your Virtual Setup — Video by Gant\nGant Laborde - Taming the Machine (feat. Nicolas Cage) at React Native EU 2018\nNot Hotdog in the App Store\nAutoML\nacademy.infinite.red — Friendly courses from active consulting experience AI Demystified: 5-Day Mini-Course\nBeginning Machine Learning with TensorFlow.js\nSponsors\nRetool\nBuild internal tools, remarkably fast, with Retool. Connect to anything with an API, drag and drop React components, and write JS anywhere. retool.com/reactpodcast\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nGant Laborde tells us how to present ourselves well, virtually.\nIn the world of online conferences, streaming, and meetings at a distance, your screen presence is your only presence.\nThen we take a 180 degree turn to talk about machine learning and leveraging it to find Nicolas Cage.\nWe tried something new this week and streamed this chat on Youtube!\nIf you want to take part in these conversations real-time, subscribe to our new channel — linked in the description…",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21730,
+  "outputTokens": 2200,
+  "usd": 0.1309,
+  "basis": "observed (35 runs)"
+ },
+ "usage": {
+  "input": 30217,
+  "output": 1755,
+  "cacheRead": 0
+ },
+ "costUsd": 0.156,
+ "runMs": 32092,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "c95bc20f-9a2f-454b-97eb-9a64a081a70b",
+   "ms": 5911,
+   "usage": {
+    "input": 7826,
+    "output": 418,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  },
+  {
+   "chunk": 1,
+   "requestId": "e7763350-8faf-462c-8cb3-6235b8fc9c55",
+   "ms": 1800,
+   "usage": {
+    "input": 8139,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "92fbdf15-c994-4058-bef6-90f93e34e1f2",
+   "ms": 6679,
+   "usage": {
+    "input": 8183,
+    "output": 448,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "3ea754b5-e41c-4ad9-a691-6c5cb3f59382",
+   "ms": 11497,
+   "usage": {
+    "input": 6069,
+    "output": 873,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 158,
+   "ms": 3110166,
+   "speaker": "chantastic",
+   "old": "reactpodcast.infinitered.",
+   "new": "reactpodcast.infinite.red.",
+   "source": "notes",
+   "reason": "The sponsor URL in the notes is reactpodcast.infinite.red.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 191,
+   "replaced": [
+    "reactpodcast.infinitered."
+   ],
+   "tokens": [
+    "reactpodcast.infinite.red."
+   ],
+   "segmentBefore": "This has been episode 109 of React Podcast with Gant Laborde and chantastic. For links, notes, and everything, visit reactpodcast.com/109. And Gant has been gracious enough to give us some discount codes for his machine learning course, the paid one that he mentioned. Hit us up on Twitter and the first 5 will get those codes. Thanks to our sponsors for making this episode possible. Retool and Infinite Red. Build internal tools remarkably fast with Retool. Visit retool.com/reactpodcast to see just how much time you could be saving. How many more support tickets you could say yes to if you just used Retool to do it. Visit retool.com/reactpodcast to get started. Retool, the fastest way to build internal tools. If you have a project that needs a killer feature that you don't know how to build, hire Infinite Red and work with great folks like Gant. They'll teach you everything you need to know while you build together, and in short time, you'll be the expert. Infinite Red has been working with companies like yours to design, build, and ship apps for 10 years. Get expert help from Infinite Red at reactpodcast.infinitered. And get $750 when you start or refer a new project today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": {
+    "oldWords": [
+     "reactpodcast.infinitered."
+    ],
+    "newWords": [
+     "reactpodcast.infinite.red."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 158,
+   "ms": 3156010,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The seed list gives the host name in lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 319,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 109 of React Podcast with Gant Laborde and chantastic. For links, notes, and everything, visit reactpodcast.com/109. And Gant has been gracious enough to give us some discount codes for his machine learning course, the paid one that he mentioned. Hit us up on Twitter and the first 5 will get those codes. Thanks to our sponsors for making this episode possible. Retool and Infinite Red. Build internal tools remarkably fast with Retool. Visit retool.com/reactpodcast to see just how much time you could be saving. How many more support tickets you could say yes to if you just used Retool to do it. Visit retool.com/reactpodcast to get started. Retool, the fastest way to build internal tools. If you have a project that needs a killer feature that you don't know how to build, hire Infinite Red and work with great folks like Gant. They'll teach you everything you need to know while you build together, and in short time, you'll be the expert. Infinite Red has been working with companies like yours to design, build, and ship apps for 10 years. Get expert help from Infinite Red at reactpodcast.infinite.red. And get $750 when you start or refer a new project today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 149,
+   "ms": 2941689,
+   "speaker": "Gant Laborde",
+   "old": "website at gant gantlabord.com.",
+   "new": "website at gant gantlaborde.com.",
+   "source": "notes",
+   "reason": "Gant Laborde's domain is spelled with his surname, gantlaborde.com.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 3,
+   "segment": 149,
+   "ms": 2941689,
+   "speaker": "Gant Laborde",
+   "old": "@gantlabord.",
+   "new": "@gantlaborde.",
+   "source": "notes",
+   "reason": "His Twitter handle matches his surname, Laborde.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 3,
+   "segment": 149,
+   "ms": 2941689,
+   "speaker": "Gant Laborde",
+   "old": "that's gantlabord.com.",
+   "new": "that's gantlaborde.com.",
+   "source": "notes",
+   "reason": "Domain matches the surname Laborde.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "21a5bf21b3",
+   "segment": 33,
+   "ms": 808344,
+   "time": "00:13:28",
+   "speaker": "Gant Laborde",
+   "words": "HyperVision.",
+   "note": "Low-confidence word; the intended word or term is unclear, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ba9d91f893",
+   "segment": 22,
+   "ms": 637350,
+   "time": "00:10:37",
+   "speaker": "chantastic",
+   "words": "drunk.",
+   "note": "Low-confidence word; the context about speaking slowly suggests something like 'slow', but this is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "159bdd8a7f",
+   "segment": 27,
+   "ms": 713160,
+   "time": "00:11:53",
+   "speaker": "Gant Laborde",
+   "words": "Improve Your Virtual Presence Video",
+   "note": "The episode notes title these posts 'Improve Your Virtual Setup'; check whether the speaker actually said 'Presence'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f7d9e2d22e",
+   "segment": 132,
+   "ms": 2600970,
+   "time": "00:43:20",
+   "speaker": "chantastic",
+   "words": "nickernot.com",
+   "note": "Elsewhere transcribed as nickornot.com; likely the same domain, but the exact spelling (possibly nicornot.com) is not confirmed by the notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "60c98ae0e2",
+   "segment": 88,
+   "ms": 1815968,
+   "time": "00:30:15",
+   "speaker": "chantastic",
+   "words": "Nick or Not.",
+   "note": "The app name may be spelled 'Nic or Not' to match the Nic Cage spelling; not confirmed by the notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ed26e7e802",
+   "segment": 158,
+   "ms": 3143210,
+   "time": "00:52:23",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name spelling is uncertain (possibly Mike Delport).",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T01:17:02.255Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

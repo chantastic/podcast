@@ -1,0 +1,245 @@
+{
+ "stage": "B",
+ "slug": "104",
+ "version": 1,
+ "stageA": {
+  "providerId": "046f7809-56c7-45b9-bdf8-cb6e3d9d9dd9",
+  "fingerprint": "de766c09cba204ca3f407ef6e49bd2e0ba065c9eb71ba57bfad261222aa1442c",
+  "r2": "reactpodcast/transcripts/versions/104/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "de5532df6eee29a060931b802ce20ac58a021208d1ed37a9425abc05711a72f3",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jani Eväkallio",
+  "Foam",
+  "Foam Discord",
+  "Roam Research",
+  "Infinite Red",
+  "Honeybadger",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 104: Jani Eväkallio on Foam\n\nEpisode notes:\nFeaturing\nJani Eväkallio — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nFoam — a personal knowledge management and sharing system inspired by Roam Research, built on Visual Studio Code and GitHub\nFoam Discord\nThis is a Talk About You , React Native 2018 talk\nRoam Research — a note-taking tool for networked thought\nBuilding a Second Brain by Tiago Forte\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nHoneybadger\nWhen errors make it all the way to a user, you want Honeybadger monitoring at your back. honeybadger.io\n\nDescription:\nToday, Jani Eväkallio tells us about Foam, an open source project that's bringing the power of networked note-taking to your code editor.\nHe and chantastic talk about the difference between associative and categorical (traditional) note-taking and how Foam transforming VSCode into an IDE for thoughts.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23840,
+  "outputTokens": 2428,
+  "usd": 0.1439,
+  "basis": "observed (39 runs)"
+ },
+ "usage": {
+  "input": 31435,
+  "output": 1387,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1535,
+ "runMs": 27175,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0172211a-c5b1-44bc-8595-d6c1fee2649b",
+   "ms": 5109,
+   "usage": {
+    "input": 7651,
+    "output": 319,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "9b624e6a-6ea7-4aa6-bd31-4662f65bda52",
+   "ms": 4792,
+   "usage": {
+    "input": 8846,
+    "output": 315,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "dd222c88-ffdb-4b96-91ca-5ff66790764a",
+   "ms": 4205,
+   "usage": {
+    "input": 7443,
+    "output": 252,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "a9f757a9-afde-4a47-80a9-41d2f9771907",
+   "ms": 7547,
+   "usage": {
+    "input": 7495,
+    "output": 501,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 67,
+   "ms": 2468660,
+   "speaker": "Jani Eväkallio",
+   "old": "Sunket",
+   "new": "Sönke",
+   "source": "model-knowledge",
+   "reason": "How to Take Smart Notes is by Sönke Ahrens.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 511,
+   "replaced": [
+    "Sunket"
+   ],
+   "tokens": [
+    "Sönke"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Sure. So I mean, for me, I think it's very important that when we build a community around something new, that we do it right, that we do it with intention and with purpose and with values. So what I'm trying to do with Foam is to create, you know, the most inclusive open source project ever to have existed. Now, you know, that's a high bar. I mean, there's already fantastic tools uh or or communities out there. The Rust programming language comes to mind. So, you know, we're taking a lot of ideas from from the Rust community. We're just right now working on kind of governance model that ensures that everybody has a voice in this community, but also that it is- it can uh outlive me and my greed, because I already have a lot of VCs uh knocking on my door. And one day, if I decide to sell, sell out on this, I want, you know, this to continue to be free and healthy for, for, for everyone else. Um, so the way you can really get, um, involved right now is pop over, you know, figure out how to get to Foam. We don't even have a domain yet. That's how nerdy and new and hip we are. So if, if you search for, uh, Foam on GitHub, um you can find it. The, the URL is foambubble.github.io. Um but, you know, like, essentially find Foam and there on the front page, you know, there's a whole boatload of information. Um the, the, the main kind of, you know, call to action, if one, is really to join the Discord server, which is linked on the, on the front page, because that Discord server is where we have these conversations, but it's also where we hopefully can have a very sort of you know, inclusive and tone-setting onboarding experience where you will hopefully, if we do our jobs right, immediately feel welcome, but also immediately have access to the information that you need in order to get started in using this tool, to get started in contributing to this tool, um but also going forward, you know, sort of have a easily accessible primer to these ideas behind, you know, network note-taking. Because one of the things that I don't like about what's happening in the personal knowledge management community overall- and this is not a dig, and I'm not trying to start any flame wars, you know, in the community. I love, you know, all the different, you know, ways of approaching this. But one of the sort of- it seems like there's a side effect that if you are interested in personal knowledge management, you also implicitly have the idea that your knowledge is somehow important or valuable. Um, and so, so there's this kind of like very sort of cabal cultish kind of like aspect of this. Like, you know, everybody reads the same book, and it's a good book. The book is called How to Take Smart Notes, um, by Sunket Ahrens. Great book that you can read about this. But, you know, I don't view it as a religious text, and I don't try to throw the book at anyone. I try to, you know, use my experience as a software engineer and as a software designer to bring these ideas to you by a progressive disclosure. And like, just start using something that is easy to adopt for you as a developer. And then hopefully along the way you will learn some good thinking habits and some great ways of improving your own life. So to wrap up the actual answer to your question, just figure out how to find Foam on GitHub and then, you know, like go on from there. It's an open source project. You know how these things work. It's not that goddamn hard, is it?",
+   "overCorrection": {
+    "oldWords": [
+     "Sunket"
+    ],
+    "newWords": [
+     "Sönke"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 77,
+   "ms": 2795760,
+   "speaker": "Jani Eväkallio",
+   "old": "foam",
+   "new": "Foam",
+   "source": "seed",
+   "reason": "Refers to the Foam project name; needs capitalisation.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 122,
+   "replaced": [
+    "foam"
+   ],
+   "tokens": [
+    "Foam"
+   ],
+   "segmentBefore": "Wow. I mean, That's a really good question. I think the Foam and the community should be a self-sustainable entity that has built a product that hopefully needs very little modification to its core. I feel like the Foam philosophy very much is to play nice and to interoperate with other software well. So hopefully by a few years from now, we don't really need to do much to it. I would just ensure that there is a constantly evolving community of people and ideas you know, a sort of a coral reef, so to speak, where like uh fish can come to feed and, you know, sort of discover and share better ways of of of taking notes or doing whatever foam is for. I also hope that it's a community that is is diverse and it's welcoming. I hope that it will be as open to newbies um as as it is now. Um I hope that we don't get cliquey. I hope that we don't get to a point where there is this secret cult because I started this thing because I didn't want to be part of a cult, and it would be ironic if I now became a leader of one. So, um, well, to be honest, that-",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 100,
+   "ms": 3337030,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 261,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 104 of React Podcast with Jani Eväkallio and chantastic. For links, visit reactpodcast.com/104. Thanks to our sponsors, Infinite Red and Honeybadger. When your deployments go sideways, you want Honeybadger at your back. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, cron monitoring, external service and job monitoring, all into a single, easy-to-use platform. Give Honeybadger a try today. Visit honeybadger.io, mention React Podcast at signup, and get 30% off for 6 months. If you have a project that's gone off the rails and need expert help, get Infinite Red on your side. They've been designing, building, and shipping apps for 10 years and want to bring that expertise to your apps, products, and services. They have a deal right now where you get $750 for referring a new project. Get expert help from Infinite Red at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm. Spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 55,
+   "ms": 1472430,
+   "speaker": "Jani Eväkallio",
+   "old": "Git Journal",
+   "new": "GitJournal",
+   "source": "model-knowledge",
+   "reason": "The mobile Markdown/Git note app is named GitJournal, written as one word.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "f48061917c",
+   "segment": 31,
+   "ms": 696650,
+   "time": "00:11:36",
+   "speaker": "Jani Eväkallio",
+   "words": "English Enlightenment",
+   "note": "Low-confidence 'English' could be a misrecognition (e.g. 'the'); check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b14a80b89e",
+   "segment": 93,
+   "ms": 3170120,
+   "time": "00:52:50",
+   "speaker": "Jani Eväkallio",
+   "words": "vishysuas",
+   "note": "Likely 'vichyssoise' (the soup); not marked low-confidence, so left unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "35580febe9",
+   "segment": 100,
+   "ms": 3324221,
+   "time": "00:55:24",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling unverified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T01:55:21.362Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

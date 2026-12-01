@@ -1,0 +1,521 @@
+{
+ "stage": "B",
+ "slug": "106",
+ "version": 1,
+ "stageA": {
+  "providerId": "b9d87eaf-fde6-4366-b9d7-b6ec275daaaa",
+  "fingerprint": "a6c6fb069813e094b69c8d1d051a4306508609ed64ab09d72d17e6ea2b28cb49",
+  "r2": "reactpodcast/transcripts/versions/106/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "714fa6db52941a8d8fc8ef2a7b36e341971bf8d258e24484273bd3085fb1a491",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Nikolas Burk",
+  "Prisma",
+  "GraphQL",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 106: Nikolas Burk on Prisma 2\n\nEpisode notes:\nFeaturing\nNikolas Burk — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nPrisma — Modern Database Access for TypeScript & Node.js\nORM, Object-relational mapping on Wikipedia\ngraph.cool (sunset product)\nGraphQL\nChris on Code — Learning Prisma and Postgres on DigitalOcean w/ Ryan Chenkie [Livestream]\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nNikolas Burk tells us about Prisma 2 — \"modern database access for TypeScript and node\"\nWe talk about the history of database ORMs (object-relational mappers), the product journey of graph.cool to Prisma 2, and how Prisma is powering new full stack frameworks like Redwood and Blitz.js.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 22850,
+  "outputTokens": 2314,
+  "usd": 0.1377,
+  "basis": "observed (37 runs)"
+ },
+ "usage": {
+  "input": 30130,
+  "output": 2523,
+  "cacheRead": 0
+ },
+ "costUsd": 0.171,
+ "runMs": 41445,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "999e1f31-3c3c-457e-ac5d-acf8d77e1a96",
+   "ms": 8723,
+   "usage": {
+    "input": 6845,
+    "output": 615,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "13def86b-7e4e-4d97-a010-20634dc7c70d",
+   "ms": 10575,
+   "usage": {
+    "input": 6940,
+    "output": 784,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "83293ab1-a461-445a-9e14-d4726447c696",
+   "ms": 4914,
+   "usage": {
+    "input": 6689,
+    "output": 299,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "4a0aa015-0cad-46e0-aaf3-0f61edf1530b",
+   "ms": 9217,
+   "usage": {
+    "input": 7055,
+    "output": 705,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "8683d96f-bd49-44b0-8856-7e36a74463d8",
+   "ms": 2744,
+   "usage": {
+    "input": 2601,
+    "output": 120,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 23761,
+   "speaker": "chantastic",
+   "old": "GraphQL to",
+   "new": "graph.cool to",
+   "source": "notes",
+   "reason": "The description says the product journey was from graph.cool to Prisma 2, not GraphQL.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 35,
+   "replaced": [
+    "GraphQL",
+    "to"
+   ],
+   "tokens": [
+    "graph.cool",
+    "to"
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. Today, Nikolas Burk tells us about Prisma 2, modern database access for TypeScript and Node. We talk about the history of database ORMs, object-relational mappers, the product journey of GraphQL to Prisma 2, and how Prisma is powering new full-stack frameworks like Redwood and Blitz.js. Before we dive in, thanks to Infinite Red for supporting this episode. Having access to developers that know the direction React and React Native are headed can be a huge advantage for your development team, giving you more time spent satisfying customers and less time spent migrating from one state management solution to another. If you don't have developers who know React and React Native like the back of their hand, hire Infinite Red. Infinite Red has been designing, building, and shipping apps for 10 years, and they want to bring their expertise and industry connections to your apps. Infinite Red has this sweet deal right now where you get $750 for referring a new project. Get expert help from Infinite Red by visiting reactpodcast.infinite.red. Nikolas, welcome to React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "GraphQL"
+    ],
+    "newWords": [
+     "graph.cool"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 11,
+   "ms": 591620,
+   "speaker": "Nikolas Burk",
+   "old": "um GraphQL, which",
+   "new": "um graph.cool, which",
+   "source": "notes",
+   "reason": "This is a backend-as-a-service in Prisma's company history, which is graph.cool, not GraphQL.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 191,
+   "replaced": [
+    "um",
+    "GraphQL,",
+    "which"
+   ],
+   "tokens": [
+    "um",
+    "graph.cool,",
+    "which"
+   ],
+   "segmentBefore": "So yeah, you can, um, like on a high level, you can think of these uh two choices, backend as a service versus coding your your own backend. And uh backend as a service, for for those people who don't know, is basically um a way how you can get an API and a database for your application kind of out of the box. Um typically the the way how these work is that you have like a browser-based application uh where you would define your data model. So the the the data model then typically gets mapped to the database that is created for you. And um at the same time, they also expose an API for you um that you can access from the front end. And you typically also have kind of uh additional functionality there, like authentication, like very common features um that you need when you build an application uh will be included in that as well. And A few examples for uh backends as a service, I think, are, for example, Firebase or AWS Amplify. Um there used to be Parse back in the day, um GraphQL, which we'll talk uh a little bit about later, which is kind of relevant in in the history of Prisma as a company. So these are the kinds of options that you have when you are uh picking a backend as a service. And The the problem with these backends as a service often is that they are great until a certain point, until your requirements become so custom to your application that they are not anymore covered uh by the offering of the backend as a service that you're choosing. And at that point, you really want to go and and build your own backend. And um today, I think we'll talk a little bit about the the different decisions that you'll have to make uh when you are building your own backend and like probably focusing mostly on the Node and and uh TypeScript ecosystem, since that's probably what what most of the listeners will be familiar with.",
+   "overCorrection": {
+    "oldWords": [
+     "GraphQL,"
+    ],
+    "newWords": [
+     "graph.cool,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 21,
+   "ms": 1087552,
+   "speaker": "Nikolas Burk",
+   "old": "Happy.js",
+   "new": "Hapi.js",
+   "source": "model-knowledge",
+   "reason": "The Node.js web framework is spelled Hapi.js.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 390,
+   "replaced": [
+    "Happy.js"
+   ],
+   "tokens": [
+    "Hapi.js"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Right. Um, it's actually a really good question and it points to something that I was going to say anyways. I think we will have the, uh, like, conversation about our history as a company and about, uh, kind of what happened to GraphiQL and why we're not, uh, why we're not continuing it. Like, we'll have that a little bit later, but to, to tease that already a little bit, maybe, um, like, what we found the, the, the biggest problem with GraphiQL was, was that actually people loved it for its ease of use. Like people really, really liked that they could just define their models and out of the box they got a database with a GraphQL API. That was just really great. But the big problem that we saw was that uh people were just using it for building prototypes and for learning GraphQL. So like they kind of went in and uh started uh building something. And as soon as they kind of validated their idea, they said, okay, thanks. Well, I'm going to implement this myself now because I do need all the control on the backend myself. So, um, the the sweet spot is, I think, or like what we realized at that point was that the best abstraction ultimately that you can give to developers is code. You have to give them the flexibility to be able to do things in their own ways rather than locking them in into a certain way of API design that might not fit all requirements or whatever. Like whatever else you you have as restrictions in these backends as a services. Um and the the sweet spot I think will be uh like finding a good framework that you feel familiar with, that allows you to be productive and um has kind of the the right architecture that fits your needs. So I think um we are now with Prisma compared to GraphQL, we are operating on a much more level. Much lower level. We're just giving people database tools to to build their server-side applications them uh themselves. And so with that approach, people get the the full flexibility of how they want to structure and implement their backend. And if they combine that with with a certain kind of web framework, such as Happy.js or uh Adonis.js, um even like maybe Keystone, do it uh uh like Keystone.js to a degree, um then like GraphQL frameworks like uh Nexus or full-stack frameworks like Redwood.js and Blitz.js. These kinds of frameworks, they are kind of trying to find that sweet spot where somebody um can save like most of the plumbing that you would need to do, but at the same time still has the full flexibility on how they want to implement their their backend.",
+   "overCorrection": {
+    "oldWords": [
+     "Happy.js"
+    ],
+    "newWords": [
+     "Hapi.js"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 29,
+   "ms": 1930360,
+   "speaker": "Nikolas Burk",
+   "old": "Nward.",
+   "new": "Neward.",
+   "source": "model-knowledge",
+   "reason": "\"The Vietnam of Computer Science\" was written by Ted Neward.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 686,
+   "replaced": [
+    "Nward."
+   ],
+   "tokens": [
+    "Neward."
+   ],
+   "segmentBefore": "Right, right. So like, we are effectively like climbing up the abstraction ladder, right? We're starting with plain SQL on the lowest level of abstraction where we have to do a lot of work ourselves. It's the, uh, it's pretty much the same as if you were like writing C or assembly. You're operating at a very low level which means you have a lot of power, but with great power comes great responsibility. SQL is very very complex and so is assembly and C, and it's very easy to shoot yourself in the foot with these kinds of low abstractions. So climbing up the abstraction ladder a little bit, um what you'll find next are so-called uh SQL query builders. And these are um tools that already give you kind of a like programmatic way of formulating SQL queries. Um and like using those, you will still be writing SQL effectively, but you'll compose the queries programmatically. So instead, uh, so instead of writing a SQL string that's SELECT FROM the user table, you will call a function that's called select, and then in there you'll specify FROM the user table. Um, so, uh, you, you just get a set of functions basically that allow you to compose SQL queries. That's already a little bit better and makes you a little bit more productive, I would say, but but it still has the problem that you basically have like really have to know and understand SQL um to to to be successful with that approach in a sustainable way. And uh that's where the next higher level of abstraction is coming in, object-relational mappers or ORMs. And the the characteristic property of these kinds of tools typically is that um they are trying to um represent the tables in your database as classes in your object-oriented programming language. So the, the mapping that takes place really takes place between a table, a relational table in your database. So like, tables are the, the main components, the main primitives of relational databases. And then in object-oriented languages, you typically define classes uh to implement the behavior of your application. And the idea of object-relational mapping is that you now define a class that maps to a table. So let's take an example again, like the user table, where you maybe have 3 columns with an ID, with a name, and an email field. So now you would just go and define a class inside of your application that also has these 3 properties. And what these ORM libraries typically give you is a way of storing and retrieving um data for these tables when you implement kind of their interface. So like like what they'll do often, they give you kind of like a a basic uh class that you can inherit from, like a model or an entity or something like this. And then you can implement your own user class, inheriting all the features from that model or entity class. And um that will allow you to perform data read and write operations on the instances of your own model class because you're inheriting from the superclass, basically from that model class. So with that approach, your model objects are typically kind of fairly blown up and and complex, even like really complex model objects where you implement the behavior for storage and retrieval of data. But at the same time, it's also often used as a place to add business logic. So for example, your user class could then have a method that just like validates an email or connects you with another user, whatever kind of business logic you have to perform in the context of a user, um, like might be implemented in that class as well. But like I want to speak a little bit more about kind of the, the, the, the fundamental problem of that approach in general. And whenever I do I just uh like reference back to an article that was written 15 years ago. It's called The Vietnam of Computer Science, uh written by Ted Nward. And it's kind of just like this uh very classical piece where he just explains the the problems of object-relational mapping. And the main problem, the fundamental problem with this is just that the the so-called object-relational impedance mismatch. So, so that's a complicated word. Uh, what it means is that the way how data is represented in your relational database and in your object-oriented programming language is fundamentally different. So the way how data is typically represented in your relational database is by means of tables. Um, and these tables, if they have relations with each other they will reference each other through foreign keys. So the data is very flat. It's called normalized in like database terminology. Uh in in like in in database terminology. And you as the developer, you have to take care of kind of joining the data when you're retrieving data from the tables. So you're joining data from various tables um to get them into the structure that you need in your own application. And so that's the way how data is represented in relational databases and in object-oriented programming languages. And that's probably what most of the React developers uh like listening to this will be familiar with, is um that data is represented as objects. And these objects, they can be deeply nested. So you might have a user object, and inside that user object you have a posts key that lists an array of posts. And each of these posts has another field uh where it lists all the comments. So like you can really nest the data inside of these objects arbitrarily deep, and this is just a model that is not possible in relational databases. And that's kind of the fundamental mismatch, and that's why the entire idea of object-relational mapping in that way is fundamentally flawed and um is not really something that uh like you want to uh like build your application with, and on the long term can lead to like big, big problems if you're using uh like that approach.",
+   "overCorrection": {
+    "oldWords": [
+     "Nward."
+    ],
+    "newWords": [
+     "Neward."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 38,
+   "ms": 2640940,
+   "speaker": "chantastic",
+   "old": "Prisma was GraphiQL.",
+   "new": "Prisma was graph.cool.",
+   "source": "notes",
+   "reason": "The product that became Prisma was graph.cool, per the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 44,
+   "replaced": [
+    "Prisma",
+    "was",
+    "GraphiQL."
+   ],
+   "tokens": [
+    "Prisma",
+    "was",
+    "graph.cool."
+   ],
+   "segmentBefore": "Interesting. Now that's a pretty big departure from, uh I I guess like where you started, I guess kind of going back to the the history side of things. Things. Um, you know, the the first product that I was aware of that became Prisma was GraphiQL. And that was kind of like an all-in type of thing. Like if you want to kind of one-click have a GraphQL database, um, that you can like start accessing and and sending data to, uh, that's GraphiQL. And that has migrated pretty significantly to to where you're at today where it's like you're you're not even like really hosting the data anymore.",
+   "overCorrection": {
+    "oldWords": [
+     "GraphiQL."
+    ],
+    "newWords": [
+     "graph.cool."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 38,
+   "ms": 2654569,
+   "speaker": "chantastic",
+   "old": "that's GraphiQL.",
+   "new": "that's graph.cool.",
+   "source": "notes",
+   "reason": "The product that became Prisma was graph.cool, per the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 83,
+   "replaced": [
+    "that's",
+    "GraphiQL."
+   ],
+   "tokens": [
+    "that's",
+    "graph.cool."
+   ],
+   "segmentBefore": "Interesting. Now that's a pretty big departure from, uh I I guess like where you started, I guess kind of going back to the the history side of things. Things. Um, you know, the the first product that I was aware of that became Prisma was graph.cool. And that was kind of like an all-in type of thing. Like if you want to kind of one-click have a GraphQL database, um, that you can like start accessing and and sending data to, uh, that's GraphiQL. And that has migrated pretty significantly to to where you're at today where it's like you're you're not even like really hosting the data anymore.",
+   "overCorrection": {
+    "oldWords": [
+     "GraphiQL."
+    ],
+    "newWords": [
+     "graph.cool."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 39,
+   "ms": 2694938,
+   "speaker": "Nikolas Burk",
+   "old": "with GraphiQL and",
+   "new": "with graph.cool and",
+   "source": "notes",
+   "reason": "graph.cool is the predecessor product of Prisma 1.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 83,
+   "replaced": [
+    "with",
+    "GraphiQL",
+    "and"
+   ],
+   "tokens": [
+    "with",
+    "graph.cool",
+    "and"
+   ],
+   "segmentBefore": "Yeah, absolutely. I mean, like that entire transition um was— uh like I will say it was also like painful and frustrating for a couple of users because people really liked the tools at the time. And like understanding that the the tooling is still evolving because we are not kind of meeting our own requirements as to flexibility that we want to provide to our developers. And to the people using our tools, um, like we couldn't like really do that with with GraphiQL and neither with Prisma 1. Um, so like maybe talking uh uh a little bit about that history. Uh uh so starting with GraphiQL, we already mentioned that it's it's basically a backend as a service. And we also already kind of uh explained why we moved away from it, mostly because people liked it for prototyping, but it wasn't wasn't really kind of the- at the range of developers we wanted to serve. Like, we want the next generations of Twitter and Facebook and Airbnb to be built on our tools, and it's very unlikely that this is going to happen with a backend as a service. But rather, these kinds of companies will always resort to building their own backends. So we wanted to give them a better abstraction of actually doing that and helping them by providing developer tools that they can integrate into their own applications. And so then we we pivoted to Prisma 1. And like Prisma 1, what it was basically, it was a a way to turn your database into a GraphQL API.",
+   "overCorrection": {
+    "oldWords": [
+     "GraphiQL"
+    ],
+    "newWords": [
+     "graph.cool"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 39,
+   "ms": 2704087,
+   "speaker": "Nikolas Burk",
+   "old": "with GraphiQL, we",
+   "new": "with graph.cool, we",
+   "source": "notes",
+   "reason": "graph.cool is the predecessor product of Prisma 1.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 107,
+   "replaced": [
+    "with",
+    "GraphiQL,",
+    "we"
+   ],
+   "tokens": [
+    "with",
+    "graph.cool,",
+    "we"
+   ],
+   "segmentBefore": "Yeah, absolutely. I mean, like that entire transition um was— uh like I will say it was also like painful and frustrating for a couple of users because people really liked the tools at the time. And like understanding that the the tooling is still evolving because we are not kind of meeting our own requirements as to flexibility that we want to provide to our developers. And to the people using our tools, um, like we couldn't like really do that with with graph.cool and neither with Prisma 1. Um, so like maybe talking uh uh a little bit about that history. Uh uh so starting with GraphiQL, we already mentioned that it's it's basically a backend as a service. And we also already kind of uh explained why we moved away from it, mostly because people liked it for prototyping, but it wasn't wasn't really kind of the- at the range of developers we wanted to serve. Like, we want the next generations of Twitter and Facebook and Airbnb to be built on our tools, and it's very unlikely that this is going to happen with a backend as a service. But rather, these kinds of companies will always resort to building their own backends. So we wanted to give them a better abstraction of actually doing that and helping them by providing developer tools that they can integrate into their own applications. And so then we we pivoted to Prisma 1. And like Prisma 1, what it was basically, it was a a way to turn your database into a GraphQL API.",
+   "overCorrection": {
+    "oldWords": [
+     "GraphiQL,"
+    ],
+    "newWords": [
+     "graph.cool,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 51,
+   "ms": 3232256,
+   "speaker": "Nikolas Burk",
+   "old": "Chenke.",
+   "new": "Chenkie.",
+   "source": "notes",
+   "reason": "The colleague is Ryan Chenkie, per the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "Chenke."
+   ],
+   "tokens": [
+    "Chenkie."
+   ],
+   "segmentBefore": "And um like he was on a on a livestream yesterday with my colleague, uh like Ryan Chenke. And oh",
+   "overCorrection": {
+    "oldWords": [
+     "Chenke."
+    ],
+    "newWords": [
+     "Chenkie."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 54,
+   "ms": 3271933,
+   "speaker": "chantastic",
+   "old": "code",
+   "new": "Code",
+   "source": "notes",
+   "reason": "The show is named Chris on Code.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "code"
+   ],
+   "tokens": [
+    "Code"
+   ],
+   "segmentBefore": "Awesome. Yeah, yeah, I love that. Um we'll definitely link that so people can watch, um you know, Chris on code actually like go through it. Um, because I I know a lot of people love watching his uh tutorials and lessons and livestreams. Um, now, unfortunately, we're kind of out of time. And I know that an hour is really not enough to talk about, you know, like, you know, the the history of databases, where they're headed, and and kind of where Prisma is like solving that. Um, but I thank you for your time and kind of giving us as much information as we can in the time that we have. How can people follow along with what Prisma is doing so that they can see if it's the right solution for them, um and just kind of, uh you know, give it a try?",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 21,
+   "ms": 954780,
+   "speaker": "Nikolas Burk",
+   "old": "happened to GraphiQL and",
+   "new": "happened to Graphcool and",
+   "source": "notes",
+   "reason": "The company's earlier product was Graph.cool, not the GraphiQL IDE.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 21,
+   "ms": 954780,
+   "speaker": "Nikolas Burk",
+   "old": "with GraphiQL was,",
+   "new": "with Graphcool was,",
+   "source": "notes",
+   "reason": "Refers to their former product Graph.cool, not the GraphiQL IDE.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 1,
+   "segment": 21,
+   "ms": 954780,
+   "speaker": "Nikolas Burk",
+   "old": "Prisma compared to GraphQL,",
+   "new": "Prisma compared to Graphcool,",
+   "source": "notes",
+   "reason": "The comparison is Prisma versus their previous product Graphcool.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "fb01c710de",
+   "segment": 18,
+   "ms": 868091,
+   "time": "00:14:28",
+   "speaker": "chantastic",
+   "words": "it's another product now, right? And I think Firebase maybe works on top of it.",
+   "note": "The second 'Firebase' may be a different product name, possibly Google Cloud; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7b5a53e6eb",
+   "segment": 20,
+   "ms": 936870,
+   "time": "00:15:36",
+   "speaker": "chantastic",
+   "words": "COVID that",
+   "note": "This is likely \"cover that\", but the word is not marked low-confidence, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1b7b859084",
+   "segment": 35,
+   "ms": 2553331,
+   "time": "00:42:33",
+   "speaker": "Nikolas Burk",
+   "words": "kind of like the of HTTP",
+   "note": "The low-confidence \"of\" may hide a misheard word, possibly \"overhead\" or \"connotation\"; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T01:53:18.368Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

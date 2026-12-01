@@ -1,0 +1,378 @@
+{
+ "stage": "B",
+ "slug": "105",
+ "version": 1,
+ "stageA": {
+  "providerId": "34aadebd-db2f-4a07-a6e1-23b5b0f88754",
+  "fingerprint": "131c75a5142f1b8988b902a55d94c6fe4358ebf3ec3d21d74970b4314e9f351e",
+  "r2": "reactpodcast/transcripts/versions/105/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "373940a0098bfb154ad8e86e87679fc86bac356b52612b9da5a9729c6804ba89",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Tom Coleman",
+  "Storybook 6.0 Announcement",
+  "Component-Driven Development",
+  "Michael Shilman",
+  "Dominic Nguyen",
+  "Zoltan Olah",
+  "Arunoda Susiripala",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 105: Tom Coleman on Storybook v6\n\nEpisode notes:\nFeaturing\nTom Coleman — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nStorybook 6.0 Announcement\nIntroduction to Storybook for React\nchromatic — Ship UIs faster with automated workflows for Storybook\nchromatic blog and twitter\nComponent-Driven Development — article by Tom\nPeople mentioned\nMichael Shilman\nDominic Nguyen\nZoltan Olah\nArunoda Susiripala\nNorbert de Langen\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nTom Coleman tells us what's new in Storybook 6.\nHe elaborates on headline features of controls, composition, and args and how they'll take your component documentation and exploration to the next level!\nWe discuss Storybook's history, it's relationship to Chromatic visual testing tools, and the power of component-driven development.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 22507,
+  "outputTokens": 2293,
+  "usd": 0.1359,
+  "basis": "observed (38 runs)"
+ },
+ "usage": {
+  "input": 30053,
+  "output": 1999,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1602,
+ "runMs": 36432,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "c7318031-60a9-496c-ac30-585ab469e1f7",
+   "ms": 12959,
+   "usage": {
+    "input": 6876,
+    "output": 806,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "f15932c3-24c5-419b-b03c-456937d4fbee",
+   "ms": 6221,
+   "usage": {
+    "input": 7910,
+    "output": 409,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "0221ad77-ff8f-461d-b9e3-11503f00fdae",
+   "ms": 3345,
+   "usage": {
+    "input": 7635,
+    "output": 188,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "bdc00719-e7f9-4f28-9660-5138e0618294",
+   "ms": 8198,
+   "usage": {
+    "input": 7632,
+    "output": 596,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1830,
+   "speaker": "chantastic",
+   "old": "I'm Chantastic.",
+   "new": "I'm chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase 'chantastic'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "I'm",
+    "Chantastic."
+   ],
+   "tokens": [
+    "I'm",
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Today, Tom Coleman tells us what's good in Storybook 6.0. He elaborates on the headline features of controls, composition, and args, and how they're set to take your component documentation and communication to the next level. We talk about the history of Storybook, its relationship to chromatic visual testing tools, and the power of component-driven development. If you're interested in learning more about Chromatic, check out episode number 91 with Dominic Nguyen. But listen to this one first. Before we dive in, thanks to Infinite Red for supporting this episode. Having access to developers that know the direction React and React Native are headed can completely revolutionize your development process, developer happiness, and customer satisfaction. If you don't have developers like this on your team, you need to find 'em. And I love the people at Infinite Red for this role. Infinite Red has been designing, building, and shipping apps for 10 years, and they wanna bring their expertise and industry connections to your apps. Infinite Red has a sweet deal right now where you get $750 for referring a new project. Get expert help from Infinite Red by visiting reactpodcast.infinite Tom, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 387600,
+   "speaker": "Tom Coleman",
+   "old": "Codira,",
+   "new": "Kadira,",
+   "source": "model-knowledge",
+   "reason": "Arunoda's company was Kadira, as named earlier in the same segment.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 272,
+   "replaced": [
+    "Codira,"
+   ],
+   "tokens": [
+    "Kadira,"
+   ],
+   "segmentBefore": "Yeah, it's a it's an interesting story because um it's it's I guess it's a little unusual for an open source project that um kind of has a commercial backer. Usually the, the project was started like very intentionally by the commercial company. In this case, um Storybook started as React Storybook, was React only at the time, um by, by I guess a team, specifically a, a single person called Arunoda, um who was well known in the Meteor community, um and he had a company called Kadira, uh based out of Sri Lanka, um and, and they had developed a Meteor it was a Meteor-based APM. It was a services company for Meteor, and I guess Arunoda had this cool idea about Storybook, um, and developed it and did like an awesome job of, of making it really popular, um, and it was sort of taking off. Um, I guess this was back in 2016, and we were still working for Meteor at the time, so we were very aware of it, um, and we, we were excited about it because we'd, um, you you know, being into components, and we kind of built our own very, very rudimentary version of the same thing, nowhere near as good as Storybook, that we actually released. It was called, um, Grammatic, actually. We, we ended up- we released that from Meteor, but we ended up stealing the name. They were happy to give it to us. Um, anyway, uh, so we were following Storybook closely, and then this sort of interesting thing happened where Arunoda, uh, decided to sort of fold up Codira, the company, and and go and work for Next.js or um Zeit. I I guess they're called Vercel now. Um and uh and so he kind of like just left the project, more or less. Um it had a pretty big community at that point, but it was in this sort of state of flux. Um no one was really um in charge. And and we uh we had started Chromatic by then, um but we hadn't necessarily locked in on Storybook at that point. And we were definitely interested in Storybook and contributing to it, um along with a whole bunch of different people around the world. Um and then slowly over time, it kind of just organically happened that um Norbert and Michael, Norbert De Lange and Michael Shilman, who are two of the um who now work for us at Chromatic, um sort of alongside some other people in the community who have kind of come and gone, um, sort of were leading, leading development, and I was, I was getting pretty involved as well. And then eventually as a company, we kind of decided, you know what, we're gonna double down on Storybook and make our product Storybook only. And like, say it's Storybook, Storybook, everything about Storybook. And, and as part of that, we decided to hire the, you know, the, the lead maintainers of Storybook so that we could make sure Storybook kept going and, and it was as good as it could be. And, and so that's kind of just led to the situation we're in now where we're kind of spearheading Storybook development, shepherding it, I guess, um, still alongside a massive community of people doing amazing things. Um, but yeah, we're, you know, that, you know, uh, what is it, 2 years later, we're just really, um, committed to Storybook, and we think it's the, the future of component- components, I guess, component-driven development.",
+   "overCorrection": {
+    "oldWords": [
+     "Codira,"
+    ],
+    "newWords": [
+     "Kadira,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 429287,
+   "speaker": "Tom Coleman",
+   "old": "De Lange",
+   "new": "de Langen",
+   "source": "notes",
+   "reason": "The person mentioned is Norbert de Langen, per the episode notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 399,
+   "replaced": [
+    "De",
+    "Lange"
+   ],
+   "tokens": [
+    "de",
+    "Langen"
+   ],
+   "segmentBefore": "Yeah, it's a it's an interesting story because um it's it's I guess it's a little unusual for an open source project that um kind of has a commercial backer. Usually the, the project was started like very intentionally by the commercial company. In this case, um Storybook started as React Storybook, was React only at the time, um by, by I guess a team, specifically a, a single person called Arunoda, um who was well known in the Meteor community, um and he had a company called Kadira, uh based out of Sri Lanka, um and, and they had developed a Meteor it was a Meteor-based APM. It was a services company for Meteor, and I guess Arunoda had this cool idea about Storybook, um, and developed it and did like an awesome job of, of making it really popular, um, and it was sort of taking off. Um, I guess this was back in 2016, and we were still working for Meteor at the time, so we were very aware of it, um, and we, we were excited about it because we'd, um, you you know, being into components, and we kind of built our own very, very rudimentary version of the same thing, nowhere near as good as Storybook, that we actually released. It was called, um, Grammatic, actually. We, we ended up- we released that from Meteor, but we ended up stealing the name. They were happy to give it to us. Um, anyway, uh, so we were following Storybook closely, and then this sort of interesting thing happened where Arunoda, uh, decided to sort of fold up Kadira, the company, and and go and work for Next.js or um Zeit. I I guess they're called Vercel now. Um and uh and so he kind of like just left the project, more or less. Um it had a pretty big community at that point, but it was in this sort of state of flux. Um no one was really um in charge. And and we uh we had started Chromatic by then, um but we hadn't necessarily locked in on Storybook at that point. And we were definitely interested in Storybook and contributing to it, um along with a whole bunch of different people around the world. Um and then slowly over time, it kind of just organically happened that um Norbert and Michael, Norbert De Lange and Michael Shilman, who are two of the um who now work for us at Chromatic, um sort of alongside some other people in the community who have kind of come and gone, um, sort of were leading, leading development, and I was, I was getting pretty involved as well. And then eventually as a company, we kind of decided, you know what, we're gonna double down on Storybook and make our product Storybook only. And like, say it's Storybook, Storybook, everything about Storybook. And, and as part of that, we decided to hire the, you know, the, the lead maintainers of Storybook so that we could make sure Storybook kept going and, and it was as good as it could be. And, and so that's kind of just led to the situation we're in now where we're kind of spearheading Storybook development, shepherding it, I guess, um, still alongside a massive community of people doing amazing things. Um, but yeah, we're, you know, that, you know, uh, what is it, 2 years later, we're just really, um, committed to Storybook, and we think it's the, the future of component- components, I guess, component-driven development.",
+   "overCorrection": {
+    "oldWords": [
+     "De",
+     "Lange"
+    ],
+    "newWords": [
+     "de",
+     "Langen"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 370270,
+   "speaker": "Tom Coleman",
+   "old": "Grammatic,",
+   "new": "Chromatic,",
+   "source": "notes",
+   "reason": "Meteor's component explorer was called Chromatic, and the company later took that name.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 220,
+   "replaced": [
+    "Grammatic,"
+   ],
+   "tokens": [
+    "Chromatic,"
+   ],
+   "segmentBefore": "Yeah, it's a it's an interesting story because um it's it's I guess it's a little unusual for an open source project that um kind of has a commercial backer. Usually the, the project was started like very intentionally by the commercial company. In this case, um Storybook started as React Storybook, was React only at the time, um by, by I guess a team, specifically a, a single person called Arunoda, um who was well known in the Meteor community, um and he had a company called Kadira, uh based out of Sri Lanka, um and, and they had developed a Meteor it was a Meteor-based APM. It was a services company for Meteor, and I guess Arunoda had this cool idea about Storybook, um, and developed it and did like an awesome job of, of making it really popular, um, and it was sort of taking off. Um, I guess this was back in 2016, and we were still working for Meteor at the time, so we were very aware of it, um, and we, we were excited about it because we'd, um, you you know, being into components, and we kind of built our own very, very rudimentary version of the same thing, nowhere near as good as Storybook, that we actually released. It was called, um, Grammatic, actually. We, we ended up- we released that from Meteor, but we ended up stealing the name. They were happy to give it to us. Um, anyway, uh, so we were following Storybook closely, and then this sort of interesting thing happened where Arunoda, uh, decided to sort of fold up Kadira, the company, and and go and work for Next.js or um Zeit. I I guess they're called Vercel now. Um and uh and so he kind of like just left the project, more or less. Um it had a pretty big community at that point, but it was in this sort of state of flux. Um no one was really um in charge. And and we uh we had started Chromatic by then, um but we hadn't necessarily locked in on Storybook at that point. And we were definitely interested in Storybook and contributing to it, um along with a whole bunch of different people around the world. Um and then slowly over time, it kind of just organically happened that um Norbert and Michael, Norbert de Langen and Michael Shilman, who are two of the um who now work for us at Chromatic, um sort of alongside some other people in the community who have kind of come and gone, um, sort of were leading, leading development, and I was, I was getting pretty involved as well. And then eventually as a company, we kind of decided, you know what, we're gonna double down on Storybook and make our product Storybook only. And like, say it's Storybook, Storybook, everything about Storybook. And, and as part of that, we decided to hire the, you know, the, the lead maintainers of Storybook so that we could make sure Storybook kept going and, and it was as good as it could be. And, and so that's kind of just led to the situation we're in now where we're kind of spearheading Storybook development, shepherding it, I guess, um, still alongside a massive community of people doing amazing things. Um, but yeah, we're, you know, that, you know, uh, what is it, 2 years later, we're just really, um, committed to Storybook, and we think it's the, the future of component- components, I guess, component-driven development.",
+   "overCorrection": {
+    "oldWords": [
+     "Grammatic,"
+    ],
+    "newWords": [
+     "Chromatic,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 121,
+   "ms": 3149778,
+   "speaker": "Tom Coleman",
+   "old": "@tmeazday.",
+   "new": "@tmeasday.",
+   "source": "model-knowledge",
+   "reason": "Tom Coleman's online handle is tmeasday.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "@tmeazday."
+   ],
+   "tokens": [
+    "@tmeasday."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Oh yeah, if you want to follow me personally, my, my handle online is @tmeazday. Uh, Meazday is my middle name. That's, uh, so there's no real like complicated thing there. So, uh, I'm on Twitter, /tmeazday, um, or GitHub likewise. Yeah,",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 121,
+   "ms": 3151070,
+   "speaker": "Tom Coleman",
+   "old": "Meazday",
+   "new": "Measday",
+   "source": "model-knowledge",
+   "reason": "His middle name is Measday, which matches the handle.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 16,
+   "replaced": [
+    "Meazday"
+   ],
+   "tokens": [
+    "Measday"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Oh yeah, if you want to follow me personally, my, my handle online is @tmeasday. Uh, Meazday is my middle name. That's, uh, so there's no real like complicated thing there. So, uh, I'm on Twitter, /tmeazday, um, or GitHub likewise. Yeah,",
+   "overCorrection": {
+    "oldWords": [
+     "Meazday"
+    ],
+    "newWords": [
+     "Measday"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 43,
+   "ms": 1373420,
+   "speaker": "Tom Coleman",
+   "old": "Vue Component,",
+   "new": "ViewComponent,",
+   "source": "model-knowledge",
+   "reason": "The Rails component library Storybook Server targets is GitHub's ViewComponent, not Vue.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 3,
+   "segment": 121,
+   "ms": 3146650,
+   "speaker": "Tom Coleman",
+   "old": "/tmeazday,",
+   "new": "/tmeasday,",
+   "source": "model-knowledge",
+   "reason": "Tom Coleman's online handle is tmeasday.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "d1b9ebf779",
+   "segment": 0,
+   "ms": 86167,
+   "time": "00:01:26",
+   "speaker": "chantastic",
+   "words": "reactpodcast.infinite Tom,",
+   "note": "The URL seems truncated. It should likely be reactpodcast.infinite.red, but words may be missing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3e013b86f6",
+   "segment": 19,
+   "ms": 625630,
+   "time": "00:10:25",
+   "speaker": "Tom Coleman",
+   "words": "Compositor,",
+   "note": "Check whether the speaker names a specific tool here.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ff4cf822b3",
+   "segment": 43,
+   "ms": 1373420,
+   "time": "00:22:53",
+   "speaker": "Tom Coleman",
+   "words": "John Palmer",
+   "note": "Likely the Storybook Server contributor Jon Palmer; the spelling of the first name is uncertain.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b309ef43ff",
+   "segment": 124,
+   "ms": 3178820,
+   "time": "00:52:58",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer's name spelling is unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "8acb5bcecb",
+   "segment": 117,
+   "ms": 3107460,
+   "time": "00:51:47",
+   "speaker": "Tom Coleman",
+   "words": "good, can always go",
+   "note": "Low-confidence word; it may be 'you' or something else.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T01:54:24.580Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,522 @@
+{
+ "stage": "B",
+ "slug": "107",
+ "version": 1,
+ "stageA": {
+  "providerId": "a881e505-915e-4f69-a7a7-5be3941c9c3f",
+  "fingerprint": "7e3755ec8c96e0e139bb29e4c6725697476bf85a2c6ad3633c39d273a513a58f",
+  "r2": "reactpodcast/transcripts/versions/107/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "a84b08393ddf34e89d94761d00b8fec6e8609da11d8bdb7b6ca50f71090fb8e2",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Sara Vieira",
+  "CodeSandbox",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 107: Sara Vieira on The Opinionated Guide to React\n\nEpisode notes:\nThe Opinionated Guide to React by Sara Vieira\nCodeSandbox\nI'm sorry for the sparse notes this week.\nTruth is I got admitted to the hospital with my daughter this weekend and have not had a chance to collect them.\nI'll post them when I return.\nBut, let's be honest, the book link is what matters most :)\nFeaturing\nSara Vieira — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nSara Vieira tells us about her new book: The Opinionated Guide to React.\nShe breaks down here experience build large apps, at scale, into easy to digest gold for React n00bs and seasoned pros alike.\nAt the end of our chat she cracks open my mind with her unique approach to book publishing and how he builds purchase parity power into every copy of The Opinionated Guide to React sold.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 28878,
+  "outputTokens": 2912,
+  "usd": 0.1738,
+  "basis": "observed (36 runs)"
+ },
+ "usage": {
+  "input": 42857,
+  "output": 3203,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2355,
+ "runMs": 51972,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "97e230cb-8ac7-4bdd-9c20-779deced28ea",
+   "ms": 6387,
+   "usage": {
+    "input": 8955,
+    "output": 392,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "932be12b-788d-4eb9-a5ce-f6ae94070108",
+   "ms": 7626,
+   "usage": {
+    "input": 9130,
+    "output": 524,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 4
+  },
+  {
+   "chunk": 2,
+   "requestId": "baebc410-6ce4-45ab-b4da-29ba34358f43",
+   "ms": 6767,
+   "usage": {
+    "input": 9817,
+    "output": 435,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "00aa0d29-903f-45d1-8474-dd967cf88096",
+   "ms": 15957,
+   "usage": {
+    "input": 9743,
+    "output": 1231,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 8,
+   "listen": 3
+  },
+  {
+   "chunk": 4,
+   "requestId": "ca983c4e-ffb1-462d-a98f-45ce97dfe2d9",
+   "ms": 9718,
+   "usage": {
+    "input": 5212,
+    "output": 621,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 205,
+   "ms": 2012830,
+   "speaker": "Sara Vieira",
+   "old": "Kristian Alfonsi.",
+   "new": "Christian Alfheim.",
+   "source": "model-knowledge",
+   "reason": "Overmind's creator is the Norwegian CodeSandbox developer Christian Alfheim, spelled 'Christian' later in the episode.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 16,
+   "replaced": [
+    "Kristian",
+    "Alfonsi."
+   ],
+   "tokens": [
+    "Christian",
+    "Alfheim."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Which is made by one of the- we actually hired this person, his name is, uh, Kristian Alfonsi. Uh, is this really nice, amazing Norwegian man that works at CodeSandbox. And the thing about, like, the thing about, uh, Overmind that I really like and that a lot of people may not like, and it's something that I say upfront, is like, this is immutable. If you don't like immutable, please carry on.",
+   "overCorrection": {
+    "oldWords": [
+     "Kristian",
+     "Alfonsi."
+    ],
+    "newWords": [
+     "Christian",
+     "Alfheim."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 313,
+   "ms": 2864460,
+   "speaker": "Sara Vieira",
+   "old": "just like site or",
+   "new": "just like Zeit or",
+   "source": "model-knowledge",
+   "reason": "The deployment platform Zeit, named earlier in the conversation, was misheard as 'site'.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 9,
+   "replaced": [
+    "just",
+    "like",
+    "site",
+    "or"
+   ],
+   "tokens": [
+    "just",
+    "like",
+    "Zeit",
+    "or"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "And some, it's amazing. Yeah. So I would say just like site or Netlify, to be honest. Like if you wanna run SSR, like you have to use, you have to use site. Like there are ways, but in general you have to use site. Yeah. But like if you're running something static, just like take your pick. They're both great. Like, yeah, it's just like, what? I can just drag something? Like, I do think that Zeit is slightly more technical than Netlify, so it kind of depends on where you stand.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 313,
+   "ms": 2868820,
+   "speaker": "Sara Vieira",
+   "old": "you have to use site. Like there",
+   "new": "you have to use Zeit. Like there",
+   "source": "model-knowledge",
+   "reason": "Zeit supported SSR deploys; 'site' is a mishearing of the platform name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 28,
+   "replaced": [
+    "you",
+    "have",
+    "to",
+    "use",
+    "site.",
+    "Like",
+    "there"
+   ],
+   "tokens": [
+    "you",
+    "have",
+    "to",
+    "use",
+    "Zeit.",
+    "Like",
+    "there"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "And some, it's amazing. Yeah. So I would say just like Zeit or Netlify, to be honest. Like if you wanna run SSR, like you have to use, you have to use site. Like there are ways, but in general you have to use site. Yeah. But like if you're running something static, just like take your pick. They're both great. Like, yeah, it's just like, what? I can just drag something? Like, I do think that Zeit is slightly more technical than Netlify, so it kind of depends on where you stand.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 313,
+   "ms": 2871378,
+   "speaker": "Sara Vieira",
+   "old": "you have to use site. Yeah.",
+   "new": "you have to use Zeit. Yeah.",
+   "source": "model-knowledge",
+   "reason": "Same mishearing of the Zeit platform name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 40,
+   "replaced": [
+    "you",
+    "have",
+    "to",
+    "use",
+    "site.",
+    "Yeah."
+   ],
+   "tokens": [
+    "you",
+    "have",
+    "to",
+    "use",
+    "Zeit.",
+    "Yeah."
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "And some, it's amazing. Yeah. So I would say just like Zeit or Netlify, to be honest. Like if you wanna run SSR, like you have to use, you have to use Zeit. Like there are ways, but in general you have to use site. Yeah. But like if you're running something static, just like take your pick. They're both great. Like, yeah, it's just like, what? I can just drag something? Like, I do think that Zeit is slightly more technical than Netlify, so it kind of depends on where you stand.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 317,
+   "ms": 2898498,
+   "speaker": "Sara Vieira",
+   "old": "Guy",
+   "new": "Guide",
+   "source": "notes",
+   "reason": "The book title is The Opinionated Guide to React.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 12,
+   "replaced": [
+    "Guy"
+   ],
+   "tokens": [
+    "Guide"
+   ],
+   "segmentBefore": "you know how long my, like, entire website, uh, for the Opinionated Guy takes to deploy? 52 seconds.",
+   "overCorrection": {
+    "oldWords": [
+     "Guy"
+    ],
+    "newWords": [
+     "Guide"
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 356,
+   "ms": 3219594,
+   "speaker": "chantastic",
+   "old": "Chirio",
+   "new": "Cheerio",
+   "source": "model-knowledge",
+   "reason": "Cheerio is the jQuery-for-Node library, spelled correctly earlier in the conversation.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 3,
+   "replaced": [
+    "Chirio"
+   ],
+   "tokens": [
+    "Cheerio"
+   ],
+   "segmentBefore": "It works great. Chirio is amazing.",
+   "overCorrection": {
+    "oldWords": [
+     "Chirio"
+    ],
+    "newWords": [
+     "Cheerio"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 359,
+   "ms": 3234713,
+   "speaker": "Sara Vieira",
+   "old": "Chirio.",
+   "new": "Cheerio.",
+   "source": "model-knowledge",
+   "reason": "Cheerio library name misspelled.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "Chirio."
+   ],
+   "tokens": [
+    "Cheerio."
+   ],
+   "segmentBefore": "It's awesome. I love Chirio. It's great. It's just great.",
+   "overCorrection": {
+    "oldWords": [
+     "Chirio."
+    ],
+    "newWords": [
+     "Cheerio."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 365,
+   "ms": 3369084,
+   "speaker": "Sara Vieira",
+   "old": "Sarah,",
+   "new": "Sara,",
+   "source": "seed",
+   "reason": "The speaker refers to herself, Sara Vieira.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 275,
+   "replaced": [
+    "Sarah,"
+   ],
+   "tokens": [
+    "Sara,"
+   ],
+   "segmentBefore": "Yeah, it's just the cost of living in a place and how much money the person makes. Like $10 for you is not a lot, like $10 in the US is not a lot. Well, €10 in Portugal, like in for 2 days. Yeah. Okay. 1 day, lunch and dinner. Um, so like, it depends a lot on where you're from. And, and the thing is like, there's not a lot of open information about this, but one thing that you can do, and I'm not sure a lot of people know about this, and I found out this by accident because I moved and then started paying more, is Spotify does not charge you the same whatever country you're in. Spotify actually does parity purchasing power. I used to pay 6.99 and now I pay 9.99. From Portugal to uh Germany. So you can get the Spotify prices and do it yourself. And it's great. And I think like we kind of like need to start- it's something that I think- okay, so that's the thing. If I sold my book for $30 in India, no one would buy it. Sure. And if they did, I would honestly feel terrible about it. So it's like, I think it's like $7 with the purchase, which I- it doesn't make me feel like shit. So like, I think that we all need to kind of like realize that things don't have the same price everywhere. And then just because it's cheap for you doesn't mean it's cheap for everyone. Like $40 may not be a lot for me now, right? But if you told like 19-year-old Sarah, she would be like, I don't have $40. Like, I don't know what you're talking about. I don't have a credit card.",
+   "overCorrection": {
+    "oldWords": [
+     "Sarah,"
+    ],
+    "newWords": [
+     "Sara,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 327,
+   "ms": 3005280,
+   "speaker": "Sara Vieira",
+   "old": "PDFlib.",
+   "new": "pdf-lib.",
+   "source": "model-knowledge",
+   "reason": "The JavaScript PDF package used to add covers and pages is pdf-lib.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "1f739d73eb",
+   "segment": 21,
+   "ms": 243061,
+   "time": "00:04:03",
+   "speaker": "Sara Vieira",
+   "words": "sarah@",
+   "note": "Speaker Sara Vieira is giving her own email address; the recogniser may have spelled it 'sarah' instead of 'sara'. Check before changing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "891913a04a",
+   "segment": 131,
+   "ms": 1240092,
+   "time": "00:20:40",
+   "speaker": "Sara Vieira",
+   "words": "If this is told me",
+   "note": "Low-confidence phrase that doesn't parse; the intended words are unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cab1ecd4ba",
+   "segment": 125,
+   "ms": 1188010,
+   "time": "00:19:48",
+   "speaker": "Sara Vieira",
+   "words": "React new sandbox",
+   "note": "Possibly 'opinionated' or another word; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a67ddfc9e5",
+   "segment": 155,
+   "ms": 1536600,
+   "time": "00:25:36",
+   "speaker": "Sara Vieira",
+   "words": "not called modals, the index",
+   "note": "Possibly a mishearing of 'modal's the index'; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2158c60581",
+   "segment": 109,
+   "ms": 1065584,
+   "time": "00:17:45",
+   "speaker": "Sara Vieira",
+   "words": "Queer.js",
+   "note": "Check whether the name is QueerJS, the meetup Sara co-organised.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "859c69e3a9",
+   "segment": 239,
+   "ms": 2336790,
+   "time": "00:38:56",
+   "speaker": "Sara Vieira",
+   "words": "Porque, porque",
+   "note": "Low-confidence; possibly a Portuguese aside or misheard words, so the audio should be checked.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f5a8474ccd",
+   "segment": 238,
+   "ms": 2336010,
+   "time": "00:38:56",
+   "speaker": "chantastic",
+   "words": "why though?",
+   "note": "Low-confidence words; the intended phrase is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5b79245c6a",
+   "segment": 309,
+   "ms": 2831969,
+   "time": "00:47:11",
+   "speaker": "Sara Vieira",
+   "words": "Zitonix.",
+   "note": "This is likely 'Zeit or Netlify' merged into one token; needs listening.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "605346bf0b",
+   "segment": 327,
+   "ms": 3011140,
+   "time": "00:50:11",
+   "speaker": "Sara Vieira",
+   "words": "the the COVID",
+   "note": "This is probably 'the cover', but the word is not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f669bd9445",
+   "segment": 327,
+   "ms": 3005280,
+   "time": "00:50:05",
+   "speaker": "Sara Vieira",
+   "words": "epubgen",
+   "note": "This may be the npm package epub-gen.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9563253eab",
+   "segment": 381,
+   "ms": 3594788,
+   "time": "00:59:54",
+   "speaker": "Sara Vieira",
+   "words": "assumed had Spotify",
+   "note": "Context is about purchasing-parity coupons and payments; 'Spotify' may be a misrecognised payment provider such as Stripe or PayPal. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "82458dfe45",
+   "segment": 404,
+   "ms": 3745990,
+   "time": "01:02:25",
+   "speaker": "chantastic",
+   "words": "a, a, a poenated, uh, React?",
+   "note": "Low-confidence 'poenated' is probably a joke variant of 'opinionated' (e.g. 'unopinionated'). The intended word is unclear.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T01:52:06.513Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
