@@ -1,0 +1,10 @@
+00:00:00 Intro and Infinite Red
+00:02:20 Content pipeline and Sector
+00:07:35 Party Corgi and Egghead
+00:12:09 Toast and unbundled ES modules
+00:19:19 Using the platform over webpack
+00:27:05 Lessons from Rome, Rust, and Rails
+00:34:32 GraphQL, serverless, and JAMstack
+00:39:00 Serverless provider lock-in
+00:45:34 Content creation in a downturn
+00:55:00 Party Corgi Discord and wrap-up

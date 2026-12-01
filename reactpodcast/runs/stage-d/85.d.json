@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "85",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "adf60e257aae73c0175b4ec8b2ac7236e5c27814d29133bdead966c0b48acf1d",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 345,
+ "estimate": {
+  "inputTokens": 30331,
+  "outputTokens": 1000,
+  "usd": 0.1413
+ },
+ "usage": {
+  "input": 36476,
+  "output": 713,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1602,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 162520,
+   "line": 17,
+   "title": "Rewriting the history library"
+  },
+  {
+   "start_ms": 833850,
+   "line": 57,
+   "title": "React Router v6 and Reach Router"
+  },
+  {
+   "start_ms": 1087840,
+   "line": 68,
+   "title": "Empathy and the migration path"
+  },
+  {
+   "start_ms": 1717620,
+   "line": 109,
+   "title": "useRoutes and object route config"
+  },
+  {
+   "start_ms": 1959540,
+   "line": 119,
+   "title": "Preloading data and Suspense"
+  },
+  {
+   "start_ms": 2729010,
+   "line": 165,
+   "title": "Ranked routing"
+  },
+  {
+   "start_ms": 3227500,
+   "line": 202,
+   "title": "Relative links and trailing slashes"
+  },
+  {
+   "start_ms": 3661160,
+   "line": 231,
+   "title": "Upgrading from v5 and hooks in 5.1"
+  },
+  {
+   "start_ms": 4249520,
+   "line": 263,
+   "title": "Publishing TypeScript types"
+  },
+  {
+   "start_ms": 4630540,
+   "line": 287,
+   "title": "Rollup and Closure Compiler builds"
+  },
+  {
+   "start_ms": 5304680,
+   "line": 328,
+   "title": "React Training and sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "React Router v6",
+   "kind": "technology",
+   "mentions": 18
+  },
+  {
+   "name": "Michael Jackson",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "history",
+   "kind": "technology",
+   "mentions": 33
+  },
+  {
+   "name": "React Suspense",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Reach Router",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 35
+  },
+  {
+   "name": "ranked routing",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "relative links",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "empathy in software",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "useRoutes",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 24
+  },
+  {
+   "name": "Google Closure Compiler",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Rollup",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "React Training",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T18:32:36.125Z"
+}

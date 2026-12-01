@@ -1,0 +1,10 @@
+00:00:00 Intro and Infinite Red sponsor
+00:05:10 What Reach UI is
+00:13:54 Unopinionated styling and overrides
+00:18:13 Data attributes and impossible states
+00:22:46 Thinking in statecharts
+00:28:33 Statecharts with plain reducers
+00:35:37 Monorepo tooling with Lerna and tsdx
+00:38:21 Open source and the job search
+00:43:30 Modulz and low-code
+00:46:02 Where to find Chance

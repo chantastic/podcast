@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "88",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "4f68e17d0bb863806af5df63b79bf9337ec25d6012b86f6c824e9f7d2a6d2713",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 205,
+ "estimate": {
+  "inputTokens": 22219,
+  "outputTokens": 1000,
+  "usd": 0.1089
+ },
+ "usage": {
+  "input": 26041,
+  "output": 721,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1186,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red"
+  },
+  {
+   "start_ms": 456890,
+   "line": 23,
+   "title": "The pitch for Tailwind"
+  },
+  {
+   "start_ms": 901626,
+   "line": 44,
+   "title": "Kent Beck and bottom-up thinking"
+  },
+  {
+   "start_ms": 1154980,
+   "line": 55,
+   "title": "From recording bands to programming"
+  },
+  {
+   "start_ms": 1627290,
+   "line": 80,
+   "title": "Handling negative feedback"
+  },
+  {
+   "start_ms": 1924830,
+   "line": 102,
+   "title": "Pillars of independent income"
+  },
+  {
+   "start_ms": 2205790,
+   "line": 116,
+   "title": "Compressing the spring"
+  },
+  {
+   "start_ms": 2799330,
+   "line": 150,
+   "title": "Refactoring UI and Tailwind synergy"
+  },
+  {
+   "start_ms": 3081970,
+   "line": 164,
+   "title": "Full Stack Radio"
+  },
+  {
+   "start_ms": 3423300,
+   "line": 183,
+   "title": "Single page apps versus backends"
+  },
+  {
+   "start_ms": 3644520,
+   "line": 196,
+   "title": "Where to find Adam"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Launching Tailwind UI",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Adam Wathan",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Tailwind CSS",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Tailwind UI",
+   "kind": "work",
+   "mentions": 8
+  },
+  {
+   "name": "Refactoring UI",
+   "kind": "work",
+   "mentions": 16
+  },
+  {
+   "name": "Test Driven Laravel",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Refactoring to Collections",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Advanced Vue Component Design",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Full Stack Radio",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Steve",
+   "kind": "person",
+   "mentions": 6
+  },
+  {
+   "name": "Kent Beck",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Reaper",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Downshift",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "DHH",
+   "kind": "person",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "utility first CSS",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "single page apps",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Adam Wathan makes his own money. He walks chantastic through the cliff-shaped income of Refactoring to Collections, Test Driven Laravel, Advanced Vue Component Design and Refactoring UI, built after compressing the spring for 2 years. He explains why utility-first Tailwind CSS beats semantic CSS, what Tailwind UI sells, why he started Full Stack Radio, and whether backend code still matters.",
+ "createdAt": "2026-12-01T18:28:23.898Z"
+}

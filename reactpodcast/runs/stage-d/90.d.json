@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "90",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "4b355c82abb13dd1592dc15dbab15d4292cfe3c67e7a2fcab5a79a38d64e37b1",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 195,
+ "estimate": {
+  "inputTokens": 18781,
+  "outputTokens": 1000,
+  "usd": 0.0951
+ },
+ "usage": {
+  "input": 22459,
+  "output": 665,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1031,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 181650,
+   "line": 10,
+   "title": "Emo band Waiting for Autumn"
+  },
+  {
+   "start_ms": 479214,
+   "line": 25,
+   "title": "Import export and the recession"
+  },
+  {
+   "start_ms": 780740,
+   "line": 39,
+   "title": "Breaking into tech"
+  },
+  {
+   "start_ms": 1242820,
+   "line": 69,
+   "title": "Discovering React at Planning Center"
+  },
+  {
+   "start_ms": 1600490,
+   "line": 93,
+   "title": "Design systems and CSS"
+  },
+  {
+   "start_ms": 2015080,
+   "line": 115,
+   "title": "How the podcasting started"
+  },
+  {
+   "start_ms": 2352880,
+   "line": 134,
+   "title": "Asking good questions"
+  },
+  {
+   "start_ms": 2558450,
+   "line": 148,
+   "title": "Faith, kindness, and hard times"
+  },
+  {
+   "start_ms": 2917100,
+   "line": 167,
+   "title": "Parenting and ambition"
+  },
+  {
+   "start_ms": 3327300,
+   "line": 192,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Max takes the host seat",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "chantastic",
+   "kind": "person",
+   "mentions": 6
+  },
+  {
+   "name": "Max Stoiber",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "React Podcast",
+   "kind": "work",
+   "mentions": 14
+  },
+  {
+   "name": "Planning Center",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 52
+  },
+  {
+   "name": "Waiting for Autumn",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Bird Call Review",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "design systems",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "one-way data flow",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Ember",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Rails",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "Foundation",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "faith",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "retinoblastoma",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "ambition",
+   "kind": "concept",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "chantastic is the guest this time. Max Stoiber asks about his path from an emo band and his dad's import/export business, through layoffs in the 2008 recession, to Planning Center, React, and design systems. He shares how Bird Call Review led to React Podcast, how faith and his daughter Ruby's retinoblastoma shaped him, and why he tempered his ambition for his kids.",
+ "createdAt": "2026-12-01T18:26:13.576Z"
+}

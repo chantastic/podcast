@@ -1,0 +1,160 @@
+{
+ "stage": "D",
+ "slug": "89",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "6105f9c2b3ba054c2ecf8d6632d4b466da2d5bfebd886b6646b746a13c9b375f",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 169,
+ "estimate": {
+  "inputTokens": 18583,
+  "outputTokens": 1000,
+  "usd": 0.0943
+ },
+ "usage": {
+  "input": 22070,
+  "output": 706,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1024,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red sponsor"
+  },
+  {
+   "start_ms": 126840,
+   "line": 8,
+   "title": "From government to consulting to Gatsby"
+  },
+  {
+   "start_ms": 391190,
+   "line": 20,
+   "title": "Generalists, specialists and career capital"
+  },
+  {
+   "start_ms": 972630,
+   "line": 46,
+   "title": "How to Talk Like an Engineer"
+  },
+  {
+   "start_ms": 1539520,
+   "line": 79,
+   "title": "Picking your head up as a senior"
+  },
+  {
+   "start_ms": 1825301,
+   "line": 92,
+   "title": "Filling holes and choosing your work"
+  },
+  {
+   "start_ms": 2092329,
+   "line": 103,
+   "title": "Burnout and defaulting to no"
+  },
+  {
+   "start_ms": 2540860,
+   "line": 123,
+   "title": "Networking and finding perspective"
+  },
+  {
+   "start_ms": 2729440,
+   "line": 131,
+   "title": "Imposter syndrome versus Dunning-Kruger"
+  },
+  {
+   "start_ms": 3085080,
+   "line": 156,
+   "title": "Bullish on static build times"
+  },
+  {
+   "start_ms": 3223760,
+   "line": 162,
+   "title": "Where to find Laurie and sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Laurie Barth",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Gatsby",
+   "kind": "organization",
+   "mentions": 25
+  },
+  {
+   "name": "How to Talk Like an Engineer",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "imposter syndrome",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "networking",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "jargon",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "career capital",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "burnout",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "consulting",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "Dunning-Kruger effect",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "shared context",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "glue work",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Chris Biscardi",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Gatsby Cloud",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T18:27:19.025Z"
+}

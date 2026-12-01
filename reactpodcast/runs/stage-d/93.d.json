@@ -1,0 +1,170 @@
+{
+ "stage": "D",
+ "slug": "93",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "b0869ea7f9fbe666685ac7f7a87529185c9245a89a6493b9dcff87ed578607b7",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 246,
+ "estimate": {
+  "inputTokens": 21284,
+  "outputTokens": 1000,
+  "usd": 0.1051
+ },
+ "usage": {
+  "input": 26105,
+  "output": 731,
+  "cacheRead": 0
+ },
+ "costUsd": 0.119,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 159730,
+   "line": 13,
+   "title": "Cloudinary and Reactadelphia"
+  },
+  {
+   "start_ms": 280877,
+   "line": 22,
+   "title": "Wrangling meetup speakers"
+  },
+  {
+   "start_ms": 778530,
+   "line": 54,
+   "title": "Calendly versus Meetup"
+  },
+  {
+   "start_ms": 1116850,
+   "line": 85,
+   "title": "A predatory bootcamp experience"
+  },
+  {
+   "start_ms": 1464650,
+   "line": 103,
+   "title": "Researching bootcamps and Career Karma"
+  },
+  {
+   "start_ms": 1724580,
+   "line": 126,
+   "title": "Lurking and reaching out"
+  },
+  {
+   "start_ms": 2117150,
+   "line": 159,
+   "title": "Pillars of good networking"
+  },
+  {
+   "start_ms": 2522261,
+   "line": 190,
+   "title": "Selling your past lives"
+  },
+  {
+   "start_ms": 2764146,
+   "line": 204,
+   "title": "Corny advice and community"
+  },
+  {
+   "start_ms": 3085220,
+   "line": 227,
+   "title": "Dev advocacy as engineering"
+  },
+  {
+   "start_ms": 3209532,
+   "line": 233,
+   "title": "Where to find Domitrius"
+  },
+  {
+   "start_ms": 3330640,
+   "line": 243,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Reactadelphia",
+   "kind": "organization",
+   "mentions": 9
+  },
+  {
+   "name": "Domitrius Clark",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Networking",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Calendly",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Meetup",
+   "kind": "technology",
+   "mentions": 20
+  },
+  {
+   "name": "NYCD",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Career Karma",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Twitter",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "Kent Dodds",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Party Corgi Network",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "CodeNewbie",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Cloudinary",
+   "kind": "organization",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Code bootcamps",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Community building",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Developer advocacy",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Domitrius Clark credits community, not coding skill, for his career. He runs Reactadelphia, a Philly meetup that streams remote speakers to Twitch and books talks through Calendly. He calls his bootcamp, NYCD, predatory, and shares how to vet one: check curriculum changes, use Career Karma, ask on Twitter. You get his networking playbook and his take on dev advocacy as engineering.",
+ "createdAt": "2026-12-01T18:22:56.981Z"
+}

@@ -1,0 +1,185 @@
+{
+ "stage": "D",
+ "slug": "86",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "b7d3a377a61f25a6fab96918cc376e7596df7883c6027180349f900528fbc54f",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 217,
+ "estimate": {
+  "inputTokens": 18708,
+  "outputTokens": 1000,
+  "usd": 0.0948
+ },
+ "usage": {
+  "input": 23057,
+  "output": 807,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1084,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red"
+  },
+  {
+   "start_ms": 327010,
+   "line": 25,
+   "title": "Badges, logos and visual metaphor"
+  },
+  {
+   "start_ms": 701970,
+   "line": 54,
+   "title": "Just JavaScript and mental models"
+  },
+  {
+   "start_ms": 871490,
+   "line": 66,
+   "title": "Drawing forces spatial relationships"
+  },
+  {
+   "start_ms": 1198920,
+   "line": 83,
+   "title": "Conceptual Metaphor Theory"
+  },
+  {
+   "start_ms": 1401020,
+   "line": 93,
+   "title": "Culture and anthropology"
+  },
+  {
+   "start_ms": 1625860,
+   "line": 110,
+   "title": "Linguistic tools like OneLook"
+  },
+  {
+   "start_ms": 1816010,
+   "line": 122,
+   "title": "Lateral thinking and yes, and"
+  },
+  {
+   "start_ms": 2181580,
+   "line": 148,
+   "title": "Everything is a box"
+  },
+  {
+   "start_ms": 2522421,
+   "line": 171,
+   "title": "Programmers are embodied"
+  },
+  {
+   "start_ms": 2778129,
+   "line": 191,
+   "title": "Learning in public and illustrated.dev"
+  },
+  {
+   "start_ms": 2907400,
+   "line": 198,
+   "title": "Cultivated meat"
+  },
+  {
+   "start_ms": 3028939,
+   "line": 208,
+   "title": "Where to find Maggie"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Art director at Egghead",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 175,
+   "title": "Illustration tool chain",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 214,
+   "title": "Sign-off",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Conceptual Metaphor Theory",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Mental models",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 13
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 36
+  },
+  {
+   "name": "Just JavaScript",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "George Lakoff",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Lateral thinking",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Provocative operation",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Edward de Bono",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Cultural anthropology",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "OneLook",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "illustrated.dev",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Adobe Illustrator",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Procreate",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Cultivated meat",
+   "kind": "concept",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Maggie Appleton thinks programming has no visual language yet, so she designs Egghead course art from the hidden metaphors in how we talk about code. She and chantastic cover Conceptual Metaphor Theory, React as an upside-down tree, culture, lateral thinking, and drawing a box. You get her tools, from OneLook to Illustrator, Photoshop and Procreate, plus her interest in cultivated meat.",
+ "createdAt": "2026-12-01T18:31:31.588Z"
+}

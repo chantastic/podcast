@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "91",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "53d1a0cd32c6c46a486407f4731a46f831539f2dd3fe069943e6d34970e43656",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 215,
+ "estimate": {
+  "inputTokens": 20035,
+  "outputTokens": 1000,
+  "usd": 0.1001
+ },
+ "usage": {
+  "input": 24361,
+  "output": 692,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1113,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 446050,
+   "line": 28,
+   "title": "What a story is"
+  },
+  {
+   "start_ms": 746290,
+   "line": 47,
+   "title": "Snapshot vs visual testing"
+  },
+  {
+   "start_ms": 963620,
+   "line": 57,
+   "title": "Designers and failing tests"
+  },
+  {
+   "start_ms": 1211334,
+   "line": 72,
+   "title": "Visual testing before Chromatic"
+  },
+  {
+   "start_ms": 1587250,
+   "line": 91,
+   "title": "Team barriers and visual review"
+  },
+  {
+   "start_ms": 2165190,
+   "line": 126,
+   "title": "Design and dev feedback loop"
+  },
+  {
+   "start_ms": 2530028,
+   "line": 155,
+   "title": "Why components unlocked this"
+  },
+  {
+   "start_ms": 2967070,
+   "line": 181,
+   "title": "Separating presentation from data"
+  },
+  {
+   "start_ms": 3486620,
+   "line": 207,
+   "title": "Where to follow and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Chromatic and Storybook",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 186,
+   "title": "Chromatic 2.0 and free plan",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Chromatic",
+   "kind": "technology",
+   "mentions": 43
+  },
+  {
+   "name": "Dominic Nguyen",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "visual regression testing",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "Storybook",
+   "kind": "technology",
+   "mentions": 35
+  },
+  {
+   "name": "snapshot testing",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "visual review",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Chromatic 2.0",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Jest",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "design systems",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Chroma",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "atomic design",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Brad Frost",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Backstop",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Ford",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "component testing",
+   "kind": "concept",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: DIY",
+ "createdAt": "2026-12-01T18:25:07.752Z"
+}

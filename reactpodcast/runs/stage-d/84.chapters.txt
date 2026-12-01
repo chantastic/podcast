@@ -1,0 +1,14 @@
+00:00:00 Welcome and a lost recording
+00:02:18 Putting yourself in luck's way
+00:06:34 Dropping out and learning React
+00:09:40 Open source your own problems
+00:14:10 Jed Watson and Thinkmill
+00:18:07 Inventing styled-components
+00:21:26 Speaking at conferences
+00:24:27 Building community and handing off
+00:31:22 styled-components version 5
+00:35:26 Starting Spectrum
+00:39:03 Open sourcing Spectrum's codebase
+00:42:24 Database lessons and switchability
+00:49:52 Gatsby Blocks
+00:57:44 Where to find Max

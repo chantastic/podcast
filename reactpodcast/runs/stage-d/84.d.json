@@ -1,0 +1,180 @@
+{
+ "stage": "D",
+ "slug": "84",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "4800ca037b6c545700d4f1968f549697034a96d824f1c639db0c1838b0a8137b",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 232,
+ "estimate": {
+  "inputTokens": 22106,
+  "outputTokens": 1000,
+  "usd": 0.1084
+ },
+ "usage": {
+  "input": 26572,
+  "output": 743,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1211,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Welcome and a lost recording"
+  },
+  {
+   "start_ms": 138950,
+   "line": 10,
+   "title": "Putting yourself in luck's way"
+  },
+  {
+   "start_ms": 394449,
+   "line": 26,
+   "title": "Dropping out and learning React"
+  },
+  {
+   "start_ms": 580829,
+   "line": 37,
+   "title": "Open source your own problems"
+  },
+  {
+   "start_ms": 850330,
+   "line": 57,
+   "title": "Jed Watson and Thinkmill"
+  },
+  {
+   "start_ms": 1087810,
+   "line": 73,
+   "title": "Inventing styled-components"
+  },
+  {
+   "start_ms": 1286320,
+   "line": 82,
+   "title": "Speaking at conferences"
+  },
+  {
+   "start_ms": 1467750,
+   "line": 94,
+   "title": "Building community and handing off"
+  },
+  {
+   "start_ms": 1882874,
+   "line": 116,
+   "title": "styled-components version 5"
+  },
+  {
+   "start_ms": 2126818,
+   "line": 132,
+   "title": "Starting Spectrum"
+  },
+  {
+   "start_ms": 2343100,
+   "line": 149,
+   "title": "Open sourcing Spectrum's codebase"
+  },
+  {
+   "start_ms": 2544890,
+   "line": 162,
+   "title": "Database lessons and switchability"
+  },
+  {
+   "start_ms": 2992220,
+   "line": 191,
+   "title": "Gatsby Blocks"
+  },
+  {
+   "start_ms": 3464430,
+   "line": 220,
+   "title": "Where to find Max"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 14,
+   "title": "React Boilerplate on Hacker News",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Max Stoiber",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "styled-components",
+   "kind": "technology",
+   "mentions": 31
+  },
+  {
+   "name": "React Boilerplate",
+   "kind": "technology",
+   "mentions": 25
+  },
+  {
+   "name": "Spectrum",
+   "kind": "organization",
+   "mentions": 16
+  },
+  {
+   "name": "Blocks",
+   "kind": "technology",
+   "mentions": 14
+  },
+  {
+   "name": "Gatsby",
+   "kind": "organization",
+   "mentions": 15
+  },
+  {
+   "name": "luck in open source",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "CSS-in-JS",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "Hacker News",
+   "kind": "organization",
+   "mentions": 8
+  },
+  {
+   "name": "Thinkmill",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "Jed Watson",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Glen Maddern",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "KeystoneJS",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "GitHub",
+   "kind": "organization",
+   "mentions": 11
+  },
+  {
+   "name": "Nik Graf",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Max Stoiber thinks his career is lots of luck and privilege: he kept putting himself in luck's way. He tells chantastic how React Boilerplate hit the front page of Hacker News and how a Sydney whiskey bar talk with Glen Maddern led to styled-components. He covers open sourcing Spectrum, the database mistakes behind sleepless nights, styled-components v5, and Gatsby Blocks.",
+ "createdAt": "2026-12-01T18:33:46.155Z"
+}

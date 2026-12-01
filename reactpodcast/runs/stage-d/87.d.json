@@ -1,0 +1,155 @@
+{
+ "stage": "D",
+ "slug": "87",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "0761a6af70db871fe3ce545dc09874a1621655a2592259048e0d6a67e35a9117",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 260,
+ "estimate": {
+  "inputTokens": 19819,
+  "outputTokens": 1000,
+  "usd": 0.0993
+ },
+ "usage": {
+  "input": 24568,
+  "output": 683,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1119,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Infinite Red"
+  },
+  {
+   "start_ms": 140550,
+   "line": 7,
+   "title": "Content pipeline and Sector"
+  },
+  {
+   "start_ms": 455554,
+   "line": 29,
+   "title": "Party Corgi and Egghead"
+  },
+  {
+   "start_ms": 729550,
+   "line": 56,
+   "title": "Toast and unbundled ES modules"
+  },
+  {
+   "start_ms": 1159400,
+   "line": 85,
+   "title": "Using the platform over webpack"
+  },
+  {
+   "start_ms": 1625230,
+   "line": 130,
+   "title": "Lessons from Rome, Rust, and Rails"
+  },
+  {
+   "start_ms": 2072809,
+   "line": 157,
+   "title": "GraphQL, serverless, and JAMstack"
+  },
+  {
+   "start_ms": 2340290,
+   "line": 178,
+   "title": "Serverless provider lock-in"
+  },
+  {
+   "start_ms": 2734570,
+   "line": 214,
+   "title": "Content creation in a downturn"
+  },
+  {
+   "start_ms": 3300020,
+   "line": 250,
+   "title": "Party Corgi Discord and wrap-up"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Toast",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Sector",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "ES modules",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "webpack",
+   "kind": "technology",
+   "mentions": 14
+  },
+  {
+   "name": "MDX",
+   "kind": "technology",
+   "mentions": 14
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 15
+  },
+  {
+   "name": "serverless",
+   "kind": "concept",
+   "mentions": 20
+  },
+  {
+   "name": "Rails",
+   "kind": "technology",
+   "mentions": 27
+  },
+  {
+   "name": "AWS Lambda",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "JAMstack",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "Snowpack",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Rome",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "content creation",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Babel plugin preval",
+   "kind": "technology",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "vendor lock-in",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Chris Biscardi is building Toast, a JAMstack meta framework with no bundler that relies on browser ES modules, plus Sector, an MDX editor on AWS Lambda. He and chantastic weigh webpack-heavy tools like Next and Gatsby, lessons from Rome, Rust and Rails, and why your data locks you in, not functions. You get his case for shipping free content in a downturn: 1,000 posts in 3 years.",
+ "createdAt": "2026-12-01T18:30:18.499Z"
+}

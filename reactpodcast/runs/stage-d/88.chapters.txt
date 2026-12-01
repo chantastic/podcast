@@ -1,0 +1,11 @@
+00:00:00 Intro and Infinite Red
+00:07:36 The pitch for Tailwind
+00:15:01 Kent Beck and bottom-up thinking
+00:19:14 From recording bands to programming
+00:27:07 Handling negative feedback
+00:32:04 Pillars of independent income
+00:36:45 Compressing the spring
+00:46:39 Refactoring UI and Tailwind synergy
+00:51:21 Full Stack Radio
+00:57:03 Single page apps versus backends
+01:00:44 Where to find Adam
