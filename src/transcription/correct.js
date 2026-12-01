@@ -120,9 +120,10 @@ export function tokenCostUsd(m, { input = 0, output = 0, cacheRead = 0 }) {
 }
 const estTokens = (s) => Math.ceil(String(s).length / 3.5);
 
-export async function callGateway(io, config, model, messages) {
+// name/schema/maxTokens: another stage's structured answer through the same gateway (stage D, ./chapters.js).
+export async function callGateway(io, config, model, messages, { name = 'transcript_edits', schema = OUTPUT_SCHEMA, maxTokens } = {}) {
   const c = config.correction, m = modelPricing(config, model);
-  const body = { model, messages, max_tokens: c.maxOutputTokens || 16000, response_format: { type: 'json_schema', json_schema: { name: 'transcript_edits', strict: true, schema: OUTPUT_SCHEMA } } };
+  const body = { model, messages, max_tokens: maxTokens || c.maxOutputTokens || 16000, response_format: { type: 'json_schema', json_schema: { name, strict: true, schema } } };
   if (m.region) body.model_region = m.region;
   if (m.reasoningEffort) body.reasoning_effort = m.reasoningEffort;
   let wait = 5000;

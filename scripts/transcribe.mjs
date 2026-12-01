@@ -2,7 +2,8 @@
 // Transcript re-runs from the command line (src/transcription; the same code the transcribe jobs run in the Worker).
 // Reads/writes remote D1 + R2 through wrangler (your logged-in account); provider calls use $ASSEMBLYAI_API_KEY.
 //
-// Stages: A = transcription (run/sync), B = LLM correction (correct), C = pinned corrections + render (correct/render).
+// Stages: A = transcription (run/sync), B = LLM correction (correct), C = pinned corrections + render (correct/render),
+//         D = chapters + topics (chapters).
 //   node scripts/transcribe.mjs seeds [--from data|d1] [--out data/<show>/seed-terms]   lean seed list per episode (review files)
 //   node scripts/transcribe.mjs estimate [--from data|d1]                                 stage A cost of re-running every episode
 //   node scripts/transcribe.mjs run 51 67 [--dry-run] [--max-usd 1.5] [--force] [--force-failure audio]     stage A
@@ -10,6 +11,8 @@
 //   node scripts/transcribe.mjs status [61 ...]
 //   node scripts/transcribe.mjs correct 61 51 67 [--model glm-5.3] [--version N] [--max-usd 1] [--dry-run] [--force] [--out dir]
 //                                                                                         stage B (cached) + C, report per episode
+//   node scripts/transcribe.mjs chapters 61 51 67 [--model M] [--version N] [--max-usd 1] [--dry-run] [--force]
+//                                                                                         stage D: chapters + topics from the stage C result (needs a current stage B; one model call, stored)
 //   node scripts/transcribe.mjs render 51 [--model M] [--version N]                        stage C only (pins), no API cost
 //   node scripts/transcribe.mjs fix seed 51 "Mendix" --who chan --why "..." [--scope show]   -> re-runs A, B, C
 //   node scripts/transcribe.mjs fix note 67 "Packt" [--href URL] --who chan --why "..."      -> re-runs B, C
@@ -30,6 +33,7 @@ import * as store from '../src/transcription/store.js';
 import { compare, ts } from '../src/transcription/diff.js';
 import { runStageB, runStageC, budgetFor, estimateCorrection, correctionPlan, wordSegments, modelTag } from '../src/transcription/correct.js';
 import { runChecks } from '../src/transcription/checks.js';
+import { runStageD, chaptersPlan, renderChapterLines } from '../src/transcription/chapters.js';
 
 const root = new URL('../', import.meta.url);
 const J = (p) => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
@@ -357,6 +361,37 @@ async function cachedStageB(x, ctx, { slug, version, model, input }) {
 }
 const render = (args) => correct(args, { stageCOnly: true });
 
+// Stage D for episodes whose stage B is current: re-renders stage C (free), then chapters + topics.
+async function chapters(args) {
+  const ctx = context(args);
+  const x = io(ctx.show);
+  x.llmKey = process.env[ctx.config.correction.gateway.keyEnv];
+  const model = args.model || ctx.config.chapters?.model || ctx.config.correction.model;
+  const { inputs, missing } = await loadInputsD1(x.db, ctx.show.id, nums(args));
+  if (missing.length) throw new Error(`no such episode: ${missing.join(', ')}`);
+  const budget = await budgetFor(x, ctx, args.maxUsd != null ? Number(args.maxUsd) : undefined);
+  const summary = [];
+  for (const input of inputs) {
+    const slug = input.episode.slug;
+    try {
+      const b = await cachedStageB(x, ctx, { slug, version: args.version ? Number(args.version) : null, model: args.correctionModel || ctx.config.correction.model, input });
+      const c = await runStageC(x, ctx, { slug, input, stageA: b.plan.v, stageB: b.doc, model: b.doc.model, title: input.episode.title });
+      const d = { slug, version: b.plan.v.version, model, title: input.episode.title, cues: c.cues };
+      if (args.dryRun) {
+        const plan = await chaptersPlan(ctx, d);
+        const stored = !!(await x.media.get(`${ctx.show.r2Prefix}transcripts/versions/${slug}/${d.version}/chapters/${modelTag(model)}-${plan.key.slice(0, 16)}.answer.json`));
+        if (!stored) { budget.check(plan.estimate.usd, `${slug} chapters ${model}`); budget.spend(plan.estimate.usd); }
+        summary.push({ slug, version: d.version, model, lines: plan.lines.length, estimate: plan.estimate, stored });
+        continue;
+      }
+      const r = await runStageD(x, ctx, { ...d, base: c.keys.json.replace(/\.json$/, ''), force: !!args.force, budget });
+      summary.push({ slug, version: d.version, model, replayed: r.replayed, costUsd: r.doc.costUsd, chapters: r.doc.chapters.length, chaptersRefused: r.doc.chaptersRefused, topics: r.doc.topics.map((t) => t.name), topicsRefused: r.doc.topicsRefused, note: r.doc.note,
+        description: renderChapterLines(r.doc.chapters), files: Object.fromEntries(Object.entries(r.keys).map(([k, v]) => [k, `${ctx.show.environments.production.mediaOrigin}/${v}`])) });
+    } catch (e) { summary.push({ slug, model, error: e.message }); }
+  }
+  console.log(JSON.stringify({ model, runUsd: budget.run, monthUsd: budget.month, runCapUsd: budget.runCap === Infinity ? null : budget.runCap, dryRun: !!args.dryRun, episodes: summary }, null, 1));
+}
+
 export function renderCorrectionReport(r) {
   const t = (ms) => ts(ms);
   const L = [`# ${r.episode.title}: correction pass (${r.model})`, '',
@@ -373,7 +408,7 @@ export function renderCorrectionReport(r) {
   return L.join('\n');
 }
 
-const COMMANDS = { seeds, estimate, run, sync, status, diff, promote, correct, render, fix, fixes: fixesCmd, stale: staleCmd };
+const COMMANDS = { seeds, estimate, run, sync, status, diff, promote, correct, render, chapters, fix, fixes: fixesCmd, stale: staleCmd };
 if (import.meta.url === `file://${process.argv[1]}`) {
   const args = parseArgs(process.argv.slice(2));
   const cmd = COMMANDS[args._[0]];

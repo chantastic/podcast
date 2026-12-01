@@ -14,6 +14,7 @@
 | `transcript.schema.json` | transcript | D1 `transcripts` (segments, speakers, speaker_map parsed from their JSON text) |
 | `transcript-stage-b.schema.json` | stage B correction record | R2 `<prefix>transcripts/versions/<slug>/<v>/correct/<model>-<key>.json` |
 | `transcript-stage-c.schema.json` | stage C render JSON | R2 `<prefix>transcripts/versions/<slug>/<v>.<model>.<hash>.json` |
+| `transcript-stage-d.schema.json` | stage D chapters and topics record | R2 `<prefix>transcripts/versions/<slug>/<v>.<model>.<hash>.d.json` |
 | `entities.schema.json` | entities seed file | `data/<id>/entities.json` |
 
 Every record schema sets `additionalProperties: false`, so unknown fields fail. In particular a person may only
