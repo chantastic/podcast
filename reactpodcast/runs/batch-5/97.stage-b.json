@@ -1,0 +1,440 @@
+{
+ "stage": "B",
+ "slug": "97",
+ "version": 1,
+ "stageA": {
+  "providerId": "8157be71-af06-44e4-abf3-dbd02de75027",
+  "fingerprint": "2639e55bf58b9e8399fa6841b81238c5be783f3aea3f3bf451b10c215342104b",
+  "r2": "reactpodcast/transcripts/versions/97/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "2dc295d5ad8438cc44225140825acc7d5324b5a4a82cea9181c59a5bbb8a18f6",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Tomasz Łakomy",
+  "jQuery",
+  "Marionette",
+  "AWS Certification",
+  "Joel Hooks",
+  "AWS",
+  "Lambda",
+  "DynamoDB",
+  "SQS",
+  "SNS",
+  "AWS CDK",
+  "mongoDB",
+  "TypeScript",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 97: Tomasz Łakomy on Serverless with AWS\n\nEpisode notes:\nTomasz Łakomy shares secrets to survive the rapidly changing frontend landscape.\nTomasz and chantastic talk serverless, end-to-end testing with cypress, and the greatest frontend tool of all time: jQuery.\nFeaturing\nTomasz Łakomy — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nAnnouncement\nBuild an App with the AWS Cloud Development Kit with Tomasz Łakomy's new AWS course on egghead\nLinks\nTomasz’ Egghead Instructor Page\nSleeping well at night with cypress.io by Tomasz Łakomy | React India 2019\njQuery\nBackbone.js — structure to web applications\nMarionette — The Backbone Framework\nAWS Certification — Validate technical skills and cloud expertise to grow your career and business\n“When one teaches, two learn.” — Robert Heinlein on goodreads\nT-shaped skills on Wikipedia\nJoel Hooks\nAWS Lambda\nDynamoDB\nMachine learning\nSQS\nSNS\nAWS CDK\nmongoDB\nRuby on Rails\nLearn AWS Lambda from scratch\nTypeScript — JavaScript that scales\ncypress — Fast, easy and reliable testing for anything that runs in a browser\nSmoke testing on Wikipedia\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nTomasz Łakomy shares how to survive the rapidly changing frontend landscape.\nTomasz and chantastic talk serverless, end-to-end testing with cypress, and the greatest frontend tool of all time: jQuery.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21911,
+  "outputTokens": 2194,
+  "usd": 0.1315,
+  "basis": "observed (46 runs)"
+ },
+ "usage": {
+  "input": 30315,
+  "output": 2430,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1699,
+ "runMs": 40324,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "c2a35bef-6d23-4921-9c59-a3fcca9f9ad1",
+   "ms": 7494,
+   "usage": {
+    "input": 7820,
+    "output": 504,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "ffe6818d-a60a-4eee-b102-1d8c8521c83e",
+   "ms": 7094,
+   "usage": {
+    "input": 8972,
+    "output": 431,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "2f3a1272-f926-4cc3-918a-5bc2606fa8db",
+   "ms": 11031,
+   "usage": {
+    "input": 8267,
+    "output": 855,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 3
+  },
+  {
+   "chunk": 3,
+   "requestId": "3e06b6a8-9d52-48a7-9164-eaf84c09589b",
+   "ms": 8577,
+   "usage": {
+    "input": 5256,
+    "output": 640,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 71,
+   "ms": 1739583,
+   "speaker": "Tomasz Łakomy",
+   "old": "Olix",
+   "new": "OLX",
+   "source": "model-knowledge",
+   "reason": "Tomasz Łakomy worked at OLX Group; 'Olix' is a mishearing.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 28,
+   "replaced": [
+    "Olix"
+   ],
+   "tokens": [
+    "OLX"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Sure. So a couple of things is that I've learned mostly on the job. Uh the way we kind of build uh new projects and new software at Olix Group is that we are going serverless. So we are embracing Lambdas, we are embracing DynamoDB, S3 storage, uh SQS, SNS, all those kind of services. So the way I kind of see it is that if you want to build a serverless app, you are going to be just fine not even aware, not even being aware of the vast majority of AWS services. And if somebody is saying that they know every single AWS service, that's not true. I don't think that anybody even at AWS that are even vaguely familiar with all those kind of services because there's just simply too much of them to to learn. So the way I kind of started was on the job.",
+   "overCorrection": {
+    "oldWords": [
+     "Olix"
+    ],
+    "newWords": [
+     "OLX"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 75,
+   "ms": 1822432,
+   "speaker": "Tomasz Łakomy",
+   "old": "Echthead",
+   "new": "egghead",
+   "source": "notes",
+   "reason": "Misrecognition of the egghead platform named in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 34,
+   "replaced": [
+    "Echthead"
+   ],
+   "tokens": [
+    "egghead"
+   ],
+   "segmentBefore": "Yeah. So it it was useful because I got this, you know, wealth of of knowledge about, you know, all kinds of different services. And this also inspired me to create most of those Echthead videos because I felt I've spent so many hours doing that, might as well just spend some more you know, to record some videos to to share something with with people. I I I ended up uh creating a playlist about AWS Lambda, and I had amazing feedback on it because there was so many many people reaching out to me saying that this clicked for them. This kind of feeling that it is not a very experienced backend engineer with 20 years of experience explaining them. It's a frontend engineer who is vaguely familiar with this at this point because I have a you know piece of paper in my apartment And I was able to kind of connect with them on this more personal level, I suppose.",
+   "overCorrection": {
+    "oldWords": [
+     "Echthead"
+    ],
+    "newWords": [
+     "egghead"
+    ],
+    "soundsAlike": false
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 87,
+   "ms": 2083768,
+   "speaker": "Tomasz Łakomy",
+   "old": "Dyanabase,",
+   "new": "Dynobase,",
+   "source": "model-knowledge",
+   "reason": "Rafal Wilinski's DynamoDB GUI is Dynobase.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "Dyanabase,"
+   ],
+   "tokens": [
+    "Dynobase,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Which is maintained by Rafal Wilinski, who's actually from my hometown. And he also is an author of Dyanabase, which is uh an amazing uh visual interface for DynamoDB. But the point is that he tweets a random AWS tips every single day, I think even twice a day. And this is such a kind of low level of entry when it comes to both creating that and also consuming that. And I think we need so much more of it because creating a blog post can be daunting because you sit, create a new blog post, and there's this white, uh, you know, space in front of you. And that is absolutely terrifying. What the- what do I do? Because I have so many sentences to write and this is empty.",
+   "overCorrection": {
+    "oldWords": [
+     "Dyanabase,"
+    ],
+    "newWords": [
+     "Dynobase,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 103,
+   "ms": 2416329,
+   "speaker": "Tomasz Łakomy",
+   "old": "Olix",
+   "new": "OLX",
+   "source": "model-knowledge",
+   "reason": "Tomasz's employer is OLX Group.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 134,
+   "replaced": [
+    "Olix"
+   ],
+   "tokens": [
+    "OLX"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "It is. Because like the way you could interpret that is that uh developers, nobody should care about unit tests, which is absolutely not true. But when you think about it, uh if you are a user who wants to order a pizza and there's like 3 different websites, you are not going to think which website has the best test coverage. What you care about is being able to log in, select a pizza, pay for the pizza. I maybe just get it for free, I don't know. So the way I think about Cypress and why I think Cypress and end-to-end testing in general is so hugely useful is that it is allows- it allows you to ensure that the core flows of your apps are always working. So for instance, at Olix Group, you cannot merge anything to master if the Cypress tests are not passing. So it allows us- if you have tested your core flows With Cypress, if you put it in in in a CI, well, then it's very difficult to break production in kind of this very obvious way. Like, if you have non-trivial experience as a developer, you probably have a break in production. I I know that I have multiple times. But with Cypress, it is very difficult to kind of create those bugs that, I know, the site is empty, or you click on settings and the whole page explodes, because you manage to kind of COVID those flaws and Cypress is using your app as the user. So it's clicking on buttons, putting text in inputs. And I think this is also hugely important because it is possible to have 100% test coverage and a faulty app because your code is not reflecting the requirements it was supposed to shape.",
+   "overCorrection": {
+    "oldWords": [
+     "Olix"
+    ],
+    "newWords": [
+     "OLX"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 121,
+   "ms": 2963345,
+   "speaker": "Tomasz Łakomy",
+   "old": "@telakomme.",
+   "new": "@tlakomy.",
+   "source": "model-knowledge",
+   "reason": "Speaker's Twitter handle is @tlakomy, consistent with his blog domain tlakomy.com.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 29,
+   "replaced": [
+    "@telakomme."
+   ],
+   "tokens": [
+    "@tlakomy."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, so the best way to kind of find me is on Twitter, uh because I spent way too much time on Twitter. Uh so my Twitter handle is @telakomme. So I think the link is going to be in the show notes. Uh, you can also find my videos on uh ehead.io/instructors/tomasz-lakomy or just, you know, search for Lakomy or Tomasz in the search box. As well, I have plenty of articles on dev.to. I also have a blog, uh, tlakomy.com, which I've abandoned a while ago and I have to resurrect it because I found kind of dev.to to be so much more convenient than, you know, shipping stuff to my own blog, which I've honestly forgot about. And the best way to kind of reach out to me is via Twitter. My DMs are open, and I have this principle that they will always be open. So if you have any questions about React, AWS, testing, feel free to, to get in touch with me. I would love to talk to you.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 124,
+   "ms": 3044449,
+   "speaker": "chantastic",
+   "old": "react podcast.infinite.red",
+   "new": "reactpodcast.infinite.red",
+   "source": "notes",
+   "reason": "The sponsor domain in the notes is reactpodcast.infinite.red, so the split is rejoined.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 57,
+   "replaced": [
+    "react",
+    "podcast.infinite.red"
+   ],
+   "tokens": [
+    "reactpodcast.infinite.red"
+   ],
+   "segmentBefore": "This has been episode 97 of React Podcast with chantastic and Tomasz Łakomy. Find the people and projects mentioned in this episode at reactpodcast.com/97. Thanks to our sponsor Infinite Red. They're on your side and ready to help finish, fix, or furnish the app of your dreams with great patterns and practices for the long haul. Visit react podcast.infinite.red to get expert help, 2 tickets to Chain React Conf in 2021, and a beautiful functional app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 124,
+   "ms": 3091740,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is lowercase 'chantastic'.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 191,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 97 of React Podcast with chantastic and Tomasz Łakomy. Find the people and projects mentioned in this episode at reactpodcast.com/97. Thanks to our sponsor Infinite Red. They're on your side and ready to help finish, fix, or furnish the app of your dreams with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 tickets to Chain React Conf in 2021, and a beautiful functional app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 9,
+   "ms": 192210,
+   "speaker": "Tomasz Łakomy",
+   "old": "I had video",
+   "new": "egghead video",
+   "source": "notes",
+   "reason": "Speaker publishes Egghead videos; 'I had video' is likely a misrecognition of 'egghead video'.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 2) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 91,
+   "ms": 2137650,
+   "speaker": "Tomasz Łakomy",
+   "old": "Get Hired.io",
+   "new": "egghead.io",
+   "source": "notes",
+   "reason": "Misrecognition of the egghead.io platform where the course is published.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 101,
+   "ms": 2345480,
+   "speaker": "Tomasz Łakomy",
+   "old": "Echid.io",
+   "new": "egghead.io",
+   "source": "notes",
+   "reason": "Misrecognition of the egghead.io platform.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 3,
+   "segment": 121,
+   "ms": 2955140,
+   "speaker": "Tomasz Łakomy",
+   "old": "ehead.io/instructors/tomasz-lakomy",
+   "new": "egghead.io/instructors/tomasz-lakomy",
+   "source": "notes",
+   "reason": "The course platform named in the notes is egghead.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "ffd5a00a01",
+   "segment": 19,
+   "ms": 566160,
+   "time": "00:09:26",
+   "speaker": "Tomasz Łakomy",
+   "words": "I I do highly like think of thinking about React",
+   "note": "Low-confidence words make this phrase unclear; possibly 'I do highly think of React' or similar.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "578ab15c7a",
+   "segment": 40,
+   "ms": 1012834,
+   "time": "00:16:52",
+   "speaker": "chantastic",
+   "words": "stuff on SaaS,",
+   "note": "Could be 'Sass' (CSS preprocessor) or 'CSS' rather than SaaS; check the audio and the instructor page.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1324abb4c7",
+   "segment": 87,
+   "ms": 2079055,
+   "time": "00:34:39",
+   "speaker": "Tomasz Łakomy",
+   "words": "Rafal Wilinski,",
+   "note": "Likely Rafał Wiliński; check spelling/diacritics.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d9e8591b8e",
+   "segment": 103,
+   "ms": 2449090,
+   "time": "00:40:49",
+   "speaker": "Tomasz Łakomy",
+   "words": "COVID those flaws",
+   "note": "Probably 'cover those flows', but the words are not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7156467010",
+   "segment": 105,
+   "ms": 2509980,
+   "time": "00:41:49",
+   "speaker": "Tomasz Łakomy",
+   "words": "COVID them",
+   "note": "Probably 'cover them'; not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5877dd4e62",
+   "segment": 124,
+   "ms": 3078968,
+   "time": "00:51:18",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling unverified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:08:02.082Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

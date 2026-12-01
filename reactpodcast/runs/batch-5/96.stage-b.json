@@ -1,0 +1,411 @@
+{
+ "stage": "B",
+ "slug": "96",
+ "version": 1,
+ "stageA": {
+  "providerId": "41c81ee4-cc84-4457-aa52-ddbb056d512d",
+  "fingerprint": "e06cd8bc426bd34cd73ec83faa655001baac6a1a2a27954c3d368b3da8eaec78",
+  "r2": "reactpodcast/transcripts/versions/96/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "18c721d2599033c3c0738401e59e680e305bc2d5e217cd2a37142bd5d8b02a0c",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Pete Hunt",
+  "Vjeux",
+  "Tom Occhino",
+  "Jordan Walke",
+  "Angular",
+  "SproutCore",
+  "Facebook Open Source",
+  "James Pearce",
+  "Paul O'Shannessy",
+  "TypeScript",
+  "Closure Compiler",
+  "TypeScript Compiler API",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 96: Pete Hunt on Seven Years of Reconsidering Best Practices\n\nEpisode notes:\nTo celebrate 7 years of React, we have a very special guest: Pete Hunt.\nHe’s the one who asked us to give React just 5 minutes, to reconsider our established frontend practices, and see if separation of technologies was serving us as well as we thought.\nPete tells us about the early days of React — it’s rocky community reception, Facebook’s struggle to create meaningful open source, and betting big on CommonJS and a little-known bundler named Webpack.\nFeaturing\nPete Hunt — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nTom Occhino and Jordan Walke: JS Apps at Facebook — React.js announcement at JSConf 2013\nVjeux\nTom Occhino\nJordan Walke\nAngular\nemberjs\nSproutCore\nPete Hunt: React: Rethinking best practices — Pete’s landmark talk at JSConf EU 2013\nFacebook Open Source\nJames Pearce\nPaul O'Shannessy\nwebpack\nBackbone.js\npage.js\nTypeScript\nClosure Compiler\nTypeScript Compiler API\nts-morph\nwebassembly\nTwitter acquires anti-abuse technology provider Smyte\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nTo celebrate 7 years of React, we have a very special guest: Pete Hunt.\nHe’s the one who asked us to give React just 5 minutes, to reconsider our established frontend practices, and see if separation of technologies was serving us as well as we thought.\nPete tells us about the early days of React — it’s rocky community reception, Facebook’s struggle to create meaningful open source, and betting big on CommonJS and a little-known bundler named Webpack.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 25758,
+  "outputTokens": 2590,
+  "usd": 0.1548,
+  "basis": "observed (47 runs)"
+ },
+ "usage": {
+  "input": 36610,
+  "output": 2362,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1937,
+ "runMs": 40136,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "227b7f1a-d5e2-4381-a92f-654b12aca995",
+   "ms": 8126,
+   "usage": {
+    "input": 8361,
+    "output": 552,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 4
+  },
+  {
+   "chunk": 1,
+   "requestId": "f73b653e-b2c4-4454-a01d-53d64f099cff",
+   "ms": 5143,
+   "usage": {
+    "input": 8500,
+    "output": 316,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "ec2cc7e7-951e-4ddd-82ea-ed36981ca217",
+   "ms": 4582,
+   "usage": {
+    "input": 8439,
+    "output": 265,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "10eda752-e8aa-4224-b562-6338ef060499",
+   "ms": 10150,
+   "usage": {
+    "input": 8522,
+    "output": 766,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "9ac50804-dc23-417e-942c-fd9a449fbef1",
+   "ms": 6728,
+   "usage": {
+    "input": 2788,
+    "output": 463,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 157,
+   "ms": 2593690,
+   "speaker": "Pete Hunt",
+   "old": "Ben Neumann,",
+   "new": "Ben Newman,",
+   "source": "model-knowledge",
+   "reason": "Ben Newman is the Facebook engineer who went to Meteor and then Apollo.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 21,
+   "replaced": [
+    "Ben",
+    "Neumann,"
+   ],
+   "tokens": [
+    "Ben",
+    "Newman,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. So here's another small world thing. Um, one of the other engineers on the Instagram team uh was this guy Ben Neumann, who now works on- who then eventually left Facebook, went to work at Meteor, now works on Apollo. So, and and actually, like, the the first bundler was- I had written a hacky Python script to take the modules out of Facebook like run a bunch of regular expressions, turn them into CommonJS modules, and then concatenate them into like JavaScript bundles and then host them on uh on Instagram.com. And then Ben came in and and started like introducing— um I think he introduced RequireJS or something like that, um and and started kind of like, you know, taking this previously hacky like Python script and making uh making it better. And then eventually Um, once the team grew a little bit, we we moved it over to webpack, uh and then a lot of our bundling problems just kind of went away, which was which was cool. But yeah, I mean, like we built— Instagram.com was the first single-page app. And so before that, things like client-side routing, you know, that was that was new territory. Global state, which previously um was delegated to a legacy system at Facebook.",
+   "overCorrection": {
+    "oldWords": [
+     "Neumann,"
+    ],
+    "newWords": [
+     "Newman,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 159,
+   "ms": 2697080,
+   "speaker": "Pete Hunt",
+   "old": "Page.js,",
+   "new": "page.js,",
+   "source": "notes",
+   "reason": "The episode notes spell the router library as page.js.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 102,
+   "replaced": [
+    "Page.js,"
+   ],
+   "tokens": [
+    "page.js,"
+   ],
+   "segmentBefore": "you know, how how would you do that in a React-first kind of environment? And um actually, what we did was we said, okay, we're gonna have our models in Backbone, and then we're gonna have our components subscribe to the the Backbone models. And it actually kind of worked for a while, uh but eventually we just realized, hey, we don't really need these Backbone models. Let's just kind of hoist the state into the root component. We're gonna have one component, like, per page. Um we're gonna have a little client-side- what was it that we used? Like, we used Page.js, maybe?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 219,
+   "ms": 3400637,
+   "speaker": "Pete Hunt",
+   "old": "@floydafone",
+   "new": "@floydophone",
+   "source": "model-knowledge",
+   "reason": "Pete Hunt's Twitter handle is @floydophone.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "@floydafone"
+   ],
+   "tokens": [
+    "@floydophone"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, sure. I'm uh @floydafone um on Twitter and uh floydafone@gmail.com.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 224,
+   "ms": 3416646,
+   "speaker": "chantastic",
+   "old": "with Chantastic and",
+   "new": "with chantastic and",
+   "source": "seed",
+   "reason": "Host name is styled lowercase per seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "with",
+    "Chantastic",
+    "and"
+   ],
+   "tokens": [
+    "with",
+    "chantastic",
+    "and"
+   ],
+   "segmentBefore": "This has been episode 96 of React Podcast with Chantastic and Pete Hunt. Find the people and projects mentioned in this episode at reactpodcast.com/96. Thanks to our sponsor, Infinite Red. They're ready to come alongside you to help fix and finish that app you've been dreaming of and build it with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 tickets to Chain React Conf in 2023, 2021 and a beautiful, functional app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 224,
+   "ms": 3485239,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "Host name is styled lowercase per seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 194,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 96 of React Podcast with chantastic and Pete Hunt. Find the people and projects mentioned in this episode at reactpodcast.com/96. Thanks to our sponsor, Infinite Red. They're ready to come alongside you to help fix and finish that app you've been dreaming of and build it with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 tickets to Chain React Conf in 2023, 2021 and a beautiful, functional app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 165,
+   "ms": 2783468,
+   "speaker": "Pete Hunt",
+   "old": "to-do MVC,",
+   "new": "TodoMVC,",
+   "source": "model-knowledge",
+   "reason": "Rejoins the split name of the TodoMVC example app project.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 3,
+   "segment": 219,
+   "ms": 3399790,
+   "speaker": "Pete Hunt",
+   "old": "floydafone@gmail.com.",
+   "new": "floydophone@gmail.com.",
+   "source": "model-knowledge",
+   "reason": "The email address uses the same handle, floydophone.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "841b279615",
+   "segment": 8,
+   "ms": 165980,
+   "time": "00:02:45",
+   "speaker": "chantastic",
+   "words": "Tomo",
+   "note": "Likely 'Tom Occhino' (seed term), but replacing one token with two words is not allowed. Please check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1b2e535f0d",
+   "segment": 11,
+   "ms": 261279,
+   "time": "00:04:21",
+   "speaker": "Pete Hunt",
+   "words": "Michael Loomis,",
+   "note": "Low-confidence name for the Instagram designer who made the React logo. Please check the spelling against the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fe3f10a889",
+   "segment": 15,
+   "ms": 315380,
+   "time": "00:05:15",
+   "speaker": "Pete Hunt",
+   "words": "Tim Young",
+   "note": "Name not in the seeds or notes. Please check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9ab078f681",
+   "segment": 0,
+   "ms": 58435,
+   "time": "00:00:58",
+   "speaker": "chantastic",
+   "words": "for the If",
+   "note": "The sentence seems to be missing words before 'If'. This may be a recognition gap.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0d7c912991",
+   "segment": 88,
+   "ms": 1357024,
+   "time": "00:22:37",
+   "speaker": "chantastic",
+   "words": "take well",
+   "note": "Low-confidence opening words; the intended phrasing is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e8e4d8ad08",
+   "segment": 89,
+   "ms": 1361956,
+   "time": "00:22:41",
+   "speaker": "Pete Hunt",
+   "words": "fighting Google for Google+",
+   "note": "The phrasing is odd and may be misheard; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c16803647d",
+   "segment": 131,
+   "ms": 2278857,
+   "time": "00:37:58",
+   "speaker": "Pete Hunt",
+   "words": "Jonas Gephart",
+   "note": "Name of an Instagram engineer; not in the seeds or notes, so the spelling can't be verified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0cc017267e",
+   "segment": 131,
+   "ms": 2264830,
+   "time": "00:37:44",
+   "speaker": "Pete Hunt",
+   "words": "Nick Thompson",
+   "note": "Name of an Instagram engineer; not in the seeds or notes, so the spelling can't be verified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "06addda57c",
+   "segment": 219,
+   "ms": 3403172,
+   "time": "00:56:43",
+   "speaker": "Pete Hunt",
+   "words": "floydafone@gmail.com.",
+   "note": "Confirm the spelling of the email address. It is likely floydophone, matching his Twitter handle.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c736aaad98",
+   "segment": 224,
+   "ms": 3441652,
+   "time": "00:57:21",
+   "speaker": "chantastic",
+   "words": "2 tickets to Chain React Conf in 2023, 2021 and",
+   "note": "The years are garbled and 'and' is low-confidence; check what the sponsor read actually says.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "326f2702c3",
+   "segment": 224,
+   "ms": 3472580,
+   "time": "00:57:52",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name isn't in the seeds or notes; verify the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:09:13.568Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

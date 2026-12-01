@@ -1,0 +1,617 @@
+{
+ "stage": "B",
+ "slug": "98",
+ "version": 1,
+ "stageA": {
+  "providerId": "2db1a965-105a-468f-99ae-83d62e4f9682",
+  "fingerprint": "9a6d19af1be2664e631eccac2a612361efc728cf14b90feb2a98e22c798f8c08",
+  "r2": "reactpodcast/transcripts/versions/98/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "e0ffe287bbb0b0ff2bfa49d0e72ed21e252edbf2eefe11cf229d1a2860ebbb81",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Joel Hooks",
+  "30x500",
+  "Amy Hoy",
+  "Alex Hillman",
+  "Brennan Dunn",
+  "Nathan Barry",
+  "Patrick McKenzie",
+  "AngularJS",
+  "BaconBiz",
+  "BaconBizConf 2013 Sketchnotes",
+  "John Lindquist",
+  "Rails Tutorial",
+  "Devise",
+  "Chad Pytel",
+  "JFDI",
+  "Wes Bos",
+  "Chris Biscardi",
+  "Kent C. Dodds",
+  "Vojta Holik",
+  "Egghead Swag Store",
+  "Egghead Knit Beanie",
+  "Sean Larkin",
+  "ConvertKit",
+  "Tiago Forte",
+  "Roam Research",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 98: Joel Hooks on Building egghead.io\n\nEpisode notes:\nJoel Hooks shares the story of egghead.io .\nJoel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss...\nFeaturing\nJoel Hooks — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nRich Dad Poor Dad\nAdobe Flash\nSo Good They Can’t Ignore You book by Cal Newport\nMichael Jordan takes final shots at Hall of Fame induction\n30x500 product framework by Amy Hoy and Alex Hillman\nBrennan Dunn\nNathan Barry\nPatrick McKenzie\nIntroduction to Robotlegs by Joel\nAngularJS — Superheroic JavaScript MVW Framework\nBaconBiz\nBaconBizConf 2013 Sketchnotes by Joel\nBrennan Dunn’s Consultancy Masterclass Sketchnotes by Joel\nJohn Lindquist\nRails Tutorial\nDevise — Flexible authentication solution for Rails with Warden\nEgghead Instructors\nStumbling on Happiness book by Daniel Gilbert\nChad Pytel — thoughtbot CEO\nJFDI on Urbn Dictionary — “Just fucking do it”\nHow I increased conversion 2.4x with better copywriting article by Amy Hoy on the Pain, Dream, Fix writing framework\nWes Bos as a Service tweet by Wes Bos\nChris Biscardi\nKent C. Dodds\nVojta Holik\nEgghead Swag Store Party Corgi Tank Top\nEgghead Knit Beanie\nSean Larkin\nConvertKit — Connect with your audience. Make a living doing work you love\nJust JavaScript — A course by Dan Abramov and Maggie Appleton\nBuilding a Second Brain by Tiago Forte\nRoam Research\nMy blog is a digital garden, not a blog on joelhooks.com\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nJoel Hooks shares the story of egghead.io.\nJoel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 28896,
+  "outputTokens": 2883,
+  "usd": 0.1732,
+  "basis": "observed (45 runs)"
+ },
+ "usage": {
+  "input": 40528,
+  "output": 3032,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2228,
+ "runMs": 48635,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "b458c90b-320a-4e7b-9382-d342df8145b5",
+   "ms": 8052,
+   "usage": {
+    "input": 8370,
+    "output": 501,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "ec6eaac3-5238-41fc-89c3-fb63184ef556",
+   "ms": 13642,
+   "usage": {
+    "input": 9918,
+    "output": 1082,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 8,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "04cdc640-35e0-4db2-8e9f-c63fb2829ca7",
+   "ms": 6700,
+   "usage": {
+    "input": 8025,
+    "output": 435,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "4628edc9-008b-46e7-ae58-fae034a8e623",
+   "ms": 7762,
+   "usage": {
+    "input": 10512,
+    "output": 551,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "2716f93f-babd-41dc-add4-c54c85701b31",
+   "ms": 6713,
+   "usage": {
+    "input": 3703,
+    "output": 463,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 20,
+   "ms": 678590,
+   "speaker": "chantastic",
+   "old": "Michael Jackson's",
+   "new": "Michael Jordan's",
+   "source": "notes",
+   "reason": "The episode notes link Michael Jordan's Hall of Fame induction speech, and the varsity-team grudge story is Jordan's.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 59,
+   "replaced": [
+    "Michael",
+    "Jackson's"
+   ],
+   "tokens": [
+    "Michael",
+    "Jordan's"
+   ],
+   "segmentBefore": "Like I mean, we're always a little bit of a pain in the ass. Yeah. Yeah. I was reading— I can't remember which book it was, but I think it was maybe one of the Kyle— uh sorry, Cal Newport books. But he was talking about like just the power of grudges. And I think he was using like Michael Jackson's Hall of Fame uh or uh induction speech as, as kind of a lens into this, how, yeah, like he had like grudges just going back to like, I mean, like not making the, you know, varsity team as like a sophomore or something like that. And, um, it's just amazing, like just how, you know, through his whole career, he like- that, that was like the driving force to like kind of push him harder.",
+   "overCorrection": {
+    "oldWords": [
+     "Jackson's"
+    ],
+    "newWords": [
+     "Jordan's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 23,
+   "ms": 954637,
+   "speaker": "Joel Hooks",
+   "old": "Robot Legs.",
+   "new": "Robotlegs.",
+   "source": "notes",
+   "reason": "The ActionScript framework is Robotlegs, per the notes; the recogniser split the name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 582,
+   "replaced": [
+    "Robot",
+    "Legs."
+   ],
+   "tokens": [
+    "Robotlegs."
+   ],
+   "segmentBefore": "Well, and and it's like all those things, all that time I've spent studying, all that learning that I've done, all that education that I've I've got since I, you know, in school, after school, um you know, like since you know, like, like all of that is- it's mine, right? Like, yeah, that is mine. You can't take that away from me. Um, I, I've earned that, and, and I get to use it in, in ways that, that benefit me and others and that sort of thing, which is, you know, like, it's about- like, education is so powerful, um, and, and like, the acquisition of knowledge, uh, is something that, you know, like, and that ultimately is why Egghead makes like a good business, right? Like, and, you know, I've learned to program I'm just kind of like dialing it back to, you know, like, where does Egghead come into this? Um, so I I worked as a programmer for for a few years. I got a job, um, I got a couple book deals. I was a Flash programmer. Um, Adobe killed Flash. Uh, some say Steve did, but, um, it was really like, it was the time, like, the the web is a platform. I still miss Flash. It actually still probably like that sort of virtual machine probably still has, uh, like, like a a place. But, you know, if we didn't rip the band-aid off, then you know we'd be languishing with with kind of platformy wars even beyond the browser stuff. So like in hindsight, you know, that decision in November of 2011 was it was a smart one um by by Adobe, and their stock has done great since then. Yeah, they're doing fine. Yeah, like like as a company, it made business decision, it was it was fantastic. But then I was like, I spent all this time and I was taking this uh class called 30x500 from Amy Hoy. Amy Hoy and Alex Hillman, that's wonderful and I recommend. It's kind of a um uh like a bootstrap entrepreneur course that that teaches you kind of like how to build a business incrementally over time in a very sane and and calm fashion. Um and I was talking like Brennan Dunn was a big inspiration and Nathan Barry and uh Patrick McKenzie, also known as patio11 on the internets, was a a big influence of mine. And I'm reading all these other sources from, you know, like taking all the theory that I had got from um, you know, like, like my, my previous study in economics and business and, and kind of raw marketing books, um, and, and seeing it applied in a way that really resonated with me personally, like with my values, um, how I like to approach things. Like, I don't like- I don't really like hustle culture. I don't like, like, manipulative marketing, marketing kind of stuff. I want to, like, help people and do it in a way that I can feel good about. And at the end of the day, um, I want, you know, like, like, to look back at my day and go, oh, we helped some people and, and you know, we we get to eat and and, you know, that's great. So, um, that was kind of, you know, like I was trying to figure out what I was gonna do and I was writing like, uh, I was into Robot Legs. It was an ActionScript 3 framework.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 1273938,
+   "speaker": "Joel Hooks",
+   "old": "Robot Legs framework",
+   "new": "Robotlegs framework",
+   "source": "notes",
+   "reason": "The framework is named Robotlegs, per the notes; the recogniser split the name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 31,
+   "replaced": [
+    "Robot",
+    "Legs",
+    "framework"
+   ],
+   "tokens": [
+    "Robotlegs",
+    "framework"
+   ],
+   "segmentBefore": "Yeah. Yeah, he was, he was definitely— and John and I had, uh you know, we were friends before that and and from the internet and the conferences and and uh Robot Legs framework and that sort of thing. So we, we, you know, like and he was making cool videos at that time too. But like he had, you know, I think it was 50 or so Angular 1 videos and and like Egghead.io existed at the time. Like you go to the website, but it was, it was literally just like the, the feed from the YouTube API, um, because all the videos were just on YouTube and and there was a donation button and that sort of thing. So you could go and and give Jon donations and and pull them in. And it took like quite a bit of convincing because like, oh, I heard YouTube's gonna let us monetize and, you know, I might just do that. And I'm like, man, just, just let me try, Jon. Like, let me, let me give this a try and I'll I'll see what I can do. Um, and and finally I I convinced him uh just to take the first first next step, I suppose. Uh, and, and we did that and, uh, packaged those 50 videos and sold them. Um, I think it was $50, and, and they- people actually bought them. So we used his, his donate- donors list and sent it out there. I remember, uh, Derek Sivers, um, who is like one of my, like, uh, just a virtual mentors. He's- oh yeah, somebody I really respect. Yeah, like, like hero level. CD Baby. Um, and then his blog continues to be amazing. Uh, but like He was in the list and and actually like bought the packet, right? We're selling them for $50 on Gumroad and and Derek bought one and I was just like, what? Uh couldn't couldn't believe it. You know, he's like, oh, I've I've loved these videos for a long time. And and that's how Derek is. He's still building stuff and and he's just a a really nice guy. And um we made like $6,000 and I was like, John, like, it's an idea. Um took a Rails tutorial, uh Rails app. It's still a tutorial that's it's pretty great uh because Rails hasn't changed a whole lot uh in the last 6 years. Um it's still a great tool. Uh and did this tutorial to build a subscription site that hooks up to Stripe with Devise user authentication. Uh spent 2 weeks building the site and launched, um and we started selling subscriptions to a pro product that we didn't have at the time, uh but we had a lot of goodwill. Um we had an audience and a lot of goodwill. And that's like, that's the core of 30x500. Like what Amy Hoy and and Alex Hillman will tell you is that Like, like if you build an audience, if you build a community, if you give people, you know, you give people um value and you you you deliver this, this, this just stream of free value. When you turn around and say like, hey, and I'm also selling this, like you'd be surprised about how many people will be like, oh yeah, I love the value they provide. I can afford that. I'm gonna go ahead and give you money too. One, out of appreciation and then also in exchange for for additional added value to that.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 29,
+   "ms": 1187922,
+   "speaker": "Joel Hooks",
+   "old": "Brendan Dunn",
+   "new": "Brennan Dunn",
+   "source": "seed",
+   "reason": "The consultancy masterclass was by Brennan Dunn, per the seed list.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 376,
+   "replaced": [
+    "Brendan",
+    "Dunn"
+   ],
+   "tokens": [
+    "Brennan",
+    "Dunn"
+   ],
+   "segmentBefore": "Yeah, it was, you know, Misko uh and because he started that in like 20- you know, 2009, I think is when he started like pushing it out there. And, um, you know, it was, it was good. And, and, you know, like in a lot of ways, like Angular 1 uh is still kind of interesting. I think the the world's moved on from, from that. There's a big part of the world that has not moved on from that particular uh- Big part. Yeah, there's a lot of Angular 1 code still in production. But, you know, so I did that and I'm like, I spent a year like deep into Angular working on on large-scale projects for like large telecoms and and that sort of thing and and doing like the the uh technical architect uh role. Um I don't think that term is used very much anymore either. Architect kind of went out of favor uh because it brings— it conjures uh visions of design patterns, which nobody likes anymore. Um they still use them. They just don't like to talk about them or or name them anymore. Um So I did that for like a year and and finally, you know, I kind of shook it all off and figured, okay, well, um, there was a a great conference that Amy Hoy uh and Alex Hillman uh threw around the 30x500 community called BaconBiz. Uh and that uh I went to the first one and it was like a— it was an epiphany moment for me. Um if you search BaconBiz Sketchnotes, I actually took a bunch of sketchnotes off of the thing and it was like uh something clicked for me and I took that. And then Brennan Dunn had a consultancy masterclass and I took those like back to back within weeks of each other. Uh, and, and the result was I, I got out of both of those and I was like, I need to sell products. So I actually sold my, my sketchnotes for both of those, like the conference and the classes. Like I put 'em online and sold 'em for like $10 or whatever. Uh, and, uh, I made a few hundred off of the Brendan Dunn sketchnotes and, and, you know, maybe $80 off of the, the BaconBiz ones. But it was like, I was like, you know what, I'm gonna stop messing around. I'm gonna sell something online. I'm gonna like take something that I made and sell it.",
+   "overCorrection": {
+    "oldWords": [
+     "Brendan"
+    ],
+    "newWords": [
+     "Brennan"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 28,
+   "ms": 1082860,
+   "speaker": "chantastic",
+   "old": "Sprout Core,",
+   "new": "SproutCore,",
+   "source": "model-knowledge",
+   "reason": "The JavaScript framework that preceded Ember is named SproutCore.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 48,
+   "replaced": [
+    "Sprout",
+    "Core,"
+   ],
+   "tokens": [
+    "SproutCore,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I feel like that's like around the time that I started getting into Angular too, or Angular as well. It was like right around- yeah, it was like kind of Ember had like a like a little bit of legs. They had like pulled away from- was it Sprout Core, I think, was like right before it. But like, you know, I really liked the vision at the time of Angular, this kind of like augmented HTML.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 1296702,
+   "speaker": "Joel Hooks",
+   "old": "give Jon donations",
+   "new": "give John donations",
+   "source": "seed",
+   "reason": "This refers to John Lindquist; the spelling should match the rest of the transcript.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 126,
+   "replaced": [
+    "give",
+    "Jon",
+    "donations"
+   ],
+   "tokens": [
+    "give",
+    "John",
+    "donations"
+   ],
+   "segmentBefore": "Yeah. Yeah, he was, he was definitely— and John and I had, uh you know, we were friends before that and and from the internet and the conferences and and uh Robotlegs framework and that sort of thing. So we, we, you know, like and he was making cool videos at that time too. But like he had, you know, I think it was 50 or so Angular 1 videos and and like Egghead.io existed at the time. Like you go to the website, but it was, it was literally just like the, the feed from the YouTube API, um, because all the videos were just on YouTube and and there was a donation button and that sort of thing. So you could go and and give Jon donations and and pull them in. And it took like quite a bit of convincing because like, oh, I heard YouTube's gonna let us monetize and, you know, I might just do that. And I'm like, man, just, just let me try, Jon. Like, let me, let me give this a try and I'll I'll see what I can do. Um, and and finally I I convinced him uh just to take the first first next step, I suppose. Uh, and, and we did that and, uh, packaged those 50 videos and sold them. Um, I think it was $50, and, and they- people actually bought them. So we used his, his donate- donors list and sent it out there. I remember, uh, Derek Sivers, um, who is like one of my, like, uh, just a virtual mentors. He's- oh yeah, somebody I really respect. Yeah, like, like hero level. CD Baby. Um, and then his blog continues to be amazing. Uh, but like He was in the list and and actually like bought the packet, right? We're selling them for $50 on Gumroad and and Derek bought one and I was just like, what? Uh couldn't couldn't believe it. You know, he's like, oh, I've I've loved these videos for a long time. And and that's how Derek is. He's still building stuff and and he's just a a really nice guy. And um we made like $6,000 and I was like, John, like, it's an idea. Um took a Rails tutorial, uh Rails app. It's still a tutorial that's it's pretty great uh because Rails hasn't changed a whole lot uh in the last 6 years. Um it's still a great tool. Uh and did this tutorial to build a subscription site that hooks up to Stripe with Devise user authentication. Uh spent 2 weeks building the site and launched, um and we started selling subscriptions to a pro product that we didn't have at the time, uh but we had a lot of goodwill. Um we had an audience and a lot of goodwill. And that's like, that's the core of 30x500. Like what Amy Hoy and and Alex Hillman will tell you is that Like, like if you build an audience, if you build a community, if you give people, you know, you give people um value and you you you deliver this, this, this just stream of free value. When you turn around and say like, hey, and I'm also selling this, like you'd be surprised about how many people will be like, oh yeah, I love the value they provide. I can afford that. I'm gonna go ahead and give you money too. One, out of appreciation and then also in exchange for for additional added value to that.",
+   "overCorrection": {
+    "oldWords": [
+     "Jon"
+    ],
+    "newWords": [
+     "John"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 1305756,
+   "speaker": "Joel Hooks",
+   "old": "try, Jon.",
+   "new": "try, John.",
+   "source": "seed",
+   "reason": "This refers to John Lindquist; the spelling should match the rest of the transcript.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 169,
+   "replaced": [
+    "try,",
+    "Jon."
+   ],
+   "tokens": [
+    "try,",
+    "John."
+   ],
+   "segmentBefore": "Yeah. Yeah, he was, he was definitely— and John and I had, uh you know, we were friends before that and and from the internet and the conferences and and uh Robotlegs framework and that sort of thing. So we, we, you know, like and he was making cool videos at that time too. But like he had, you know, I think it was 50 or so Angular 1 videos and and like Egghead.io existed at the time. Like you go to the website, but it was, it was literally just like the, the feed from the YouTube API, um, because all the videos were just on YouTube and and there was a donation button and that sort of thing. So you could go and and give John donations and and pull them in. And it took like quite a bit of convincing because like, oh, I heard YouTube's gonna let us monetize and, you know, I might just do that. And I'm like, man, just, just let me try, Jon. Like, let me, let me give this a try and I'll I'll see what I can do. Um, and and finally I I convinced him uh just to take the first first next step, I suppose. Uh, and, and we did that and, uh, packaged those 50 videos and sold them. Um, I think it was $50, and, and they- people actually bought them. So we used his, his donate- donors list and sent it out there. I remember, uh, Derek Sivers, um, who is like one of my, like, uh, just a virtual mentors. He's- oh yeah, somebody I really respect. Yeah, like, like hero level. CD Baby. Um, and then his blog continues to be amazing. Uh, but like He was in the list and and actually like bought the packet, right? We're selling them for $50 on Gumroad and and Derek bought one and I was just like, what? Uh couldn't couldn't believe it. You know, he's like, oh, I've I've loved these videos for a long time. And and that's how Derek is. He's still building stuff and and he's just a a really nice guy. And um we made like $6,000 and I was like, John, like, it's an idea. Um took a Rails tutorial, uh Rails app. It's still a tutorial that's it's pretty great uh because Rails hasn't changed a whole lot uh in the last 6 years. Um it's still a great tool. Uh and did this tutorial to build a subscription site that hooks up to Stripe with Devise user authentication. Uh spent 2 weeks building the site and launched, um and we started selling subscriptions to a pro product that we didn't have at the time, uh but we had a lot of goodwill. Um we had an audience and a lot of goodwill. And that's like, that's the core of 30x500. Like what Amy Hoy and and Alex Hillman will tell you is that Like, like if you build an audience, if you build a community, if you give people, you know, you give people um value and you you you deliver this, this, this just stream of free value. When you turn around and say like, hey, and I'm also selling this, like you'd be surprised about how many people will be like, oh yeah, I love the value they provide. I can afford that. I'm gonna go ahead and give you money too. One, out of appreciation and then also in exchange for for additional added value to that.",
+   "overCorrection": {
+    "oldWords": [
+     "Jon."
+    ],
+    "newWords": [
+     "John."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 37,
+   "ms": 1500780,
+   "speaker": "Joel Hooks",
+   "old": "did RailsCast,",
+   "new": "did RailsCasts,",
+   "source": "model-knowledge",
+   "reason": "Ryan Bates' screencast series is named RailsCasts.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 150,
+   "replaced": [
+    "did",
+    "RailsCast,"
+   ],
+   "tokens": [
+    "did",
+    "RailsCasts,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "No, like the value of it is, is huge. But like, like you can still see it, like the, the code, you know, like the, the way code uh exponentially evolves around early ideas. Yep. Um, so a lot of that still lives. But, uh, so, but, you know, like it is what it is. But, you know, we we did that and and then I'm like, well, I love John and and the last thing I want to do to John Lindquist is is like burn him out. Like, hey, John, you have to make a video every single week. No breaks. Every single week. We've promised one video every week. And you can you can sustain that. Like anybody can sustain that for a period of time. But at the end of the day, um, you know, like one of our bigger inspirations was Ryan Bates, uh who did RailsCast, and and Egghead is is largely modeled after what what Ryan did with with RailsCast, but Ryan at that time was gone. Like he left the internet and just stopped making it and was like, I can't do it. And I've talked to Ryan since then. We've, we've, we've chatted a little bit and it was just, you know, like he didn't want to be the face of that organization. It was just a lot of pressure and a lot of things. He wanted to just go back to writing software and, and like, that's totally understandable and you burn out. So like my first, like, big initiative in Egghead was like, well, We're gonna bring other instructors in here. And that way, when John's not feeling it, we still are able to provide value. So I was able to like tap my my general network and and start getting, you know, some, some friends to come contribute. And I was like, I promise there'll be money in it for you. And there was a lot of that at the beginning, right? I promise that there'll be something down the road. And that, you know, like that has a lot to do with like goodwill and building up.",
+   "overCorrection": {
+    "oldWords": [
+     "RailsCast,"
+    ],
+    "newWords": [
+     "RailsCasts,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 37,
+   "ms": 1505210,
+   "speaker": "Joel Hooks",
+   "old": "with RailsCast,",
+   "new": "with RailsCasts,",
+   "source": "model-knowledge",
+   "reason": "Ryan Bates' screencast series is named RailsCasts.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 165,
+   "replaced": [
+    "with",
+    "RailsCast,"
+   ],
+   "tokens": [
+    "with",
+    "RailsCasts,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "No, like the value of it is, is huge. But like, like you can still see it, like the, the code, you know, like the, the way code uh exponentially evolves around early ideas. Yep. Um, so a lot of that still lives. But, uh, so, but, you know, like it is what it is. But, you know, we we did that and and then I'm like, well, I love John and and the last thing I want to do to John Lindquist is is like burn him out. Like, hey, John, you have to make a video every single week. No breaks. Every single week. We've promised one video every week. And you can you can sustain that. Like anybody can sustain that for a period of time. But at the end of the day, um, you know, like one of our bigger inspirations was Ryan Bates, uh who did RailsCasts, and and Egghead is is largely modeled after what what Ryan did with with RailsCast, but Ryan at that time was gone. Like he left the internet and just stopped making it and was like, I can't do it. And I've talked to Ryan since then. We've, we've, we've chatted a little bit and it was just, you know, like he didn't want to be the face of that organization. It was just a lot of pressure and a lot of things. He wanted to just go back to writing software and, and like, that's totally understandable and you burn out. So like my first, like, big initiative in Egghead was like, well, We're gonna bring other instructors in here. And that way, when John's not feeling it, we still are able to provide value. So I was able to like tap my my general network and and start getting, you know, some, some friends to come contribute. And I was like, I promise there'll be money in it for you. And there was a lot of that at the beginning, right? I promise that there'll be something down the road. And that, you know, like that has a lot to do with like goodwill and building up.",
+   "overCorrection": {
+    "oldWords": [
+     "RailsCast,"
+    ],
+    "newWords": [
+     "RailsCasts,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 61,
+   "ms": 2767534,
+   "speaker": "Joel Hooks",
+   "old": "robot legs",
+   "new": "Robotlegs",
+   "source": "notes",
+   "reason": "Robotlegs is the framework Joel wrote about, split by the recogniser.",
+   "confidence": 0.88,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 121,
+   "replaced": [
+    "robot",
+    "legs"
+   ],
+   "tokens": [
+    "Robotlegs"
+   ],
+   "segmentBefore": "Yeah. I mean, I mean, you know, and and when I say entrepreneurship isn't for everybody, I don't mean, you know, like that isn't necessarily meant to discourage. It's just that it's just a fact. And if you would like to explore or entrepreneurship, I think open source is actually a pretty good place to kind of dive into a lot of the the layers of what it takes to run a business, right? Because I think all of those, like like like the tasks that you describe in terms of marketing and and support and all that kind of kind of rolls into open source. And that's where I got my start, like honestly, like starting out when I mentioned robot legs earlier, it was very much a— um there was not a lot of money in it until you get into like knowledge products. Um so there's there you know like that's a pretty good line for it. But with Um, what we do and and what Egghead is about is, uh, I was I was sitting down and and uh talking to to Sean Larkin, um, at at a uh React rally a few years ago. And and Sean is is an awesome guy, a lot of energy, uh really, really helpful person. Uh and you know, I was trying to— you know, he was doing webpack and he's kind of— at the time he was like, anytime webpack was mentioned anywhere, it was like an alarm bell, like the bat signal had gone off. And Sean was there, he's in the thread, he was there, he was answering a question. And being helpful, and I wanted him to do webpack stuff. Um, and we're talking and he's like, yeah, I don't know, man. I'm like, what's what's the problem? He's like, you know, I really want to make that Wes Bos money. I don't want, you know, I don't want to take, you know, I don't want to split that. I don't want to make anybody else's money. And I was like, all right, you know, I can I can respect that, right? Like, I'm trying to figure out how do you get to yes from there? And then there's like people like like Kent, uh, Kent C. Dodds, who's been an amazing partner and friend for for years. We, you know, like right out of college, he started uh making videos on Egghead and we've worked together forever. But, you know, he's got 100,000 followers on Twitter. He He, you know, he is a force to be reckoned with. And where's that, like, he wants to make Wes Bos money too, right? Like, so what is the outlet? But at the same time, do you want to do all the work that it takes? Do people realize what Wes actually does? Like what his day-to-day is? It's a lot of work and and he's done a lot of work and he probably gets to enjoy the fruits of that labor, but it is a lot of work and and there's a lot that goes into it and there's a lot of, you know, economics and marketing and and business and copywriting and customer support. And production and infrastructure and delivery. Um, it is, it's, there's a lot that goes into it. And I encourage anybody that wants to, to go ahead and do that. Like if if platform building is something that, you know, you you feel like you strongly need to do in your life and and wanna learn more about, uh and have a good half a decade to do it, uh tear it up. Um, but as, so I I told my friend Nathan Barry who runs ConvertKit, I said, uh hey, we're gonna build our own email infrastructure. We're gonna be our own email service provider. Nathan's a friend. He deadpanned, looked me in the eyes, and all he said to me was, \"Good luck.\" He was busy. I was at his conference, you know, and that's all he said. And he turned and started talking to somebody else. And I was just like, \"Damn, Nathan.\" Like, that just eviscerated me. And and I did and actually tried, and I tried to build my own email infrastructure. And we have a kind of a half-assed one that we built. It's really hard. Um, but, you know, some people just don't want to do that. Like Kent and I work really well together. We've worked for a long time. He trusts me and I I take I try to take care of as much of it as possible so he can focus on on doing the thing and really serving his clients uh to the best of his ability. And and it's um you know it's a true partnership. Uh we built a really nice uh thing together. We keep increasing that. Epic React is coming out and it's it's amazing. It's like a year and a half of work and and um you know like a dozen live workshops and and so much effort got into making this thing really truly special. And and it'd be hard for him to be able to focus on that and quit his job and do all the other stuff if if I wasn't- me and my team weren't behind him, you know, like just just working the line and making sure everything is is set and straight so he he can focus on what's really, truly important to him and and to the people that are learning from him.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 61,
+   "ms": 2785590,
+   "speaker": "Joel Hooks",
+   "old": "React rally",
+   "new": "React Rally",
+   "source": "model-knowledge",
+   "reason": "React Rally is the conference name.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 192,
+   "replaced": [
+    "React",
+    "rally"
+   ],
+   "tokens": [
+    "React",
+    "Rally"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. I mean, I mean, you know, and and when I say entrepreneurship isn't for everybody, I don't mean, you know, like that isn't necessarily meant to discourage. It's just that it's just a fact. And if you would like to explore or entrepreneurship, I think open source is actually a pretty good place to kind of dive into a lot of the the layers of what it takes to run a business, right? Because I think all of those, like like like the tasks that you describe in terms of marketing and and support and all that kind of kind of rolls into open source. And that's where I got my start, like honestly, like starting out when I mentioned Robotlegs earlier, it was very much a— um there was not a lot of money in it until you get into like knowledge products. Um so there's there you know like that's a pretty good line for it. But with Um, what we do and and what Egghead is about is, uh, I was I was sitting down and and uh talking to to Sean Larkin, um, at at a uh React rally a few years ago. And and Sean is is an awesome guy, a lot of energy, uh really, really helpful person. Uh and you know, I was trying to— you know, he was doing webpack and he's kind of— at the time he was like, anytime webpack was mentioned anywhere, it was like an alarm bell, like the bat signal had gone off. And Sean was there, he's in the thread, he was there, he was answering a question. And being helpful, and I wanted him to do webpack stuff. Um, and we're talking and he's like, yeah, I don't know, man. I'm like, what's what's the problem? He's like, you know, I really want to make that Wes Bos money. I don't want, you know, I don't want to take, you know, I don't want to split that. I don't want to make anybody else's money. And I was like, all right, you know, I can I can respect that, right? Like, I'm trying to figure out how do you get to yes from there? And then there's like people like like Kent, uh, Kent C. Dodds, who's been an amazing partner and friend for for years. We, you know, like right out of college, he started uh making videos on Egghead and we've worked together forever. But, you know, he's got 100,000 followers on Twitter. He He, you know, he is a force to be reckoned with. And where's that, like, he wants to make Wes Bos money too, right? Like, so what is the outlet? But at the same time, do you want to do all the work that it takes? Do people realize what Wes actually does? Like what his day-to-day is? It's a lot of work and and he's done a lot of work and he probably gets to enjoy the fruits of that labor, but it is a lot of work and and there's a lot that goes into it and there's a lot of, you know, economics and marketing and and business and copywriting and customer support. And production and infrastructure and delivery. Um, it is, it's, there's a lot that goes into it. And I encourage anybody that wants to, to go ahead and do that. Like if if platform building is something that, you know, you you feel like you strongly need to do in your life and and wanna learn more about, uh and have a good half a decade to do it, uh tear it up. Um, but as, so I I told my friend Nathan Barry who runs ConvertKit, I said, uh hey, we're gonna build our own email infrastructure. We're gonna be our own email service provider. Nathan's a friend. He deadpanned, looked me in the eyes, and all he said to me was, \"Good luck.\" He was busy. I was at his conference, you know, and that's all he said. And he turned and started talking to somebody else. And I was just like, \"Damn, Nathan.\" Like, that just eviscerated me. And and I did and actually tried, and I tried to build my own email infrastructure. And we have a kind of a half-assed one that we built. It's really hard. Um, but, you know, some people just don't want to do that. Like Kent and I work really well together. We've worked for a long time. He trusts me and I I take I try to take care of as much of it as possible so he can focus on on doing the thing and really serving his clients uh to the best of his ability. And and it's um you know it's a true partnership. Uh we built a really nice uh thing together. We keep increasing that. Epic React is coming out and it's it's amazing. It's like a year and a half of work and and um you know like a dozen live workshops and and so much effort got into making this thing really truly special. And and it'd be hard for him to be able to focus on that and quit his job and do all the other stuff if if I wasn't- me and my team weren't behind him, you know, like just just working the line and making sure everything is is set and straight so he he can focus on what's really, truly important to him and and to the people that are learning from him.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 63,
+   "ms": 3099720,
+   "speaker": "Joel Hooks",
+   "old": "building a second brain",
+   "new": "Building a Second Brain",
+   "source": "notes",
+   "reason": "Course title from the notes.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 439,
+   "replaced": [
+    "building",
+    "a",
+    "second",
+    "brain"
+   ],
+   "tokens": [
+    "Building",
+    "a",
+    "Second",
+    "Brain"
+   ],
+   "segmentBefore": "So, a couple things that I'm really excited about uh that are coming up like in the in the near term is Dan Abramov's Just JavaScript, which we as a team have been working on with him. And it's a departure for us. Uh it's at justjavascript.com. And it's really a very interesting and very kind of experimental uh take on on what what what a traditional book might be in the in the modern web. And and go check that out for sure. Um, personally, uh, there's this— uh, Tiago Forte has built this built this course called Building a Second Brain. And, um, beyond anything else that I've, I've like been impacted on over the last decade, it feels like it it has the most potential upside for me long term. This idea that you take all of the knowledge, all the study, um, you're writing your notes and you're putting it into a system that you can, you can use to recall it and don't have to keep it in your brain. It plays off of David Allen's Getting Things Done. Um, I'm Roam Research dot com currently to like put everything that I learn and all my notes into it. Uh and what you end up with is this this trove, right? Like you end up with with like I look back at like the last 20 years of of all the study I've done, um and I've kept it in brain RAM and I'm I'm pretty good at that. Um most of us are, our brains are are well equipped for, you know, like at least in a uh kind of blobby, you know, like weird way, keeping everything kind of in tune to where you make progress. But when you take that and you put it in a second brain, when you take it out of your brain RAM and store it on a, you know, like a hard drive, take all your notes in a way that you can search them and interconnect them and build like a knowledge graph of everything that you studied and learned over the last decade. Like, it's an amazing- and the potential of it is just absolutely mind-boggling. I've been doing it a lot lately uh in terms of of like just areas of study and kind of organizing my own thoughts. And um it's like the exponential growth of of the knowledge and getting value out of all that time I spend studying uh has has increased a bunch from it. And and that's something I think everybody should explore, uh whether they take the building a second brain course or just kind of look into that that space. Like it's personal knowledge management is the the kind of the Google search and it's a it's a weird rabbit hole. There's a lot of uh shysters and and and weird— it's almost like like searching SEO, right? Like trying to get good at that. Like there's a lot of— it's a problem that a lot of people have. Um and like with many things, like with entrepreneurship, 30x500, any of these courses, learning to program, whatever, uh discipline and habits, uh that's at the end of the day, if you if you don't don't have good habits and the discipline to uh carry out your your habits. Um you're kind of made by your habits. So that that stuff is is is key to me.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 72,
+   "ms": 3233955,
+   "speaker": "chantastic",
+   "old": "with Chantastic and",
+   "new": "with chantastic and",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase in the seed list and notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "with",
+    "Chantastic",
+    "and"
+   ],
+   "tokens": [
+    "with",
+    "chantastic",
+    "and"
+   ],
+   "segmentBefore": "This has been episode 98 of React Podcast with Chantastic and Joel Hooks. Find the people and projects projects mentioned in this episode at reactpodcast.com/98. Thanks to our sponsor, Infinite Red. They're ready to come alongside you and help fix and finish that app that you've been dreaming of and build it with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 free tickets to Chain React in 2021, and a beautiful functional app app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikhail Delport. It was produced Produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 4,
+   "segment": 72,
+   "ms": 3301862,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase in the seed list and notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 197,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 98 of React Podcast with chantastic and Joel Hooks. Find the people and projects projects mentioned in this episode at reactpodcast.com/98. Thanks to our sponsor, Infinite Red. They're ready to come alongside you and help fix and finish that app that you've been dreaming of and build it with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 free tickets to Chain React in 2021, and a beautiful functional app app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikhail Delport. It was produced Produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 48,
+   "ms": 1932770,
+   "speaker": "chantastic",
+   "old": "Thoughtbot",
+   "new": "thoughtbot",
+   "source": "notes",
+   "reason": "The company name is styled in lowercase in the episode notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.6) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "ce8d966c1b",
+   "segment": 0,
+   "ms": 100,
+   "time": "00:00:00",
+   "speaker": "chantastic",
+   "words": "",
+   "note": "",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c16d535515",
+   "segment": 41,
+   "ms": 1706340,
+   "time": "00:28:26",
+   "speaker": "Joel Hooks",
+   "words": "collaborating on it again.",
+   "note": "Both words are low-confidence and the phrase is unclear; the speaker may have said something else.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4e14af9b04",
+   "segment": 51,
+   "ms": 1989890,
+   "time": "00:33:09",
+   "speaker": "Joel Hooks",
+   "words": "zen sort sense",
+   "note": "Possibly 'zen sort of sense'; the word 'zen' is low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "aba1948a50",
+   "segment": 67,
+   "ms": 3175780,
+   "time": "00:52:55",
+   "speaker": "Joel Hooks",
+   "words": "my name in Digital Garden",
+   "note": "Possibly 'and Digital Garden'; unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "eda63c6d40",
+   "segment": 72,
+   "ms": 3231090,
+   "time": "00:53:51",
+   "speaker": "chantastic",
+   "words": "Mikhail Delport",
+   "note": "The editor's first name is transcribed as 'Mikhail' here and as 'Mikael' in the next sentence. Neither the seeds nor the notes give the correct spelling, so check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:06:51.163Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

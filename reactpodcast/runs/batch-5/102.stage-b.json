@@ -1,0 +1,326 @@
+{
+ "stage": "B",
+ "slug": "102",
+ "version": 1,
+ "stageA": {
+  "providerId": "2305b600-35ca-4fa0-a79c-4a2750fd2251",
+  "fingerprint": "09fb7976d780cf782b79b3e9c95b19ef2e268385982927d553ba9f29e9a3f313",
+  "r2": "reactpodcast/transcripts/versions/102/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "47e4a8e93cbf45be8bd56ed4760ac84c465ad5b77d9c815a1998067719727ab5",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Eve Porcello",
+  "Alex Banks",
+  "Moon Highway",
+  "Infinite Red",
+  "TestCafe",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 102: Eve and Alex on Learning React\n\nEpisode notes:\nFeaturing\nEve Porcello — Twitter , GitHub , Website\nAlex Banks — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nLearning React, 2nd Edition\nMoon Highway - professional web development trainings\n30 Day Free Trial for O’Reilly\nGraphQL is for Everyone monthly webinars\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nTestCafe\nTestCafe is a free, open-source Node.js tool for end-to-end web testing in JavaScript or TypeScript, with no WebDriver required. testcafe.io\n\nDescription:\nEve Porcello and Alex Banks stop in to drop Learning React knowledge for noob, novice, and knowledgable React developers alike.\nWe talk about how Learning React has changed over the years, the patterns and practices that have stood the test of time, and why streaming is still the next big thing.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23636,
+  "outputTokens": 2370,
+  "usd": 0.1419,
+  "basis": "observed (41 runs)"
+ },
+ "usage": {
+  "input": 30752,
+  "output": 1713,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1573,
+ "runMs": 32652,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "85d50768-6fee-4d64-945e-bcba9f49d521",
+   "ms": 11676,
+   "usage": {
+    "input": 6630,
+    "output": 845,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 5,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "0a76501a-241f-4831-a70d-8be89a6fcc24",
+   "ms": 2553,
+   "usage": {
+    "input": 8072,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "857f5c59-4c2a-4071-a5a3-ee80c4550315",
+   "ms": 5399,
+   "usage": {
+    "input": 8041,
+    "output": 365,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "6abd9610-d315-49c4-bfef-4775f29a79d2",
+   "ms": 7258,
+   "usage": {
+    "input": 8009,
+    "output": 487,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1830,
+   "speaker": "chantastic",
+   "old": "I'm Chantastic.",
+   "new": "I'm chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "I'm",
+    "Chantastic."
+   ],
+   "tokens": [
+    "I'm",
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Eve Porcello and Alex Banks stop in to drop learning React knowledge for noob, novice, and knowledgeable React developers alike. We talk about how learning React has changed over the years, the patterns and practices that have stood the test of time, and why streaming is still the next big thing. First, thanks to Infinite Red and TestCafe for making this episode happen. Having access to developers that know React inside and out and know the direction the library is headed can take your development and team dynamics to new heights. If you don't have that, you should find it. And I recommend Infinite Red. Infinite Red has been designing, building, and shipping apps for 10 years, and they want to bring that expertise to your apps, products, and services. Infinite Red has a sweet deal right now where you You get $750 for referring a new project. Get expert help from Infinite Red by visiting reactpodcast.infinite.red. End-to-end testing doesn't have to be painful and expensive. In fact, the harder it is, the less you'll do it and the more your customers will suffer. The good news is that end-to-end testing can be quick and painless with TestCafe. TestCafe gives you everything you need to gain the confidence that your web app works as expected for every every user on every deploy. Free, open source, and simple to set up, TestCafe allows you to write tests in JavaScript or TypeScript and run them across all major browsers: Chrome, Firefox, Opera, Safari, and Microsoft Edge. Setup is actually an area where where most end-to-end testing tools struggle. It can be a real hassle to wrangle all the browser drivers needed. TestCafe doesn't require a WebDriver or any additional software. After a short install, you're ready to test. TestCafe is free, open source, so it costs you nothing to try. Install it today by visiting testcafe.io and enjoy testing. Eve and Alex, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 14283,
+   "speaker": "chantastic",
+   "old": "drop learning React",
+   "new": "drop Learning React",
+   "source": "notes",
+   "reason": "Refers to the book title Learning React.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "drop",
+    "learning",
+    "React"
+   ],
+   "tokens": [
+    "drop",
+    "Learning",
+    "React"
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. Eve Porcello and Alex Banks stop in to drop learning React knowledge for noob, novice, and knowledgeable React developers alike. We talk about how learning React has changed over the years, the patterns and practices that have stood the test of time, and why streaming is still the next big thing. First, thanks to Infinite Red and TestCafe for making this episode happen. Having access to developers that know React inside and out and know the direction the library is headed can take your development and team dynamics to new heights. If you don't have that, you should find it. And I recommend Infinite Red. Infinite Red has been designing, building, and shipping apps for 10 years, and they want to bring that expertise to your apps, products, and services. Infinite Red has a sweet deal right now where you You get $750 for referring a new project. Get expert help from Infinite Red by visiting reactpodcast.infinite.red. End-to-end testing doesn't have to be painful and expensive. In fact, the harder it is, the less you'll do it and the more your customers will suffer. The good news is that end-to-end testing can be quick and painless with TestCafe. TestCafe gives you everything you need to gain the confidence that your web app works as expected for every every user on every deploy. Free, open source, and simple to set up, TestCafe allows you to write tests in JavaScript or TypeScript and run them across all major browsers: Chrome, Firefox, Opera, Safari, and Microsoft Edge. Setup is actually an area where where most end-to-end testing tools struggle. It can be a real hassle to wrangle all the browser drivers needed. TestCafe doesn't require a WebDriver or any additional software. After a short install, you're ready to test. TestCafe is free, open source, so it costs you nothing to try. Install it today by visiting testcafe.io and enjoy testing. Eve and Alex, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 21178,
+   "speaker": "chantastic",
+   "old": "how learning React",
+   "new": "how Learning React",
+   "source": "notes",
+   "reason": "Refers to the book title Learning React.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 29,
+   "replaced": [
+    "how",
+    "learning",
+    "React"
+   ],
+   "tokens": [
+    "how",
+    "Learning",
+    "React"
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. Eve Porcello and Alex Banks stop in to drop Learning React knowledge for noob, novice, and knowledgeable React developers alike. We talk about how learning React has changed over the years, the patterns and practices that have stood the test of time, and why streaming is still the next big thing. First, thanks to Infinite Red and TestCafe for making this episode happen. Having access to developers that know React inside and out and know the direction the library is headed can take your development and team dynamics to new heights. If you don't have that, you should find it. And I recommend Infinite Red. Infinite Red has been designing, building, and shipping apps for 10 years, and they want to bring that expertise to your apps, products, and services. Infinite Red has a sweet deal right now where you You get $750 for referring a new project. Get expert help from Infinite Red by visiting reactpodcast.infinite.red. End-to-end testing doesn't have to be painful and expensive. In fact, the harder it is, the less you'll do it and the more your customers will suffer. The good news is that end-to-end testing can be quick and painless with TestCafe. TestCafe gives you everything you need to gain the confidence that your web app works as expected for every every user on every deploy. Free, open source, and simple to set up, TestCafe allows you to write tests in JavaScript or TypeScript and run them across all major browsers: Chrome, Firefox, Opera, Safari, and Microsoft Edge. Setup is actually an area where where most end-to-end testing tools struggle. It can be a real hassle to wrangle all the browser drivers needed. TestCafe doesn't require a WebDriver or any additional software. After a short install, you're ready to test. TestCafe is free, open source, so it costs you nothing to try. Install it today by visiting testcafe.io and enjoy testing. Eve and Alex, welcome to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 17,
+   "ms": 569948,
+   "speaker": "chantastic",
+   "old": "learning React?",
+   "new": "Learning React?",
+   "source": "notes",
+   "reason": "Refers to the book title Learning React.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 25,
+   "replaced": [
+    "learning",
+    "React?"
+   ],
+   "tokens": [
+    "Learning",
+    "React?"
+   ],
+   "segmentBefore": "Sometimes it can be really hard to do a book with multiple authors. Uh, so how do you manage that in, in your in in learning React? Because sometimes it's kind of hard to like have like a shifting voice. Like, what does that look like as far as the content in the book?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 452330,
+   "speaker": "Eve Porcello",
+   "old": "prettier.",
+   "new": "Prettier.",
+   "source": "model-knowledge",
+   "reason": "Prettier is the name of a code formatting tool.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 71,
+   "replaced": [
+    "prettier."
+   ],
+   "tokens": [
+    "Prettier."
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah, I feel like we had no clue what we were doing the first time around at all. The tools that we were using to uh put the book together have come a long way from version 1 to today also. So we were able to use GitHub for this latest edition. We were able to have Markdown documents that had all of the code and it was nicely formatted and prettier. Showed up on the scene to hook us up with some code formatting, which didn't exist in the first one. This was only, I guess, 3 years ago, but it really feels like- I don't know, we, we were, we were out there just building a book with like hammer and nails, like trying to chip away at something. But I feel like, yeah, the tooling around putting together a book has changed a lot, uh, for O'Reilly authors in the last 3 years. So nice, we were able to kind of really move a lot more quickly with that stuff in the most recent edition.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 99,
+   "ms": 3248763,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 260,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "Thanks for being here. This has been episode 102 of React Podcast with Eve Porcello, Alex Banks, and Chantastic. For links, visit reactpodcast.com/102. Thanks to our sponsors, Infinite Red and TestCafe. If you're looking for an intuitive, easy-to-use, and automated testing tool, give TestCafe Open Source Edition a try. It's free to use, setup is painless, and you don't have to install cumbersome web drivers for the supported browsers. Experience TestCafe today, download your copy by visiting testcafe.io, and enjoy testing. If you have a project that's gone off the rails and need expert help, get Infinite Red on your side. They've been designing, building, and shipping apps for 10 years and want to bring their expertise to your apps, products, and services. They have a deal right now where you get $750 for referring 8 new projects. Get expert help from Infinite Red at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 99,
+   "ms": 3147263,
+   "speaker": "chantastic",
+   "old": "and Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase as chantastic.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "13b26877cf",
+   "segment": 11,
+   "ms": 395456,
+   "time": "00:06:35",
+   "speaker": "Alex Banks",
+   "words": "picked picture",
+   "note": "Possibly a stutter or a misrecognition of \"picture\"; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "70eefcb6ec",
+   "segment": 59,
+   "ms": 1848990,
+   "time": "00:30:48",
+   "speaker": "Alex Banks",
+   "words": "COVID",
+   "note": "Probably 'cover' ('we kind of cover the ones that you need'), but the word is not marked low-confidence, so it is left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "76cd288709",
+   "segment": 54,
+   "ms": 1756722,
+   "time": "00:29:16",
+   "speaker": "Alex Banks",
+   "words": "what they currently have in books too.",
+   "note": "This whole phrase is low-confidence and its meaning is unclear; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b0f73ca2d9",
+   "segment": 99,
+   "ms": 3236128,
+   "time": "00:53:56",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:02:08.848Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

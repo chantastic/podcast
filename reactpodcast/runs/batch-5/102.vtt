@@ -1,0 +1,4241 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.550
+<v chantastic>This is React Podcast.
+
+2
+00:00:01.830 --> 00:00:02.900
+<v chantastic>I'm chantastic.
+
+3
+00:00:11.460 --> 00:00:16.614
+<v chantastic>Eve Porcello and Alex Banks stop in to drop Learning React knowledge for noob,
+
+4
+00:00:16.614 --> 00:00:20.401
+<v chantastic>novice, and knowledgeable React developers alike.
+
+5
+00:00:20.401 --> 00:00:23.940
+<v chantastic>We talk about how Learning React has changed over the years,
+
+6
+00:00:23.950 --> 00:00:26.819
+<v chantastic>the patterns and practices that have stood the test of time,
+
+7
+00:00:26.950 --> 00:00:30.820
+<v chantastic>and why streaming is still the next big thing.
+
+8
+00:00:31.450 --> 00:00:35.780
+<v chantastic>First, thanks to Infinite Red and TestCafe for making this episode happen.
+
+9
+00:00:35.930 --> 00:00:40.840
+<v chantastic>Having access to developers that know React inside and out and know the direction
+
+10
+00:00:40.840 --> 00:00:47.140
+<v chantastic>the library is headed can take your development and team dynamics to new heights.
+
+11
+00:00:47.290 --> 00:00:49.470
+<v chantastic>If you don't have that, you should find it.
+
+12
+00:00:49.480 --> 00:00:51.296
+<v chantastic>And I recommend Infinite Red.
+
+13
+00:00:51.296 --> 00:00:55.670
+<v chantastic>Infinite Red has been designing, building, and shipping apps for 10 years,
+
+14
+00:00:55.860 --> 00:01:00.220
+<v chantastic>and they want to bring that expertise to your apps, products, and services.
+
+15
+00:01:00.220 --> 00:01:02.585
+<v chantastic>Infinite Red has a sweet deal right now where
+
+16
+00:01:02.585 --> 00:01:06.280
+<v chantastic>you You get $750 for referring a new project.
+
+17
+00:01:06.280 --> 00:01:12.720
+<v chantastic>Get expert help from Infinite Red by visiting reactpodcast.infinite.red.
+
+18
+00:01:13.310 --> 00:01:16.960
+<v chantastic>End-to-end testing doesn't have to be painful and expensive.
+
+19
+00:01:17.110 --> 00:01:18.664
+<v chantastic>In fact, the harder it is,
+
+20
+00:01:18.664 --> 00:01:22.800
+<v chantastic>the less you'll do it and the more your customers will suffer.
+
+21
+00:01:22.950 --> 00:01:28.240
+<v chantastic>The good news is that end-to-end testing can be quick and painless with TestCafe.
+
+22
+00:01:28.240 --> 00:01:31.880
+<v chantastic>TestCafe gives you everything you need to gain the confidence that
+
+23
+00:01:31.880 --> 00:01:36.780
+<v chantastic>your web app works as expected for every every user on every deploy.
+
+24
+00:01:37.010 --> 00:01:39.684
+<v chantastic>Free, open source, and simple to set up,
+
+25
+00:01:39.684 --> 00:01:43.339
+<v chantastic>TestCafe allows you to write tests in JavaScript or
+
+26
+00:01:43.339 --> 00:01:46.466
+<v chantastic>TypeScript and run them across all major browsers:
+
+27
+00:01:46.466 --> 00:01:50.207
+<v chantastic>Chrome, Firefox, Opera, Safari, and Microsoft Edge.
+
+28
+00:01:50.207 --> 00:01:55.524
+<v chantastic>Setup is actually an area where where most end-to-end testing tools struggle.
+
+29
+00:01:55.524 --> 00:01:58.797
+<v chantastic>It can be a real hassle to wrangle all the browser drivers needed.
+
+30
+00:01:58.797 --> 00:02:03.251
+<v chantastic>TestCafe doesn't require a WebDriver or any additional software.
+
+31
+00:02:03.251 --> 00:02:05.940
+<v chantastic>After a short install, you're ready to test.
+
+32
+00:02:05.960 --> 00:02:10.090
+<v chantastic>TestCafe is free, open source, so it costs you nothing to try.
+
+33
+00:02:10.230 --> 00:02:15.050
+<v chantastic>Install it today by visiting testcafe.io and enjoy testing.
+
+34
+00:02:18.080 --> 00:02:21.130
+<v chantastic>Eve and Alex, welcome to React Podcast.
+
+35
+00:02:21.250 --> 00:02:23.306
+<v Eve Porcello>Thanks for having us. Hey, we're excited to be
+
+36
+00:02:23.306 --> 00:02:25.727
+<v chantastic>here. It's so good to have you.
+
+37
+00:02:25.760 --> 00:02:30.330
+<v chantastic>You know, I I have— I don't think I've ever had like an actual couple on this show.
+
+38
+00:02:30.330 --> 00:02:34.330
+<v chantastic>Like we've had people who work together, um maybe don't even like each other,
+
+39
+00:02:34.440 --> 00:02:37.740
+<v chantastic>but And maybe you fit both of those categories, but-
+
+40
+00:02:38.450 --> 00:02:39.900
+<v Eve Porcello>depends on the day.
+
+41
+00:02:42.130 --> 00:02:44.964
+<v chantastic>I'm really excited to have you both on and to get both of your
+
+42
+00:02:44.964 --> 00:02:48.140
+<v chantastic>perspective on uh the amazing work that you've been doing.
+
+43
+00:02:48.620 --> 00:02:51.020
+<v chantastic>Um the big thing we want to talk about today is the
+
+44
+00:02:51.210 --> 00:02:54.300
+<v chantastic>uh the second version of your book, Learning React.
+
+45
+00:02:54.790 --> 00:02:57.480
+<v chantastic>And uh before we start, for anyone who's not familiar with the book,
+
+46
+00:02:57.690 --> 00:03:02.200
+<v chantastic>uh could you just give us a high-level overview of kind of what the book covers,
+
+47
+00:03:02.200 --> 00:03:06.370
+<v chantastic>who it's targeted for, and um what they can expect to learn from it?
+
+48
+00:03:06.550 --> 00:03:07.849
+<v Eve Porcello>Yeah. I think so.
+
+49
+00:03:07.849 --> 00:03:11.547
+<v Eve Porcello>Version 1 of Learning React, it's an O'Reilly book that came out in
+
+50
+00:03:11.547 --> 00:03:18.213
+<v Eve Porcello>2017 and hot off the presses about a week ago or so, we have version 2.
+
+51
+00:03:18.213 --> 00:03:21.296
+<v Eve Porcello>So this is a basically a book for anybody
+
+52
+00:03:21.296 --> 00:03:25.610
+<v Eve Porcello>who has either never touched React before or
+
+53
+00:03:25.800 --> 00:03:29.177
+<v Eve Porcello>who um might have learned it a while back
+
+54
+00:03:29.177 --> 00:03:31.640
+<v Eve Porcello>and wants to learn everything new in React.
+
+55
+00:03:31.750 --> 00:03:36.000
+<v Eve Porcello>There's a lot of change that's happened in React itself and the ecosystem,
+
+56
+00:03:36.000 --> 00:03:38.881
+<v Eve Porcello>so It felt like it was time to upgrade
+
+57
+00:03:38.881 --> 00:03:43.964
+<v Eve Porcello>things and time to really um put everything
+
+58
+00:03:43.964 --> 00:03:48.490
+<v Eve Porcello>in one place as far as how to get started as a React developer in 2020.
+
+59
+00:03:48.970 --> 00:03:51.888
+<v chantastic>Awesome. Now, does it- I I I'm wondering, like,
+
+60
+00:03:51.888 --> 00:03:55.551
+<v chantastic>I I have never produced something that like actually lives
+
+61
+00:03:55.551 --> 00:03:58.700
+<v chantastic>on a shelf or like lives in a physical space, right?
+
+62
+00:03:58.880 --> 00:03:59.970
+<v chantastic>And so I'm kind of curious, like,
+
+63
+00:04:00.610 --> 00:04:04.004
+<v chantastic>as the as the years and months kind of like went on,
+
+64
+00:04:04.004 --> 00:04:06.639
+<v chantastic>did you get a lot of like external pressure from
+
+65
+00:04:06.639 --> 00:04:08.255
+<v chantastic>the people who were buying your book to be like,
+
+66
+00:04:08.255 --> 00:04:11.120
+<v chantastic>hey, like Like, what's the story with with all this stuff?
+
+67
+00:04:11.170 --> 00:04:13.486
+<v chantastic>Cause it seems like maybe like these things are deprecated
+
+68
+00:04:13.486 --> 00:04:15.640
+<v chantastic>or like different or like what's what's going on?
+
+69
+00:04:16.030 --> 00:04:18.368
+<v Alex Banks>Yeah. Writing this stuff down on paper and printing it.
+
+70
+00:04:18.368 --> 00:04:20.840
+<v Alex Banks>It's yeah, it's not the smartest thing.
+
+71
+00:04:21.310 --> 00:04:23.600
+<v Alex Banks>There's a reason that you haven't done it.
+
+72
+00:04:23.600 --> 00:04:26.062
+<v Alex Banks>Um, you know, like we we write to that.
+
+73
+00:04:26.062 --> 00:04:28.016
+<v Alex Banks>We've actually gotten a little bit better about that because there's
+
+74
+00:04:28.016 --> 00:04:31.210
+<v Alex Banks>some stuff that's so foundational and so core that it doesn't matter.
+
+75
+00:04:31.470 --> 00:04:33.370
+<v Alex Banks>So we always tell people to like read it anyways,
+
+76
+00:04:33.422 --> 00:04:35.820
+<v Alex Banks>but I know what it's like to like want to
+
+77
+00:04:35.900 --> 00:04:38.079
+<v Alex Banks>follow along with exact exactly everything.
+
+78
+00:04:38.160 --> 00:04:42.779
+<v Alex Banks>And you type npm install or start and the screen looks slightly different.
+
+79
+00:04:42.779 --> 00:04:45.540
+<v Alex Banks>Um, you know, so sometimes if you have the old copy,
+
+80
+00:04:45.560 --> 00:04:47.330
+<v Alex Banks>there's still a lot of great stuff in there
+
+81
+00:04:47.500 --> 00:04:49.144
+<v Alex Banks>and you can sort of push through with that,
+
+82
+00:04:49.144 --> 00:04:50.470
+<v Alex Banks>but you have to be a little bit more creative.
+
+83
+00:04:50.850 --> 00:04:54.070
+<v Alex Banks>But most all of our stuff usually still works.
+
+84
+00:04:54.710 --> 00:04:55.965
+<v Alex Banks>Um, the older versions.
+
+85
+00:04:55.965 --> 00:04:56.990
+<v Alex Banks>And we also update it.
+
+86
+00:04:56.990 --> 00:05:00.590
+<v Alex Banks>So we update stuff to print, like if something really big happened, uh,
+
+87
+00:05:00.590 --> 00:05:03.990
+<v Alex Banks>we will do that, but we try to keep the stuff as universal as possible.
+
+88
+00:05:04.410 --> 00:05:05.350
+<v chantastic>Oh, wow. Wow.
+
+89
+00:05:05.350 --> 00:05:06.450
+<v Alex Banks>That's awesome. Yeah.
+
+90
+00:05:06.830 --> 00:05:08.770
+<v chantastic>Yeah. Well, I want to talk- I want to talk about
+
+91
+00:05:08.860 --> 00:05:11.580
+<v chantastic>kind of what some of those things were that,
+
+92
+00:05:11.580 --> 00:05:13.060
+<v chantastic>like, stood the test of time.
+
+93
+00:05:13.520 --> 00:05:15.540
+<v chantastic>Um, but I think before we go into that, like,
+
+94
+00:05:16.010 --> 00:05:19.580
+<v chantastic>let's- I want to push into, like, like, what it's like writing a book,
+
+95
+00:05:19.950 --> 00:05:22.876
+<v chantastic>because, because I know there's a lot of work
+
+96
+00:05:22.876 --> 00:05:25.810
+<v chantastic>behind the scenes and, and I've not done it.
+
+97
+00:05:25.906 --> 00:05:29.965
+<v chantastic>And um, I know that now that you have- now you have the kind of the the wisdom of,
+
+98
+00:05:29.965 --> 00:05:30.970
+<v chantastic>you know, writing the book,
+
+99
+00:05:31.044 --> 00:05:35.117
+<v chantastic>but then also writing a second book around the same stuff.
+
+100
+00:05:35.200 --> 00:05:36.300
+<v chantastic>Um, so what is it?
+
+101
+00:05:36.780 --> 00:05:38.410
+<v chantastic>What are some of the things that surprised you
+
+102
+00:05:38.410 --> 00:05:40.940
+<v chantastic>about the process of writing and also rewriting?
+
+103
+00:05:41.250 --> 00:05:42.985
+<v Alex Banks>The first thing that surprised me is that they
+
+104
+00:05:42.985 --> 00:05:45.310
+<v Alex Banks>let us write a book because like the whole,
+
+105
+00:05:45.490 --> 00:05:49.391
+<v Alex Banks>the whole thing sort of came from like just sort of putting it out there.
+
+106
+00:05:49.391 --> 00:05:52.700
+<v Alex Banks>It was like, we want to write a book, you know, like I read a lot of tech books,
+
+107
+00:05:52.980 --> 00:05:54.940
+<v Alex Banks>just like life goal, I want to write a book one day.
+
+108
+00:05:55.280 --> 00:05:58.620
+<v Alex Banks>And then, you know, like the opportunities started to present themselves.
+
+109
+00:05:58.620 --> 00:06:01.500
+<v Alex Banks>This path of being able to write a book started to unfold.
+
+110
+00:06:01.557 --> 00:06:03.430
+<v Alex Banks>And then all of a sudden we were writing a book.
+
+111
+00:06:03.860 --> 00:06:08.578
+<v Alex Banks>Uh, and we were like, we had no, like no one vetted us on the fact that
+
+112
+00:06:08.578 --> 00:06:12.050
+<v Alex Banks>we've never really written that much stuff down before since college.
+
+113
+00:06:12.060 --> 00:06:13.860
+<v Alex Banks>And it was a long time ago for me.
+
+114
+00:06:13.860 --> 00:06:17.982
+<v Alex Banks>Um, so it was, yeah, it was a learning experience and we
+
+115
+00:06:17.982 --> 00:06:21.020
+<v Alex Banks>definitely took a lot longer with the first one because of that.
+
+116
+00:06:21.400 --> 00:06:25.260
+<v Alex Banks>But what we decided to do was like, we teach classes all the time in the classroom.
+
+117
+00:06:25.570 --> 00:06:27.520
+<v Alex Banks>So we're just like, just write down what you say.
+
+118
+00:06:28.110 --> 00:06:30.127
+<v Alex Banks>So if like the class starts at 9 in the morning,
+
+119
+00:06:30.127 --> 00:06:32.070
+<v Alex Banks>we skip the whole introduce yourself part,
+
+120
+00:06:33.090 --> 00:06:34.884
+<v Alex Banks>you know, but whatever the first thing we say.
+
+121
+00:06:34.884 --> 00:06:36.306
+<v Alex Banks>So we just kind of picked picture ourselves in
+
+122
+00:06:36.306 --> 00:06:38.376
+<v Alex Banks>the classroom teaching and we write like that.
+
+123
+00:06:38.390 --> 00:06:39.534
+<v Alex Banks>And then like everything happened.
+
+124
+00:06:39.534 --> 00:06:42.443
+<v Alex Banks>And then it was like, well, we teach all the time, so we have so many materials.
+
+125
+00:06:42.470 --> 00:06:45.070
+<v Alex Banks>Once you found that voice, it was really easy to write.
+
+126
+00:06:45.870 --> 00:06:46.870
+<v chantastic>Awesome. Awesome.
+
+127
+00:06:46.970 --> 00:06:49.493
+<v chantastic>Now, what was, what was it like kind of going
+
+128
+00:06:49.493 --> 00:06:52.069
+<v chantastic>from no book writing experience to now,
+
+129
+00:06:52.069 --> 00:06:54.530
+<v chantastic>like working with a publisher, working with an editor?
+
+130
+00:06:54.630 --> 00:06:56.400
+<v chantastic>I mean, obviously O'Reilly, you know,
+
+131
+00:06:56.970 --> 00:07:00.311
+<v chantastic>is is a very popular, you know, book publishing company.
+
+132
+00:07:00.311 --> 00:07:05.207
+<v chantastic>So, uh you know, if you had to come up to speed pretty quickly, um,
+
+133
+00:07:05.310 --> 00:07:08.420
+<v chantastic>what did that, what did that feel like as you were going through the first time?
+
+134
+00:07:08.950 --> 00:07:13.619
+<v Eve Porcello>Yeah, I feel like we had no clue what we were doing the first time around at all.
+
+135
+00:07:13.630 --> 00:07:17.710
+<v Eve Porcello>The tools that we were using to uh put the book together
+
+136
+00:07:18.010 --> 00:07:21.860
+<v Eve Porcello>have come a long way from version 1 to today also.
+
+137
+00:07:21.890 --> 00:07:25.891
+<v Eve Porcello>So we were able to use GitHub for this latest edition.
+
+138
+00:07:25.891 --> 00:07:28.873
+<v Eve Porcello>We were able to have Markdown documents that had all
+
+139
+00:07:28.873 --> 00:07:33.280
+<v Eve Porcello>of the code and it was nicely formatted and Prettier.
+
+140
+00:07:33.350 --> 00:07:36.493
+<v Eve Porcello>Showed up on the scene to hook us up with some code formatting,
+
+141
+00:07:36.493 --> 00:07:37.983
+<v Eve Porcello>which didn't exist in the first one.
+
+142
+00:07:37.983 --> 00:07:40.200
+<v Eve Porcello>This was only, I guess, 3 years ago,
+
+143
+00:07:40.200 --> 00:07:43.590
+<v Eve Porcello>but it really feels like- I don't know, we, we were,
+
+144
+00:07:43.710 --> 00:07:47.098
+<v Eve Porcello>we were out there just building a book with like hammer and nails,
+
+145
+00:07:47.098 --> 00:07:48.900
+<v Eve Porcello>like trying to chip away at something.
+
+146
+00:07:48.900 --> 00:07:55.880
+<v Eve Porcello>But I feel like, yeah, the tooling around putting together a book has changed a lot,
+
+147
+00:07:55.920 --> 00:07:59.606
+<v Eve Porcello>uh, for O'Reilly authors in the last 3 years.
+
+148
+00:07:59.606 --> 00:08:03.480
+<v Eve Porcello>So nice, we were able to kind of really move a lot more
+
+149
+00:08:03.510 --> 00:08:06.610
+<v Eve Porcello>quickly with that stuff in the most recent edition.
+
+150
+00:08:07.040 --> 00:08:10.180
+<v chantastic>I have heard that that's one of the most frustrating things about writing a book,
+
+151
+00:08:10.240 --> 00:08:11.700
+<v chantastic>like kind of over the last, you know,
+
+152
+00:08:11.700 --> 00:08:13.910
+<v chantastic>in the same time span that you've been writing,
+
+153
+00:08:14.300 --> 00:08:18.386
+<v chantastic>is is that, you know, we write a lot of prose
+
+154
+00:08:18.450 --> 00:08:20.676
+<v chantastic>by virtue of like blogging or READMEs or,
+
+155
+00:08:20.676 --> 00:08:22.460
+<v chantastic>you know, educational material, whatever.
+
+156
+00:08:22.770 --> 00:08:26.094
+<v chantastic>And we're so accustomed to Markdown and all of the tools that exist,
+
+157
+00:08:26.094 --> 00:08:28.850
+<v chantastic>it just felt so antiquated and like,
+
+158
+00:08:29.360 --> 00:08:31.179
+<v chantastic>like, I just want to give you the raw text and
+
+159
+00:08:31.179 --> 00:08:33.663
+<v chantastic>then you figure it out type of thing, right?
+
+160
+00:08:33.663 --> 00:08:35.730
+<v chantastic>Like, I don't want to have to deal with all this nonsense.
+
+161
+00:08:36.210 --> 00:08:39.810
+<v Eve Porcello>Yeah, it was essentially just like a content management system,
+
+162
+00:08:39.880 --> 00:08:43.780
+<v Eve Porcello>a WYSIWYG, if you will, for like putting together a book.
+
+163
+00:08:43.800 --> 00:08:46.677
+<v Eve Porcello>And it was like every day I would make some mistake that
+
+164
+00:08:46.677 --> 00:08:50.770
+<v Eve Porcello>would get into a conflict and the formatting was all wrong.
+
+165
+00:08:50.770 --> 00:08:53.804
+<v Eve Porcello>And I was like, this is never really gonna be a book, I don't think,
+
+166
+00:08:53.804 --> 00:08:57.016
+<v Eve Porcello>at this point, because it's gonna take forever to get it straight.
+
+167
+00:08:57.016 --> 00:08:58.097
+<v Alex Banks>Because we didn't know what we were doing. Oh yeah.
+
+168
+00:08:58.200 --> 00:09:00.370
+<v Alex Banks>And they have- so they have this like writing WYSIWYG
+
+169
+00:09:00.370 --> 00:09:03.510
+<v Alex Banks>tool and you're literally like editing source code,
+
+170
+00:09:03.510 --> 00:09:07.121
+<v Alex Banks>like editing HTML source in a text area, you know,
+
+171
+00:09:07.121 --> 00:09:10.350
+<v Alex Banks>and we put up with that for way longer than we should have.
+
+172
+00:09:10.900 --> 00:09:13.226
+<v Alex Banks>And then we figured out like, yeah, you can use AsciiDoc,
+
+173
+00:09:13.226 --> 00:09:14.750
+<v Alex Banks>but you can also just use Markdown.
+
+174
+00:09:15.380 --> 00:09:17.670
+<v Alex Banks>And like, you know, so that was like,
+
+175
+00:09:17.670 --> 00:09:19.780
+<v Alex Banks>we we incorporated that the second time around,
+
+176
+00:09:19.794 --> 00:09:21.230
+<v Alex Banks>the second time we got to write a book. So.
+
+177
+00:09:21.620 --> 00:09:26.290
+<v chantastic>Sometimes it can be really hard to do a book with multiple authors.
+
+178
+00:09:26.442 --> 00:09:30.660
+<v chantastic>Uh, so how do you manage that in, in your in in Learning React?
+
+179
+00:09:30.670 --> 00:09:33.650
+<v chantastic>Because sometimes it's kind of hard to like have like a shifting voice.
+
+180
+00:09:33.650 --> 00:09:36.020
+<v chantastic>Like, what does that look like as far as the content in the book?
+
+181
+00:09:36.390 --> 00:09:39.020
+<v Alex Banks>We do everything together, like everything together.
+
+182
+00:09:39.020 --> 00:09:42.540
+<v Alex Banks>So it's like, it's always kind of our voice, you know?
+
+183
+00:09:42.540 --> 00:09:45.060
+<v Alex Banks>So it's easy to keep it like that one voice.
+
+184
+00:09:45.060 --> 00:09:47.580
+<v Alex Banks>I don't think it's like, you know, back and forth.
+
+185
+00:09:47.580 --> 00:09:50.740
+<v Alex Banks>We read each other's writing, we correct we correct each other's writing.
+
+186
+00:09:50.970 --> 00:09:53.820
+<v Alex Banks>So like Eve will rewrite paragraphs that I have and I'll do so.
+
+187
+00:09:53.890 --> 00:09:56.340
+<v Alex Banks>So it kind of keeps it you know, the similar flow.
+
+188
+00:09:56.710 --> 00:09:59.888
+<v Alex Banks>I wonder though if people could pick out where we do have different voices,
+
+189
+00:09:59.888 --> 00:10:03.700
+<v Alex Banks>because I could definitely pick out like your style of jokes in the book, Eve.
+
+190
+00:10:03.930 --> 00:10:06.126
+<v Alex Banks>Like immediately, it's like, I know you wrote that.
+
+191
+00:10:06.126 --> 00:10:10.320
+<v Alex Banks>Because sometimes we'll- sometimes we'll write stuff and then we'll try to act like,
+
+192
+00:10:10.320 --> 00:10:11.620
+<v Alex Banks>oh, we we couldn't have written that.
+
+193
+00:10:11.760 --> 00:10:13.271
+<v Alex Banks>We weren't the ones who wrote that, you know.
+
+194
+00:10:13.271 --> 00:10:15.363
+<v Alex Banks>But then there's a telltale joke or something in
+
+195
+00:10:15.363 --> 00:10:19.200
+<v Alex Banks>there to make it seem like- to identify the writer.
+
+196
+00:10:19.200 --> 00:10:20.410
+<v Alex Banks>So I do wonder about that.
+
+197
+00:10:20.660 --> 00:10:24.630
+<v Alex Banks>But most of our stuff, if you really- it kind of sounds the same anyways,
+
+198
+00:10:24.630 --> 00:10:26.976
+<v Alex Banks>because we're both kind of on, you know,
+
+199
+00:10:26.976 --> 00:10:30.790
+<v Alex Banks>at least the overall connectivity of the message and the process of
+
+200
+00:10:30.860 --> 00:10:34.110
+<v Alex Banks>like setting up a code example and then explaining it, you know?
+
+201
+00:10:34.380 --> 00:10:35.600
+<v chantastic>Yeah, I love that. I love that.
+
+202
+00:10:36.230 --> 00:10:38.684
+<v chantastic>So tell me a little bit about what has changed.
+
+203
+00:10:38.684 --> 00:10:42.816
+<v chantastic>Obviously a lot has changed in React over the last, uh, I guess,
+
+204
+00:10:42.816 --> 00:10:47.230
+<v chantastic>3 years and you were probably writing it for about a year before it came out.
+
+205
+00:10:47.940 --> 00:10:49.362
+<v chantastic>What are some of the things, you know,
+
+206
+00:10:49.362 --> 00:10:51.460
+<v chantastic>you mentioned there's a lot of principles that haven't changed,
+
+207
+00:10:51.860 --> 00:10:56.072
+<v chantastic>but what are some of the things that have changed that really kind of change the,
+
+208
+00:10:56.072 --> 00:10:58.630
+<v chantastic>I guess, structure of the book, change the direction of the book,
+
+209
+00:10:58.680 --> 00:11:01.850
+<v chantastic>like how you actually write the code that you're working through?
+
+210
+00:11:02.290 --> 00:11:06.010
+<v Eve Porcello>I would say hooks played a pretty big part in changing things up.
+
+211
+00:11:06.010 --> 00:11:08.330
+<v Eve Porcello>So as soon as hooks were announced,
+
+212
+00:11:08.700 --> 00:11:12.393
+<v Eve Porcello>people started sending us messages like, are there hooks in this book?
+
+213
+00:11:12.393 --> 00:11:14.250
+<v Eve Porcello>And we were like, no, there aren't.
+
+214
+00:11:14.250 --> 00:11:19.180
+<v Eve Porcello>But uh, but we eventually saw that that was
+
+215
+00:11:19.230 --> 00:11:22.753
+<v Eve Porcello>going to change really a lot about React.
+
+216
+00:11:22.753 --> 00:11:28.703
+<v Eve Porcello>So, um, we went through the book and updated everything to the new syntax,
+
+217
+00:11:28.703 --> 00:11:34.530
+<v Eve Porcello>and we really kind of dig deep on how you use functions to,
+
+218
+00:11:34.800 --> 00:11:37.330
+<v Eve Porcello>uh, represent your user interface.
+
+219
+00:11:37.370 --> 00:11:41.077
+<v Eve Porcello>Um, what's similar though is the functional
+
+220
+00:11:41.077 --> 00:11:43.970
+<v Eve Porcello>programming techniques that are really part of,
+
+221
+00:11:44.120 --> 00:11:47.570
+<v Eve Porcello>um, React's kind of core design.
+
+222
+00:11:47.620 --> 00:11:52.307
+<v Eve Porcello>So that's been really fun to see how- there's a chapter on functional programming,
+
+223
+00:11:52.307 --> 00:11:53.940
+<v Eve Porcello>and I'll call it out right now.
+
+224
+00:11:53.960 --> 00:11:56.177
+<v Eve Porcello>Alex wrote that chapter top to bottom,
+
+225
+00:11:56.177 --> 00:11:59.030
+<v Eve Porcello>and it's one of the things that I think is really awesome about the book.
+
+226
+00:11:59.630 --> 00:12:01.070
+<v Eve Porcello>Um, and it didn't change at all.
+
+227
+00:12:01.070 --> 00:12:03.030
+<v Eve Porcello>It's all about like,
+
+228
+00:12:03.030 --> 00:12:08.730
+<v Eve Porcello>what are- what in JavaScript can we use to, um,
+
+229
+00:12:08.730 --> 00:12:13.720
+<v Eve Porcello>really write awesome React code before we even learn anything about React?
+
+230
+00:12:13.840 --> 00:12:18.199
+<v Eve Porcello>So a lot of things like immutability and data structures
+
+231
+00:12:18.199 --> 00:12:22.000
+<v Eve Porcello>and data transformation and asynchronous JavaScript
+
+232
+00:12:22.040 --> 00:12:24.263
+<v Eve Porcello>and things that you're gonna run into pretty
+
+233
+00:12:24.263 --> 00:12:27.130
+<v Eve Porcello>immediately when you start to work on a React project,
+
+234
+00:12:27.560 --> 00:12:30.320
+<v Eve Porcello>um all of that stuff gets introduced kind of
+
+235
+00:12:30.490 --> 00:12:33.330
+<v Eve Porcello>first before we jump into all of that new stuff.
+
+236
+00:12:33.740 --> 00:12:37.600
+<v Alex Banks>Yeah, I think one of the biggest changes is people know React.
+
+237
+00:12:38.960 --> 00:12:39.229
+<v chantastic>When
+
+238
+00:12:39.229 --> 00:12:41.370
+<v Alex Banks>we wrote the first version, people were like, what is this?
+
+239
+00:12:41.380 --> 00:12:44.590
+<v Alex Banks>Like, um so what we did when we wrote the
+
+240
+00:12:44.590 --> 00:12:47.390
+<v Alex Banks>book was we wanted to have one place that you
+
+241
+00:12:47.390 --> 00:12:49.154
+<v Alex Banks>could learn everything you needed to do to
+
+242
+00:12:49.154 --> 00:12:51.770
+<v Alex Banks>get started on the job as a React developer.
+
+243
+00:12:51.920 --> 00:12:54.165
+<v Alex Banks>So that means like we were thinking about the people who are
+
+244
+00:12:54.165 --> 00:12:56.790
+<v Alex Banks>new to code and might want to start applying for React jobs.
+
+245
+00:12:57.000 --> 00:13:00.550
+<v Alex Banks>But we were also thinking about those people who applied for the React job already,
+
+246
+00:13:00.850 --> 00:13:04.830
+<v Alex Banks>you know, and might be on the plane to the new place, like, what's React, you know?
+
+247
+00:13:04.870 --> 00:13:08.790
+<v Alex Banks>And from teaching and from teaching a lot of Java developers over the years,
+
+248
+00:13:08.940 --> 00:13:11.350
+<v Alex Banks>we know that everybody says they know JavaScript.
+
+249
+00:13:11.580 --> 00:13:14.319
+<v Alex Banks>You know, it's like, yeah, I know JavaScript.
+
+250
+00:13:14.319 --> 00:13:16.344
+<v Alex Banks>So we're like, okay, so the first thing a React developer
+
+251
+00:13:16.344 --> 00:13:18.350
+<v Alex Banks>needs is really a solid foundation in new JavaScript,
+
+252
+00:13:18.540 --> 00:13:21.230
+<v Alex Banks>a solid foundation in ES6 and what functions are,
+
+253
+00:13:21.510 --> 00:13:23.570
+<v Alex Banks>um, and like the functional programming techniques.
+
+254
+00:13:23.790 --> 00:13:26.960
+<v Alex Banks>But then we show you how to trans- translate everything,
+
+255
+00:13:27.070 --> 00:13:29.838
+<v Alex Banks>like how to go from a hash to an array or an array to a
+
+256
+00:13:29.838 --> 00:13:32.060
+<v Alex Banks>hash or an organized array to a hash, doing all of these.
+
+257
+00:13:32.160 --> 00:13:35.273
+<v Alex Banks>And once, like, if you're a programmer and you were like, yeah, I know React,
+
+258
+00:13:35.273 --> 00:13:39.220
+<v Alex Banks>I know JavaScript, you've done those things in other languages, so they ring true.
+
+259
+00:13:39.240 --> 00:13:42.479
+<v Alex Banks>If you're new to it, you're- it's explained for the first time.
+
+260
+00:13:42.479 --> 00:13:45.569
+<v Alex Banks>So you don't- maybe you don't necessarily know about prototypical JavaScript,
+
+261
+00:13:45.590 --> 00:13:47.580
+<v Alex Banks>but we're teaching you the functional- the functions and
+
+262
+00:13:47.580 --> 00:13:49.250
+<v Alex Banks>stuff that you need to know to be able to do the book.
+
+263
+00:13:49.530 --> 00:13:52.684
+<v Alex Banks>So it starts off as that, and then the rest of it is just like everything you
+
+264
+00:13:52.684 --> 00:13:57.940
+<v Alex Banks>need to know from found- from the foundation, because we really believe in this.
+
+265
+00:13:57.980 --> 00:14:00.073
+<v Alex Banks>This is really- this has been what I think has
+
+266
+00:14:00.073 --> 00:14:01.820
+<v Alex Banks>helped our teaching career more than anything,
+
+267
+00:14:02.270 --> 00:14:06.060
+<v Alex Banks>is true expertise is actually found in the fundamentals.
+
+268
+00:14:06.440 --> 00:14:08.130
+<v Alex Banks>It's not found in all the other stuff.
+
+269
+00:14:08.420 --> 00:14:10.724
+<v Alex Banks>Like, if you- and we think about this in other sports,
+
+270
+00:14:10.724 --> 00:14:12.780
+<v Alex Banks>like if you think about skiers, right?
+
+271
+00:14:13.100 --> 00:14:15.480
+<v Alex Banks>Like, sure, they could go do the backflip and hit the halfpipe,
+
+272
+00:14:16.000 --> 00:14:19.473
+<v Alex Banks>But watch them ski in and out of that. They're perfect. It's flawless.
+
+273
+00:14:19.473 --> 00:14:21.497
+<v Alex Banks>If you think about chefs, like, sure,
+
+274
+00:14:21.497 --> 00:14:24.440
+<v Alex Banks>you can go grab every ingredient and mix it in a pot and it's good.
+
+275
+00:14:24.820 --> 00:14:27.280
+<v Alex Banks>But if you go to like the Cordon Bleu or you get a real chef,
+
+276
+00:14:27.390 --> 00:14:31.400
+<v Alex Banks>they just have chicken, leeks, and potatoes, and they make those flavors come out.
+
+277
+00:14:31.400 --> 00:14:36.020
+<v Alex Banks>Their techniques and their fundamentals are so flawless that it gives you the
+
+278
+00:14:36.050 --> 00:14:38.451
+<v Alex Banks>foundation to go for all the other harder
+
+279
+00:14:38.451 --> 00:14:40.520
+<v Alex Banks>stuff and also to know why you're doing it.
+
+280
+00:14:40.630 --> 00:14:43.570
+<v Alex Banks>So I think a lot of training is really focused on Oh,
+
+281
+00:14:43.570 --> 00:14:45.050
+<v Alex Banks>we want to show all the harder stuff.
+
+282
+00:14:45.210 --> 00:14:50.250
+<v Alex Banks>And we've been focused on, we want you guys to execute the fundamentals perfectly.
+
+283
+00:14:50.680 --> 00:14:52.330
+<v Alex Banks>You know, we're like, like,
+
+284
+00:14:52.330 --> 00:14:55.530
+<v Alex Banks>we're like some sort of coach that like wants everything to be
+
+285
+00:14:55.680 --> 00:14:57.690
+<v Alex Banks>completely flawless before you move on to
+
+286
+00:14:57.690 --> 00:14:59.604
+<v Alex Banks>server-side rendering or something like that.
+
+287
+00:14:59.720 --> 00:15:02.956
+<v Alex Banks>And and that's, that's where our focus in this really comes from.
+
+288
+00:15:03.060 --> 00:15:05.930
+<v Alex Banks>But that also helps you if you're on your way to your first
+
+289
+00:15:05.930 --> 00:15:09.740
+<v Alex Banks>React job and you're a little nervous about what you have to do,
+
+290
+00:15:09.740 --> 00:15:13.790
+<v Alex Banks>because maybe like when you get to that job, maybe everybody is you know,
+
+291
+00:15:13.790 --> 00:15:17.300
+<v Alex Banks>they they don't expect you to necessarily know all of the complex stuff.
+
+292
+00:15:17.390 --> 00:15:19.529
+<v Alex Banks>But if you get to that first React job and you can't
+
+293
+00:15:19.530 --> 00:15:23.128
+<v Alex Banks>like add components or use state proficiently,
+
+294
+00:15:23.128 --> 00:15:26.243
+<v Alex Banks>everybody's gonna be like, wait a minute, who hired this person?
+
+295
+00:15:26.243 --> 00:15:28.757
+<v Alex Banks>You know, so it's like really focus on that stuff
+
+296
+00:15:28.810 --> 00:15:30.800
+<v Alex Banks>because that will get you through, you know?
+
+297
+00:15:31.340 --> 00:15:33.210
+<v chantastic>Yeah. Oh, absolutely. It's it's interesting.
+
+298
+00:15:33.210 --> 00:15:36.052
+<v chantastic>I actually just did an interview with um with Egghead.
+
+299
+00:15:36.052 --> 00:15:37.272
+<v chantastic>They were kind of like just trying to figure out
+
+300
+00:15:37.272 --> 00:15:39.290
+<v chantastic>like the state of the industry and and whatnot.
+
+301
+00:15:39.410 --> 00:15:42.508
+<v chantastic>And I don't think it's published anywhere, but um they asked like,
+
+302
+00:15:42.550 --> 00:15:45.280
+<v chantastic>you know, what does it take to be like a really great React developer?
+
+303
+00:15:45.470 --> 00:15:47.469
+<v chantastic>And I was like, it just takes the same stuff that it
+
+304
+00:15:47.540 --> 00:15:49.613
+<v chantastic>takes to be like a really great developer, right?
+
+305
+00:15:49.613 --> 00:15:52.160
+<v chantastic>Like if if you know what, you know,
+
+306
+00:15:52.550 --> 00:15:56.893
+<v chantastic>delegation looks like and dependency injection and like functional patterns,
+
+307
+00:15:56.893 --> 00:15:59.790
+<v chantastic>like you just apply them to your React code, right?
+
+308
+00:15:59.790 --> 00:16:01.410
+<v chantastic>And like you you see that like,
+
+309
+00:16:01.790 --> 00:16:04.670
+<v chantastic>uh what is it like render props and like higher-order components.
+
+310
+00:16:04.700 --> 00:16:06.680
+<v chantastic>They're not special Reacty things.
+
+311
+00:16:06.680 --> 00:16:08.550
+<v chantastic>They're just like you taking your functional
+
+312
+00:16:08.550 --> 00:16:11.830
+<v chantastic>programming and applying it to the component model.
+
+313
+00:16:11.830 --> 00:16:12.760
+<v Alex Banks>Yeah.
+
+314
+00:16:12.980 --> 00:16:16.470
+<v chantastic>So what are some of the things that have um really stood the test of time?
+
+315
+00:16:16.470 --> 00:16:18.580
+<v chantastic>So you mentioned that the the chapter on functional
+
+316
+00:16:18.580 --> 00:16:21.135
+<v chantastic>programming has has effectively stayed the same.
+
+317
+00:16:21.135 --> 00:16:23.750
+<v chantastic>Um but like as it applies to React,
+
+318
+00:16:23.750 --> 00:16:26.110
+<v chantastic>what are some of the things that really didn't change,
+
+319
+00:16:26.680 --> 00:16:29.438
+<v chantastic>um even though hooks came in and kind of changed
+
+320
+00:16:29.450 --> 00:16:31.950
+<v chantastic>the way that we we write a lot of this code?
+
+321
+00:16:32.320 --> 00:16:35.750
+<v Eve Porcello>Yeah, I would say props and state are handled differently,
+
+322
+00:16:35.780 --> 00:16:38.930
+<v Eve Porcello>but the main concepts still exist.
+
+323
+00:16:38.930 --> 00:16:42.880
+<v Eve Porcello>Um, things like React Router, we have included that.
+
+324
+00:16:42.940 --> 00:16:46.260
+<v Eve Porcello>And, uh, everything just kind of got a freshen up.
+
+325
+00:16:46.380 --> 00:16:51.668
+<v Eve Porcello>Nothing- like, a lot of the introductory content for a chapter is the same.
+
+326
+00:16:51.668 --> 00:16:53.610
+<v Eve Porcello>We're still talking about the same stuff.
+
+327
+00:16:54.020 --> 00:16:58.363
+<v Eve Porcello>For example, a testing chapter- it's a good idea to write tests is,
+
+328
+00:16:58.363 --> 00:17:02.560
+<v Eve Porcello>uh, always going to be- that's the theme.
+
+329
+00:17:02.560 --> 00:17:06.871
+<v Eve Porcello>But maybe the tools and techniques- it's not Enzyme as much anymore,
+
+330
+00:17:06.871 --> 00:17:08.576
+<v Eve Porcello>it might be React Testing Library.
+
+331
+00:17:08.650 --> 00:17:15.170
+<v Eve Porcello>But kind of the- I don't know, the same approach exists, but I think with hooks,
+
+332
+00:17:15.299 --> 00:17:19.554
+<v Eve Porcello>we're leaning in deeper to these functional
+
+333
+00:17:19.554 --> 00:17:22.659
+<v Eve Porcello>paradigms and really being more pure about,
+
+334
+00:17:22.969 --> 00:17:26.218
+<v Eve Porcello>I don't know, what, what React really wants to be.
+
+335
+00:17:26.309 --> 00:17:30.139
+<v Eve Porcello>So we're able to not throw everything out,
+
+336
+00:17:30.269 --> 00:17:33.829
+<v Eve Porcello>but the code looks a little bit different to get to the same result.
+
+337
+00:17:34.009 --> 00:17:35.435
+<v Alex Banks>Yeah, I'd say everywhere in the book too,
+
+338
+00:17:35.435 --> 00:17:37.829
+<v Alex Banks>we change- the new pattern is to check for the
+
+339
+00:17:37.859 --> 00:17:40.049
+<v Alex Banks>thing and then to return null in a function.
+
+340
+00:17:40.360 --> 00:17:43.210
+<v Alex Banks>You know, where we used to like do more if-else stuff or like,
+
+341
+00:17:43.370 --> 00:17:47.729
+<v Alex Banks>like uh inline if, you know, like the question marks. So that was really neat.
+
+342
+00:17:47.729 --> 00:17:52.410
+<v Alex Banks>Like basically we went through and cleaned up most of the book except for the core,
+
+343
+00:17:52.410 --> 00:17:54.750
+<v Alex Banks>like the core 3 or 4 chapters in the middle.
+
+344
+00:17:54.750 --> 00:17:57.760
+<v Alex Banks>We literally highlight everything, delete it, and rewrote them.
+
+345
+00:17:58.140 --> 00:18:01.690
+<v Alex Banks>But like we cleaned up all of the- the other code stayed the same.
+
+346
+00:18:01.940 --> 00:18:04.875
+<v Alex Banks>We just upgraded it to our new patterns and upgraded the versions.
+
+347
+00:18:04.875 --> 00:18:06.760
+<v Alex Banks>And then sometimes when you upgrade stuff to a new pattern,
+
+348
+00:18:06.760 --> 00:18:08.190
+<v Alex Banks>you have to talk about it a little differently.
+
+349
+00:18:08.610 --> 00:18:12.360
+<v Alex Banks>Um, but the one- like a good example of this is like the webpack.
+
+350
+00:18:12.380 --> 00:18:14.430
+<v Alex Banks>We teach a pure React chapter, right?
+
+351
+00:18:14.670 --> 00:18:16.570
+<v Alex Banks>So there's a chapter where you don't do any webpack.
+
+352
+00:18:16.650 --> 00:18:19.240
+<v Alex Banks>You're literally typing out just raw JavaScript
+
+353
+00:18:19.290 --> 00:18:21.140
+<v Alex Banks>React for this chapter to understand how it works.
+
+354
+00:18:21.420 --> 00:18:24.710
+<v Alex Banks>So the need for that isn't as important as it used to be.
+
+355
+00:18:25.180 --> 00:18:28.100
+<v Alex Banks>That's weird, you know, like the need for webpack.
+
+356
+00:18:28.250 --> 00:18:31.090
+<v Alex Banks>We teach webpack because you want to know what's going on under the hood,
+
+357
+00:18:31.260 --> 00:18:33.350
+<v Alex Banks>but the need for that isn't as high.
+
+358
+00:18:33.350 --> 00:18:35.208
+<v Alex Banks>So we struggled with like, wow,
+
+359
+00:18:35.208 --> 00:18:37.050
+<v Alex Banks>I hope this part of the book doesn't turn people off.
+
+360
+00:18:37.780 --> 00:18:39.740
+<v Alex Banks>Because it's kind of early, you know.
+
+361
+00:18:39.930 --> 00:18:42.423
+<v chantastic>Yeah, well, that is so interesting, right?
+
+362
+00:18:42.423 --> 00:18:44.570
+<v chantastic>Because it- you know, 4 years ago,
+
+363
+00:18:44.570 --> 00:18:47.690
+<v chantastic>it's like you really did have to know that stuff if you wanted to set up an app.
+
+364
+00:18:47.690 --> 00:18:51.190
+<v chantastic>But, but now, I mean, because it's more mature, like,
+
+365
+00:18:51.220 --> 00:18:53.554
+<v chantastic>likely you're working in an app that's already
+
+366
+00:18:53.554 --> 00:18:55.700
+<v chantastic>had that set up by the company you're working at,
+
+367
+00:18:56.050 --> 00:19:01.130
+<v chantastic>or, you know, there's 7 different distributions of like React
+
+368
+00:19:01.840 --> 00:19:04.810
+<v chantastic>application build systems that are gonna get you you know,
+
+369
+00:19:05.060 --> 00:19:09.420
+<v chantastic>kind of off the ground running in a, in a really like nice kind of ergonomic,
+
+370
+00:19:09.420 --> 00:19:12.320
+<v chantastic>well-documented way that doesn't require you
+
+371
+00:19:12.810 --> 00:19:15.440
+<v chantastic>like jumping headlong into a webpack config.
+
+372
+00:19:16.310 --> 00:19:18.730
+<v Eve Porcello>Yeah, that's pretty tough to throw at people so early,
+
+373
+00:19:18.730 --> 00:19:22.860
+<v Eve Porcello>and it's nice to kind of just realize where we are now,
+
+374
+00:19:22.860 --> 00:19:25.260
+<v Eve Porcello>where we don't have to make everybody learn that first.
+
+375
+00:19:25.300 --> 00:19:26.650
+<v Eve Porcello>So it's pretty awesome.
+
+376
+00:19:26.860 --> 00:19:28.862
+<v chantastic>I feel like maybe that was like one of the,
+
+377
+00:19:28.862 --> 00:19:33.879
+<v chantastic>the really early cases for hate against React is that in
+
+378
+00:19:33.879 --> 00:19:36.910
+<v chantastic>order to do it the way that the documentation was showing you,
+
+379
+00:19:37.240 --> 00:19:39.650
+<v chantastic>you did have to set up a build step.
+
+380
+00:19:39.700 --> 00:19:41.290
+<v chantastic>And back then it was kind of like, what?
+
+381
+00:19:41.290 --> 00:19:43.512
+<v chantastic>Like, I don't have to do that for my JavaScript.
+
+382
+00:19:43.600 --> 00:19:46.324
+<v chantastic>Like, I don't have to write JavaScript in the browser. Like, I'm good.
+
+383
+00:19:46.324 --> 00:19:47.450
+<v Alex Banks>Yeah, yeah, yeah.
+
+384
+00:19:47.640 --> 00:19:48.660
+<v Alex Banks>That's exactly how I felt.
+
+385
+00:19:49.170 --> 00:19:52.140
+<v Alex Banks>I was like, I don't even want to do this because like you could just code.
+
+386
+00:19:52.189 --> 00:19:56.520
+<v Alex Banks>But see, I I didn't like it for the first 2 hours and then, then I loved it, right?
+
+387
+00:19:56.870 --> 00:19:58.962
+<v Alex Banks>Because I worked I worked pretty heavily with
+
+388
+00:19:58.962 --> 00:20:00.620
+<v Alex Banks>like XML and those things back in the day.
+
+389
+00:20:00.860 --> 00:20:02.040
+<v Alex Banks>And this is what we wanted.
+
+390
+00:20:02.200 --> 00:20:03.399
+<v Alex Banks>Like this is what we wanted to do.
+
+391
+00:20:03.399 --> 00:20:05.870
+<v Alex Banks>People will tell you, oh, it had all these other purposes,
+
+392
+00:20:06.100 --> 00:20:08.920
+<v Alex Banks>but realistically we wanted to create our own named components,
+
+393
+00:20:09.600 --> 00:20:12.040
+<v Alex Banks>send them some state and have users interact with
+
+394
+00:20:12.060 --> 00:20:14.000
+<v Alex Banks>them and have us share them and stuff like that.
+
+395
+00:20:14.090 --> 00:20:15.720
+<v Alex Banks>So when I saw, I was like, oh wow,
+
+396
+00:20:15.720 --> 00:20:19.600
+<v Alex Banks>JSX and React has sort of succeeded at what we really wanted from that.
+
+397
+00:20:19.600 --> 00:20:21.500
+<v Alex Banks>We didn't really need it as a data format.
+
+398
+00:20:21.550 --> 00:20:24.980
+<v Alex Banks>We needed it as as like a component tool, you know.
+
+399
+00:20:25.320 --> 00:20:29.570
+<v chantastic>Yeah. Now this is kind of loosely related, but I'm curious, um,
+
+400
+00:20:29.880 --> 00:20:34.179
+<v chantastic>as you've been teaching, what have you seen in- with regards to like TypeScript?
+
+401
+00:20:34.290 --> 00:20:35.512
+<v chantastic>Because I feel like, you know,
+
+402
+00:20:35.512 --> 00:20:38.593
+<v chantastic>these- this compile step kind of opened the
+
+403
+00:20:38.593 --> 00:20:42.880
+<v chantastic>door to more advanced compilation, right?
+
+404
+00:20:42.880 --> 00:20:47.233
+<v chantastic>And it kind of- it helps people not immediately turn down the
+
+405
+00:20:47.233 --> 00:20:50.210
+<v chantastic>idea that you're going to you know, compile something, right?
+
+406
+00:20:50.210 --> 00:20:52.830
+<v chantastic>And it made it- it normalized it because like, oh,
+
+407
+00:20:52.830 --> 00:20:55.350
+<v chantastic>I'm just compiling it from something that you really want,
+
+408
+00:20:55.350 --> 00:20:58.220
+<v chantastic>this nicer syntax, to like a- to older thing, right?
+
+409
+00:20:58.740 --> 00:21:01.416
+<v chantastic>And then it's kind of like, oh, well, I'm already doing this.
+
+410
+00:21:01.416 --> 00:21:04.297
+<v chantastic>So like, are there not other benefits that I
+
+411
+00:21:04.297 --> 00:21:06.440
+<v chantastic>could get from like using a TypeScript or a Flow?
+
+412
+00:21:06.633 --> 00:21:10.630
+<v chantastic>Um, how has that showed up as you educate React developers today?
+
+413
+00:21:11.050 --> 00:21:12.930
+<v Eve Porcello>It comes up a lot, right?
+
+414
+00:21:12.960 --> 00:21:17.160
+<v Eve Porcello>I think that we do cover it in the book a little bit,
+
+415
+00:21:17.230 --> 00:21:23.790
+<v Eve Porcello>but we decided that it kind of belongs later in the book as more of a nice
+
+416
+00:21:23.970 --> 00:21:28.270
+<v Eve Porcello>feature for those who want it and not something that could deter people.
+
+417
+00:21:28.740 --> 00:21:31.979
+<v Eve Porcello>Just like webpack showed up and that deterred some people from React,
+
+418
+00:21:31.979 --> 00:21:35.570
+<v Eve Porcello>we don't want TypeScript to be front and center
+
+419
+00:21:35.670 --> 00:21:37.990
+<v Eve Porcello>and have that deter people from React too.
+
+420
+00:21:37.990 --> 00:21:42.570
+<v Eve Porcello>So I think because everything is such an ecosystem now with
+
+421
+00:21:42.630 --> 00:21:45.470
+<v Eve Porcello>like all these different things that you can choose from,
+
+422
+00:21:45.840 --> 00:21:50.038
+<v Eve Porcello>we're- we try to get to the core of what is actually in
+
+423
+00:21:50.038 --> 00:21:54.039
+<v Eve Porcello>React itself before we start to throw on extra stuff.
+
+424
+00:21:54.070 --> 00:21:57.650
+<v Eve Porcello>And that's why we do get into libraries and extras later in the book.
+
+425
+00:21:57.930 --> 00:22:02.410
+<v Eve Porcello>But maybe people are like, chapter- it's a 12-chapter book,
+
+426
+00:22:02.700 --> 00:22:04.930
+<v Eve Porcello>chapter 9, that's enough book for me.
+
+427
+00:22:04.930 --> 00:22:06.870
+<v Eve Porcello>I don't need all these extra libraries.
+
+428
+00:22:06.870 --> 00:22:11.230
+<v Eve Porcello>But, um, hopefully they get what they need out of the beginning parts,
+
+429
+00:22:11.310 --> 00:22:13.020
+<v Eve Porcello>but they don't have to.
+
+430
+00:22:13.280 --> 00:22:15.524
+<v Alex Banks>Yeah. Our whole technique to teaching is isolation too.
+
+431
+00:22:15.524 --> 00:22:19.466
+<v Alex Banks>So it's like separating things and being like as isolated as possible.
+
+432
+00:22:19.466 --> 00:22:20.700
+<v Alex Banks>That's what this does.
+
+433
+00:22:21.010 --> 00:22:22.452
+<v Alex Banks>And then that's what this does.
+
+434
+00:22:22.452 --> 00:22:24.254
+<v Alex Banks>And now let's see what happens if we put a few of
+
+435
+00:22:24.254 --> 00:22:26.720
+<v Alex Banks>these concepts together to like build something.
+
+436
+00:22:26.770 --> 00:22:29.285
+<v Alex Banks>And I know there's another teaching route, which I I love too,
+
+437
+00:22:29.285 --> 00:22:31.193
+<v Alex Banks>which is like, let's just do it all, right?
+
+438
+00:22:31.240 --> 00:22:32.590
+<v Alex Banks>This is what a real project is like.
+
+439
+00:22:32.600 --> 00:22:34.217
+<v Alex Banks>Let's just start and come from this angle.
+
+440
+00:22:34.217 --> 00:22:37.490
+<v Alex Banks>We're more like, let's do the hours of just isolations and
+
+441
+00:22:37.730 --> 00:22:39.900
+<v Alex Banks>and messing around with these things before we get there.
+
+442
+00:22:40.240 --> 00:22:43.208
+<v Alex Banks>So one of our issues with teaching TypeScript is too
+
+443
+00:22:43.208 --> 00:22:45.180
+<v Alex Banks>many people are learning JavaScript at the same time,
+
+444
+00:22:45.250 --> 00:22:47.848
+<v Alex Banks>and then they get this code that's TypeScript and JavaScript,
+
+445
+00:22:47.890 --> 00:22:49.070
+<v Alex Banks>and it's back and it's forth.
+
+446
+00:22:49.140 --> 00:22:51.344
+<v Alex Banks>And so like, we don't put it in our material because
+
+447
+00:22:51.344 --> 00:22:52.940
+<v Alex Banks>we want the people to learn the JavaScript first.
+
+448
+00:22:53.310 --> 00:22:57.609
+<v Alex Banks>And um TypeScript's great, it's a great step, it's a great thing to do to your code,
+
+449
+00:22:57.609 --> 00:23:00.300
+<v Alex Banks>but it does make it hard when people don't know where
+
+450
+00:23:00.680 --> 00:23:04.763
+<v Alex Banks>like webpack ends and JavaScript begins and React ends,
+
+451
+00:23:04.763 --> 00:23:06.591
+<v Alex Banks>and then there's TypeScript too, you know,
+
+452
+00:23:06.591 --> 00:23:11.010
+<v Alex Banks>it's just like I don't- I haven't really found for ourselves and for myself,
+
+453
+00:23:11.490 --> 00:23:14.148
+<v Alex Banks>um, to be very successful at teaching that because you just say,
+
+454
+00:23:14.148 --> 00:23:17.040
+<v Alex Banks>well, like, that's TypeScript and that's different and stuff,
+
+455
+00:23:17.040 --> 00:23:18.547
+<v Alex Banks>and everybody's like, what?
+
+456
+00:23:18.547 --> 00:23:20.536
+<v Alex Banks>You know, but like, once you get the hang of JavaScript,
+
+457
+00:23:20.536 --> 00:23:23.300
+<v Alex Banks>once you get the hang of JavaScript functions, it doesn't take very long.
+
+458
+00:23:23.520 --> 00:23:25.793
+<v Alex Banks>It then is, I think, easier to show, okay,
+
+459
+00:23:25.793 --> 00:23:27.972
+<v Alex Banks>now you can say what types these functions
+
+460
+00:23:27.972 --> 00:23:29.747
+<v Alex Banks>are gonna return and what types they take,
+
+461
+00:23:29.780 --> 00:23:31.770
+<v Alex Banks>and we can make sure that they fit, you know.
+
+462
+00:23:31.770 --> 00:23:33.503
+<v Alex Banks>So that's how we look at that.
+
+463
+00:23:34.020 --> 00:23:35.410
+<v Alex Banks>That's why it's not introduced till later.
+
+464
+00:23:35.820 --> 00:23:38.047
+<v chantastic>Yeah. Well, I really love that because, you know,
+
+465
+00:23:38.047 --> 00:23:41.100
+<v chantastic>in this there's been a lot of work to make TypeScript,
+
+466
+00:23:41.270 --> 00:23:43.904
+<v chantastic>um, what are they, incrementally adoptable, right?
+
+467
+00:23:43.904 --> 00:23:45.014
+<v chantastic>Which is really nice.
+
+468
+00:23:45.014 --> 00:23:49.060
+<v chantastic>And we've, we've had the benefit of being able to do this in a lot of places too.
+
+469
+00:23:49.060 --> 00:23:50.644
+<v chantastic>It's like a lot of people are really scared
+
+470
+00:23:50.644 --> 00:23:53.273
+<v chantastic>when they see full-blown TypeScript, right?
+
+471
+00:23:53.273 --> 00:23:55.076
+<v chantastic>Like it can be very overwhelming.
+
+472
+00:23:55.076 --> 00:23:56.877
+<v chantastic>But like if you just change, you know,
+
+473
+00:23:56.877 --> 00:23:59.569
+<v chantastic>if you just start using it for your prop types, Well,
+
+474
+00:23:59.569 --> 00:24:00.801
+<v chantastic>like you're just kind of like switching out
+
+475
+00:24:00.801 --> 00:24:03.200
+<v chantastic>like one thing for another and that's great. Right.
+
+476
+00:24:03.200 --> 00:24:06.050
+<v chantastic>And it's like, you can kind of incrementally step into this,
+
+477
+00:24:06.520 --> 00:24:09.219
+<v chantastic>this like typing thing, which is, which is awesome.
+
+478
+00:24:09.219 --> 00:24:11.430
+<v chantastic>So I think it's a really good approach that you take to kind of like
+
+479
+00:24:11.720 --> 00:24:14.930
+<v chantastic>introduce it as like an augmentation of the thing that you're learning.
+
+480
+00:24:15.250 --> 00:24:17.270
+<v Alex Banks>Yeah. That's the TypeScript fundamentals, right?
+
+481
+00:24:17.383 --> 00:24:19.100
+<v Alex Banks>So all you need to do is get you started with
+
+482
+00:24:19.120 --> 00:24:21.503
+<v Alex Banks>that and it doesn't overwhelm people, right?
+
+483
+00:24:21.560 --> 00:24:24.320
+<v Alex Banks>Because you just get them started and then they kind of are hooked.
+
+484
+00:24:24.660 --> 00:24:25.620
+<v Alex Banks>See, people will like.
+
+485
+00:24:25.830 --> 00:24:29.260
+<v Alex Banks>Once they get hooked on something, they'll learn the other stuff on their own.
+
+486
+00:24:29.260 --> 00:24:31.877
+<v Alex Banks>They'll be like, oh wow, did you see you could do this and that?
+
+487
+00:24:31.877 --> 00:24:32.671
+<v Alex Banks>You know what I'm saying?
+
+488
+00:24:32.671 --> 00:24:36.150
+<v Alex Banks>So you have to just get them started without overwhelming them, you know?
+
+489
+00:24:36.180 --> 00:24:37.780
+<v chantastic>Yep. Yep. Absolutely.
+
+490
+00:24:38.250 --> 00:24:43.620
+<v chantastic>Um, so I have a question about how you are handling classes.
+
+491
+00:24:44.060 --> 00:24:45.459
+<v chantastic>Um, cause I know that that's kind of like a
+
+492
+00:24:45.459 --> 00:24:48.167
+<v chantastic>been a big transition and I'm curious, like,
+
+493
+00:24:48.167 --> 00:24:50.860
+<v chantastic>do you like kind of talk through them as like
+
+494
+00:24:50.890 --> 00:24:53.720
+<v chantastic>parallel tracks throughout the material or Um,
+
+495
+00:24:53.720 --> 00:24:55.471
+<v chantastic>do you kind of take that similar approach where you talk
+
+496
+00:24:55.471 --> 00:24:59.137
+<v chantastic>about like the functions and then like have like say like,
+
+497
+00:24:59.137 --> 00:25:02.099
+<v chantastic>hey, here's this other thing as well that, you know,
+
+498
+00:25:02.099 --> 00:25:04.800
+<v chantastic>you could see in the wild or you might need to use in these cases.
+
+499
+00:25:05.170 --> 00:25:07.920
+<v Eve Porcello>I feel like we labored over this, right, Alex,
+
+500
+00:25:07.920 --> 00:25:11.789
+<v Eve Porcello>like deciding whether to or not to do this.
+
+501
+00:25:11.810 --> 00:25:16.800
+<v Eve Porcello>But ultimately we decided to um just teach functions,
+
+502
+00:25:16.830 --> 00:25:19.620
+<v Eve Porcello>teach functions as the way to create components.
+
+503
+00:25:20.090 --> 00:25:24.209
+<v Eve Porcello>We have little boxes, little sidebars that have classes in them.
+
+504
+00:25:24.290 --> 00:25:26.990
+<v Eve Porcello>And like, this is how you do the same thing with the class.
+
+505
+00:25:27.390 --> 00:25:31.180
+<v Eve Porcello>But if, again, just like you can skip over chapter 10,
+
+506
+00:25:31.180 --> 00:25:34.820
+<v Eve Porcello>if it's too late in the book, you can skip over that box if you don't see it.
+
+507
+00:25:35.180 --> 00:25:38.042
+<v Eve Porcello>But ultimately there will be people who are coming
+
+508
+00:25:38.042 --> 00:25:40.987
+<v Eve Porcello>into React projects where classes still exist.
+
+509
+00:25:41.040 --> 00:25:45.700
+<v Eve Porcello>We didn't just like wave a wand and erase them from the universe. So.
+
+510
+00:25:46.000 --> 00:25:50.642
+<v Eve Porcello>Uh hopefully that will be good material for people to know what they are,
+
+511
+00:25:50.642 --> 00:25:55.671
+<v Eve Porcello>but we want to not be teaching people things at the same time, ideally.
+
+512
+00:25:55.671 --> 00:26:00.276
+<v Eve Porcello>So, um, you- we don't want to teach you classes,
+
+513
+00:26:00.276 --> 00:26:02.760
+<v Eve Porcello>have you unlearn them, then teach you functions,
+
+514
+00:26:02.890 --> 00:26:08.040
+<v Eve Porcello>because then the book will be even longer and, uh, people will be more confused.
+
+515
+00:26:08.290 --> 00:26:09.448
+<v Alex Banks>It's that overwhelming factor too.
+
+516
+00:26:09.448 --> 00:26:11.170
+<v Alex Banks>Remember, like, you have to learn it in a week,
+
+517
+00:26:11.180 --> 00:26:13.310
+<v Alex Banks>and thank God there's a book that's gonna show you it in a week.
+
+518
+00:26:13.660 --> 00:26:14.042
+<v chantastic>Yes.
+
+519
+00:26:14.042 --> 00:26:15.219
+<v Alex Banks>So should we show you the old stuff?
+
+520
+00:26:15.620 --> 00:26:19.573
+<v Alex Banks>You know, and also like the whole idea- this is where it was really hard- is the
+
+521
+00:26:19.573 --> 00:26:25.110
+<v Alex Banks>idea of the component lifecycle and how so many of us learned hooks by being like,
+
+522
+00:26:25.180 --> 00:26:26.624
+<v Alex Banks>well, how would you do this thing I did in
+
+523
+00:26:26.624 --> 00:26:30.419
+<v Alex Banks>the component lifecycle with a hook, right? That's how I learned them.
+
+524
+00:26:30.419 --> 00:26:33.493
+<v Alex Banks>And so that made the most sense to teach them that way.
+
+525
+00:26:33.493 --> 00:26:35.430
+<v Alex Banks>But it's like, that's really teaching to other
+
+526
+00:26:35.430 --> 00:26:38.130
+<v Alex Banks>React developers and not people who are new to it.
+
+527
+00:26:38.760 --> 00:26:42.643
+<v Alex Banks>It would be really weird to like have to teach something that's deprecated.
+
+528
+00:26:42.643 --> 00:26:44.956
+<v Alex Banks>Imagine in the future teaching something that's deprecated so
+
+529
+00:26:44.956 --> 00:26:47.646
+<v Alex Banks>you could take that step to get to the thing that's there.
+
+530
+00:26:47.646 --> 00:26:48.610
+<v chantastic>Yeah.
+
+531
+00:26:49.070 --> 00:26:51.987
+<v Alex Banks>So it was wild because we we did, we wrote the chapter like that,
+
+532
+00:26:52.020 --> 00:26:53.970
+<v Alex Banks>and then we were like halfway through it,
+
+533
+00:26:53.970 --> 00:26:55.651
+<v Alex Banks>it didn't feel right, and we were like,
+
+534
+00:26:55.651 --> 00:26:57.553
+<v Alex Banks>this this isn't the way to teach this, you know.
+
+535
+00:26:57.553 --> 00:27:00.920
+<v Alex Banks>And we were like literally back at the drawing board, and we were like,
+
+536
+00:27:00.920 --> 00:27:05.740
+<v Alex Banks>well, how do you teach this if you've never heard of the lifecycle. Like,
+
+537
+00:27:06.760 --> 00:27:10.540
+<v chantastic>well, it's a particularly tricky time for, for all, you know,
+
+538
+00:27:10.690 --> 00:27:16.773
+<v chantastic>React education because the docs still primarily focus on the class implementation.
+
+539
+00:27:16.773 --> 00:27:19.780
+<v chantastic>And I know that that's been a big source of- and I know they're working on it.
+
+540
+00:27:19.800 --> 00:27:22.214
+<v chantastic>And so, and I know it's a lot, a huge undertaking,
+
+541
+00:27:22.214 --> 00:27:25.806
+<v chantastic>especially since it's translated to so many languages, et cetera, et cetera.
+
+542
+00:27:25.806 --> 00:27:26.940
+<v chantastic>And so I don't want to diminish the,
+
+543
+00:27:27.010 --> 00:27:29.040
+<v chantastic>the work that has to happen from the React team,
+
+544
+00:27:29.102 --> 00:27:32.283
+<v chantastic>but But that that has been a really challenging thing.
+
+545
+00:27:32.283 --> 00:27:34.702
+<v chantastic>I think it's it's left a lot of people confused as to
+
+546
+00:27:34.702 --> 00:27:38.040
+<v chantastic>which thing is actually is actually the new thing.
+
+547
+00:27:38.100 --> 00:27:40.690
+<v chantastic>Because if you're coming to React and you see, you know,
+
+548
+00:27:41.080 --> 00:27:43.130
+<v chantastic>books and educational materials teaching it one way,
+
+549
+00:27:43.130 --> 00:27:44.650
+<v chantastic>but then the docs are the other way, well,
+
+550
+00:27:45.040 --> 00:27:50.850
+<v chantastic>how could the other resources be the newer thing and the docs be the old thing?
+
+551
+00:27:51.040 --> 00:27:55.086
+<v chantastic>And we are in like a really weird time, kind of like community-wise,
+
+552
+00:27:55.110 --> 00:27:57.950
+<v chantastic>where you have to be like, well, I guess you have to trust us.
+
+553
+00:27:58.290 --> 00:27:59.697
+<v Alex Banks>Yeah. Well, we needed that.
+
+554
+00:27:59.750 --> 00:28:00.920
+<v Alex Banks>That's how we needed to learn React.
+
+555
+00:28:00.950 --> 00:28:03.560
+<v Alex Banks>Like if we didn't have the docs comparing it to the old way,
+
+556
+00:28:03.821 --> 00:28:04.620
+<v Alex Banks>we wouldn't have learned it.
+
+557
+00:28:04.910 --> 00:28:10.110
+<v Alex Banks>And if we read what we wrote in the docs, we'd be like, this is such a big change.
+
+558
+00:28:10.390 --> 00:28:11.750
+<v Alex Banks>I don't have time for this right now.
+
+559
+00:28:11.810 --> 00:28:14.960
+<v Alex Banks>So it's like, we needed that to take the incremental step,
+
+560
+00:28:15.260 --> 00:28:18.843
+<v Alex Banks>but we really thought about what it's like for people to come to this that have no
+
+561
+00:28:18.843 --> 00:28:22.656
+<v Alex Banks>experience with that and take on a different approach to teaching the same thing.
+
+562
+00:28:23.070 --> 00:28:25.460
+<v Alex Banks>But like, yeah, it is funny, but it wouldn't have worked for us.
+
+563
+00:28:25.470 --> 00:28:27.280
+<v Alex Banks>We would have been like, this is too much.
+
+564
+00:28:29.360 --> 00:28:33.390
+<v chantastic>Is there anything that you are happy to have a chance to take out of the book?
+
+565
+00:28:33.670 --> 00:28:35.220
+<v Alex Banks>Ooh, that's a good question.
+
+566
+00:28:35.660 --> 00:28:39.280
+<v Eve Porcello>I feel like we've said this 12 times at this point,
+
+567
+00:28:39.320 --> 00:28:42.330
+<v Eve Porcello>but front-loading that webpack stuff was nice to remove.
+
+568
+00:28:42.980 --> 00:28:45.600
+<v Eve Porcello>I feel like- ooh, I have some.
+
+569
+00:28:45.820 --> 00:28:52.763
+<v Eve Porcello>Uh, factories and some of the weird DOM creation stuff that was there.
+
+570
+00:28:52.763 --> 00:28:53.980
+<v chantastic>Oh, yeah. Yeah.
+
+571
+00:28:54.030 --> 00:29:01.026
+<v Eve Porcello>Also, we had this like uh React DOM diffing sample with these smiley faces and we
+
+572
+00:29:01.026 --> 00:29:02.660
+<v Eve Porcello>thought it was so cool because it was like
+
+573
+00:29:02.710 --> 00:29:05.200
+<v Eve Porcello>the virtual DOM's gonna come save your life.
+
+574
+00:29:05.350 --> 00:29:07.430
+<v Eve Porcello>And then as soon as that was in the book,
+
+575
+00:29:07.640 --> 00:29:11.340
+<v Eve Porcello>all the browsers updated and the sample broke and it looked really,
+
+576
+00:29:11.860 --> 00:29:13.947
+<v Eve Porcello>really- it looked like we didn't know what we were talking about.
+
+577
+00:29:13.947 --> 00:29:15.254
+<v Eve Porcello>They just updated the way they did their paint.
+
+578
+00:29:15.254 --> 00:29:15.761
+<v chantastic>Oh no.
+
+579
+00:29:15.761 --> 00:29:16.722
+<v Eve Porcello>Yeah. That's
+
+580
+00:29:16.722 --> 00:29:18.370
+<v Alex Banks>what they currently have in books too.
+
+581
+00:29:18.760 --> 00:29:20.649
+<v Eve Porcello>True. But let's not talk about that.
+
+582
+00:29:20.649 --> 00:29:22.120
+<v Eve Porcello>But it was nice.
+
+583
+00:29:22.350 --> 00:29:29.080
+<v Eve Porcello>It was nice to pull the, that extra stuff out and, uh, yeah, just upgrade it.
+
+584
+00:29:29.340 --> 00:29:30.440
+<v Eve Porcello>What about you, Alex?
+
+585
+00:29:30.620 --> 00:29:33.905
+<v Alex Banks>I'd just say the class stuff, like, because we, the classes we hit so hard,
+
+586
+00:29:33.905 --> 00:29:36.840
+<v Alex Banks>we started that in those early introduction to JavaScript chapters.
+
+587
+00:29:36.990 --> 00:29:39.740
+<v Alex Banks>So it was like literally delete all of this stuff on the
+
+588
+00:29:39.800 --> 00:29:44.743
+<v Alex Banks>prototype and inheritance and classes and extending classes. And then it was fun.
+
+589
+00:29:44.743 --> 00:29:47.630
+<v Alex Banks>We'll see a lot of the stuff we took out, we had to completely replace.
+
+590
+00:29:47.680 --> 00:29:49.526
+<v Alex Banks>So it was kind of fun to be like, oh yeah,
+
+591
+00:29:49.526 --> 00:29:51.710
+<v Alex Banks>we're not doing any of this lifecycle stuff.
+
+592
+00:29:52.130 --> 00:29:54.380
+<v Alex Banks>You know, we took the higher-order components and stuff out too,
+
+593
+00:29:54.380 --> 00:29:56.150
+<v Alex Banks>and we do talk about those a little bit,
+
+594
+00:29:56.290 --> 00:30:00.150
+<v Alex Banks>but like um not as not at the extent that we did in the the last book.
+
+595
+00:30:00.510 --> 00:30:02.939
+<v Alex Banks>But so a lot of the stuff, once we gutted it, which was nice,
+
+596
+00:30:02.970 --> 00:30:07.220
+<v Alex Banks>it was like we were at a blank chapter and had to write entirely new stuff. So.
+
+597
+00:30:08.590 --> 00:30:10.315
+<v Eve Porcello>Not a not the best place to be,
+
+598
+00:30:10.315 --> 00:30:14.660
+<v Eve Porcello>but ultimately the right place to be for the quality of the book.
+
+599
+00:30:15.180 --> 00:30:17.403
+<v chantastic>So before Hooks, there were a lot of competing
+
+600
+00:30:17.440 --> 00:30:19.620
+<v chantastic>ideas on how you would handle composition.
+
+601
+00:30:19.620 --> 00:30:23.610
+<v chantastic>And there was, you know, higher-order components and And uh you know render props,
+
+602
+00:30:24.100 --> 00:30:28.160
+<v chantastic>um how have how has that kind of coalesced in in the book?
+
+603
+00:30:28.280 --> 00:30:32.620
+<v chantastic>Like do you just cover um do you just cover uh the hooks?
+
+604
+00:30:32.950 --> 00:30:35.550
+<v chantastic>Or are there cases where you say these are patterns
+
+605
+00:30:35.550 --> 00:30:38.850
+<v chantastic>that are useful in you know X, Y, and Z situations?
+
+606
+00:30:39.180 --> 00:30:40.004
+<v Alex Banks>Yeah, I say we do.
+
+607
+00:30:40.004 --> 00:30:44.030
+<v Alex Banks>I mean we we cover— we kind of we follow the the same app that we've built.
+
+608
+00:30:44.180 --> 00:30:47.647
+<v Alex Banks>So we cover the state hooks first. Like kind of like useState.
+
+609
+00:30:47.647 --> 00:30:49.932
+<v Alex Banks>We cut Like we kind of COVID the ones that you
+
+610
+00:30:49.932 --> 00:30:51.790
+<v Alex Banks>need to take the next step to build the app.
+
+611
+00:30:52.020 --> 00:30:55.700
+<v Alex Banks>And then like there's really 2 chapters on hooks and one is kind of about
+
+612
+00:30:55.720 --> 00:30:59.910
+<v Alex Banks>the state hooks and how to use useReducer and context and stuff like that.
+
+613
+00:30:59.950 --> 00:31:01.574
+<v Alex Banks>And the other one covers all the others,
+
+614
+00:31:01.574 --> 00:31:04.510
+<v Alex Banks>like when you would use useMemo and all of those things.
+
+615
+00:31:04.920 --> 00:31:07.710
+<v Alex Banks>Um and like how we can use that within our apps.
+
+616
+00:31:08.300 --> 00:31:10.516
+<v Alex Banks>And I don't think- I think we might have missed- we might have took out the
+
+617
+00:31:10.540 --> 00:31:15.640
+<v Alex Banks>stuff on useImperativeHandle because it was like I don't know about this sample.
+
+618
+00:31:15.950 --> 00:31:17.271
+<v chantastic>Read the docs. Read the docs.
+
+619
+00:31:17.271 --> 00:31:18.280
+<v chantastic>You're good.
+
+620
+00:31:20.990 --> 00:31:24.920
+<v Eve Porcello>Here's a link. Like, we'll come back to this at some point. Sure.
+
+621
+00:31:24.920 --> 00:31:26.760
+<v Alex Banks>Yeah, we had a great sample and we changed it.
+
+622
+00:31:26.760 --> 00:31:28.457
+<v Alex Banks>We changed the sample and we were like,
+
+623
+00:31:28.457 --> 00:31:30.360
+<v Alex Banks>why wouldn't you just do it like this though?
+
+624
+00:31:31.070 --> 00:31:34.440
+<v Alex Banks>There's no use imperative. We're like, I don't know. Like,
+
+625
+00:31:35.880 --> 00:31:39.180
+<v Eve Porcello>but we do cover some of those other patterns a little bit later in the book.
+
+626
+00:31:39.190 --> 00:31:42.507
+<v Eve Porcello>As Alex said, we kind of go through building an application.
+
+627
+00:31:42.507 --> 00:31:46.630
+<v Eve Porcello>So as the functionality becomes more complex, we build,
+
+628
+00:31:46.930 --> 00:31:50.534
+<v Eve Porcello>uh, I guess all the tools become more complex too.
+
+629
+00:31:50.534 --> 00:31:53.940
+<v Eve Porcello>So we use, uh, higher-order components and render props
+
+630
+00:31:53.970 --> 00:31:57.390
+<v Eve Porcello>and things like that just to demo a few different things. So
+
+631
+00:31:57.620 --> 00:32:01.210
+<v chantastic>I know that I have kind of like my line, and maybe this is probably not, uh,
+
+632
+00:32:01.740 --> 00:32:07.270
+<v chantastic>I don't know, I feel like maybe people would want me to ask, but do you have a line,
+
+633
+00:32:07.270 --> 00:32:09.320
+<v chantastic>I guess, or like some something that like
+
+634
+00:32:09.390 --> 00:32:11.500
+<v chantastic>takes over in your head when you think like,
+
+635
+00:32:11.500 --> 00:32:15.510
+<v chantastic>okay, like I actually need a render prop for this, for this thing.
+
+636
+00:32:15.550 --> 00:32:18.380
+<v chantastic>Is there like a, like a heuristic that you have
+
+637
+00:32:18.610 --> 00:32:20.940
+<v chantastic>that that like triggers when you see certain code?
+
+638
+00:32:21.220 --> 00:32:23.550
+<v Alex Banks>You know, it was interesting because I was like, do we need these?
+
+639
+00:32:23.637 --> 00:32:26.499
+<v Alex Banks>That was a huge question that I had to ask when writing this book.
+
+640
+00:32:26.520 --> 00:32:29.740
+<v Alex Banks>Like, do we need higher-order components and do we need render props?
+
+641
+00:32:30.230 --> 00:32:32.440
+<v Alex Banks>And I found, yes, we need render props.
+
+642
+00:32:33.150 --> 00:32:37.034
+<v Alex Banks>We might not need higher-order components, but yes, we do need render props.
+
+643
+00:32:37.040 --> 00:32:40.576
+<v Alex Banks>Um, and specifically when the component needs to do some stuff and pass something
+
+644
+00:32:40.576 --> 00:32:45.520
+<v Alex Banks>back and you just run into cases where you need that, like, um, I don't know,
+
+645
+00:32:45.830 --> 00:32:48.832
+<v Alex Banks>like just like all of the list components are a great example
+
+646
+00:32:48.832 --> 00:32:52.357
+<v Alex Banks>of that in order to do like windowing and all of those things,
+
+647
+00:32:52.400 --> 00:32:56.380
+<v Alex Banks>you need the information to be passed to a specific component.
+
+648
+00:32:56.380 --> 00:32:58.510
+<v Alex Banks>And there's no other way to do that other than a function.
+
+649
+00:32:58.930 --> 00:33:02.270
+<v Alex Banks>I'm more of a fan of the pattern of like actually making them props.
+
+650
+00:33:02.500 --> 00:33:05.003
+<v Alex Banks>So actually saying like renderItem or something like that,
+
+651
+00:33:05.003 --> 00:33:06.750
+<v Alex Banks>as opposed to putting it in the children.
+
+652
+00:33:07.130 --> 00:33:08.769
+<v Alex Banks>Um, cause I feel like when we were teaching that,
+
+653
+00:33:08.769 --> 00:33:12.196
+<v Alex Banks>that was like a hard uh thing for people who were new to everything,
+
+654
+00:33:12.196 --> 00:33:14.030
+<v Alex Banks>just, just because of the syntax.
+
+655
+00:33:14.370 --> 00:33:17.350
+<v Alex Banks>Um, but yeah, we teach them, we use them,
+
+656
+00:33:17.350 --> 00:33:20.000
+<v Alex Banks>we actually make a list, like a list component.
+
+657
+00:33:20.040 --> 00:33:22.406
+<v Alex Banks>And then we show people how to use the virtualized
+
+658
+00:33:22.406 --> 00:33:23.990
+<v Alex Banks>list component cause we don't take it that far.
+
+659
+00:33:23.990 --> 00:33:27.100
+<v Alex Banks>But like we, we do go over render props cause I think they're absolutely
+
+660
+00:33:28.610 --> 00:33:31.631
+<v chantastic>I think that's the perfect example for when to use them.
+
+661
+00:33:31.631 --> 00:33:33.960
+<v chantastic>And that's, that's the thing that like always clicks for me too.
+
+662
+00:33:33.970 --> 00:33:36.805
+<v chantastic>And it's kind of funny because that's the oldest example.
+
+663
+00:33:36.805 --> 00:33:41.113
+<v chantastic>Like, like that was the React Native thing that kind of kicked render props off is
+
+664
+00:33:41.113 --> 00:33:45.940
+<v chantastic>they had this kind of like weird syntax for, uh, what is it like delegating that?
+
+665
+00:33:45.940 --> 00:33:49.360
+<v chantastic>So you could like render each item and like have full control over the rendering.
+
+666
+00:33:49.730 --> 00:33:52.300
+<v chantastic>And that became like this whole render props movement.
+
+667
+00:33:52.450 --> 00:33:56.070
+<v chantastic>And it's funny that we're kind of like just back to like that one case being the,
+
+668
+00:33:56.140 --> 00:33:57.920
+<v chantastic>like the real prime case for that.
+
+669
+00:33:58.170 --> 00:33:59.729
+<v Alex Banks>Yeah. You know, and it's interesting because there's
+
+670
+00:33:59.729 --> 00:34:01.200
+<v Alex Banks>a way to even get around that case in the,
+
+671
+00:34:01.580 --> 00:34:04.520
+<v Alex Banks>in the code that I'm writing now, because I know hooks.
+
+672
+00:34:04.590 --> 00:34:07.460
+<v Alex Banks>So if you know hooks, you can expose a component
+
+673
+00:34:07.700 --> 00:34:09.220
+<v Alex Banks>and a hook to deal with that component.
+
+674
+00:34:09.690 --> 00:34:13.553
+<v Alex Banks>And so that's another way to share this stuff, but then that's two things, right?
+
+675
+00:34:13.553 --> 00:34:15.294
+<v Alex Banks>Because then you have the component and now you
+
+676
+00:34:15.294 --> 00:34:16.910
+<v Alex Banks>have a hook that's like, use the component.
+
+677
+00:34:17.030 --> 00:34:19.111
+<v Alex Banks>And then that hook passes you the functions that
+
+678
+00:34:19.111 --> 00:34:20.780
+<v Alex Banks>you might need to interact with that component.
+
+679
+00:34:20.804 --> 00:34:24.470
+<v Alex Banks>Specifically, I just built a modal that just needs this exact same thing.
+
+680
+00:34:24.470 --> 00:34:25.960
+<v Alex Banks>And the choice was render props.
+
+681
+00:34:26.400 --> 00:34:28.514
+<v Alex Banks>Or this other pattern that I put into play.
+
+682
+00:34:28.514 --> 00:34:32.360
+<v Alex Banks>But that asks a lot of people to know hooks too and to use
+
+683
+00:34:32.360 --> 00:34:34.699
+<v Alex Banks>the hook too and to use the hook and the component together.
+
+684
+00:34:34.699 --> 00:34:37.720
+<v Alex Banks>Whereas if you actually just make one component and say,
+
+685
+00:34:37.750 --> 00:34:41.640
+<v Alex Banks>put your render component here, it's, it's easier.
+
+686
+00:34:42.110 --> 00:34:44.389
+<v chantastic>Yeah, yeah, yeah, yeah, yeah. It's nice and isolated.
+
+687
+00:34:44.389 --> 00:34:47.720
+<v chantastic>There's- I mean, I feel like render props for,
+
+688
+00:34:48.100 --> 00:34:52.205
+<v chantastic>for lists is just such like the- it all comes together
+
+689
+00:34:52.205 --> 00:34:54.970
+<v chantastic>just really nicely and it all feels like really tight.
+
+690
+00:34:55.680 --> 00:35:00.490
+<v chantastic>So I'd love to know a little bit about how you came to work together.
+
+691
+00:35:00.880 --> 00:35:06.300
+<v chantastic>Um, obviously you're, you're married and you- I know that in the past you
+
+692
+00:35:06.300 --> 00:35:10.521
+<v chantastic>share a love of like comedy and all of that, like all those good things.
+
+693
+00:35:10.521 --> 00:35:14.150
+<v chantastic>I've seen you at events together hosting in like
+
+694
+00:35:14.290 --> 00:35:17.790
+<v chantastic>pirate costumes and like all kinds of stuff.
+
+695
+00:35:18.200 --> 00:35:21.223
+<v chantastic>So, um, how did, how did this like working relationship
+
+696
+00:35:21.240 --> 00:35:24.180
+<v chantastic>around code in your marriage all come to be?
+
+697
+00:35:24.570 --> 00:35:30.451
+<v Eve Porcello>Well, uh, I met Alex at 10 PM at night at Second City in
+
+698
+00:35:30.451 --> 00:35:35.386
+<v Eve Porcello>Chicago when we were at auditions for a sketch comedy group.
+
+699
+00:35:35.386 --> 00:35:39.123
+<v Eve Porcello>So, um, that is definitely where our relationship is based.
+
+700
+00:35:39.160 --> 00:35:42.251
+<v Eve Porcello>Um, 2006, a very long time ago.
+
+701
+00:35:42.251 --> 00:35:47.527
+<v Eve Porcello>Um, and at that time, I didn't know the first thing about code,
+
+702
+00:35:47.527 --> 00:35:54.435
+<v Eve Porcello>um, and I over time got jobs that were kind of more tech-oriented,
+
+703
+00:35:54.435 --> 00:35:59.054
+<v Eve Porcello>working as a project manager and then a UX designer and things like that.
+
+704
+00:35:59.140 --> 00:36:05.180
+<v Eve Porcello>And Alex always wanted to take our working relationship
+
+705
+00:36:05.190 --> 00:36:08.390
+<v Eve Porcello>from comedy into a working relationship in tech,
+
+706
+00:36:08.430 --> 00:36:11.927
+<v Eve Porcello>which I always felt like for whatever reason was a horrible idea.
+
+707
+00:36:11.927 --> 00:36:13.701
+<v Eve Porcello>So I was like, I'm not working with you.
+
+708
+00:36:13.701 --> 00:36:16.760
+<v Eve Porcello>I have to go commute an hour and a half to work.
+
+709
+00:36:16.780 --> 00:36:18.090
+<v Eve Porcello>This is better.
+
+710
+00:36:18.320 --> 00:36:22.450
+<v Eve Porcello>Because I'm very stubborn and I, I think I know best,
+
+711
+00:36:22.450 --> 00:36:24.470
+<v Eve Porcello>um, until I looked back at things.
+
+712
+00:36:24.490 --> 00:36:27.450
+<v Eve Porcello>But yeah, I thought that was the best idea at the time.
+
+713
+00:36:27.461 --> 00:36:31.599
+<v Eve Porcello>I learned a lot about, um, about web development projects,
+
+714
+00:36:31.650 --> 00:36:36.800
+<v Eve Porcello>but ultimately there was a point in my project management career where it was like,
+
+715
+00:36:37.000 --> 00:36:38.244
+<v Eve Porcello>I need to learn how to code.
+
+716
+00:36:38.244 --> 00:36:41.714
+<v Eve Porcello>And then there's this programmer at my house who's like,
+
+717
+00:36:41.714 --> 00:36:43.342
+<v Eve Porcello>I told you, you should come work with me.
+
+718
+00:36:43.342 --> 00:36:46.300
+<v Eve Porcello>You're, you do good at this stuff. So.
+
+719
+00:36:46.620 --> 00:36:51.220
+<v Eve Porcello>Um, so yeah, just over time I was worn down by this process and,
+
+720
+00:36:51.220 --> 00:36:55.580
+<v Eve Porcello>uh, I started to learn to code and Alex has really,
+
+721
+00:36:56.080 --> 00:36:59.130
+<v Eve Porcello>I don't know, supported my career throughout this time to,
+
+722
+00:36:59.410 --> 00:37:02.238
+<v Eve Porcello>um, to just work together.
+
+723
+00:37:02.238 --> 00:37:03.610
+<v Alex Banks>There's been crying.
+
+724
+00:37:03.640 --> 00:37:05.060
+<v Eve Porcello>There's been a lot of crying.
+
+725
+00:37:05.060 --> 00:37:09.433
+<v Eve Porcello>There's been, there's been a lot of fighting, a lot of crying,
+
+726
+00:37:09.433 --> 00:37:13.900
+<v Eve Porcello>but ultimately our company's been in business for 8 years
+
+727
+00:37:13.900 --> 00:37:18.006
+<v Eve Porcello>and we teach and work together and everything goes well.
+
+728
+00:37:18.006 --> 00:37:20.090
+<v Eve Porcello>I mean, there is still fighting and crying,
+
+729
+00:37:20.090 --> 00:37:24.440
+<v Eve Porcello>of course, but yeah, and that will continue. But
+
+730
+00:37:24.930 --> 00:37:27.470
+<v Alex Banks>it's so funny, we like- we like to think that we're
+
+731
+00:37:27.500 --> 00:37:29.630
+<v Alex Banks>kind of like George Costanza's parents sometimes.
+
+732
+00:37:30.010 --> 00:37:33.551
+<v Alex Banks>Like, we just yell at each other like, why are you using a- you know,
+
+733
+00:37:33.551 --> 00:37:40.390
+<v Alex Banks>like, just use a hook, don't use a- you know, and, uh, it's really funny.
+
+734
+00:37:40.700 --> 00:37:44.070
+<v Alex Banks>Um, you know, you left out one really important, crucial key to this,
+
+735
+00:37:44.540 --> 00:37:48.650
+<v Alex Banks>which is, uh, Eve was finishing up DePaul when she was in this comedy group.
+
+736
+00:37:49.090 --> 00:37:52.950
+<v Alex Banks>And I had a company that was called the Alex Banks Development Company, ABDC.
+
+737
+00:37:53.310 --> 00:37:54.525
+<v Alex Banks>And we were building-
+
+738
+00:37:54.525 --> 00:37:56.630
+<v Eve Porcello>Like the Michael Scott Paper Company.
+
+739
+00:37:57.500 --> 00:37:59.422
+<v Alex Banks>So that's why we're successful, right? It's Eve.
+
+740
+00:37:59.450 --> 00:38:01.603
+<v Alex Banks>So when it came time to name a second company,
+
+741
+00:38:01.603 --> 00:38:04.470
+<v Alex Banks>we didn't call it the Alex and Eve Development Company.
+
+742
+00:38:06.610 --> 00:38:08.964
+<v Alex Banks>But she said, yeah, it's like the Michael Scott paper company.
+
+743
+00:38:08.964 --> 00:38:11.120
+<v Alex Banks>And that's like pretty much what was going on.
+
+744
+00:38:11.150 --> 00:38:15.580
+<v Alex Banks>But I had people working with us and then Eve was like, hey, I have this class.
+
+745
+00:38:15.580 --> 00:38:17.040
+<v Alex Banks>I need to do an internship somewhere.
+
+746
+00:38:17.050 --> 00:38:18.600
+<v Alex Banks>And I was like, I got a business.
+
+747
+00:38:18.670 --> 00:38:20.207
+<v Alex Banks>You can do an internship at my company.
+
+748
+00:38:20.207 --> 00:38:22.000
+<v Alex Banks>And it was supposed to be sort of a joke and she was
+
+749
+00:38:22.000 --> 00:38:23.870
+<v Alex Banks>gonna be allowed to slack and and do everything.
+
+750
+00:38:24.110 --> 00:38:26.830
+<v Alex Banks>But she actually, she actually did a lot of great work.
+
+751
+00:38:27.020 --> 00:38:33.222
+<v Alex Banks>And in particular, she was really good at um just like testing things and you know,
+
+752
+00:38:33.222 --> 00:38:35.040
+<v Alex Banks>the ability to navigate apps and stuff.
+
+753
+00:38:35.040 --> 00:38:36.690
+<v Alex Banks>And I was like, that's all you need.
+
+754
+00:38:36.740 --> 00:38:39.000
+<v Alex Banks>Like, that's the base skill for like programming and stuff.
+
+755
+00:38:39.040 --> 00:38:40.389
+<v Alex Banks>So ever since then, I was like,
+
+756
+00:38:40.389 --> 00:38:42.090
+<v Alex Banks>you should learn to code and we should work
+
+757
+00:38:42.090 --> 00:38:44.410
+<v Alex Banks>together because I I knew you'd be great at it.
+
+758
+00:38:44.520 --> 00:38:46.533
+<v Alex Banks>You know, like I just knew that you had what it took.
+
+759
+00:38:46.533 --> 00:38:48.543
+<v Alex Banks>And then you would like do so much stuff where you would
+
+760
+00:38:48.543 --> 00:38:51.260
+<v Alex Banks>test my stuff and you'd be like, this doesn't work. You got to do better.
+
+761
+00:38:51.330 --> 00:38:53.717
+<v Alex Banks>You know, like all of that.
+
+762
+00:38:53.717 --> 00:38:56.330
+<v Alex Banks>So there was like the whole like quality line of that.
+
+763
+00:38:56.410 --> 00:39:00.760
+<v Alex Banks>And uh she did, she went off and did her own thing. And refused to do it.
+
+764
+00:39:00.780 --> 00:39:04.198
+<v Alex Banks>And I yelled the whole time because I was like, learn to code, we can make money.
+
+765
+00:39:04.198 --> 00:39:07.109
+<v Alex Banks>Like, you know, because she was going off and doing- like,
+
+766
+00:39:07.150 --> 00:39:08.660
+<v Alex Banks>she's like, no, I want to be in the humanities.
+
+767
+00:39:08.660 --> 00:39:12.343
+<v Alex Banks>Like, you know, which is like, it was great, but it was like, come on.
+
+768
+00:39:12.343 --> 00:39:13.860
+<v Alex Banks>So then she ended up in tech.
+
+769
+00:39:13.890 --> 00:39:15.551
+<v Alex Banks>She ended up getting all these jobs in tech,
+
+770
+00:39:15.600 --> 00:39:18.440
+<v Alex Banks>and then she ended up doing software specifications and all of this stuff.
+
+771
+00:39:18.570 --> 00:39:21.900
+<v Alex Banks>And then it was like, she would come home and ask, like, can the developers do this?
+
+772
+00:39:21.900 --> 00:39:25.020
+<v Alex Banks>They say they can't. And I'd be like, absolutely they can't.
+
+773
+00:39:25.870 --> 00:39:27.880
+<v Alex Banks>And she needed to like learn why and stuff.
+
+774
+00:39:27.890 --> 00:39:29.090
+<v Alex Banks>And then it's been great.
+
+775
+00:39:29.120 --> 00:39:32.140
+<v Alex Banks>So what what really started it is when we moved to Tahoe,
+
+776
+00:39:32.140 --> 00:39:35.134
+<v Alex Banks>because there's not- there's not a whole lot of other jobs here.
+
+777
+00:39:35.134 --> 00:39:38.580
+<v Alex Banks>So we really took it seriously, and it's been the best thing ever because honestly,
+
+778
+00:39:38.960 --> 00:39:41.734
+<v Alex Banks>um, we really complete each other when it comes to that.
+
+779
+00:39:41.810 --> 00:39:45.380
+<v Alex Banks>One of the reasons that Moon Highway has been around so long is because of Eve.
+
+780
+00:39:45.730 --> 00:39:49.647
+<v Alex Banks>You know, Alex Banks' development company did not stay around that long.
+
+781
+00:39:49.647 --> 00:39:52.940
+<v Alex Banks>So she's been really good with business decisions and marketing,
+
+782
+00:39:52.940 --> 00:39:56.926
+<v Alex Banks>and then she's like- this gift of teaching just like popped up, you know?
+
+783
+00:39:56.980 --> 00:40:00.090
+<v Alex Banks>So it's like So it's like, I I knew it, I knew it.
+
+784
+00:40:00.470 --> 00:40:04.560
+<v Alex Banks>I didn't know that it was gonna be this good, you know, like, so
+
+785
+00:40:05.550 --> 00:40:10.017
+<v chantastic>that's awesome. Well, I know you, you, you touch on this idea that I think is
+
+786
+00:40:10.017 --> 00:40:12.780
+<v chantastic>super important and I didn't really think we'd talk about this,
+
+787
+00:40:12.810 --> 00:40:19.053
+<v chantastic>but I think some of the best developers are people who came from product or kind
+
+788
+00:40:19.053 --> 00:40:25.120
+<v chantastic>of have like an interest in like humanities or like the human element of it,
+
+789
+00:40:25.120 --> 00:40:28.340
+<v chantastic>or like have that that way of communicating,
+
+790
+00:40:28.770 --> 00:40:30.980
+<v chantastic>you know, that gets people's attention, right?
+
+791
+00:40:30.980 --> 00:40:32.180
+<v chantastic>Which is, which is a very like,
+
+792
+00:40:32.180 --> 00:40:34.522
+<v chantastic>like something you have to work through in in comedy is like,
+
+793
+00:40:34.560 --> 00:40:36.620
+<v chantastic>you know, kind of getting and keeping people's attention.
+
+794
+00:40:36.880 --> 00:40:39.414
+<v chantastic>And I feel like this is something that's really fascinating.
+
+795
+00:40:39.414 --> 00:40:42.017
+<v chantastic>And I I love about, you know, the style that,
+
+796
+00:40:42.017 --> 00:40:45.700
+<v chantastic>that y'all are presenting is that it feels very personal.
+
+797
+00:40:46.040 --> 00:40:47.740
+<v chantastic>Um, but then also like having that,
+
+798
+00:40:47.740 --> 00:40:50.980
+<v chantastic>that sense of product really does make you a better developer.
+
+799
+00:40:50.980 --> 00:40:53.280
+<v chantastic>I know I'm all over the place, like with this, but like,
+
+800
+00:40:53.280 --> 00:40:56.016
+<v chantastic>I think I guess what I'm trying to say is like some of my favorite developers
+
+801
+00:40:56.016 --> 00:41:02.600
+<v chantastic>are people who didn't ever identify as being wanting to be a web developer. Right.
+
+802
+00:41:03.200 --> 00:41:06.171
+<v chantastic>But it's through that kind of like humanity that
+
+803
+00:41:06.171 --> 00:41:08.332
+<v chantastic>they understand things like even better than
+
+804
+00:41:08.332 --> 00:41:10.011
+<v chantastic>like someone who's really just kind of like
+
+805
+00:41:10.250 --> 00:41:12.310
+<v chantastic>looking at it from a code perspective ever could.
+
+806
+00:41:12.350 --> 00:41:14.260
+<v chantastic>And you know, you can kind of make those decisions of like,
+
+807
+00:41:14.358 --> 00:41:17.027
+<v chantastic>this sounds unreasonable that like a developer is not able to do this.
+
+808
+00:41:17.060 --> 00:41:19.090
+<v chantastic>And it's like, yeah, no, it is unreasonable.
+
+809
+00:41:19.090 --> 00:41:20.597
+<v chantastic>Like it's just code.
+
+810
+00:41:20.597 --> 00:41:22.930
+<v chantastic>We just gotta do what the humans need. Like.
+
+811
+00:41:26.250 --> 00:41:27.940
+<v chantastic>So I'm curious, like, you know,
+
+812
+00:41:27.940 --> 00:41:30.255
+<v chantastic>what do you have- what would you say to
+
+813
+00:41:30.255 --> 00:41:32.890
+<v chantastic>someone who is in kind of a similar spot where
+
+814
+00:41:33.550 --> 00:41:36.380
+<v chantastic>they have been toying with the idea of getting into tech but
+
+815
+00:41:37.130 --> 00:41:41.420
+<v chantastic>have maybe not felt like aligned with it, like personally?
+
+816
+00:41:41.970 --> 00:41:45.991
+<v chantastic>Um, like what was kind of the thing that really made it fun for you?
+
+817
+00:41:45.991 --> 00:41:50.378
+<v chantastic>And like, how were you able to bring your personality to this kind of,
+
+818
+00:41:50.378 --> 00:41:53.860
+<v chantastic>you know, possibly stale type of uh industry.
+
+819
+00:41:54.260 --> 00:41:59.283
+<v Alex Banks>I think, I I think too, like so many people look at this like this is the one,
+
+820
+00:41:59.300 --> 00:42:01.030
+<v Alex Banks>like this is the biggest choice of your life.
+
+821
+00:42:01.460 --> 00:42:02.820
+<v Alex Banks>Like this is what you're gonna be doing.
+
+822
+00:42:02.970 --> 00:42:05.590
+<v Alex Banks>Like, are you ready to commit to tech? Are you ready?
+
+823
+00:42:05.590 --> 00:42:09.460
+<v Alex Banks>Are you ready to be sending pull requests at like 12 o'clock on Sundays?
+
+824
+00:42:09.570 --> 00:42:10.580
+<v Alex Banks>Because this is your life now.
+
+825
+00:42:10.620 --> 00:42:12.668
+<v Alex Banks>You know, like I think that's kind of the
+
+826
+00:42:12.668 --> 00:42:14.580
+<v Alex Banks>biggest thing that gets in the way of anything.
+
+827
+00:42:14.730 --> 00:42:15.949
+<v Alex Banks>I've been in tech my whole life.
+
+828
+00:42:15.949 --> 00:42:17.020
+<v Alex Banks>I learned to program as a kid.
+
+829
+00:42:17.650 --> 00:42:19.420
+<v Alex Banks>I was computer science in college,
+
+830
+00:42:19.860 --> 00:42:21.919
+<v Alex Banks>but I've always been trying to get out of tech, you know,
+
+831
+00:42:21.919 --> 00:42:24.900
+<v Alex Banks>like I went to Chicago and spent 8 years acting and tech
+
+832
+00:42:24.950 --> 00:42:27.508
+<v Alex Banks>was awesome because it supported all that, you know.
+
+833
+00:42:27.508 --> 00:42:29.340
+<v Alex Banks>I had the flexibility to go to stuff during the
+
+834
+00:42:29.340 --> 00:42:31.120
+<v Alex Banks>day and auditions and if something came up,
+
+835
+00:42:31.280 --> 00:42:33.787
+<v Alex Banks>you know, and all this at the same time I was building companies.
+
+836
+00:42:33.787 --> 00:42:36.520
+<v Alex Banks>It was fun, you know what I'm saying, but it wasn't the number one thing.
+
+837
+00:42:36.580 --> 00:42:39.450
+<v Alex Banks>And then it's like we've done that with other businesses and other industries
+
+838
+00:42:39.570 --> 00:42:42.120
+<v Alex Banks>and now we've gotten to this point in our lives where it's like, well,
+
+839
+00:42:42.120 --> 00:42:45.358
+<v Alex Banks>we've created all this flexibility So the number one thing is
+
+840
+00:42:45.358 --> 00:42:47.840
+<v Alex Banks>like really like skiing and mountain biking and stuff like that,
+
+841
+00:42:47.920 --> 00:42:51.020
+<v Alex Banks>and you just build the tech around to fit that, you know.
+
+842
+00:42:51.120 --> 00:42:54.250
+<v Alex Banks>So, but the value in that, the real value in not looking
+
+843
+00:42:54.250 --> 00:42:56.090
+<v Alex Banks>at it like it's the one thing that you're gonna do,
+
+844
+00:42:56.510 --> 00:42:58.790
+<v Alex Banks>is that you actually get creativity from the
+
+845
+00:42:58.790 --> 00:43:00.810
+<v Alex Banks>other things that you do and inspiration,
+
+846
+00:43:00.810 --> 00:43:02.830
+<v Alex Banks>and that's what inspires your tech.
+
+847
+00:43:03.290 --> 00:43:06.500
+<v Alex Banks>So we- I talked about this earlier, which is, which is kind of funny.
+
+848
+00:43:07.250 --> 00:43:12.490
+<v Alex Banks>In improv, you can stay in Chicago and you can do improv comedy all the time.
+
+849
+00:43:12.880 --> 00:43:15.450
+<v Alex Banks>But what happens is, is things start to get flat
+
+850
+00:43:15.580 --> 00:43:17.650
+<v Alex Banks>because you become a copy of a copy of a copy.
+
+851
+00:43:17.680 --> 00:43:20.746
+<v Alex Banks>Like, all you know about the world is from improv shows that you've seen,
+
+852
+00:43:20.746 --> 00:43:23.307
+<v Alex Banks>and you go to improv shows and improv classes and do that all the time,
+
+853
+00:43:23.307 --> 00:43:25.546
+<v Alex Banks>and then you just act like these characters that you see.
+
+854
+00:43:25.670 --> 00:43:29.344
+<v Alex Banks>Whereas if you actually get out in the world and do something other than improv,
+
+855
+00:43:29.430 --> 00:43:31.653
+<v Alex Banks>you have all of this real-world experience
+
+856
+00:43:31.653 --> 00:43:34.040
+<v Alex Banks>to pull from and bring it back into improv.
+
+857
+00:43:34.330 --> 00:43:36.324
+<v Alex Banks>And tech is the exact same way.
+
+858
+00:43:36.410 --> 00:43:41.610
+<v Alex Banks>Like, every app idea that we have revolves around being a user in the world,
+
+859
+00:43:41.620 --> 00:43:43.868
+<v Alex Banks>you know, like having some other hobby or
+
+860
+00:43:43.868 --> 00:43:45.640
+<v Alex Banks>having some other passion that you're like,
+
+861
+00:43:45.670 --> 00:43:47.494
+<v Alex Banks>you know what, I can make this passion more
+
+862
+00:43:47.494 --> 00:43:48.951
+<v Alex Banks>efficient because I know how to program too.
+
+863
+00:43:48.951 --> 00:43:51.402
+<v Alex Banks>Like, it's- those are the things that I think are important.
+
+864
+00:43:51.402 --> 00:43:54.780
+<v Alex Banks>So tech brings stuff to, to the other part of our lives,
+
+865
+00:43:54.830 --> 00:43:56.820
+<v Alex Banks>but the other part of our lives has always inspired tech.
+
+866
+00:43:57.310 --> 00:44:00.380
+<v Eve Porcello>And I also think that we always talk about,
+
+867
+00:44:00.610 --> 00:44:03.908
+<v Eve Porcello>joke about how when we tell people what we do for work,
+
+868
+00:44:04.040 --> 00:44:05.814
+<v Eve Porcello>they're like, oh, I can't do that.
+
+869
+00:44:05.814 --> 00:44:07.494
+<v Eve Porcello>You must be really good at math.
+
+870
+00:44:07.494 --> 00:44:10.520
+<v Eve Porcello>And I'm always like, no, I'm definitely not good at math.
+
+871
+00:44:10.570 --> 00:44:11.791
+<v Eve Porcello>Good at math at all.
+
+872
+00:44:11.791 --> 00:44:16.600
+<v Eve Porcello>Um, and then they're like, well, you must have gone to computer science,
+
+873
+00:44:16.800 --> 00:44:19.712
+<v Eve Porcello>uh, university for computer science.
+
+874
+00:44:19.720 --> 00:44:21.770
+<v Eve Porcello>And I was like, no, I haven't done that either.
+
+875
+00:44:21.780 --> 00:44:25.863
+<v Eve Porcello>But I feel like there are so many different roles
+
+876
+00:44:25.863 --> 00:44:28.603
+<v Eve Porcello>in technology because technology is- obviously,
+
+877
+00:44:28.690 --> 00:44:32.526
+<v Eve Porcello>this is such a boring statement, but technology is a big part of our lives.
+
+878
+00:44:32.526 --> 00:44:35.067
+<v Eve Porcello>I don't know if you guys knew that, but, um,
+
+879
+00:44:35.067 --> 00:44:38.347
+<v Eve Porcello>I think that because there are so many different
+
+880
+00:44:38.347 --> 00:44:41.170
+<v Eve Porcello>roles that you can take on at a tech company,
+
+881
+00:44:41.290 --> 00:44:44.170
+<v Eve Porcello>you can find your place no matter what your background is.
+
+882
+00:44:44.170 --> 00:44:48.440
+<v Eve Porcello>So for me, that's empathizing with people who
+
+883
+00:44:48.750 --> 00:44:51.161
+<v Eve Porcello>might not think of themselves as developers,
+
+884
+00:44:51.161 --> 00:44:53.290
+<v Eve Porcello>who might not see themselves in groups of
+
+885
+00:44:53.310 --> 00:44:56.799
+<v Eve Porcello>people who are- this has changed over time,
+
+886
+00:44:56.799 --> 00:45:01.045
+<v Eve Porcello>but, um, I don't know, stereotypes of who developers are.
+
+887
+00:45:01.060 --> 00:45:04.020
+<v Eve Porcello>I never really saw myself in those, uh, shoes,
+
+888
+00:45:04.020 --> 00:45:09.083
+<v Eve Porcello>but Now I feel like because I can empathize with people
+
+889
+00:45:09.083 --> 00:45:11.723
+<v Eve Porcello>who are going through that process of feeling like, oh,
+
+890
+00:45:11.723 --> 00:45:13.004
+<v Eve Porcello>I don't know if this is for me,
+
+891
+00:45:13.004 --> 00:45:16.132
+<v Eve Porcello>I should probably go back and work at the- I don't know,
+
+892
+00:45:16.132 --> 00:45:20.070
+<v Eve Porcello>I should work at the ticket office at a comedy theater or whatever.
+
+893
+00:45:20.090 --> 00:45:25.820
+<v Eve Porcello>Um, I feel like I have a different insight into how people are learning.
+
+894
+00:45:26.150 --> 00:45:30.535
+<v Eve Porcello>And then I also want to- it's important to do your job well,
+
+895
+00:45:30.630 --> 00:45:34.591
+<v Eve Porcello>but it's this stuff isn't that important ultimately. Like, yeah,
+
+896
+00:45:34.591 --> 00:45:34.832
+<v chantastic>yeah,
+
+897
+00:45:34.832 --> 00:45:40.784
+<v Eve Porcello>deciding between higher-order components and render props, like, who cares?
+
+898
+00:45:40.790 --> 00:45:45.246
+<v Eve Porcello>Um, I think that's a really fun conversation to have.
+
+899
+00:45:45.246 --> 00:45:49.173
+<v Eve Porcello>I think it's a really fun, um, like, hobby to have.
+
+900
+00:45:49.173 --> 00:45:52.030
+<v Eve Porcello>It's going to potentially make you better at your job,
+
+901
+00:45:52.290 --> 00:45:54.450
+<v Eve Porcello>but at the same time, you shouldn't feel like, oh,
+
+902
+00:45:54.710 --> 00:45:59.020
+<v Eve Porcello>these people say render props are better and I'm not as
+
+903
+00:45:59.060 --> 00:46:02.457
+<v Eve Porcello>good as them because I don't understand why, you know.
+
+904
+00:46:02.457 --> 00:46:07.889
+<v Eve Porcello>So I feel like I feel like there's
+
+905
+00:46:07.889 --> 00:46:09.610
+<v Eve Porcello>a lot of gatekeeping that goes on.
+
+906
+00:46:09.610 --> 00:46:13.105
+<v Eve Porcello>And I like to think of my like personal
+
+907
+00:46:13.130 --> 00:46:18.169
+<v Eve Porcello>brand as like a goofball clown who is
+
+908
+00:46:18.169 --> 00:46:23.850
+<v Eve Porcello>just trying to have fun and make people have a little more fun learning things.
+
+909
+00:46:23.850 --> 00:46:27.010
+<v Eve Porcello>And hopefully that will make them stay, you know?
+
+910
+00:46:27.180 --> 00:46:28.442
+<v Alex Banks>Yeah, we don't, we don't know anything.
+
+911
+00:46:28.442 --> 00:46:31.740
+<v Alex Banks>We act like we know so much stuff, like, but it's really like we just Google stuff.
+
+912
+00:46:31.740 --> 00:46:33.090
+<v Alex Banks>We're like kids, right?
+
+913
+00:46:33.640 --> 00:46:35.962
+<v Alex Banks>That are just constantly checking up on their parents.
+
+914
+00:46:36.010 --> 00:46:38.230
+<v Alex Banks>So it's like you hear this term and then you like,
+
+915
+00:46:38.260 --> 00:46:40.880
+<v Alex Banks>we go Google it and we figure it out and then we know it forever, right?
+
+916
+00:46:40.880 --> 00:46:42.820
+<v Alex Banks>It's like we took the time to figure out what render
+
+917
+00:46:42.820 --> 00:46:44.670
+<v Alex Banks>props are and now we're like, well, what do you think?
+
+918
+00:46:44.750 --> 00:46:46.256
+<v Alex Banks>Render props are higher-order components.
+
+919
+00:46:46.256 --> 00:46:48.384
+<v Alex Banks>And then other people hear that and they're like,
+
+920
+00:46:48.384 --> 00:46:50.250
+<v Alex Banks>oh my God, they must know calculus.
+
+921
+00:46:50.250 --> 00:46:54.093
+<v Alex Banks>Like, you know, it's like, it is like, no, just go, you can go Google these things.
+
+922
+00:46:54.093 --> 00:46:57.015
+<v Alex Banks>That's the, that's why going to meetups and stuff and listening to stuff is
+
+923
+00:46:57.015 --> 00:47:00.210
+<v Alex Banks>so important because you just write down the things that you don't know.
+
+924
+00:47:00.800 --> 00:47:03.470
+<v Alex Banks>And then look them up. And then the next time you know what it is,
+
+925
+00:47:03.470 --> 00:47:07.077
+<v Alex Banks>unless it's something like totally hard, like, and we're there too.
+
+926
+00:47:07.077 --> 00:47:10.270
+<v Alex Banks>Like, I think that what we all underplay in this when it
+
+927
+00:47:10.270 --> 00:47:12.530
+<v Alex Banks>comes to gatekeeping is how much we don't know all the time.
+
+928
+00:47:12.537 --> 00:47:16.117
+<v Alex Banks>And like, we don't know stuff all the time, like, and then everything changes.
+
+929
+00:47:16.117 --> 00:47:18.450
+<v Alex Banks>So we don't know everything again, you know, just like-
+
+930
+00:47:19.880 --> 00:47:21.700
+<v Eve Porcello>Yeah. And circling back on that, the book,
+
+931
+00:47:21.770 --> 00:47:24.753
+<v Eve Porcello>like things we said you have to do and are the
+
+932
+00:47:24.753 --> 00:47:28.050
+<v Eve Porcello>best practice in version 1 of the React book. Guess what?
+
+933
+00:47:28.170 --> 00:47:31.360
+<v Eve Porcello>3 years later, wildly different.
+
+934
+00:47:31.730 --> 00:47:37.203
+<v Eve Porcello>And so I would love to- I would love to say that these things always stay the same,
+
+935
+00:47:37.203 --> 00:47:40.037
+<v Eve Porcello>but the, the thing, as Alex said,
+
+936
+00:47:40.037 --> 00:47:44.660
+<v Eve Porcello>you need to be able to constantly do is just Google it, try to figure it out,
+
+937
+00:47:44.660 --> 00:47:47.873
+<v Eve Porcello>and be curious about how to learn the newest thing,
+
+938
+00:47:47.873 --> 00:47:50.100
+<v Eve Porcello>because it's definitely changing.
+
+939
+00:47:51.210 --> 00:47:55.240
+<v chantastic>I think that's really strong advice to kind of, kind of wind down on.
+
+940
+00:47:55.320 --> 00:47:57.578
+<v chantastic>Um, but one thing I really like to ask people,
+
+941
+00:47:57.578 --> 00:48:00.630
+<v chantastic>you know, at the end of every episode is, you know,
+
+942
+00:48:00.630 --> 00:48:07.070
+<v chantastic>with the best practices and the technology and everything changing so rapidly,
+
+943
+00:48:07.510 --> 00:48:12.130
+<v chantastic>what are things that you're really excited about for like the near-term future?
+
+944
+00:48:12.130 --> 00:48:14.052
+<v chantastic>So like maybe like 3 to 5 years,
+
+945
+00:48:14.052 --> 00:48:16.212
+<v chantastic>like what are the things that you think are just really going
+
+946
+00:48:16.212 --> 00:48:18.509
+<v chantastic>to change the way that we develop by the time
+
+947
+00:48:18.509 --> 00:48:21.070
+<v chantastic>that uh Learning React version 3 comes out?
+
+948
+00:48:21.410 --> 00:48:25.165
+<v Alex Banks>So I, I always think that real-time applications are underplayed and they're
+
+949
+00:48:25.165 --> 00:48:27.990
+<v Alex Banks>really coming up more and more and there's more tools to support that.
+
+950
+00:48:28.360 --> 00:48:30.823
+<v Alex Banks>So, but I think like subscription-based applications,
+
+951
+00:48:30.823 --> 00:48:33.110
+<v Alex Banks>WebSockets, TCP sockets, like any,
+
+952
+00:48:33.590 --> 00:48:39.097
+<v Alex Banks>anything that you can do in real time is like way underplayed on the web because
+
+953
+00:48:39.097 --> 00:48:41.830
+<v Alex Banks>we have the technology to support it and we're just not using it enough.
+
+954
+00:48:41.950 --> 00:48:44.100
+<v Alex Banks>So I think we're gonna see more and more and more of that.
+
+955
+00:48:44.500 --> 00:48:45.490
+<v Eve Porcello>Yeah, I think so too.
+
+956
+00:48:45.490 --> 00:48:49.573
+<v Eve Porcello>I, you kind of stole my idea, but, um, that's your idea to be fair.
+
+957
+00:48:49.573 --> 00:48:56.102
+<v Eve Porcello>But, um, I think we're interested in kind of the stream interface for
+
+958
+00:48:56.102 --> 00:49:02.130
+<v Eve Porcello>GraphQL and how GraphQL plugs into React and and how that affects Suspense.
+
+959
+00:49:02.360 --> 00:49:06.543
+<v Eve Porcello>And I'm just explaining how our books are gonna change.
+
+960
+00:49:06.543 --> 00:49:09.367
+<v Eve Porcello>Our GraphQL and React books will change in the future, I guess.
+
+961
+00:49:09.530 --> 00:49:12.090
+<v Eve Porcello>But I'm really interested to see how,
+
+962
+00:49:12.600 --> 00:49:16.330
+<v Eve Porcello>as we have more and more asynchronous applications,
+
+963
+00:49:16.330 --> 00:49:19.385
+<v Eve Porcello>how are we gonna handle data loading in our apps?
+
+964
+00:49:19.385 --> 00:49:25.291
+<v Eve Porcello>Because it feels like that story isn't done being told quite yet.
+
+965
+00:49:25.960 --> 00:49:30.310
+<v Eve Porcello>So yeah, GraphQL, of course, but I mean, like uh,
+
+966
+00:49:30.620 --> 00:49:32.805
+<v Eve Porcello>how exactly is what I'm most interested in.
+
+967
+00:49:32.805 --> 00:49:34.370
+<v Alex Banks>And you know, you bring up another good point
+
+968
+00:49:34.400 --> 00:49:35.737
+<v Alex Banks>because it's really streaming in general.
+
+969
+00:49:35.737 --> 00:49:37.972
+<v Alex Banks>I'm telling people who aren't in tech to get into streaming.
+
+970
+00:49:37.972 --> 00:49:40.347
+<v Alex Banks>So like, you know, my photographer friends, I'm like,
+
+971
+00:49:40.347 --> 00:49:42.380
+<v Alex Banks>oh yeah, you need to learn this software and do this.
+
+972
+00:49:42.420 --> 00:49:44.243
+<v Alex Banks>And just like, why you should be streaming weddings.
+
+973
+00:49:44.243 --> 00:49:46.583
+<v Alex Banks>Like, everybody wants their wedding stream. Not everybody can come.
+
+974
+00:49:46.583 --> 00:49:47.798
+<v Alex Banks>People want to see them get married.
+
+975
+00:49:47.798 --> 00:49:49.350
+<v Alex Banks>And like, you can put a price tag on that.
+
+976
+00:49:49.380 --> 00:49:53.440
+<v Alex Banks>Like, um, so I tell people, like, whatever business you're in across the board,
+
+977
+00:49:53.490 --> 00:49:56.120
+<v Alex Banks>try and figure out like what Twitch and YouTube is doing for like like,
+
+978
+00:49:56.390 --> 00:49:57.032
+<v chantastic>that's interesting,
+
+979
+00:49:57.032 --> 00:49:58.650
+<v Alex Banks>more real-time stuff actually.
+
+980
+00:49:59.820 --> 00:50:00.254
+<v chantastic>Yeah,
+
+981
+00:50:00.254 --> 00:50:01.830
+<v Eve Porcello>always back to that.
+
+982
+00:50:04.020 --> 00:50:06.686
+<v chantastic>Awesome. Well, hey, thanks so much for your time.
+
+983
+00:50:06.686 --> 00:50:08.446
+<v chantastic>I want to give you an opportunity to tell people about—
+
+984
+00:50:08.446 --> 00:50:10.920
+<v chantastic>like you mentioned, uh, you have Learning GraphQL as well.
+
+985
+00:50:11.150 --> 00:50:15.330
+<v chantastic>Um, if people want to like get, um, either of your books or find out even more about
+
+986
+00:50:15.330 --> 00:50:18.967
+<v chantastic>the trainings and education that you do, where do they— where do they find that?
+
+987
+00:50:18.967 --> 00:50:20.310
+<v chantastic>And where do they find you on the internet?
+
+988
+00:50:20.570 --> 00:50:25.918
+<v Eve Porcello>You can go to moonhighway.com for a list of— a list—
+
+989
+00:50:25.918 --> 00:50:28.797
+<v Eve Porcello>a website that tells you a list of all of our—
+
+990
+00:50:28.797 --> 00:50:29.194
+<v chantastic>a render
+
+991
+00:50:29.194 --> 00:50:32.570
+<v Eve Porcello>prop, render the list, render prop, higher-order component list,
+
+992
+00:50:32.570 --> 00:50:36.649
+<v Eve Porcello>um, a virtualized list of all of the things that we're working on.
+
+993
+00:50:36.649 --> 00:50:41.970
+<v Eve Porcello>So, um, that is corporate training, that is video courses and books.
+
+994
+00:50:42.201 --> 00:50:47.010
+<v Eve Porcello>I also made a little short link, so if you go to bit.ly/learning-react,
+
+995
+00:50:47.600 --> 00:50:52.370
+<v Eve Porcello>you can get a 30-day trial for O'Reilly's website to read the book for free.
+
+996
+00:50:53.060 --> 00:50:57.361
+<v Eve Porcello>So they told me I could say that, but you No credit card required.
+
+997
+00:50:57.361 --> 00:50:58.853
+<v Eve Porcello>You can sign up for that.
+
+998
+00:50:58.853 --> 00:51:01.177
+<v Eve Porcello>And I think you could read the book in 30
+
+999
+00:51:01.177 --> 00:51:05.060
+<v Eve Porcello>days and uh uh ghost O'Reilly at that point.
+
+1000
+00:51:05.090 --> 00:51:09.109
+<v Eve Porcello>But or you can support us and buy the book on Amazon if you'd like to,
+
+1001
+00:51:09.150 --> 00:51:12.935
+<v Eve Porcello>um because we'd love to get it into more people's hands.
+
+1002
+00:51:12.935 --> 00:51:14.690
+<v Alex Banks>They have other books. They have other books.
+
+1003
+00:51:14.829 --> 00:51:16.651
+<v Alex Banks>The you know the other thing I was gonna say is
+
+1004
+00:51:16.651 --> 00:51:18.211
+<v Alex Banks>we're doing a lot of stuff in the GraphQL space.
+
+1005
+00:51:18.220 --> 00:51:20.462
+<v Alex Banks>But one thing I definitely want to get out there is we teach a
+
+1006
+00:51:20.462 --> 00:51:24.650
+<v Alex Banks>free GraphQL class every So it's called GraphQL is for Everyone,
+
+1007
+00:51:25.040 --> 00:51:27.769
+<v Alex Banks>and the idea is, is everyone can learn GraphQL.
+
+1008
+00:51:27.769 --> 00:51:29.050
+<v Alex Banks>You don't need to be a software engineer.
+
+1009
+00:51:29.250 --> 00:51:33.041
+<v Alex Banks>You can be a business administrator, a project manager, any type of stakeholder.
+
+1010
+00:51:33.041 --> 00:51:36.290
+<v Alex Banks>If your company uses it, it's a great class to take.
+
+1011
+00:51:36.660 --> 00:51:38.765
+<v Alex Banks>Um, and when I started in web development,
+
+1012
+00:51:38.765 --> 00:51:40.436
+<v Alex Banks>like, everybody knew how to check the database,
+
+1013
+00:51:40.436 --> 00:51:42.550
+<v Alex Banks>everybody knew how to use Access and stuff like that.
+
+1014
+00:51:42.770 --> 00:51:45.864
+<v Alex Banks>So we're trying to get everybody on board with GraphQL to make
+
+1015
+00:51:45.864 --> 00:51:47.750
+<v Alex Banks>it easier for teams to work together with their engineers.
+
+1016
+00:51:48.500 --> 00:51:50.680
+<v Eve Porcello>And the next one of those is on August 4th,
+
+1017
+00:51:50.720 --> 00:51:53.290
+<v Eve Porcello>and it's the first Tuesday of the month every month.
+
+1018
+00:51:53.580 --> 00:51:54.686
+<v chantastic>Awesome. I love it.
+
+1019
+00:51:54.686 --> 00:51:55.966
+<v chantastic>You all are doing so much.
+
+1020
+00:51:55.966 --> 00:52:00.238
+<v chantastic>I love seeing a, uh, like a marriage and a business partnership
+
+1021
+00:52:00.238 --> 00:52:03.756
+<v chantastic>work out like this so well that you can kind of like complement
+
+1022
+00:52:03.756 --> 00:52:06.030
+<v chantastic>each other and um kind of support each other's
+
+1023
+00:52:06.030 --> 00:52:08.180
+<v chantastic>strengths and do these like really amazing,
+
+1024
+00:52:08.580 --> 00:52:10.340
+<v chantastic>um, you know, trainings and books.
+
+1025
+00:52:10.340 --> 00:52:11.980
+<v chantastic>You got a lot going on.
+
+1026
+00:52:12.051 --> 00:52:16.145
+<v chantastic>Um, so I just continue to wish you the best for this launch.
+
+1027
+00:52:16.145 --> 00:52:19.474
+<v chantastic>I hope that many people right now will go and buy your,
+
+1028
+00:52:19.474 --> 00:52:24.399
+<v chantastic>buy your book and support your efforts and uh learn about React along the way.
+
+1029
+00:52:24.480 --> 00:52:25.682
+<v Eve Porcello>Thanks so much for having us.
+
+1030
+00:52:25.682 --> 00:52:27.263
+<v Alex Banks>Thank you so much. This was fun.
+
+1031
+00:52:27.263 --> 00:52:28.760
+<v chantastic>Thanks for being here.
+
+1032
+00:52:29.390 --> 00:52:33.870
+<v chantastic>This has been episode 102 of React Podcast with Eve Porcello,
+
+1033
+00:52:34.070 --> 00:52:36.135
+<v chantastic>Alex Banks, and chantastic.
+
+1034
+00:52:36.135 --> 00:52:40.420
+<v chantastic>For links, visit reactpodcast.com/102.
+
+1035
+00:52:40.420 --> 00:52:42.770
+<v chantastic>Thanks to our sponsors, Infinite Red and TestCafe.
+
+1036
+00:52:43.320 --> 00:52:46.410
+<v chantastic>If you're looking for an intuitive, easy-to-use,
+
+1037
+00:52:46.410 --> 00:52:51.130
+<v chantastic>and automated testing tool, give TestCafe Open Source Edition a try.
+
+1038
+00:52:51.130 --> 00:52:53.639
+<v chantastic>It's free to use, setup is painless,
+
+1039
+00:52:53.639 --> 00:52:58.050
+<v chantastic>and you don't have to install cumbersome web drivers for the supported browsers.
+
+1040
+00:52:58.440 --> 00:53:00.078
+<v chantastic>Experience TestCafe today,
+
+1041
+00:53:00.078 --> 00:53:06.050
+<v chantastic>download your copy by visiting testcafe.io, and enjoy testing.
+
+1042
+00:53:06.280 --> 00:53:10.271
+<v chantastic>If you have a project that's gone off the rails and need expert help,
+
+1043
+00:53:10.271 --> 00:53:11.956
+<v chantastic>get Infinite Red on your side.
+
+1044
+00:53:11.956 --> 00:53:15.677
+<v chantastic>They've been designing, building, and shipping apps for 10 years and
+
+1045
+00:53:15.677 --> 00:53:19.460
+<v chantastic>want to bring their expertise to your apps, products, and services.
+
+1046
+00:53:19.460 --> 00:53:25.278
+<v chantastic>They have a deal right now where you get $750 for referring 8 new projects.
+
+1047
+00:53:25.278 --> 00:53:31.180
+<v chantastic>Get expert help from Infinite Red at reactpodcast.infinite.red.
+
+1048
+00:53:31.560 --> 00:53:35.300
+<v chantastic>If you like this show, there's a fast, free way to demonstrate your support.
+
+1049
+00:53:35.510 --> 00:53:37.210
+<v chantastic>Leave us a review on iTunes.
+
+1050
+00:53:37.210 --> 00:53:40.242
+<v chantastic>It's the best way for you to let me know what you
+
+1051
+00:53:40.242 --> 00:53:43.130
+<v chantastic>think we're doing right and what we can improve.
+
+1052
+00:53:43.130 --> 00:53:47.373
+<v chantastic>2 to 3 minutes of your time helps us make the best show we possibly can.
+
+1053
+00:53:47.373 --> 00:53:52.580
+<v chantastic>As always, links and show notes for all episodes are available at reactpodcast.com.
+
+1054
+00:53:52.740 --> 00:53:55.361
+<v chantastic>This episode was edited by Mikael Delport.
+
+1055
+00:53:55.370 --> 00:53:59.002
+<v chantastic>It was produced by Mikael Delport and Sarah Jackson at Spec,
+
+1056
+00:53:59.002 --> 00:54:02.900
+<v chantastic>a network to help you level up in design and development.
+
+1057
+00:54:03.050 --> 00:54:08.320
+<v chantastic>Check out spec.fm for other shows that are sure to fast-track your career.
+
+1058
+00:54:08.320 --> 00:54:09.840
+<v chantastic>I'm your friend, chantastic.
+
+1059
+00:54:09.840 --> 00:54:10.983
+<v chantastic>Thanks for listening.
+
+1060
+00:54:10.983 --> 00:54:13.620
+<v chantastic>We'll be in your ears again next week.

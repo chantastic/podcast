@@ -1,0 +1,369 @@
+{
+ "stage": "B",
+ "slug": "101",
+ "version": 1,
+ "stageA": {
+  "providerId": "5ebb7c00-7596-46e8-b4ef-dcee9487cdb3",
+  "fingerprint": "b034b017c7fb186a8efef2893cc8cc044ca0c49bac6fb5b00895c8be7118a2ac",
+  "r2": "reactpodcast/transcripts/versions/101/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "a950a87456384d36caea99d154a35ab65e6a1767671100eadf60ad870b9d724f",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Chris Sev",
+  "Chris on Code",
+  "Wes Bos",
+  "React Hooks",
+  "ScreenFlow",
+  "Dreamweaver",
+  "Nicholas Cerminara",
+  "Jamstack",
+  "BuySellAds",
+  "RedwoodJS",
+  "Airtable",
+  "Notion",
+  "TypeScript",
+  "Infinite Red",
+  "TestCafe",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 101: Chris on Code on Scotch.io and Learning by Building\n\nEpisode notes:\nFeaturing\nChris Sev — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nMakeReactApps.com — Build real-world React projects\nWes Bos\nReact Hooks\nScreenFlow\nDreamweaver\nNicholas Cerminara , scotch.io co-founder\nJamstack\njwt — JSON Web Token\nBuySellAds\n100: The Business of Remix with Ryan Florence and Michael Jackson\nRedwoodJS\nAirtable\nNotion\nTypeScript\nVisual Studio Code\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nTestCafe\nTestCafe is a free, open-source Node.js tool for end-to-end web testing in JavaScript or TypeScript, with no WebDriver required. testcafe.io\n\nDescription:\nChris shares a behind the scenes look at scotch.io, the challenges of monetizing a blog, the identity crisis that comes with selling your business, and what he's cooking up next with makereactapps.com.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21031,
+  "outputTokens": 2100,
+  "usd": 0.1261,
+  "basis": "observed (42 runs)"
+ },
+ "usage": {
+  "input": 30350,
+  "output": 2253,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1665,
+ "runMs": 37301,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "f476f50d-8297-411f-a10d-a918a5981e8e",
+   "ms": 4834,
+   "usage": {
+    "input": 8149,
+    "output": 315,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "d7e390e8-0b8b-43eb-b3c2-53e9b8d3ceea",
+   "ms": 9953,
+   "usage": {
+    "input": 8593,
+    "output": 730,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "f673616b-079d-4f3d-9037-e7ef177e9532",
+   "ms": 10313,
+   "usage": {
+    "input": 8168,
+    "output": 771,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "d2900671-fdcd-4310-8e7d-213def56fd1d",
+   "ms": 6619,
+   "usage": {
+    "input": 5440,
+    "output": 437,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 109,
+   "ms": 1593203,
+   "speaker": "Chris Sev",
+   "old": "Discuss",
+   "new": "Disqus",
+   "source": "model-knowledge",
+   "reason": "The speaker is naming the third-party commenting service Disqus.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 45,
+   "replaced": [
+    "Discuss"
+   ],
+   "tokens": [
+    "Disqus"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. So, uh I don't know. We're we're like, oh, it could be like dev tips or— um there was a point where we wanted to rebuild, like build a new commenting system that would like I don't- I haven't been the biggest fan of Discuss or um Spot is the other one. So, uh, that was one thing that we wanted to do. Um, at one point there was like a Reddit alternative brewing, but still it's blank.",
+   "overCorrection": {
+    "oldWords": [
+     "Discuss"
+    ],
+    "newWords": [
+     "Disqus"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 168,
+   "ms": 2272898,
+   "speaker": "chantastic",
+   "old": "Wethen's",
+   "new": "Wathan's",
+   "source": "model-knowledge",
+   "reason": "Host of Full Stack Radio and creator of Refactoring UI/Tailwind UI is Adam Wathan.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 89,
+   "replaced": [
+    "Wethen's"
+   ],
+   "tokens": [
+    "Wathan's"
+   ],
+   "segmentBefore": "Yeah, yeah, yeah. I think what you said is really fascinating. And I think this is something that so many people miss. And I like I'm I include myself in that, right? Because, you know, I this this podcast is kind of kind of suffers from that same thing. I'll just I'm just gonna be like totally honest with with you and everybody listening. It like suffers from the same thing of like a podcast that I find really successful on this front is, um, you know, shoot, Adam Wethen's podcast. Fullstack Radio, because he he did ads for a little bit, but once he actually got his products right, he cut the ads. And now it's basically just, you know, he has conversations with people and then all of that podcast is kind of like directing people to products, you know, whether that be like Refactoring UI or Tailwind UI, like any of those products that that he has, it's just kind of like a marketing tool for those products. And um I'm kind of in that same, that same boat that you mentioned where it's like, you know, with a podcast, it's like, do you just like keep putting ads in? Like, do I just try to get like as many like ads as I can and like try to like, you know, start putting them in the actual conversations now, like you were saying, like putting them in the paragraphs and like, like, but it just feels gross. Um, and that's, that's such an interesting insight that I'd not really thought of yet, but like the idea of being able to use it almost as a banner for a product. So like blogs and podcasts, all that kind of stuff are a great advertising tool if you have something to point people to.",
+   "overCorrection": {
+    "oldWords": [
+     "Wethen's"
+    ],
+    "newWords": [
+     "Wathan's"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 181,
+   "ms": 2621235,
+   "speaker": "Chris Sev",
+   "old": "make-react-apps.com",
+   "new": "makereactapps.com",
+   "source": "notes",
+   "reason": "Domain is makereactapps.com per episode notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 29,
+   "replaced": [
+    "make-react-apps.com"
+   ],
+   "tokens": [
+    "makereactapps.com"
+   ],
+   "segmentBefore": "So asking them to pay for 20 when they're only like looking to do like 3 to 5. Um, so that's why I had to change it over to make-react-apps.com is because, uh, yeah, I, I guess 20 was a lot. So I guess the, the lesson I'm learning is like, whatever your goal is, Cut it in half and take the small win and then uh focus on what's next.",
+   "overCorrection": {
+    "oldWords": [
+     "make-react-apps.com"
+    ],
+    "newWords": [
+     "makereactapps.com"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 208,
+   "ms": 3004284,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host's handle is styled lowercase as in the seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 101 of React Podcast with Chris on Code and Chantastic. For links, visit reactpodcast.com/101. Thanks so much to our sponsors, Infinite Red and TestCafe. If you're looking for an intuitive, easy-to-use, and automated testing tool, give TestCafe Open Source Edition a try. A try. It's free to use, setup is painless, and you don't have to install cumbersome web drivers for the supported browsers. Experience TestCafe today. Download your copy by visiting testcafe.io and enjoy testing. If you have a project that's gone off the rails and needs expert help, get Infinite Red on your side. They've been designing, building, and shipping apps for 10 years and want to bring that experience to your apps, products, and services. They have a deal right now where you get $750 for referring a new project. Get expert help from Infinite Red at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chanta. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 125,
+   "ms": 1786140,
+   "speaker": "Chris Sev",
+   "old": "JOTS.",
+   "new": "JWTs.",
+   "source": "notes",
+   "reason": "JSON Web Tokens are commonly pronounced 'jots', and JWT appears in the episode notes.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 2,
+   "segment": 172,
+   "ms": 2360220,
+   "speaker": "chantastic",
+   "old": "Scott kind",
+   "new": "Scotch kind",
+   "source": "notes",
+   "reason": "Refers to the Scotch.io site discussed throughout.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 2,
+   "segment": 176,
+   "ms": 2502830,
+   "speaker": "chantastic",
+   "old": "make React apps.",
+   "new": "MakeReactApps.",
+   "source": "notes",
+   "reason": "Refers to the product MakeReactApps named in the notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  }
+ ],
+ "listens": [
+  {
+   "id": "9c349eed39",
+   "segment": 42,
+   "ms": 661012,
+   "time": "00:11:01",
+   "speaker": "chantastic",
+   "words": "20reactapps.com",
+   "note": "Episode notes give the site as MakeReactApps.com; check whether the speaker actually said 20reactapps.com or make-react-apps.com.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3458c68bc2",
+   "segment": 63,
+   "ms": 896000,
+   "time": "00:14:56",
+   "speaker": "Chris Sev",
+   "words": "With broadcasting.",
+   "note": "Low-confidence word; it may be 'Text broadcasting' echoing the previous speaker.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "00dd77daf1",
+   "segment": 109,
+   "ms": 1594483,
+   "time": "00:26:34",
+   "speaker": "Chris Sev",
+   "words": "Spot",
+   "note": "Possibly another commenting product (e.g. Spot.IM); confirm the name.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d51516f7c6",
+   "segment": 106,
+   "ms": 1568847,
+   "time": "00:26:08",
+   "speaker": "chantastic",
+   "words": "domain nap",
+   "note": "This is a low-confidence word; it may be 'nab' or 'snap'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a9389bf075",
+   "segment": 78,
+   "ms": 1248780,
+   "time": "00:20:48",
+   "speaker": "chantastic",
+   "words": "use Effect,",
+   "note": "Check whether the speaker said 'useEffect' here.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "28af56ff66",
+   "segment": 163,
+   "ms": 2222580,
+   "time": "00:37:02",
+   "speaker": "Chris Sev",
+   "words": "DIO",
+   "note": "Likely 'DO' (DigitalOcean abbreviation); low confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "89b5c2c60c",
+   "segment": 208,
+   "ms": 3098430,
+   "time": "00:51:38",
+   "speaker": "chantastic",
+   "words": "Chanta.",
+   "note": "Likely the host saying 'chantastic', truncated or misrecognised; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "11c1ca795f",
+   "segment": 208,
+   "ms": 3085668,
+   "time": "00:51:25",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's/producer's name spelling is unverified; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:03:16.324Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

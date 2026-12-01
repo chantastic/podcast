@@ -1,0 +1,437 @@
+{
+ "stage": "B",
+ "slug": "94",
+ "version": 1,
+ "stageA": {
+  "providerId": "6871a3a3-8d85-4a80-8cf7-3fdadb11666a",
+  "fingerprint": "48c0ac09e1c88cdea158e23472442de889fddd64cf8a7673a8c2b7cfe24a35de",
+  "r2": "reactpodcast/transcripts/versions/94/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "ba191942f301ec1b6187f61c699b987d775942b86b65483ade050bf03ca063a9",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Matt Perry",
+  "Pose",
+  "Popmotion",
+  "Apple Keynote",
+  "FLIP Your Animations",
+  "Paul Lewis",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 94: Matt Perry on Magic Motion and React Performance Anxiety\n\nEpisode notes:\nThis week Matt Perry tells about Magic Motion — the killer new feature for Framer Motion that makes shared element transitions easy for React developers\nWe talk about full-stack correction for FLIP animations, the virtuous relationship between product and open source, and how “fear-driven development” kept him from finding a Magic Motion solutions earlier…\nFeaturing\nMatt Perry — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\n35: Make the Web Look Great with Matt Perry. On declarative animation, open source management, and importance of the open web\n27: React Today and Tomorrow with the React Core Team\nThe Path To A Declaratively Animated Future — Matt’s talk at React Conf 2018\nPose — A truly simple animation library for React, React Native, and Vue\nPopmotion — Simple libraries for delightful interfaces\nFramer — Always interactive, lightning fast design\nFramer Motion — An open source React library to power production-ready animations. Design fluid animations for the web, across desktop and mobile\n“USP” — unique selling proposition on Wikipedia\nApple Keynote\n@framer magic motion search on Twitter\nFLIP Your Animations by Paul Lewis\nFramer Motion AnimatePresence implementation on GitHub\nFramer Motion SyncLayout implementation on GitHub\nreact-three-fiber\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nThis week Matt Perry tells about Magic Motion — the killer new feature for Framer Motion that makes shared element transitions easy for React developers\nWe talk about full-stack correction for FLIP animations, the virtuous relationship between product and open source, and how “fear-driven development” kept him from finding a Magic Motion solutions earlier…",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 22660,
+  "outputTokens": 2268,
+  "usd": 0.136,
+  "basis": "observed (49 runs)"
+ },
+ "usage": {
+  "input": 31052,
+  "output": 2203,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1683,
+ "runMs": 37452,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "ff7a003f-89b8-45bb-a494-e0da393bb627",
+   "ms": 9316,
+   "usage": {
+    "input": 7690,
+    "output": 676,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "279d2c97-38f8-4cd7-95d0-74dcbdba8c41",
+   "ms": 7012,
+   "usage": {
+    "input": 7926,
+    "output": 441,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "59a92531-349e-4779-9784-bb984e2bdb5c",
+   "ms": 3136,
+   "usage": {
+    "input": 8634,
+    "output": 132,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "781eeb96-9557-497a-90e3-930dffe893ab",
+   "ms": 12093,
+   "usage": {
+    "input": 6802,
+    "output": 954,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 33704,
+   "speaker": "chantastic",
+   "old": "magic motion",
+   "new": "Magic Motion",
+   "source": "notes",
+   "reason": "The feature name Magic Motion is capitalised in the notes.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 63,
+   "replaced": [
+    "magic",
+    "motion"
+   ],
+   "tokens": [
+    "Magic",
+    "Motion"
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. This week, Matt Perry tells us about Magic Motion, the killer new feature for Framer Motion that makes shared element transitions both beautiful and easy for React developers. We talk about full stack correction for FLIP animations, the virtuous relationship between product and open source, and how a culture of fear-driven development kept Matt from finding a magic motion solution sooner. Before we dive in, a quick word about our sponsor, Infinite Red. It's great to have a friend who knows a lot about the technology you're using, especially when that friend understands how hard it can be to learn something for the first time. If you're building a React or React Native app, Infinite Red is that friend. They want to help you finish and fix that app that will change your life. They've compassionately taught tens of thousands of developers through open source and their annual React Native conference, Chain React. Get the help you need and 2 free tickets to Chain React in 2021 when you start a new project. Referrals count as well. Visit reactpodcast.infinite.red and with their help, build a beautiful, functional app today. Matt Perry, welcome back to React Podcast.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 25,
+   "ms": 524720,
+   "speaker": "Matt Perry",
+   "old": "Animate shared layout",
+   "new": "AnimateSharedLayout",
+   "source": "model-knowledge",
+   "reason": "This is Framer Motion's AnimateSharedLayout component, which the recogniser split into three words.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 206,
+   "replaced": [
+    "Animate",
+    "shared",
+    "layout"
+   ],
+   "tokens": [
+    "AnimateSharedLayout"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, exactly. Like Magic Motion, uh, specifically is- and for those who don't know, I'll just like briefly explain that in Framer you can, um, draw any two screens and like link them with a little line tool, and you can animate between them in your prototype. Um, but it does some like more advanced shared layout stuff. So when you're on a, an iPhone, you might get a transition between a list view and a detail view, or a gallery- you know, there's the gallery view and the image view. So it makes these sorts of animations quite trivial to make because you just draw the little line. But I, I think they would have been happy for me to just have that as the, the, you know, we've made the feature, it's in Framer, sure, the end. But I kind of wanted to figure out, like, okay, which parts of this can we put into Framer Motion, which is the open source library, and which parts live in Framer. And I feel like we managed to get a good amount of this into, um, into Framer Motion and expose it in a way that made more sense for developers. So we've got this new Animate shared layout component, which is essentially shared layout transitions, um, and all you have to do is mark up your your code with, you know, this component and maybe a few props that say, you know, this is, you know, these two things are the same and these two completely separate components. So as a designer, it's as easy as drawing this line between two screens. But then as a developer, usually you'd get some crazy animation like this and you just put your head in your hands and go, oh my God, like, I bet- and, and not only would you- it wouldn't even be like, okay, that's gonna be super difficult to make. Like, if you give me 2, 3 weeks, I'll be able to make that. Are you gonna get the 2 or 3 weeks? Often not. So, yeah, now it's it's kind of— um, it should hopefully, if we've done our job correctly, um, it's as simple for the developer to implement it as it was for the designer just to draw that that line.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 39,
+   "ms": 853820,
+   "speaker": "Matt Perry",
+   "old": "flip",
+   "new": "FLIP",
+   "source": "seed",
+   "reason": "This refers to the FLIP animation technique.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 416,
+   "replaced": [
+    "flip"
+   ],
+   "tokens": [
+    "FLIP"
+   ],
+   "segmentBefore": "So yeah, it it so like I say in Framer, like it it it's kind of it's a way to animate between very simple um boxes here, boxes there. It's one color here, one color there, different border radius. You know, these two sorts of screens. But also it can be as complex as um list view to item view. And then, you know, if we've got a scroll view on one page and then you open up a a modal and then that opens up another dialog, you can go back through all of these and it will keep the scroll position for all of them, which is like. So, you know, super difficult to do. You can't do it in any other prototyping tool as far as I'm aware. And yeah, so like I said, I wanted the handover to be just as simple. So there'll be a guide. Um, I kind of toyed for a while. The the API itself was literally Magic Motion. There was a magic prop if you used it just on a single component. Um, and after a while, I kind of- I think it was like the day before I wanted to publish the open beta, I was just had a Hail Mary. I was like, this is, you know, this isn't an API. You can't just have a magic prop. So I had to talk to a couple of people. I'd been way too thick into developing it that I hadn't really seen the forest and the trees. And so that's why we ended up on- there's two features really. There's, um, auto in the API, in Framer Motion, there's automatic animation where, uh, before you could tag a component with animate equals, you know, equals and your prop. So, you know, x 100 or, you know, opacity 1, things like this. And sure, whenever those values changed, it would animate to them. But now you can just say, uh, motion.div.animate, and it will keep track of any changes that happens to it, whether it's, you know, style like opacity, background color, things like that, or it's as complicated as layout transitions. So, you know, you change a flexbox to a CSS grid, or you do You know, you can do anything you want, like position absolute to position, you know, fixed or something. And it will detect the changes in layout and it will animate them using a transform. We're using the sort of like classic flip technique.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 129,
+   "ms": 2588289,
+   "speaker": "Matt Perry",
+   "old": "AnimatedSharedLayout,",
+   "new": "AnimateSharedLayout,",
+   "source": "model-knowledge",
+   "reason": "The Framer Motion component is named AnimateSharedLayout.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 28,
+   "replaced": [
+    "AnimatedSharedLayout,"
+   ],
+   "tokens": [
+    "AnimateSharedLayout,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, it's tough to say what I'd want out of them. Maybe lower level access to, um, the lifecycle events. So at the moment, the, the wrapping component, AnimatedSharedLayout, it isn't actually something that we- I think if the lifecycles are different, we wouldn't actually need it, and we could actually do all a lot of this without any, um, wrapping component.",
+   "overCorrection": {
+    "oldWords": [
+     "AnimatedSharedLayout,"
+    ],
+    "newWords": [
+     "AnimateSharedLayout,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 131,
+   "ms": 2608612,
+   "speaker": "Matt Perry",
+   "old": "in animatePresence,",
+   "new": "in AnimatePresence,",
+   "source": "notes",
+   "reason": "The episode notes write the component name as AnimatePresence.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "in",
+    "animatePresence,"
+   ],
+   "tokens": [
+    "in",
+    "AnimatePresence,"
+   ],
+   "segmentBefore": "And it's the same with- so we use, um, for a lot of our demos, like the App Store demo and stuff, we use- we mix in animatePresence, which allows you to animate unmounting elements as well, unmounting components.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 133,
+   "ms": 2619481,
+   "speaker": "Matt Perry",
+   "old": "the animatePresence as",
+   "new": "the AnimatePresence as",
+   "source": "notes",
+   "reason": "The episode notes write the component name as AnimatePresence.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "the",
+    "animatePresence",
+    "as"
+   ],
+   "tokens": [
+    "the",
+    "AnimatePresence",
+    "as"
+   ],
+   "segmentBefore": "So the two together work really nicely. But if- but the animatePresence as well, like, that- does that need to be there, or is that a limitation of the- of the lifecycle methods that we get from React? So in those sorts of respects. But I, I would say a couple of wrapping components, you know, it's not gonna kill anyone, but it is- it's, it's almost like a shame when it's so- it's already so lightweight from what you have to write as a developer. It's like, oh, I just- I'd love to, you know, because you can't- like the, the shared layout stuff and the automatic animation stuff, they both use the majority of the same code. So it is possible to do loads without a wrapping component.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 153,
+   "ms": 3095253,
+   "speaker": "Matt Perry",
+   "old": "React Three Fiber",
+   "new": "react-three-fiber",
+   "source": "notes",
+   "reason": "The library is named react-three-fiber in the episode notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 21,
+   "replaced": [
+    "React",
+    "Three",
+    "Fiber"
+   ],
+   "tokens": [
+    "react-three-fiber"
+   ],
+   "segmentBefore": "Yeah. And so I want to see stuff like- I want to see those APIs. I want to see, like, um, React Three Fiber is such a, like, great project.",
+   "overCorrection": {
+    "oldWords": [
+     "React",
+     "Three",
+     "Fiber"
+    ],
+    "newWords": [
+     "react-three-fiber"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 162,
+   "ms": 3158215,
+   "speaker": "chantastic",
+   "old": "with Chantastic and",
+   "new": "with chantastic and",
+   "source": "seed",
+   "reason": "The seed list writes the host handle in lowercase.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "with",
+    "Chantastic",
+    "and"
+   ],
+   "tokens": [
+    "with",
+    "chantastic",
+    "and"
+   ],
+   "segmentBefore": "You too. This has been episode 94 of React Podcast with Chantastic and Matt Perry. Find the people and projects mentioned in this episode episode at reactpodcast.com/94. Thanks to our sponsor Infinite Red. They're ready to come alongside you to help fix and finish that app you've been dreaming of, built with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 tickets to Chain React Conf in 2021, and a beautiful functional app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec. A network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 162,
+   "ms": 3225054,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "The seed list writes the host handle in lowercase.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 194,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "You too. This has been episode 94 of React Podcast with chantastic and Matt Perry. Find the people and projects mentioned in this episode episode at reactpodcast.com/94. Thanks to our sponsor Infinite Red. They're ready to come alongside you to help fix and finish that app you've been dreaming of, built with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 tickets to Chain React Conf in 2021, and a beautiful functional app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec. A network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": -1,
+   "ms": null,
+   "speaker": null,
+   "old": "",
+   "new": "",
+   "source": "seed",
+   "reason": "",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "unknown segment"
+  }
+ ],
+ "listens": [
+  {
+   "id": "ed43c36778",
+   "segment": 31,
+   "ms": 636277,
+   "time": "00:10:36",
+   "speaker": "Matt Perry",
+   "words": "is an inFramer motion. So we add to it with inFramer.",
+   "note": "Likely 'in Framer Motion' / 'in Framer'; fixing it would change the word count, so it needs a listen.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "eec4375e29",
+   "segment": 39,
+   "ms": 725560,
+   "time": "00:12:05",
+   "speaker": "Matt Perry",
+   "words": "motion.div.animate",
+   "note": "Possibly 'motion.div animate' (the animate prop); check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6cd118adc0",
+   "segment": 76,
+   "ms": 1766430,
+   "time": "00:29:26",
+   "speaker": "chantastic",
+   "words": "so, so, example of this be like",
+   "note": "Low-confidence 'example'; probably 'an example of this would be', but the word count would change, so it is left as is.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0d798d49b5",
+   "segment": 121,
+   "ms": 2445713,
+   "time": "00:40:45",
+   "speaker": "Matt Perry",
+   "words": "simpler",
+   "note": "Low-confidence 'simpler'; possibly \"that's simpler\" or \"it's simpler\".",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d6b58f4e11",
+   "segment": 151,
+   "ms": 3051850,
+   "time": "00:50:51",
+   "speaker": "Matt Perry",
+   "words": "before this even glasses out",
+   "note": "Low-confidence 'glasses'; the intended wording is unclear and may be 'glasses come out'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "157d6fb03c",
+   "segment": 137,
+   "ms": 2670930,
+   "time": "00:44:30",
+   "speaker": "Matt Perry",
+   "words": "really gritty now, really unlikable",
+   "note": "'unlikable' may be a mishearing, possibly 'unopinionated' or similar.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:11:23.182Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

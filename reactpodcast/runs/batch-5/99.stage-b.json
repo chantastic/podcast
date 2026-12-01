@@ -1,0 +1,548 @@
+{
+ "stage": "B",
+ "slug": "99",
+ "version": 1,
+ "stageA": {
+  "providerId": "a40ffa42-80cb-473e-8737-cb8c50d0baca",
+  "fingerprint": "cbed1dfc96d35b063de7719581cadc35b32a55cf16916ce77c99b06bdcd11a41",
+  "r2": "reactpodcast/transcripts/versions/99/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "a9c9a13b2b0e3e0e315d9a0b0553f35349f62cf4d3f8dfcbf07a206b3bb1c204",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Michael Jackson",
+  "Ryan Florence",
+  "Remix",
+  "DHH",
+  "Turbolinks",
+  "PJAX",
+  "CodeIgniter",
+  "Marcy Sutton",
+  "React Router useLocationPending",
+  "Concurrent Mode",
+  "Yehuda Katz",
+  "Tom Dale",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 99: Michael Jackson and Ryan Florence on Remix\n\nEpisode notes:\nRemix — a killer React framework from the creators of React router\nReact router — Declarative Routing for React\n85: Michael Jackson on React router v6 and Empathy in Open Source on React Podcast\nRuby on Rails\nDHH — David Heinemeier Hansson, inventor or Rails\nTurbolinks\nPJAX\nCodeIgniter\nEmber routing — inspiration for nested UI\nMarcy Sutton\n75: Sunil Pai on The Future of UI Frameworks on React Podcast\nReact Router useLocationPending in v6.0.0-alpha.4 release\nConcurrent Mode in React\nunpkg\nHTTP caching\nYehuda Katz — creator of ember\nTom Dale — creator of ember\nFeaturing\nMichael Jackson — Twitter , GitHub , Website\nRyan Florence — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nMichael Jackson and Ryan Florence join chantastic to talk about Remix — a killer React framework from the creators of React Router.\nThis is a two part conversation.\nThis week, they dive into the technical challenges of building a React framework and why the ancient techniques found in Turbolinks and PJAX could be the key to high performance server-side rendered and generated React apps….",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 28713,
+  "outputTokens": 2866,
+  "usd": 0.1722,
+  "basis": "observed (44 runs)"
+ },
+ "usage": {
+  "input": 39496,
+  "output": 2588,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2097,
+ "runMs": 42713,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "6c5b0528-9abd-466b-944d-a8294ac92d83",
+   "ms": 7762,
+   "usage": {
+    "input": 7925,
+    "output": 549,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "e361c0ec-a591-4943-b20e-b9dd177ec07b",
+   "ms": 4706,
+   "usage": {
+    "input": 8942,
+    "output": 260,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "783756ae-6f00-436c-ab69-ddae058299df",
+   "ms": 12215,
+   "usage": {
+    "input": 7689,
+    "output": 1009,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "a00af0d9-32f6-43ed-a070-958cdb1585e7",
+   "ms": 7329,
+   "usage": {
+    "input": 8031,
+    "output": 439,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "89189927-d3e4-440c-8c22-72a2733cab18",
+   "ms": 5203,
+   "usage": {
+    "input": 6909,
+    "output": 331,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 97,
+   "ms": 2319064,
+   "speaker": "chantastic",
+   "old": "on Unpackage?",
+   "new": "on unpkg?",
+   "source": "notes",
+   "reason": "Michael Jackson's CDN project is unpkg, listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 68,
+   "replaced": [
+    "on",
+    "Unpackage?"
+   ],
+   "tokens": [
+    "on",
+    "unpkg?"
+   ],
+   "segmentBefore": "Yeah, yeah. Now, Michael, I wanted to go back to something that you had started talking about, but uh but I kind of cut you off to finish off this part of it. Um, I want to talk about the backends. And I feel like you're like such a good person to really like be thinking about this because you've spent— uh like is it 4 years now on Unpackage?",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage?"
+    ],
+    "newWords": [
+     "unpkg?"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 101,
+   "ms": 2341990,
+   "speaker": "chantastic",
+   "old": "from Unpackage,",
+   "new": "from unpkg,",
+   "source": "notes",
+   "reason": "Misrecognition of the project name unpkg.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 31,
+   "replaced": [
+    "from",
+    "Unpackage,"
+   ],
+   "tokens": [
+    "from",
+    "unpkg,"
+   ],
+   "segmentBefore": "Oh my gosh, time is going too fast. Okay, yeah, um, so I'm really kind of curious, like, from your perspective, like, what you've been infusing from what you've learned, um, from Unpackage, um, to really build out the kind of like backend connection pieces of, of Remix. You, you mentioned kind of having these, these pre-configured ways to build for platforms, you know, whether it be like a Lambda or, you know, Google Cloud Functions, et cetera.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 105,
+   "ms": 2497864,
+   "speaker": "Michael Jackson",
+   "old": "building Unpackage.",
+   "new": "building unpkg.",
+   "source": "notes",
+   "reason": "Misrecognition of the project name unpkg.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 355,
+   "replaced": [
+    "building",
+    "Unpackage."
+   ],
+   "tokens": [
+    "building",
+    "unpkg."
+   ],
+   "segmentBefore": "On Twitter, I've been kind of snarky about it. And I, thing is, I'm really not that snarky of a person. Like I just, I'm, I'm a, I'm a nice guy. So I just want people listening to the podcast to know that I'm you know, I'm not that snarky really, but we, we need to talk about HTTP caching because there is like, there is some weird stuff going around. And I'm like, I, I thought, I thought, here we were, I thought this was a solved problem. Like, you know, HTTP as a protocol is, um, it's a stateless protocol. And so, you know, you don't, you don't have these you know, live open connections, uh, to servers all the time. Of course you have WebSockets now, but, but, you know, typically you just- you make the request, you get the response, that's it. And so, you know, we've gotten good- I mean, it's 30 years old now, more than that, um, you know, we've gotten good at having, you know, uh, proxies for HTTP and, and caching servers, you know, middle servers and, and CDNs that, that manage caching, right? And so there's some pretty- and that's what helps make things really, really fast, right? So even if you have an origin server that's located in Des Moines, Iowa, you know, somebody browsing your site in, you know, Jakarta can actually load your site pretty quickly because you're, you know, you put your origin server behind a CDN like Cloudflare or something, and they have, uh, you know, they have 166 data centers all over the world, right? And, and it's something that we've been doing for years now, right? Akamai, uh CloudFront, uh from, from Amazon, uh Cloudflare, obviously, they're, they're, you know, uh Fastly. There are lots and lots of different CDNs, and, and anybody who's building a large, uh, uh website, enterprise-scale website, uh is familiar with this and is using this technique to optimize delivery of their sites around the world. And so that's something that I had to learn, um, you know, from experience when I was building Unpackage. Um, Unpackage, for anybody who's not familiar, is a reverse proxy for, uh, files that are on npm. So, uh, anything that somebody publishes to npm, you can get it over HTTP, and that's basically it. Um, and when I first started Unpackage, it was, it was a Heroku app, you know, it's just this app running on Heroku and who knows where uh data center, um, on a, on a dyno, whatever that is.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage."
+    ],
+    "newWords": [
+     "unpkg."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 105,
+   "ms": 2498790,
+   "speaker": "Michael Jackson",
+   "old": "Um, Unpackage, for",
+   "new": "Um, unpkg, for",
+   "source": "notes",
+   "reason": "Misrecognition of the project name unpkg.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 357,
+   "replaced": [
+    "Um,",
+    "Unpackage,",
+    "for"
+   ],
+   "tokens": [
+    "Um,",
+    "unpkg,",
+    "for"
+   ],
+   "segmentBefore": "On Twitter, I've been kind of snarky about it. And I, thing is, I'm really not that snarky of a person. Like I just, I'm, I'm a, I'm a nice guy. So I just want people listening to the podcast to know that I'm you know, I'm not that snarky really, but we, we need to talk about HTTP caching because there is like, there is some weird stuff going around. And I'm like, I, I thought, I thought, here we were, I thought this was a solved problem. Like, you know, HTTP as a protocol is, um, it's a stateless protocol. And so, you know, you don't, you don't have these you know, live open connections, uh, to servers all the time. Of course you have WebSockets now, but, but, you know, typically you just- you make the request, you get the response, that's it. And so, you know, we've gotten good- I mean, it's 30 years old now, more than that, um, you know, we've gotten good at having, you know, uh, proxies for HTTP and, and caching servers, you know, middle servers and, and CDNs that, that manage caching, right? And so there's some pretty- and that's what helps make things really, really fast, right? So even if you have an origin server that's located in Des Moines, Iowa, you know, somebody browsing your site in, you know, Jakarta can actually load your site pretty quickly because you're, you know, you put your origin server behind a CDN like Cloudflare or something, and they have, uh, you know, they have 166 data centers all over the world, right? And, and it's something that we've been doing for years now, right? Akamai, uh CloudFront, uh from, from Amazon, uh Cloudflare, obviously, they're, they're, you know, uh Fastly. There are lots and lots of different CDNs, and, and anybody who's building a large, uh, uh website, enterprise-scale website, uh is familiar with this and is using this technique to optimize delivery of their sites around the world. And so that's something that I had to learn, um, you know, from experience when I was building unpkg. Um, Unpackage, for anybody who's not familiar, is a reverse proxy for, uh, files that are on npm. So, uh, anything that somebody publishes to npm, you can get it over HTTP, and that's basically it. Um, and when I first started Unpackage, it was, it was a Heroku app, you know, it's just this app running on Heroku and who knows where uh data center, um, on a, on a dyno, whatever that is.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 105,
+   "ms": 2512527,
+   "speaker": "Michael Jackson",
+   "old": "started Unpackage,",
+   "new": "started unpkg,",
+   "source": "notes",
+   "reason": "Misrecognition of the project name unpkg.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 398,
+   "replaced": [
+    "started",
+    "Unpackage,"
+   ],
+   "tokens": [
+    "started",
+    "unpkg,"
+   ],
+   "segmentBefore": "On Twitter, I've been kind of snarky about it. And I, thing is, I'm really not that snarky of a person. Like I just, I'm, I'm a, I'm a nice guy. So I just want people listening to the podcast to know that I'm you know, I'm not that snarky really, but we, we need to talk about HTTP caching because there is like, there is some weird stuff going around. And I'm like, I, I thought, I thought, here we were, I thought this was a solved problem. Like, you know, HTTP as a protocol is, um, it's a stateless protocol. And so, you know, you don't, you don't have these you know, live open connections, uh, to servers all the time. Of course you have WebSockets now, but, but, you know, typically you just- you make the request, you get the response, that's it. And so, you know, we've gotten good- I mean, it's 30 years old now, more than that, um, you know, we've gotten good at having, you know, uh, proxies for HTTP and, and caching servers, you know, middle servers and, and CDNs that, that manage caching, right? And so there's some pretty- and that's what helps make things really, really fast, right? So even if you have an origin server that's located in Des Moines, Iowa, you know, somebody browsing your site in, you know, Jakarta can actually load your site pretty quickly because you're, you know, you put your origin server behind a CDN like Cloudflare or something, and they have, uh, you know, they have 166 data centers all over the world, right? And, and it's something that we've been doing for years now, right? Akamai, uh CloudFront, uh from, from Amazon, uh Cloudflare, obviously, they're, they're, you know, uh Fastly. There are lots and lots of different CDNs, and, and anybody who's building a large, uh, uh website, enterprise-scale website, uh is familiar with this and is using this technique to optimize delivery of their sites around the world. And so that's something that I had to learn, um, you know, from experience when I was building unpkg. Um, unpkg, for anybody who's not familiar, is a reverse proxy for, uh, files that are on npm. So, uh, anything that somebody publishes to npm, you can get it over HTTP, and that's basically it. Um, and when I first started Unpackage, it was, it was a Heroku app, you know, it's just this app running on Heroku and who knows where uh data center, um, on a, on a dyno, whatever that is.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage,"
+    ],
+    "newWords": [
+     "unpkg,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 110,
+   "ms": 2559288,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage can know",
+   "new": "unpkg can know",
+   "source": "notes",
+   "reason": "Misrecognition of the project name unpkg.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 83,
+   "replaced": [
+    "Unpackage",
+    "can",
+    "know,"
+   ],
+   "tokens": [
+    "unpkg",
+    "can",
+    "know,"
+   ],
+   "segmentBefore": "Oh yeah, right, Dino, dyno. Oh, that's- I mix them up. I don't know. Um, so, so anyways, this is this little app running on this little dyno somewhere, and it's serving, you know, millions of people all over the world. Well, how's it doing that? Gee, I wonder. Um, it's sitting behind a CDN, right? And it, and it, and it issues these really aggressive caching headers. So for example, you know, if you request, uh, react-16.8.0/index.js, um, we can, you know, Unpackage can know, okay, that file is, is pretty much never going to change because once you publish a package to npm, the contents of that package never change. You can't overwrite a previously published version for obvious reasons. Um, and so we're just gonna say that file is good to be cached for a year or more. Um, never, never gonna, you know, if once you get this file, you can keep it for as long as you want. And",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 114,
+   "ms": 2603844,
+   "speaker": "Michael Jackson",
+   "old": "in Unpackage.",
+   "new": "in unpkg.",
+   "source": "notes",
+   "reason": "Michael Jackson's CDN is unpkg, which is listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 65,
+   "replaced": [
+    "in",
+    "Unpackage."
+   ],
+   "tokens": [
+    "in",
+    "unpkg."
+   ],
+   "segmentBefore": "And so it gets, so it gets, you know, cached in data centers all over the world. And then, uh, pretty soon requests for that asset stop hitting the origin server. They just stop. They just don't hit the origin server anymore because they're cached in all the data centers around the world. And so, um, so I've worked on this for quite a while in Unpackage. Unpackage actually has a 99+ percent cache hit rate. That means, yeah, obviously the vast majority of the time that you're hitting Unpackage for a file, you are getting it from one of the 166 data centers spread out around the world, right? And so there's, you know, so, so HTTP caching, it works well. Um, and, and there's been kind of like this movement, I feel like, um, even among people who are like very, very with it uh in the web community to say, um, everything needs to be static, right? Everything must be static. Everything must be HTML, CSS, JavaScript, static, pre-generate as much as you can. Um, and, and that's nice and that's good, but, but you lose the ability then to vary the response based on who's doing the requesting. Right, so, you know, again, these- anybody who's building large websites nowadays has a, a login, has a user login, and those users have different things that they can see based on who they are, different permissions. And so if, if you're pre-generating this HTML page and you're supposed to serve that exact same HTML page to, you know, hundreds, potentially thousands, hundreds of thousands of different users, um, you can't really include any unique identifying information in that HTML page. And, and excuse me for explaining it like you're all 5, but this is like, this is basic like stuff, right? This is basic HTTP HTML stuff. So what you end up doing is in the pre-generation of that HTML page, you can't include any personally identifying information. Um, and so it ends up being kind of more or less like what we were talking about earlier, like a shell. Maybe you've got like the nav in there, you've got like your footer or whatever. It's",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage."
+    ],
+    "newWords": [
+     "unpkg."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 114,
+   "ms": 2604490,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage actually",
+   "new": "unpkg actually",
+   "source": "notes",
+   "reason": "Michael Jackson's CDN is unpkg, which is listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 67,
+   "replaced": [
+    "Unpackage",
+    "actually"
+   ],
+   "tokens": [
+    "unpkg",
+    "actually"
+   ],
+   "segmentBefore": "And so it gets, so it gets, you know, cached in data centers all over the world. And then, uh, pretty soon requests for that asset stop hitting the origin server. They just stop. They just don't hit the origin server anymore because they're cached in all the data centers around the world. And so, um, so I've worked on this for quite a while in unpkg. Unpackage actually has a 99+ percent cache hit rate. That means, yeah, obviously the vast majority of the time that you're hitting Unpackage for a file, you are getting it from one of the 166 data centers spread out around the world, right? And so there's, you know, so, so HTTP caching, it works well. Um, and, and there's been kind of like this movement, I feel like, um, even among people who are like very, very with it uh in the web community to say, um, everything needs to be static, right? Everything must be static. Everything must be HTML, CSS, JavaScript, static, pre-generate as much as you can. Um, and, and that's nice and that's good, but, but you lose the ability then to vary the response based on who's doing the requesting. Right, so, you know, again, these- anybody who's building large websites nowadays has a, a login, has a user login, and those users have different things that they can see based on who they are, different permissions. And so if, if you're pre-generating this HTML page and you're supposed to serve that exact same HTML page to, you know, hundreds, potentially thousands, hundreds of thousands of different users, um, you can't really include any unique identifying information in that HTML page. And, and excuse me for explaining it like you're all 5, but this is like, this is basic like stuff, right? This is basic HTTP HTML stuff. So what you end up doing is in the pre-generation of that HTML page, you can't include any personally identifying information. Um, and so it ends up being kind of more or less like what we were talking about earlier, like a shell. Maybe you've got like the nav in there, you've got like your footer or whatever. It's",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 114,
+   "ms": 2616375,
+   "speaker": "Michael Jackson",
+   "old": "hitting Unpackage",
+   "new": "hitting unpkg",
+   "source": "notes",
+   "reason": "Michael Jackson's CDN is unpkg, which is listed in the notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 88,
+   "replaced": [
+    "hitting",
+    "Unpackage"
+   ],
+   "tokens": [
+    "hitting",
+    "unpkg"
+   ],
+   "segmentBefore": "And so it gets, so it gets, you know, cached in data centers all over the world. And then, uh, pretty soon requests for that asset stop hitting the origin server. They just stop. They just don't hit the origin server anymore because they're cached in all the data centers around the world. And so, um, so I've worked on this for quite a while in unpkg. unpkg actually has a 99+ percent cache hit rate. That means, yeah, obviously the vast majority of the time that you're hitting Unpackage for a file, you are getting it from one of the 166 data centers spread out around the world, right? And so there's, you know, so, so HTTP caching, it works well. Um, and, and there's been kind of like this movement, I feel like, um, even among people who are like very, very with it uh in the web community to say, um, everything needs to be static, right? Everything must be static. Everything must be HTML, CSS, JavaScript, static, pre-generate as much as you can. Um, and, and that's nice and that's good, but, but you lose the ability then to vary the response based on who's doing the requesting. Right, so, you know, again, these- anybody who's building large websites nowadays has a, a login, has a user login, and those users have different things that they can see based on who they are, different permissions. And so if, if you're pre-generating this HTML page and you're supposed to serve that exact same HTML page to, you know, hundreds, potentially thousands, hundreds of thousands of different users, um, you can't really include any unique identifying information in that HTML page. And, and excuse me for explaining it like you're all 5, but this is like, this is basic like stuff, right? This is basic HTTP HTML stuff. So what you end up doing is in the pre-generation of that HTML page, you can't include any personally identifying information. Um, and so it ends up being kind of more or less like what we were talking about earlier, like a shell. Maybe you've got like the nav in there, you've got like your footer or whatever. It's",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 170,
+   "ms": 4080410,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host's name is styled lowercase per the seed list.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 15,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 99 of React Podcast with Michael Jackson, Ryan Florence, and myself, Chantastic. For links, visit reactpodcast.com/99. Thanks to Infinite Red for supporting this show. If you have a project that's gone off the rails and needs expert help, get Infinite Red on your side. They've been designing, building, and shipping apps for 10 years and want to help you through the hardest parts. They have a sweet deal going right now where if you refer a project, you get $750. Pretty sweet. Get expert help today at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 100,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase, matching the seed list.",
+   "confidence": 0.55,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.55) that is under the evidence bar"
+  },
+  {
+   "chunk": 0,
+   "segment": 17,
+   "ms": 468710,
+   "speaker": "chantastic",
+   "old": "big pipe?",
+   "new": "BigPipe?",
+   "source": "model-knowledge",
+   "reason": "Refers to BigPipe, Facebook's page-rendering technology mentioned in the context of Facebook infrastructure.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "4ff52276ff",
+   "segment": 37,
+   "ms": 704010,
+   "time": "00:11:44",
+   "speaker": "Ryan Florence",
+   "words": "303",
+   "note": "An unchanged cached resource normally returns HTTP 304. The speaker may have misspoken, so this was not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "9bbe601e39",
+   "segment": 76,
+   "ms": 1771347,
+   "time": "00:29:31",
+   "speaker": "Michael Jackson",
+   "words": "has it been over half",
+   "note": "Low-confidence 'half' followed by 'years?' in the next segment; the speaker may have said a number such as 'two'. It is unclear, so the text is left as is.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6740490ac8",
+   "segment": 108,
+   "ms": 2525904,
+   "time": "00:42:05",
+   "speaker": "Ryan Florence",
+   "words": "is that a new TypeScript?",
+   "note": "Likely a joke about Deno (TypeScript runtime) vs Heroku dyno; exact wording unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dc50f7f2d2",
+   "segment": 110,
+   "ms": 2529030,
+   "time": "00:42:09",
+   "speaker": "Michael Jackson",
+   "words": "Dino, dyno",
+   "note": "Probably 'Deno, dyno' referring to the Deno runtime; confirm by listening.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "fa833fc58a",
+   "segment": 170,
+   "ms": 4137836,
+   "time": "01:08:57",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5a7e0c33c3",
+   "segment": 168,
+   "ms": 3935099,
+   "time": "01:05:35",
+   "speaker": "Michael Jackson",
+   "words": "Reason React",
+   "note": "Possibly the library ReasonReact; I left it unchanged.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:05:33.028Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

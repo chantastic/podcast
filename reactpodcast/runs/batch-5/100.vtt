@@ -1,0 +1,3989 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.550
+<v chantastic>This is React Podcast.
+
+2
+00:00:01.830 --> 00:00:02.830
+<v chantastic>I'm chantastic.
+
+3
+00:00:11.780 --> 00:00:14.598
+<v chantastic>This is episode 100 of React Podcast.
+
+4
+00:00:14.598 --> 00:00:16.790
+<v chantastic>And I just want to say thank you.
+
+5
+00:00:16.850 --> 00:00:18.450
+<v chantastic>Thanks for listening.
+
+6
+00:00:18.450 --> 00:00:21.160
+<v chantastic>Without you, we couldn't get great guests to learn
+
+7
+00:00:21.190 --> 00:00:24.600
+<v chantastic>from or awesome sponsors to keep the show running.
+
+8
+00:00:24.650 --> 00:00:29.280
+<v chantastic>Your support and feedback has made this such a fun adventure.
+
+9
+00:00:29.340 --> 00:00:31.850
+<v chantastic>I'm grateful for you and our continued friendship.
+
+10
+00:00:32.400 --> 00:00:35.770
+<v chantastic>Here's to the next 100 being even better than the first.
+
+11
+00:00:36.720 --> 00:00:41.490
+<v chantastic>Today's episode is at the intersection of my 3 favorite React Podcast topics:
+
+12
+00:00:41.490 --> 00:00:45.857
+<v chantastic>entrepreneurship, open source, and of course, React.
+
+13
+00:00:45.857 --> 00:00:48.823
+<v chantastic>Michael Jackson and Ryan Florence join me to
+
+14
+00:00:48.823 --> 00:00:51.590
+<v chantastic>talk about their business plans for Remix,
+
+15
+00:00:51.590 --> 00:00:55.794
+<v chantastic>how it'll provide continued support for React Router and Reach UI,
+
+16
+00:00:55.840 --> 00:00:58.333
+<v chantastic>and how COVID forced them to evolve their
+
+17
+00:00:58.333 --> 00:01:01.450
+<v chantastic>business from in-person training to services.
+
+18
+00:01:01.750 --> 00:01:04.080
+<v chantastic>Now, first, a word about our sponsors.
+
+19
+00:01:04.390 --> 00:01:09.579
+<v chantastic>Having access to developers that know React inside and out and know the direction
+
+20
+00:01:09.579 --> 00:01:15.360
+<v chantastic>the library is headed can take your development and team dynamics to new heights.
+
+21
+00:01:15.420 --> 00:01:18.079
+<v chantastic>If you don't have that, you need to find it.
+
+22
+00:01:18.079 --> 00:01:20.387
+<v chantastic>And I recommend Infinite Red.
+
+23
+00:01:20.387 --> 00:01:22.168
+<v chantastic>They've been designing, building,
+
+24
+00:01:22.168 --> 00:01:25.133
+<v chantastic>and shipping apps for 10 years and want to bring
+
+25
+00:01:25.133 --> 00:01:28.897
+<v chantastic>that expertise to your apps, products, services.
+
+26
+00:01:28.897 --> 00:01:31.040
+<v chantastic>They have a pretty sweet deal right now where
+
+27
+00:01:31.040 --> 00:01:35.382
+<v chantastic>you get $750 for referring a new project.
+
+28
+00:01:35.382 --> 00:01:41.390
+<v chantastic>Get expert help from Infinite Red by visiting reactpodcast.infinite.red.
+
+29
+00:01:41.920 --> 00:01:44.730
+<v chantastic>End-to-end testing doesn't have to be painful and
+
+30
+00:01:44.730 --> 00:01:48.630
+<v chantastic>expensive because the harder it is, the less you'll do it.
+
+31
+00:01:48.630 --> 00:01:53.816
+<v chantastic>End-to-end testing should be quick and painless to ensure that you keep at it.
+
+32
+00:01:53.816 --> 00:01:58.150
+<v chantastic>TestCafe gives you everything you need to gain the confidence that
+
+33
+00:01:58.150 --> 00:02:02.717
+<v chantastic>your web app works as expected for every user on every deploy.
+
+34
+00:02:02.717 --> 00:02:05.387
+<v chantastic>It's free, open source, and setup is simple.
+
+35
+00:02:05.387 --> 00:02:08.583
+<v chantastic>TestCafe allows you to write tests in JavaScript or
+
+36
+00:02:08.583 --> 00:02:12.970
+<v chantastic>TypeScript and run them across all major modern browsers:
+
+37
+00:02:13.120 --> 00:02:16.530
+<v chantastic>Chrome, Firefox, Opera, Safari, and Microsoft Edge.
+
+38
+00:02:16.530 --> 00:02:20.786
+<v chantastic>Now, this is actually an area where most end-to-end testing tools struggle.
+
+39
+00:02:20.786 --> 00:02:22.864
+<v chantastic>It can be a real hassle to wrangle all the
+
+40
+00:02:22.864 --> 00:02:25.176
+<v chantastic>browser drivers needed to run those tests.
+
+41
+00:02:25.176 --> 00:02:28.281
+<v chantastic>TestCafe doesn't require web drivers or additional
+
+42
+00:02:28.281 --> 00:02:31.022
+<v chantastic>software for any of the supported browsers.
+
+43
+00:02:31.022 --> 00:02:33.497
+<v chantastic>After a short install, you're ready to test.
+
+44
+00:02:33.497 --> 00:02:36.782
+<v chantastic>TestCafe is free and open source, so it costs you nothing to try.
+
+45
+00:02:36.782 --> 00:02:42.070
+<v chantastic>Install it today by visiting testcafe.io and enjoy testing.
+
+46
+00:02:45.280 --> 00:02:46.950
+<v chantastic>All right. Welcome back to React Podcast.
+
+47
+00:02:47.090 --> 00:02:50.110
+<v chantastic>We're doing a second episode with uh Michael
+
+48
+00:02:50.110 --> 00:02:52.950
+<v chantastic>Jackson and Ryan Florence talking about Remix.
+
+49
+00:02:53.180 --> 00:02:56.310
+<v chantastic>The first one was all like super technical,
+
+50
+00:02:56.540 --> 00:03:00.270
+<v chantastic>uh talking about all of the things that are kind of the React Router APIs,
+
+51
+00:03:00.270 --> 00:03:03.335
+<v chantastic>like some of the ideas, the technical concepts and things that
+
+52
+00:03:03.335 --> 00:03:06.460
+<v chantastic>we're moving forward to that are gonna go into the product.
+
+53
+00:03:06.755 --> 00:03:10.310
+<v chantastic>Um, but today I want to talk a little bit more about the product,
+
+54
+00:03:10.640 --> 00:03:15.100
+<v chantastic>talk about kind of what led to the decision to make Remix.
+
+55
+00:03:15.500 --> 00:03:18.740
+<v chantastic>And, um, so yeah, let's let's dive back into it.
+
+56
+00:03:19.040 --> 00:03:24.976
+<v chantastic>Um, so for the last, uh, 5 years, has it been, uh,
+
+57
+00:03:24.976 --> 00:03:27.210
+<v chantastic>you've been running React training, is that right?
+
+58
+00:03:28.150 --> 00:03:28.510
+<v Michael Jackson>Yeah,
+
+59
+00:03:28.750 --> 00:03:29.876
+<v chantastic>5, 5 years.
+
+60
+00:03:29.876 --> 00:03:30.990
+<v Ryan Florence>I know, it's crazy.
+
+61
+00:03:32.460 --> 00:03:33.513
+<v Michael Jackson>I'm 5 years old.
+
+62
+00:03:33.513 --> 00:03:37.336
+<v chantastic>I was just thinking, it's, you know, like today it's like what, May 27th?
+
+63
+00:03:37.410 --> 00:03:43.250
+<v chantastic>And I think React itself turns 7 in on the 30th or the 29th or something like that,
+
+64
+00:03:43.400 --> 00:03:46.760
+<v chantastic>or, you know, in the public release of it, which is nuts.
+
+65
+00:03:47.080 --> 00:03:49.410
+<v Ryan Florence>And then 5 people used it for a year,
+
+66
+00:03:49.640 --> 00:03:54.730
+<v Michael Jackson>I think. Was it, uh, was it- there was a tweet just a while back by,
+
+67
+00:03:54.730 --> 00:03:59.387
+<v Michael Jackson>I think it was was it Tanner Linsley who said- he's like,
+
+68
+00:03:59.387 --> 00:04:04.120
+<v Michael Jackson>uh, React is now older than jQuery was
+
+69
+00:04:04.300 --> 00:04:06.440
+<v Michael Jackson>on the day that React was released.
+
+70
+00:04:06.590 --> 00:04:07.417
+<v Ryan Florence>Yeah, yeah.
+
+71
+00:04:07.417 --> 00:04:08.750
+<v Michael Jackson>And I was like, what?
+
+72
+00:04:09.870 --> 00:04:11.648
+<v Michael Jackson>That one made me feel old.
+
+73
+00:04:11.648 --> 00:04:14.832
+<v Ryan Florence>We did- we and Michael and I did not expect it to stick around.
+
+74
+00:04:14.832 --> 00:04:17.191
+<v Ryan Florence>Like, our, our business was actually always kind of tenuous.
+
+75
+00:04:17.191 --> 00:04:20.491
+<v Ryan Florence>We like- we're like, yeah, let's do this for a year, 2 years.
+
+76
+00:04:20.491 --> 00:04:22.783
+<v Ryan Florence>If people are still using React, I guess we'll figure out what's going on.
+
+77
+00:04:22.783 --> 00:04:27.465
+<v Ryan Florence>But like We were always like expecting to send resumes
+
+78
+00:04:27.465 --> 00:04:31.290
+<v Ryan Florence>to Facebook or something after a couple of years.
+
+79
+00:04:31.790 --> 00:04:35.830
+<v Michael Jackson>Uh, but, but reacttraining.com has been going strong now for 5 years.
+
+80
+00:04:36.030 --> 00:04:38.277
+<v Michael Jackson>Um, we're still going, by the way.
+
+81
+00:04:38.277 --> 00:04:40.109
+<v Michael Jackson>I don't want people to think just because we're
+
+82
+00:04:40.109 --> 00:04:42.697
+<v Michael Jackson>working on Remix that like we've checked out.
+
+83
+00:04:42.697 --> 00:04:47.430
+<v Michael Jackson>We're absolutely still available to come and train your team, talk all about React.
+
+84
+00:04:48.130 --> 00:04:53.090
+<v Michael Jackson>Um. This, uh, the whole pandemic, the whole COVID thing has made it kind
+
+85
+00:04:53.090 --> 00:04:55.872
+<v Michael Jackson>of difficult for us to keep everybody around that we wanted to.
+
+86
+00:04:55.872 --> 00:05:01.110
+<v Michael Jackson>We had some amazing people that we unfortunately had to let go at the,
+
+87
+00:05:01.110 --> 00:05:05.290
+<v Michael Jackson>um- it just makes me mad to even talk about it, but-
+
+88
+00:05:05.800 --> 00:05:09.950
+<v Ryan Florence>We started, we started March, record month for booked business.
+
+89
+00:05:10.160 --> 00:05:10.590
+<v Michael Jackson>Yeah, yeah.
+
+90
+00:05:10.710 --> 00:05:15.470
+<v Ryan Florence>And then in 2 weeks it all just disappeared. Just gone. Kaboom.
+
+91
+00:05:16.030 --> 00:05:19.480
+<v Ryan Florence>And, uh, you know, we're, we're a little company, so we couldn't- we,
+
+92
+00:05:20.312 --> 00:05:22.453
+<v Ryan Florence>you know, if, if we're not going out doing training.
+
+93
+00:05:22.453 --> 00:05:23.131
+<v Michael Jackson>Yeah. Yeah.
+
+94
+00:05:23.131 --> 00:05:25.973
+<v Ryan Florence>It's not like Michael and I have- yeah, it's not like we have a bunch of money
+
+95
+00:05:25.973 --> 00:05:29.146
+<v Ryan Florence>just sitting around to pay people for 6 months or however long this is gonna be.
+
+96
+00:05:29.146 --> 00:05:30.713
+<v Ryan Florence>So we had to make that hard decision.
+
+97
+00:05:30.713 --> 00:05:34.424
+<v Ryan Florence>And, uh, I don't know, I, I guess I feel like I wanna talk about this part.
+
+98
+00:05:34.424 --> 00:05:35.809
+<v Ryan Florence>Sorry, Michael, I kind of cut you off. Yeah.
+
+99
+00:05:35.809 --> 00:05:36.490
+<v Michael Jackson>Yeah.
+
+100
+00:05:36.600 --> 00:05:36.860
+<v chantastic>No,
+
+101
+00:05:37.050 --> 00:05:39.453
+<v Ryan Florence>just, uh, cuz I, when I announced it,
+
+102
+00:05:39.453 --> 00:05:43.244
+<v Ryan Florence>I got some DMs of people like, oh, you're panicking.
+
+103
+00:05:43.244 --> 00:05:46.107
+<v Ryan Florence>Or like, looks like you didn't have a very robust business.
+
+104
+00:05:46.107 --> 00:05:47.560
+<v Ryan Florence>Why'd you do this to these people?
+
+105
+00:05:48.090 --> 00:05:51.294
+<v Ryan Florence>And uh it it was it was super weird to get that kind of stuff.
+
+106
+00:05:51.380 --> 00:05:54.368
+<v Ryan Florence>But um sure, uh we we were looking at the situation.
+
+107
+00:05:54.368 --> 00:05:58.020
+<v Ryan Florence>We saw all of our business just dry up for March, April, May.
+
+108
+00:05:58.180 --> 00:05:59.739
+<v Ryan Florence>So we had we had nothing in the books.
+
+109
+00:05:59.739 --> 00:06:01.950
+<v Ryan Florence>We we always kept 3 to 6 months of payroll.
+
+110
+00:06:02.460 --> 00:06:03.615
+<v Ryan Florence>And so I'm looking at this like, okay,
+
+111
+00:06:03.615 --> 00:06:06.030
+<v Ryan Florence>we can pay them for 6 months or sorry, 3 months.
+
+112
+00:06:06.730 --> 00:06:08.750
+<v Ryan Florence>But um then what?
+
+113
+00:06:08.920 --> 00:06:11.054
+<v Ryan Florence>Like, right, are we gonna be back?
+
+114
+00:06:11.100 --> 00:06:12.710
+<v Ryan Florence>Can we go back and do events?
+
+115
+00:06:12.710 --> 00:06:15.390
+<v Ryan Florence>Half of our money came from our public workshops. Yeah.
+
+116
+00:06:15.540 --> 00:06:16.920
+<v Ryan Florence>And we we can't go do those.
+
+117
+00:06:16.980 --> 00:06:19.358
+<v Ryan Florence>Um, we could do remote ones, but people just,
+
+118
+00:06:19.450 --> 00:06:21.670
+<v Ryan Florence>people don't pay as much for a remote workshop.
+
+119
+00:06:22.050 --> 00:06:22.230
+<v chantastic>Yeah.
+
+120
+00:06:22.370 --> 00:06:26.007
+<v Ryan Florence>And, uh, and so it was like, uh, we just kind of saw the writing on the wall.
+
+121
+00:06:26.007 --> 00:06:30.613
+<v Ryan Florence>And so we made the hard decision of going early and laying them off,
+
+122
+00:06:30.613 --> 00:06:33.110
+<v Ryan Florence>like at the very beginning of this in March,
+
+123
+00:06:33.650 --> 00:06:38.328
+<v Ryan Florence>so that they had a great chance of getting great jobs before a bunch
+
+124
+00:06:38.328 --> 00:06:41.350
+<v Ryan Florence>of other people were getting laid off and looking for jobs too.
+
+125
+00:06:41.350 --> 00:06:46.760
+<v Ryan Florence>And, and And we dedicated uh that whole month of March to just us.
+
+126
+00:06:46.760 --> 00:06:49.440
+<v Ryan Florence>We told them like, don't do anything for React training anymore,
+
+127
+00:06:49.970 --> 00:06:53.920
+<v Ryan Florence>and and we're gonna help you in whatever way you want us to, to get new jobs.
+
+128
+00:06:54.450 --> 00:06:58.360
+<v Ryan Florence>Um and and all of them landed at great places. Um yeah.
+
+129
+00:06:58.710 --> 00:07:03.355
+<v Ryan Florence>So anyway, we— uh uh I'm anyway, I should probably stop talking about it.
+
+130
+00:07:03.355 --> 00:07:06.000
+<v Ryan Florence>I get really start getting emotional when I think about it because our team was
+
+131
+00:07:06.550 --> 00:07:11.120
+<v Ryan Florence>so awesome and um we we had built up the company to a point that uh we had,
+
+132
+00:07:11.370 --> 00:07:13.720
+<v Ryan Florence>yeah, such a great team and it was, it was rolling. But
+
+133
+00:07:13.870 --> 00:07:17.560
+<v Michael Jackson>well, and here we are like 2 and a half months in on COVID, right?
+
+134
+00:07:17.560 --> 00:07:20.457
+<v Michael Jackson>And, you know, people are saying, well,
+
+135
+00:07:20.457 --> 00:07:22.810
+<v Michael Jackson>are the schools gonna be back to normal in the fall?
+
+136
+00:07:22.950 --> 00:07:25.720
+<v Michael Jackson>Or, you know, is professional sports gonna be happening in the fall?
+
+137
+00:07:25.790 --> 00:07:28.800
+<v Michael Jackson>You know, is, is, is the football season gonna be on?
+
+138
+00:07:28.800 --> 00:07:30.551
+<v Michael Jackson>Like, who, like, who knows, right?
+
+139
+00:07:30.551 --> 00:07:34.332
+<v Michael Jackson>We've, yeah, we've seen a lot of, you know, here in California,
+
+140
+00:07:34.332 --> 00:07:38.780
+<v Michael Jackson>the UC system has said nope, everything's virtual in the fall. Right. So,
+
+141
+00:07:38.980 --> 00:07:39.260
+<v Ryan Florence>yeah,
+
+142
+00:07:39.330 --> 00:07:44.110
+<v Michael Jackson>you know, so our our our training business is mostly um online now.
+
+143
+00:07:44.350 --> 00:07:47.778
+<v Michael Jackson>We're doing online virtual trainings, which actually work out really, really well.
+
+144
+00:07:47.800 --> 00:07:50.088
+<v Michael Jackson>We do them on Zoom. And um
+
+145
+00:07:50.088 --> 00:07:54.820
+<v Ryan Florence>a third of our trainings, even before uh COVID, a third of them were already online.
+
+146
+00:07:54.820 --> 00:07:56.330
+<v Ryan Florence>So it's already something we're familiar with.
+
+147
+00:07:56.610 --> 00:07:58.570
+<v Ryan Florence>We just, you know, we don't have the same
+
+148
+00:07:59.250 --> 00:08:01.260
+<v Ryan Florence>volume of business to keep everybody around.
+
+149
+00:08:01.490 --> 00:08:01.700
+<v Michael Jackson>Yeah.
+
+150
+00:08:02.450 --> 00:08:04.620
+<v chantastic>Well, the reason I wanted to kind of dive
+
+151
+00:08:04.620 --> 00:08:06.420
+<v chantastic>into this is because I feel like, you know,
+
+152
+00:08:06.610 --> 00:08:10.960
+<v chantastic>in our React community, you're two of the the better-known
+
+153
+00:08:11.360 --> 00:08:13.830
+<v chantastic>entrepreneurs in like the in the React space.
+
+154
+00:08:13.830 --> 00:08:16.060
+<v chantastic>You know, you you got into the training early and
+
+155
+00:08:16.060 --> 00:08:18.270
+<v chantastic>you've been able to make a business out of it.
+
+156
+00:08:18.277 --> 00:08:22.448
+<v chantastic>And I'm sure a lot of people um maybe wanted to, you know,
+
+157
+00:08:22.510 --> 00:08:25.695
+<v chantastic>follow in those footsteps, maybe to try some consulting or try some training.
+
+158
+00:08:25.695 --> 00:08:27.840
+<v chantastic>You know, they they know a lot of React and do the same thing.
+
+159
+00:08:28.290 --> 00:08:31.794
+<v chantastic>Um and so, I I feel like it's, you know,
+
+160
+00:08:31.794 --> 00:08:34.625
+<v chantastic>it's interesting to see two people who have like made a success,
+
+161
+00:08:34.625 --> 00:08:37.590
+<v chantastic>made that partnership, gotten the- gotten the accolade,
+
+162
+00:08:37.600 --> 00:08:39.540
+<v chantastic>paired the open source with it, all this cool stuff.
+
+163
+00:08:39.900 --> 00:08:41.873
+<v chantastic>And then like, you're not exempt, right?
+
+164
+00:08:41.873 --> 00:08:45.400
+<v chantastic>Like, you still- like, everyone kind of got whacked.
+
+165
+00:08:45.480 --> 00:08:49.242
+<v chantastic>Oh yeah, like really bad, like out of left field from this
+
+166
+00:08:49.242 --> 00:08:52.770
+<v chantastic>thing that like no one could have anticipated, right?
+
+167
+00:08:52.770 --> 00:08:55.767
+<v chantastic>And I mean, if you could have anticipated it, you know,
+
+168
+00:08:55.767 --> 00:08:57.269
+<v chantastic>maybe it would have done something differently.
+
+169
+00:08:57.269 --> 00:08:58.418
+<v chantastic>But no one- no one expects it.
+
+170
+00:08:58.418 --> 00:08:59.504
+<v chantastic>Like, we're not gonna be able to see-
+
+171
+00:08:59.504 --> 00:09:01.540
+<v Ryan Florence>you cannot be in a room with 10 people.
+
+172
+00:09:03.370 --> 00:09:05.150
+<v Ryan Florence>You can't- you can't Yeah.
+
+173
+00:09:05.380 --> 00:09:06.960
+<v Michael Jackson>How much will that change your life?
+
+174
+00:09:06.984 --> 00:09:08.990
+<v Michael Jackson>Turns out pretty drastically.
+
+175
+00:09:11.620 --> 00:09:13.803
+<v chantastic>Yeah, actually a lot. A lot. Yeah.
+
+176
+00:09:13.803 --> 00:09:16.470
+<v chantastic>Um, so I guess one thing I want to talk about is just,
+
+177
+00:09:16.580 --> 00:09:18.536
+<v chantastic>you know, you've you've had this experience,
+
+178
+00:09:18.560 --> 00:09:23.010
+<v chantastic>you you were building up React training um in a very specific, specific way,
+
+179
+00:09:23.530 --> 00:09:27.650
+<v chantastic>and uh this thing whacks you and you kind of have to change gears a little bit.
+
+180
+00:09:27.770 --> 00:09:32.430
+<v chantastic>And it it sounds like this was kind of like where you started thinking about Remix.
+
+181
+00:09:32.930 --> 00:09:37.167
+<v chantastic>So tell me about, I guess, this transition from, you know,
+
+182
+00:09:37.167 --> 00:09:39.760
+<v chantastic>being a company that does these in-person trainings,
+
+183
+00:09:40.120 --> 00:09:42.470
+<v chantastic>uh kind of getting whacked by the this virus,
+
+184
+00:09:42.990 --> 00:09:47.026
+<v chantastic>and um kind of thinking about software and open source and
+
+185
+00:09:47.050 --> 00:09:49.823
+<v chantastic>kind of what your product is a little bit differently.
+
+186
+00:09:49.823 --> 00:09:52.220
+<v chantastic>What are some of the thoughts that kind of started swirling around?
+
+187
+00:09:52.610 --> 00:09:57.604
+<v Michael Jackson>Well, so so just real quick, I wanted to um just just say that we
+
+188
+00:09:57.604 --> 00:10:02.670
+<v Michael Jackson>actually had planned on doing Remix um, for quite a while now.
+
+189
+00:10:02.670 --> 00:10:05.270
+<v Michael Jackson>Remix has like been this code name that we've
+
+190
+00:10:05.270 --> 00:10:08.190
+<v Michael Jackson>been tossing around for over a year now.
+
+191
+00:10:08.390 --> 00:10:13.073
+<v Michael Jackson>Um, I went and snagged the npm Remix package, probably
+
+192
+00:10:13.170 --> 00:10:13.950
+<v Ryan Florence>might be over a year
+
+193
+00:10:13.950 --> 00:10:15.910
+<v Michael Jackson>ago, like a year and a half ago.
+
+194
+00:10:15.910 --> 00:10:19.320
+<v Michael Jackson>Yeah, because I was like, I got this idea like for this thing.
+
+195
+00:10:19.630 --> 00:10:22.349
+<v Michael Jackson>Of course it needs to be 5 letters and it needs to start with re,
+
+196
+00:10:22.349 --> 00:10:24.350
+<v Michael Jackson>so like what are we gonna call it?
+
+197
+00:10:24.600 --> 00:10:28.160
+<v Ryan Florence>Um, actually, I want to talk about the name and how awesome it is.
+
+198
+00:10:28.280 --> 00:10:31.360
+<v Michael Jackson>Well, you know, I figured there's React, there's Redux.
+
+199
+00:10:32.470 --> 00:10:34.080
+<v Ryan Florence>There's Ryan, there's Michael.
+
+200
+00:10:34.540 --> 00:10:36.632
+<v Michael Jackson>Yeah, but those don't start with re. Okay.
+
+201
+00:10:36.632 --> 00:10:37.670
+<v Michael Jackson>I don't know where you're going.
+
+202
+00:10:37.670 --> 00:10:40.160
+<v Ryan Florence>But they have Remix has an R and an M in there.
+
+203
+00:10:40.500 --> 00:10:42.240
+<v Michael Jackson>Oh no, you're right.
+
+204
+00:10:42.390 --> 00:10:46.720
+<v Ryan Florence>We both do music, so it's like a remix and we're mixing up a bunch of technologies.
+
+205
+00:10:47.820 --> 00:10:48.521
+<v Michael Jackson>Yeah. No,
+
+206
+00:10:48.521 --> 00:10:50.270
+<v Ryan Florence>it's a, it's a great name.
+
+207
+00:10:50.700 --> 00:10:52.990
+<v Michael Jackson>You're right. All around great name. Absolutely.
+
+208
+00:10:53.390 --> 00:10:57.053
+<v Michael Jackson>So anyway, so you just want to, just want to, this package, minor correction there.
+
+209
+00:10:57.053 --> 00:10:58.880
+<v Michael Jackson>We've been thinking about it for a long time.
+
+210
+00:10:59.110 --> 00:11:03.390
+<v Michael Jackson>It was just like when the when the pandemic hit, it was like,
+
+211
+00:11:03.900 --> 00:11:07.419
+<v Michael Jackson>well, I guess that's our that's our opportunity now. Let's do it.
+
+212
+00:11:07.419 --> 00:11:08.654
+<v Michael Jackson>You know, because yeah, we got
+
+213
+00:11:08.654 --> 00:11:09.200
+<v Ryan Florence>free time.
+
+214
+00:11:09.490 --> 00:11:09.790
+<v Michael Jackson>Yeah.
+
+215
+00:11:10.210 --> 00:11:11.922
+<v chantastic>It's a really good one because like, uh, you know,
+
+216
+00:11:11.922 --> 00:11:14.806
+<v chantastic>you got like there there was this period of time where, you know,
+
+217
+00:11:14.806 --> 00:11:18.326
+<v chantastic>before everything became react- prefixed on npm,
+
+218
+00:11:18.326 --> 00:11:23.971
+<v chantastic>it was like, you know, our like our insert dictionary word. Yeah.
+
+219
+00:11:23.971 --> 00:11:24.340
+<v Michael Jackson>Yeah.
+
+220
+00:11:24.340 --> 00:11:27.420
+<v chantastic>Yeah. Open your uh thing and just re-whatever.
+
+221
+00:11:27.820 --> 00:11:31.717
+<v chantastic>Um so Remix, you got 3 letters after the re and that's a good that's a good one.
+
+222
+00:11:31.717 --> 00:11:33.740
+<v Ryan Florence>We need like a TLD for React.
+
+223
+00:11:34.150 --> 00:11:34.780
+<v Michael Jackson>Yeah.
+
+224
+00:11:35.090 --> 00:11:38.480
+<v Ryan Florence>Uh so also, like Michael was saying, we've been thinking about this for a long time.
+
+225
+00:11:38.980 --> 00:11:41.100
+<v Ryan Florence>Our this was also our business plan.
+
+226
+00:11:41.660 --> 00:11:44.940
+<v Ryan Florence>Um we we had hired up a great training team.
+
+227
+00:11:45.480 --> 00:11:47.177
+<v Ryan Florence>Um honestly, I think that their workshops
+
+228
+00:11:47.177 --> 00:11:49.500
+<v Ryan Florence>were probably better than Michael's and mine.
+
+229
+00:11:49.810 --> 00:11:50.140
+<v Michael Jackson>Yeah.
+
+230
+00:11:50.530 --> 00:11:51.700
+<v Ryan Florence>When when COVID hit.
+
+231
+00:11:52.440 --> 00:11:57.720
+<v Ryan Florence>Um, and uh and then we were gonna, once that was like going really well,
+
+232
+00:11:58.130 --> 00:12:00.602
+<v Ryan Florence>we were gonna uh focus even more on software.
+
+233
+00:12:00.602 --> 00:12:03.203
+<v Ryan Florence>In fact, Michael was already dedicated to software.
+
+234
+00:12:03.203 --> 00:12:06.296
+<v Ryan Florence>He's been working on React Router and some of our infrastructure and
+
+235
+00:12:06.296 --> 00:12:11.210
+<v Ryan Florence>and stuff uh that that has led to Remix uh since last summer, right?
+
+236
+00:12:12.000 --> 00:12:13.508
+<v Ryan Florence>Like since our tour, pretty much.
+
+237
+00:12:13.508 --> 00:12:14.810
+<v Michael Jackson>Yeah, since like August.
+
+238
+00:12:14.960 --> 00:12:16.411
+<v Ryan Florence>So he's been doing it since August.
+
+239
+00:12:16.411 --> 00:12:19.730
+<v Ryan Florence>We hired Chance Strickland, who's awesome developer.
+
+240
+00:12:20.230 --> 00:12:23.790
+<v Ryan Florence>And he was working only on uh Reach UI.
+
+241
+00:12:24.610 --> 00:12:30.700
+<v Ryan Florence>Um and so we were we were building kind of this foundation for um for for Remix,
+
+242
+00:12:30.700 --> 00:12:34.940
+<v Ryan Florence>which is React Router, and then a foundation for like what comes after Remix,
+
+243
+00:12:34.940 --> 00:12:36.260
+<v Ryan Florence>which would be like, you know,
+
+244
+00:12:36.260 --> 00:12:40.860
+<v Ryan Florence>just once we have like this great abstraction for the whole application,
+
+245
+00:12:41.290 --> 00:12:43.054
+<v Ryan Florence>and then we also have this great abstraction for
+
+246
+00:12:43.054 --> 00:12:45.670
+<v Ryan Florence>accessible front-end components, like the hardest pieces,
+
+247
+00:12:45.890 --> 00:12:50.068
+<v Ryan Florence>then we could build all sorts of cool things uh for people to
+
+248
+00:12:50.068 --> 00:12:52.540
+<v Ryan Florence>just pull off of the shelf that's gonna work with their data.
+
+249
+00:12:52.570 --> 00:12:56.020
+<v Ryan Florence>It's gonna be accessible and you could just slap together a UI.
+
+250
+00:12:56.020 --> 00:13:00.960
+<v Ryan Florence>So this is like, this has always been the long-term plan for our company. Yeah.
+
+251
+00:13:00.989 --> 00:13:03.440
+<v Ryan Florence>Uh we just kind of got, we got pushed,
+
+252
+00:13:03.440 --> 00:13:06.540
+<v Ryan Florence>we got pushed to the, uh the middle of the plan.
+
+253
+00:13:06.950 --> 00:13:10.537
+<v chantastic>Yeah. Yeah. Yeah. So now I, I wanna talk about like kind of the
+
+254
+00:13:10.560 --> 00:13:13.630
+<v chantastic>difference of this between like everything, everything that's come before.
+
+255
+00:13:13.740 --> 00:13:18.090
+<v chantastic>So you have React Router, like, you know, open source, like, freely available.
+
+256
+00:13:18.090 --> 00:13:20.510
+<v chantastic>You have, um, you've built up Reach UI.
+
+257
+00:13:20.510 --> 00:13:22.405
+<v chantastic>And like, these things kind of have like this virtuous
+
+258
+00:13:22.405 --> 00:13:24.426
+<v chantastic>cycle where you're you're showing off what you
+
+259
+00:13:24.426 --> 00:13:26.870
+<v chantastic>can do and then teaching people how to use it and,
+
+260
+00:13:26.930 --> 00:13:28.760
+<v chantastic>you know, teaching people React at the same time.
+
+261
+00:13:29.010 --> 00:13:32.530
+<v chantastic>Um, but Remix is like a, like a totally different product.
+
+262
+00:13:32.689 --> 00:13:35.450
+<v chantastic>Um, so tell me about Remix, like, as a product.
+
+263
+00:13:35.780 --> 00:13:41.770
+<v Michael Jackson>Yeah. So, so, um, there's, there's this conversation that
+
+264
+00:13:41.820 --> 00:13:44.568
+<v Michael Jackson>goes around a lot where people are talking about,
+
+265
+00:13:44.568 --> 00:13:48.236
+<v Michael Jackson>well, open source, uh, how do we make it sustainable?
+
+266
+00:13:48.236 --> 00:13:50.440
+<v Michael Jackson>How do we, you know, people get burnt out.
+
+267
+00:13:50.440 --> 00:13:53.190
+<v Michael Jackson>These large companies are built on open source
+
+268
+00:13:53.190 --> 00:13:55.110
+<v Michael Jackson>and they don't give any money back to the,
+
+269
+00:13:55.540 --> 00:13:58.166
+<v Michael Jackson>you know, the, the people who are writing their open source software.
+
+270
+00:13:58.166 --> 00:14:00.217
+<v Michael Jackson>So what do we do? Do we open an open collective?
+
+271
+00:14:00.217 --> 00:14:01.803
+<v Michael Jackson>Do we use npm fund?
+
+272
+00:14:01.803 --> 00:14:04.630
+<v Michael Jackson>Do we, you know, put something up on GitHub sponsors?
+
+273
+00:14:04.630 --> 00:14:06.504
+<v Michael Jackson>Like, how are we gonna raise money for this?
+
+274
+00:14:06.504 --> 00:14:07.839
+<v Michael Jackson>And a lot of those VC
+
+275
+00:14:07.839 --> 00:14:08.557
+<v chantastic>funding.
+
+276
+00:14:08.557 --> 00:14:10.050
+<v Michael Jackson>Yeah. Right. Right. Yeah.
+
+277
+00:14:10.050 --> 00:14:12.748
+<v Michael Jackson>So a lot of those are, are sort of charity-based models,
+
+278
+00:14:12.748 --> 00:14:16.910
+<v Michael Jackson>which don't do- typically do too well unless you're webpack,
+
+279
+00:14:17.690 --> 00:14:19.050
+<v Michael Jackson>um, and they, they do pretty well.
+
+280
+00:14:19.410 --> 00:14:23.111
+<v Ryan Florence>And Vue, Evan has done, uh, he's, he's got himself a nice solid annual income.
+
+281
+00:14:23.111 --> 00:14:23.727
+<v Ryan Florence>Oh yeah,
+
+282
+00:14:23.727 --> 00:14:26.010
+<v Michael Jackson>there are, there are a couple of good examples, right?
+
+283
+00:14:26.140 --> 00:14:28.215
+<v Michael Jackson>Um, but then the other- there's
+
+284
+00:14:28.215 --> 00:14:29.130
+<v Ryan Florence>two of us, so
+
+285
+00:14:30.000 --> 00:14:31.130
+<v Michael Jackson>yeah, exactly.
+
+286
+00:14:32.000 --> 00:14:34.521
+<v Michael Jackson>And you can only have one person on a Patreon account,
+
+287
+00:14:34.521 --> 00:14:40.010
+<v Michael Jackson>so Um, so we decided, you know, why not just charge for it?
+
+288
+00:14:40.110 --> 00:14:42.257
+<v Michael Jackson>Why not just make a product and and and charge
+
+289
+00:14:42.257 --> 00:14:44.294
+<v Michael Jackson>for it and and and have people pay for it?
+
+290
+00:14:44.294 --> 00:14:49.057
+<v Michael Jackson>And, um, I actually- I had a product, uh,
+
+291
+00:14:49.057 --> 00:14:52.350
+<v Michael Jackson>that I, uh, did this way a couple years ago.
+
+292
+00:14:52.510 --> 00:14:53.815
+<v Michael Jackson>Actually, more than a couple years.
+
+293
+00:14:53.815 --> 00:14:55.775
+<v Ryan Florence>Yeah, a couple years before 5 years ago.
+
+294
+00:14:55.775 --> 00:15:00.770
+<v Michael Jackson>A couple years before a couple years ago, uh, I I built this thing called Shadowbox.
+
+295
+00:15:01.140 --> 00:15:01.530
+<v chantastic>Yes.
+
+296
+00:15:01.990 --> 00:15:06.286
+<v Michael Jackson>And it was just like this- it was one of the first light boxes on the web.
+
+297
+00:15:06.286 --> 00:15:10.270
+<v Michael Jackson>So you could go to a web page and you click on an image, and lo and behold,
+
+298
+00:15:10.270 --> 00:15:12.440
+<v Michael Jackson>you didn't go to a separate page with that image,
+
+299
+00:15:12.440 --> 00:15:16.550
+<v Michael Jackson>but it opened up in a freaking magic box, like, right there on the page.
+
+300
+00:15:16.700 --> 00:15:19.430
+<v Michael Jackson>And I say it like that, but people who are, you know,
+
+301
+00:15:19.540 --> 00:15:22.750
+<v Michael Jackson>who've been using the internet for any significant amount of time will be like,
+
+302
+00:15:22.910 --> 00:15:24.892
+<v Michael Jackson>uh, yeah, like, you mean like the thing?
+
+303
+00:15:24.892 --> 00:15:28.840
+<v Michael Jackson>Yeah, I, I did one of those things back when it was still quite new.
+
+304
+00:15:29.550 --> 00:15:32.792
+<v Michael Jackson>And, um, and I, I charged people for it, you know.
+
+305
+00:15:32.792 --> 00:15:37.551
+<v Michael Jackson>I put up a- I had a professional and then like a commercial license.
+
+306
+00:15:37.551 --> 00:15:40.340
+<v Michael Jackson>So one was intended for just individual freelancers,
+
+307
+00:15:40.436 --> 00:15:43.400
+<v Michael Jackson>the other one was intended for like companies who
+
+308
+00:15:43.400 --> 00:15:46.460
+<v Michael Jackson>wanted to pay to get this- get access to this script.
+
+309
+00:15:46.510 --> 00:15:49.840
+<v Michael Jackson>Of course, it was purely an honor-based system.
+
+310
+00:15:49.960 --> 00:15:51.840
+<v Michael Jackson>Like, I didn't actually, you know,
+
+311
+00:15:51.840 --> 00:15:55.360
+<v Michael Jackson>ship you a zip file or something like when you bought a license.
+
+312
+00:15:55.360 --> 00:15:58.050
+<v Michael Jackson>You would just you really just bought the license.
+
+313
+00:15:58.050 --> 00:16:01.410
+<v Michael Jackson>And then I would say, okay, thank you very much for buying the license. Here you go.
+
+314
+00:16:01.480 --> 00:16:06.197
+<v Michael Jackson>Um, you know, here's your, here's your, your license basically and your receipt.
+
+315
+00:16:06.230 --> 00:16:09.080
+<v Michael Jackson>Um, but they could always just download the script and use it.
+
+316
+00:16:09.240 --> 00:16:13.520
+<v Michael Jackson>And it was- but it was interesting to me how many, um, people,
+
+317
+00:16:14.100 --> 00:16:17.880
+<v Michael Jackson>uh, were interested in that, in, in purchasing that product.
+
+318
+00:16:18.160 --> 00:16:21.343
+<v Michael Jackson>You know, at one, at one point, people might like think it's crazy.
+
+319
+00:16:21.343 --> 00:16:27.741
+<v Michael Jackson>Like at one point I was actually doing $6,000, $7,000 a month in Shadowbox licenses.
+
+320
+00:16:27.741 --> 00:16:31.210
+<v Michael Jackson>And this was back in 2010.
+
+321
+00:16:31.590 --> 00:16:31.810
+<v chantastic>Yeah.
+
+322
+00:16:32.100 --> 00:16:33.420
+<v Michael Jackson>You know, so this was 10 years ago.
+
+323
+00:16:33.440 --> 00:16:34.490
+<v Michael Jackson>This is a long time ago.
+
+324
+00:16:34.570 --> 00:16:35.170
+<v Ryan Florence>Just a couple.
+
+325
+00:16:35.560 --> 00:16:38.870
+<v Michael Jackson>Um, that I was actually like selling JavaScript on the web.
+
+326
+00:16:38.950 --> 00:16:42.010
+<v Michael Jackson>And, um, and so, you know, we've got some,
+
+327
+00:16:42.040 --> 00:16:44.330
+<v Michael Jackson>some friends who are now doing this right now.
+
+328
+00:16:44.330 --> 00:16:47.683
+<v Michael Jackson>Um, we've, we've talked a lot with Adam Wathan.
+
+329
+00:16:47.683 --> 00:16:50.530
+<v Michael Jackson>Sorry, Adam, if that's not how you pronounce your last name.
+
+330
+00:16:51.000 --> 00:16:51.570
+<v chantastic>Wathan.
+
+331
+00:16:51.910 --> 00:16:54.559
+<v Michael Jackson>English. Who knows how to pronounce stuff? You just- you read it.
+
+332
+00:16:54.559 --> 00:16:56.974
+<v Ryan Florence>It's Watham. Adam Watham.
+
+333
+00:16:56.974 --> 00:16:59.293
+<v Michael Jackson>You read stuff and you don't know how to pronounce it. And
+
+334
+00:16:59.293 --> 00:17:01.300
+<v Ryan Florence>then you get on a podcast and you're like, "Oh, crap."
+
+335
+00:17:01.360 --> 00:17:04.400
+<v Michael Jackson>You do your best, yeah. How is it? Wathan?
+
+336
+00:17:04.800 --> 00:17:05.360
+<v chantastic>Wathan.
+
+337
+00:17:05.710 --> 00:17:07.400
+<v Michael Jackson>Wathan. All right. Adam Wathan. Yeah.
+
+338
+00:17:07.800 --> 00:17:10.472
+<v Michael Jackson>Uh, the guy, uh, who together with Steve- and I'm
+
+339
+00:17:10.472 --> 00:17:12.050
+<v Michael Jackson>not even gonna try and pronounce his last name.
+
+340
+00:17:13.030 --> 00:17:13.280
+<v Ryan Florence>Is
+
+341
+00:17:13.280 --> 00:17:15.937
+<v Michael Jackson>it Schoger? All right. I didn't know if it was like-
+
+342
+00:17:15.937 --> 00:17:17.200
+<v Ryan Florence>like sugar, but Schoger.
+
+343
+00:17:17.880 --> 00:17:19.650
+<v Ryan Florence>Like yogurt, yogurt with a lot of sugar.
+
+344
+00:17:19.890 --> 00:17:23.561
+<v chantastic>All right, this is, this is quickly becoming the pronounce people's names.
+
+345
+00:17:23.561 --> 00:17:25.010
+<v Michael Jackson>Oh, it's terrible.
+
+346
+00:17:25.270 --> 00:17:27.035
+<v Michael Jackson>Um, so anyway, so those guys, uh,
+
+347
+00:17:27.035 --> 00:17:29.717
+<v Michael Jackson>are developing Tailwind UI and they're doing a fantastic job.
+
+348
+00:17:29.717 --> 00:17:31.864
+<v Michael Jackson>They've, um, and, and they're charging for it.
+
+349
+00:17:31.864 --> 00:17:35.730
+<v Michael Jackson>And so they've got this open source component, uh, which is obviously Tailwind CSS,
+
+350
+00:17:35.730 --> 00:17:38.560
+<v Michael Jackson>and then they're charging for this higher level, which is Tailwind UI.
+
+351
+00:17:38.980 --> 00:17:42.770
+<v Michael Jackson>And I think it is, uh, it's a beautiful thing. Why?
+
+352
+00:17:42.770 --> 00:17:45.690
+<v Michael Jackson>Because Uh, well, A, for them,
+
+353
+00:17:45.690 --> 00:17:48.920
+<v Michael Jackson>it gives them like- they can- they charge for their work,
+
+354
+00:17:49.060 --> 00:17:52.360
+<v Michael Jackson>which is incredible work, and they absolutely should be compensated for their work.
+
+355
+00:17:52.480 --> 00:17:53.743
+<v Michael Jackson>They could put food on the table.
+
+356
+00:17:53.743 --> 00:17:57.490
+<v Michael Jackson>They don't have to go find jobs, uh, or, or, or rely on,
+
+357
+00:17:57.560 --> 00:18:01.630
+<v Michael Jackson>you know, goodwill, which is even like the worst.
+
+358
+00:18:02.230 --> 00:18:05.230
+<v Michael Jackson>Um, it totally- it totally-
+
+359
+00:18:05.230 --> 00:18:08.357
+<v Ryan Florence>people won't even put masks on, so like, yeah,
+
+360
+00:18:08.357 --> 00:18:10.580
+<v Ryan Florence>I'm not gonna rely on goodwill for my income.
+
+361
+00:18:11.690 --> 00:18:12.467
+<v Michael Jackson>It totally is.
+
+362
+00:18:12.467 --> 00:18:15.700
+<v Michael Jackson>It's so much easier to just say, look, can you just please pay me for this? Thanks.
+
+363
+00:18:15.960 --> 00:18:18.539
+<v Ryan Florence>Yeah. That's the thing that cracks me up about this is it's like,
+
+364
+00:18:18.539 --> 00:18:19.380
+<v Ryan Florence>oh, how's that gonna work?
+
+365
+00:18:19.420 --> 00:18:23.250
+<v Ryan Florence>And it's like, how has the economy worked since money was invented?
+
+366
+00:18:23.490 --> 00:18:23.700
+<v Michael Jackson>Yeah.
+
+367
+00:18:24.040 --> 00:18:26.180
+<v Ryan Florence>You do a thing and people give you money for it.
+
+368
+00:18:26.490 --> 00:18:27.460
+<v Michael Jackson>Yeah, exactly.
+
+369
+00:18:28.190 --> 00:18:29.670
+<v chantastic>Well, I think there's something interesting too
+
+370
+00:18:29.670 --> 00:18:32.170
+<v chantastic>about just saying how much it's worth, right?
+
+371
+00:18:32.370 --> 00:18:34.860
+<v chantastic>Like, I think a lot of times, like, people are like, oh, you know,
+
+372
+00:18:34.860 --> 00:18:36.993
+<v chantastic>if you want, you can give me a little bit of money for this thing.
+
+373
+00:18:36.993 --> 00:18:39.380
+<v chantastic>Like, that'd be nice. Like, you'd be a cool dude, wouldn't you?
+
+374
+00:18:39.380 --> 00:18:43.470
+<v chantastic>But like, there's something great about just saying like, hey,
+
+375
+00:18:43.840 --> 00:18:46.932
+<v chantastic>I made this thing, this is how much I think it's worth, right?
+
+376
+00:18:46.932 --> 00:18:50.637
+<v chantastic>Like, here's, here's what it costs to have a license to use it personally,
+
+377
+00:18:50.637 --> 00:18:53.070
+<v chantastic>professionally, whatever. But like, this is what it's worth to me.
+
+378
+00:18:53.490 --> 00:18:56.490
+<v chantastic>And, um, I, I feel like, you know, like you had some,
+
+379
+00:18:56.680 --> 00:18:59.883
+<v chantastic>some success in this and just seeing like when people know what something's worth,
+
+380
+00:18:59.920 --> 00:19:02.981
+<v chantastic>like they, they might be more willing to pay for
+
+381
+00:19:02.981 --> 00:19:06.180
+<v chantastic>it than just buy you a cup of coffee, air quotes.
+
+382
+00:19:06.450 --> 00:19:09.210
+<v Ryan Florence>Yeah. I mean, our, our, our workshops were not cheap.
+
+383
+00:19:09.330 --> 00:19:13.580
+<v Ryan Florence>You know, about $1,000 a pop to come listen to us talk for 2 days.
+
+384
+00:19:13.750 --> 00:19:17.260
+<v Ryan Florence>Um, you know, conferences aren't even- conferences are less than that,
+
+385
+00:19:17.520 --> 00:19:18.940
+<v Ryan Florence>uh, a JavaScript conference.
+
+386
+00:19:19.090 --> 00:19:24.207
+<v Ryan Florence>Um, and you got to listen to the same guy or 2 people, um, for 2 days.
+
+387
+00:19:24.300 --> 00:19:26.420
+<v Ryan Florence>Um, but, but it was worth it.
+
+388
+00:19:26.480 --> 00:19:31.517
+<v Ryan Florence>We had so many, uh, so many customers reach out to us like,
+
+389
+00:19:31.540 --> 00:19:36.634
+<v Ryan Florence>you just saved us months for our entire team And uh the way that
+
+390
+00:19:36.634 --> 00:19:40.310
+<v Ryan Florence>I've been thinking about Remix is like, you've got two choices.
+
+391
+00:19:40.700 --> 00:19:44.630
+<v Ryan Florence>If you want to build, you know, one of these really modern React websites,
+
+392
+00:19:45.110 --> 00:19:48.898
+<v Ryan Florence>um I I kind of view it like here here's when when I think about selling this thing,
+
+393
+00:19:48.898 --> 00:19:51.270
+<v Ryan Florence>it's like people could either hire Michael and
+
+394
+00:19:51.270 --> 00:19:55.870
+<v Ryan Florence>I and pay us probably pretty decent salary.
+
+395
+00:19:55.870 --> 00:19:58.030
+<v Ryan Florence>We at this point, we could probably go get, you know,
+
+396
+00:19:58.190 --> 00:20:01.190
+<v Ryan Florence>uh pretty— I don't I I don't even know the levels.
+
+397
+00:20:01.510 --> 00:20:05.347
+<v Ryan Florence>In the army or in software development, but like principal or staff level.
+
+398
+00:20:05.347 --> 00:20:07.343
+<v Ryan Florence>Yeah, like one of the higher level tiers.
+
+399
+00:20:07.343 --> 00:20:09.047
+<v Ryan Florence>We we could probably go get those kinds of jobs and
+
+400
+00:20:09.047 --> 00:20:11.131
+<v Ryan Florence>you'll have to pay both of us one of those kinds of
+
+401
+00:20:11.131 --> 00:20:15.528
+<v Ryan Florence>salaries um each year and we could own the whole like
+
+402
+00:20:15.528 --> 00:20:18.640
+<v Ryan Florence>application framework part of the stack for you.
+
+403
+00:20:19.230 --> 00:20:23.480
+<v Ryan Florence>And that's really expensive uh to have two full-time uh senior engineers like that.
+
+404
+00:20:24.360 --> 00:20:27.440
+<v Ryan Florence>Uh so instead, um you can buy this,
+
+405
+00:20:27.440 --> 00:20:31.030
+<v Ryan Florence>just buy the software from us and we're just gonna work on it ourselves.
+
+406
+00:20:31.500 --> 00:20:35.190
+<v Ryan Florence>Um, and and that allows us to make as much money, if not more,
+
+407
+00:20:35.770 --> 00:20:38.883
+<v Ryan Florence>and sell it to you for a fraction of the price of
+
+408
+00:20:38.883 --> 00:20:40.470
+<v Ryan Florence>what it would be like to have us on your team.
+
+409
+00:20:40.980 --> 00:20:43.551
+<v Ryan Florence>And that that's kind of how I how I mentally think about it.
+
+410
+00:20:43.551 --> 00:20:46.390
+<v Ryan Florence>It's like you're paying to have Michael and Ryan build your infrastructure.
+
+411
+00:20:46.780 --> 00:20:48.150
+<v Ryan Florence>They're they're your infrastructure team.
+
+412
+00:20:48.590 --> 00:20:49.360
+<v chantastic>Fascinating. Fascinating.
+
+413
+00:20:49.680 --> 00:20:52.718
+<v Michael Jackson>It's it's so weird how we have this like aversion to
+
+414
+00:20:52.718 --> 00:20:55.870
+<v Michael Jackson>charging for stuff in open source culture, you know,
+
+415
+00:20:55.870 --> 00:20:59.522
+<v Michael Jackson>like I feel like at some point you just need to- and it's weird too,
+
+416
+00:20:59.522 --> 00:21:01.209
+<v Michael Jackson>because I started on the other end of it.
+
+417
+00:21:01.209 --> 00:21:05.594
+<v Michael Jackson>I started saying, "Pay me," and then I got into this situation where I was like,
+
+418
+00:21:05.594 --> 00:21:06.862
+<v Michael Jackson>"Never mind, you don't have to pay me.
+
+419
+00:21:06.862 --> 00:21:08.650
+<v Michael Jackson>Here, you can get everything that I do for free."
+
+420
+00:21:08.650 --> 00:21:12.570
+<v Michael Jackson>I mean, I've literally put in thousands of hours, you know,
+
+421
+00:21:12.570 --> 00:21:16.916
+<v Michael Jackson>into things for free, like on unpkg and the History Library and the Router.
+
+422
+00:21:16.916 --> 00:21:17.450
+<v Michael Jackson>And yeah.
+
+423
+00:21:17.710 --> 00:21:21.366
+<v Ryan Florence>Well, and you've been full-time on on our software since August. Yeah. Yeah.
+
+424
+00:21:21.366 --> 00:21:22.382
+<v Michael Jackson>It's like a year. Yeah.
+
+425
+00:21:22.382 --> 00:21:23.850
+<v Michael Jackson>Our company has put in a lot of money.
+
+426
+00:21:24.360 --> 00:21:26.543
+<v Michael Jackson>Um, so I think at a certain point you just have
+
+427
+00:21:26.543 --> 00:21:29.100
+<v Michael Jackson>to step up and say like, no, like this is,
+
+428
+00:21:29.100 --> 00:21:32.353
+<v Michael Jackson>this is actually worth something and I'm creating a ton of value for people.
+
+429
+00:21:32.353 --> 00:21:33.772
+<v Michael Jackson>And this isn't just for us either.
+
+430
+00:21:33.772 --> 00:21:38.540
+<v Michael Jackson>This is for, you know, open source maintainers everywhere to step up and say,
+
+431
+00:21:38.540 --> 00:21:41.540
+<v Michael Jackson>hey, you know, what is this actually worth?
+
+432
+00:21:41.540 --> 00:21:44.500
+<v Michael Jackson>You know, and, and see if you can, um,
+
+433
+00:21:45.530 --> 00:21:47.630
+<v Michael Jackson>you know, find a way to actually charge for it.
+
+434
+00:21:47.630 --> 00:21:53.560
+<v Michael Jackson>So our, the, the plan right now is, uh, React Router is always open source software.
+
+435
+00:21:54.390 --> 00:21:56.618
+<v Michael Jackson>Uh, the History library is always open source software.
+
+436
+00:21:56.618 --> 00:21:58.050
+<v Michael Jackson>Those are both MIT licensed.
+
+437
+00:21:58.420 --> 00:22:04.350
+<v Michael Jackson>Uh, and then Remix will be, uh, probably, uh, licensed.
+
+438
+00:22:04.640 --> 00:22:09.470
+<v Michael Jackson>Uh, we're, I, we're leaning kind of towards having this open core,
+
+439
+00:22:10.030 --> 00:22:13.880
+<v Michael Jackson>uh, licensing model where you'll be able to access the source code.
+
+440
+00:22:14.100 --> 00:22:14.779
+<v Michael Jackson>You'll be able to see it.
+
+441
+00:22:14.779 --> 00:22:17.790
+<v Michael Jackson>You'll be able to file issues and even make improvements if you want,
+
+442
+00:22:17.790 --> 00:22:20.780
+<v Michael Jackson>like put up PRs if you wanted to like help us with it.
+
+443
+00:22:21.630 --> 00:22:24.345
+<v Ryan Florence>Um, but we're not after free labor, but like,
+
+444
+00:22:24.345 --> 00:22:28.170
+<v Ryan Florence>if people are into that and they want to, we will happily take help.
+
+445
+00:22:28.760 --> 00:22:31.770
+<v Michael Jackson>Yeah, the the idea is you can see it, uh,
+
+446
+00:22:31.770 --> 00:22:34.530
+<v Michael Jackson>it kind of like, uh, the way the Unreal Engine does it.
+
+447
+00:22:34.730 --> 00:22:38.237
+<v Michael Jackson>Like, you can- right, once you buy a license for Unreal Engine,
+
+448
+00:22:38.237 --> 00:22:40.272
+<v Michael Jackson>you actually get access to the GitHub repo
+
+449
+00:22:40.272 --> 00:22:42.050
+<v Michael Jackson>where you can see everything that's going on.
+
+450
+00:22:42.400 --> 00:22:44.290
+<v Michael Jackson>Um, you can participate in issues and things,
+
+451
+00:22:44.290 --> 00:22:48.517
+<v Michael Jackson>and I think our customers will really appreciate that because Um, it's,
+
+452
+00:22:48.517 --> 00:22:53.352
+<v Michael Jackson>you know, it's, I mean, you could do that over email or in like some Zendesk thing,
+
+453
+00:22:53.352 --> 00:22:54.593
+<v Michael Jackson>or you could just do it on GitHub.
+
+454
+00:22:54.593 --> 00:22:55.653
+<v Michael Jackson>You could talk about the software.
+
+455
+00:22:55.653 --> 00:22:57.540
+<v Michael Jackson>And so I think, I think they'll really appreciate that.
+
+456
+00:22:57.930 --> 00:23:01.060
+<v Michael Jackson>Um, and what they'll end up buying, uh, any of our customers will,
+
+457
+00:23:01.210 --> 00:23:05.300
+<v Michael Jackson>when they buy a license for Remix, it is a perpetual license.
+
+458
+00:23:05.930 --> 00:23:09.780
+<v Michael Jackson>So, you know, once you buy it, you always have access to Remix.
+
+459
+00:23:10.730 --> 00:23:14.340
+<v Michael Jackson>Um, and then you will get free updates for 2 years.
+
+460
+00:23:14.930 --> 00:23:16.990
+<v Ryan Florence>On the, on the individual license.
+
+461
+00:23:18.020 --> 00:23:21.070
+<v Ryan Florence>And then the commercial one, we're thinking we'll do- you get updates for a year,
+
+462
+00:23:22.190 --> 00:23:25.111
+<v Michael Jackson>right? So it'll, so it'll just be a yearly thing, and then you,
+
+463
+00:23:25.111 --> 00:23:28.870
+<v Michael Jackson>you come back and you pay, you know, you re-up your subscription.
+
+464
+00:23:28.870 --> 00:23:30.740
+<v Michael Jackson>But if at any point you want to stop,
+
+465
+00:23:31.220 --> 00:23:35.510
+<v Michael Jackson>then you just stop and you just use whatever version of Remix you had when,
+
+466
+00:23:35.920 --> 00:23:37.140
+<v Michael Jackson>uh, when you got your last update.
+
+467
+00:23:37.940 --> 00:23:44.214
+<v chantastic>That's interesting. Now There has to be a a a bunch of people who have kind of are
+
+468
+00:23:44.214 --> 00:23:49.650
+<v chantastic>models maybe of how to do this, um do this like now, right?
+
+469
+00:23:49.880 --> 00:23:51.120
+<v chantastic>Because it it seems like, you know,
+
+470
+00:23:51.120 --> 00:23:53.400
+<v chantastic>10 years ago it was it was like a different world, right?
+
+471
+00:23:53.400 --> 00:23:57.160
+<v chantastic>I feel like we'd maybe not quite gotten into the eyeballs economy, right?
+
+472
+00:23:57.160 --> 00:23:59.272
+<v chantastic>Where the idea is like you do the you create the
+
+473
+00:23:59.272 --> 00:24:01.657
+<v chantastic>content and then you put our ads on there and like,
+
+474
+00:24:01.700 --> 00:24:04.230
+<v chantastic>you know, we have a virtuous partner partnership now.
+
+475
+00:24:04.350 --> 00:24:08.003
+<v chantastic>And so I feel like that you, you kind of alluded to,
+
+476
+00:24:08.003 --> 00:24:09.161
+<v chantastic>like, why did I get out of that?
+
+477
+00:24:09.161 --> 00:24:12.511
+<v chantastic>And it seems like maybe that's part of what happened is,
+
+478
+00:24:12.511 --> 00:24:16.190
+<v chantastic>is that we've kind of all become advertisers in a way,
+
+479
+00:24:16.190 --> 00:24:19.630
+<v chantastic>like whether that be like driving to the training or driving to,
+
+480
+00:24:19.630 --> 00:24:21.930
+<v chantastic>you know, someone's ads online.
+
+481
+00:24:22.600 --> 00:24:25.363
+<v chantastic>Are there people who are like successfully running this type of model?
+
+482
+00:24:25.363 --> 00:24:28.366
+<v chantastic>Like my, my mind naturally goes to like Sidekiq.
+
+483
+00:24:28.400 --> 00:24:32.490
+<v chantastic>Um, I think, um, that is maybe the only model that I know,
+
+484
+00:24:32.490 --> 00:24:35.420
+<v chantastic>but like where there's like open source software You can use it,
+
+485
+00:24:35.850 --> 00:24:37.677
+<v chantastic>um, you know, you use it for free,
+
+486
+00:24:37.677 --> 00:24:39.729
+<v chantastic>you can contribute just like open source software.
+
+487
+00:24:39.740 --> 00:24:43.905
+<v chantastic>But, uh, if you want the support, if you want like, you know, a commercial license,
+
+488
+00:24:43.905 --> 00:24:47.380
+<v chantastic>then you're gonna have to actually like pay for those, those updates.
+
+489
+00:24:47.413 --> 00:24:51.886
+<v Ryan Florence>Yeah. So Sidekiq is like, it's got a, it's got the open source component,
+
+490
+00:24:51.886 --> 00:24:55.660
+<v Ryan Florence>like we have React Router, but then he's got extra stuff on top of it.
+
+491
+00:24:55.890 --> 00:24:57.700
+<v Ryan Florence>And for that, us, that's like Remix.
+
+492
+00:24:57.770 --> 00:25:01.810
+<v Ryan Florence>Uh, same with Tailwind, Tailwind CSS, that's open source. Anyone uses it.
+
+493
+00:25:02.280 --> 00:25:05.280
+<v Ryan Florence>Tailwind UI, that's the extra sauce on top.
+
+494
+00:25:05.900 --> 00:25:06.085
+<v chantastic>Yeah.
+
+495
+00:25:06.085 --> 00:25:10.307
+<v Ryan Florence>Um, but then you also have just like straight up selling the software.
+
+496
+00:25:10.307 --> 00:25:11.510
+<v Ryan Florence>You've got Kendo UI.
+
+497
+00:25:11.660 --> 00:25:11.850
+<v chantastic>Yeah.
+
+498
+00:25:12.290 --> 00:25:14.310
+<v Ryan Florence>Uh, they've, they've been selling that for years.
+
+499
+00:25:14.310 --> 00:25:20.140
+<v Ryan Florence>Uh, ag-Grid, uh, man, $1,200 per person on your team.
+
+500
+00:25:20.550 --> 00:25:21.350
+<v chantastic>Whoa.
+
+501
+00:25:23.530 --> 00:25:25.973
+<v Ryan Florence>Yeah. Yeah.
+
+502
+00:25:25.973 --> 00:25:29.370
+<v Ryan Florence>You want ag-Grid, you got 20 people on the team. That's a lot.
+
+503
+00:25:29.800 --> 00:25:36.410
+<v Michael Jackson>Uh, one of the, one of the, um, other examples that's out there is, um, Binomial.
+
+504
+00:25:37.000 --> 00:25:40.960
+<v Michael Jackson>So you might follow Stephanie Hurlburt on Twitter. Um, she's a—
+
+505
+00:25:41.420 --> 00:25:42.970
+<v Ryan Florence>uh, that's right, with her graphics stuff—
+
+506
+00:25:43.150 --> 00:25:46.506
+<v Michael Jackson>CEO at Binomial. Yeah, they have a product called Basis, uh,
+
+507
+00:25:46.506 --> 00:25:50.760
+<v Michael Jackson>but then they also have some open source components as well for doing image,
+
+508
+00:25:51.060 --> 00:25:54.130
+<v Michael Jackson>image, uh, texture compression, uh, products.
+
+509
+00:25:55.130 --> 00:25:58.173
+<v Michael Jackson>Um, so yeah, there, there are definitely examples out there,
+
+510
+00:25:58.173 --> 00:26:01.983
+<v Michael Jackson>and I, I think, I think it's a great model, right?
+
+511
+00:26:01.983 --> 00:26:04.847
+<v Michael Jackson>Like, we're giving you something for free here
+
+512
+00:26:04.847 --> 00:26:07.930
+<v Michael Jackson>that is actually of great value, you know.
+
+513
+00:26:07.970 --> 00:26:09.970
+<v Michael Jackson>Tailwind CSS is a great value.
+
+514
+00:26:09.970 --> 00:26:11.340
+<v Michael Jackson>React Router is a great value.
+
+515
+00:26:11.880 --> 00:26:15.583
+<v Michael Jackson>Um, uh, uh, you know, Sidekiq, uh,
+
+516
+00:26:15.583 --> 00:26:17.730
+<v Michael Jackson>they probably have like a community version, right?
+
+517
+00:26:17.780 --> 00:26:19.100
+<v Michael Jackson>It's, it's a great value.
+
+518
+00:26:19.360 --> 00:26:21.924
+<v Michael Jackson>Um, and then But we can give you so much more.
+
+519
+00:26:21.924 --> 00:26:22.340
+<v chantastic>Yeah.
+
+520
+00:26:22.580 --> 00:26:25.196
+<v Ryan Florence>It's almost like the open source- Adam said this to us.
+
+521
+00:26:25.196 --> 00:26:28.012
+<v Ryan Florence>It's like the open source piece, like, gives you,
+
+522
+00:26:28.012 --> 00:26:31.747
+<v Ryan Florence>um, not the right, but like, I don't know,
+
+523
+00:26:31.747 --> 00:26:35.060
+<v Ryan Florence>the the social capital that it's okay that you're gonna sell some software to.
+
+524
+00:26:35.290 --> 00:26:35.980
+<v Michael Jackson>Yeah. Yeah.
+
+525
+00:26:35.980 --> 00:26:38.620
+<v Michael Jackson>If somebody comes at you and they're like, oh, boo, you're selling software,
+
+526
+00:26:38.620 --> 00:26:42.281
+<v Michael Jackson>you'd be like, bro, like, I gave you- I already gave you this thing.
+
+527
+00:26:42.281 --> 00:26:42.967
+<v Ryan Florence>Not all of it.
+
+528
+00:26:42.967 --> 00:26:44.597
+<v Michael Jackson>Like, why are you complaining?
+
+529
+00:26:44.597 --> 00:26:46.727
+<v Ryan Florence>I gave you the frozen yogurt for free.
+
+530
+00:26:46.727 --> 00:26:48.460
+<v Ryan Florence>I'm only charging for the toppings.
+
+531
+00:26:48.790 --> 00:26:53.490
+<v Michael Jackson>Yeah, just go eat your frozen yogurt in the corner.
+
+532
+00:26:53.640 --> 00:26:56.770
+<v Ryan Florence>But here's the thing though that I'm really excited about, and this is,
+
+533
+00:26:57.300 --> 00:27:00.025
+<v Ryan Florence>this is the thing that like you kind of asked this question earlier,
+
+534
+00:27:00.025 --> 00:27:02.948
+<v Ryan Florence>like what, what kind of drove us into this, and we kind of said like,
+
+535
+00:27:02.948 --> 00:27:06.399
+<v Ryan Florence>you know, COVID showing up in the pandemic and stuff and giving us more time.
+
+536
+00:27:06.399 --> 00:27:09.697
+<v Ryan Florence>But, um, uh, another part of it was, uh, you know,
+
+537
+00:27:09.697 --> 00:27:12.570
+<v Ryan Florence>Michael and I were just talking, we're like, what are we, what are we gonna do?
+
+538
+00:27:12.570 --> 00:27:15.020
+<v Ryan Florence>Um, should we try to Yeah,
+
+539
+00:27:15.020 --> 00:27:16.760
+<v Ryan Florence>just just trying to figure out what what the future looked
+
+540
+00:27:16.810 --> 00:27:18.767
+<v Ryan Florence>like for us in the short term and long term
+
+541
+00:27:18.767 --> 00:27:20.020
+<v Ryan Florence>since everything was kind of changing up.
+
+542
+00:27:20.350 --> 00:27:25.580
+<v Ryan Florence>And um we were like, well, we know one thing, we got to ship React Router v6.
+
+543
+00:27:26.410 --> 00:27:28.940
+<v Ryan Florence>So let's just let's just do that and avoid
+
+544
+00:27:28.940 --> 00:27:31.716
+<v Ryan Florence>all of this uh uh and avoid depression and
+
+545
+00:27:31.716 --> 00:27:34.300
+<v Ryan Florence>anxiety of of living in a pandemic and just
+
+546
+00:27:34.300 --> 00:27:36.060
+<v Ryan Florence>like get our minds focused on React Router.
+
+547
+00:27:36.820 --> 00:27:41.033
+<v Ryan Florence>And uh so I'm looking at the GitHub um UI in there and they've
+
+548
+00:27:41.033 --> 00:27:44.420
+<v Ryan Florence>got those buttons up top like star and follow and all that.
+
+549
+00:27:44.820 --> 00:27:46.770
+<v Ryan Florence>And they've got that button "Used By."
+
+550
+00:27:46.967 --> 00:27:50.180
+<v Ryan Florence>I don't know why, I've never noticed that button or looked at it before,
+
+551
+00:27:51.380 --> 00:27:55.634
+<v Ryan Florence>but on React Router it's like 1.1 or 1.2
+
+552
+00:27:55.634 --> 00:28:01.537
+<v Ryan Florence>million people have clicked that button. Million! 1.2-
+
+553
+00:28:01.537 --> 00:28:03.492
+<v Michael Jackson>Well, no, that's- yeah, that's repos.
+
+554
+00:28:03.492 --> 00:28:05.511
+<v Michael Jackson>Like, they're doing analysis on repos.
+
+555
+00:28:05.511 --> 00:28:06.320
+<v chantastic>Yeah, yeah.
+
+556
+00:28:06.350 --> 00:28:08.511
+<v Michael Jackson>And gather- and, and calculating that number.
+
+557
+00:28:08.511 --> 00:28:11.150
+<v Ryan Florence>Oh, so be able to click it. So yeah, it's just checking the repos then.
+
+558
+00:28:11.450 --> 00:28:13.570
+<v Ryan Florence>Yeah, I think you can click the button too and say that you use it, right?
+
+559
+00:28:14.290 --> 00:28:17.850
+<v Michael Jackson>Uh, I, I thought it was just they were scanning people's package JSONs and-
+
+560
+00:28:17.940 --> 00:28:19.352
+<v Ryan Florence>oh, even better.
+
+561
+00:28:19.352 --> 00:28:21.250
+<v Michael Jackson>Yeah, who's got us in their dependencies?
+
+562
+00:28:21.670 --> 00:28:23.828
+<v Ryan Florence>Yeah, so, so 1.2 million.
+
+563
+00:28:23.828 --> 00:28:25.590
+<v Ryan Florence>I thought that it was like you click it, like you start it.
+
+564
+00:28:26.010 --> 00:28:32.070
+<v Ryan Florence>Um, uh, but, but still, like 1.2 million, that just blew me away.
+
+565
+00:28:32.580 --> 00:28:36.443
+<v Ryan Florence>And I'm like, well, shoot, we can just build an awesome product
+
+566
+00:28:36.443 --> 00:28:39.486
+<v Ryan Florence>with Remix We don't have to like try to convince everyone,
+
+567
+00:28:39.486 --> 00:28:41.570
+<v Ryan Florence>oh, use this instead of Next.js or Gatsby.
+
+568
+00:28:41.590 --> 00:28:43.927
+<v Ryan Florence>Like it's not, it's not about us trying to like
+
+569
+00:28:43.927 --> 00:28:46.020
+<v Ryan Florence>compete with them or be the best React framework.
+
+570
+00:28:46.150 --> 00:28:49.253
+<v Ryan Florence>Like, I mean, we do want to be the best one, but just like, sure.
+
+571
+00:28:49.253 --> 00:28:52.450
+<v Ryan Florence>But for us, that means the one that we like and takes the trade-offs that we want.
+
+572
+00:28:52.740 --> 00:28:55.740
+<v Ryan Florence>And all we got to do is get a sliver,
+
+573
+00:28:56.520 --> 00:29:01.170
+<v Ryan Florence>just a sliver of a percent of the people who are using our open source,
+
+574
+00:29:01.820 --> 00:29:05.510
+<v Ryan Florence>uh, to, to like our work enough to, to buy a Remix license.
+
+575
+00:29:06.130 --> 00:29:09.500
+<v Ryan Florence>And, uh, and we'll be- we'll, we'll have an income, we'll have a job,
+
+576
+00:29:09.500 --> 00:29:12.610
+<v Ryan Florence>uh, something we can do for, you know, a decade or more.
+
+577
+00:29:12.860 --> 00:29:13.090
+<v chantastic>Yeah.
+
+578
+00:29:13.480 --> 00:29:14.703
+<v Ryan Florence>And that, that's that for me.
+
+579
+00:29:14.703 --> 00:29:17.627
+<v Ryan Florence>When I saw that and I did the math- and Michael can tell you
+
+580
+00:29:17.627 --> 00:29:20.554
+<v Ryan Florence>I'm always making spreadsheets and business models- and,
+
+581
+00:29:20.554 --> 00:29:23.035
+<v Ryan Florence>uh, it was just like, this is obvious.
+
+582
+00:29:23.035 --> 00:29:24.250
+<v Ryan Florence>Let's just- let's do this.
+
+583
+00:29:24.250 --> 00:29:25.330
+<v Ryan Florence>This is gonna be a blast.
+
+584
+00:29:25.730 --> 00:29:28.060
+<v chantastic>Yeah. So, so you've decided to make this product.
+
+585
+00:29:28.230 --> 00:29:30.890
+<v chantastic>Um, it's, it's been like a long-term vision.
+
+586
+00:29:30.890 --> 00:29:33.355
+<v chantastic>You have the, the model between the open source and,
+
+587
+00:29:33.355 --> 00:29:34.550
+<v chantastic>um, you know, what you're selling.
+
+588
+00:29:35.040 --> 00:29:36.530
+<v chantastic>Um, what is that?
+
+589
+00:29:37.210 --> 00:29:39.180
+<v chantastic>How does it change your day-to-day life?
+
+590
+00:29:39.270 --> 00:29:43.014
+<v chantastic>Like, what are you doing at, like, to build hype for the product?
+
+591
+00:29:43.060 --> 00:29:47.181
+<v chantastic>Like, as you continue to develop it, like, how has it changed the way that you,
+
+592
+00:29:47.181 --> 00:29:49.810
+<v chantastic>like, work and think about this next phase of your business?
+
+593
+00:29:50.560 --> 00:29:52.740
+<v Michael Jackson>So this is actually another area where I've
+
+594
+00:29:52.740 --> 00:29:56.970
+<v Michael Jackson>taken some inspiration from Adam, um, is he,
+
+595
+00:29:57.140 --> 00:30:00.690
+<v Michael Jackson>he gave a talk a couple years ago talking about, like,
+
+596
+00:30:00.800 --> 00:30:03.930
+<v Michael Jackson>your first product launch, which I thought was actually a great talk.
+
+597
+00:30:03.940 --> 00:30:06.100
+<v Michael Jackson>I highly recommend it. You should put it in the show notes.
+
+598
+00:30:06.160 --> 00:30:09.830
+<v Michael Jackson>But he, um, he talked about how,
+
+599
+00:30:10.520 --> 00:30:13.383
+<v Michael Jackson>you know, as, as software developers,
+
+600
+00:30:13.383 --> 00:30:16.740
+<v Michael Jackson>he talked about like this product that he built, uh,
+
+601
+00:30:17.340 --> 00:30:19.940
+<v Michael Jackson>you know, one of the very first products that he built.
+
+602
+00:30:19.950 --> 00:30:22.786
+<v Michael Jackson>And he's, you know, he's a software developer just like me.
+
+603
+00:30:22.786 --> 00:30:25.223
+<v Michael Jackson>And so, you know, you get an idea and you
+
+604
+00:30:25.223 --> 00:30:27.901
+<v Michael Jackson>just sit down and you're like, oh, I'm gonna,
+
+605
+00:30:27.950 --> 00:30:31.169
+<v Michael Jackson>I'm gonna just write a whole bunch of code and I'm gonna sit down for 6 months
+
+606
+00:30:31.169 --> 00:30:34.640
+<v Michael Jackson>and I'm gonna write the code and then I'm gonna emerge from the from the cave,
+
+607
+00:30:35.630 --> 00:30:39.387
+<v Michael Jackson>and and there's gonna be this crowd waiting outside the cave,
+
+608
+00:30:39.387 --> 00:30:41.810
+<v Michael Jackson>you know, for for the thing that I have-
+
+609
+00:30:41.810 --> 00:30:43.800
+<v Ryan Florence>What has Michael Jackson been working on?
+
+610
+00:30:43.800 --> 00:30:46.274
+<v Michael Jackson>Exactly. That I'm going to deliver to them,
+
+611
+00:30:46.274 --> 00:30:48.590
+<v Michael Jackson>and they're gonna gratefully, you know, accept it.
+
+612
+00:30:48.870 --> 00:30:50.410
+<v Ryan Florence>He's been quiet for 6 months.
+
+613
+00:30:50.640 --> 00:30:51.010
+<v Michael Jackson>Yeah.
+
+614
+00:30:51.010 --> 00:30:52.134
+<v Ryan Florence>What could he be doing?
+
+615
+00:30:52.134 --> 00:30:55.843
+<v Michael Jackson>Exactly. Um, it's just not how it works, right?
+
+616
+00:30:55.843 --> 00:30:58.170
+<v Michael Jackson>You you you really have to work the whole time
+
+617
+00:30:58.430 --> 00:31:01.780
+<v Michael Jackson>to to make sure that they're- that people are,
+
+618
+00:31:02.150 --> 00:31:04.539
+<v Michael Jackson>you know, getting little tidbits about what you're working on.
+
+619
+00:31:04.539 --> 00:31:06.632
+<v Michael Jackson>So one thing that, that Ryan has actually been
+
+620
+00:31:06.632 --> 00:31:08.444
+<v Michael Jackson>really great at- I have not been great at it,
+
+621
+00:31:08.444 --> 00:31:11.260
+<v Michael Jackson>but Ryan's actually been killing it on the newsletter.
+
+622
+00:31:11.260 --> 00:31:13.950
+<v Michael Jackson>So we've sent out 3 newsletters so far.
+
+623
+00:31:14.250 --> 00:31:16.050
+<v Michael Jackson>Our goal is to send them out weekly.
+
+624
+00:31:16.490 --> 00:31:21.780
+<v Michael Jackson>Um, and so it's just dropping little pieces of goodness, you know, and,
+
+625
+00:31:21.780 --> 00:31:24.953
+<v Michael Jackson>and we're trying to make good you know,
+
+626
+00:31:24.953 --> 00:31:27.790
+<v Michael Jackson>we're trying to give good insights in in there as well.
+
+627
+00:31:27.790 --> 00:31:31.410
+<v Michael Jackson>Like, not just like fluffy, like, oh, you know, Vapor,
+
+628
+00:31:31.540 --> 00:31:36.430
+<v Michael Jackson>but like real examples of here's how this is going to, you know, improve your app.
+
+629
+00:31:36.460 --> 00:31:37.944
+<v Michael Jackson>And some of the APIs that we're talking about
+
+630
+00:31:37.944 --> 00:31:41.030
+<v Michael Jackson>in there are experimental, not finalized yet,
+
+631
+00:31:41.030 --> 00:31:43.010
+<v Michael Jackson>but it's, it's giving you an idea of like the
+
+632
+00:31:43.010 --> 00:31:44.980
+<v Michael Jackson>kind of stuff that we're at least thinking about.
+
+633
+00:31:45.270 --> 00:31:47.270
+<v Ryan Florence>Well, and like, like you were saying in the last episode,
+
+634
+00:31:47.270 --> 00:31:50.590
+<v Ryan Florence>talking about like, what is HTTP caching?
+
+635
+00:31:51.220 --> 00:31:52.746
+<v Ryan Florence>Like we wouldn't just go in and say, oh,
+
+636
+00:31:52.746 --> 00:31:54.774
+<v Ryan Florence>and then Remix is gonna rely on HTTP caching.
+
+637
+00:31:54.774 --> 00:31:57.730
+<v Ryan Florence>Like in the newsletter, we like, we talk about like why,
+
+638
+00:31:58.860 --> 00:32:01.157
+<v Ryan Florence>like what these things are, why they matter,
+
+639
+00:32:01.157 --> 00:32:04.867
+<v Ryan Florence>and then how Remix uh either helps you solve
+
+640
+00:32:04.867 --> 00:32:06.727
+<v Ryan Florence>it or just flat out solves it all on its own.
+
+641
+00:32:07.200 --> 00:32:09.990
+<v Ryan Florence>But yeah, so we we get into like uh what what
+
+642
+00:32:10.010 --> 00:32:11.730
+<v Ryan Florence>the challenges are that it's trying to solve,
+
+643
+00:32:11.770 --> 00:32:14.010
+<v Ryan Florence>not just like throw an API at you.
+
+644
+00:32:14.550 --> 00:32:18.730
+<v Michael Jackson>Totally. So we're, so we're building, um you know, we're building this mailing list,
+
+645
+00:32:18.730 --> 00:32:20.330
+<v Michael Jackson>we're sending out regular mailings to them.
+
+646
+00:32:20.330 --> 00:32:23.810
+<v Michael Jackson>So I'd, I would actually, um, encourage you to subscribe.
+
+647
+00:32:23.920 --> 00:32:26.330
+<v Michael Jackson>If you're listening, go to remix.run, go ahead and sign up.
+
+648
+00:32:27.010 --> 00:32:30.120
+<v Michael Jackson>Um, we've got a couple thousand subscribers on there probably already.
+
+649
+00:32:30.610 --> 00:32:33.754
+<v Michael Jackson>Um, and then we've got also updates that we
+
+650
+00:32:33.754 --> 00:32:35.705
+<v Michael Jackson>try and post regularly on our Twitter account,
+
+651
+00:32:35.705 --> 00:32:38.190
+<v Michael Jackson>both on the React Training account and on the Remix Run account.
+
+652
+00:32:38.840 --> 00:32:42.290
+<v Michael Jackson>Um, I'm thinking we're gonna start posting a little more regular on the—
+
+653
+00:32:42.400 --> 00:32:44.740
+<v Michael Jackson>regularly on the Remix Run account. A little bit more.
+
+654
+00:32:45.430 --> 00:32:48.800
+<v Michael Jackson>Um, but, uh, and then, you know, we've,
+
+655
+00:32:48.860 --> 00:32:51.550
+<v Michael Jackson>we've, we're always just trying to, you know,
+
+656
+00:32:51.820 --> 00:32:54.732
+<v Michael Jackson>talk about it as much as we can, things like this, things like the podcast.
+
+657
+00:32:54.780 --> 00:32:57.807
+<v Michael Jackson>But, um, ultimately I, I know there's probably a lot more that
+
+658
+00:32:57.807 --> 00:33:02.500
+<v Michael Jackson>we could be doing to like actually really be marketing it well.
+
+659
+00:33:02.500 --> 00:33:05.700
+<v Michael Jackson>There's just this, there's just this fine line that you walk right between,
+
+660
+00:33:06.250 --> 00:33:10.446
+<v Michael Jackson>are we just hyping this or like, you know what I'm saying?
+
+661
+00:33:10.460 --> 00:33:11.550
+<v Michael Jackson>Cause I, I don't-
+
+662
+00:33:11.700 --> 00:33:13.180
+<v Ryan Florence>and you don't want to be like, okay,
+
+663
+00:33:13.180 --> 00:33:15.356
+<v Ryan Florence>last week I know I told you data loading looked like this,
+
+664
+00:33:15.400 --> 00:33:17.640
+<v Ryan Florence>but this week week it looks like this. Yeah,
+
+665
+00:33:17.640 --> 00:33:19.710
+<v Michael Jackson>yeah, something totally different, right?
+
+666
+00:33:19.920 --> 00:33:22.232
+<v chantastic>Well, that's what I was gonna, gonna ask, is I,
+
+667
+00:33:22.232 --> 00:33:24.520
+<v chantastic>I think this is something that is naturally
+
+668
+00:33:24.520 --> 00:33:27.209
+<v chantastic>difficult for software developers, right?
+
+669
+00:33:27.209 --> 00:33:30.475
+<v chantastic>Like, they have a really hard time because so many
+
+670
+00:33:30.475 --> 00:33:32.773
+<v chantastic>times we're on the hunt for the solution, right?
+
+671
+00:33:32.850 --> 00:33:37.040
+<v chantastic>Like, we know that it's not there yet, and like, we're trying to find it, and like,
+
+672
+00:33:37.040 --> 00:33:39.213
+<v chantastic>you don't want to share anything like prematurely
+
+673
+00:33:39.213 --> 00:33:42.907
+<v chantastic>because like it could be the totally opposite thing.
+
+674
+00:33:42.920 --> 00:33:45.355
+<v chantastic>I mean Honestly, like in a very real way,
+
+675
+00:33:45.355 --> 00:33:48.012
+<v chantastic>we all experience this with Suspense, right?
+
+676
+00:33:48.012 --> 00:33:50.489
+<v chantastic>Where like what was shown 2.5 years
+
+677
+00:33:50.489 --> 00:33:55.230
+<v chantastic>ago is not what exists today at all.
+
+678
+00:33:55.520 --> 00:33:55.990
+<v Ryan Florence>Yeah.
+
+679
+00:33:55.990 --> 00:33:58.303
+<v chantastic>And so I'm kind of curious, like how do you how do you strike that balance?
+
+680
+00:33:58.340 --> 00:33:59.860
+<v chantastic>Like what, like how do you think about it?
+
+681
+00:33:59.860 --> 00:34:02.886
+<v chantastic>Is it, is it really just like you have so much experience now
+
+682
+00:34:02.886 --> 00:34:05.947
+<v chantastic>at this point that you you have some assurances about like
+
+683
+00:34:06.020 --> 00:34:07.880
+<v chantastic>certain things and you're able to communicate
+
+684
+00:34:07.890 --> 00:34:10.230
+<v chantastic>clearly about what is experimental and why,
+
+685
+00:34:10.230 --> 00:34:11.660
+<v chantastic>or Like, how do you manage that?
+
+686
+00:34:11.810 --> 00:34:14.020
+<v Ryan Florence>Uh, yeah, I think so. Cause yeah.
+
+687
+00:34:14.020 --> 00:34:18.040
+<v Ryan Florence>So like React Router, uh, Michael and I sometimes lament this,
+
+688
+00:34:18.640 --> 00:34:21.678
+<v Ryan Florence>that of all the things we could have built for the React ecosystem,
+
+689
+00:34:21.678 --> 00:34:26.150
+<v Ryan Florence>it was a router because it is in the middle of everything,
+
+690
+00:34:26.810 --> 00:34:30.838
+<v Ryan Florence>like data loading, code splitting, uh,
+
+691
+00:34:30.838 --> 00:34:35.503
+<v Ryan Florence>layouts, um, transitions, animation.
+
+692
+00:34:35.503 --> 00:34:38.740
+<v Ryan Florence>Like how do you animate between these two transitions? Um, yep.
+
+693
+00:34:38.880 --> 00:34:44.440
+<v Ryan Florence>Like it's you can't do anything really in an app uh without bumping into the router.
+
+694
+00:34:45.060 --> 00:34:51.999
+<v Ryan Florence>Uh you know why didn't we just build a really cool combo box? Been a lot easier.
+
+695
+00:34:51.999 --> 00:34:56.730
+<v Ryan Florence>But no, uh but um so so you mix that like in GitHub issues,
+
+696
+00:34:56.750 --> 00:35:01.820
+<v Ryan Florence>um uh at at we we've done consulting for companies, we've done a bunch of training.
+
+697
+00:35:02.330 --> 00:35:06.171
+<v Ryan Florence>Um and so we have like we know what people's apps look like out there.
+
+698
+00:35:06.171 --> 00:35:08.040
+<v Ryan Florence>We know how people write React.
+
+699
+00:35:08.230 --> 00:35:10.780
+<v Ryan Florence>Um, we know where the router's getting in the way.
+
+700
+00:35:10.780 --> 00:35:13.180
+<v Ryan Florence>Um, sorry, not getting in the way, being in the middle of it.
+
+701
+00:35:13.180 --> 00:35:19.760
+<v Ryan Florence>We, we get exposed to the entire problem space of building a React app.
+
+702
+00:35:20.560 --> 00:35:22.560
+<v Ryan Florence>Like if someone has a problem building a React app,
+
+703
+00:35:23.150 --> 00:35:25.110
+<v Ryan Florence>we've heard about it in the React Router repo.
+
+704
+00:35:25.260 --> 00:35:25.450
+<v chantastic>Yeah.
+
+705
+00:35:25.570 --> 00:35:28.800
+<v Ryan Florence>Uh, you know, my webpack bundles need to be split by the routes,
+
+706
+00:35:29.340 --> 00:35:32.010
+<v Ryan Florence>you know, all the way down to there. Um, yeah.
+
+707
+00:35:32.330 --> 00:35:35.660
+<v Ryan Florence>And, and so we've been exposed to that for the last 5 years building React Router.
+
+708
+00:35:35.770 --> 00:35:37.320
+<v Ryan Florence>We've both got experience, uh,
+
+709
+00:35:37.320 --> 00:35:40.000
+<v Ryan Florence>before we started React Training, actually building apps.
+
+710
+00:35:40.070 --> 00:35:44.270
+<v Ryan Florence>Uh, like in the last episode talking about the, the tech before React.
+
+711
+00:35:44.330 --> 00:35:46.634
+<v Ryan Florence>Um, so really familiar with just the web and all that kind of stuff.
+
+712
+00:35:46.634 --> 00:35:50.720
+<v Ryan Florence>So yeah, I think, um, I, I personally feel like very confident in,
+
+713
+00:35:50.720 --> 00:35:56.360
+<v Ryan Florence>um, in the, the, the general pieces of Remix.
+
+714
+00:35:56.360 --> 00:36:02.159
+<v Ryan Florence>Like what are the boxes that all talk to each other that you put together to,
+
+715
+00:36:02.159 --> 00:36:03.970
+<v Ryan Florence>to create an app on top of Remix?
+
+716
+00:36:03.970 --> 00:36:05.830
+<v Ryan Florence>And what are those boxes for Remix itself?
+
+717
+00:36:06.210 --> 00:36:07.700
+<v Ryan Florence>What are the packages Remix has?
+
+718
+00:36:07.730 --> 00:36:10.629
+<v Ryan Florence>What are the what are the main methods that uh like
+
+719
+00:36:10.640 --> 00:36:12.550
+<v Ryan Florence>the main functions that need to happen in there?
+
+720
+00:36:12.980 --> 00:36:15.283
+<v Ryan Florence>The code that goes inside of those boxes and maybe
+
+721
+00:36:15.283 --> 00:36:18.070
+<v Ryan Florence>like the APIs that you use to talk to those boxes,
+
+722
+00:36:18.610 --> 00:36:20.975
+<v Ryan Florence>we're shuffling that around quite a bit as we learn things.
+
+723
+00:36:20.975 --> 00:36:25.270
+<v Ryan Florence>But like I'm very confident in the boxes um that that we've got right now.
+
+724
+00:36:25.770 --> 00:36:28.603
+<v Ryan Florence>And so I I try— um because I've written the last 3
+
+725
+00:36:28.603 --> 00:36:31.102
+<v Ryan Florence>newsletters and I'm sure Michael uh would do it the same way—
+
+726
+00:36:31.102 --> 00:36:34.829
+<v Ryan Florence>uh try to um just focus on those boxes and the problems
+
+727
+00:36:34.829 --> 00:36:37.470
+<v Ryan Florence>that those are solving and not sweat so much like,
+
+728
+00:36:37.490 --> 00:36:41.283
+<v Ryan Florence>oh, here's the API to get your meta tag, uh, because it might change.
+
+729
+00:36:41.283 --> 00:36:43.930
+<v Ryan Florence>And so we say that in the newsletter, like, hey, here's how you get a meta tag.
+
+730
+00:36:44.330 --> 00:36:46.910
+<v Ryan Florence>It might be a little bit different as we shuffle things around,
+
+731
+00:36:46.910 --> 00:36:49.973
+<v Ryan Florence>but like, sure, the route still is in charge of the meta tag.
+
+732
+00:36:49.973 --> 00:36:53.510
+<v Ryan Florence>Like, that's the right spot for that because it's got your data and it's the layout.
+
+733
+00:36:54.230 --> 00:36:59.440
+<v Ryan Florence>Um, so, so yeah, I, I guess, yeah, confidence uh because of experience.
+
+734
+00:36:59.680 --> 00:37:04.150
+<v Ryan Florence>And um yeah, we've been thinking about it for so dang long.
+
+735
+00:37:05.110 --> 00:37:07.343
+<v chantastic>Have you had, um you know, with the newsletter,
+
+736
+00:37:07.343 --> 00:37:10.480
+<v chantastic>have you have you had people um that have offered,
+
+737
+00:37:10.550 --> 00:37:14.320
+<v chantastic>you know, feedback that has kind of like made its way back into your thinking?
+
+738
+00:37:14.630 --> 00:37:15.350
+<v Michael Jackson>For sure.
+
+739
+00:37:15.470 --> 00:37:16.070
+<v Ryan Florence>Yes. Yeah.
+
+740
+00:37:16.070 --> 00:37:20.858
+<v Ryan Florence>So at the end of every newsletter, we say, uh we're like, hey, reply to this email.
+
+741
+00:37:20.858 --> 00:37:22.160
+<v Ryan Florence>Like it will come to us.
+
+742
+00:37:22.310 --> 00:37:22.730
+<v chantastic>Yeah.
+
+743
+00:37:22.800 --> 00:37:26.340
+<v Ryan Florence>And uh we send off a newsletter and we always get 15,
+
+744
+00:37:27.050 --> 00:37:28.980
+<v Ryan Florence>maybe more replies of people saying, hey,
+
+745
+00:37:28.980 --> 00:37:32.193
+<v Ryan Florence>here's how here's how I do this, or how would this work,
+
+746
+00:37:32.193 --> 00:37:35.820
+<v Ryan Florence>or here's how this works in Next, what does it look like in in Remix?
+
+747
+00:37:35.840 --> 00:37:38.748
+<v Ryan Florence>And um uh one conversation was really good with
+
+748
+00:37:38.748 --> 00:37:41.110
+<v Ryan Florence>a guy about like expiring your data cache.
+
+749
+00:37:41.110 --> 00:37:44.980
+<v Ryan Florence>It's like, okay, imagine Twitter, you click on a on a a a tweet,
+
+750
+00:37:44.980 --> 00:37:48.740
+<v Ryan Florence>you go to a new page, you click like on that page, then you click the back button.
+
+751
+00:37:49.450 --> 00:37:52.730
+<v Ryan Florence>I I want the the like to show up on the old page.
+
+752
+00:37:53.510 --> 00:37:55.250
+<v Ryan Florence>Um, like, how's that gonna work?
+
+753
+00:37:55.550 --> 00:37:57.610
+<v chantastic>Unlike GitHub repos right now.
+
+754
+00:37:57.810 --> 00:38:03.570
+<v Ryan Florence>Yeah. Um, but then conversely, uh, a user's filling out a page, maybe it's like,
+
+755
+00:38:03.674 --> 00:38:07.570
+<v Ryan Florence>it's a CMS kind of thing and they're like making a post and then,
+
+756
+00:38:07.570 --> 00:38:10.199
+<v Ryan Florence>um, and then they click save or they accidentally hit
+
+757
+00:38:10.199 --> 00:38:12.690
+<v Ryan Florence>like Command+Enter and accidentally saved a thing.
+
+758
+00:38:12.929 --> 00:38:16.090
+<v Ryan Florence>Like, oh crap, I deleted a whole paragraph and I lost it.
+
+759
+00:38:16.720 --> 00:38:18.770
+<v Ryan Florence>I would like to be able to click the back button.
+
+760
+00:38:19.390 --> 00:38:23.060
+<v Ryan Florence>And have the data look the way it looked before that mutation.
+
+761
+00:38:24.000 --> 00:38:27.260
+<v Ryan Florence>So with Twitter, you want the mutation to show up when you click back,
+
+762
+00:38:28.240 --> 00:38:30.840
+<v Ryan Florence>but maybe when you're editing a post, when you click back,
+
+763
+00:38:31.470 --> 00:38:34.003
+<v Ryan Florence>you don't want that mutation to show up because maybe you
+
+764
+00:38:34.003 --> 00:38:36.323
+<v Ryan Florence>lost data and you want to be able to get that data back.
+
+765
+00:38:36.410 --> 00:38:38.740
+<v Ryan Florence>And and that's generally how web websites work
+
+766
+00:38:38.780 --> 00:38:40.670
+<v Ryan Florence>with caching is you click the back button,
+
+767
+00:38:40.770 --> 00:38:43.329
+<v Ryan Florence>you don't get the new data with just an HTML page.
+
+768
+00:38:43.440 --> 00:38:46.410
+<v Ryan Florence>You you get what it looked like before, like old school PHP stuff.
+
+769
+00:38:46.730 --> 00:38:50.300
+<v Ryan Florence>And, and so like we, we get this feedback from people, uh, to help.
+
+770
+00:38:50.310 --> 00:38:52.207
+<v Ryan Florence>And, you know, we've thought about that scenario before,
+
+771
+00:38:52.207 --> 00:38:54.060
+<v Ryan Florence>but like, it really helps us, uh,
+
+772
+00:38:54.060 --> 00:38:57.200
+<v Ryan Florence>kind of see like what people are doing, what they're expecting,
+
+773
+00:38:57.200 --> 00:38:59.620
+<v Ryan Florence>how it's, how it's landing, if they're liking it.
+
+774
+00:38:59.770 --> 00:39:02.133
+<v Ryan Florence>Um, and then get in these complex scenarios.
+
+775
+00:39:02.133 --> 00:39:05.380
+<v Ryan Florence>We went back and forth with that guy for like 8 emails.
+
+776
+00:39:05.830 --> 00:39:09.796
+<v Ryan Florence>Um, and, and I'm, I'm sending him gists of like, oh, it could look like this.
+
+777
+00:39:09.796 --> 00:39:11.540
+<v Ryan Florence>You could expire the cache like that.
+
+778
+00:39:11.581 --> 00:39:13.460
+<v Ryan Florence>You could give your own custom cache.
+
+779
+00:39:13.460 --> 00:39:14.820
+<v Ryan Florence>You're using Apollo.
+
+780
+00:39:15.160 --> 00:39:17.489
+<v Ryan Florence>So anyway, yeah, the the newsletter is is
+
+781
+00:39:17.489 --> 00:39:19.030
+<v Ryan Florence>great to tell people what we're working on,
+
+782
+00:39:19.071 --> 00:39:21.770
+<v Ryan Florence>but it's been awesome to get feedback, um,
+
+783
+00:39:22.260 --> 00:39:24.250
+<v Ryan Florence>about which direction we should go on some things.
+
+784
+00:39:24.800 --> 00:39:26.919
+<v Michael Jackson>Well, and and and the people that have been
+
+785
+00:39:26.919 --> 00:39:29.690
+<v Michael Jackson>contacting us have been thinking about this,
+
+786
+00:39:30.100 --> 00:39:31.848
+<v Michael Jackson>these problems for a long time.
+
+787
+00:39:31.848 --> 00:39:33.805
+<v Michael Jackson>Like you can tell a lot of the people who are
+
+788
+00:39:33.805 --> 00:39:35.510
+<v Michael Jackson>emailing us are very thoughtful about it.
+
+789
+00:39:35.520 --> 00:39:37.101
+<v Michael Jackson>So it's, and they're excited about it,
+
+790
+00:39:37.180 --> 00:39:41.680
+<v Michael Jackson>which to me just like gives me a lot of energy and,
+
+791
+00:39:42.000 --> 00:39:43.444
+<v Michael Jackson>you know, gets me very excited about it.
+
+792
+00:39:43.444 --> 00:39:47.254
+<v Michael Jackson>Because when I see smart people who are smart, thoughtful people, you know,
+
+793
+00:39:47.254 --> 00:39:51.461
+<v Michael Jackson>who are excited about this, uh, it really energizes me to, to work on it.
+
+794
+00:39:52.010 --> 00:39:55.780
+<v chantastic>Yeah, I think there's a lot of just general unrest in the community.
+
+795
+00:39:56.350 --> 00:40:00.465
+<v chantastic>It feels like React was a response to like really
+
+796
+00:40:00.465 --> 00:40:03.436
+<v chantastic>heavy-handed frameworks that existed in that kind of,
+
+797
+00:40:03.436 --> 00:40:06.750
+<v chantastic>you know, server request or response type of type of world.
+
+798
+00:40:06.900 --> 00:40:11.238
+<v chantastic>And like it was it was great because you were able to kind of like fit
+
+799
+00:40:11.238 --> 00:40:14.598
+<v chantastic>it in just a little bit in those apps and kind of like start migrating.
+
+800
+00:40:14.670 --> 00:40:16.694
+<v chantastic>Unlike, you know, other solutions that require
+
+801
+00:40:16.694 --> 00:40:18.830
+<v chantastic>you to like go full bore on like an API.
+
+802
+00:40:19.200 --> 00:40:20.447
+<v Ryan Florence>And it's always the small ones.
+
+803
+00:40:20.447 --> 00:40:22.420
+<v Ryan Florence>It's the small ones that like last a long
+
+804
+00:40:22.420 --> 00:40:24.828
+<v Ryan Florence>time that you can sneak into an existing app.
+
+805
+00:40:24.860 --> 00:40:25.589
+<v chantastic>Yeah, yeah, yeah.
+
+806
+00:40:26.080 --> 00:40:26.350
+<v Ryan Florence>Yeah.
+
+807
+00:40:26.540 --> 00:40:27.818
+<v chantastic>Yes. Yeah, yeah, absolutely.
+
+808
+00:40:27.818 --> 00:40:29.815
+<v chantastic>And and I feel like that has like been the huge
+
+809
+00:40:29.815 --> 00:40:33.804
+<v chantastic>success of React and But it, it feels like we, we've,
+
+810
+00:40:34.490 --> 00:40:37.651
+<v chantastic>we're now in a position where people are really pining for
+
+811
+00:40:37.651 --> 00:40:40.213
+<v chantastic>something that solves a lot of these problems for them, right?
+
+812
+00:40:40.213 --> 00:40:41.611
+<v chantastic>Like you hear this more and more.
+
+813
+00:40:41.611 --> 00:40:46.950
+<v chantastic>It's like, I, I just want like a framework, like where I can do, like,
+
+814
+00:40:46.950 --> 00:40:49.660
+<v chantastic>do the thing that I would do in like my other framework,
+
+815
+00:40:49.690 --> 00:40:53.240
+<v chantastic>but like all from all, all in React, right?
+
+816
+00:40:53.390 --> 00:40:56.600
+<v chantastic>And, um, it's, it's just really cool to see that you're, you're doing this,
+
+817
+00:40:56.670 --> 00:40:59.673
+<v chantastic>but then also you're taking your education side of your business
+
+818
+00:40:59.673 --> 00:41:03.067
+<v chantastic>and like using this to like illuminate problems for people.
+
+819
+00:41:03.067 --> 00:41:05.408
+<v chantastic>You're like saying like, this is, this is a problem.
+
+820
+00:41:05.408 --> 00:41:09.300
+<v chantastic>You might not be aware that, you know, 5, you know, you know,
+
+821
+00:41:09.890 --> 00:41:12.500
+<v chantastic>5 cycles down the road, you're gonna need to like, you know,
+
+822
+00:41:12.500 --> 00:41:14.920
+<v chantastic>as you migrate these parts of your app away from Rails,
+
+823
+00:41:14.920 --> 00:41:17.329
+<v chantastic>you're gonna have to start solving these types of problems.
+
+824
+00:41:17.329 --> 00:41:19.550
+<v chantastic>And like, this is how Remix does it for you.
+
+825
+00:41:19.610 --> 00:41:23.911
+<v chantastic>And I love, I love that you're opening up some of
+
+826
+00:41:23.911 --> 00:41:28.330
+<v chantastic>the insights that you have gained from training um,
+
+827
+00:41:28.510 --> 00:41:31.188
+<v chantastic>that were maybe not like exportable before, right?
+
+828
+00:41:31.188 --> 00:41:33.460
+<v chantastic>Like you were teaching people how to make React components,
+
+829
+00:41:33.591 --> 00:41:38.160
+<v chantastic>but like now you're talking about teaching people how to make like applications.
+
+830
+00:41:38.290 --> 00:41:38.590
+<v Ryan Florence>Yeah.
+
+831
+00:41:38.770 --> 00:41:41.830
+<v chantastic>Um, and that's a really cool transition to see, I guess.
+
+832
+00:41:42.200 --> 00:41:43.340
+<v Ryan Florence>Yeah. We're, we're excited about it.
+
+833
+00:41:43.550 --> 00:41:49.010
+<v Ryan Florence>Um, yeah, it's a huge, huge- I feel so bad for new web developers right now.
+
+834
+00:41:49.010 --> 00:41:52.810
+<v Ryan Florence>It's such a wild world to try to come and wrangle.
+
+835
+00:41:54.010 --> 00:41:56.478
+<v chantastic>Yeah, and and I feel like that's been something that's
+
+836
+00:41:56.500 --> 00:41:59.720
+<v chantastic>been kind of unfair maybe about the React community.
+
+837
+00:41:59.720 --> 00:42:03.200
+<v chantastic>And I mean, we've we've said Adam Wathan like 50 times in this.
+
+838
+00:42:03.300 --> 00:42:07.804
+<v chantastic>I mean, like he's the he's the 4th person in this episode. But like, um,
+
+839
+00:42:07.804 --> 00:42:10.340
+<v Ryan Florence>let me send him a message, get him in here.
+
+840
+00:42:11.450 --> 00:42:13.940
+<v Michael Jackson>I just joined halfway through.
+
+841
+00:42:14.380 --> 00:42:20.340
+<v chantastic>Like, I I I had a chat with him on, uh, you know, Full Stack Radio.
+
+842
+00:42:20.860 --> 00:42:25.060
+<v chantastic>And um he had kind of like asked me the same thing, like, you know,
+
+843
+00:42:25.790 --> 00:42:28.520
+<v chantastic>based on a tweet that I had I had said of like, you know,
+
+844
+00:42:28.520 --> 00:42:31.480
+<v chantastic>like you've been in the React community for like X number
+
+845
+00:42:31.480 --> 00:42:33.880
+<v chantastic>of times and like you're tweeting about how like React is,
+
+846
+00:42:33.950 --> 00:42:35.830
+<v chantastic>you know, create-react-app is like a really
+
+847
+00:42:36.020 --> 00:42:37.872
+<v chantastic>great way to build half of an application.
+
+848
+00:42:37.872 --> 00:42:39.420
+<v chantastic>Like how do you build the other half?
+
+849
+00:42:39.530 --> 00:42:39.910
+<v Ryan Florence>Yeah.
+
+850
+00:42:40.900 --> 00:42:44.590
+<v chantastic>And um I I just, I love that you guys are in the kind of like in the middle of like,
+
+851
+00:42:44.870 --> 00:42:46.590
+<v chantastic>you know, kind of transitioning our community.
+
+852
+00:42:46.890 --> 00:42:50.894
+<v chantastic>Say, hey, like, we have a pretty good idea of how to build the other half now.
+
+853
+00:42:50.894 --> 00:42:54.230
+<v chantastic>We want to kind of like bring you all along on this, this like adventure.
+
+854
+00:42:54.500 --> 00:43:00.150
+<v Michael Jackson>Yeah, you know, we've, uh, like, I think Ryan said it, and,
+
+855
+00:43:00.510 --> 00:43:03.200
+<v Michael Jackson>and it- I just really wanted to drive that point home.
+
+856
+00:43:03.200 --> 00:43:06.310
+<v Michael Jackson>Remix is really, is really just scratching our own itch.
+
+857
+00:43:06.520 --> 00:43:06.700
+<v chantastic>Yeah,
+
+858
+00:43:06.860 --> 00:43:10.087
+<v Michael Jackson>you know, Remix is really how we want to build apps.
+
+859
+00:43:10.087 --> 00:43:13.207
+<v Michael Jackson>You know, I want to build apps with React. I love React.
+
+860
+00:43:13.207 --> 00:43:14.250
+<v Michael Jackson>I love the React model.
+
+861
+00:43:14.920 --> 00:43:16.810
+<v Michael Jackson>I want to build apps with React Router.
+
+862
+00:43:17.430 --> 00:43:21.866
+<v Michael Jackson>Um, and so Remix is is kind of scratching that own, that our own itch for us.
+
+863
+00:43:21.866 --> 00:43:26.840
+<v Michael Jackson>And I think that's something that is significant if you are,
+
+864
+00:43:27.200 --> 00:43:29.267
+<v Michael Jackson>you know, you're gonna set out and do something like this.
+
+865
+00:43:29.267 --> 00:43:34.320
+<v Michael Jackson>You can't, uh, you know, you can't just be doing it for, for the money, right?
+
+866
+00:43:34.320 --> 00:43:36.850
+<v Michael Jackson>You have to really love it and really want it to exist.
+
+867
+00:43:37.100 --> 00:43:37.310
+<v chantastic>Yeah.
+
+868
+00:43:37.650 --> 00:43:42.930
+<v Ryan Florence>Oh yeah. Uh, yeah, I we we're just having a blast just working on it.
+
+869
+00:43:43.190 --> 00:43:47.900
+<v Ryan Florence>And, uh, yeah, we should have called it Rescratch or Re-itch.
+
+870
+00:43:48.000 --> 00:43:50.090
+<v Michael Jackson>Rescratch or Re-itch.
+
+871
+00:43:52.050 --> 00:43:53.190
+<v chantastic>Not as, not as catchy.
+
+872
+00:43:53.190 --> 00:43:55.610
+<v chantastic>Definitely, admittedly not as catchy,
+
+873
+00:43:55.720 --> 00:43:59.570
+<v Ryan Florence>you know. And honestly, like, the, the- we're gonna sell it, uh,
+
+874
+00:43:59.570 --> 00:44:02.250
+<v Ryan Florence>that it's a, that's a product that you have to buy, um,
+
+875
+00:44:02.360 --> 00:44:06.730
+<v Ryan Florence>that adds a wildly different motivation too that I didn't expect,
+
+876
+00:44:07.280 --> 00:44:10.522
+<v Ryan Florence>um, where it's like I don't know,
+
+877
+00:44:10.522 --> 00:44:13.870
+<v Ryan Florence>when it's open source, it feels like you have to be less opinionated.
+
+878
+00:44:14.470 --> 00:44:19.560
+<v Ryan Florence>You have to like have this gigantic net, like everyone needs to be able to use this.
+
+879
+00:44:19.720 --> 00:44:20.080
+<v Michael Jackson>Yeah.
+
+880
+00:44:20.080 --> 00:44:25.320
+<v Ryan Florence>Um, and like, we gotta- like, it's gotta be a static site generator too,
+
+881
+00:44:25.320 --> 00:44:28.107
+<v Ryan Florence>because Gatsby and Next can do static site generation.
+
+882
+00:44:28.107 --> 00:44:30.716
+<v Ryan Florence>So we're gonna have to do that or else people won't use it.
+
+883
+00:44:30.716 --> 00:44:33.800
+<v Ryan Florence>Like, by, by like saying, you know what, we're gonna sell this,
+
+884
+00:44:33.940 --> 00:44:37.620
+<v Ryan Florence>and so we're gonna just build what we would want to use.
+
+885
+00:44:38.240 --> 00:44:41.690
+<v Michael Jackson>Uh, I just want to make my customers like incredibly happy.
+
+886
+00:44:41.696 --> 00:44:42.168
+<v Ryan Florence>Yeah.
+
+887
+00:44:42.168 --> 00:44:43.090
+<v Michael Jackson>That's all I want to do.
+
+888
+00:44:43.360 --> 00:44:46.398
+<v Ryan Florence>Yeah. And, and, and if, and if they look at our
+
+889
+00:44:46.398 --> 00:44:48.044
+<v Ryan Florence>features and they look at our homepage and like,
+
+890
+00:44:48.044 --> 00:44:51.243
+<v Ryan Florence>yeah, this doesn't look like it's the tool for me, like, that's cool.
+
+891
+00:44:51.243 --> 00:44:56.790
+<v Ryan Florence>We just, we just gotta get enough to take care of our families, um, and, you know,
+
+892
+00:44:56.790 --> 00:44:57.911
+<v Ryan Florence>have the kind of income that,
+
+893
+00:44:57.930 --> 00:45:00.838
+<v Ryan Florence>that we've become accustomed to, uh, running React Training.
+
+894
+00:45:00.838 --> 00:45:03.480
+<v Ryan Florence>So we we don't need a ton of users for that.
+
+895
+00:45:04.090 --> 00:45:06.810
+<v Ryan Florence>Um and so we can just build a thing that we love,
+
+896
+00:45:07.100 --> 00:45:07.280
+<v chantastic>yeah,
+
+897
+00:45:07.670 --> 00:45:09.720
+<v Ryan Florence>find enough other people who also love it,
+
+898
+00:45:10.470 --> 00:45:13.360
+<v Ryan Florence>and just make them happy for years to come.
+
+899
+00:45:13.940 --> 00:45:14.940
+<v Ryan Florence>Uh yeah.
+
+900
+00:45:15.750 --> 00:45:19.072
+<v chantastic>I love this because it's almost like the antidote to the the
+
+901
+00:45:19.090 --> 00:45:22.410
+<v chantastic>problem that so many open source uh creators and maintainers have,
+
+902
+00:45:22.410 --> 00:45:25.120
+<v chantastic>which is like there comes a point where it's like they can't keep saying yes,
+
+903
+00:45:25.120 --> 00:45:28.510
+<v chantastic>and either they make the library a shell like of
+
+904
+00:45:28.700 --> 00:45:32.007
+<v chantastic>whatever it intended to be, or they, you know,
+
+905
+00:45:32.007 --> 00:45:34.475
+<v chantastic>add so many features it's like unusable for anybody
+
+906
+00:45:34.475 --> 00:45:37.290
+<v chantastic>who's actually like new to the to the project.
+
+907
+00:45:37.370 --> 00:45:39.454
+<v Ryan Florence>Yeah. So now you're you're either getting nothing,
+
+908
+00:45:39.454 --> 00:45:42.550
+<v Ryan Florence>you got to put everything together yourself, or you're getting way too much.
+
+909
+00:45:42.910 --> 00:45:43.401
+<v chantastic>Yeah. Yeah.
+
+910
+00:45:43.401 --> 00:45:48.264
+<v chantastic>And I love this idea of kind of having that paywall as a way of really focusing your
+
+911
+00:45:48.264 --> 00:45:51.287
+<v chantastic>attention on like what you like and then also what your,
+
+912
+00:45:51.287 --> 00:45:53.043
+<v chantastic>you know, your core customer, right?
+
+913
+00:45:53.043 --> 00:45:56.407
+<v chantastic>Like there's there's more than just Ryan and Michael
+
+914
+00:45:56.407 --> 00:45:58.100
+<v chantastic>in the world that want to build apps this way.
+
+915
+00:45:58.250 --> 00:46:00.310
+<v chantastic>And like if we can find the, you know,
+
+916
+00:46:00.310 --> 00:46:03.620
+<v chantastic>the the requisite number of people to do that, like then we're all just happier.
+
+917
+00:46:03.800 --> 00:46:04.020
+<v Michael Jackson>Yeah.
+
+918
+00:46:04.160 --> 00:46:04.410
+<v Ryan Florence>Yeah,
+
+919
+00:46:04.590 --> 00:46:05.300
+<v Michael Jackson>absolutely.
+
+920
+00:46:05.341 --> 00:46:06.780
+<v chantastic>Well, yep. I love that.
+
+921
+00:46:06.780 --> 00:46:09.996
+<v chantastic>We are, um, I guess like approaching 45 minutes.
+
+922
+00:46:10.010 --> 00:46:12.980
+<v chantastic>And so I want to respect everybody's time, but, uh,
+
+923
+00:46:13.220 --> 00:46:17.770
+<v chantastic>tell us more about how people can get in on this kind of like learn fest,
+
+924
+00:46:18.160 --> 00:46:21.020
+<v chantastic>um, you know, the newsletter. Twitter, all that stuff.
+
+925
+00:46:21.550 --> 00:46:23.320
+<v Michael Jackson>Sure. You can go right now.
+
+926
+00:46:23.320 --> 00:46:25.040
+<v Michael Jackson>You can go to remix.run.
+
+927
+00:46:25.790 --> 00:46:27.370
+<v Michael Jackson>I think we're the first people I've ever seen to
+
+928
+00:46:27.370 --> 00:46:30.830
+<v Michael Jackson>actually like use that TLD, which I'm pretty-
+
+929
+00:46:30.880 --> 00:46:33.600
+<v Ryan Florence>and it's so cool. Cause that's the command that you run to start up your server.
+
+930
+00:46:33.960 --> 00:46:37.080
+<v Michael Jackson>That's, that's why I did it. Yeah, absolutely.
+
+931
+00:46:37.080 --> 00:46:38.800
+<v chantastic>It's self-documenting. It's awesome.
+
+932
+00:46:38.980 --> 00:46:40.240
+<v Ryan Florence>Is .build a TLD?
+
+933
+00:46:40.240 --> 00:46:42.320
+<v Ryan Florence>Cause then we could have remix.build also.
+
+934
+00:46:42.520 --> 00:46:43.649
+<v Michael Jackson>Yeah. Anyway.
+
+935
+00:46:43.649 --> 00:46:44.780
+<v Ryan Florence>Yeah. Remix run.
+
+936
+00:46:45.160 --> 00:46:49.020
+<v Ryan Florence>Um, I built that little page with our cool logo. Um.
+
+937
+00:46:49.410 --> 00:46:50.497
+<v Ryan Florence>I hope you appreciate it.
+
+938
+00:46:50.497 --> 00:46:54.900
+<v Ryan Florence>As you're typing, just even if you don't want to sign up for our newsletter,
+
+939
+00:46:55.230 --> 00:46:56.661
+<v Ryan Florence>I would love it if you would just go and see.
+
+940
+00:46:56.661 --> 00:46:58.580
+<v Ryan Florence>I put I put a lot of effort into that thing.
+
+941
+00:47:00.720 --> 00:47:01.249
+<v Michael Jackson>Thank you.
+
+942
+00:47:01.249 --> 00:47:02.525
+<v chantastic>Just respect his work.
+
+943
+00:47:02.525 --> 00:47:03.570
+<v chantastic>Respect the man's work.
+
+944
+00:47:03.910 --> 00:47:05.142
+<v Michael Jackson>It's it's beautiful.
+
+945
+00:47:05.142 --> 00:47:07.127
+<v Michael Jackson>I just wish it played music notes.
+
+946
+00:47:07.127 --> 00:47:09.690
+<v Ryan Florence>I almost did that.
+
+947
+00:47:09.790 --> 00:47:11.240
+<v Michael Jackson>We can enhance it.
+
+948
+00:47:11.530 --> 00:47:13.136
+<v Michael Jackson>So you can head to remix.run.
+
+949
+00:47:13.136 --> 00:47:14.800
+<v Michael Jackson>You can sign up for our newsletter.
+
+950
+00:47:14.930 --> 00:47:16.570
+<v Michael Jackson>Um you can follow Remix.
+
+951
+00:47:16.710 --> 00:47:18.750
+<v Michael Jackson>Remix_Run on Twitter.
+
+952
+00:47:19.620 --> 00:47:21.730
+<v Michael Jackson>Um, or you can follow either of us.
+
+953
+00:47:21.830 --> 00:47:22.970
+<v Michael Jackson>I'm @mjackson.
+
+954
+00:47:23.100 --> 00:47:25.560
+<v Michael Jackson>Ryan is @ryanflorence on Twitter.
+
+955
+00:47:25.680 --> 00:47:27.200
+<v Ryan Florence>It's with an E-N-C-E.
+
+956
+00:47:27.680 --> 00:47:31.620
+<v Michael Jackson>And, um, that's right, like the city in Italy.
+
+957
+00:47:32.370 --> 00:47:35.234
+<v Michael Jackson>And then, uh, and we've also, we also run React training.
+
+958
+00:47:35.234 --> 00:47:39.522
+<v Michael Jackson>So another way that you can support us is we still run React training.
+
+959
+00:47:39.522 --> 00:47:42.290
+<v Michael Jackson>So you can, um, contact us there if you'd just
+
+960
+00:47:42.290 --> 00:47:43.710
+<v Michael Jackson>like to get some React training for your team.
+
+961
+00:47:44.160 --> 00:47:46.615
+<v chantastic>Awesome. Well, guys, it's been a pleasure.
+
+962
+00:47:46.615 --> 00:47:51.190
+<v chantastic>Thank you for uh making the time to tell us all about uh Remix.
+
+963
+00:47:51.610 --> 00:47:54.110
+<v chantastic>And uh I'm excited to kind of like do the follow-up
+
+964
+00:47:54.180 --> 00:47:57.270
+<v chantastic>when it actually comes out and uh people can buy it.
+
+965
+00:47:57.500 --> 00:47:58.790
+<v Michael Jackson>Thank you, chantastic.
+
+966
+00:47:58.910 --> 00:48:00.840
+<v Ryan Florence>Yeah, thanks, man. I appreciate it.
+
+967
+00:48:01.330 --> 00:48:03.836
+<v chantastic>This has been React Podcast, episode 100,
+
+968
+00:48:03.836 --> 00:48:07.765
+<v chantastic>with Michael Jackson, Ryan Florence, and myself, chantastic.
+
+969
+00:48:07.765 --> 00:48:09.280
+<v chantastic>For links, visit reactpodcast.com.
+
+970
+00:48:11.590 --> 00:48:16.008
+<v chantastic>A big thanks again to listening to the show for 100 episodes.
+
+971
+00:48:16.008 --> 00:48:17.389
+<v chantastic>Unbelievable.
+
+972
+00:48:17.389 --> 00:48:20.560
+<v chantastic>I'm so grateful for your support and friendship.
+
+973
+00:48:20.710 --> 00:48:23.280
+<v chantastic>If you're looking for an intuitive, easy-to-use,
+
+974
+00:48:23.280 --> 00:48:27.680
+<v chantastic>and automated testing tool, give TestCafe Open Source Edition a try.
+
+975
+00:48:27.690 --> 00:48:30.694
+<v chantastic>It's free, easy to use, and you don't have to install
+
+976
+00:48:30.694 --> 00:48:33.347
+<v chantastic>cumbersome web drivers for supported browsers.
+
+977
+00:48:33.347 --> 00:48:35.287
+<v chantastic>Experience TestCafe Today,
+
+978
+00:48:35.287 --> 00:48:40.250
+<v chantastic>download your copy by visiting testcafe.io and enjoy testing.
+
+979
+00:48:40.480 --> 00:48:43.650
+<v chantastic>If you have a project that's gone off the rails and need expert help,
+
+980
+00:48:43.650 --> 00:48:45.282
+<v chantastic>get Infinite Red on your side.
+
+981
+00:48:45.282 --> 00:48:49.273
+<v chantastic>They've been designing, building, and shipping apps for 10 years and
+
+982
+00:48:49.273 --> 00:48:53.000
+<v chantastic>want to bring that expertise to your apps, products, and services.
+
+983
+00:48:53.180 --> 00:48:58.322
+<v chantastic>They have a sweet deal right now where you get $750 for referring a new project.
+
+984
+00:48:58.322 --> 00:49:04.060
+<v chantastic>Get expert help from Infinite Red at at reactpodcast.infinite.red.
+
+985
+00:49:04.590 --> 00:49:08.340
+<v chantastic>If you like this show, there's a fast, free way to demonstrate your support.
+
+986
+00:49:08.540 --> 00:49:10.247
+<v chantastic>Leave us a review on iTunes.
+
+987
+00:49:10.247 --> 00:49:13.257
+<v chantastic>It's the best way for you to let me know what you
+
+988
+00:49:13.257 --> 00:49:16.220
+<v chantastic>think we're doing right and what we can improve.
+
+989
+00:49:16.220 --> 00:49:20.396
+<v chantastic>2 to 3 minutes of your time helps us make the best show we possibly can.
+
+990
+00:49:20.396 --> 00:49:25.610
+<v chantastic>As always, links and show notes for all episodes are available at reactpodcast.com.
+
+991
+00:49:25.760 --> 00:49:28.351
+<v chantastic>This This episode was edited by Michael Delport.
+
+992
+00:49:28.351 --> 00:49:31.992
+<v chantastic>It was produced by Michael Delport and Sarah Jackson at Spec,
+
+993
+00:49:31.992 --> 00:49:35.920
+<v chantastic>a network to help you level up in design and development.
+
+994
+00:49:36.080 --> 00:49:41.360
+<v chantastic>Check out spec.fm for other shows that are sure to fast-track your career.
+
+995
+00:49:41.360 --> 00:49:42.890
+<v chantastic>I'm your friend, chantastic.
+
+996
+00:49:43.000 --> 00:49:44.003
+<v chantastic>Thanks for listening.
+
+997
+00:49:44.003 --> 00:49:46.720
+<v chantastic>We'll be in your ears again next week.

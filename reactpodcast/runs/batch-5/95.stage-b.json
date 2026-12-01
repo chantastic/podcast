@@ -1,0 +1,288 @@
+{
+ "stage": "B",
+ "slug": "95",
+ "version": 1,
+ "stageA": {
+  "providerId": "c6c02984-f8d5-457a-808c-3bf427374ab3",
+  "fingerprint": "b64f008ad631f4fe7814044e56ac434bf13b29ce7e9fa35e89edf7561c61fe15",
+  "r2": "reactpodcast/transcripts/versions/95/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0eb2928fd12ff36c3034dfcbe9a76405f66c6f51106edea2be60c665dfccd865",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Dave Geddes",
+  "React Rally",
+  "Flexbox Zombies",
+  "CSS Grid Layout",
+  "Jen Simmons",
+  "Rachel Andrew",
+  "The Tetris Effect",
+  "Service Workies",
+  "Day9TV",
+  "Web Animations API",
+  "CSS Houdini",
+  "mastery.games",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 95: Dave Geddes on Mastery Games and the key to learning everything\n\nEpisode notes:\nDave Geddes tells us about the science of learning and how he uses it to ensure success at mastery.games — where he teaches CSS layout, service workers, and more.\nWe talk about the importance of sleep for learning, the joy of graduating from employee to entrepreneur, and how exterminating a few critters can help you master CSS Grid once and for all\nFeaturing\nDave Geddes — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReact Rally\nA Complete Guide to Flexbox on CSS-TRICKS\nFlexbox Zombies on mastery.games\nHow to write tweet by @chantastic\nFinish: Give Yourself the Gift of Done book by Jon Acuff\nCSS Grid Layout\nJen Simmons\nRachel Andrew\nThe Tetris Effect a talk by Dave at ng-conf 2018\nService Workies — Learn Service Workers inside and out with the new game of Service Worker\nDay9TV — Be a Better Gamer\nWhy We Sleep: Unlocking the Power of Sleep and Dreams — book by Matthew Walker, PhD\nProcedural memory (unconscious memory) on Wkipedia\nGet Started with Debugging JavaScript in Chrome DevTools on developers.google.com\ngrid critters — Makes building modern layouts a snap\nvim.guide my guide to Vim letter-by-letter\nOverwatch Hero Picker with CSS CSS Grid tutorial by Dave\nWeb Animations API on MDN\nCSS Houdini on MDN\nclip-path on MDN\nmastery.games\nTwitter\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nDave Geddes tells us about the science of learning and how he uses it to ensure success at mastery.games — where he teaches CSS layout, service workers, and more.\nWe talk about the importance of sleep for learning, the joy of graduating from employee to entrepreneur, and how exterminating a few critters can help you master CSS Grid once and for all",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21455,
+  "outputTokens": 2155,
+  "usd": 0.1289,
+  "basis": "observed (48 runs)"
+ },
+ "usage": {
+  "input": 29780,
+  "output": 1637,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1519,
+ "runMs": 30845,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "33a4e070-b9e7-4c21-b383-69d34c6d0c08",
+   "ms": 5884,
+   "usage": {
+    "input": 8353,
+    "output": 398,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "eeef0c1d-b615-4622-af28-81fc782e5b81",
+   "ms": 4956,
+   "usage": {
+    "input": 8362,
+    "output": 288,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "17cb0b7b-95d6-43cd-999a-edf719ac32ee",
+   "ms": 8315,
+   "usage": {
+    "input": 8322,
+    "output": 576,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 3
+  },
+  {
+   "chunk": 3,
+   "requestId": "01a86ead-f7bc-4b33-bc1d-f1ea54813cf3",
+   "ms": 6190,
+   "usage": {
+    "input": 4743,
+    "output": 375,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 26,
+   "ms": 531880,
+   "speaker": "chantastic",
+   "old": "John Acuff.",
+   "new": "Jon Acuff.",
+   "source": "notes",
+   "reason": "The episode notes give the author of Finish as Jon Acuff.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "John",
+    "Acuff."
+   ],
+   "tokens": [
+    "Jon",
+    "Acuff."
+   ],
+   "segmentBefore": "There's this, um, there's this book I read by, uh, John Acuff. It's called Finish. And he talks about this. Um, he says that one of the, I think the last steps of your subconscious in in in attempting to sabotage you is like a noble goal. So you think like, oh, like, uh, I should, I should, uh, you know, kind of share my little like 10-step checklist for this thing. And you're like, and it's like, like, yeah, you should, but like, you know, maybe it should be like a blog. Or like, you know, maybe it should be like a series and like you keep kind of like upping the ante a little bit until you're so scared to do anything. You're like, forget it. I like- I'm just gonna keep writing forms in uh Angular.",
+   "overCorrection": {
+    "oldWords": [
+     "John"
+    ],
+    "newWords": [
+     "Jon"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 30,
+   "ms": 580650,
+   "speaker": "chantastic",
+   "old": "John Acuff.",
+   "new": "Jon Acuff.",
+   "source": "notes",
+   "reason": "The episode notes give the author of Finish as Jon Acuff.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 1,
+   "replaced": [
+    "John",
+    "Acuff."
+   ],
+   "tokens": [
+    "Jon",
+    "Acuff."
+   ],
+   "segmentBefore": "Uh John Acuff.",
+   "overCorrection": {
+    "oldWords": [
+     "John"
+    ],
+    "newWords": [
+     "Jon"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 138,
+   "ms": 2912660,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled in lowercase in the seed list and elsewhere in this segment.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 193,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This has been episode 95 of React Podcast. With chantastic and Dave Geddes. Find the people and projects mentioned in this episode at reactpodcast.com/95. Thanks to our sponsor Infinite Red. They're ready to come alongside you and help fix and finish that app you've been dreaming of and build it with great patterns and practices for the long haul. Visit reactpodcast.infinite.red to get expert help, 2 tickets to Chain React in 2021, and a beautiful, functional app today. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at reactpodcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "0f68e617df",
+   "segment": 0,
+   "ms": 31503,
+   "time": "00:00:31",
+   "speaker": "chantastic",
+   "words": "master Before",
+   "note": "The sentence seems cut off; the description says 'master CSS Grid once and for all'. Check for dropped audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0818cc0ac5",
+   "segment": 81,
+   "ms": 1555820,
+   "time": "00:25:55",
+   "speaker": "Dave Geddes",
+   "words": "grid devils",
+   "note": "Game is Grid Critters; possibly 'grid critters' misheard, but could be in-story naming.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b02935d220",
+   "segment": 69,
+   "ms": 1187850,
+   "time": "00:19:47",
+   "speaker": "Dave Geddes",
+   "words": "StarCraft 2",
+   "note": "Childhood game; possibly the original StarCraft rather than StarCraft 2.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b32b02aa56",
+   "segment": 102,
+   "ms": 2177800,
+   "time": "00:36:17",
+   "speaker": "chantastic",
+   "words": "React and Flex and React Router",
+   "note": "Possibly 'Flux' (the React-era architecture library) rather than 'Flex'; not certain enough to edit.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "21b1814c6a",
+   "segment": 113,
+   "ms": 2453940,
+   "time": "00:40:53",
+   "speaker": "Dave Geddes",
+   "words": "Arlo Coles",
+   "note": "Painter's name is uncertain and not in the seeds or notes; please check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e721b7815d",
+   "segment": 112,
+   "ms": 2403690,
+   "time": "00:40:03",
+   "speaker": "chantastic",
+   "words": "Flexbox ⟦grid⟧ tools",
+   "note": "The speaker corrects himself to 'Firefox' (likely Firefox grid tools); the original slip is left as spoken.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6f354ae178",
+   "segment": 128,
+   "ms": 2781240,
+   "time": "00:46:21",
+   "speaker": "chantastic",
+   "words": "CSS Critters",
+   "note": "The product is Grid Critters; chantastic may have misspoken, so this was left unchanged.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:10:14.468Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

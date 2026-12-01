@@ -1,0 +1,5243 @@
+1
+00:00:00,100 --> 00:00:01,550
+chantastic: This is React Podcast.
+
+2
+00:00:01,820 --> 00:00:02,900
+chantastic: I'm chantastic.
+
+3
+00:00:11,940 --> 00:00:14,176
+chantastic: Today, friends of the show Michael Jackson and
+
+4
+00:00:14,176 --> 00:00:17,217
+chantastic: Ryan Florence join us to talk about Remix,
+
+5
+00:00:17,217 --> 00:00:21,390
+chantastic: a killer React framework from the creators of React Router.
+
+6
+00:00:21,780 --> 00:00:23,520
+chantastic: This is a two-part conversation.
+
+7
+00:00:23,570 --> 00:00:26,754
+chantastic: Today we dive into the technical challenges of building
+
+8
+00:00:26,754 --> 00:00:31,007
+chantastic: a React framework and why the now ancient ideas found
+
+9
+00:00:31,007 --> 00:00:35,090
+chantastic: in Turbolinks and PJAX could be the key to high-performance
+
+10
+00:00:35,090 --> 00:00:38,910
+chantastic: server-side rendered and generated React apps.
+
+11
+00:00:40,000 --> 00:00:43,282
+chantastic: First, a big thanks to this week's sponsor, Infinite Red.
+
+12
+00:00:43,282 --> 00:00:46,410
+chantastic: Do you bang your head against your keyboard thinking,
+
+13
+00:00:46,600 --> 00:00:49,450
+chantastic: this would be a whole lot easier if I could just work
+
+14
+00:00:49,450 --> 00:00:53,290
+chantastic: with someone on the React or React Native core teams?
+
+15
+00:00:53,440 --> 00:00:54,490
+chantastic: I definitely do.
+
+16
+00:00:54,490 --> 00:00:59,569
+chantastic: Having that access to developers that know React inside and out and know the
+
+17
+00:00:59,569 --> 00:01:04,497
+chantastic: direction the library is headed has been a force multiplier for my work.
+
+18
+00:01:04,497 --> 00:01:06,774
+chantastic: If you don't have that, you need to find it,
+
+19
+00:01:06,774 --> 00:01:08,906
+chantastic: and I recommend starting with Infinite Red.
+
+20
+00:01:08,906 --> 00:01:14,830
+chantastic: Infinite Red are core contributors to React Native and have expert React experience.
+
+21
+00:01:14,980 --> 00:01:16,704
+chantastic: They've been designing, building,
+
+22
+00:01:16,704 --> 00:01:21,634
+chantastic: and shipping apps for 10 years and want to help you navigate the hardest parts.
+
+23
+00:01:21,634 --> 00:01:23,690
+chantastic: They have a pretty sweet deal going right now
+
+24
+00:01:23,690 --> 00:01:28,430
+chantastic: where you get $750 for referring new projects.
+
+25
+00:01:28,500 --> 00:01:31,790
+chantastic: So if you know a team in need, this is a good time for you.
+
+26
+00:01:31,940 --> 00:01:37,347
+chantastic: Get expert help today at reactpodcast.infinite.red.
+
+27
+00:01:37,347 --> 00:01:38,990
+chantastic: And now into the show.
+
+28
+00:01:42,300 --> 00:01:44,350
+chantastic: Michael and Ryan, welcome to React Podcast.
+
+29
+00:01:44,800 --> 00:01:46,580
+Michael Jackson: Thanks. Happy to be here. Thanks.
+
+30
+00:01:47,170 --> 00:01:51,230
+chantastic: I've I've I I I real I'm realizing just now that I've never had to like invite or
+
+31
+00:01:51,350 --> 00:01:53,690
+chantastic: maybe one time before invited uh 2 people
+
+32
+00:01:53,690 --> 00:01:55,940
+chantastic: to the podcast and it felt it felt awkward.
+
+33
+00:01:55,970 --> 00:01:57,280
+chantastic: So thanks for giving me that.
+
+34
+00:01:58,730 --> 00:02:01,930
+Michael Jackson: Well, when you're kind of you're kind of lacking, you know, in star power,
+
+35
+00:02:01,930 --> 00:02:04,780
+Michael Jackson: you got to invite two people to kind of make up for the,
+
+36
+00:02:04,920 --> 00:02:08,180
+Michael Jackson: you know, the lack of illumination.
+
+37
+00:02:09,730 --> 00:02:11,146
+chantastic: Well, this will be a fun experiment.
+
+38
+00:02:11,146 --> 00:02:12,773
+chantastic: I've I've not done this in a while,
+
+39
+00:02:12,773 --> 00:02:15,124
+chantastic: so we'll we'll we'll kind of like feel this out as we go through.
+
+40
+00:02:15,124 --> 00:02:19,610
+chantastic: But um y'all are announcing this really cool project,
+
+41
+00:02:20,040 --> 00:02:23,010
+chantastic: and I just wanted to get you both on to talk about it,
+
+42
+00:02:23,044 --> 00:02:25,180
+chantastic: uh kind of answer some of the questions that I had,
+
+43
+00:02:25,470 --> 00:02:29,959
+chantastic: some of the interest and intrigue around the project and see see what's going on.
+
+44
+00:02:29,959 --> 00:02:33,420
+chantastic: So um tell me a little bit about Remix.
+
+45
+00:02:33,520 --> 00:02:35,990
+chantastic: Just the high level and then we'll kind of like dive in from there.
+
+46
+00:02:36,700 --> 00:02:40,290
+Ryan Florence: Yeah, so um as you know, Michael and I have been
+
+47
+00:02:40,290 --> 00:02:43,710
+Ryan Florence: doing React for like almost since the beginning.
+
+48
+00:02:44,470 --> 00:02:45,680
+Michael Jackson: In the beginning.
+
+49
+00:02:46,070 --> 00:02:51,480
+Ryan Florence: Yeah. And uh we've and the the two of us have been working together for 5 years.
+
+50
+00:02:51,750 --> 00:02:53,640
+Ryan Florence: Um traveling the world.
+
+51
+00:02:54,180 --> 00:02:58,580
+Ryan Florence: Uh, hotel— I've had more sleepovers with Michael than anyone else in my life.
+
+52
+00:02:59,020 --> 00:02:59,601
+Ryan Florence: And, uh,
+
+53
+00:02:59,601 --> 00:03:01,476
+Michael Jackson: and P90X3.
+
+54
+00:03:01,476 --> 00:03:05,620
+Ryan Florence: We've done P90X3 together at hotel rooms across the world.
+
+55
+00:03:05,630 --> 00:03:10,360
+chantastic: You've had multiple seasons of P90X together, like different workouts.
+
+56
+00:03:10,510 --> 00:03:15,200
+Ryan Florence: Um, but anyway, so like we've, we've spent a lot of time together and,
+
+57
+00:03:15,200 --> 00:03:18,120
+Ryan Florence: um, and we built React Router together.
+
+58
+00:03:18,710 --> 00:03:21,810
+Ryan Florence: And React Router was always was always just like
+
+59
+00:03:22,150 --> 00:03:24,680
+Ryan Florence: the core of what we really wanted to build.
+
+60
+00:03:25,430 --> 00:03:30,350
+Ryan Florence: Um and and that's Remix, uh which would be a framework on top of React,
+
+61
+00:03:30,450 --> 00:03:32,150
+Ryan Florence: on top of the ideas of React Router,
+
+62
+00:03:32,570 --> 00:03:35,280
+Ryan Florence: on on how we think um you can
+
+63
+00:03:35,840 --> 00:03:40,147
+Ryan Florence: deliver really great um dynamic user
+
+64
+00:03:40,147 --> 00:03:45,367
+Ryan Florence: experiences um without having to like goof around with you know,
+
+65
+00:03:45,367 --> 00:03:50,163
+Ryan Florence: all the all the DevOps, I guess, quote, yeah, part of JavaScript app development.
+
+66
+00:03:50,163 --> 00:03:52,940
+Ryan Florence: Like just just throw some files in a folder,
+
+67
+00:03:53,030 --> 00:03:56,530
+Ryan Florence: um create some React components and say Remix run,
+
+68
+00:03:57,020 --> 00:03:59,350
+Ryan Florence: and then it'll just do everything else for you.
+
+69
+00:03:59,640 --> 00:04:04,590
+Ryan Florence: Um uh so yeah, yeah, a framework built on top of React and React Router uh with
+
+70
+00:04:04,700 --> 00:04:09,010
+Ryan Florence: with data loading and code splitting and just just all that kind of stuff.
+
+71
+00:04:09,080 --> 00:04:13,695
+Ryan Florence: The the kind of like the the core app framework that you would want to
+
+72
+00:04:13,695 --> 00:04:18,170
+Ryan Florence: build a high-performance and interactive and dynamic React application.
+
+73
+00:04:18,740 --> 00:04:21,416
+chantastic: Interesting. Now, I know that there's a lot of, I guess,
+
+74
+00:04:21,440 --> 00:04:26,859
+chantastic: different philosophies in the space of like React framework, right?
+
+75
+00:04:26,859 --> 00:04:29,986
+chantastic: Like you have you have Next, which is kind of like popularized
+
+76
+00:04:29,986 --> 00:04:34,060
+chantastic: this idea of of like a file system-based framework.
+
+77
+00:04:34,140 --> 00:04:38,760
+chantastic: You got Create React App, which is kind of the you know, you know,
+
+78
+00:04:38,830 --> 00:04:42,920
+chantastic: Facebook's way of like building uh or or an idea
+
+79
+00:04:42,920 --> 00:04:44,600
+chantastic: of like how you would like build a React app.
+
+80
+00:04:44,600 --> 00:04:47,830
+chantastic: You have Gatsby, which is like a full-on like content
+
+81
+00:04:48,230 --> 00:04:52,220
+chantastic: management cyborg thing that kind of just happens to use React.
+
+82
+00:04:52,230 --> 00:04:55,752
+chantastic: And um and so, there's a lot of like philosophies.
+
+83
+00:04:55,752 --> 00:04:59,276
+chantastic: And it seems like even now, there's a lot of work happening
+
+84
+00:04:59,276 --> 00:05:03,440
+chantastic: in this idea of treating the client and the server as one.
+
+85
+00:05:04,060 --> 00:05:05,930
+chantastic: And it feels kind of like from what I've heard that
+
+86
+00:05:05,930 --> 00:05:08,124
+chantastic: this is a lot of like the philosophy that that
+
+87
+00:05:08,124 --> 00:05:11,073
+chantastic: you're working towards is how do we how do we get
+
+88
+00:05:11,073 --> 00:05:13,650
+chantastic: that handoff to be a little bit more seamless?
+
+89
+00:05:13,700 --> 00:05:15,653
+chantastic: Like I don't want to have to think about like, you know,
+
+90
+00:05:15,720 --> 00:05:19,994
+chantastic: hydration or or getting the getting the data in a certain way on the
+
+91
+00:05:19,994 --> 00:05:22,610
+chantastic: on the client or the server and then doing all that kind of stuff.
+
+92
+00:05:22,891 --> 00:05:24,543
+chantastic: I just want it to be solved for me.
+
+93
+00:05:24,543 --> 00:05:26,981
+chantastic: Like do you feel like that's kind of the space that that
+
+94
+00:05:27,010 --> 00:05:31,660
+chantastic: frameworks in this like React space are needing to go toward?
+
+95
+00:05:32,120 --> 00:05:34,803
+Michael Jackson: Yeah, it's a, it's a huge question, right?
+
+96
+00:05:34,803 --> 00:05:37,330
+Michael Jackson: I think it's, it's a hard nut to crack.
+
+97
+00:05:37,700 --> 00:05:42,819
+Michael Jackson: Um, some, some frameworks like Create React App just decided, you know what,
+
+98
+00:05:42,819 --> 00:05:45,170
+Michael Jackson: we're not even gonna, we're not even gonna mess with the server.
+
+99
+00:05:45,650 --> 00:05:46,100
+chantastic: Yeah,
+
+100
+00:05:46,170 --> 00:05:48,500
+Michael Jackson: uh, we're not, we're not, we're not gonna mess with the,
+
+101
+00:05:48,698 --> 00:05:51,440
+Michael Jackson: um, you know, server rendering pages.
+
+102
+00:05:52,080 --> 00:05:55,522
+Michael Jackson: Um, and, and a lot of React Router users, you know,
+
+103
+00:05:55,522 --> 00:05:59,397
+Michael Jackson: React Router is built for single-page apps.
+
+104
+00:05:59,397 --> 00:06:02,180
+Michael Jackson: You know, the history library, everything we talked about last time,
+
+105
+00:06:02,970 --> 00:06:07,233
+Michael Jackson: last time I was on the podcast, all of that stuff happens on the client.
+
+106
+00:06:07,233 --> 00:06:10,360
+Michael Jackson: And we have an API in React Router for
+
+107
+00:06:10,360 --> 00:06:14,420
+Michael Jackson: rendering server-side apps with React Router.
+
+108
+00:06:15,180 --> 00:06:18,700
+Michael Jackson: But the truth is that that's really just the tip of the iceberg.
+
+109
+00:06:18,738 --> 00:06:21,910
+Michael Jackson: You know, yeah, you can render your routes on the server,
+
+110
+00:06:22,410 --> 00:06:25,360
+Michael Jackson: but you know what about all that data?
+
+111
+00:06:25,680 --> 00:06:28,437
+Michael Jackson: Um, and then once your app grows large, well,
+
+112
+00:06:28,437 --> 00:06:31,877
+Michael Jackson: how are you doing code splitting with all of the different routes you have?
+
+113
+00:06:31,877 --> 00:06:35,098
+Michael Jackson: You know, are you including all of those in your initial bundle, or are you able to,
+
+114
+00:06:35,240 --> 00:06:39,370
+Michael Jackson: you know, progressively sort of load them as as the user navigates around the app?
+
+115
+00:06:39,426 --> 00:06:43,130
+Michael Jackson: Um, same thing with, you know, the bundles that you're generating.
+
+116
+00:06:43,660 --> 00:06:48,780
+Michael Jackson: Um, so it's, it's, I, I think the, the reason that it's, uh,
+
+117
+00:06:48,780 --> 00:06:51,607
+Michael Jackson: so hot right now is because now we've all got kind of
+
+118
+00:06:51,610 --> 00:06:55,230
+Michael Jackson: a couple of years' worth of experience with React. Yeah.
+
+119
+00:06:55,300 --> 00:06:57,760
+Michael Jackson: Um, and we're kind of looking around saying, okay,
+
+120
+00:06:58,230 --> 00:07:01,530
+Michael Jackson: um, you know, Facebook will kind of talk about,
+
+121
+00:07:01,630 --> 00:07:03,046
+Michael Jackson: um, you know, at React Conf,
+
+122
+00:07:03,046 --> 00:07:05,570
+Michael Jackson: they'll kind of talk about some of the things that they're doing,
+
+123
+00:07:06,070 --> 00:07:09,310
+Michael Jackson: but really the, the open source pieces are GraphQL,
+
+124
+00:07:09,740 --> 00:07:13,684
+Michael Jackson: uh, React, uh, Metro, but there's, it's,
+
+125
+00:07:13,684 --> 00:07:16,101
+Michael Jackson: there, there's not a really sort of cohesive
+
+126
+00:07:16,101 --> 00:07:18,570
+Michael Jackson: piece that kind of puts it all together for you.
+
+127
+00:07:19,060 --> 00:07:22,209
+Michael Jackson: Um, unless you're- unless you are using one of the,
+
+128
+00:07:22,209 --> 00:07:23,330
+Michael Jackson: one of the frameworks that's out there,
+
+129
+00:07:23,330 --> 00:07:25,490
+Michael Jackson: right, like Next.js or Gatsby or something like that.
+
+130
+00:07:25,650 --> 00:07:29,530
+Michael Jackson: And then all of the framework creators' opinions come into play,
+
+131
+00:07:29,560 --> 00:07:33,160
+Michael Jackson: you know, whatever they think is the most important thing to focus on.
+
+132
+00:07:33,230 --> 00:07:36,322
+Ryan Florence: I think that's actually a really good definition of Remix too,
+
+133
+00:07:36,350 --> 00:07:39,290
+Ryan Florence: is it's- you go to Facebook's React conference,
+
+134
+00:07:39,630 --> 00:07:41,356
+Ryan Florence: they talk about all the cool things that they do with
+
+135
+00:07:41,356 --> 00:07:43,610
+Ryan Florence: React and data loading and all that kind of stuff,
+
+136
+00:07:43,690 --> 00:07:48,290
+Ryan Florence: and And then you go home and you're like, well, I want to play too.
+
+137
+00:07:48,710 --> 00:07:50,156
+chantastic: Yeah, yeah, yeah, yeah.
+
+138
+00:07:50,220 --> 00:07:51,550
+chantastic: Where's my big pipe?
+
+139
+00:07:51,830 --> 00:07:53,313
+Ryan Florence: Yeah, exactly. Yeah.
+
+140
+00:07:53,313 --> 00:07:58,260
+Ryan Florence: So, so Remix is sort of like the Facebook infrastructure for the rest of us.
+
+141
+00:07:58,680 --> 00:08:02,790
+Michael Jackson: Fetch as you render, as you fetch, as you route.
+
+142
+00:08:03,450 --> 00:08:06,500
+chantastic: I doubt that you're gonna be able to uh like copyright that.
+
+143
+00:08:06,640 --> 00:08:13,330
+chantastic: But um so what are some of the pieces then that that are missing?
+
+144
+00:08:13,950 --> 00:08:16,301
+chantastic: Um, or I guess some of the pieces that need to
+
+145
+00:08:16,301 --> 00:08:18,407
+chantastic: be figured out in order to create a framework.
+
+146
+00:08:18,407 --> 00:08:20,680
+chantastic: So, so things that are kind of shared, I guess,
+
+147
+00:08:20,680 --> 00:08:22,850
+chantastic: even in with the libraries that already exist,
+
+148
+00:08:22,990 --> 00:08:25,320
+chantastic: like, so you need some kind of routing, right?
+
+149
+00:08:25,450 --> 00:08:26,840
+chantastic: And then like, like what else?
+
+150
+00:08:27,520 --> 00:08:30,040
+Ryan Florence: Yeah. So, uh, and you said something a little bit earlier
+
+151
+00:08:30,040 --> 00:08:31,669
+Ryan Florence: where you were saying that these frameworks are
+
+152
+00:08:31,669 --> 00:08:35,080
+Ryan Florence: kind of like trying to treat the server and the client as one,
+
+153
+00:08:35,210 --> 00:08:37,000
+Ryan Florence: like kind of it's the same world.
+
+154
+00:08:37,560 --> 00:08:42,225
+Ryan Florence: Um, and, uh, uh, just, just as we've been developing Remix, uh, what's,
+
+155
+00:08:42,240 --> 00:08:44,010
+Ryan Florence: what's kind of interesting is we actually
+
+156
+00:08:44,580 --> 00:08:48,380
+Ryan Florence: are drawing way more inspiration from Rails,
+
+157
+00:08:48,970 --> 00:08:52,880
+Ryan Florence: probably, than Next.js or Gatsby or Create React
+
+158
+00:08:52,890 --> 00:08:54,970
+Ryan Florence: App or anything that we've done in React before.
+
+159
+00:08:55,510 --> 00:08:59,670
+Ryan Florence: Um, and if you if you've done Rails, then you know about a thing called Turbolinks.
+
+160
+00:09:00,160 --> 00:09:00,440
+chantastic: Yes.
+
+161
+00:09:00,540 --> 00:09:06,930
+Ryan Florence: And Turbolinks is the Rails version of let's treat the client and the server as one.
+
+162
+00:09:07,470 --> 00:09:11,020
+Ryan Florence: Uh, so if if you're unfamiliar with it, uh Turbolinks basically allows you to
+
+163
+00:09:11,020 --> 00:09:15,210
+Ryan Florence: build all your pages with Ruby and and and Rails, and it'll deliver those pages.
+
+164
+00:09:15,670 --> 00:09:17,240
+Ryan Florence: And then when the user clicks a link,
+
+165
+00:09:17,920 --> 00:09:20,910
+Ryan Florence: uh you you don't have to like do any JavaScript
+
+166
+00:09:21,070 --> 00:09:24,600
+Ryan Florence: to go and get the new page and load the data or any of that kind of stuff.
+
+167
+00:09:25,050 --> 00:09:28,670
+Ryan Florence: Um Rails is just gonna go to um to its server
+
+168
+00:09:29,060 --> 00:09:31,390
+Ryan Florence: and have Ruby render the new page for you.
+
+169
+00:09:32,020 --> 00:09:35,390
+Ryan Florence: And then you're gonna get that new page as XML or HTML.
+
+170
+00:09:35,620 --> 00:09:38,870
+Ryan Florence: And then they've got some JavaScript built into Turbolinks that just
+
+171
+00:09:38,870 --> 00:09:42,472
+Ryan Florence: like you can think of it like the virtual DOM diff of React, right?
+
+172
+00:09:42,472 --> 00:09:47,130
+Ryan Florence: Or or it really just document.body innerHTML, kaboom.
+
+173
+00:09:48,400 --> 00:09:49,220
+chantastic: Just nukes it.
+
+174
+00:09:49,290 --> 00:09:53,268
+Ryan Florence: Yeah, but but that's still like, that's just to me, that's the right model.
+
+175
+00:09:53,268 --> 00:09:57,460
+Ryan Florence: Like I I don't want to have to think, and and this is what you run into with the
+
+176
+00:09:57,460 --> 00:10:02,700
+Ryan Florence: current frameworks that server render React, is you got to think, I'm loading data.
+
+177
+00:10:03,320 --> 00:10:08,500
+Ryan Florence: Am I loading this from the browser or am I loading this from the server?
+
+178
+00:10:08,970 --> 00:10:10,780
+Ryan Florence: If I'm on the server, I would rather just like
+
+179
+00:10:10,780 --> 00:10:12,740
+Ryan Florence: go straight to the database and get that data.
+
+180
+00:10:13,290 --> 00:10:15,467
+Ryan Florence: Um, if I'm on the client, well then all I have is
+
+181
+00:10:15,467 --> 00:10:17,831
+Ryan Florence: fetch and maybe mixed with some other sort of thing.
+
+182
+00:10:17,831 --> 00:10:20,925
+Ryan Florence: So there there's this like, you can almost get there,
+
+183
+00:10:20,925 --> 00:10:23,123
+Ryan Florence: but if you try to do your data fetching the same
+
+184
+00:10:23,123 --> 00:10:25,720
+Ryan Florence: and uh with like the same code in both places,
+
+185
+00:10:25,720 --> 00:10:26,950
+Ryan Florence: it gets it gets really difficult.
+
+186
+00:10:27,620 --> 00:10:32,600
+Ryan Florence: Um, and so one of the one of the missing pieces to get to your question is data.
+
+187
+00:10:32,770 --> 00:10:37,320
+Ryan Florence: How do you get your data into the page uh when you initially render?
+
+188
+00:10:37,950 --> 00:10:40,980
+Ryan Florence: And how do you get data into the page when you click on a link?
+
+189
+00:10:41,550 --> 00:10:43,737
+Ryan Florence: Um and and should you just go ahead and do a
+
+190
+00:10:43,737 --> 00:10:45,800
+Ryan Florence: full page reload and do it the same every time?
+
+191
+00:10:46,390 --> 00:10:49,410
+Ryan Florence: Um so so that's that's a big that's a big nut to crack,
+
+192
+00:10:49,920 --> 00:10:52,840
+Ryan Florence: um is is data for both the initial render and
+
+193
+00:10:52,840 --> 00:10:54,760
+Ryan Florence: then also for the transitions between routes.
+
+194
+00:10:55,360 --> 00:10:57,663
+chantastic: Well, it's really interesting that you bring up Turbolinks because I've
+
+195
+00:10:57,663 --> 00:11:01,930
+chantastic: always thought that this was a really fascinating technology in Rails, right?
+
+196
+00:11:01,950 --> 00:11:03,859
+chantastic: And, and it, I don't know,
+
+197
+00:11:03,859 --> 00:11:07,515
+chantastic: at the time it kind of felt like a little bit weird or like even PJAX, right?
+
+198
+00:11:07,515 --> 00:11:10,957
+chantastic: I feel like that's what- PJAX? Yeah. Yeah.
+
+199
+00:11:10,957 --> 00:11:11,005
+Ryan Florence: I
+
+200
+00:11:11,005 --> 00:11:12,860
+Michael Jackson: haven't heard that in forever.
+
+201
+00:11:13,090 --> 00:11:18,260
+chantastic: So there's like, uh, Turbolinks and PJAX and, and they were pretty aggressive.
+
+202
+00:11:18,260 --> 00:11:22,115
+Ryan Florence: We might as well be saying like COBOL right now to a lot of web developers.
+
+203
+00:11:22,115 --> 00:11:22,768
+Ryan Florence: I know, people
+
+204
+00:11:22,768 --> 00:11:23,660
+Michael Jackson: are like,
+
+205
+00:11:24,210 --> 00:11:25,364
+Ryan Florence: I've heard of Rails.
+
+206
+00:11:25,364 --> 00:11:26,380
+Michael Jackson: Yeah.
+
+207
+00:11:26,780 --> 00:11:28,386
+Michael Jackson: They didn't teach you that in code school.
+
+208
+00:11:28,386 --> 00:11:31,690
+chantastic: I mean, basically, like, all it did, it was it would hijack all your links, right?
+
+209
+00:11:31,700 --> 00:11:34,750
+chantastic: And it would turn like your regular anchors into like,
+
+210
+00:11:35,020 --> 00:11:36,980
+chantastic: it would fetch and then like, like you said,
+
+211
+00:11:36,980 --> 00:11:38,790
+chantastic: just replace the, replace the body,
+
+212
+00:11:38,848 --> 00:11:42,801
+chantastic: but leave all the CSS and JavaScript kind of already processed. And
+
+213
+00:11:42,801 --> 00:11:43,150
+Ryan Florence: yeah.
+
+214
+00:11:43,610 --> 00:11:44,010
+chantastic: And it's really cool.
+
+215
+00:11:44,010 --> 00:11:47,420
+Ryan Florence: Because that's what you save. Then you don't have to re-download that JavaScript.
+
+216
+00:11:47,440 --> 00:11:49,150
+Ryan Florence: Or even if it's, even if it's cached,
+
+217
+00:11:49,580 --> 00:11:52,813
+Ryan Florence: your browser still makes a request to say, hey, do I still need this?
+
+218
+00:11:52,813 --> 00:11:55,570
+Ryan Florence: And then it comes back with a 303, like, no, it's unchanged.
+
+219
+00:11:55,570 --> 00:11:56,340
+chantastic: You got it. You're good.
+
+220
+00:11:56,500 --> 00:11:57,776
+Ryan Florence: Yeah. Yeah.
+
+221
+00:11:57,776 --> 00:11:59,399
+chantastic: And so, like, I love this idea,
+
+222
+00:11:59,399 --> 00:12:04,139
+chantastic: but it it seems like paired with what Rails has done from the very beginning, right?
+
+223
+00:12:04,139 --> 00:12:06,557
+chantastic: Like, if you look at that first, like, 2013—
+
+224
+00:12:06,557 --> 00:12:09,307
+chantastic: re— sorry, I said Rails— React keynote, like,
+
+225
+00:12:09,307 --> 00:12:12,257
+chantastic: one of the big things that they talk about is this concept of,
+
+226
+00:12:12,257 --> 00:12:13,223
+chantastic: like, hydration, right?
+
+227
+00:12:13,223 --> 00:12:17,633
+chantastic: Like, that you can render React, like, on the server and then, like, kind of, like,
+
+228
+00:12:17,633 --> 00:12:20,477
+chantastic: write over it just as easily as if you had, like, written—
+
+229
+00:12:20,477 --> 00:12:23,220
+chantastic: oh, right, rendered it on the client for the first time.
+
+230
+00:12:23,273 --> 00:12:27,323
+chantastic: And so it feels like There's there's definitely something there, right?
+
+231
+00:12:27,323 --> 00:12:31,643
+chantastic: Because like yeah React is almost like a really good Turbolinks, right?
+
+232
+00:12:31,643 --> 00:12:33,259
+chantastic: Like you said, just kind of picking out and
+
+233
+00:12:33,259 --> 00:12:35,057
+chantastic: like replacing the pieces that would need to
+
+234
+00:12:35,057 --> 00:12:37,224
+chantastic: be changed instead of doing the whole like you
+
+235
+00:12:37,224 --> 00:12:39,630
+chantastic: know replace the replace the document body.
+
+236
+00:12:40,180 --> 00:12:41,823
+Ryan Florence: Yeah, and see, and that's that's where you like
+
+237
+00:12:41,823 --> 00:12:43,910
+Ryan Florence: get dropped off at a cliff with React is like,
+
+238
+00:12:44,570 --> 00:12:49,900
+Ryan Florence: oh, but what about the data I just loaded on my server? Right?
+
+239
+00:12:49,900 --> 00:12:51,340
+Ryan Florence: And like that's that's the thing.
+
+240
+00:12:51,340 --> 00:12:54,350
+Ryan Florence: And so it's like, okay, well, just don't send it.
+
+241
+00:12:54,610 --> 00:12:59,870
+Ryan Florence: Uh, okay, well, now I've rendered like maybe a nav. Maybe.
+
+242
+00:13:01,540 --> 00:13:04,436
+Michael Jackson: Just render a spinner and then in your useEffect or your
+
+243
+00:13:04,436 --> 00:13:06,122
+Michael Jackson: componentDidMount or whatever, you'll go and fetch it.
+
+244
+00:13:06,122 --> 00:13:08,284
+Ryan Florence: Yeah, so at that point, what's what is the point of
+
+245
+00:13:08,284 --> 00:13:10,100
+Ryan Florence: even server rendering the thing if all you like you
+
+246
+00:13:10,100 --> 00:13:12,539
+Ryan Florence: could have just dumped a shell in your index.html
+
+247
+00:13:12,539 --> 00:13:16,420
+Ryan Florence: thing and then replaced the thing when React shows up. Yeah.
+
+248
+00:13:17,350 --> 00:13:22,590
+Michael Jackson: Uh, one other thing that you said uh, Michael, was, uh, you talked about- or sorry,
+
+249
+00:13:22,590 --> 00:13:25,530
+Michael Jackson: I think it was Ryan said we're drawing a lot of inspiration from Rails.
+
+250
+00:13:26,190 --> 00:13:28,830
+Michael Jackson: Um, I would like to say that, you know,
+
+251
+00:13:28,830 --> 00:13:32,360
+Michael Jackson: we're drawing a lot of inspiration from, from PHP as well.
+
+252
+00:13:32,410 --> 00:13:34,550
+Michael Jackson: Um, I feel like I, I really do.
+
+253
+00:13:34,550 --> 00:13:40,310
+Michael Jackson: Like, um, you know, there was a lot of stuff that hap- like, like,
+
+254
+00:13:40,310 --> 00:13:43,670
+Michael Jackson: like the file name-based routing, like, like, for example, right?
+
+255
+00:13:43,670 --> 00:13:48,766
+Michael Jackson: First time I ever did that was, uh, I was using a PHP framework called CodeIgniter.
+
+256
+00:13:48,766 --> 00:13:51,032
+Michael Jackson: And then I used Zend. Yeah.
+
+257
+00:13:51,032 --> 00:13:54,145
+Michael Jackson: And then I used Zend framework and they did kind of a similar thing.
+
+258
+00:13:54,145 --> 00:13:57,521
+Michael Jackson: And it was, and, and I, it was so nice with my little Apache server,
+
+259
+00:13:57,521 --> 00:14:01,938
+Michael Jackson: 'cause I would just name a file something, you know, profile.php or whatever.
+
+260
+00:14:01,938 --> 00:14:04,868
+Michael Jackson: And now I would have a profile page that I, you know,
+
+261
+00:14:04,868 --> 00:14:07,335
+Michael Jackson: that I could punch in the URL and I could browse to that page.
+
+262
+00:14:07,335 --> 00:14:10,650
+Michael Jackson: So, um, you know, these are, these are,
+
+263
+00:14:10,650 --> 00:14:15,000
+Michael Jackson: there are a lot of kind of old ideas here and I feel like we kind of leapt.
+
+264
+00:14:15,590 --> 00:14:20,113
+Michael Jackson: Forward, uh, by a lot when React came on the scene,
+
+265
+00:14:20,113 --> 00:14:22,490
+Michael Jackson: because we finally learned how to manage,
+
+266
+00:14:23,100 --> 00:14:29,140
+Michael Jackson: um, state and the UI in a stateful way and, and suck the state out of the UI.
+
+267
+00:14:29,580 --> 00:14:33,310
+Michael Jackson: Um, and it was so nice that everybody just wanted to build stuff with React,
+
+268
+00:14:33,310 --> 00:14:37,340
+Michael Jackson: but it kind of- it, I guess, took a while for us to,
+
+269
+00:14:37,501 --> 00:14:40,810
+Michael Jackson: um, kind of merge the two worlds.
+
+270
+00:14:40,890 --> 00:14:43,610
+Michael Jackson: If you will, because there was so much good stuff.
+
+271
+00:14:43,611 --> 00:14:47,700
+Ryan Florence: Yeah. It's easy to look at like where we're at with React and be like, oh, we,
+
+272
+00:14:47,700 --> 00:14:50,891
+Ryan Florence: we forgot all the great things about the web and this is ridiculous.
+
+273
+00:14:50,891 --> 00:14:55,518
+Ryan Florence: And like, and look how hard it is to try to do what we used to do in PHP in React.
+
+274
+00:14:55,580 --> 00:14:59,970
+Ryan Florence: Like, this is ridiculous. But like, go back then and I was building super
+
+275
+00:14:59,970 --> 00:15:03,160
+Ryan Florence: interactive applications with JavaScript back then too.
+
+276
+00:15:03,630 --> 00:15:05,460
+Ryan Florence: And that part was dang hard.
+
+277
+00:15:06,090 --> 00:15:06,406
+chantastic: Yeah.
+
+278
+00:15:06,406 --> 00:15:08,500
+Ryan Florence: Right. So React has made this part super easy.
+
+279
+00:15:08,940 --> 00:15:10,070
+Ryan Florence: But it has its own trade-off.
+
+280
+00:15:10,200 --> 00:15:12,770
+Ryan Florence: But uh to try to like do the kind of interactions
+
+281
+00:15:12,770 --> 00:15:16,270
+Ryan Florence: that we can do now with React, like in 10 minutes,
+
+282
+00:15:16,800 --> 00:15:22,021
+Ryan Florence: would have taken a month of development time to have
+
+283
+00:15:22,021 --> 00:15:25,793
+Ryan Florence: the same uh runtime performance that React has.
+
+284
+00:15:25,793 --> 00:15:28,020
+Ryan Florence: Like when you're goofing around with elements all yourself,
+
+285
+00:15:28,430 --> 00:15:31,419
+Ryan Florence: not not for like a small animation or a little form validation,
+
+286
+00:15:31,419 --> 00:15:35,660
+Ryan Florence: but like some of the really robust um kinds of interactions that you can get.
+
+287
+00:15:36,030 --> 00:15:38,351
+Ryan Florence: That part, that part is way easier now in React.
+
+288
+00:15:38,351 --> 00:15:42,400
+Ryan Florence: So it's like the, the backend piece was a lot easier before React showed up,
+
+289
+00:15:42,420 --> 00:15:44,060
+Ryan Florence: but the frontend piece was really difficult.
+
+290
+00:15:44,640 --> 00:15:47,980
+Ryan Florence: React shows up and we really wanted to build these nice dynamic apps,
+
+291
+00:15:48,250 --> 00:15:51,513
+Ryan Florence: and so React made that easy. But now the backend piece and the data and the
+
+292
+00:15:51,513 --> 00:15:53,180
+Ryan Florence: server render and all that is really difficult.
+
+293
+00:15:53,620 --> 00:15:56,300
+Ryan Florence: And so now, you know, 5 years later, to me it's like,
+
+294
+00:15:56,300 --> 00:16:00,220
+Ryan Florence: okay, it's not that we were doing dumb things in Rails. Rails is awesome.
+
+295
+00:16:00,320 --> 00:16:02,830
+Ryan Florence: We weren't doing dumb things in CodeIgniter and PHP.
+
+296
+00:16:02,860 --> 00:16:04,800
+Ryan Florence: That stuff That was all good stuff.
+
+297
+00:16:05,560 --> 00:16:09,980
+Ryan Florence: We just now know what our constraints are uh for this new frontend stuff too.
+
+298
+00:16:10,460 --> 00:16:12,390
+Ryan Florence: And let's, let's bring these two worlds together.
+
+299
+00:16:12,680 --> 00:16:15,610
+Ryan Florence: And that's, that's what I feel like Michael and I are trying to do with Remix.
+
+300
+00:16:16,230 --> 00:16:17,180
+chantastic: Yeah, yeah, yeah.
+
+301
+00:16:17,200 --> 00:16:21,470
+chantastic: I love that uh we've, we've now just turned everyone off to this show.
+
+302
+00:16:21,470 --> 00:16:24,340
+chantastic: We went all the way down to PHP, right?
+
+303
+00:16:24,340 --> 00:16:25,979
+chantastic: Like nobody's listening anymore.
+
+304
+00:16:25,979 --> 00:16:27,710
+Michael Jackson: This was the React Podcast.
+
+305
+00:16:27,710 --> 00:16:34,040
+chantastic: Old guys talking about the way software used to be. So
+
+306
+00:16:35,710 --> 00:16:39,000
+Michael Jackson: Remix is also a couple of other- so like, that's kind of like,
+
+307
+00:16:39,050 --> 00:16:41,463
+Michael Jackson: I feel like, getting to a lot of the meat of it.
+
+308
+00:16:41,520 --> 00:16:44,480
+Michael Jackson: There are also a lot of other kind of nice
+
+309
+00:16:44,480 --> 00:16:46,133
+Michael Jackson: things that we're kind of throwing in there.
+
+310
+00:16:46,133 --> 00:16:49,543
+Michael Jackson: Like, so, uh, so a couple weeks ago in our newsletter,
+
+311
+00:16:49,543 --> 00:16:51,770
+Michael Jackson: Ryan demoed this scroll management piece,
+
+312
+00:16:51,890 --> 00:16:53,910
+Michael Jackson: and it's something that you should be doing.
+
+313
+00:16:53,910 --> 00:16:55,910
+Michael Jackson: It's something that every web app should be doing.
+
+314
+00:16:56,410 --> 00:16:59,451
+Michael Jackson: Um, and it's something that typically in React Router land,
+
+315
+00:16:59,451 --> 00:17:05,148
+Michael Jackson: we have said, this is how we would expect you to do it, right?
+
+316
+00:17:05,148 --> 00:17:07,910
+Michael Jackson: Like we're gonna give you this hammer and this saw,
+
+317
+00:17:07,920 --> 00:17:09,670
+Michael Jackson: and we're gonna give you these tools.
+
+318
+00:17:09,670 --> 00:17:12,321
+Michael Jackson: One of them is the location key, right?
+
+319
+00:17:12,321 --> 00:17:14,530
+Michael Jackson: We're gonna give you this tool here,
+
+320
+00:17:14,770 --> 00:17:20,850
+Michael Jackson: and you can use that to manage the scroll position in a nice way.
+
+321
+00:17:20,850 --> 00:17:23,175
+Michael Jackson: You know, you can save it to session storage and restore
+
+322
+00:17:23,175 --> 00:17:25,640
+Michael Jackson: it when the user gets back to that page and everything.
+
+323
+00:17:26,010 --> 00:17:32,830
+Michael Jackson: And, uh, and, and part of Remix is, you know, we're kind of looking around and like,
+
+324
+00:17:32,877 --> 00:17:38,318
+Michael Jackson: you know what, like, we're not 100% sure that, that this is really catching on.
+
+325
+00:17:38,318 --> 00:17:42,570
+Michael Jackson: And, and we think that we could actually do a lot more for people,
+
+326
+00:17:42,870 --> 00:17:44,850
+Michael Jackson: um, instead of telling them how to do it.
+
+327
+00:17:44,950 --> 00:17:48,070
+Michael Jackson: Like, why don't we just give them a hook, right?
+
+328
+00:17:48,120 --> 00:17:51,812
+Michael Jackson: And, and we can't do that though unless we own more of the stack. Right?
+
+329
+00:17:51,812 --> 00:17:55,427
+Michael Jackson: We can't do that unless we know, uh, you know,
+
+330
+00:17:55,427 --> 00:17:57,338
+Michael Jackson: we have a lot of other opinions about,
+
+331
+00:17:57,338 --> 00:18:00,650
+Michael Jackson: okay, here's how you're gonna build, uh, your web app.
+
+332
+00:18:00,878 --> 00:18:03,680
+Michael Jackson: Um, and, and so just stuff like that that we're including in,
+
+333
+00:18:03,680 --> 00:18:07,960
+Michael Jackson: in Remix that is, I feel like, kind of the, you know,
+
+334
+00:18:07,960 --> 00:18:11,640
+Michael Jackson: it gives us the opportunity to, instead of just saying, here's how you can do this,
+
+335
+00:18:11,640 --> 00:18:14,200
+Michael Jackson: to just say, here, here's a, here's a hook, we did it for you.
+
+336
+00:18:14,339 --> 00:18:18,310
+Ryan Florence: Yeah, because, uh, like, like with scroll position in particular Um,
+
+337
+00:18:18,940 --> 00:18:20,830
+Ryan Florence: at a high level, it's super easy to understand.
+
+338
+00:18:21,350 --> 00:18:24,031
+Ryan Florence: The user clicks back, the location changes.
+
+339
+00:18:24,031 --> 00:18:27,220
+Ryan Florence: If the location's different, then put the scroll position back to where it was.
+
+340
+00:18:27,470 --> 00:18:30,540
+Ryan Florence: Uh, so why doesn't React Router just ship with something like that?
+
+341
+00:18:31,100 --> 00:18:36,853
+Ryan Florence: Well, if you click back and you don't have a data cache to be able to
+
+342
+00:18:36,853 --> 00:18:41,180
+Ryan Florence: render the page the way it looked last time the user was looking at it,
+
+343
+00:18:41,710 --> 00:18:44,480
+Ryan Florence: then React Router can't restore the scroll position for you.
+
+344
+00:18:45,160 --> 00:18:47,930
+Ryan Florence: Because it doesn't know when your data is there or if it's gonna be there.
+
+345
+00:18:48,160 --> 00:18:48,440
+chantastic: Right.
+
+346
+00:18:48,440 --> 00:18:50,100
+Ryan Florence: And so it doesn't know when to do it.
+
+347
+00:18:50,330 --> 00:18:52,950
+Ryan Florence: Um, so with Remix, we actually have a data cache.
+
+348
+00:18:53,144 --> 00:18:59,450
+Ryan Florence: So when you click the back button, we know now, because we designed the cache,
+
+349
+00:18:59,930 --> 00:19:02,731
+Ryan Florence: that your whole page is gonna look exactly the way
+
+350
+00:19:02,731 --> 00:19:04,850
+Ryan Florence: that it looked last time that the user was there.
+
+351
+00:19:05,060 --> 00:19:07,513
+Ryan Florence: And so now we can safely restore the scroll position.
+
+352
+00:19:07,513 --> 00:19:10,516
+Ryan Florence: But if if you're just using React Router and create-react-app
+
+353
+00:19:10,516 --> 00:19:12,930
+Ryan Florence: and you don't have a data cache and you click the back button,
+
+354
+00:19:13,330 --> 00:19:14,840
+Ryan Florence: it's probably gonna be a spinner at the top
+
+355
+00:19:14,880 --> 00:19:17,250
+Ryan Florence: and there is no overflow scroll on the body.
+
+356
+00:19:17,770 --> 00:19:20,969
+Ryan Florence: And so we have nowhere to- there's nothing for us to do.
+
+357
+00:19:21,360 --> 00:19:22,710
+Michael Jackson: Yeah, yeah, yeah, yeah.
+
+358
+00:19:22,790 --> 00:19:25,543
+Michael Jackson: Another, another really great example- sorry, before we move on,
+
+359
+00:19:25,543 --> 00:19:27,150
+Michael Jackson: I know, I know you've got a ton of questions,
+
+360
+00:19:27,150 --> 00:19:30,200
+Michael Jackson: Michael- but another really great example of this is like
+
+361
+00:19:30,297 --> 00:19:34,501
+Michael Jackson: our integration on the backend with various backends, right?
+
+362
+00:19:34,501 --> 00:19:38,250
+Michael Jackson: So before we could say here's how you render a React
+
+363
+00:19:38,270 --> 00:19:43,396
+Michael Jackson: Router app if your server is an Express server, right? Here's how you do it.
+
+364
+00:19:43,396 --> 00:19:46,510
+Michael Jackson: Here's a doc page on how you do it, right?
+
+365
+00:19:46,960 --> 00:19:50,820
+Michael Jackson: Um, in- but now with Remix, what we can say is,
+
+366
+00:19:50,820 --> 00:19:54,780
+Michael Jackson: you know what, here's, uh, Remix run Express package.
+
+367
+00:19:55,410 --> 00:19:57,790
+Michael Jackson: Um, just go ahead and and drop that in,
+
+368
+00:19:57,914 --> 00:20:01,900
+Michael Jackson: and that's gonna take care of doing all the server rendering for you.
+
+369
+00:20:01,960 --> 00:20:05,299
+Michael Jackson: You know, or, or like, here's a, here's an Express middleware, for example, right?
+
+370
+00:20:05,299 --> 00:20:10,267
+Michael Jackson: Oh, or, or, or if you're deploying, you're deploying to, uh, Lambda, well, here's a,
+
+371
+00:20:10,267 --> 00:20:15,810
+Michael Jackson: here's a, you know, an adapter for deploying a Remix app on, on AWS Lambda.
+
+372
+00:20:16,000 --> 00:20:18,070
+Michael Jackson: So, you know, it's, it gets us,
+
+373
+00:20:18,070 --> 00:20:20,460
+Michael Jackson: it really gives us the opportunity to get out of that,
+
+374
+00:20:21,330 --> 00:20:22,790
+Michael Jackson: that place where, you know,
+
+375
+00:20:22,790 --> 00:20:27,838
+Michael Jackson: we're just like advising you on how to do it and say, here, here, go do it.
+
+376
+00:20:27,838 --> 00:20:30,946
+Michael Jackson: And to just say, here, we, you know what, we're gonna take on this responsibility.
+
+377
+00:20:30,946 --> 00:20:32,380
+Michael Jackson: We're gonna have opinions about it.
+
+378
+00:20:32,520 --> 00:20:35,120
+Michael Jackson: And we're gonna do it for you and we're gonna manage your data loading and,
+
+379
+00:20:35,270 --> 00:20:38,091
+Michael Jackson: and so we can do all this other stuff for you.
+
+380
+00:20:38,160 --> 00:20:39,260
+Michael Jackson: We can help you a lot more.
+
+381
+00:20:39,640 --> 00:20:39,903
+chantastic: Yeah,
+
+382
+00:20:39,903 --> 00:20:43,810
+Ryan Florence: focus management, scroll position, data caching, uh,
+
+383
+00:20:43,810 --> 00:20:45,785
+Ryan Florence: there's, there's just so much we can do when we own.
+
+384
+00:20:45,785 --> 00:20:49,381
+Michael Jackson: Yeah, yeah, deploying redirects and, you know,
+
+385
+00:20:49,381 --> 00:20:52,858
+Michael Jackson: refreshing and managing transitions between pages and things. There's
+
+386
+00:20:52,858 --> 00:20:55,970
+Ryan Florence: just so much status codes, 301 redirects.
+
+387
+00:20:56,310 --> 00:20:58,971
+chantastic: Yeah, yeah, yeah. Okay, well, I wanna, I wanna dive into some of the more
+
+388
+00:20:58,971 --> 00:21:01,440
+chantastic: like technical pieces and like how it connects to backends,
+
+389
+00:21:01,770 --> 00:21:05,690
+chantastic: um, but I wanna they clarify something that I think is, is important.
+
+390
+00:21:05,690 --> 00:21:08,510
+chantastic: And Ryan, you and I have talked about this a little bit,
+
+391
+00:21:08,570 --> 00:21:13,381
+chantastic: but the something that's so important about really marrying the,
+
+392
+00:21:13,381 --> 00:21:16,820
+chantastic: the front end and the back end experience in this way is,
+
+393
+00:21:16,832 --> 00:21:20,170
+chantastic: you know, you talk about being able to like manage focus,
+
+394
+00:21:20,180 --> 00:21:22,010
+chantastic: um, you know, focus when you,
+
+395
+00:21:22,010 --> 00:21:25,680
+chantastic: you go back and you're navigating around your app, which is super important.
+
+396
+00:21:25,720 --> 00:21:28,930
+chantastic: But there's also this, um, accessibility piece to all of this, right?
+
+397
+00:21:28,930 --> 00:21:34,897
+chantastic: Where, you know, because we have moved so much into like dynamic applications,
+
+398
+00:21:34,897 --> 00:21:38,534
+chantastic: there's so much that we can do by keeping all of that
+
+399
+00:21:38,534 --> 00:21:41,222
+chantastic: information on the page and like not making people
+
+400
+00:21:41,222 --> 00:21:46,132
+chantastic: have to like re-navigate like an entirely new page just because one thing,
+
+401
+00:21:46,132 --> 00:21:47,579
+chantastic: like a comment changed, right?
+
+402
+00:21:47,579 --> 00:21:49,700
+chantastic: Or, you know, now a menu is open or whatever.
+
+403
+00:21:49,790 --> 00:21:55,200
+chantastic: Having these like dynamic things on the client is super important
+
+404
+00:21:55,380 --> 00:21:59,327
+chantastic: for for a lot of experiences that aren't just kind of like, oh,
+
+405
+00:21:59,327 --> 00:22:02,764
+chantastic: I clicked this thing and now- like for for people who
+
+406
+00:22:02,764 --> 00:22:04,920
+chantastic: don't have like the visual experience of the web,
+
+407
+00:22:05,020 --> 00:22:08,390
+chantastic: who can like really quickly see these things changed.
+
+408
+00:22:08,830 --> 00:22:11,300
+chantastic: And having that dynamic web and like solving these
+
+409
+00:22:11,330 --> 00:22:16,420
+chantastic: problems is is really more than just like- what is it?
+
+410
+00:22:16,980 --> 00:22:20,650
+chantastic: It's more than just like, hey, you could have like just done this as as HTML, right?
+
+411
+00:22:20,823 --> 00:22:23,146
+chantastic: Um because like those things like alerts and these things
+
+412
+00:22:23,146 --> 00:22:25,630
+chantastic: that happen that are like like these these toast menus,
+
+413
+00:22:25,680 --> 00:22:29,640
+chantastic: these things are really valuable and they didn't
+
+414
+00:22:29,640 --> 00:22:32,200
+chantastic: really exist in a really good way before.
+
+415
+00:22:32,400 --> 00:22:32,690
+Ryan Florence: Yeah.
+
+416
+00:22:33,050 --> 00:22:38,420
+chantastic: I guess that's like it's in response to like- I just want to talk for a minute
+
+417
+00:22:38,509 --> 00:22:41,900
+chantastic: about kind of that notion that you brought up of like people saying like,
+
+418
+00:22:41,920 --> 00:22:44,370
+chantastic: oh, well, you know, we we solved this in Rails like,
+
+419
+00:22:44,377 --> 00:22:47,390
+chantastic: you know, 10 years ago with, you know, with Turbolinks.
+
+420
+00:22:47,780 --> 00:22:50,357
+chantastic: Um, but like, but not really.
+
+421
+00:22:50,357 --> 00:22:54,008
+chantastic: And I know that, you know, as someone who has been kind of at the forefront
+
+422
+00:22:54,008 --> 00:22:58,633
+chantastic: of of accessible components in React and like really driving that through,
+
+423
+00:22:58,633 --> 00:23:02,740
+chantastic: like not just in a theoretical way, but like in practice with components.
+
+424
+00:23:03,070 --> 00:23:07,403
+chantastic: I'm like, how do you feel about like kind of like that mentality?
+
+425
+00:23:07,403 --> 00:23:09,792
+chantastic: Like when we've come so far in the other direction to
+
+426
+00:23:09,792 --> 00:23:12,920
+chantastic: actually provide really great experiences for more users?
+
+427
+00:23:13,260 --> 00:23:16,777
+Ryan Florence: Yeah. So for for example, um if you're using—
+
+428
+00:23:16,860 --> 00:23:19,878
+Ryan Florence: uh one of the most common things to do, and this is what Turbolinks does.
+
+429
+00:23:19,878 --> 00:23:21,206
+Ryan Florence: Well, I don't know if it's Turbolinks,
+
+430
+00:23:21,206 --> 00:23:24,030
+Ryan Florence: but I know that Basecamp does it as I've of goofed around in Basecamp.
+
+431
+00:23:24,410 --> 00:23:27,130
+Ryan Florence: Um, I've looked at the code in Next.js, um,
+
+432
+00:23:27,750 --> 00:23:31,370
+Ryan Florence: and I've attempted to solve this in Reach Router a couple years ago and,
+
+433
+00:23:31,370 --> 00:23:34,250
+Ryan Florence: and couldn't because I didn't own enough of, of the stack.
+
+434
+00:23:34,840 --> 00:23:37,530
+Ryan Florence: Um, but this focus management idea in your routes, what,
+
+435
+00:23:37,550 --> 00:23:41,570
+Ryan Florence: what Next.js does and what, uh, Basecamp, which I assume is probably Turbolinks,
+
+436
+00:23:42,000 --> 00:23:44,940
+Ryan Florence: is when you navigate somewhere- again,
+
+437
+00:23:44,940 --> 00:23:48,004
+Ryan Florence: the whole point is to like avoid a whole bunch of requests to the server, right?
+
+438
+00:23:48,004 --> 00:23:50,157
+Ryan Florence: We don't want to reload the whole page we
+
+439
+00:23:50,157 --> 00:23:51,784
+Ryan Florence: don't want to parse all that JavaScript again,
+
+440
+00:23:51,784 --> 00:23:52,935
+Ryan Florence: just all this, all this junk.
+
+441
+00:23:52,940 --> 00:23:55,411
+Ryan Florence: It's really nice to just change what the user's already looking at.
+
+442
+00:23:56,100 --> 00:23:59,740
+Ryan Florence: Um, so what they'll do is they'll just move the focus to the body.
+
+443
+00:24:00,350 --> 00:24:03,420
+Ryan Florence: They'll just- whatever, if something was focused and now it's not anymore,
+
+444
+00:24:03,820 --> 00:24:05,450
+Ryan Florence: someone clicked a link, okay, just move,
+
+445
+00:24:05,480 --> 00:24:07,440
+Ryan Florence: move the focus up to the very top of the page.
+
+446
+00:24:08,160 --> 00:24:11,530
+Ryan Florence: And if you're using an assistive device like a screen reader,
+
+447
+00:24:12,090 --> 00:24:17,540
+Ryan Florence: um, it it doesn't- like Nothing happens.
+
+448
+00:24:17,930 --> 00:24:19,317
+Ryan Florence: You don't hear anything.
+
+449
+00:24:19,317 --> 00:24:20,402
+Ryan Florence: There's not a noise.
+
+450
+00:24:20,402 --> 00:24:21,540
+Ryan Florence: There's not text.
+
+451
+00:24:22,210 --> 00:24:23,565
+Ryan Florence: You just kind of sit there and then you can hit like
+
+452
+00:24:23,565 --> 00:24:27,341
+Ryan Florence: a keystroke to like basically like, like a, who am I? Like, where am I?
+
+453
+00:24:27,341 --> 00:24:29,140
+Ryan Florence: And then it'll be like, you're currently,
+
+454
+00:24:29,140 --> 00:24:31,460
+Ryan Florence: currently on the document, blah, blah, blah, blah, blah.
+
+455
+00:24:31,580 --> 00:24:33,995
+Ryan Florence: And, uh, and now, now they gotta navigate through the whole page again,
+
+456
+00:24:33,995 --> 00:24:36,740
+Ryan Florence: which most of the time you'll have a skip links at the top
+
+457
+00:24:36,740 --> 00:24:39,180
+Ryan Florence: of the page and then it can jump you down to the main nav.
+
+458
+00:24:39,180 --> 00:24:42,521
+Ryan Florence: But even then the main nav is not really where you want- well,
+
+459
+00:24:42,521 --> 00:24:44,580
+Ryan Florence: sorry, it'll, it'll jump you to the content, but like, yeah.
+
+460
+00:24:44,790 --> 00:24:46,093
+Ryan Florence: Most UI is nested.
+
+461
+00:24:46,093 --> 00:24:47,843
+Ryan Florence: And this, this is like, this is the,
+
+462
+00:24:47,843 --> 00:24:51,040
+Ryan Florence: the big idea that we got from Ember with React Router years ago,
+
+463
+00:24:51,350 --> 00:24:52,973
+Ryan Florence: is that most UI is nested.
+
+464
+00:24:52,973 --> 00:24:55,625
+Ryan Florence: You have these layouts inside of layouts inside of layouts.
+
+465
+00:24:55,625 --> 00:24:59,140
+Ryan Florence: Most apps go 3 levels deep, um, sometimes 4 or 5.
+
+466
+00:25:00,020 --> 00:25:03,496
+Ryan Florence: Top nav, left nav, center. And then even in the center,
+
+467
+00:25:03,496 --> 00:25:05,350
+Ryan Florence: sometimes you have another left nav or something like that.
+
+468
+00:25:06,020 --> 00:25:10,840
+Ryan Florence: Um, so with, with moving a lot of our code to the client, or,
+
+469
+00:25:10,840 --> 00:25:13,533
+Ryan Florence: or at least thinking about our apps as like a
+
+470
+00:25:13,533 --> 00:25:15,640
+Ryan Florence: client-side app instead of just a big document.
+
+471
+00:25:16,380 --> 00:25:19,620
+Ryan Florence: When you click a link, and with React Router and Remix,
+
+472
+00:25:19,620 --> 00:25:23,630
+Ryan Florence: we can know, hey, well, it's only this layout that changes.
+
+473
+00:25:24,250 --> 00:25:25,800
+Ryan Florence: We we don't we don't need to worry about the
+
+474
+00:25:25,800 --> 00:25:28,592
+Ryan Florence: top nav or the left nav or the second left nav.
+
+475
+00:25:28,592 --> 00:25:30,510
+Ryan Florence: We know we know that it's just this little-
+
+476
+00:25:30,737 --> 00:25:32,539
+Ryan Florence: it's the user profile that you're looking at.
+
+477
+00:25:32,539 --> 00:25:35,630
+Ryan Florence: Maybe you got a list of users on the left, global nav at the top,
+
+478
+00:25:36,040 --> 00:25:38,150
+Ryan Florence: click a user, now you're looking at that user.
+
+479
+00:25:38,350 --> 00:25:40,940
+Ryan Florence: We can know that's the only piece of the page that changed.
+
+480
+00:25:41,570 --> 00:25:48,056
+Ryan Florence: So let's go move focus inside of, um, like a— uh, there's various ways to do it.
+
+481
+00:25:48,056 --> 00:25:50,101
+Ryan Florence: Marcy Sutton has done a lot of research on this.
+
+482
+00:25:50,101 --> 00:25:52,109
+Ryan Florence: And uh, one of the best ways to do it is kind of have like
+
+483
+00:25:52,109 --> 00:25:55,471
+Ryan Florence: a a skip nav inside of there and maybe like a little, um,
+
+484
+00:25:55,471 --> 00:26:00,793
+Ryan Florence: maybe maybe a little uh nav section that's like, um, has a couple of links,
+
+485
+00:26:00,793 --> 00:26:05,190
+Ryan Florence: like go back to where you were, um, or go down to the content of where we're at.
+
+486
+00:26:05,600 --> 00:26:05,930
+chantastic: Yeah.
+
+487
+00:26:05,930 --> 00:26:07,713
+Ryan Florence: Um, so you click a link for the user,
+
+488
+00:26:07,713 --> 00:26:09,900
+Ryan Florence: you get moved to this like little mini nav thing that's like,
+
+489
+00:26:09,910 --> 00:26:12,330
+Ryan Florence: hey, go back, or like, or here's the page you're on,
+
+490
+00:26:12,330 --> 00:26:15,049
+Ryan Florence: here, click this to now go, go read it.
+
+491
+00:26:15,560 --> 00:26:20,774
+Ryan Florence: Um, and and you just can't do that, um, with the old tech without like,
+
+492
+00:26:20,774 --> 00:26:22,898
+Ryan Florence: without JavaScript in the front end doing stuff.
+
+493
+00:26:22,940 --> 00:26:25,870
+Ryan Florence: Like, you can't, you can't make that experience really great.
+
+494
+00:26:26,090 --> 00:26:29,978
+Ryan Florence: Um, now some people might be like, oh well, you don't really need to optimize that,
+
+495
+00:26:29,978 --> 00:26:32,510
+Ryan Florence: people using screen readers are good at navigating a page.
+
+496
+00:26:33,020 --> 00:26:35,706
+Ryan Florence: But um to me, I'm like, but I can.
+
+497
+00:26:35,706 --> 00:26:40,156
+Ryan Florence: Like we we we could make this— it's it's kind of hard right now, but we can do it.
+
+498
+00:26:40,156 --> 00:26:44,327
+Ryan Florence: And to me, that's a worthwhile goal goal to uh be able to move them around
+
+499
+00:26:44,327 --> 00:26:49,940
+Ryan Florence: the page uh without them having to screw around trying to find what changed.
+
+500
+00:26:50,310 --> 00:26:53,948
+chantastic: Yeah. Well, and this is one of the areas where where mobile devices,
+
+501
+00:26:53,948 --> 00:26:56,500
+chantastic: you know, if you're using the the default elements, you know,
+
+502
+00:26:56,590 --> 00:27:00,290
+chantastic: from from Apple's like library or even like Android's library,
+
+503
+00:27:00,510 --> 00:27:04,550
+chantastic: Like this experience is a lot better on those platforms.
+
+504
+00:27:04,600 --> 00:27:07,384
+chantastic: And it's kind of one of those areas where it's like the the web shouldn't
+
+505
+00:27:07,384 --> 00:27:12,423
+chantastic: be crappier just because like we have we use older technologies, right?
+
+506
+00:27:12,423 --> 00:27:15,394
+chantastic: Like if we can make it better, it'd be nice if we could make it more dynamic
+
+507
+00:27:15,394 --> 00:27:20,460
+chantastic: and have those experiences have that same level of like comfort for all users.
+
+508
+00:27:20,634 --> 00:27:21,210
+Ryan Florence: Um
+
+509
+00:27:21,780 --> 00:27:23,730
+chantastic: then then they do, you know,
+
+510
+00:27:23,730 --> 00:27:26,490
+chantastic: by default with just like sending HTML down the wire every time.
+
+511
+00:27:26,960 --> 00:27:28,849
+Michael Jackson: Yeah, I was, I was actually just thinking about
+
+512
+00:27:28,849 --> 00:27:32,140
+Michael Jackson: Suspense earlier today in that same vein, you know.
+
+513
+00:27:32,410 --> 00:27:35,473
+Michael Jackson: Um, Suspense itself seems kind of gratuitous,
+
+514
+00:27:35,473 --> 00:27:38,167
+Michael Jackson: I'm sure, to a lot of people who are like, yeah,
+
+515
+00:27:38,167 --> 00:27:40,769
+Michael Jackson: whatever, the, the image loaded and then the
+
+516
+00:27:40,769 --> 00:27:42,870
+Michael Jackson: page kind of- the layout changed, who cares?
+
+517
+00:27:42,870 --> 00:27:47,910
+Michael Jackson: It's the web, it's janky, like, we're, we're used to it, it's fine, you know.
+
+518
+00:27:48,090 --> 00:27:50,453
+Michael Jackson: But just, just because that's the way things are doesn't mean-
+
+519
+00:27:50,453 --> 00:27:51,951
+Ryan Florence: we only had 8 different layout shifts.
+
+520
+00:27:51,990 --> 00:27:53,090
+Ryan Florence: That's not a big deal.
+
+521
+00:27:53,410 --> 00:27:57,260
+Michael Jackson: Absolutely. I, I was, I was trying to actually- I was describing,
+
+522
+00:27:57,260 --> 00:27:59,716
+Michael Jackson: um, situation to a friend of mine the other day,
+
+523
+00:27:59,716 --> 00:28:02,140
+Michael Jackson: and I was like, you know, the- how the web is kind of janky.
+
+524
+00:28:02,140 --> 00:28:06,510
+Michael Jackson: And she's like, you know, you're right, it is, you know, like, that's the thing.
+
+525
+00:28:06,510 --> 00:28:10,397
+Michael Jackson: And, and she wasn't- she's not a developer, but, you know, and she's like,
+
+526
+00:28:10,397 --> 00:28:12,964
+Michael Jackson: you know, and, and I was like, yeah, that's why mobile apps, like,
+
+527
+00:28:12,970 --> 00:28:16,990
+Michael Jackson: they're so much faster, because you download these, you know, 50-meg bundles,
+
+528
+00:28:17,580 --> 00:28:20,427
+Michael Jackson: uh, you know, when you install the app, and then everything's installed.
+
+529
+00:28:20,427 --> 00:28:23,526
+Michael Jackson: So like, they don't do requests and yeah. Anyway, uh,
+
+530
+00:28:23,526 --> 00:28:28,518
+chantastic: well, those 50-meg bundles sit on top of, you know, whatever UI and- yeah, exactly.
+
+531
+00:28:28,518 --> 00:28:29,880
+chantastic: It's already built into it already.
+
+532
+00:28:30,000 --> 00:28:31,570
+Michael Jackson: Exactly. Yeah, absolutely.
+
+533
+00:28:31,840 --> 00:28:35,470
+Michael Jackson: So, uh, so yeah, anyway, just to to go back to your point, Ryan,
+
+534
+00:28:35,510 --> 00:28:39,357
+Michael Jackson: and the point that you were making too, Michael, is is just because,
+
+535
+00:28:39,357 --> 00:28:42,471
+Michael Jackson: uh, just because we've always- just because it's always been
+
+536
+00:28:42,471 --> 00:28:45,410
+Michael Jackson: that way doesn't mean it always has to be that way, right? We can do a lot better.
+
+537
+00:28:45,920 --> 00:28:47,450
+Ryan Florence: And there there's stuff in Remix, uh,
+
+538
+00:28:47,450 --> 00:28:50,500
+Ryan Florence: that like We couldn't have done without Suspense.
+
+539
+00:28:50,600 --> 00:28:53,080
+Ryan Florence: Like, yeah, yeah, after goofing around for a little while,
+
+540
+00:28:53,090 --> 00:28:56,850
+Ryan Florence: I was like, okay, I know how to- I know how to do this now.
+
+541
+00:28:57,310 --> 00:28:57,900
+chantastic: Yeah,
+
+542
+00:28:58,450 --> 00:29:01,980
+Michael Jackson: I really feel like, um, I don't know, there's,
+
+543
+00:29:01,980 --> 00:29:04,980
+Michael Jackson: there's been some kind of sentiment in the React community lately, and,
+
+544
+00:29:04,980 --> 00:29:08,580
+Michael Jackson: and Sunil, who is a man that I love and respect and admire,
+
+545
+00:29:08,580 --> 00:29:11,010
+Michael Jackson: and I was in the room when you did the podcast with him last year,
+
+546
+00:29:11,010 --> 00:29:14,977
+Michael Jackson: Michael, at React Conf, kind of expressed the sentiment that I've felt as well,
+
+547
+00:29:14,977 --> 00:29:16,467
+Michael Jackson: and that Ryan has expressed to me as well,
+
+548
+00:29:16,467 --> 00:29:18,910
+Michael Jackson: which is like, oh, like,
+
+549
+00:29:19,070 --> 00:29:22,320
+Michael Jackson: I'm I'm I'm just not as excited as I used to be about it, you know?
+
+550
+00:29:22,320 --> 00:29:23,703
+Michael Jackson: Like, why haven't we gone further?
+
+551
+00:29:23,703 --> 00:29:26,190
+Michael Jackson: Why haven't we gone further than than we are now?
+
+552
+00:29:27,030 --> 00:29:29,520
+Michael Jackson: And, uh, I mean, how long have they been talking about Suspense now?
+
+553
+00:29:29,520 --> 00:29:32,202
+Michael Jackson: For over- has it been over half
+
+554
+00:29:32,202 --> 00:29:32,670
+chantastic: years? I think,
+
+555
+00:29:32,790 --> 00:29:33,840
+Michael Jackson: yeah, it's been a while, right?
+
+556
+00:29:33,840 --> 00:29:35,719
+Ryan Florence: I mean, we got, we got hints of it.
+
+557
+00:29:35,719 --> 00:29:38,480
+Ryan Florence: They were starting to work on it when we built React Router v4,
+
+558
+00:29:38,720 --> 00:29:40,522
+Ryan Florence: which is like forever ago. Yeah.
+
+559
+00:29:40,522 --> 00:29:40,776
+Michael Jackson: Yeah.
+
+560
+00:29:40,776 --> 00:29:41,210
+chantastic: Yeah.
+
+561
+00:29:41,720 --> 00:29:46,353
+Michael Jackson: And, and, and, and the- but the truth is it takes time for this,
+
+562
+00:29:46,390 --> 00:29:49,055
+Michael Jackson: for this stuff to pan out, you know. It takes time.
+
+563
+00:29:49,055 --> 00:29:54,600
+Michael Jackson: But, um, but I really feel like Suspense is a significant enough,
+
+564
+00:29:55,520 --> 00:29:58,922
+Michael Jackson: uh, shift away from how we've been doing things before.
+
+565
+00:29:58,922 --> 00:30:00,800
+Michael Jackson: Like Ryan said, we, we couldn't have done-
+
+566
+00:30:02,110 --> 00:30:03,820
+Michael Jackson: Remix really wouldn't even be that exciting,
+
+567
+00:30:04,760 --> 00:30:06,040
+Michael Jackson: you know, with it, without it.
+
+568
+00:30:06,130 --> 00:30:10,600
+Michael Jackson: Uh, yeah, so I, I really feel like It's like a new React.
+
+569
+00:30:10,650 --> 00:30:15,910
+Michael Jackson: It's like a React V- like hooks was like V2 and Suspense is like V3.
+
+570
+00:30:16,130 --> 00:30:19,310
+Michael Jackson: Um, it's, it's, it really is going to change things.
+
+571
+00:30:19,310 --> 00:30:22,350
+Michael Jackson: It's gonna change the way we think about how we write our apps and,
+
+572
+00:30:22,400 --> 00:30:25,634
+Michael Jackson: and just make these nice experiences.
+
+573
+00:30:25,634 --> 00:30:29,127
+Michael Jackson: I can't wait until it's polished and enough to, you know,
+
+574
+00:30:29,127 --> 00:30:31,838
+Michael Jackson: for real people to start shipping it in real apps and taking
+
+575
+00:30:31,838 --> 00:30:34,700
+Michael Jackson: advantage of it instead of being like this experimental thing.
+
+576
+00:30:35,020 --> 00:30:38,102
+Ryan Florence: Well, and a lot of it gets abstracted away in Remix too.
+
+577
+00:30:38,102 --> 00:30:39,618
+Ryan Florence: So it's not like you're gonna be like goofing
+
+578
+00:30:39,618 --> 00:30:41,171
+Ryan Florence: around with Suspense all the time in Remix.
+
+579
+00:30:41,171 --> 00:30:43,670
+Ryan Florence: It's like we use it to implement all this great stuff.
+
+580
+00:30:43,770 --> 00:30:46,704
+Ryan Florence: Now you just get to like, you just gotta say what your app should be,
+
+581
+00:30:46,704 --> 00:30:48,240
+Ryan Florence: where your data comes from, and like-
+
+582
+00:30:48,710 --> 00:30:50,018
+Michael Jackson: you just get the benefit from it.
+
+583
+00:30:50,018 --> 00:30:52,083
+Michael Jackson: You're gonna, you're gonna have a link and you're gonna say,
+
+584
+00:30:52,083 --> 00:30:54,870
+Michael Jackson: you know what, when I click on this link, uh,
+
+585
+00:30:54,870 --> 00:30:59,362
+Michael Jackson: I'm willing to wait, you know, 500 milliseconds for the, uh,
+
+586
+00:30:59,362 --> 00:31:02,550
+Michael Jackson: for the new stuff to resolve before we start the transition.
+
+587
+00:31:03,000 --> 00:31:07,450
+Michael Jackson: You know, I mean, having having that kind of an API at that, at that level,
+
+588
+00:31:07,450 --> 00:31:11,700
+Michael Jackson: that's the right spot where you want to meet the developer and say, hey, um,
+
+589
+00:31:11,920 --> 00:31:14,250
+Michael Jackson: you want to offer a little bit nicer experience
+
+590
+00:31:14,250 --> 00:31:15,980
+Michael Jackson: to your user here because you know that it's
+
+591
+00:31:15,980 --> 00:31:17,557
+Michael Jackson: gonna take some time to fetch the data or
+
+592
+00:31:17,557 --> 00:31:19,810
+Michael Jackson: whatever for the preload function for that route.
+
+593
+00:31:20,040 --> 00:31:23,793
+Michael Jackson: Like, if you can meet them right there, then that's the point where it becomes easy
+
+594
+00:31:23,793 --> 00:31:28,850
+Michael Jackson: for the developer to create a much cooler experience than they would have otherwise.
+
+595
+00:31:29,670 --> 00:31:33,351
+chantastic: Yeah. And I remember we talked about this a little bit in our episode, Michael.
+
+596
+00:31:33,351 --> 00:31:35,764
+chantastic: Um, I think it was 85, uh, maybe.
+
+597
+00:31:35,764 --> 00:31:38,931
+chantastic: So it was like about 10 weeks ago and where we talked
+
+598
+00:31:38,931 --> 00:31:42,800
+chantastic: about how you were really starting to come around to the,
+
+599
+00:31:42,800 --> 00:31:44,740
+chantastic: the language that Facebook's been using of,
+
+600
+00:31:44,880 --> 00:31:47,540
+chantastic: of, of realizing, yeah, like in React Router,
+
+601
+00:31:47,540 --> 00:31:51,165
+chantastic: we actually are able to let people use Suspense
+
+602
+00:31:51,165 --> 00:31:53,330
+chantastic: without having to personally use Suspense.
+
+603
+00:31:53,350 --> 00:31:55,780
+chantastic: Like as, as the React Router author,
+
+604
+00:31:55,780 --> 00:31:58,620
+chantastic: I'm able to like provide a better experience, use these APIs.
+
+605
+00:31:58,840 --> 00:32:02,170
+chantastic: And not have to expose really anything to to them.
+
+606
+00:32:02,690 --> 00:32:06,400
+chantastic: What does it look like to expose those configuration options to people?
+
+607
+00:32:06,420 --> 00:32:07,802
+chantastic: Like how long they're willing to wait for
+
+608
+00:32:07,802 --> 00:32:10,390
+chantastic: certain transitions and whatnot um in Remix?
+
+609
+00:32:10,960 --> 00:32:12,450
+Ryan Florence: Well, that specific question is rough.
+
+610
+00:32:13,360 --> 00:32:16,750
+Michael Jackson: Yeah, well, we're we're still working it out.
+
+611
+00:32:16,750 --> 00:32:19,410
+Michael Jackson: But like like one of the one of the things, you know,
+
+612
+00:32:19,410 --> 00:32:21,960
+Michael Jackson: that I just mentioned was like, you know, a link, right?
+
+613
+00:32:21,960 --> 00:32:25,720
+Michael Jackson: You might— and I don't know what the exact API is, right?
+
+614
+00:32:25,720 --> 00:32:27,687
+Michael Jackson: But you've got a link to a page which indicates,
+
+615
+00:32:27,687 --> 00:32:29,490
+Michael Jackson: okay, they can click here and they can navigate.
+
+616
+00:32:29,760 --> 00:32:32,030
+Michael Jackson: Or, or you've got our navigate function in v6.
+
+617
+00:32:32,030 --> 00:32:35,710
+Michael Jackson: We've got this hook called useNavigate, um, and,
+
+618
+00:32:35,710 --> 00:32:38,137
+Michael Jackson: and that's how you can programmatically navigate
+
+619
+00:32:38,137 --> 00:32:40,350
+Michael Jackson: when somebody submits a form or something like that.
+
+620
+00:32:40,720 --> 00:32:43,721
+Michael Jackson: Um, and you can say, uh, for example, you know,
+
+621
+00:32:43,721 --> 00:32:45,857
+Michael Jackson: how long you're willing to wait for that navigation,
+
+622
+00:32:45,857 --> 00:32:51,097
+Michael Jackson: or you can just, you know, configure it, um, um, up top and say, you know,
+
+623
+00:32:51,097 --> 00:32:53,030
+Michael Jackson: globally we're willing to wait, you know, on,
+
+624
+00:32:53,030 --> 00:32:56,508
+Michael Jackson: on in general we're willing to wait up to 3 seconds for data
+
+625
+00:32:56,508 --> 00:32:58,800
+Michael Jackson: to load or whatever before we actually start transitioning.
+
+626
+00:32:59,460 --> 00:33:01,870
+Michael Jackson: Um, there's another, there's another hook in v6
+
+627
+00:33:01,870 --> 00:33:05,779
+Michael Jackson: that we've got called useLocationPending, right?
+
+628
+00:33:05,779 --> 00:33:10,567
+Michael Jackson: So imagine you, um, imagine the timeout, uh, you know,
+
+629
+00:33:10,567 --> 00:33:13,000
+Michael Jackson: the timeout's over, we've transitioned to the new page.
+
+630
+00:33:13,310 --> 00:33:18,158
+Michael Jackson: Um, you can use that hook to say, um, you know, are, are we,
+
+631
+00:33:18,158 --> 00:33:21,694
+Michael Jackson: are we still waiting for the, for the location to change?
+
+632
+00:33:21,694 --> 00:33:24,930
+Michael Jackson: Like, are we still waiting for the data to load? Yes. Okay.
+
+633
+00:33:24,930 --> 00:33:27,902
+Michael Jackson: Well then we can, you know, show a spinner, right?
+
+634
+00:33:27,902 --> 00:33:31,378
+Michael Jackson: So, so instead of having these, like, you know, the, the, the,
+
+635
+00:33:31,378 --> 00:33:36,672
+Michael Jackson: the view that's showing the spinner, um, shouldn't really care, you know,
+
+636
+00:33:36,672 --> 00:33:42,169
+Michael Jackson: about like the, you know, the data, the loading state, or, or sorry, the,
+
+637
+00:33:42,169 --> 00:33:46,149
+Michael Jackson: the, um, you know, the specific state that you're loading from the server.
+
+638
+00:33:46,149 --> 00:33:49,265
+Michael Jackson: All it, all it cares about is, you know, all it needs is like this boolean,
+
+639
+00:33:49,265 --> 00:33:51,520
+Michael Jackson: like, should I show the spinner or not, basically.
+
+640
+00:33:51,760 --> 00:33:55,080
+Michael Jackson: And so we've got a couple of places for, for you to hook in there.
+
+641
+00:33:55,080 --> 00:33:59,370
+Michael Jackson: And, and so, you know, you can throw in a Suspense fallback,
+
+642
+00:33:59,940 --> 00:34:01,943
+Michael Jackson: um, component anywhere you want,
+
+643
+00:34:02,010 --> 00:34:05,667
+Michael Jackson: or you can use this hook anywhere you want to, you know, decide to, uh,
+
+644
+00:34:05,667 --> 00:34:08,100
+Michael Jackson: you know, whether or not you're gonna show some loading indicators.
+
+645
+00:34:08,610 --> 00:34:13,210
+Michael Jackson: Um, but it's, it's not like you're gonna have to be the one who's gonna say,
+
+646
+00:34:13,210 --> 00:34:18,010
+Michael Jackson: you know, useTransition, um, you know, startTransition, right?
+
+647
+00:34:18,010 --> 00:34:20,134
+Michael Jackson: You're, you're- that's not your job,
+
+648
+00:34:20,134 --> 00:34:23,670
+Michael Jackson: we can build that into the router and we can build that into Remix for you.
+
+649
+00:34:23,740 --> 00:34:27,399
+Ryan Florence: Yeah. So, um, I want to add to that a little bit.
+
+650
+00:34:27,399 --> 00:34:29,773
+Ryan Florence: Imagine this kind of user workflow, right?
+
+651
+00:34:29,773 --> 00:34:32,510
+Ryan Florence: I'm looking at a list and it's one of those master details,
+
+652
+00:34:32,510 --> 00:34:36,780
+Ryan Florence: a list on the left, the content is on the right, and you click on a user.
+
+653
+00:34:37,340 --> 00:34:39,830
+Ryan Florence: We might want to wait 2 seconds, right?
+
+654
+00:34:40,270 --> 00:34:40,670
+chantastic: Yeah.
+
+655
+00:34:40,670 --> 00:34:43,350
+Ryan Florence: Or maybe we want to wait 5 seconds for that data.
+
+656
+00:34:43,970 --> 00:34:48,680
+Ryan Florence: And if, uh, But but you don't want to just sit there with like a silent,
+
+657
+00:34:48,830 --> 00:34:52,280
+Ryan Florence: non-responsive app for those 5 seconds on the old screen.
+
+658
+00:34:52,870 --> 00:34:54,480
+Ryan Florence: Like if I if I click on that user,
+
+659
+00:34:54,480 --> 00:34:57,800
+Ryan Florence: I want I want some feedback that the app is thinking.
+
+660
+00:34:58,060 --> 00:34:58,492
+chantastic: Yeah.
+
+661
+00:34:58,492 --> 00:35:02,280
+Ryan Florence: And so, like Michael was talking about with the with the useLocationPending,
+
+662
+00:35:02,510 --> 00:35:04,492
+Ryan Florence: I can now say, okay, in my user list,
+
+663
+00:35:04,540 --> 00:35:09,340
+Ryan Florence: the link that you just clicked, uh I want to show a spinner inside of that link,
+
+664
+00:35:09,390 --> 00:35:11,750
+Ryan Florence: not the whole page, but just inside that link I clicked.
+
+665
+00:35:12,290 --> 00:35:14,401
+Ryan Florence: Just like indicate like, hey, I'm I'm thinking about this.
+
+666
+00:35:14,401 --> 00:35:17,950
+Ryan Florence: And maybe I'll just use CSS to delay that by like 500 milliseconds.
+
+667
+00:35:18,340 --> 00:35:20,990
+Ryan Florence: So I click the user link, 500 milliseconds go by.
+
+668
+00:35:21,280 --> 00:35:23,121
+Ryan Florence: Now I get a little spinner just on the user link,
+
+669
+00:35:23,121 --> 00:35:25,390
+Ryan Florence: but I'm still looking at the general page I was looking at before.
+
+670
+00:35:26,020 --> 00:35:28,110
+Ryan Florence: Now I get uh now I can kind of hang out for—
+
+671
+00:35:28,540 --> 00:35:30,683
+Ryan Florence: uh if it's been 2 seconds and all the data loads,
+
+672
+00:35:30,730 --> 00:35:33,190
+Ryan Florence: then boom, it transitions to the to the new screen.
+
+673
+00:35:33,660 --> 00:35:36,104
+Ryan Florence: But if it's been 5 seconds, which Michael was talking about,
+
+674
+00:35:36,104 --> 00:35:38,520
+Ryan Florence: we can like put on the link like link,
+
+675
+00:35:38,750 --> 00:35:41,830
+Ryan Florence: wait 5,000 milliseconds or whatever the API ends up being.
+
+676
+00:35:42,390 --> 00:35:45,320
+Ryan Florence: Um, now, instead of just a little spinner on our link,
+
+677
+00:35:45,690 --> 00:35:49,080
+Ryan Florence: we get like, um, we get like a big spinner for the whole app.
+
+678
+00:35:49,820 --> 00:35:51,700
+Ryan Florence: Or maybe there are two routes.
+
+679
+00:35:51,700 --> 00:35:53,080
+Ryan Florence: We got like some nested routes here.
+
+680
+00:35:53,440 --> 00:35:55,320
+Ryan Florence: And so what we're gonna do is we're gonna say, well, you know what,
+
+681
+00:35:55,440 --> 00:35:58,377
+Ryan Florence: we already have some data for the page and maybe it's the majority of the data,
+
+682
+00:35:58,377 --> 00:36:01,396
+Ryan Florence: but but maybe it's just the comments on this user
+
+683
+00:36:01,450 --> 00:36:03,400
+Ryan Florence: profile or something that we don't have yet.
+
+684
+00:36:04,040 --> 00:36:07,767
+Ryan Florence: And so, it makes sense to transition to that page and show the main content
+
+685
+00:36:07,767 --> 00:36:10,756
+Ryan Florence: while we throw a spinner up on the next page for the data we're waiting for.
+
+686
+00:36:10,770 --> 00:36:14,980
+Ryan Florence: So, so it's basically like saying, hey, wait 5,000 milliseconds for everything.
+
+687
+00:36:15,850 --> 00:36:19,002
+Ryan Florence: Um, but if it's been 5,000 and we've got some stuff,
+
+688
+00:36:19,002 --> 00:36:20,500
+Ryan Florence: let's show what we've got right now.
+
+689
+00:36:21,060 --> 00:36:23,220
+chantastic: Yeah, yeah, yeah. So, it sounds it sounds like you're not
+
+690
+00:36:23,370 --> 00:36:26,340
+chantastic: necessarily opting people out of using those APIs,
+
+691
+00:36:26,460 --> 00:36:29,150
+chantastic: but uh you're making it so that like this framework's
+
+692
+00:36:29,500 --> 00:36:31,340
+chantastic: making it so that you don't have to think about them.
+
+693
+00:36:31,460 --> 00:36:34,060
+chantastic: You can kind of just like run and gun, build your application,
+
+694
+00:36:34,123 --> 00:36:37,853
+chantastic: and then maybe like fine-tune those experiences as you need a little bit later.
+
+695
+00:36:37,853 --> 00:36:41,910
+Ryan Florence: Yeah, with the Suspense component, the SuspenseList component, you'll use those.
+
+696
+00:36:42,350 --> 00:36:44,303
+Ryan Florence: Um, you'll use locationPending.
+
+697
+00:36:44,303 --> 00:36:46,040
+Ryan Florence: So that's how you know to put the spinner up on the link.
+
+698
+00:36:46,680 --> 00:36:50,310
+Ryan Florence: Um, so, so we get to tell you like, hey, we are transitioning, but we haven't yet.
+
+699
+00:36:50,498 --> 00:36:51,870
+Ryan Florence: And so you can put spinners wherever you want.
+
+700
+00:36:52,080 --> 00:36:53,750
+Ryan Florence: And then the rest is just normal,
+
+701
+00:36:54,300 --> 00:36:56,740
+Ryan Florence: the Suspense component stuff and the composition there.
+
+702
+00:36:56,740 --> 00:36:59,730
+Ryan Florence: But what's cool is that we have these nested routes.
+
+703
+00:37:00,260 --> 00:37:05,386
+Ryan Florence: Um, and so that allows uh you to control more where spinners go up.
+
+704
+00:37:05,386 --> 00:37:07,930
+Ryan Florence: You could just have one big spinner on the whole app, or you can say,
+
+705
+00:37:07,930 --> 00:37:11,717
+Ryan Florence: you know what, for this layout, um, or this layout, let's put a spinner here.
+
+706
+00:37:11,717 --> 00:37:13,170
+Ryan Florence: So so you could see the main profile,
+
+707
+00:37:13,170 --> 00:37:15,010
+Ryan Florence: maybe while we're fetching the list, a spinner goes up,
+
+708
+00:37:15,360 --> 00:37:17,890
+Ryan Florence: or maybe the list will show up, but then we got a spinner on the profile
+
+709
+00:37:18,210 --> 00:37:20,382
+Ryan Florence: because those are those are our nested routes.
+
+710
+00:37:20,382 --> 00:37:21,981
+chantastic: Yeah, yeah, that sounds great.
+
+711
+00:37:21,981 --> 00:37:25,060
+chantastic: I I I always get really frustrated when people
+
+712
+00:37:25,180 --> 00:37:27,590
+chantastic: feel like they have to reinvent the world, right?
+
+713
+00:37:27,630 --> 00:37:29,346
+chantastic: To, you know, cause you're building this framework,
+
+714
+00:37:29,370 --> 00:37:30,900
+chantastic: there may be like a little bit of like a,
+
+715
+00:37:31,270 --> 00:37:35,450
+chantastic: a pull to like own the whole problem, like own all of the language, right?
+
+716
+00:37:35,730 --> 00:37:40,148
+chantastic: Um, but I, I appreciate when framework authors have the,
+
+717
+00:37:40,148 --> 00:37:43,940
+chantastic: the restraint to let things that are good enough just be the thing
+
+718
+00:37:43,940 --> 00:37:47,878
+chantastic: that's used and like allow like Google ability of that thing, right?
+
+719
+00:37:47,878 --> 00:37:51,189
+chantastic: Like you, you can now have like the whole world is like a
+
+720
+00:37:51,189 --> 00:37:55,040
+chantastic: resource for like how to like kind of move your Suspense and
+
+721
+00:37:55,040 --> 00:37:59,260
+chantastic: error boundaries around to like make make the UI exactly
+
+722
+00:37:59,260 --> 00:38:01,740
+chantastic: how you want it to be instead of just what you've written.
+
+723
+00:38:02,340 --> 00:38:04,648
+Ryan Florence: Yeah, and that's that's why we couldn't have done this without Suspense.
+
+724
+00:38:04,670 --> 00:38:05,858
+Ryan Florence: That's why we're so excited about it.
+
+725
+00:38:05,858 --> 00:38:08,890
+Ryan Florence: You mix you mix Suspense and the fallbacks with Suspense,
+
+726
+00:38:09,300 --> 00:38:11,660
+Ryan Florence: uh with the composition, with nested routes,
+
+727
+00:38:12,230 --> 00:38:14,520
+Ryan Florence: um and then that useLocationPending thing,
+
+728
+00:38:14,520 --> 00:38:17,894
+Ryan Florence: all all those pieces together are are gonna allow
+
+729
+00:38:17,894 --> 00:38:20,180
+Ryan Florence: us to create really great loading experiences.
+
+730
+00:38:20,840 --> 00:38:21,470
+chantastic: Yeah, yeah.
+
+731
+00:38:21,600 --> 00:38:25,400
+chantastic: Now, Michael, I wanted to go back to something that you had started talking about,
+
+732
+00:38:25,400 --> 00:38:28,820
+chantastic: but uh but I kind of cut you off to finish off this part of it.
+
+733
+00:38:28,910 --> 00:38:31,640
+chantastic: Um, I want to talk about the backends.
+
+734
+00:38:31,840 --> 00:38:34,584
+chantastic: And I feel like you're like such a good person to really
+
+735
+00:38:34,584 --> 00:38:36,160
+chantastic: like be thinking about this because you've spent—
+
+736
+00:38:36,390 --> 00:38:39,990
+chantastic: uh like is it 4 years now on unpkg?
+
+737
+00:38:40,117 --> 00:38:41,782
+Michael Jackson: I think we're closing in on 6. Closing
+
+738
+00:38:41,782 --> 00:38:43,240
+chantastic: in on 4. 6?
+
+739
+00:38:43,240 --> 00:38:44,400
+chantastic: No.
+
+740
+00:38:44,550 --> 00:38:46,000
+chantastic: Has it been that long?
+
+741
+00:38:46,620 --> 00:38:48,950
+Michael Jackson: Wait, no, no, no, no, no, no, no, sorry, we're coming up on 5.
+
+742
+00:38:49,170 --> 00:38:52,727
+Michael Jackson: You know, we're coming up on 5. It was, it was November 2015. We're coming up on 5.
+
+743
+00:38:52,727 --> 00:38:55,090
+chantastic: Oh my gosh, time is going too fast.
+
+744
+00:38:55,290 --> 00:38:58,642
+chantastic: Okay, yeah, um, so I'm really kind of curious, like, from your perspective,
+
+745
+00:38:58,642 --> 00:39:01,460
+chantastic: like, what you've been infusing from what you've learned,
+
+746
+00:39:01,540 --> 00:39:05,149
+chantastic: um, from unpkg, um, to really build out the kind
+
+747
+00:39:05,149 --> 00:39:08,740
+chantastic: of like backend connection pieces of, of Remix.
+
+748
+00:39:08,920 --> 00:39:11,010
+chantastic: You, you mentioned kind of having these,
+
+749
+00:39:11,010 --> 00:39:14,980
+chantastic: these pre-configured ways to build for platforms,
+
+750
+00:39:14,980 --> 00:39:17,035
+chantastic: you know, whether it be like a Lambda or,
+
+751
+00:39:17,035 --> 00:39:19,140
+chantastic: you know, Google Cloud Functions, et cetera.
+
+752
+00:39:19,420 --> 00:39:20,620
+Michael Jackson: Yeah, for sure. Yeah.
+
+753
+00:39:20,620 --> 00:39:25,800
+Michael Jackson: So, so there's one, there's one thing that I've been,
+
+754
+00:39:26,810 --> 00:39:29,300
+Michael Jackson: I've been kind of snarky about it, honestly.
+
+755
+00:39:29,610 --> 00:39:30,677
+Ryan Florence: I knew you were gonna go there.
+
+756
+00:39:30,919 --> 00:39:31,183
+chantastic: No, no.
+
+757
+00:39:31,183 --> 00:39:33,116
+Michael Jackson: On Twitter, I've been kind of snarky about it.
+
+758
+00:39:33,116 --> 00:39:37,468
+Michael Jackson: And I, thing is, I'm really not that snarky of a person.
+
+759
+00:39:37,560 --> 00:39:40,140
+Michael Jackson: Like I just, I'm, I'm a, I'm a nice guy.
+
+760
+00:39:40,140 --> 00:39:43,730
+Michael Jackson: So I just want people listening to the podcast to know that I'm you know,
+
+761
+00:39:43,735 --> 00:39:45,380
+Michael Jackson: I'm not that snarky really,
+
+762
+00:39:45,413 --> 00:39:51,180
+Michael Jackson: but we, we need to talk about HTTP caching because there is like,
+
+763
+00:39:51,540 --> 00:39:54,770
+Michael Jackson: there is some weird stuff going around.
+
+764
+00:39:54,870 --> 00:39:57,443
+Michael Jackson: And I'm like, I, I thought, I thought,
+
+765
+00:39:57,443 --> 00:39:59,800
+Michael Jackson: here we were, I thought this was a solved problem.
+
+766
+00:40:00,150 --> 00:40:06,740
+Michael Jackson: Like, you know, HTTP as a protocol is, um, it's a stateless protocol.
+
+767
+00:40:07,030 --> 00:40:10,630
+Michael Jackson: And so, you know, you don't, you don't have these you know,
+
+768
+00:40:11,080 --> 00:40:14,250
+Michael Jackson: live open connections, uh, to servers all the time.
+
+769
+00:40:14,250 --> 00:40:16,749
+Michael Jackson: Of course you have WebSockets now, but, but, you know,
+
+770
+00:40:16,749 --> 00:40:19,520
+Michael Jackson: typically you just- you make the request, you get the response, that's it.
+
+771
+00:40:20,300 --> 00:40:24,350
+Michael Jackson: And so, you know, we've gotten good- I mean, it's 30 years old now,
+
+772
+00:40:24,540 --> 00:40:28,757
+Michael Jackson: more than that, um, you know, we've gotten good at having,
+
+773
+00:40:28,757 --> 00:40:33,850
+Michael Jackson: you know, uh, proxies for HTTP and, and caching servers, you know,
+
+774
+00:40:33,850 --> 00:40:38,870
+Michael Jackson: middle servers and, and CDNs that, that manage caching, right?
+
+775
+00:40:38,870 --> 00:40:41,387
+Michael Jackson: And so there's some pretty- and that's what
+
+776
+00:40:41,387 --> 00:40:43,452
+Michael Jackson: helps make things really, really fast, right?
+
+777
+00:40:43,452 --> 00:40:48,347
+Michael Jackson: So even if you have an origin server that's located in Des Moines, Iowa, you know,
+
+778
+00:40:48,347 --> 00:40:50,960
+Michael Jackson: somebody browsing your site in, you know,
+
+779
+00:40:50,960 --> 00:40:56,020
+Michael Jackson: Jakarta can actually load your site pretty quickly because you're,
+
+780
+00:40:56,320 --> 00:41:00,620
+Michael Jackson: you know, you put your origin server behind a CDN like Cloudflare or something,
+
+781
+00:41:00,620 --> 00:41:05,620
+Michael Jackson: and they have, uh, you know, they have 166 data centers all over the world, right?
+
+782
+00:41:05,700 --> 00:41:08,535
+Michael Jackson: And, and it's something that we've been doing for years now, right?
+
+783
+00:41:08,535 --> 00:41:13,942
+Michael Jackson: Akamai, uh CloudFront, uh from, from Amazon, uh Cloudflare,
+
+784
+00:41:13,942 --> 00:41:16,615
+Michael Jackson: obviously, they're, they're, you know, uh Fastly.
+
+785
+00:41:16,615 --> 00:41:18,790
+Michael Jackson: There are lots and lots of different CDNs, and,
+
+786
+00:41:18,790 --> 00:41:25,070
+Michael Jackson: and anybody who's building a large, uh, uh website, enterprise-scale website,
+
+787
+00:41:25,300 --> 00:41:28,410
+Michael Jackson: uh is familiar with this and is using this technique
+
+788
+00:41:28,450 --> 00:41:31,460
+Michael Jackson: to optimize delivery of their sites around the world.
+
+789
+00:41:32,200 --> 00:41:36,492
+Michael Jackson: And so that's something that I had to learn, um,
+
+790
+00:41:36,492 --> 00:41:38,790
+Michael Jackson: you know, from experience when I was building unpkg.
+
+791
+00:41:38,790 --> 00:41:41,102
+Michael Jackson: Um, unpkg, for anybody who's not familiar,
+
+792
+00:41:41,102 --> 00:41:44,716
+Michael Jackson: is a reverse proxy for, uh, files that are on npm.
+
+793
+00:41:44,716 --> 00:41:47,920
+Michael Jackson: So, uh, anything that somebody publishes to npm,
+
+794
+00:41:48,120 --> 00:41:50,700
+Michael Jackson: you can get it over HTTP, and that's basically it.
+
+795
+00:41:51,570 --> 00:41:55,911
+Michael Jackson: Um, and when I first started unpkg, it was, it was a Heroku app, you know,
+
+796
+00:41:55,911 --> 00:42:00,530
+Michael Jackson: it's just this app running on Heroku and who knows where uh data center,
+
+797
+00:42:00,990 --> 00:42:03,770
+Michael Jackson: um, on a, on a dyno, whatever that is.
+
+798
+00:42:04,500 --> 00:42:04,924
+Ryan Florence: Um,
+
+799
+00:42:04,924 --> 00:42:05,361
+Michael Jackson: and,
+
+800
+00:42:05,361 --> 00:42:07,397
+Ryan Florence: uh, is that a new TypeScript?
+
+801
+00:42:07,397 --> 00:42:08,260
+chantastic: Yeah.
+
+802
+00:42:09,030 --> 00:42:11,413
+Michael Jackson: Oh yeah, right, Dino, dyno.
+
+803
+00:42:11,413 --> 00:42:13,460
+Michael Jackson: Oh, that's- I mix them up. I don't know.
+
+804
+00:42:14,430 --> 00:42:18,680
+Michael Jackson: Um, so, so anyways, this is this little app running on this little dyno somewhere,
+
+805
+00:42:18,960 --> 00:42:21,793
+Michael Jackson: and it's serving, you know, millions of people all over the world.
+
+806
+00:42:21,793 --> 00:42:23,650
+Michael Jackson: Well, how's it doing that? Gee, I wonder.
+
+807
+00:42:24,060 --> 00:42:26,450
+Michael Jackson: Um, it's sitting behind a CDN, right?
+
+808
+00:42:26,450 --> 00:42:29,687
+Michael Jackson: And it, and it, and it issues these really aggressive caching headers.
+
+809
+00:42:29,687 --> 00:42:32,460
+Michael Jackson: So for example, you know, if you request,
+
+810
+00:42:32,740 --> 00:42:37,320
+Michael Jackson: uh, react-16.8.0/index.js,
+
+811
+00:42:38,050 --> 00:42:41,170
+Michael Jackson: um, we can, you know, unpkg can know, okay, that file is,
+
+812
+00:42:41,320 --> 00:42:44,270
+Michael Jackson: is pretty much never going to change because once you publish a package to npm,
+
+813
+00:42:44,270 --> 00:42:45,990
+Michael Jackson: the contents of that package never change.
+
+814
+00:42:45,990 --> 00:42:49,760
+Michael Jackson: You can't overwrite a previously published version for obvious reasons.
+
+815
+00:42:50,390 --> 00:42:55,070
+Michael Jackson: Um, and so we're just gonna say that file is good to be cached for a year or more.
+
+816
+00:42:55,780 --> 00:42:59,247
+Michael Jackson: Um, never, never gonna, you know, if once you get this file,
+
+817
+00:42:59,247 --> 00:43:01,006
+Michael Jackson: you can keep it for as long as you want. And
+
+818
+00:43:01,006 --> 00:43:03,456
+Ryan Florence: here's the limit, right, with HTTP caching. That's why.
+
+819
+00:43:03,456 --> 00:43:04,593
+Michael Jackson: Yeah, yeah, yeah. It's
+
+820
+00:43:04,800 --> 00:43:05,770
+Ryan Florence: the only way to say forever.
+
+821
+00:43:06,330 --> 00:43:09,900
+Michael Jackson: And so it gets, so it gets, you know, cached in data centers all over the world.
+
+822
+00:43:09,900 --> 00:43:15,430
+Michael Jackson: And then, uh, pretty soon requests for that asset stop hitting the origin server.
+
+823
+00:43:15,670 --> 00:43:19,262
+Michael Jackson: They just stop. They just don't hit the origin server anymore because
+
+824
+00:43:19,262 --> 00:43:21,320
+Michael Jackson: they're cached in all the data centers around the world.
+
+825
+00:43:21,320 --> 00:43:23,934
+Michael Jackson: And so, um, so I've worked on this for quite a while in
+
+826
+00:43:23,934 --> 00:43:26,876
+Michael Jackson: unpkg. unpkg actually has a
+
+827
+00:43:26,876 --> 00:43:31,350
+Michael Jackson: 99+ percent cache hit rate.
+
+828
+00:43:31,790 --> 00:43:35,735
+Michael Jackson: That means, yeah, obviously the vast majority of
+
+829
+00:43:35,735 --> 00:43:37,740
+Michael Jackson: the time that you're hitting unpkg for a file,
+
+830
+00:43:38,100 --> 00:43:40,637
+Michael Jackson: you are getting it from one of the 166 data
+
+831
+00:43:40,637 --> 00:43:42,590
+Michael Jackson: centers spread out around the world, right?
+
+832
+00:43:42,980 --> 00:43:46,760
+Michael Jackson: And so there's, you know, so, so HTTP caching, it works well.
+
+833
+00:43:47,760 --> 00:43:51,730
+Michael Jackson: Um, and, and there's been kind of like this movement,
+
+834
+00:43:51,790 --> 00:43:56,267
+Michael Jackson: I feel like, um, even among people who are like very,
+
+835
+00:43:56,267 --> 00:44:00,830
+Michael Jackson: very with it uh in the web community to say,
+
+836
+00:44:01,330 --> 00:44:03,977
+Michael Jackson: um, everything needs to be static, right?
+
+837
+00:44:03,977 --> 00:44:04,980
+Michael Jackson: Everything must be static.
+
+838
+00:44:05,030 --> 00:44:09,850
+Michael Jackson: Everything must be HTML, CSS, JavaScript, static, pre-generate as much as you can.
+
+839
+00:44:10,500 --> 00:44:13,350
+Michael Jackson: Um, and, and that's nice and that's good, but,
+
+840
+00:44:13,750 --> 00:44:18,175
+Michael Jackson: but you lose the ability then to vary the
+
+841
+00:44:18,175 --> 00:44:20,610
+Michael Jackson: response based on who's doing the requesting.
+
+842
+00:44:21,360 --> 00:44:24,495
+Michael Jackson: Right, so, you know, again, these- anybody who's building
+
+843
+00:44:24,495 --> 00:44:30,100
+Michael Jackson: large websites nowadays has a, a login, has a user login,
+
+844
+00:44:30,100 --> 00:44:32,560
+Michael Jackson: and those users have different things that they can
+
+845
+00:44:32,560 --> 00:44:34,670
+Michael Jackson: see based on who they are, different permissions.
+
+846
+00:44:36,190 --> 00:44:40,902
+Michael Jackson: And so if, if you're pre-generating this HTML page and you're
+
+847
+00:44:40,902 --> 00:44:45,042
+Michael Jackson: supposed to serve that exact same HTML page to, you know, hundreds,
+
+848
+00:44:45,042 --> 00:44:49,440
+Michael Jackson: potentially thousands, hundreds of thousands of different users, um,
+
+849
+00:44:49,500 --> 00:44:54,230
+Michael Jackson: you can't really include any unique identifying information in that HTML page.
+
+850
+00:44:54,580 --> 00:44:57,570
+Michael Jackson: And, and excuse me for explaining it like you're all 5,
+
+851
+00:44:57,570 --> 00:45:01,579
+Michael Jackson: but this is like, this is basic like stuff, right?
+
+852
+00:45:01,579 --> 00:45:03,800
+Michael Jackson: This is basic HTTP HTML stuff.
+
+853
+00:45:04,150 --> 00:45:08,279
+Michael Jackson: So what you end up doing is in the pre-generation of that HTML page,
+
+854
+00:45:08,279 --> 00:45:11,140
+Michael Jackson: you can't include any personally identifying information.
+
+855
+00:45:11,520 --> 00:45:13,903
+Michael Jackson: Um, and so it ends up being kind of more or less like
+
+856
+00:45:13,903 --> 00:45:15,600
+Michael Jackson: what we were talking about earlier, like a shell.
+
+857
+00:45:15,770 --> 00:45:19,202
+Michael Jackson: Maybe you've got like the nav in there, you've got like your footer or whatever.
+
+858
+00:45:19,202 --> 00:45:19,400
+Michael Jackson: It's
+
+859
+00:45:19,450 --> 00:45:20,640
+chantastic: just a template, basically.
+
+860
+00:45:20,950 --> 00:45:24,820
+Michael Jackson: Yeah, exactly. It's just a template, just an HTML document that's not really useful.
+
+861
+00:45:24,990 --> 00:45:27,229
+Michael Jackson: And then so so you can pre-generate that,
+
+862
+00:45:27,229 --> 00:45:29,469
+Michael Jackson: but then anything that's actually useful for
+
+863
+00:45:29,469 --> 00:45:31,700
+Michael Jackson: that user when they load that HTML page,
+
+864
+00:45:31,990 --> 00:45:35,790
+Michael Jackson: uh they're gonna have to load that in in another request, right?
+
+865
+00:45:36,620 --> 00:45:40,320
+Michael Jackson: And uh and and and so it's this it's this, you know,
+
+866
+00:45:40,320 --> 00:45:44,656
+Michael Jackson: this kind of like back and forth right now, I feel like,
+
+867
+00:45:44,656 --> 00:45:50,350
+Michael Jackson: in the, in the React framework space between static site generators and,
+
+868
+00:45:50,350 --> 00:45:53,150
+Michael Jackson: and sites that are full-on server rendered.
+
+869
+00:45:53,770 --> 00:45:58,047
+Michael Jackson: Um, and, and Ryan and I are, are kind of of the, of the opinion that,
+
+870
+00:45:58,110 --> 00:46:02,730
+Michael Jackson: you know, as long as you've got your app behind a CDN anyway,
+
+871
+00:46:03,370 --> 00:46:05,670
+Michael Jackson: um, you can just server render the thing,
+
+872
+00:46:05,670 --> 00:46:11,380
+Michael Jackson: which means you get all the flexibility of, um, of a server-rendered app, right?
+
+873
+00:46:11,380 --> 00:46:13,725
+Michael Jackson: You don't have to like jump through the holes or jump through the
+
+874
+00:46:13,725 --> 00:46:16,920
+Michael Jackson: hoops that you have to in order to try and pre-generate things.
+
+875
+00:46:17,390 --> 00:46:19,910
+Michael Jackson: Um, so your build time is, is zero.
+
+876
+00:46:20,200 --> 00:46:23,480
+Michael Jackson: Uh, it's, well, I mean, you have to build to build your bundles, but like,
+
+877
+00:46:23,661 --> 00:46:26,117
+Michael Jackson: you don't, you're not like pre-generating a whole bunch of HTML pages.
+
+878
+00:46:26,117 --> 00:46:27,474
+Michael Jackson: So it's, so it's a lot lower, right?
+
+879
+00:46:27,474 --> 00:46:32,280
+Michael Jackson: We don't need like, we don't need like a, a server farm to like build your,
+
+880
+00:46:32,830 --> 00:46:35,840
+Michael Jackson: you know, thousand, hundreds of thousands of static HTML pages.
+
+881
+00:46:36,770 --> 00:46:41,070
+Michael Jackson: Um, and, and, and you increase your flexibility and you're
+
+882
+00:46:41,070 --> 00:46:44,610
+Michael Jackson: not slow because you set the right caching headers and,
+
+883
+00:46:44,610 --> 00:46:46,930
+Michael Jackson: and your page serves just as quickly.
+
+884
+00:46:46,930 --> 00:46:50,427
+Michael Jackson: I mean, the truth is, even if you are using a static site generator,
+
+885
+00:46:50,427 --> 00:46:55,940
+Michael Jackson: you're putting it behind a CDN like CloudFront or Cloudflare or whatever.
+
+886
+00:46:56,350 --> 00:47:00,730
+Michael Jackson: Um, and, and so as far as your statically generated app,
+
+887
+00:47:01,160 --> 00:47:05,583
+Michael Jackson: which has a shell of an HTML file and my statically gen- or
+
+888
+00:47:05,583 --> 00:47:10,470
+Michael Jackson: my server-rendered app that has a full-on HTML file with a,
+
+889
+00:47:10,470 --> 00:47:15,970
+Michael Jackson: with a Vary header that's based on, you know, that user ID, that session ID.
+
+890
+00:47:16,450 --> 00:47:21,630
+Michael Jackson: Um, you know, what basically what that means is I can serve a full HTML page,
+
+891
+00:47:22,250 --> 00:47:25,238
+Michael Jackson: and, and the only time I suffer, uh,
+
+892
+00:47:25,238 --> 00:47:30,240
+Michael Jackson: any sort of penalty is on the very first request uh when I go
+
+893
+00:47:30,240 --> 00:47:33,080
+Michael Jackson: back to the origin server to actually generate the HTML page.
+
+894
+00:47:33,550 --> 00:47:37,194
+Michael Jackson: Um every other request is, is, is just as fast, right?
+
+895
+00:47:37,194 --> 00:47:42,756
+Michael Jackson: Assuming we're both using the same CDN, um, and, and, and, and we're not, you know,
+
+896
+00:47:42,756 --> 00:47:47,210
+Michael Jackson: forcing the user to, to make additional requests for the data once the page loads.
+
+897
+00:47:47,290 --> 00:47:49,961
+Michael Jackson: And so this is, this is actually one of the,
+
+898
+00:47:50,010 --> 00:47:53,013
+Michael Jackson: one of the, uh, kind of really cool things, um,
+
+899
+00:47:53,013 --> 00:47:57,333
+Michael Jackson: that we're doing with Remix is Um, Remix will- we,
+
+900
+00:47:57,333 --> 00:47:58,760
+Michael Jackson: so we've talked about server rendering.
+
+901
+00:47:59,290 --> 00:48:03,590
+Michael Jackson: Remix will actually server render your app, uh, in development too,
+
+902
+00:48:04,560 --> 00:48:07,979
+Michael Jackson: which is, which is kind of a tricky, kind of a tricky thing to do.
+
+903
+00:48:07,979 --> 00:48:10,140
+Michael Jackson: So it'll server render it in production,
+
+904
+00:48:10,140 --> 00:48:12,162
+Michael Jackson: but it'll server render it in development too,
+
+905
+00:48:12,162 --> 00:48:15,100
+Michael Jackson: so that you can see at any point when you're developing in Remix,
+
+906
+00:48:15,100 --> 00:48:17,290
+Michael Jackson: you can click the refresh button and you can
+
+907
+00:48:17,290 --> 00:48:20,590
+Michael Jackson: see exactly what the server will send, uh,
+
+908
+00:48:20,650 --> 00:48:23,190
+Michael Jackson: to, to, you know, to the browser if,
+
+909
+00:48:23,410 --> 00:48:26,487
+Michael Jackson: if the user was to land on that specific, uh, page.
+
+910
+00:48:26,487 --> 00:48:28,180
+Michael Jackson: And the whole thing is gonna be server rendered.
+
+911
+00:48:29,100 --> 00:48:32,590
+Michael Jackson: Um, and, and so we're, we're pretty confident that
+
+912
+00:48:32,860 --> 00:48:36,430
+Michael Jackson: this is the way to go just because of, uh, well,
+
+913
+00:48:36,430 --> 00:48:38,570
+Michael Jackson: just because of all the experience that we've had with,
+
+914
+00:48:38,981 --> 00:48:43,742
+Michael Jackson: you know, serving large-scale, uh, server-rendered apps.
+
+915
+00:48:43,742 --> 00:48:46,503
+Michael Jackson: I mean, it's, it's, it's a model that's been around, like I said,
+
+916
+00:48:46,503 --> 00:48:49,271
+Michael Jackson: kind of at the beginning, like we're taking ideas from Rails,
+
+917
+00:48:49,271 --> 00:48:51,040
+Michael Jackson: we're taking ideas from PHP.
+
+918
+00:48:51,610 --> 00:48:53,281
+Michael Jackson: These are not new ideas, you know.
+
+919
+00:48:53,281 --> 00:49:00,180
+Michael Jackson: The ideas behind HTTP caching are not new ideas, um, and they're very, very robust.
+
+920
+00:49:00,450 --> 00:49:04,001
+Michael Jackson: And, and, and they've, you know, it's what we've built on up to this point.
+
+921
+00:49:04,001 --> 00:49:08,380
+Michael Jackson: So, um, we're, we're very confident that we can get, you know,
+
+922
+00:49:08,450 --> 00:49:13,550
+Michael Jackson: really great performance out of these Remix apps, but then also, um,
+
+923
+00:49:14,010 --> 00:49:19,447
+Michael Jackson: also preserve the flexibility that you get when you need to do things, you know,
+
+924
+00:49:19,447 --> 00:49:23,350
+Michael Jackson: at runtime because you need session data in order to generate the page.
+
+925
+00:49:23,530 --> 00:49:26,780
+Ryan Florence: And so, so what this means in like a practical perspective,
+
+926
+00:49:26,860 --> 00:49:30,309
+Ryan Florence: uh, like a, like a, like an example, um,
+
+927
+00:49:30,309 --> 00:49:34,970
+Ryan Florence: imagine instead of having 3,000 Markdown files
+
+928
+00:49:35,740 --> 00:49:37,207
+Ryan Florence: that when you go to publish your website,
+
+929
+00:49:37,207 --> 00:49:40,630
+Ryan Florence: you've gotta build the HTML for all 3,000 of those Markdown files.
+
+930
+00:49:40,860 --> 00:49:43,177
+Ryan Florence: And if you have a successful content site,
+
+931
+00:49:43,177 --> 00:49:47,447
+Ryan Florence: you're a newspaper or something, you're gonna have a lot of of data.
+
+932
+00:49:47,447 --> 00:49:49,052
+Ryan Florence: And so instead of having all those Markdown files,
+
+933
+00:49:49,052 --> 00:49:52,450
+Ryan Florence: you got to build all of them um in order to ship the page.
+
+934
+00:49:52,551 --> 00:49:57,379
+Ryan Florence: Imagine all that Markdown just lives in a database, uh you know, like WordPress. Um
+
+935
+00:49:57,379 --> 00:50:00,031
+Michael Jackson: these are revolutionary ideas here.
+
+936
+00:50:00,031 --> 00:50:02,030
+Ryan Florence: It doesn't need to be code or a file.
+
+937
+00:50:02,030 --> 00:50:03,340
+Ryan Florence: It can live in a database.
+
+938
+00:50:03,405 --> 00:50:03,896
+chantastic: Yeah.
+
+939
+00:50:03,896 --> 00:50:09,890
+Ryan Florence: And so now you don't have to deploy your whole website in order to add a new page,
+
+940
+00:50:10,280 --> 00:50:12,370
+Ryan Florence: all you have to do is add a record to your database.
+
+941
+00:50:12,920 --> 00:50:15,388
+Ryan Florence: And then when someone hits that URL- I mean, again,
+
+942
+00:50:15,388 --> 00:50:18,075
+Ryan Florence: this is like- I'm explaining this like it's this cool,
+
+943
+00:50:18,075 --> 00:50:20,707
+Ryan Florence: amazing idea, but this is how websites work.
+
+944
+00:50:20,760 --> 00:50:23,893
+Ryan Florence: And like, this is how the web has always worked.
+
+945
+00:50:23,893 --> 00:50:28,943
+Ryan Florence: Someone hits the URL, uh Remix has these loaders that only run on the server.
+
+946
+00:50:28,943 --> 00:50:30,420
+Ryan Florence: It's gonna go to your database.
+
+947
+00:50:30,570 --> 00:50:32,106
+Ryan Florence: Uh you get to do this part yourself.
+
+948
+00:50:32,106 --> 00:50:33,650
+Ryan Florence: Go to your database, pull down your markdown,
+
+949
+00:50:34,110 --> 00:50:39,300
+Ryan Florence: bring in um Remark or whatever you want to use in uh in in Node,
+
+950
+00:50:40,070 --> 00:50:45,480
+Ryan Florence: convert the thing to HTML, send that HTML uh down to the React app,
+
+951
+00:50:45,520 --> 00:50:48,120
+Ryan Florence: and then uh set the innerHTML of a div.
+
+952
+00:50:48,360 --> 00:50:50,980
+Ryan Florence: And now you've got your like you've got your Markdown post,
+
+953
+00:50:51,470 --> 00:50:53,810
+Ryan Florence: um and then mix that with what Michael's talking about.
+
+954
+00:50:54,200 --> 00:50:57,884
+Ryan Florence: And if it's all static there, it doesn't vary on the user ID. Um
+
+955
+00:50:57,884 --> 00:51:02,440
+Michael Jackson: so and and you didn't install any plugins to do that either, right?
+
+956
+00:51:02,860 --> 00:51:03,744
+Ryan Florence: Yeah, yeah, there was no-
+
+957
+00:51:03,744 --> 00:51:08,010
+Michael Jackson: there was no like Remix whatever Firebase plug, like, you know.
+
+958
+00:51:08,420 --> 00:51:11,790
+Ryan Florence: Yeah, you got to just copy and paste this markdown, um,
+
+959
+00:51:11,800 --> 00:51:14,734
+Ryan Florence: or you could just use GitHub's markdown API and send the
+
+960
+00:51:14,734 --> 00:51:17,260
+Ryan Florence: markdown to them and they'll give you a response too.
+
+961
+00:51:17,260 --> 00:51:21,630
+Ryan Florence: Um, anyway, so you just send that text down and now the- if it's truly static,
+
+962
+00:51:22,350 --> 00:51:24,490
+Ryan Florence: um, you don't have a Vary header.
+
+963
+00:51:25,070 --> 00:51:27,757
+Ryan Florence: And so the CDN, after the first person goes
+
+964
+00:51:27,757 --> 00:51:29,240
+Ryan Florence: to that page- and that could be you, right?
+
+965
+00:51:29,240 --> 00:51:32,240
+Ryan Florence: You just published it, now you go hit reload before you tweet it out.
+
+966
+00:51:32,810 --> 00:51:34,140
+Ryan Florence: Now the thing is cached.
+
+967
+00:51:34,870 --> 00:51:36,340
+Ryan Florence: You don't redeploy your website.
+
+968
+00:51:36,340 --> 00:51:37,410
+Ryan Florence: You don't go through a build.
+
+969
+00:51:37,410 --> 00:51:38,740
+Ryan Florence: You don't do any of that stuff.
+
+970
+00:51:38,950 --> 00:51:42,940
+Ryan Florence: Your function gets called one time and then it's cached through HTTP.
+
+971
+00:51:42,940 --> 00:51:44,234
+Ryan Florence: The very the very same.
+
+972
+00:51:44,234 --> 00:51:47,425
+Ryan Florence: If it's if it was a flat file behind the cache or it was something
+
+973
+00:51:47,425 --> 00:51:50,660
+Ryan Florence: that got generated from an HTTP request in the first place,
+
+974
+00:51:50,970 --> 00:51:53,080
+Ryan Florence: everyone else who gets it from the cache, it's the same.
+
+975
+00:51:53,450 --> 00:51:54,500
+chantastic: Well, I'm kind of curious.
+
+976
+00:51:54,710 --> 00:51:58,810
+chantastic: So so where does this put like uh headless CMSs, right?
+
+977
+00:51:58,860 --> 00:52:02,040
+chantastic: Because there's this whole move right now kind of
+
+978
+00:52:02,690 --> 00:52:06,087
+chantastic: to back- like to create backends for things like,
+
+979
+00:52:06,087 --> 00:52:08,070
+chantastic: you know, Next.js and Gatsby and whatnot.
+
+980
+00:52:08,310 --> 00:52:11,614
+chantastic: And and the whole thing is like you put your content up there and then, you know,
+
+981
+00:52:11,614 --> 00:52:14,590
+chantastic: there's some type of webhook that like when you put a new post,
+
+982
+00:52:14,649 --> 00:52:17,930
+chantastic: now it's gonna rebuild your entire site and like redeploy it and whatnot.
+
+983
+00:52:18,250 --> 00:52:20,908
+chantastic: Like is there still like room for that?
+
+984
+00:52:20,930 --> 00:52:22,910
+chantastic: Or are we gonna like move back to like like
+
+985
+00:52:23,190 --> 00:52:25,360
+chantastic: Now you put all your stuff in like Postgres.
+
+986
+00:52:25,850 --> 00:52:29,455
+Ryan Florence: Um, I mean, you either, you either cache it to a file and then put it
+
+987
+00:52:29,455 --> 00:52:33,360
+Ryan Florence: on a CDN or you generate it once on your server and put it on a CDN.
+
+988
+00:52:33,600 --> 00:52:36,081
+Ryan Florence: Uh, but, but I, I wanna actually take a step back and say,
+
+989
+00:52:36,180 --> 00:52:36,400
+chantastic: yeah,
+
+990
+00:52:36,710 --> 00:52:39,140
+Ryan Florence: this is not our target market with Remix either.
+
+991
+00:52:39,640 --> 00:52:41,902
+Ryan Florence: This is just us talking about how it works. Like, totally.
+
+992
+00:52:41,902 --> 00:52:42,120
+chantastic: Yeah.
+
+993
+00:52:42,120 --> 00:52:45,150
+Ryan Florence: Like, uh, we, we want people to build with Remix.
+
+994
+00:52:45,150 --> 00:52:46,577
+Ryan Florence: I'm sure they can build something like this.
+
+995
+00:52:46,577 --> 00:52:48,800
+Ryan Florence: You could, you could totally have a CMS backend.
+
+996
+00:52:49,160 --> 00:52:50,497
+Ryan Florence: And you just talk to the database in your
+
+997
+00:52:50,497 --> 00:52:52,890
+Ryan Florence: loaders and Remix and generate whatever markup-
+
+998
+00:52:52,890 --> 00:52:55,245
+Michael Jackson: generate your blog or whatever. Yeah. Yeah.
+
+999
+00:52:55,245 --> 00:52:59,213
+Ryan Florence: And that like that that will work and it will be great in Remix. Yeah.
+
+1000
+00:52:59,213 --> 00:53:02,205
+Ryan Florence: Uh but, but really what we are thinking more about is the kinds
+
+1001
+00:53:02,205 --> 00:53:05,040
+Ryan Florence: of stuff that we built throughout our careers in web development.
+
+1002
+00:53:05,440 --> 00:53:06,050
+chantastic: Yeah. Um,
+
+1003
+00:53:06,520 --> 00:53:08,370
+Ryan Florence: I worked on a learning management system.
+
+1004
+00:53:08,710 --> 00:53:09,730
+Ryan Florence: Uh it was a Rails app.
+
+1005
+00:53:09,790 --> 00:53:10,850
+Ryan Florence: You do rake routes.
+
+1006
+00:53:11,300 --> 00:53:12,930
+Ryan Florence: There were 2,500 routes.
+
+1007
+00:53:13,800 --> 00:53:16,770
+Ryan Florence: Um, that's a, that's a lot of, it's a lot of UI.
+
+1008
+00:53:16,960 --> 00:53:19,410
+Ryan Florence: Um, everything was behind login pretty much.
+
+1009
+00:53:19,410 --> 00:53:22,170
+Ryan Florence: Some stuff was public, but if you were logged in, it was a little bit different.
+
+1010
+00:53:22,720 --> 00:53:28,970
+Ryan Florence: Um, lots of admin panels, dashboards, um, lots of user-generated content.
+
+1011
+00:53:29,170 --> 00:53:33,286
+Ryan Florence: Um, you know, so, so like that's, that's what we're thinking about.
+
+1012
+00:53:33,286 --> 00:53:36,170
+Ryan Florence: We're not thinking about making a blog or a newspaper website.
+
+1013
+00:53:36,600 --> 00:53:40,330
+Ryan Florence: We are, we are thinking about building, um, uh,
+
+1014
+00:53:40,720 --> 00:53:46,690
+Ryan Florence: a Zillow or a learning management or a Netflix or a Twitter.com or a Twitter.
+
+1015
+00:53:47,000 --> 00:53:49,600
+Michael Jackson: Yeah, which is where I, I worked.
+
+1016
+00:53:49,620 --> 00:53:53,010
+Ryan Florence: A, a sports, a sports team management, a Little League,
+
+1017
+00:53:53,350 --> 00:53:57,770
+Ryan Florence: a Little League admin panel so parents can log in and see when the kid's game is.
+
+1018
+00:53:57,770 --> 00:53:59,756
+Ryan Florence: Totally, you know, totally.
+
+1019
+00:53:59,756 --> 00:54:00,990
+Ryan Florence: Yeah, it's that kind of stuff.
+
+1020
+00:54:00,990 --> 00:54:04,252
+Ryan Florence: And we want to have all those benefits of server rendering and,
+
+1021
+00:54:04,252 --> 00:54:06,160
+Ryan Florence: and caching and all that kind of stuff.
+
+1022
+00:54:06,230 --> 00:54:09,291
+Ryan Florence: But, uh, yeah, we just- yeah, we're, we're,
+
+1023
+00:54:09,940 --> 00:54:12,417
+Ryan Florence: we're not worrying so much about the static generation stuff.
+
+1024
+00:54:12,417 --> 00:54:14,010
+Ryan Florence: Of course, we're thinking about the apps that we've built.
+
+1025
+00:54:14,540 --> 00:54:15,761
+chantastic: So that brings up an interesting point.
+
+1026
+00:54:15,761 --> 00:54:18,034
+chantastic: So I I know that in React Router v6,
+
+1027
+00:54:18,034 --> 00:54:20,758
+chantastic: you've you've done a ton of work to really like
+
+1028
+00:54:20,758 --> 00:54:24,530
+chantastic: double down on the dynamism of of React Router.
+
+1029
+00:54:24,570 --> 00:54:29,158
+chantastic: Um and you've added some APIs to be able to like leverage the file
+
+1030
+00:54:29,158 --> 00:54:33,600
+chantastic: system to kind of build your architect your application, right?
+
+1031
+00:54:33,720 --> 00:54:37,620
+chantastic: Can you tell me about how those things are kind of coming together to like
+
+1032
+00:54:37,660 --> 00:54:42,140
+chantastic: inform Remix and inform the way that you'll build applications with Remix?
+
+1033
+00:54:42,520 --> 00:54:46,675
+Michael Jackson: Yeah, yeah, sorry if, uh, I feel like I jumped in front of Ryan.
+
+1034
+00:54:46,690 --> 00:54:49,562
+Ryan Florence: No, no, go. I, I finished. It's your turn. Tag.
+
+1035
+00:54:49,562 --> 00:54:51,010
+Michael Jackson: Oh, it's my turn. Tag.
+
+1036
+00:54:51,670 --> 00:54:53,654
+Michael Jackson: Um, one of the things that we talked about last time-
+
+1037
+00:54:53,654 --> 00:54:56,050
+Michael Jackson: so we've talked about a lot about file system routing.
+
+1038
+00:54:56,050 --> 00:54:59,090
+Michael Jackson: I just wanted to make it clear that like, that's like,
+
+1039
+00:54:59,090 --> 00:55:04,044
+Michael Jackson: we'll have a pro- we have a programmatic, uh, way to do routing as well, right?
+
+1040
+00:55:04,044 --> 00:55:06,360
+Michael Jackson: So if you don't like the file system thing, no big deal.
+
+1041
+00:55:06,660 --> 00:55:09,940
+Michael Jackson: Uh you can, you can build your, build your routes with a function.
+
+1042
+00:55:10,140 --> 00:55:12,630
+Ryan Florence: Yeah, it looks pretty much like an Ember route config.
+
+1043
+00:55:13,060 --> 00:55:14,214
+Ryan Florence: We kind of borrowed-
+
+1044
+00:55:14,214 --> 00:55:14,910
+Michael Jackson: very similar.
+
+1045
+00:55:15,420 --> 00:55:18,779
+Ryan Florence: Um, well, I don't know, actually, a 5-year-old Ember route config.
+
+1046
+00:55:18,779 --> 00:55:20,070
+Ryan Florence: Maybe it's different now.
+
+1047
+00:55:20,300 --> 00:55:21,750
+Michael Jackson: May have changed.
+
+1048
+00:55:22,410 --> 00:55:26,318
+Michael Jackson: Um, but, but for- so for example, one of the things that React Router does, um,
+
+1049
+00:55:26,318 --> 00:55:28,723
+Michael Jackson: and one of the features in v6 that's really, really cool,
+
+1050
+00:55:28,723 --> 00:55:32,179
+Michael Jackson: is this automatic route ranking algorithm, right?
+
+1051
+00:55:32,179 --> 00:55:37,128
+Michael Jackson: So one of the big problems with v4 and v5 and React Router is if you
+
+1052
+00:55:37,128 --> 00:55:41,140
+Michael Jackson: put your routes in the wrong order, then some routes are unreachable.
+
+1053
+00:55:41,490 --> 00:55:44,519
+Michael Jackson: Um, and we talked about that, uh, in the last podcast that we did,
+
+1054
+00:55:44,519 --> 00:55:49,170
+Michael Jackson: and it'll be familiar with anybody who's, who's used V4 and V5.
+
+1055
+00:55:49,740 --> 00:55:51,457
+Michael Jackson: Um, and it's, you know, you have,
+
+1056
+00:55:51,480 --> 00:55:53,928
+Michael Jackson: you have exact control using the Switch
+
+1057
+00:55:53,928 --> 00:55:55,890
+Michael Jackson: component over which order your routes are in,
+
+1058
+00:55:56,037 --> 00:55:59,996
+Michael Jackson: but it, it really is just dumb, kind of like a switch statement.
+
+1059
+00:55:59,996 --> 00:56:01,680
+Michael Jackson: It just goes through your routes in order
+
+1060
+00:56:01,960 --> 00:56:03,930
+Michael Jackson: matches the very first one and renders that,
+
+1061
+00:56:04,170 --> 00:56:05,570
+Michael Jackson: or the first one that matches it renders.
+
+1062
+00:56:06,400 --> 00:56:10,290
+Michael Jackson: Um, the Routes component in v6 is actually a lot smarter.
+
+1063
+00:56:10,730 --> 00:56:13,205
+Michael Jackson: Um, so it'll, it'll take your routes and it'll,
+
+1064
+00:56:13,205 --> 00:56:18,170
+Michael Jackson: it'll actually look at your routes, look at the route tree deeply, right?
+
+1065
+00:56:18,170 --> 00:56:20,720
+Michael Jackson: And it will figure out, okay, based on the current URL,
+
+1066
+00:56:20,720 --> 00:56:25,320
+Michael Jackson: which one of these routes is the best candidate to match the current URL,
+
+1067
+00:56:25,320 --> 00:56:30,729
+Michael Jackson: which takes a ton of intellectual like strain off of the developer, right?
+
+1068
+00:56:30,750 --> 00:56:34,267
+Michael Jackson: They don't have to think as hard about, oh, okay, why isn't my app working?
+
+1069
+00:56:34,267 --> 00:56:35,770
+Michael Jackson: Oh, because I put this one in the wrong order.
+
+1070
+00:56:35,950 --> 00:56:37,890
+Michael Jackson: The router's gonna figure it out for them, right?
+
+1071
+00:56:38,160 --> 00:56:41,589
+Michael Jackson: Well, um, so, you know, and that's
+
+1072
+00:56:41,589 --> 00:56:43,493
+Ryan Florence: knowable. Like most times people think like, oh,
+
+1073
+00:56:43,493 --> 00:56:47,802
+Ryan Florence: this is like CSS selector specificity and like that's a that's a disaster.
+
+1074
+00:56:47,802 --> 00:56:51,873
+Ryan Florence: It's like, no, this like we know which one you meant, whichever one's the longest,
+
+1075
+00:56:51,873 --> 00:56:55,407
+Ryan Florence: whichever one's the most static, everyone has the fewest dynamic segments.
+
+1076
+00:56:55,407 --> 00:56:57,728
+Ryan Florence: Like, I think we talked about it last time.
+
+1077
+00:56:57,728 --> 00:57:00,140
+chantastic: It was, it's a little bit more like pattern matching, right?
+
+1078
+00:57:00,160 --> 00:57:04,328
+chantastic: Where it's like, like how, how many things are, are specified here?
+
+1079
+00:57:04,410 --> 00:57:06,665
+chantastic: And like, we're gonna use the one that like matches the best. Yeah.
+
+1080
+00:57:06,990 --> 00:57:08,340
+Ryan Florence: So sorry for jumping in there, Michael.
+
+1081
+00:57:08,580 --> 00:57:11,917
+Michael Jackson: No, not at all. Well, so, so you talked about, you know, how does,
+
+1082
+00:57:11,917 --> 00:57:14,642
+Michael Jackson: how are the things we're doing in, in the router influencing Remix?
+
+1083
+00:57:14,642 --> 00:57:17,960
+Michael Jackson: Well, so Remix comes along and says, hey, I want to do file system routing.
+
+1084
+00:57:19,010 --> 00:57:20,815
+Michael Jackson: Well, so on the file system, right, the,
+
+1085
+00:57:20,815 --> 00:57:24,501
+Michael Jackson: the way that your files are ordered is just by name. Right.
+
+1086
+00:57:24,501 --> 00:57:28,741
+Michael Jackson: So you might have A.js and B.js, and no matter, you know,
+
+1087
+00:57:28,741 --> 00:57:30,930
+Michael Jackson: you could try and put an underscore in front of the other one,
+
+1088
+00:57:30,930 --> 00:57:34,723
+Michael Jackson: you know, B to try and get it to sort before A and do weird things like that.
+
+1089
+00:57:34,723 --> 00:57:36,239
+Ryan Florence: And then 2 underscores and then 3 underscores.
+
+1090
+00:57:36,239 --> 00:57:39,930
+Michael Jackson: Right, right. So you can, you can try and, and make it the way,
+
+1091
+00:57:39,930 --> 00:57:41,800
+Michael Jackson: you know, just perfectly how you want it.
+
+1092
+00:57:41,890 --> 00:57:43,310
+Michael Jackson: Um, but that would be a huge pain, right?
+
+1093
+00:57:43,310 --> 00:57:45,220
+Michael Jackson: You just want to name the files naturally.
+
+1094
+00:57:45,940 --> 00:57:51,770
+Michael Jackson: Uh, but then you also want them to match uh in a smart way, right?
+
+1095
+00:57:51,770 --> 00:57:55,950
+Michael Jackson: And so we've got uh syntax in the file name for, for a dynamic segment,
+
+1096
+00:57:56,450 --> 00:58:00,220
+Michael Jackson: um, and then, uh, and then we've, we've got dots.
+
+1097
+00:58:00,220 --> 00:58:05,070
+Michael Jackson: We'll use dots in the file name to indicate, um, you know, nested URLs.
+
+1098
+00:58:05,600 --> 00:58:08,591
+Michael Jackson: And so we've got this, this, uh, you know,
+
+1099
+00:58:08,591 --> 00:58:11,060
+Michael Jackson: and this is all just convention, right, for how you name your file.
+
+1100
+00:58:11,060 --> 00:58:13,820
+Michael Jackson: Name your file like this and, and we'll nest the routes like this.
+
+1101
+00:58:13,820 --> 00:58:17,340
+Michael Jackson: Well, it, it turns out that when we're looping over the file system, you know,
+
+1102
+00:58:17,340 --> 00:58:21,160
+Michael Jackson: we're just generating routes from these file names based on these file names,
+
+1103
+00:58:21,520 --> 00:58:24,020
+Michael Jackson: um, you know, we don't have to order them, right?
+
+1104
+00:58:24,020 --> 00:58:25,230
+Michael Jackson: It's, it's really cool.
+
+1105
+00:58:25,230 --> 00:58:28,140
+Michael Jackson: We can just loop over the file names, generate a bunch of routes.
+
+1106
+00:58:28,140 --> 00:58:29,070
+Michael Jackson: Here you go, React Router.
+
+1107
+00:58:29,130 --> 00:58:33,429
+Michael Jackson: And React Router is gonna say, thank you very much, I know, uh, you know, I've,
+
+1108
+00:58:33,429 --> 00:58:34,978
+Michael Jackson: I've already got the smarts to be able to
+
+1109
+00:58:34,978 --> 00:58:36,800
+Michael Jackson: sort these things and match the right ones.
+
+1110
+00:58:36,890 --> 00:58:38,790
+Ryan Florence: So you could have like a me.js.
+
+1111
+00:58:38,860 --> 00:58:42,250
+Ryan Florence: So you go to like users/me, we know that one's static,
+
+1112
+00:58:42,320 --> 00:58:47,063
+Ryan Florence: so we're gonna put that one above like users/ user ID, right?
+
+1113
+00:58:47,063 --> 00:58:48,802
+Ryan Florence: Like, which one did I really mean?
+
+1114
+00:58:48,802 --> 00:58:50,890
+Ryan Florence: I don't want to fetch a user with an ID of me.
+
+1115
+00:58:51,244 --> 00:58:53,040
+Ryan Florence: I want to show the static route of me.
+
+1116
+00:58:53,600 --> 00:58:56,730
+Ryan Florence: Um, and so, yeah, with this ranking algorithm, you can do that kind of thing.
+
+1117
+00:58:57,140 --> 00:58:57,320
+chantastic: Nice.
+
+1118
+00:58:57,680 --> 00:59:00,343
+Michael Jackson: Right. Um, so there so there was that.
+
+1119
+00:59:00,380 --> 00:59:05,050
+Michael Jackson: Um, another API that made it into v6 is the route preload API.
+
+1120
+00:59:05,700 --> 00:59:11,934
+Michael Jackson: Um, which quite honestly, uh, I think I think,
+
+1121
+00:59:11,934 --> 00:59:17,721
+Michael Jackson: um, is- it's so- I, I don't know how to say this.
+
+1122
+00:59:17,721 --> 00:59:22,240
+Michael Jackson: It's, um, it's something that I, I don't think is- well, Suspense is new,
+
+1123
+00:59:22,330 --> 00:59:26,710
+Michael Jackson: and so I think people who are trying to build stuff on top of Suspense are
+
+1124
+00:59:26,740 --> 00:59:30,660
+Michael Jackson: still kind of like working out exactly what these APIs should look like.
+
+1125
+00:59:30,971 --> 00:59:33,793
+Michael Jackson: Um, so we've got this route preload function that
+
+1126
+00:59:33,793 --> 00:59:36,156
+Michael Jackson: is really just- it's really just a function.
+
+1127
+00:59:36,156 --> 00:59:39,260
+Michael Jackson: We don't care about the return value, we don't care about you know,
+
+1128
+00:59:39,260 --> 00:59:41,110
+Michael Jackson: you're not gonna return a promise or anything.
+
+1129
+00:59:41,120 --> 00:59:45,933
+Michael Jackson: We're just- it's just a- it's like a notification that we're gonna call on a route.
+
+1130
+00:59:45,933 --> 00:59:47,990
+Michael Jackson: If you have- if a route has a preload function,
+
+1131
+00:59:47,990 --> 00:59:51,220
+Michael Jackson: we're just gonna call that when it's time for that route,
+
+1132
+00:59:51,350 --> 00:59:52,693
+Michael Jackson: when we've matched that route.
+
+1133
+00:59:52,693 --> 00:59:54,923
+Michael Jackson: Basically, it's like a notification, like, hey,
+
+1134
+00:59:54,923 --> 00:59:58,480
+Michael Jackson: congratulations, we're about to render you, right?
+
+1135
+00:59:58,650 --> 01:00:02,350
+Michael Jackson: And so it's- it's the opportunity for that route to- to preload.
+
+1136
+01:00:02,350 --> 01:00:03,439
+Michael Jackson: That's why it's called preload.
+
+1137
+01:00:03,439 --> 01:00:07,636
+Michael Jackson: So it can go and initiate the fetch for some data and can go ahead and cache it.
+
+1138
+01:00:07,640 --> 01:00:10,911
+Michael Jackson: But, but we didn't really have, I think,
+
+1139
+01:00:10,911 --> 01:00:13,700
+Michael Jackson: a firm grasp on what that looked like or what
+
+1140
+01:00:13,700 --> 01:00:16,700
+Michael Jackson: that meant until we started building Remix.
+
+1141
+01:00:16,700 --> 01:00:21,094
+Michael Jackson: Because then it was like, okay, so, um, you know,
+
+1142
+01:00:21,094 --> 01:00:24,140
+Michael Jackson: what, like, what's gonna happen after the preload?
+
+1143
+01:00:24,150 --> 01:00:25,200
+Michael Jackson: Where does the data go?
+
+1144
+01:00:25,290 --> 01:00:27,478
+Michael Jackson: And well, it goes into the Remix cache.
+
+1145
+01:00:27,478 --> 01:00:29,407
+Michael Jackson: Well, so then how are we gonna retrieve it?
+
+1146
+01:00:29,407 --> 01:00:32,043
+Michael Jackson: Well, we can have a thing called useRouteData,
+
+1147
+01:00:32,043 --> 01:00:34,688
+Michael Jackson: which is a hook that can go and grab the data out of the cache. Oh, okay.
+
+1148
+01:00:34,688 --> 01:00:38,291
+Michael Jackson: So, so then the preload function really just needs to be called with
+
+1149
+01:00:38,291 --> 01:00:42,017
+Michael Jackson: the current params and the current location, and that's it, right? Right.
+
+1150
+01:00:42,030 --> 01:00:45,469
+Michael Jackson: So, you know, building something higher level on top of
+
+1151
+01:00:45,469 --> 01:00:48,500
+Michael Jackson: React Router actually helped us to understand better,
+
+1152
+01:00:48,570 --> 01:00:51,580
+Michael Jackson: um, the constraints that we were working with, you know.
+
+1153
+01:00:51,710 --> 01:00:53,840
+Ryan Florence: And here's what's- here's what I think is really cool about that.
+
+1154
+01:00:54,000 --> 01:00:56,640
+Ryan Florence: Uh, I keep coming back to nested routes, but, um,
+
+1155
+01:00:57,320 --> 01:01:00,950
+Ryan Florence: in in React Router you can have 3 routes that are all 3 nested layouts.
+
+1156
+01:01:01,350 --> 01:01:05,280
+Ryan Florence: And so instead of just saying, here's the URL, what's the data for this page,
+
+1157
+01:01:05,920 --> 01:01:08,650
+Ryan Florence: you get 3 routes that all get to participate in that.
+
+1158
+01:01:08,880 --> 01:01:12,142
+Ryan Florence: They get to say, hey, uh, I'm, I'm the user route,
+
+1159
+01:01:12,142 --> 01:01:15,010
+Ryan Florence: I'm the users route, and I am the home route.
+
+1160
+01:01:15,530 --> 01:01:17,210
+Ryan Florence: Um, and all 3 of those routes match.
+
+1161
+01:01:17,210 --> 01:01:19,530
+Ryan Florence: And so we call preload on all 3 of those.
+
+1162
+01:01:19,920 --> 01:01:22,277
+Ryan Florence: And, and you see sometimes when Facebook gets up
+
+1163
+01:01:22,300 --> 01:01:24,510
+Ryan Florence: and talks about things at conferences with GraphQL,
+
+1164
+01:01:24,552 --> 01:01:28,603
+Ryan Florence: how they have these like, um, these GraphQL, um, uh,
+
+1165
+01:01:28,603 --> 01:01:31,720
+Ryan Florence: fragments that then they like combine all those
+
+1166
+01:01:31,740 --> 01:01:33,427
+Ryan Florence: fragments together and then create like an
+
+1167
+01:01:33,427 --> 01:01:37,080
+Ryan Florence: optimized uh query that then they send to the
+
+1168
+01:01:37,090 --> 01:01:39,220
+Ryan Florence: to the database or to their to their server.
+
+1169
+01:01:39,770 --> 01:01:42,277
+Ryan Florence: And uh I've always kind of looked at that like, yeah,
+
+1170
+01:01:42,277 --> 01:01:45,540
+Ryan Florence: but how do you know, where do you get all those fragments from? Yeah.
+
+1171
+01:01:45,540 --> 01:01:48,044
+Ryan Florence: Like how do you know which part of the page is gonna render?
+
+1172
+01:01:48,044 --> 01:01:50,755
+Michael Jackson: Well, just ignore that part. We've got the fragment. Let's move on.
+
+1173
+01:01:50,810 --> 01:01:53,600
+Ryan Florence: Um and and so with with nested routes, I mean,
+
+1174
+01:01:54,240 --> 01:01:56,160
+Ryan Florence: most, I I said this in one of our newsletters,
+
+1175
+01:01:56,650 --> 01:01:59,700
+Ryan Florence: When you look at data dependencies for a web app,
+
+1176
+01:02:00,570 --> 01:02:03,310
+Ryan Florence: they are almost always coupled to your routes.
+
+1177
+01:02:03,770 --> 01:02:05,680
+Ryan Florence: I'm at this route, what data do I need?
+
+1178
+01:02:06,230 --> 01:02:07,920
+Ryan Florence: I'm at this route, what data do I need?
+
+1179
+01:02:08,550 --> 01:02:13,130
+Ryan Florence: And so since React Router is also coupled to your layouts,
+
+1180
+01:02:13,610 --> 01:02:15,167
+Ryan Florence: we kind of get like a little cheat code.
+
+1181
+01:02:15,167 --> 01:02:19,030
+Ryan Florence: It's like, it's like uh some people when they server render in React, they like,
+
+1182
+01:02:19,460 --> 01:02:22,603
+Ryan Florence: they they render over and over and over again and just collect up all the promises.
+
+1183
+01:02:22,603 --> 01:02:25,333
+Ryan Florence: Like, let's render. Okay, which promises do we need? Those ones landed.
+
+1184
+01:02:25,333 --> 01:02:27,000
+Ryan Florence: Okay, keep rendering. Okay, now what do we need?
+
+1185
+01:02:27,060 --> 01:02:28,521
+Ryan Florence: Okay, render, try it again.
+
+1186
+01:02:28,521 --> 01:02:29,763
+Ryan Florence: So you render the thing 5 times,
+
+1187
+01:02:29,763 --> 01:02:32,130
+Ryan Florence: your whole app 5 times and collect all these promises.
+
+1188
+01:02:32,232 --> 01:02:33,590
+Ryan Florence: I think Apollo works this way.
+
+1189
+01:02:33,960 --> 01:02:36,150
+Ryan Florence: And then once you've got it all, okay, now we can go.
+
+1190
+01:02:36,540 --> 01:02:37,880
+Ryan Florence: But with, with nested routes,
+
+1191
+01:02:37,880 --> 01:02:39,789
+Ryan Florence: we get this cheat code where we got to say, you know what,
+
+1192
+01:02:40,700 --> 01:02:44,050
+Ryan Florence: these 4 routes, these 2 routes matched,
+
+1193
+01:02:44,600 --> 01:02:46,590
+Ryan Florence: and that's where your data dependency lives anyway.
+
+1194
+01:02:46,590 --> 01:02:49,904
+Ryan Florence: So we, we kind of know indirectly what's going
+
+1195
+01:02:49,904 --> 01:02:51,750
+Ryan Florence: to render before we even have to render it.
+
+1196
+01:02:52,370 --> 01:02:56,370
+Ryan Florence: And so with Remix and, uh, well, and the route preload can do this too.
+
+1197
+01:02:56,710 --> 01:02:58,750
+Ryan Florence: Uh, we got to tell you, hey, these 3 are going to preload.
+
+1198
+01:02:58,750 --> 01:03:01,390
+Ryan Florence: You can optimize whatever data you want here.
+
+1199
+01:03:01,910 --> 01:03:04,233
+Ryan Florence: And in Remix, what, uh, what we're gonna be doing, it's,
+
+1200
+01:03:04,233 --> 01:03:07,041
+Ryan Florence: it's really cool is, um, when all of those routes match,
+
+1201
+01:03:07,041 --> 01:03:12,177
+Ryan Florence: we go to Remix to ask for the data and Remix on the server also knows your routes.
+
+1202
+01:03:12,177 --> 01:03:15,470
+Ryan Florence: And so it can say, okay, well, you just told me you're on this page.
+
+1203
+01:03:15,740 --> 01:03:17,310
+Ryan Florence: You want to go to this next page.
+
+1204
+01:03:17,610 --> 01:03:22,130
+Ryan Florence: And the server's smart enough to say routes A and B are still matching.
+
+1205
+01:03:22,520 --> 01:03:24,340
+Ryan Florence: So I don't need to send you the data for that.
+
+1206
+01:03:24,740 --> 01:03:27,220
+Ryan Florence: And I don't even need to go fetch it on the server for that.
+
+1207
+01:03:27,370 --> 01:03:31,140
+Ryan Florence: I only need to fetch the data for C and send that down.
+
+1208
+01:03:31,760 --> 01:03:34,630
+Ryan Florence: And that stuff is just gonna happen automatically.
+
+1209
+01:03:34,630 --> 01:03:38,407
+Ryan Florence: App code isn't even gonna have to think about like, oh, which routes changed,
+
+1210
+01:03:38,407 --> 01:03:41,240
+Ryan Florence: which ones didn't, what data do I really need to optimize to go fetch?
+
+1211
+01:03:41,580 --> 01:03:44,180
+Ryan Florence: Remix can, can actually just do that part for you.
+
+1212
+01:03:44,460 --> 01:03:45,670
+chantastic: Wild, wild.
+
+1213
+01:03:46,460 --> 01:03:49,020
+Michael Jackson: One of the things that's so cool about Ryan and I
+
+1214
+01:03:49,020 --> 01:03:50,990
+Michael Jackson: getting the chance to build this together is we've,
+
+1215
+01:03:51,060 --> 01:03:56,310
+Michael Jackson: we've seriously spent 6 years like thinking about building,
+
+1216
+01:03:56,980 --> 01:03:58,190
+Michael Jackson: you know, this router.
+
+1217
+01:03:58,740 --> 01:04:02,310
+Michael Jackson: Um, I just went back actually the other day and I looked at the very first commit,
+
+1218
+01:04:02,540 --> 01:04:05,577
+Michael Jackson: uh, on React Router, which I think was May 2014.
+
+1219
+01:04:05,710 --> 01:04:09,524
+Michael Jackson: Um, and it was just Ryan like, you know, noodling around.
+
+1220
+01:04:09,524 --> 01:04:12,900
+Michael Jackson: He's got like this mix-in and like some createClass stuff.
+
+1221
+01:04:12,900 --> 01:04:15,641
+Michael Jackson: And, and, and I looked at that and I was like, you know,
+
+1222
+01:04:15,641 --> 01:04:18,950
+Michael Jackson: it- honestly, a lot of the core ideas like haven't even changed.
+
+1223
+01:04:19,980 --> 01:04:23,030
+Ryan Florence: That code probably looks more like, uh, the router is today than-
+
+1224
+01:04:23,420 --> 01:04:24,067
+Michael Jackson: it does actually.
+
+1225
+01:04:24,067 --> 01:04:27,843
+Michael Jackson: There was a, there was a method on the mixin called outlet, and I was like, oh look,
+
+1226
+01:04:27,843 --> 01:04:30,350
+Michael Jackson: v6 has an outlet component, you know, like,
+
+1227
+01:04:30,730 --> 01:04:33,500
+Michael Jackson: because we didn't have context back then, so you needed a mixin. But anyway,
+
+1228
+01:04:34,080 --> 01:04:36,850
+chantastic: um, that's very, uh, Ember-influenced. For sure.
+
+1229
+01:04:36,850 --> 01:04:38,297
+Michael Jackson: Oh, absolutely. Absolutely.
+
+1230
+01:04:38,300 --> 01:04:41,590
+Michael Jackson: We we have never been shy about the fact that we ripped off Ember.
+
+1231
+01:04:41,670 --> 01:04:44,337
+Michael Jackson: We have never uh tried to conceal that fact.
+
+1232
+01:04:44,337 --> 01:04:48,150
+Ryan Florence: V4 kind of went away from it, but uh V6, we came right back.
+
+1233
+01:04:48,580 --> 01:04:49,850
+chantastic: I mean, they had some good ideas.
+
+1234
+01:04:50,340 --> 01:04:51,364
+Michael Jackson: Oh, they totally- oh yeah.
+
+1235
+01:04:51,364 --> 01:04:55,499
+Ryan Florence: Yehuda and Tom will always be like JavaScript and web
+
+1236
+01:04:55,499 --> 01:04:58,690
+Ryan Florence: development and just programmer heroes to me forever.
+
+1237
+01:04:59,040 --> 01:05:01,100
+Ryan Florence: Like super smart guys.
+
+1238
+01:05:01,560 --> 01:05:04,227
+Michael Jackson: Um, but one of the things I was, I was gonna say is,
+
+1239
+01:05:04,280 --> 01:05:06,916
+Michael Jackson: um, It's really cool now that we get the chance,
+
+1240
+01:05:06,916 --> 01:05:08,849
+Michael Jackson: I think, to build Remix because we've been thinking
+
+1241
+01:05:08,849 --> 01:05:11,370
+Michael Jackson: about this stuff for a very, very long time.
+
+1242
+01:05:11,880 --> 01:05:17,040
+Michael Jackson: And at the heart of building a web app is having a good router.
+
+1243
+01:05:17,047 --> 01:05:20,230
+Michael Jackson: You know, some people will think like, oh, well, routing is really just,
+
+1244
+01:05:20,750 --> 01:05:22,900
+Michael Jackson: you take a look at the URL and you call a function.
+
+1245
+01:05:23,350 --> 01:05:28,990
+Michael Jackson: You know, I think, I think that's what like the router is in like 99% of of cases,
+
+1246
+01:05:28,990 --> 01:05:31,600
+Michael Jackson: you know, Express's router works a lot like that.
+
+1247
+01:05:32,230 --> 01:05:36,737
+Michael Jackson: Um, I think even like the router in in Reason React works like that.
+
+1248
+01:05:36,737 --> 01:05:39,508
+Michael Jackson: It's, it's, um, it's, it's really just kind of like a,
+
+1249
+01:05:39,508 --> 01:05:41,800
+Michael Jackson: kind of like a switch case statement, right?
+
+1250
+01:05:42,540 --> 01:05:45,331
+Michael Jackson: Um, but when we start talking about things like this, right,
+
+1251
+01:05:45,331 --> 01:05:48,730
+Michael Jackson: we start talking about the fact that, okay, so when you render a React Router app,
+
+1252
+01:05:48,740 --> 01:05:53,210
+Michael Jackson: because the routes are, because the routes are nested, we actually know, um,
+
+1253
+01:05:53,210 --> 01:05:57,629
+Michael Jackson: all the different levels, uh, the components that are going to render on the page.
+
+1254
+01:05:57,629 --> 01:06:01,176
+Michael Jackson: And we, and each of them, by the way, has this associated preload function.
+
+1255
+01:06:01,176 --> 01:06:05,180
+Michael Jackson: So we're able to um, you know, just call all of those and and render the
+
+1256
+01:06:05,180 --> 01:06:08,718
+Michael Jackson: whole thing in one shot without sort of like re-rendering and re-rendering
+
+1257
+01:06:08,718 --> 01:06:12,160
+Michael Jackson: and re-rendering and guessing and trying gathering all the promises as we go,
+
+1258
+01:06:12,160 --> 01:06:16,680
+Michael Jackson: not knowing, you know, how deep does this UI hierarchy go.
+
+1259
+01:06:16,800 --> 01:06:20,360
+Michael Jackson: Like, if you if you're not a router, you don't know, right?
+
+1260
+01:06:20,360 --> 01:06:24,531
+Michael Jackson: But if but if you are, then you know exactly which routes matched and which ones
+
+1261
+01:06:24,531 --> 01:06:27,640
+Michael Jackson: didn't and whether or not you need to send a 404 or a redirect or whatever.
+
+1262
+01:06:28,640 --> 01:06:32,640
+Michael Jackson: So for us, the opportunity to, I think, work on Remix, it's like,
+
+1263
+01:06:33,440 --> 01:06:38,470
+Michael Jackson: it just segues so nicely from what we've been doing for a long time now.
+
+1264
+01:06:39,080 --> 01:06:40,681
+Ryan Florence: You just you just reminded me of another cool
+
+1265
+01:06:40,720 --> 01:06:42,730
+Ryan Florence: thing that we can do knowing all that stuff is,
+
+1266
+01:06:42,730 --> 01:06:45,037
+Ryan Florence: uh, let let's say that the server is like,
+
+1267
+01:06:45,080 --> 01:06:47,150
+Ryan Florence: oh, you know what, you got routes A, B, and C,
+
+1268
+01:06:47,490 --> 01:06:50,570
+Ryan Florence: both B and C are changing, so I'm gonna fetch that data.
+
+1269
+01:06:51,170 --> 01:06:52,850
+Ryan Florence: We don't actually have to wait for all of that
+
+1270
+01:06:52,870 --> 01:06:54,810
+Ryan Florence: data on a route transition in the client.
+
+1271
+01:06:55,190 --> 01:06:58,800
+Ryan Florence: So we can actually, we can stream that data from the server.
+
+1272
+01:06:59,360 --> 01:07:02,960
+Ryan Florence: And when, uh, say routes B and C, those are the two that we're fetching.
+
+1273
+01:07:03,410 --> 01:07:06,493
+Ryan Florence: Let's say that C is ready before B. So B is like the
+
+1274
+01:07:06,493 --> 01:07:10,760
+Ryan Florence: layout that's above C. Um, we can use- you, the,
+
+1275
+01:07:10,840 --> 01:07:13,187
+Ryan Florence: the app developer can use Suspense to like put
+
+1276
+01:07:13,187 --> 01:07:15,640
+Ryan Florence: little boundaries around like, okay, here's the nav.
+
+1277
+01:07:15,640 --> 01:07:18,410
+Ryan Florence: And if I'm waiting for route B after 3 seconds,
+
+1278
+01:07:18,410 --> 01:07:21,267
+Ryan Florence: I don't want- like the nav for some reason is
+
+1279
+01:07:21,267 --> 01:07:23,224
+Ryan Florence: a slow response and it always takes forever,
+
+1280
+01:07:23,224 --> 01:07:26,390
+Ryan Florence: but Route C, we get that content like really quick.
+
+1281
+01:07:26,620 --> 01:07:28,334
+Ryan Florence: So we should transition to this quickly.
+
+1282
+01:07:28,334 --> 01:07:33,910
+Ryan Florence: And so when Remix is is fetching that data, we can stream down when C is ready,
+
+1283
+01:07:34,360 --> 01:07:36,739
+Ryan Florence: that'll go down and then React can render the
+
+1284
+01:07:36,739 --> 01:07:38,654
+Ryan Florence: main page and then put a spinner up on the nav.
+
+1285
+01:07:38,660 --> 01:07:45,325
+Ryan Florence: So this is that um render as you fetch idea and having these nested routes and then
+
+1286
+01:07:45,325 --> 01:07:50,360
+Ryan Florence: a data abstraction on top with Remix allows us uh to just do that part for you.
+
+1287
+01:07:50,660 --> 01:07:53,730
+Ryan Florence: Um, you just got to put your suspense boundaries in the right spots.
+
+1288
+01:07:54,520 --> 01:07:58,701
+chantastic: This has been episode 99 of React Podcast with Michael Jackson,
+
+1289
+01:07:58,701 --> 01:08:01,868
+chantastic: Ryan Florence, and myself, chantastic.
+
+1290
+01:08:01,868 --> 01:08:05,890
+chantastic: For links, visit reactpodcast.com/99.
+
+1291
+01:08:06,360 --> 01:08:09,717
+chantastic: Thanks to Infinite Red for supporting this show.
+
+1292
+01:08:09,717 --> 01:08:14,136
+chantastic: If you have a project that's gone off the rails and needs expert help,
+
+1293
+01:08:14,136 --> 01:08:15,890
+chantastic: get Infinite Red on your side.
+
+1294
+01:08:16,110 --> 01:08:17,659
+chantastic: They've been designing, building,
+
+1295
+01:08:17,659 --> 01:08:21,549
+chantastic: and shipping apps for 10 years and want to help you through the hardest parts.
+
+1296
+01:08:21,549 --> 01:08:26,953
+chantastic: They have a sweet deal going right now where if you refer a project, you get $750.
+
+1297
+01:08:26,953 --> 01:08:28,330
+chantastic: Pretty sweet.
+
+1298
+01:08:28,330 --> 01:08:32,860
+chantastic: Get expert help today at reactpodcast.infinite.red.
+
+1299
+01:08:33,280 --> 01:08:37,050
+chantastic: If you like this show, there's a fast, free way to demonstrate your support.
+
+1300
+01:08:37,230 --> 01:08:38,927
+chantastic: Leave us a review on iTunes.
+
+1301
+01:08:38,927 --> 01:08:41,927
+chantastic: It's the best way for you to let me know what what
+
+1302
+01:08:41,927 --> 01:08:44,920
+chantastic: you think we're doing right and what we can improve.
+
+1303
+01:08:44,920 --> 01:08:49,096
+chantastic: 2 to 3 minutes of your time helps us make the best show we possibly can.
+
+1304
+01:08:49,096 --> 01:08:54,310
+chantastic: As always, links and show notes for all episodes are available at reactpodcast.com.
+
+1305
+01:08:54,450 --> 01:08:57,071
+chantastic: This episode was edited by Mikael Delport.
+
+1306
+01:08:57,100 --> 01:09:00,712
+chantastic: It was produced by Mikael Delport and Sarah Jackson at Spec,
+
+1307
+01:09:00,712 --> 01:09:04,640
+chantastic: a network to help you level up in design and development.
+
+1308
+01:09:04,820 --> 01:09:10,010
+chantastic: Check out spec.fm for other shows that are sure to fast-track your career.
+
+1309
+01:09:10,010 --> 01:09:11,540
+chantastic: I'm your friend, chantastic.
+
+1310
+01:09:11,540 --> 01:09:12,678
+chantastic: Thanks for listening.
+
+1311
+01:09:12,678 --> 01:09:15,370
+chantastic: We'll be in your ears again next week.

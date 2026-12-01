@@ -1,0 +1,281 @@
+{
+ "stage": "B",
+ "slug": "103",
+ "version": 1,
+ "stageA": {
+  "providerId": "0fcdae4c-d1d6-4544-a0f6-822577e9cc73",
+  "fingerprint": "0ca8eea2afa6c7d319ed76f837bed70c9af70a10d73e68c86e283935a15814a4",
+  "r2": "reactpodcast/transcripts/versions/103/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "b0a8c725c4fe547cf5300c211128f4f19e03eec806140e3c9a04dc650203fba4",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Pariss Athena",
+  "#BlackTechTwitter",
+  "Black Tech Pipeline",
+  "Infinite Red",
+  "Honeybadger",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 103: Pariss Athena on Black Tech Pipeline\n\nEpisode notes:\nFeaturing\nPariss Athena — Twitter , Website\nchantastic — Twitter , GitHub , Website\nLinks\n#BlackTechTwitter hashtag search to Twitter\nBlack Tech Pipeline\nDiversity, Equity, and Inclusion\n@ParissAthena 's tweet on why she is specific about helping Black and Brown technologists, not PoC (people of color)\nCorrections\nThere were two places where I spoke without providing enough context for the listeners. People have asked and, given the importance of the topic, I'd like to add that context here:\n\"We're doing fine...\" : To support a point about exclusively supporting Black and Brown groups, excluding other people of color, I said (about Asians) \"we're doing fine\". This is an oversimplification. I meant \"Asian representation in tech is significantly better — at American tech companies — than that of Black and Brown folks.\" I didn't mean to diminish the challenges that Asian developers and designers face in the workplace but to say — by comparison — I've never worked at a growing company where I was the only person who looked like me (for long).\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\nHoneybadger\nWhen errors make it all the way to a user, you want Honeybadger monitoring at your back. honeybadger.io\n\nDescription:\nPariss Athena share the history of #blacktechtwitter — how she discovered a vibrant community of Black and Brown technologists and what she's doing to amplify their voices and experiences in tech.\nShe tells how her platform, Black Tech Pipeline, is bridging the diversity, equity, and inclusion gap as new Black and Brown developers join a largely white and Asian dominated industry.\nTo close she gives us tremendous insight how it feels to be the sole representation of a minority group at a company, and ways all of us can be better allies in our meetings, projects, and communities.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 20944,
+  "outputTokens": 2114,
+  "usd": 0.1261,
+  "basis": "observed (40 runs)"
+ },
+ "usage": {
+  "input": 27836,
+  "output": 1310,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1375,
+ "runMs": 27386,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0df60715-6fa0-4709-bb37-ad25a0946d23",
+   "ms": 5514,
+   "usage": {
+    "input": 7440,
+    "output": 337,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "6825bfc0-1825-495b-9b41-2ffa75ebdfec",
+   "ms": 3066,
+   "usage": {
+    "input": 8846,
+    "output": 107,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "29f8a737-7d04-4644-ab67-75223909a7c5",
+   "ms": 4540,
+   "usage": {
+    "input": 8638,
+    "output": 285,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "85cfa1d1-f161-4b5e-9311-b04f829795bc",
+   "ms": 8389,
+   "usage": {
+    "input": 2912,
+    "output": 581,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 3,
+   "segment": 96,
+   "ms": 2652710,
+   "speaker": "chantastic",
+   "old": "and Chantastic.",
+   "new": "and chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is written in lowercase.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 13,
+   "replaced": [
+    "and",
+    "Chantastic."
+   ],
+   "tokens": [
+    "and",
+    "chantastic."
+   ],
+   "segmentBefore": "My pleasure. This has been episode 103 of React Podcast with Pariss Athena and Chantastic. For links, visit reactpodcast.com/103. Thanks to our sponsors, Infinite Red and Honeybadger. When your deployments go sideways, you want Honeybadger at your back. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, cron monitoring, external service and job monitoring, all into a single, easy-to-use platform. Give Honeybadger a try today. Visit honeybadger.io. Mention React Podcast at signup and get 30% off for 6 months. If you have a project that's gone off the rails and need expert help, get Infinite Red on your side. They've been designing, building, and shipping apps for 10 years and want to bring that expertise to your apps, products, and services. They have a deal right now where you can get $750 for referring a new project, get expert expert help from Infinite Red at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at react podcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 96,
+   "ms": 2752418,
+   "speaker": "chantastic",
+   "old": "friend, Chantastic.",
+   "new": "friend, chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is written in lowercase.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 263,
+   "replaced": [
+    "friend,",
+    "Chantastic."
+   ],
+   "tokens": [
+    "friend,",
+    "chantastic."
+   ],
+   "segmentBefore": "My pleasure. This has been episode 103 of React Podcast with Pariss Athena and chantastic. For links, visit reactpodcast.com/103. Thanks to our sponsors, Infinite Red and Honeybadger. When your deployments go sideways, you want Honeybadger at your back. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, cron monitoring, external service and job monitoring, all into a single, easy-to-use platform. Give Honeybadger a try today. Visit honeybadger.io. Mention React Podcast at signup and get 30% off for 6 months. If you have a project that's gone off the rails and need expert help, get Infinite Red on your side. They've been designing, building, and shipping apps for 10 years and want to bring that expertise to your apps, products, and services. They have a deal right now where you can get $750 for referring a new project, get expert expert help from Infinite Red at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at react podcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, Chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 96,
+   "ms": 2734227,
+   "speaker": "chantastic",
+   "old": "react podcast.com.",
+   "new": "reactpodcast.com.",
+   "source": "model-knowledge",
+   "reason": "The domain was split; it is reactpodcast.com, as given earlier in the same segment.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 217,
+   "replaced": [
+    "react",
+    "podcast.com."
+   ],
+   "tokens": [
+    "reactpodcast.com."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "My pleasure. This has been episode 103 of React Podcast with Pariss Athena and chantastic. For links, visit reactpodcast.com/103. Thanks to our sponsors, Infinite Red and Honeybadger. When your deployments go sideways, you want Honeybadger at your back. Honeybadger gives you DevOps superpowers by combining error monitoring, uptime monitoring, cron monitoring, external service and job monitoring, all into a single, easy-to-use platform. Give Honeybadger a try today. Visit honeybadger.io. Mention React Podcast at signup and get 30% off for 6 months. If you have a project that's gone off the rails and need expert help, get Infinite Red on your side. They've been designing, building, and shipping apps for 10 years and want to bring that expertise to your apps, products, and services. They have a deal right now where you can get $750 for referring a new project, get expert expert help from Infinite Red at reactpodcast.infinite.red. If you like this show, there's a fast, free way to demonstrate your support. Leave us a review on iTunes. It's the best way for you to let me know what you think we're doing right and what we can improve. 2 to 3 minutes of your time helps us make the best show we possibly can. As always, links and show notes for all episodes are available at react podcast.com. This episode was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson at Spec, a network to help you level up in design and development. Check out spec.fm for other shows that are sure to fast-track your career. I'm your friend, chantastic. Thanks for listening. We'll be in your ears again next week.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 100,
+   "speaker": "chantastic",
+   "old": "Star,",
+   "new": "Starr,",
+   "source": "model-knowledge",
+   "reason": "Honeybadger co-founder is Starr Horne, spelled Starr.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "84dc89d357",
+   "segment": 7,
+   "ms": 347456,
+   "time": "00:05:47",
+   "speaker": "Pariss Athena",
+   "words": "community of Black So,",
+   "note": "A word may be missing after 'Black' (e.g. 'developers'); low-confidence 'So,'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "03afb89c4e",
+   "segment": 26,
+   "ms": 1069980,
+   "time": "00:17:49",
+   "speaker": "chantastic",
+   "words": "DI",
+   "note": "Possibly 'DEI' or 'D&I' as spoken; unclear acronym rendering.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ac5fe4871b",
+   "segment": 28,
+   "ms": 1080150,
+   "time": "00:18:00",
+   "speaker": "chantastic",
+   "words": "So long.",
+   "note": "Low-confidence 'So'; possibly a different word, unclear from context.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d0d834ccc2",
+   "segment": 87,
+   "ms": 2559680,
+   "time": "00:42:39",
+   "speaker": "Pariss Athena",
+   "words": "You can go to Black Twitter, I mean Black Twitter, blacktechpipeline.com.",
+   "note": "Both phrases are 'Black Twitter', so the self-correction makes no sense. The first may be a misspoken 'Black Tech Twitter' or similar. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5a3faa28e5",
+   "segment": 87,
+   "ms": 2545000,
+   "time": "00:42:25",
+   "speaker": "Pariss Athena",
+   "words": "@BTpipeline",
+   "note": "Check the exact handle spelling and casing in the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3902a2ee4e",
+   "segment": 96,
+   "ms": 2739756,
+   "time": "00:45:39",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The producer/editor's name is in neither the seeds nor the notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "bf22a657f7",
+   "segment": 96,
+   "ms": 2646010,
+   "time": "00:44:06",
+   "speaker": "chantastic",
+   "words": "expert ⟦expert⟧",
+   "note": "Possibly a doubled word from the recogniser; left unchanged.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T02:01:06.218Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
