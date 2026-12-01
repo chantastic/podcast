@@ -1,0 +1,272 @@
+{
+ "stage": "B",
+ "slug": "43",
+ "version": 2,
+ "stageA": {
+  "providerId": "8e2089e5-d1cd-4c3f-b249-cfbfeccac21e",
+  "fingerprint": "ad09b29f3fe10d391b3590bf6604d429377a35746573b4e7f01302d8e2528c7b",
+  "r2": "reactpodcast/transcripts/versions/43/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "74c91980609401087166304b58a423781b521c5c6411192ab461df9fd0132215",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jamon Holmgren",
+  "Infinite Red",
+  "Infinite Red Academy",
+  "Reactotron",
+  "Gluegun",
+  "Ignite",
+  "TypeScript",
+  "RubyMotion",
+  "PhoneGap",
+  "Chain React Conf",
+  "Building Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 43: Dive In with Jamon Holmgren. On Career, Consultancy, Conference Organization, Open Source, and Courageous Entrepreneurship\n\nEpisode notes:\nJamon Holmgren is CTO and cofounder of Infinite Red, a consultancy that specializes in React Native.\nChantastic asks about Jamon's start in programming and entrepreneurship, why consultancies have an edge in Open Source, and how the Chain React conference plays into their business strategy.\nThey discuss the team benefits of TypeScript, humble PHP beginnings, and the big differences between consultancy and product.\nFeaturing\nJamon Holmgren — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nAnnouncements\nLearn React in May!\nNew to React?\nWant to learn to learn what the heck we're talking about?\nChantastic is doing a free React primer in the month of May.\nSignup to learn more:\nLinks\nConstruction Worker & Home Designer Turned Software Engineer and Business Owner — Jamon Holmgren on secondCareerDevs\nHome Grown Accountant to Software Engineer — Michael Chan on secondCareerDevs\nInfinite Red — Experts in mobile & web technologies. We create beautiful, functional mobile apps and websites\nInfinite Red Academy — Engaging, Hands-On React Native Training\nInfinite Red on GitHub — Engaging, Hands-On React Native Training\nReactotron — A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows\nGluegun — A delightful toolkit for building Node-powered CLIs\nIgnite — The hottest CLI for React Native, boilerplates, plugins, generators, and more!\nProMotion — ProMotion is a RubyMotion gem that makes iPhone development less like Objective-C and more like Ruby. Star this repo to keep tabs on our progress\nTypeScript\nRubyMotion\nember\nPhoneGap\nChain React Conf — THE REACT NATIVE CONFERENCE RETURNS TO PORTLAND, July 11-12, 2019\nBuilding Infinite Red — A Podcast About Building Infinite Red\n\nDescription:\nJamon Holmgren is CTO and cofounder of Infinite Red, a consultancy that specializes in React Native.\nChantastic asks about Jamon's start in programming and entrepreneurship, why consultancies have an edge in Open Source, and how the Chain React conference plays into their business strategy.\nThey discuss the team benefits of TypeScript, humble PHP beginnings, and the big differences between consultancy and product.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23086,
+  "outputTokens": 2173,
+  "usd": 0.1358,
+  "basis": "observed (93 runs)"
+ },
+ "usage": {
+  "input": 31870,
+  "output": 1327,
+  "cacheRead": 0
+ },
+ "costUsd": 0.154,
+ "runMs": 26236,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0386e0a9-04a5-4558-8d96-3111dbf763c3",
+   "ms": 6182,
+   "usage": {
+    "input": 7934,
+    "output": 415,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "6fa46273-51f3-46b1-9394-3ddd1a39b055",
+   "ms": 3112,
+   "usage": {
+    "input": 8634,
+    "output": 160,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "8ab1b758-494e-4cad-b9c3-e3c0450b5e58",
+   "ms": 3919,
+   "usage": {
+    "input": 8424,
+    "output": 238,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "0fbf11c5-2928-4c8c-b98a-3dd12e7a3fc6",
+   "ms": 7371,
+   "usage": {
+    "input": 6878,
+    "output": 514,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 114287,
+   "speaker": "chantastic",
+   "old": "Shovlin,",
+   "new": "Shevlin,",
+   "source": "model-knowledge",
+   "reason": "The host of Second Career Devs is Kyle Shevlin.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Shovlin,"
+   ],
+   "tokens": [
+    "Shevlin,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "I am so excited to have you on the show. After hearing you on uh Second Career Devs with Kyle Shovlin, I was like, oh, man, I have to get- I have to get Jamon on the show. We need to talk about uh Chain React. We need to talk about like what he's doing, how he got there. Because I feel like we have a lot of career similarities.",
+   "overCorrection": {
+    "oldWords": [
+     "Shovlin,"
+    ],
+    "newWords": [
+     "Shevlin,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 7,
+   "ms": 196697,
+   "speaker": "Jamon Holmgren",
+   "old": "Worth.",
+   "new": "Werth.",
+   "source": "model-knowledge",
+   "reason": "Infinite Red co-founder is Todd Werth.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 104,
+   "replaced": [
+    "Worth."
+   ],
+   "tokens": [
+    "Werth."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, absolutely. So I actually ran a consulting company by myself for about 10 years. I started in 2005 and and went until 2015. Um and it got to be a little too much to run just by myself. I had about 12 employees, I want to say. Um and it was just, you know, we started just doing websites and web apps and things like that. Uh and I I hired a lot of juniors and and taught them myself. Um and then I met at a conference down in San Francisco, I met my eventual two co-founders, uh Ken Miller and Todd Worth. And, uh, so we, we ended up merging our companies in, uh, late 2015. And so it's been around- we've been around, I guess, for about 3 and a half years now. And, um, we have, uh, we're essentially a, uh, we're mobile app and web app, uh, design and development consultancy. Um, so we have, uh, around 20- I want to say 23 uh maybe up to like 29 if you count contractors, uh people. And we have 3 teams. We have a design team, and we have a front-end team that does React and React Native. And then we have a back-end team that does all kinds of things, you know, Rails and Node and even some Elixir. Um and uh we kind of divided up that way. We used to have like a web team and a mobile team, but React and React Native have kind of uh flipped that on its head. So now we have a front-end team and a back-end team.",
+   "overCorrection": {
+    "oldWords": [
+     "Worth."
+    ],
+    "newWords": [
+     "Werth."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 95,
+   "ms": 2764500,
+   "speaker": "Jamon Holmgren",
+   "old": "Batney",
+   "new": "Vatne",
+   "source": "model-knowledge",
+   "reason": "Brent Vatne is the well-known Expo engineer; 'Batney' is a mishearing.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Batney"
+   ],
+   "tokens": [
+    "Vatne"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, so we do have some, uh, some of the speakers announced already. Uh, some are returning, like uh Brent Batney from Expo is coming back. He was there the first year, um, and I don't think he was there yesterday or last year, uh, but he is coming back. Um, we have Trevor Brindle uh from Modus Create. He's gonna be speaking as well. Kenza Araki. Uh, and then uh we're gonna be announcing pretty soon, um, that Leland Richardson, who works for Google now— he used to work for Airbnb— uh when they were doing React Native. But he's gonna be talking at Chain React. I'm actually really interested to see what he's gonna talk about because Google doesn't use React Native internally that I know of.",
+   "overCorrection": {
+    "oldWords": [
+     "Batney"
+    ],
+    "newWords": [
+     "Vatne"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "b1f47f64bf",
+   "segment": 13,
+   "ms": 375053,
+   "time": "00:06:15",
+   "speaker": "Jamon Holmgren",
+   "words": "YouShip",
+   "note": "Low-confidence company name out of Austin, Texas; spelling unverified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4e3239855e",
+   "segment": 79,
+   "ms": 2215940,
+   "time": "00:36:55",
+   "speaker": "Jamon Holmgren",
+   "words": "Shawnee Danner",
+   "note": "Name of the project coordinator is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "2090f60729",
+   "segment": 95,
+   "ms": 2757430,
+   "time": "00:45:57",
+   "speaker": "Jamon Holmgren",
+   "words": "Kenza Araki",
+   "note": "The speaker name may be misrecognised; it is not in the seeds or notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f9b707109e",
+   "segment": 87,
+   "ms": 2662030,
+   "time": "00:44:22",
+   "speaker": "Jamon Holmgren",
+   "words": "Shawnee",
+   "note": "This is a low-confidence name for the person who handled speaker follow-ups. Check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "30c23edf1d",
+   "segment": 120,
+   "ms": 3013214,
+   "time": "00:50:13",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "This is the editor/producer name. Verify the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:55:45.121Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "stage": "B",
+ "slug": "47",
+ "version": 2,
+ "stageA": {
+  "providerId": "d23ea1d0-43ea-41bc-ae7e-af363c3658d0",
+  "fingerprint": "51fc4e6127ad0ec7ac87163a1e83074012fc0381d66aad64b2c84d599edb6942",
+  "r2": "reactpodcast/transcripts/versions/47/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "4f7b316589265f2ef79ba113e59280662497221a04a180030455d2e3f1514cf1",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Kent C. Dodds",
+  "Intentional Career Building",
+  "Angular Air",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 47: Develop Your Career with Kent C. Dodds\n\nEpisode notes:\nKent C. Dodds is a blogger, podcaster, open sorcerer, and community builder that recently made the leap to full-time, self-employed educator.\nChantastic asks about the approach Kent took while developing his career PayPal, what he had to give up to stay focused, and what's changed now that he's independent.\nThey discuss learning by teaching, the importance of being consistent, avoiding the permission trap, and what it means to \"increase the impact of your value\".\nFeaturing\nKent C. Dodds — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nReact Hooks: What's going to happen to render props? — on Kent's blog\neslint-plugin-react\neslint-plugin-react-hooks\nKent's egghead.io instructor profile\nTesting JavaScript with Kent C. Dodds — Learn the smart, efficient way to test any JavaScript application\nall-contributors — ✨ Recognize all contributors, not just the ones who push code ✨\nreact-testing-library — 🐐 Simple and complete React DOM testing utilities that encourage good testing practices\ndownshift — 🏎 Primitive to build simple, flexible, WAI-ARIA compliant enhanced input React components\nHow I am so productive — on Kent's blog\nBoundaries: When to Say Yes, How to Say No To Take Control of Your Life\nIntentional Career Building — on Kent's blog\n3 Minutes with Kent — A (week)daily podcast where I give 3 minute answers to YOUR questions about software development that you post on my \"Ask Me Anything\"\nTinyLetter by MailChimp — Email for people with something to say\nAngular Air\nJavaScript Air\nRemote Workshops with Kent C. Dodds — Learning shouldn't depend on location. Remote workshops with Kent are a valuable and effective way to level-up your skills as a web developer\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nKent C. Dodds is a blogger, podcaster, open sorcerer, and community builder that recently made the leap to full-time, independent educator.\nChantastic asks about the approach Kent took while developing his career PayPal, what he had to give up to stay focused, and what's changed now that he's independent.\nThey discuss learning by teaching, the importance of being consistent, avoiding the permission trap, and what it means to \"increase the impact of your value\".",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 26356,
+  "outputTokens": 2495,
+  "usd": 0.1553,
+  "basis": "observed (89 runs)"
+ },
+ "usage": {
+  "input": 36197,
+  "output": 1478,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1743,
+ "runMs": 29345,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "bbff8ee1-2664-4764-8285-08e72b3cd306",
+   "ms": 7166,
+   "usage": {
+    "input": 7000,
+    "output": 483,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "c3fd9c9d-7efc-448f-beae-bc1953d2c7e3",
+   "ms": 4820,
+   "usage": {
+    "input": 8038,
+    "output": 308,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "d1dda0a3-110b-4890-b6fc-4810f284cb59",
+   "ms": 4107,
+   "usage": {
+    "input": 8312,
+    "output": 234,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "47476ffe-2876-481d-a4f5-f2a75791eb92",
+   "ms": 5353,
+   "usage": {
+    "input": 8094,
+    "output": 334,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "84586a8f-f7c4-493c-8ec2-a3dd1f9c4afe",
+   "ms": 2660,
+   "usage": {
+    "input": 4753,
+    "output": 119,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 15,
+   "ms": 448830,
+   "speaker": "Kent C. Dodds",
+   "old": "Eslint plugin React Hooks,",
+   "new": "eslint-plugin-react-hooks,",
+   "source": "notes",
+   "reason": "The recogniser split the package name eslint-plugin-react-hooks, which is listed in the episode links.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Eslint",
+    "plugin",
+    "React",
+    "Hooks,"
+   ],
+   "tokens": [
+    "eslint-plugin-react-hooks,"
+   ],
+   "segmentBefore": "but yeah. So for the practical stuff, I think the first really valuable thing you could do is install the Eslint plugin React Hooks, uh thing that Dan Abramov's been working on the last month or two. It is phenomenally good. Like I, I would watch his, his uh Twitter uh like screencast video things of this, like little GIFs where he'd show it and I was like, oh yeah, that's pretty cool. But when I installed it and saw all of the warnings and stuff like, oh, I guess I didn't understand hooks as well as I thought I did. Like, it is, it is phenomenally good. So that, that's like really low effort, high impact uh thing that you can do when you get started is install that plugin. Um and then the next thing is, uh yeah, start writing new features with hooks. And I I would recommend actually to uh start building something with hooks on the side or in a small project. That doesn't matter. Um, make all of your mistakes over there. 'Cause this is React 2014 where nobody knows anything about anything. And we're all just trying to figure out, like, like if you're trying to like search a blog post that's like React hooks best practices, um, any blog post that you find is totally lying because nobody knows best practices yet. Uh, there's no such thing. And uh, actually, like the best, the concept of best practices is kind of funny anyway. So, uh, so don't bother uh with that, like. Play around with it somewhere else, figure out all the the things that don't work very well, um and then and then you can start bringing it into your app and um after you've made all of your mistakes somewhere else. Uh those are a couple hopefully useful tips.",
+   "overCorrection": {
+    "oldWords": [
+     "Eslint",
+     "React",
+     "Hooks,"
+    ],
+    "newWords": [
+     "eslint-plugin-react-hooks,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 83,
+   "ms": 2913860,
+   "speaker": "Kent C. Dodds",
+   "old": "Brief.fm.",
+   "new": "Briefs.fm.",
+   "source": "model-knowledge",
+   "reason": "The 3-minute podcast platform Kent used (3 Minutes with Kent) is briefs.fm.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "7194d2a384",
+   "segment": 4,
+   "ms": 139930,
+   "time": "00:02:19",
+   "speaker": "chantastic",
+   "words": "React Rally. Sally uh 2018",
+   "note": "'Sally' is low-confidence and may be a repeat or mishearing of 'Rally'; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a97b5001d0",
+   "segment": 41,
+   "ms": 1397790,
+   "time": "00:23:17",
+   "speaker": "Kent C. Dodds",
+   "words": "commit C files",
+   "note": "Unclear what kind of files were committed; may be misheard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "427960c61f",
+   "segment": 71,
+   "ms": 2306630,
+   "time": "00:38:26",
+   "speaker": "Kent C. Dodds",
+   "words": "where ins uh you just",
+   "note": "Low-confidence 'ins' may be a truncated word (e.g. 'instead'); the intended word is unclear, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cc71bf00df",
+   "segment": 100,
+   "ms": 3522915,
+   "time": "00:58:42",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name spelling not in seeds or notes; verify spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "14af35ff40",
+   "segment": 94,
+   "ms": 3365390,
+   "time": "00:56:05",
+   "speaker": "chantastic",
+   "words": "that's good thing.",
+   "note": "Low-confidence 'good'; possibly 'that's a good thing' — not editable without adding a word.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:49:16.066Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "stage": "B",
+ "slug": "46",
+ "version": 2,
+ "stageA": {
+  "providerId": "486ab811-e26e-41b4-b0ed-e2d6b10e8ac3",
+  "fingerprint": "f7ff50786e4c4a4a5ecf55e036c282419214f621abddb071a5d872a0691785b9",
+  "r2": "reactpodcast/transcripts/versions/46/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6fa919385e9a9e025cd776e92c255cfd6bce0183a44ccecfc3fd1261868e8f59",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Houssein Djirdeh",
+  "Progressive React",
+  "GitPoint",
+  "Lighthouse",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 46: Progress with Houssein Djirdeh, on Progressive Web Apps and the Story of Building GitPoint with React Native\n\nEpisode notes:\nHoussein Djirdeh works with the Developer Relations team at Google, educating React developers on web application performance.\nHe created the world best iPhone and Android app for GitHub — GitPoint.\nChantastic asks about his experience creating GitPoint (a fully featured GitHub client, built in React Native), what performance vernacular like tti , fcp , and Web Workers mean, and common performance pitfalls and misunderstandings found in React apps.\nThey discuss the importance of limiting scope to ship a product, the performance value of Hooks, tools and automations you can use today, and which projects to follow for inspiration.\nFeaturing\nHoussein Djirdeh — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nProgressive React — How to build your React app so more people can use it\nDeveloper Relations — Evangelize Google technologies and passionately advocate for developers' needs.\nHoussein Djirdeh: Progressive React / React Boston 2018\nGitPoint — GitHub in your pocket 📱\ntti — Time to Interactive\nfmp — First Meaningful Paint\nfcp — First Contentful Paint\nfid — First Input Delay\nWeb Worker\nService Worker\nworker-dom — An in-progress (as in very-alpha) implementation of the DOM API intended to run within a Web Worker\nLighthouse — An open-source, automated tool for improving the quality of web pages\nlighthousebot — Run Lighthouse in CI, as a web service, using Docker. Pass/Fail GH pull requests\nwebpagetest.org — Run a free website speed test from multiple locations around the globe using real browsers (IE and Chrome) and at real consumer connection speeds\nbundlesize — Keep your bundle size in check\nweb.dev — Get the web's modern capabilities on your own sites and apps with useful guidance and analysis from web.dev\nPrototyping Lighthouse Stack Packs\ndevelopers.google.com — Build anything with Google\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nHoussein Djirdeh works with the Developer Relations team at Google, educating React developers on web application performance.\nHe created the world best iPhone and Android app for GitHub — GitPoint.\nChantastic asks about his experience creating GitPoint (a fully featured GitHub client, built in React Native), what performance vernacular like `tti`, `fcp`, and `Web Workers` mean, and common performance pitfalls and misunderstandings found in React apps.\nThey discuss the importance of limiting scope to ship a product, the performance value of Hooks, tools and automations you can use today, and which projects to follow for inspiration.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 18550,
+  "outputTokens": 1748,
+  "usd": 0.1092,
+  "basis": "observed (90 runs)"
+ },
+ "usage": {
+  "input": 24243,
+  "output": 1862,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1342,
+ "runMs": 30871,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "a75bec3f-169d-41ae-8825-58cb29b8c5da",
+   "ms": 6964,
+   "usage": {
+    "input": 8801,
+    "output": 499,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "a5a1634a-80bb-48b8-907d-2d8894d2dc3b",
+   "ms": 11829,
+   "usage": {
+    "input": 9049,
+    "output": 879,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "96e1169e-5d93-4ef0-b98e-2c63157951bc",
+   "ms": 6883,
+   "usage": {
+    "input": 6393,
+    "output": 484,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 90223,
+   "speaker": "chantastic",
+   "old": "Jamin",
+   "new": "Jamon",
+   "source": "model-knowledge",
+   "reason": "Infinite Red's CTO is Jamon Holmgren.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 235,
+   "replaced": [
+    "Jamin"
+   ],
+   "tokens": [
+    "Jamon"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "This is React Podcast. I'm chantastic. What is a progressive web app? Why does it matter? And how does it impact you as a React developer? Today we sit down with Houssein Djirdeh to get answers to those questions. If you're like me and you're not totally up to speed on performance initialisms like TTI and FCP, or you're not super well-read on service workers, this is gonna be a great episode for For you. For links and show notes, of which there are many, visit reactpodcast.com/46. This episode is made possible by Infinite Red. Create beautiful, functional web and mobile apps. Say you have an idea for a new product. You know it's gonna slay, but who builds it? Maybe you're a bright-eyed single-person shop entrepreneur with an idea, or you have a big team, but they just don't have enough time. Partner with Infinite Red. They've been designing, shipping, and building web and mobile apps for over How do you know they're experts? They host North America's only React Native conference, Chain React, educating thousands of devs from all over the world. They have a really cool offer for React Podcast listeners. Start a new project with Infinite Red and get 2 tickets to their Chain React conference in July. Meet the team, learn what they're about. Now, if you're not sure how to utilize Infinite Red, check out our episode with CTO Jamin Holmgren. It's episode number 43 to hear all of the ways they partner with you regardless of your team size and help you build the best app possible. Visit infinite.red. Yes, infinite.red. Let them know we sent you and start building the app of your dreams today. Hey, Houssein, how you doing?",
+   "overCorrection": {
+    "oldWords": [
+     "Jamin"
+    ],
+    "newWords": [
+     "Jamon"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 87,
+   "ms": 2159909,
+   "speaker": "Houssein Djirdeh",
+   "old": "developers.google google.com",
+   "new": "developers.google.com",
+   "source": "notes",
+   "reason": "The recogniser doubled part of the domain; the notes list developers.google.com.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 78,
+   "replaced": [
+    "developers.google",
+    "google.com"
+   ],
+   "tokens": [
+    "developers.google.com"
+   ],
+   "segmentBefore": "Yeah, um, I think that one thing I would say is just follow me on Twitter. Um, yeah, um, yeah, 100%. I feel like I try to just talk about all these efforts as much as I can. Um, my Twitter handle is @HDjirdeh, my last name, so H-D-J-I-R-D-H. Um, that's one place to keep, to keep an eye out. Um, keep an eye out in the Chrome Developer channel on Twitter. Keep an eye out on the developers.google google.com website as well. Cause we sort of put those announcements and these sort of things there whenever you can. Um, but yeah, I feel like just, just doing those things, you'll definitely hear about it. Um, which is super cool. And I'm hoping again, you know, the next few quarters there'll be a lot more of these sort of tools and, and guidance that we provide that people will actually like.",
+   "overCorrection": {
+    "oldWords": [
+     "developers.google",
+     "google.com"
+    ],
+    "newWords": [
+     "developers.google.com"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 61,
+   "ms": 1427580,
+   "speaker": "Houssein Djirdeh",
+   "old": "⟦So⟧ ⟦it's⟧ test.org.",
+   "new": "webpagetest.org.",
+   "source": "notes",
+   "reason": "The recogniser split the domain webpagetest.org, which is listed in the notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.6) that does not sound like the original"
+  },
+  {
+   "chunk": 1,
+   "segment": 55,
+   "ms": 1287907,
+   "speaker": "Houssein Djirdeh",
+   "old": "Christopher Baxter and Google",
+   "new": "Kristofer Baxter at Google",
+   "source": "model-knowledge",
+   "reason": "worker-dom was created by Kristofer Baxter at Google; 'and' is low-confidence and should be 'at'.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 1,
+   "segment": 69,
+   "ms": 1542410,
+   "speaker": "Houssein Djirdeh",
+   "old": "Bundle Size",
+   "new": "bundlesize",
+   "source": "notes",
+   "reason": "The library is named bundlesize in the notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "18bac8d482",
+   "segment": 11,
+   "ms": 307440,
+   "time": "00:05:07",
+   "speaker": "Houssein Djirdeh",
+   "words": "Firebase, Fiber,",
+   "note": "'Fiber' is probably a misheard Google product name, possibly Flutter; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "75699a6334",
+   "segment": 17,
+   "ms": 569920,
+   "time": "00:09:29",
+   "speaker": "Houssein Djirdeh",
+   "words": "every DM my job",
+   "note": "Probably 'every day in my job'. The words are not marked low-confidence and the fix would change the word count, so it was not edited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ba93b6aba1",
+   "segment": 44,
+   "ms": 1106450,
+   "time": "00:18:26",
+   "speaker": "chantastic",
+   "words": "TTI, TTL,",
+   "note": "Possibly another acronym, such as FMP or FCP, misheard as TTL.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "aa332ca4e5",
+   "segment": 57,
+   "ms": 1353770,
+   "time": "00:22:33",
+   "speaker": "Houssein Djirdeh",
+   "words": "lives in a device",
+   "note": "The second 'device' may have been misheard; possibly 'device lab'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b79065a9ec",
+   "segment": 83,
+   "ms": 1993508,
+   "time": "00:33:13",
+   "speaker": "Houssein Djirdeh",
+   "words": "then anything, a lot of the polyfills",
+   "note": "The low-confidence word 'anything' may be a misheard verb such as 'removing'; check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:50:15.070Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

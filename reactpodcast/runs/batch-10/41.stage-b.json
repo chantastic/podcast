@@ -1,0 +1,372 @@
+{
+ "stage": "B",
+ "slug": "41",
+ "version": 2,
+ "stageA": {
+  "providerId": "31d68c0e-db41-4c17-b4d1-c674256cf8a7",
+  "fingerprint": "e2992c0677adc1a8f9465d5683ed032bbff0181077647909bab2598260b4576c",
+  "r2": "reactpodcast/transcripts/versions/41/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "e65292f3198c9b49f2c9646988df84fc2956c5ac354c81d6ff86feaa5ea19857",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jared Palmer",
+  "Consultancy",
+  "TypeScript",
+  "Deno",
+  "OCaml",
+  "Fable",
+  "Elm",
+  "Swagger",
+  "Swagger Codegen",
+  "Palantir Technologies",
+  "Shopify Polaris",
+  "Linode",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 41: Be Super with TypeScript and Jared Palmer. On the when, where, what, why, and how much of TypeScript in React.\n\nEpisode notes:\nTypeScript. What is it? How does it help you write better code? Will it help you sleep better at night?\nJared is a lead engineer at The Palmer Group, a strategy, design, and engineering firm.\nThere he uses TypeScript every day to keep code sturdy and maintainable.\nChantastic asks Jared what we need to know to get a little TypeScript into our apps.\nThey discuss the joys and pains of TypeScript in 2019 and how it compares to languages like Reason, OCaml, Fable, and Elm.\nFeaturing\nJared Palmer — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nJared Palmer — Consultancy\nTypeScript\nMoving To React Suspense - Jared Palmer - React Conf 2018\nnpm and the future of JavaScript - Laurie Voss - JSConf US 2018\nThe State of the Octoverse: top programming languages of 2018\nflow\nBuild Your Own Formik Using React Hooks with Jared Palmer (*egghead membership required)\n@babel/preset-typescript\nRealytics/fork-ts-checker-webpack-plugin\nAdding TypeScript to Create React App\nTypeStrong/ts-loader\ns-panferov/awesome-typescript-loader\nrollup-plugin-typescript2\n[RFC] Migrate Jest to TypeScript\ntsdx — Zero-config TypeScript package development\nDeno — A secure runtime for JavaScript and TypeScript built with V8, Rust, and Tokio\nReason — Reason lets you write simple, fast and quality type safe code while leveraging both the JavaScript & OCaml ecosystems.\nOCaml — OCaml is an industrial strength programming language supporting functional, imperative and object-oriented styles\nFable — The compiler that emits JavaScript you can be proud of!\nElm — A delightful language for reliable webapps. Generate JavaScript with great performance and no runtime exceptions.\nSwagger\nSwagger Codegen\nPalantir Technologies — All the TypeScript projects\nShopify Polaris — Our design system helps us work together to build a great experience for all of Shopify’s merchants.\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\n\nDescription:\nTypeScript. What is it? How does it help you write better code? Will it help you sleep better at night?\nJared is a lead engineer at The Palmer Group, a strategy, design, and engineering firm.\nThere he uses TypeScript every day to keep code sturdy and maintainable.\nChantastic asks Jared what we need to know to get a little TypeScript into our apps.\nThey discuss the joys and pains of TypeScript in 2019 and how it compares to languages like Reason, OCaml, Fable, and Elm.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 29340,
+  "outputTokens": 2760,
+  "usd": 0.1726,
+  "basis": "observed (95 runs)"
+ },
+ "usage": {
+  "input": 41005,
+  "output": 2328,
+  "cacheRead": 0
+ },
+ "costUsd": 0.2106,
+ "runMs": 39165,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "300d7839-2d39-4972-a223-0d0d721cf0ee",
+   "ms": 7346,
+   "usage": {
+    "input": 8689,
+    "output": 518,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "677447b0-6ae6-43ab-9fff-2e351e8b6844",
+   "ms": 6555,
+   "usage": {
+    "input": 8253,
+    "output": 447,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "300680f3-f816-4b93-8716-5366d94b748c",
+   "ms": 8541,
+   "usage": {
+    "input": 9368,
+    "output": 602,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "a1be39de-615a-4a22-a677-bf16efc1dcdc",
+   "ms": 6263,
+   "usage": {
+    "input": 10278,
+    "output": 448,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 4,
+   "requestId": "a38e7177-21dd-4de0-92fc-62a49da730e7",
+   "ms": 5183,
+   "usage": {
+    "input": 4417,
+    "output": 313,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 31,
+   "ms": 648370,
+   "speaker": "Jared Palmer",
+   "old": "So Nuclei, for",
+   "new": "So Nuclide, for",
+   "source": "model-knowledge",
+   "reason": "Facebook's Atom-based editor for Flow is Nuclide.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 0,
+   "replaced": [
+    "So",
+    "Nuclei,",
+    "for"
+   ],
+   "tokens": [
+    "So",
+    "Nuclide,",
+    "for"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "So Nuclei, for whatever, like Nuclei and the Flow experience for me, I didn't love- it didn't seem like an integrated thing. It seemed like bolted on.",
+   "overCorrection": {
+    "oldWords": [
+     "Nuclei,"
+    ],
+    "newWords": [
+     "Nuclide,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 31,
+   "ms": 649647,
+   "speaker": "Jared Palmer",
+   "old": "like Nuclei and",
+   "new": "like Nuclide and",
+   "source": "model-knowledge",
+   "reason": "Facebook's Atom-based editor for Flow is Nuclide.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 4,
+   "replaced": [
+    "like",
+    "Nuclei",
+    "and"
+   ],
+   "tokens": [
+    "like",
+    "Nuclide",
+    "and"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "So Nuclide, for whatever, like Nuclei and the Flow experience for me, I didn't love- it didn't seem like an integrated thing. It seemed like bolted on.",
+   "overCorrection": {
+    "oldWords": [
+     "Nuclei"
+    ],
+    "newWords": [
+     "Nuclide"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 39,
+   "ms": 988160,
+   "speaker": "Jared Palmer",
+   "old": "Formic",
+   "new": "Formik",
+   "source": "notes",
+   "reason": "The episode notes list Formik, Jared Palmer's form library; 'Formic' is a mishearing.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 368,
+   "replaced": [
+    "Formic"
+   ],
+   "tokens": [
+    "Formik"
+   ],
+   "segmentBefore": "You can just- Right. So the most expensive part of TypeScript is, well, I would say the most expensive part aside from tooling is the pain of having to type a third-party module that doesn't have types. Now I have gotten pretty good because over the past, again, I've been doing this for like 2 years now. And so now I've got my, my like type foo, third-party type foo is stronger than it used to be. But I remember this used to be really hard and there used to be like not great documentation on it either. Um, and if you've ever had to type, having typed successfully, finally, like a Redux middleware in TypeScript, like that is some crazy stuff. But you know, at the end of the day, like my my my barometer for like, okay, or this should just be any or unknown now, even better, this new type. Um, you know, there there's definitely that. And of course, you don't need to go all the way and type every single thing. And TypeScript now works with JavaScript. In fact, it's really great to just compile JavaScript too. Like, it's a really quick way to just do that. Um, so anyways, um, there are a whole host of things that sort of led me to down this path, but uh and my team. But I guess like the the the big ones were the community support, right? And that's where that's where things really hit a tipping point. Um and this had happened in 2017, really. It was like not even close between Flow and and TypeScript. And then yeah, the editor integration just sort of picked up. And so those were like the two big things. And I guess, you know, we hit some sort of tipping point in the last week or so. But um yeah, it was— uh we we've been in this typed universe for a while. I don't know if you've experienced this. I feel more confident when I write TypeScript. Like I oh absolutely. I did a webinar the other day. For Egghead, and I wrote a lot of- I actually like rewrote, like I basically built like Formic 2 in front of people. Um, and I used JavaScript and I just had like 4 or 5, 6 errors that were just typos that I didn't catch. And I was so used to just leaning on- I've like outsourced my type, like spelling and and stuff like that to TypeScript and just focus on other things. Um, but wow, going back to party mode, as I like to call like normal JavaScript, um, is is quite a challenge.",
+   "overCorrection": {
+    "oldWords": [
+     "Formic"
+    ],
+    "newWords": [
+     "Formik"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 65,
+   "ms": 1836130,
+   "speaker": "Jared Palmer",
+   "old": "Formic.",
+   "new": "Formik.",
+   "source": "notes",
+   "reason": "The library Jared maintains is Formik, as the episode notes say.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 474,
+   "replaced": [
+    "Formic."
+   ],
+   "tokens": [
+    "Formik."
+   ],
+   "segmentBefore": "No. Well, you should never Pro tip, never trust the editor. It's just like a guide. You should always be running a comp- like an actual like TSC process. Uh, and so what you should do then, if you're using the Babel plugin, is if you're using webpack, you'll need to like add- the one I like is fork-ts-webpack-plugin. No, fork-ts-checker- I forget what it is. fork-ts-checker-webpack-plugin. And what this does is in another process or multiple processes, it can actually, um, spawn a bunch of like parallel workers to go do your type checking so that you can basically- and I actually, we actually use this with our regular webpack, um, the regular TypeScript plugin. Again, this is a little confusing, but for the Babel one, you should always use that. That's built into uh Create React App, so you don't have to worry about it. So if you use Create React App, you're gonna get this out of the box. If you're not using Create React App and you do want to use the Babel plugin, you, um, basically need to add a webpack-checker plugin, basically. Um, and then the other sort of another confusing wrinkle is the built- the default ts-loader, the TypeScript loader. Uh, there are two TypeScript loaders, um, for webpack that actually use the, the real TypeScript compiler. One's called awesome-typescript-loader and the other one is called ts-loader. And there's some blog posts, um, about how to optimize ts-loader, but you actually do something very similar to what Babel does where you actually should set it up to only do the transpilation and not the type checking because the type checking happens in a synchronous fashion and just gets really slow as your application grows. So you end up using the fork-ts-checker plugin no matter what. Um, so yeah, so that's how like the tooling of it works. Uh, there's a rollup plugin if you're building a library. Um, and that's like a lot of, I guess, people's challenge with TypeScript is that it is- there's like a lot of configuration to get it working. It's not as seamless as a bootstrapping experience. And but it's very flexible. So you can target ES modules, you can target the browser, you can target Node, you can target whatever flavor of JavaScript you're writing. Um it's not as flexible by default, uh the TypeScript compiler, as let's say Babel. But if you again, if you're in Babel land, you can use other Babel stuff too, right? So you could do like all this other things. And then the other thing that's even more confusing is you can actually run the two things together. You can actually run Babel and TypeScript with like webpack at the same time. And this is real- it's actually, I, we do this a lot for Formic. Um, we first actually compile with TypeScript and then we compile with Babel because Babel's gonna do some other optimizations that TypeScript can't do. Mm-hmm. Um, so yeah, it's just, it's the whole rabbit hole you can go down of tooling. Um, but the big thing with TypeScript is that it's really flexible. And again, it can, it's just a spectrum of how strong of a typed universe you wanna live in. Uh, one of the big knocks against it was that you had to go all in on it, but that's not the case anymore. You can like just write JavaScript and compile with TypeScript, um, which is great. Um, you can also add JSDoc comments in a new way that like, oh wow, um, it will evaluate a .js file and use the, the, the comments, um, with using JSDoc to basically do static analysis, which is kind of cool too. Um, I know that all of the webpack source code has those types of comments in it. So if you wanna see that in action, you go to the webpack source code and somebody over a long period of time, added JSDoc comments to like every single aspect of— or a lot of webpack code, and now they type check it with TypeScript.",
+   "overCorrection": {
+    "oldWords": [
+     "Formic."
+    ],
+    "newWords": [
+     "Formik."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 150,
+   "ms": 3383962,
+   "speaker": "chantastic",
+   "old": "Formic.",
+   "new": "Formik.",
+   "source": "notes",
+   "reason": "Jared Palmer's library Formik, named in the episode notes and in segment 151.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 0,
+   "replaced": [
+    "Formic."
+   ],
+   "tokens": [
+    "Formik."
+   ],
+   "segmentBefore": "Formic.",
+   "overCorrection": {
+    "oldWords": [
+     "Formic."
+    ],
+    "newWords": [
+     "Formik."
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 96,
+   "ms": 2281569,
+   "speaker": "chantastic",
+   "old": "F# sharp",
+   "new": "F#",
+   "source": "model-knowledge",
+   "reason": "The recogniser doubled the language name F#.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 3,
+   "segment": 145,
+   "ms": 3302440,
+   "speaker": "Jared Palmer",
+   "old": "Sean, um, Sean Wang",
+   "new": "Shawn, um, Shawn Wang",
+   "source": "model-knowledge",
+   "reason": "The React TypeScript cheatsheet author is Shawn Wang (swyx).",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a4d7a2afa9",
+   "segment": 57,
+   "ms": 1400047,
+   "time": "00:23:20",
+   "speaker": "Jared Palmer",
+   "words": "not even ⟦permanent.⟧",
+   "note": "Low-confidence word that doesn't fit the sentence; it may be 'pertinent' or something else.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c1ca688dd8",
+   "segment": 81,
+   "ms": 2053950,
+   "time": "00:34:13",
+   "speaker": "Jared Palmer",
+   "words": "based in Go",
+   "note": "Deno was rewritten in Rust (the notes say Rust), but the speaker may really have said Go; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7d9b5a2d80",
+   "segment": 85,
+   "ms": 2161780,
+   "time": "00:36:01",
+   "speaker": "Jared Palmer",
+   "words": "unpackaged.",
+   "note": "Probably the CDN 'unpkg', which is not in the seeds or notes; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cf003f1a1f",
+   "segment": 155,
+   "ms": 3460761,
+   "time": "00:57:40",
+   "speaker": "Jared Palmer",
+   "words": "the— dot,",
+   "note": "Low-confidence words; the speaker probably named a URL or docs page for Create React App's TypeScript setup, but the intended words can't be recovered from the text.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:58:03.855Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

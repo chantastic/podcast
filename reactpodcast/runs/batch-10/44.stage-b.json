@@ -1,0 +1,162 @@
+{
+ "stage": "B",
+ "slug": "44",
+ "version": 2,
+ "stageA": {
+  "providerId": "be243ba6-72a8-4151-bd6e-6d23f6f62137",
+  "fingerprint": "66e6f74c13b8fe7c02ad0c6a24b86f70499428c5c58f0abf027b6cf10994eb62",
+  "r2": "reactpodcast/transcripts/versions/44/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "4ff718d0350eb90a2f3fff8e9b3d20c898af849494fea0f61be4b10706804361",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Nader Dabit",
+  "Manning",
+  "React Native Radio",
+  "AWS Amplify",
+  "Simplecast",
+  "AWS AppSync",
+  "GraphQL",
+  "Open GraphQL",
+  "GraphQL Patterns",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 44: Create Value for Others with Nader Dabit. On podcasting, speaking, mobile devrel at AWS Amplify, AppSync for simple GraphQL servers, and his new book React Native in Action.\n\nEpisode notes:\nNader Dabit is the author on React Native in Action, Host of React Native Radio, Educator, Speaker, and doing developer relations for AWS Cloud.\nChantastic asks about Amplify and AppSync, where they fit into AWS offerings, why they make authentication and GraphQL server setup a breeze, and how we can start using them.\nThey discuss the opportunity and difficulty in podcast, the challenges of author a book, and travel the world speaking and educating.\nFeaturing\nNader Dabit — Twitter , GitHub , Medium\nchantastic — Twitter , GitHub , Website\nAnnouncements\nLearn React in May!\nNew to React?\nWant to learn to learn what the heck we're talking about?\nChantastic is doing a free React primer in the month of May.\nSignup to learn more: .\nManning Discount for React\nUse the discount code podreact19 for a discount on all Manning books, including React Native in Action .\nLinks\nReact Native Radio\nAWS Amplify —\nThe foundation for your cloud-powered mobile & web apps\nNader on Medium\nreactnative.training — Master React Native Quickly\nReact Native in Action\nSimplecast\nAWS AppSync\nGraphQL — A query language for your API\nOpen GraphQL — A GraphQL publication that is open to anything & everything GraphQL related.\nGraphQL Patterns — In depth discussions around everything GraphQL\n\nDescription:\nNader Dabit is the author on React Native in Action, Host of React Native Radio, Educator, Speaker, and doing developer relations for AWS Cloud.\nChantastic asks about Amplify and AppSync, where they fit into AWS offerings, why they make authentication and GraphQL server setup a breeze, and how we can start using them.\nThey discuss the opportunity and difficulty in podcast, the challenges of author a book, and travel the world speaking and educating.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 16801,
+  "outputTokens": 1586,
+  "usd": 0.0989,
+  "basis": "observed (92 runs)"
+ },
+ "usage": {
+  "input": 22375,
+  "output": 862,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1067,
+ "runMs": 20003,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "1ce51570-3fea-4593-a62b-aa732e5ee566",
+   "ms": 1576,
+   "usage": {
+    "input": 8049,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "6a7751f6-da13-49be-9f8a-d636800c3935",
+   "ms": 7032,
+   "usage": {
+    "input": 8827,
+    "output": 422,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "9c94fcba-52ea-4497-ba9a-c5351b3e5d49",
+   "ms": 6318,
+   "usage": {
+    "input": 5499,
+    "output": 424,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 36,
+   "ms": 896280,
+   "speaker": "chantastic",
+   "old": "Meeple",
+   "new": "Manning",
+   "source": "seed",
+   "reason": "Manning runs the early access program (MEAP) and publishes the book; 'Meeple' is a mishearing.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "seed edit below 0.9 confidence (0.7) that does not sound like the original"
+  },
+  {
+   "chunk": 2,
+   "segment": 76,
+   "ms": 2167710,
+   "speaker": "chantastic",
+   "old": "React React Podcast.",
+   "new": "React Podcast.",
+   "source": "seed",
+   "reason": "The recogniser doubled the show name; it is React Podcast.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (3 -> 2) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "cf8d395405",
+   "segment": 36,
+   "ms": 896280,
+   "time": "00:14:56",
+   "speaker": "chantastic",
+   "words": "that Meeple does",
+   "note": "Could be 'MEAP' (Manning Early Access Program) rather than 'Manning'; check audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7b0b43e036",
+   "segment": 76,
+   "ms": 2194790,
+   "time": "00:36:34",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's name is not in the seeds or notes, so the spelling could not be verified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:52:05.833Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

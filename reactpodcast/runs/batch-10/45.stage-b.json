@@ -1,0 +1,357 @@
+{
+ "stage": "B",
+ "slug": "45",
+ "version": 2,
+ "stageA": {
+  "providerId": "375da5a0-859c-42f6-9e4b-5ebc9a4e2f50",
+  "fingerprint": "dd66f8fe9bfbffcd3269e520e6e9ab8021532725f2fc6cf5fa5a3e48effadff0",
+  "r2": "reactpodcast/transcripts/versions/45/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "2e4ba76b5edf5bbb55c636c75be40445b86c285afd1a9e66afd9a50ee6bf2700",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Michael Jackson",
+  "__SECRET_DOM_DO_NOT_USE_OR_YOU_WILL_BE_FIRED",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 45: Version Responsibly with Michael Jackson\n\nEpisode notes:\nVersioning. How do we do it? It's a lot more complicated than \"just use semver!\"\nThis week Michael Jackson joins us again to discuss the pains of versioning, how to avoid them, and why it all comes down to communication.\nChantastic asks about upcoming how React Router v5 will take advantage of new features like Hooks and what versioning strategy they intend to employ with for legacy React Router users.\nThey fumble clumsily around what the various characters in a package.json file mean, discuss outrageous prefixing as a defense mechanism, and partying at the 2019 JSConfUS in Carlsbad.\nFeaturing\nMichael Jackson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nAnnouncements\nLearn React in May!\nNew to React?\nWant to learn to learn what the heck we're talking about?\nChantastic is doing a free React primer in the month of May.\nSignup to learn more: .\nLinks\nsemver\nNew Versioning Scheme — React moves from 0.14 to 15 .\nReact Router v5\nNodeJS io.js Split\nnpm tilde (~) ranges\nnpm caret (^) ranges\nWhat's the difference between tilde(~) and caret(^) in package.json?\nReact Training Spring Tour\n__SECRET_DOM_DO_NOT_USE_OR_YOU_WILL_BE_FIRED\nunpkg.com\nJSConfUS 2019, Carlsbad — in Carlsbad, CA.\n\nDescription:\nVersioning. How do we do it? It's a lot more complicated than \"just use semver!\"\nThis week Michael Jackson joins us again to discuss the pains of versioning, how to avoid them, and why it all comes down to communication.\nChantastic asks about upcoming how React Router v5 will take advantage of new features like Hooks and what versioning strategy they intend to employ with for legacy React Router users.\nThey fumble clumsily around what the various characters in a package.json file mean, discuss outrageous prefixing as a defense mechanism, and partying at the 2019 JSConfUS in Carlsbad.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21085,
+  "outputTokens": 1991,
+  "usd": 0.1242,
+  "basis": "observed (91 runs)"
+ },
+ "usage": {
+  "input": 30013,
+  "output": 1872,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1575,
+ "runMs": 34536,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "f8aa27a1-2104-40a5-822f-b5240c4f0f4f",
+   "ms": 2738,
+   "usage": {
+    "input": 9061,
+    "output": 81,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "0d1869a2-4c4d-4ce6-8e56-babd132df2aa",
+   "ms": 6244,
+   "usage": {
+    "input": 7736,
+    "output": 389,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "15d0097b-89f5-4516-a11e-0e12c7253823",
+   "ms": 12920,
+   "usage": {
+    "input": 9311,
+    "output": 982,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 3
+  },
+  {
+   "chunk": 3,
+   "requestId": "f2609ee8-40cd-4c9a-b0a6-786fa028933c",
+   "ms": 7466,
+   "usage": {
+    "input": 3905,
+    "output": 420,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 127,
+   "ms": 1933380,
+   "speaker": "Michael Jackson",
+   "old": "unpackage.com.",
+   "new": "unpkg.com.",
+   "source": "notes",
+   "reason": "The website Michael maintains is unpkg.com, as listed in the episode links.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 186,
+   "replaced": [
+    "unpackage.com."
+   ],
+   "tokens": [
+    "unpkg.com."
+   ],
+   "segmentBefore": "Um there there was a— we we we we basically figured out how to not uh isolate your route config into one little bundle, into one little spot, right? So every other router on the planet, you know, Nginx, Apache, Express, Rails, whatever router you're using, there's there's like an app and you sort of configure all of your routes. And then the server knows about all the possible routes and that's it. Um and the thing we were going for with React Router was, yeah, that that should be possible. But then so with React Router version 4, that should be possible, absolutely. Um but it should also be possible to have routes that you might not be able to predict. Right up front, you know, and we call those dynamic routes. So what if you're building like a file browser UI, or there was some, there was some bit of UI that was sort of programmatically determined and you, you, you know, you couldn't possibly build them all up front. Um, Unpackage actually— so, uh, listeners might not know, I maintain this website called unpackage.com. Unpackage is basically a massive file browser UI for everything on npm. Uh, if I were to try and build a router that would, you know, try and state all of the paths up front that we could possibly match, it would be impossible because there are literally millions of files on npm and we we wouldn't be able to do that. So the dynamic routing uh comes in very handy in in lots of different situations. Of course, uh if you have dynamic routing, you can always go back and define all of your route config in one spot. Think about, for example, if you have a list of Uh, uh, you know, we do this all the time in React. If you have an array of data and you want to render a list, you just map over the array and generate your list, right? So, uh, so it's easy to go from dynamic to static. It's impossible to go from static to dynamic the other way around. Um, so anyway, so we had this major conceptual shift, uh, and, uh, and we, we, we thought that people would look at it and be like, oh, I, I see what they're doing here. These are real components now. I can easily recreate my old static uh configuration with these new dynamic pieces. But that wasn't the case. A lot of people didn't make that connection. I think a lot of people still haven't made that connection. Like you can, you can literally, you can build anything, like any of your old static route config, you can build it in uh when you have these more powerful sort of dynamic components. So anyway, we're on the, we're on the sort of edge of like another conceptual shift, right? Another major shift, which is now um, you know, now that we have these hooks, so we have these mixins, you know, uh, your, your, your apps can sort of take advantage of those. We can get our bundle size way down. You can just import, um, these tiny pieces. Um, but, you know, we can't do what we did last time essentially with, uh, with another major version right out the gate and just say, well, you know, we understand how you can rebuild your old app with this new stuff. Why doesn't everybody understand that? You know, which is kind of the, the mistake I think that we made last time is we didn't do a good enough job sort of educating people. Um, and so I think my strategy for this next- or I think our strategy rather for this next time around is really just going to be, uh, you know, giving people a separate- giving people a separate module in 5.x. Essentially what we just said, giving people a separate module in 5.x that is you know, React Router Future or React Router whatever, um, and that they can immediately start using in their 5.x branch or in their 5— in their React Router 5 app. Um, and that will be the sort of one of our like long-term supported releases, right? React Router 5, which is essentially 4. Um, if you want to know why we jumped from 4 to 5, I have a blog post about that. Go to go read the blog.",
+   "overCorrection": {
+    "oldWords": [
+     "unpackage.com."
+    ],
+    "newWords": [
+     "unpkg.com."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 127,
+   "ms": 1928452,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage actually-",
+   "new": "unpkg actually-",
+   "source": "notes",
+   "reason": "Product name is unpkg.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 173,
+   "replaced": [
+    "Unpackage",
+    "actually—"
+   ],
+   "tokens": [
+    "unpkg",
+    "actually—"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Um there there was a— we we we we basically figured out how to not uh isolate your route config into one little bundle, into one little spot, right? So every other router on the planet, you know, Nginx, Apache, Express, Rails, whatever router you're using, there's there's like an app and you sort of configure all of your routes. And then the server knows about all the possible routes and that's it. Um and the thing we were going for with React Router was, yeah, that that should be possible. But then so with React Router version 4, that should be possible, absolutely. Um but it should also be possible to have routes that you might not be able to predict. Right up front, you know, and we call those dynamic routes. So what if you're building like a file browser UI, or there was some, there was some bit of UI that was sort of programmatically determined and you, you, you know, you couldn't possibly build them all up front. Um, Unpackage actually— so, uh, listeners might not know, I maintain this website called unpkg.com. Unpackage is basically a massive file browser UI for everything on npm. Uh, if I were to try and build a router that would, you know, try and state all of the paths up front that we could possibly match, it would be impossible because there are literally millions of files on npm and we we wouldn't be able to do that. So the dynamic routing uh comes in very handy in in lots of different situations. Of course, uh if you have dynamic routing, you can always go back and define all of your route config in one spot. Think about, for example, if you have a list of Uh, uh, you know, we do this all the time in React. If you have an array of data and you want to render a list, you just map over the array and generate your list, right? So, uh, so it's easy to go from dynamic to static. It's impossible to go from static to dynamic the other way around. Um, so anyway, so we had this major conceptual shift, uh, and, uh, and we, we, we thought that people would look at it and be like, oh, I, I see what they're doing here. These are real components now. I can easily recreate my old static uh configuration with these new dynamic pieces. But that wasn't the case. A lot of people didn't make that connection. I think a lot of people still haven't made that connection. Like you can, you can literally, you can build anything, like any of your old static route config, you can build it in uh when you have these more powerful sort of dynamic components. So anyway, we're on the, we're on the sort of edge of like another conceptual shift, right? Another major shift, which is now um, you know, now that we have these hooks, so we have these mixins, you know, uh, your, your, your apps can sort of take advantage of those. We can get our bundle size way down. You can just import, um, these tiny pieces. Um, but, you know, we can't do what we did last time essentially with, uh, with another major version right out the gate and just say, well, you know, we understand how you can rebuild your old app with this new stuff. Why doesn't everybody understand that? You know, which is kind of the, the mistake I think that we made last time is we didn't do a good enough job sort of educating people. Um, and so I think my strategy for this next- or I think our strategy rather for this next time around is really just going to be, uh, you know, giving people a separate- giving people a separate module in 5.x. Essentially what we just said, giving people a separate module in 5.x that is you know, React Router Future or React Router whatever, um, and that they can immediately start using in their 5.x branch or in their 5— in their React Router 5 app. Um, and that will be the sort of one of our like long-term supported releases, right? React Router 5, which is essentially 4. Um, if you want to know why we jumped from 4 to 5, I have a blog post about that. Go to go read the blog.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 127,
+   "ms": 1934297,
+   "speaker": "Michael Jackson",
+   "old": "Unpackage is",
+   "new": "unpkg is",
+   "source": "notes",
+   "reason": "Product name is unpkg.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 187,
+   "replaced": [
+    "Unpackage",
+    "is"
+   ],
+   "tokens": [
+    "unpkg",
+    "is"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Um there there was a— we we we we basically figured out how to not uh isolate your route config into one little bundle, into one little spot, right? So every other router on the planet, you know, Nginx, Apache, Express, Rails, whatever router you're using, there's there's like an app and you sort of configure all of your routes. And then the server knows about all the possible routes and that's it. Um and the thing we were going for with React Router was, yeah, that that should be possible. But then so with React Router version 4, that should be possible, absolutely. Um but it should also be possible to have routes that you might not be able to predict. Right up front, you know, and we call those dynamic routes. So what if you're building like a file browser UI, or there was some, there was some bit of UI that was sort of programmatically determined and you, you, you know, you couldn't possibly build them all up front. Um, unpkg actually— so, uh, listeners might not know, I maintain this website called unpkg.com. Unpackage is basically a massive file browser UI for everything on npm. Uh, if I were to try and build a router that would, you know, try and state all of the paths up front that we could possibly match, it would be impossible because there are literally millions of files on npm and we we wouldn't be able to do that. So the dynamic routing uh comes in very handy in in lots of different situations. Of course, uh if you have dynamic routing, you can always go back and define all of your route config in one spot. Think about, for example, if you have a list of Uh, uh, you know, we do this all the time in React. If you have an array of data and you want to render a list, you just map over the array and generate your list, right? So, uh, so it's easy to go from dynamic to static. It's impossible to go from static to dynamic the other way around. Um, so anyway, so we had this major conceptual shift, uh, and, uh, and we, we, we thought that people would look at it and be like, oh, I, I see what they're doing here. These are real components now. I can easily recreate my old static uh configuration with these new dynamic pieces. But that wasn't the case. A lot of people didn't make that connection. I think a lot of people still haven't made that connection. Like you can, you can literally, you can build anything, like any of your old static route config, you can build it in uh when you have these more powerful sort of dynamic components. So anyway, we're on the, we're on the sort of edge of like another conceptual shift, right? Another major shift, which is now um, you know, now that we have these hooks, so we have these mixins, you know, uh, your, your, your apps can sort of take advantage of those. We can get our bundle size way down. You can just import, um, these tiny pieces. Um, but, you know, we can't do what we did last time essentially with, uh, with another major version right out the gate and just say, well, you know, we understand how you can rebuild your old app with this new stuff. Why doesn't everybody understand that? You know, which is kind of the, the mistake I think that we made last time is we didn't do a good enough job sort of educating people. Um, and so I think my strategy for this next- or I think our strategy rather for this next time around is really just going to be, uh, you know, giving people a separate- giving people a separate module in 5.x. Essentially what we just said, giving people a separate module in 5.x that is you know, React Router Future or React Router whatever, um, and that they can immediately start using in their 5.x branch or in their 5— in their React Router 5 app. Um, and that will be the sort of one of our like long-term supported releases, right? React Router 5, which is essentially 4. Um, if you want to know why we jumped from 4 to 5, I have a blog post about that. Go to go read the blog.",
+   "overCorrection": {
+    "oldWords": [
+     "Unpackage"
+    ],
+    "newWords": [
+     "unpkg"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 148,
+   "ms": 2464640,
+   "speaker": "chantastic",
+   "old": "December",
+   "new": "semver",
+   "source": "notes",
+   "reason": "Low-confidence mishearing of 'semver' in a sentence about adhering to semver.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "December"
+   ],
+   "tokens": [
+    "semver"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, well, it sounds to me like the lesson that you've learned from this is that semver, adhering December doesn't opt you out of communicating with the people that you are- that are using your open source. And that it's just one part of this broader idea of like, how do I communicate about this package and how do I help people kind of move their apps forward?",
+   "overCorrection": {
+    "oldWords": [
+     "December"
+    ],
+    "newWords": [
+     "semver"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 98,
+   "ms": 974370,
+   "speaker": "chantastic",
+   "old": "Sember,",
+   "new": "semver,",
+   "source": "notes",
+   "reason": "The versioning scheme named in the episode notes is semver; 'Sember' is a mishearing.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "ordinary word changed but not marked low-confidence (< 0.6)"
+  },
+  {
+   "chunk": 3,
+   "segment": 190,
+   "ms": 2720560,
+   "speaker": "chantastic",
+   "old": "Hussein Jirdeh.)",
+   "new": "Houssein Djirdeh.",
+   "source": "model-knowledge",
+   "reason": "The guest is Houssein Djirdeh, a Google developer advocate known for progressive web and React performance talks.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes punctuation"
+  }
+ ],
+ "listens": [
+  {
+   "id": "c6bb7cf435",
+   "segment": 44,
+   "ms": 529114,
+   "time": "00:08:49",
+   "speaker": "chantastic",
+   "words": "the I/O split",
+   "note": "Refers to the Node/io.js split; recogniser may have rendered 'io.js' as 'I/O'. Check audio before changing.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "29f263349f",
+   "segment": 99,
+   "ms": 1026210,
+   "time": "00:17:06",
+   "speaker": "Michael Jackson",
+   "words": "React 18",
+   "note": "In context a major bump after 16 would be 17; the speaker may have said 17, so check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ed849d155e",
+   "segment": 119,
+   "ms": 1637379,
+   "time": "00:27:17",
+   "speaker": "Michael Jackson",
+   "words": "reinstall @react-router@next",
+   "note": "This could be 'npm install' misheard as 'reinstall'; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4cc467d685",
+   "segment": 123,
+   "ms": 1832449,
+   "time": "00:30:32",
+   "speaker": "Michael Jackson",
+   "words": "I think ⟦that⟧ ⟦one⟧ ⟦with⟧ ⟦code⟧ names for ⟦it,⟧",
+   "note": "Garbled low-confidence run; the intended words are unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b4e93a9278",
+   "segment": 133,
+   "ms": 2214230,
+   "time": "00:36:54",
+   "speaker": "Michael Jackson",
+   "words": "like ⟦Do⟧ not use or you will be fired.",
+   "note": "Refers to __SECRET_DOM_DO_NOT_USE_OR_YOU_WILL_BE_FIRED, but the speaker may have said only part of it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ed849d155e",
+   "segment": 119,
+   "ms": 1637379,
+   "time": "00:27:17",
+   "speaker": "Michael Jackson",
+   "words": "reinstall @react-router@next",
+   "note": "Probably 'npm install react-router@next'; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0ba27d91fd",
+   "segment": 190,
+   "ms": 2749840,
+   "time": "00:45:49",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The spelling of the editor/producer name could not be verified.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "afca7df91d",
+   "segment": 183,
+   "ms": 2697290,
+   "time": "00:44:57",
+   "speaker": "Michael Jackson",
+   "words": "Rudy's",
+   "note": "Taco shop name near La Costa; verify the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:51:17.742Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

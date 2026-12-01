@@ -1,0 +1,505 @@
+{
+ "stage": "B",
+ "slug": "42",
+ "version": 2,
+ "stageA": {
+  "providerId": "cec2f03f-41ed-476b-ab1c-c8c602c926b6",
+  "fingerprint": "25ed0c18c1283ade76a4f30f6d4f798cf7b3bd332d9e335ec6dd5048e11a587f",
+  "r2": "reactpodcast/transcripts/versions/42/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "e7655da1e70fa84b9123868a30e1f7449922b9950000c7072e8eae0d81528091",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Sara Vieira",
+  "Sara Memes",
+  "CSSX",
+  "CodeSandbox",
+  "Linode",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 42: Build Dumb Shit with Sara Vieira. On being you, \"change the world\" bullshit, succeeding against mental illness, and teaching what you know.\n\nEpisode notes:\nSara is a developer on the beloved CodeSandbox app.\nShe's worked for years as a developer advocate, giving brilliant talks across the world, and building some of the wildest sites on the web.\nChantastic asks her about succeeding against mental illness, how she achieved meme status, why we should \"build dumb shit\", and what the heck a developer advocate does.\nThey discuss corporate \"change the world\" bullshit, casual racism, why you should teach what you know, and the shockingly unglamorous lifestyle of a conference speaker.\nFeaturing\nSara Vieira — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nYour brain doesn't have a fix flag\nSara Memes\nMake Frontend Shit Again\nBrainfork.wtf — A podcast about mental health & tech\nCSSX — CSS in MDX\nCodeSandbox\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\n\nDescription:\nSara is a developer on the beloved CodeSandbox app.\nShe's worked for years as a developer advocate, giving brilliant talks across the world, and building some of the wildest sites on the web.\nChantastic asks her about succeeding against mental illness, how she achieved meme status, why we should \"build dumb shit\", and what the heck a developer advocate does.\nThey discuss corporate \"change the world\" bullshit, casual racism, why you should teach what you know, and the shockingly unglamorous lifestyle of a conference speaker.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23467,
+  "outputTokens": 2200,
+  "usd": 0.1379,
+  "basis": "observed (94 runs)"
+ },
+ "usage": {
+  "input": 33562,
+  "output": 2674,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1877,
+ "runMs": 42944,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "3af5fa37-0491-4280-b82a-9cfc500060c6",
+   "ms": 10771,
+   "usage": {
+    "input": 9259,
+    "output": 767,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 3
+  },
+  {
+   "chunk": 1,
+   "requestId": "62ade274-f48b-40cb-aa9e-1496088e2495",
+   "ms": 7175,
+   "usage": {
+    "input": 9726,
+    "output": 470,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "f77e0517-f622-433a-925a-d3fa4eaa3c1b",
+   "ms": 11577,
+   "usage": {
+    "input": 9797,
+    "output": 843,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "be607fe4-088f-44b3-80e1-3c4d401a1f8f",
+   "ms": 8522,
+   "usage": {
+    "input": 4780,
+    "output": 594,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 104460,
+   "speaker": "chantastic",
+   "old": "Sarah,",
+   "new": "Sara,",
+   "source": "notes",
+   "reason": "Guest's name is spelled Sara in the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 214,
+   "replaced": [
+    "Sarah,"
+   ],
+   "tokens": [
+    "Sara,"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Today I get to sit with one of my favorite people to chat with, Sara Vieira. And the main topic today is identity, how to be yourself despite your shortcomings. We talk about being open about mental illness, the importance of building dumb shit that makes you happy, and the surprisingly unglamorous lifestyle of a conference speaker. And finally, she answers a longstanding question for me: what the hell is a developer advocate? This episode of React Podcast is made possible by Linode. Instantly deploy and manage an SSD server in the Linode cloud. Get a server running in seconds with your choice of Linux distro, resources, and node location. Now offering dedicated CPU instances designed for consistent high-performance computing needs like video encoding, game servers, and busy application servers. You've heard a ton about Linode this past month, how I love to use it as a development server for my iPad. They're terrific, reliable user interface, they're fantastic API and CLI tools, and they're amazing documentation. Linode truly has it together and their support is bar none. Give them a try today and get a $20 credit with the promo REACT2019. You can have that code automatically applied by visiting linode.com/react. That's L-I-N-O-D-E dot com slash react. Sarah, I am so excited to have you on the show again. Welcome back.",
+   "overCorrection": {
+    "oldWords": [
+     "Sarah,"
+    ],
+    "newWords": [
+     "Sara,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 13,
+   "ms": 263560,
+   "speaker": "Sara Vieira",
+   "old": "Kitse,",
+   "new": "Kitze,",
+   "source": "model-knowledge",
+   "reason": "Kitze is spelled consistently elsewhere in this segment.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 166,
+   "replaced": [
+    "Kitse,"
+   ],
+   "tokens": [
+    "Kitze,"
+   ],
+   "segmentBefore": "I think most of the thing is that, so I struggle a lot when she goes gonna get deep, like in the first 2 minutes. That's amazing. That's a new record for me. So I, I actually, I struggle a lot with anxiety. Anxiety, like I've done talks about it, that's not a secret. I also struggle a lot with having low self-esteem, which by- oh, during a long time I try to fight it with just trying to be someone else because it's just easier to be someone else. Until I got to a point where I realized that that didn't help at all, like that actually made it worse. Because I realized that what would happen is then when people met me, I would be a completely different person. And this actually happened once back when I used to be like super nice on the internet and just said thank you to everyone and then like didn't actually show my real personality. I met Kitse, and I think that was actually the turning point. It's fucking It's his fault. I met Kitze and he was like, oh my God, you were so- you just made a that's what she said joke. Like, that's not what I expected from you. And I was like, oh, that's right. I'm very nice on the internet. I should- I should not do that.",
+   "overCorrection": {
+    "oldWords": [
+     "Kitse,"
+    ],
+    "newWords": [
+     "Kitze,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 219,
+   "ms": 2257490,
+   "speaker": "Sara Vieira",
+   "old": "Hives is",
+   "new": "Ives is",
+   "source": "model-knowledge",
+   "reason": "The CodeSandbox creator is Ives van Hoorne.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 24,
+   "replaced": [
+    "Hives",
+    "is"
+   ],
+   "tokens": [
+    "Ives",
+    "is"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Yes, so open source is part of my developer advocacy job. And one of the reasons that I chose CodeSandbox is, first of all, Hives is fucking adorable. Second of all, I actually use CodeSandbox and I use it in- so I think one of the first things that I did is because I used CodeSandbox in workshops and what kept happening to me, I don't know if this ever happened to you, but it's like you make this file which is supposed to be your start file for your project and then you forget to like fork it. And then your file is gone. So I made a frozen feature. It's like you can like tap frozen and then when you save it and it just forks it automatically.",
+   "overCorrection": {
+    "oldWords": [
+     "Hives"
+    ],
+    "newWords": [
+     "Ives"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 221,
+   "ms": 2291410,
+   "speaker": "Sara Vieira",
+   "old": "ask Hives",
+   "new": "ask Ives",
+   "source": "model-knowledge",
+   "reason": "The CodeSandbox creator is Ives van Hoorne.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "ask",
+    "Hives"
+   ],
+   "tokens": [
+    "ask",
+    "Ives"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "That's because, that's because it was something that I needed and I was like, I'm not gonna ask Hives to do this. Like, this is part of my job, so I should do this. And then I just stared at the code for 2 weeks and I was like, I'm so dumb. What is this?",
+   "overCorrection": {
+    "oldWords": [
+     "Hives"
+    ],
+    "newWords": [
+     "Ives"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 261,
+   "ms": 2658628,
+   "speaker": "Sara Vieira",
+   "old": "which is Nicholas Berg.",
+   "new": "which is Nikolas Burk.",
+   "source": "model-knowledge",
+   "reason": "Prisma's developer advocate was Nikolas Burk.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "which",
+    "is",
+    "Nicholas",
+    "Berg."
+   ],
+   "tokens": [
+    "which",
+    "is",
+    "Nikolas",
+    "Burk."
+   ],
+   "lane": "evidence",
+   "segmentBefore": "I think for, if you have a product, so for uh for example, one big example is uh Prisma, for example, they have a developer advocate, which is Nicholas Berg. The only reason I know Prisma is because of Nicholas Berg and I've used Prisma, Prisma, Prisma, Prisma. Oh, Prisma is the JavaScript. I",
+   "overCorrection": {
+    "oldWords": [
+     "Nicholas",
+     "Berg."
+    ],
+    "newWords": [
+     "Nikolas",
+     "Burk."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 261,
+   "ms": 2660952,
+   "speaker": "Sara Vieira",
+   "old": "of Nicholas Berg",
+   "new": "of Nikolas Burk",
+   "source": "model-knowledge",
+   "reason": "Prisma's developer advocate was Nikolas Burk.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 38,
+   "replaced": [
+    "of",
+    "Nicholas",
+    "Berg"
+   ],
+   "tokens": [
+    "of",
+    "Nikolas",
+    "Burk"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "I think for, if you have a product, so for uh for example, one big example is uh Prisma, for example, they have a developer advocate, which is Nikolas Burk. The only reason I know Prisma is because of Nicholas Berg and I've used Prisma, Prisma, Prisma, Prisma. Oh, Prisma is the JavaScript. I",
+   "overCorrection": {
+    "oldWords": [
+     "Nicholas",
+     "Berg"
+    ],
+    "newWords": [
+     "Nikolas",
+     "Burk"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 275,
+   "ms": 2776210,
+   "speaker": "Sara Vieira",
+   "old": "formidable.",
+   "new": "Formidable.",
+   "source": "model-knowledge",
+   "reason": "Formidable is the consultancy's name and should be capitalised.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 57,
+   "replaced": [
+    "formidable."
+   ],
+   "tokens": [
+    "Formidable."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I've heard that it's a problem. I don't know, a lot of people live in London. I, I don't know, it's like there's like 10 of us. And, um, it's important for- I think one of these companies, like, for example, Formidable also has a lot of really talented people helping with open source. Exactly. You know, formidable.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 277,
+   "ms": 2784170,
+   "speaker": "Sara Vieira",
+   "old": "formidable,",
+   "new": "Formidable,",
+   "source": "model-knowledge",
+   "reason": "Formidable is the consultancy's name and should be capitalised.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "formidable,"
+   ],
+   "tokens": [
+    "Formidable,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Point and take- point taken. That's my point. I would say like, you know, formidable, right? You're welcome, Ken Wheeler.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 120,
+   "speaker": "chantastic",
+   "old": "Sarah,",
+   "new": "Sara,",
+   "source": "notes",
+   "reason": "",
+   "confidence": 0,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0) that is under the evidence bar"
+  },
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 356450,
+   "speaker": "Sara Vieira",
+   "old": "Sara Drans",
+   "new": "Sarah Drasner",
+   "source": "model-knowledge",
+   "reason": "Likely Sarah Drasner, a well-known developer, misheard.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 1,
+   "segment": 167,
+   "ms": 1758030,
+   "speaker": "Sara Vieira",
+   "old": "use now.",
+   "new": "use Now.",
+   "source": "model-knowledge",
+   "reason": "Refers to Zeit's Now deployment platform, offered as an alternative to Netlify.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "e963e58861",
+   "segment": 8,
+   "ms": 134290,
+   "time": "00:02:14",
+   "speaker": "chantastic",
+   "words": "Kurt Kempel's",
+   "note": "",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e963e58861",
+   "segment": 8,
+   "ms": 134290,
+   "time": "00:02:14",
+   "speaker": "chantastic",
+   "words": "Kurt Kempel's",
+   "note": "The name of the guest on React Podcast episode 13 may be misrecognised.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "659cfab0d0",
+   "segment": 39,
+   "ms": 565620,
+   "time": "00:09:25",
+   "speaker": "Sara Vieira",
+   "words": "Chris Hellman",
+   "note": "The photographer's name at Frontend Newcastle may be misrecognised.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3b9664388f",
+   "segment": 83,
+   "ms": 942778,
+   "time": "00:15:42",
+   "speaker": "Sara Vieira",
+   "words": "Do not apples on the blockchain.",
+   "note": "Phrase seems misheard; possibly a joke product name (e.g. 'Donut apps'). Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "327d60d03d",
+   "segment": 134,
+   "ms": 1484890,
+   "time": "00:24:44",
+   "speaker": "chantastic",
+   "words": "Cher",
+   "note": "The Brainfork guest's name may be misrecognised; check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cc2b200472",
+   "segment": 207,
+   "ms": 2137008,
+   "time": "00:35:37",
+   "speaker": "Sara Vieira",
+   "words": "was Asian Con the last year",
+   "note": "Unclear event name; possibly a conference like JSConf Asia. Check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cd9179d014",
+   "segment": 261,
+   "ms": 2665540,
+   "time": "00:44:25",
+   "speaker": "Sara Vieira",
+   "words": "Prisma is the JavaScript.",
+   "note": "Low-confidence ending; the intended phrase is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c84452398f",
+   "segment": 292,
+   "ms": 2906290,
+   "time": "00:48:26",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's name may be misrecognised; check the spelling against the show credits.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "02225ef466",
+   "segment": 292,
+   "ms": 2909700,
+   "time": "00:48:29",
+   "speaker": "chantastic",
+   "words": "Spec Spec",
+   "note": "Possibly a stutter, or a misrecognised phrase.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:56:56.982Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

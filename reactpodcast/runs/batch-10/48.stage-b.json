@@ -1,0 +1,411 @@
+{
+ "stage": "B",
+ "slug": "48",
+ "version": 2,
+ "stageA": {
+  "providerId": "9e5d875d-dfa5-4678-910c-626ac0aa4903",
+  "fingerprint": "9901075b98fad904cff3c4153c836a7f8b2ae6154e39cff64989315640945214",
+  "r2": "reactpodcast/transcripts/versions/48/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "6bc8a61c206ac99f3d270af7eaf07160e58318f35a06a55d5d0a6db6139c2fde",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jon Rohan",
+  "Emotion",
+  "GitHub Octicons",
+  "Figma",
+  "Figma Developer API",
+  "GitHub Actions",
+  "Figma Action",
+  "Monorepo",
+  "Infinite Red",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 48: Open Source It with Jon Rohan\n\nEpisode notes:\nJon Rohan is an Engineer on the Design Systems Team at GitHub, building tooling for Octicons and Primer — their React component library.\nChantastic asks about his 6 year tenure at GitHub, the inspiration behind his primer.css slam poem, how their using CSS-in-JS and Lerna to structure their work, and his project Figma Actions for seamlessly building icons from Figma design files.\nThey discuss design apps, Monorepos, GitHub Actions, CSS-in-JS, and why you should open source your systems.\nFeaturing\nJon Rohan — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\n25: Make Brilliant Messes with Diana Mounter and Emily Plummer — Previous React Podcast episode with on Design Systems at GitHub\nDesign Systems at GitHub — by Diana Mounter\nPrimer — Resources, tooling, and design guidelines for building interfaces with GitHub’s design system\nGitHub Primercss.io slam poem — a pem about Primer by Jon Rohan\nStyled System — Style props for rapid UI development\nEmotion — CSS-in-JS library designed for high performance style composition\nstyled components — Visual primitives for the component age\nGitHub Octicons — Your project. GitHub's icons\nFAMFAMFAM — Silk\nFigma — A better way to design\nFigma Developer API\nGitHub Actions — Focus on what matters: code\nFigma Action — GitHub action for exporting Figma components\nlerna — 🐉 A tool for managing JavaScript projects with multiple packages\nMonorepo — a software development strategy where code for many projects are stored in the same repository\nPrimer Community on Spectrum\nSponsors\nInfinite Red\nIn over your head with a React or React Native app? Infinite Red can help. They're React Native core contributors who've been designing, building and shipping apps for over 10 years. reactpodcast.infinite.red\n\nDescription:\nJon Rohan is an Engineer on the Design Systems Team at GitHub, building tooling for Octicons and Primer — their React component library.\nChantastic asks about his 6 year tenure at GitHub, the inspiration behind his primer.css slam poem, how their using CSS-in-JS and Lerna to structure their work, and his project Figma Actions for seamlessly building icons from Figma design files.\nThey discuss design apps, Monorepos, GitHub Actions, CSS-in-JS, and why you should open source your systems.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 16659,
+  "outputTokens": 1576,
+  "usd": 0.0982,
+  "basis": "observed (88 runs)"
+ },
+ "usage": {
+  "input": 23230,
+  "output": 1586,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1246,
+ "runMs": 27543,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "2802206d-1dbd-4741-8d8c-554de93617ed",
+   "ms": 9312,
+   "usage": {
+    "input": 7529,
+    "output": 720,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 6,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "839fac0b-ea27-478a-a758-43498fbf5327",
+   "ms": 4761,
+   "usage": {
+    "input": 8464,
+    "output": 271,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "f66b5cda-bb79-46e6-b2c5-593ead1fd2ec",
+   "ms": 8546,
+   "usage": {
+    "input": 7237,
+    "output": 595,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 151060,
+   "speaker": "chantastic",
+   "old": "Hey, John,",
+   "new": "Hey, Jon,",
+   "source": "seed",
+   "reason": "Guest's name is spelled Jon Rohan.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 380,
+   "replaced": [
+    "Hey,",
+    "John,"
+   ],
+   "tokens": [
+    "Hey,",
+    "Jon,"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. So you've specced out a killer component library. What tools do you use to keep it well maintained? Do you employ a monorepo for the task or use many repos? What is a monorepo? You've heard that Lerna is a thing, but is it a thing that will work for you? Is it something that can work if you publish more than just JavaScript. Once you finish the design, there's still a ton of questions that aren't related to code. So today I sit down with Jon Rohan, engineer on the design systems team at GitHub. We talk tooling for component libraries and design systems. We discuss Figma, Lerna, GitHub Actions, and many more on our quest for the perfect designer-developer bridge. If you're tasked with implementing or maintaining your company's design system, guaranteed there's something in this episode for you. For links and notes, visit reactpodcast.com/48. This week's episode is made possible by Infinite Red. Beautiful, functional web and mobile apps. Infinite Red wants to help bring your ideas to life. Got a completely new idea you want to share with the world? They can build it. Have an app that's all kinds of messed up and need help making it agile again? They can help you fix it. Use their expertise in design, mobile, React Native, Elixir, Phoenix, and Ruby on Rails to get your product on track. For a limited time, get 2 tickets to Chain React Conf when you start a new project. Chain React is North America's only React Native conference. While you're there, you can meet the team and see what Infinite Red is all about. Don't have an app that needs building? Let Infinite Red help you build a thriving remote culture. Going remote takes more than passing out laptops and telling everyone to work from home. Communication is hard, and remote communication even harder. Without a solid strategy, you could lose the culture you worked so hard to create. Infinite Red knows the risks. They've taken the plunge, and they want to help you do the same. They wrote the Remote Work Handbook to help you create a thriving remote workplace without sacrificing culture. Download it for free at remote.infinite.red and take the road less commuted. Hey, John, how are you doing?",
+   "overCorrection": {
+    "oldWords": [
+     "John,"
+    ],
+    "newWords": [
+     "Jon,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 2,
+   "ms": 176506,
+   "speaker": "chantastic",
+   "old": "John",
+   "new": "Jon",
+   "source": "seed",
+   "reason": "Guest's name is spelled Jon Rohan.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 60,
+   "replaced": [
+    "John"
+   ],
+   "tokens": [
+    "Jon"
+   ],
+   "segmentBefore": "Good, good. Uh, I am super glad to have you on. Uh, I had Diana and Emily on a couple months ago who you work with, and, um, they just mentioned you and the pieces of the, uh, the GitHub, uh, design systems team that you had put together several times. And so I was like, well, I gotta get John on here now. So, um, so yeah, so that is, uh, so that's why I wanted to talk with you today. For anyone who doesn't know, could you give us a summary of what it is that you do, where you do it, and why you love it?",
+   "overCorrection": {
+    "oldWords": [
+     "John"
+    ],
+    "newWords": [
+     "Jon"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 25,
+   "ms": 735074,
+   "speaker": "Jon Rohan",
+   "old": "Style System.",
+   "new": "Styled System.",
+   "source": "notes",
+   "reason": "The library is Styled System, listed in the notes.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 74,
+   "replaced": [
+    "Style",
+    "System."
+   ],
+   "tokens": [
+    "Styled",
+    "System."
+   ],
+   "segmentBefore": "Um, yeah, I I believe we're still using um styled-system. Uh, and we sort of like bounce before between um using class names and using like Primer CSS and and importing the stylesheet, which we weren't super happy with because of the- like I was talking about, like, total style encapsulation. Um, uh, we used Emotion on an iteration to sort of kind of feel it out, um, and I think we settled on Style System.",
+   "overCorrection": {
+    "oldWords": [
+     "Style"
+    ],
+    "newWords": [
+     "Styled"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 27,
+   "ms": 752460,
+   "speaker": "Jon Rohan",
+   "old": "Brant.",
+   "new": "Brent.",
+   "source": "model-knowledge",
+   "reason": "styled-system was created by Brent Jackson, named in the previous segment.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 7,
+   "replaced": [
+    "Brant."
+   ],
+   "tokens": [
+    "Brent."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Wait, so I'm thinking about styled-system with Brant. And uh what the one with Max, uh styled-components?",
+   "overCorrection": {
+    "oldWords": [
+     "Brant."
+    ],
+    "newWords": [
+     "Brent."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 35,
+   "ms": 827967,
+   "speaker": "Jon Rohan",
+   "old": "using FamFamFam.",
+   "new": "using FAMFAMFAM.",
+   "source": "notes",
+   "reason": "The icon set is spelled FAMFAMFAM in the notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 29,
+   "replaced": [
+    "using",
+    "FamFamFam."
+   ],
+   "tokens": [
+    "using",
+    "FAMFAMFAM."
+   ],
+   "segmentBefore": "Um, yeah, well, let me go back. Um, when I started, uh, I was part of the team that sort of pushed Octicons. Um, when I started, we were using FamFamFam. We didn't actually even have our own icons. Uh, I don't know if you can dig up any screenshots, but like, I think the founders like were using, like, uh, for instance, on a private repo, it would be like the repo name and there'd be like a smiley face next to it from FamFamFam, which made no sense. But it was just like Uh, they don't have a private one, so we'll just put this one here. Uh, and they were looking, you know, they're very dated, and uh, right about that time, uh, screens started getting Retina, you know. Um, so we started talking about trying to make some that were, um, you know, infinitely portable and scalable. And we looked at a lot of options with uh SVG at first. And uh, originally what we did was uh created a whole set in uh Font Icons.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 0,
+   "segment": 35,
+   "ms": 846658,
+   "speaker": "Jon Rohan",
+   "old": "from FamFamFam,",
+   "new": "from FAMFAMFAM,",
+   "source": "notes",
+   "reason": "The icon set is spelled FAMFAMFAM in the notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 84,
+   "replaced": [
+    "from",
+    "FamFamFam,"
+   ],
+   "tokens": [
+    "from",
+    "FAMFAMFAM,"
+   ],
+   "segmentBefore": "Um, yeah, well, let me go back. Um, when I started, uh, I was part of the team that sort of pushed Octicons. Um, when I started, we were using FAMFAMFAM. We didn't actually even have our own icons. Uh, I don't know if you can dig up any screenshots, but like, I think the founders like were using, like, uh, for instance, on a private repo, it would be like the repo name and there'd be like a smiley face next to it from FamFamFam, which made no sense. But it was just like Uh, they don't have a private one, so we'll just put this one here. Uh, and they were looking, you know, they're very dated, and uh, right about that time, uh, screens started getting Retina, you know. Um, so we started talking about trying to make some that were, um, you know, infinitely portable and scalable. And we looked at a lot of options with uh SVG at first. And uh, originally what we did was uh created a whole set in uh Font Icons.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 130,
+   "ms": 2346328,
+   "speaker": "chantastic",
+   "old": "John.",
+   "new": "Jon.",
+   "source": "seed",
+   "reason": "The guest's name is spelled Jon Rohan.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "John."
+   ],
+   "tokens": [
+    "Jon."
+   ],
+   "segmentBefore": "Awesome. Awesome. Well, thank you so much again, John. I really appreciate you taking the time to be on the show.",
+   "overCorrection": {
+    "oldWords": [
+     "John."
+    ],
+    "newWords": [
+     "Jon."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 132,
+   "ms": 2364150,
+   "speaker": "chantastic",
+   "old": "John,",
+   "new": "Jon,",
+   "source": "seed",
+   "reason": "The guest's name is spelled Jon Rohan.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 32,
+   "replaced": [
+    "John,"
+   ],
+   "tokens": [
+    "Jon,"
+   ],
+   "segmentBefore": "Thanks for listening to this episode of React Podcast. Again, links and show notes are available at reactpodcast.com/48. As you go, remember to explore. As I listen back to this chat with John, I was impressed by the way that they embrace new technology. Fits their needs. As a team, they aren't overwhelmed by it but eager to see how it can improve the lives of their teammates. Now, this doesn't mean that you have to address every single trend that pops up on Hacker News, but every once in a while there's that perfect piece of tech that will help you do your job even better. Keep an open eye out for it. Thanks again to Infinite Red for sponsoring this episode. Download the remote work handbook at remote.infinite.red. That's remote.infinite.red. If you start a new project with them, mention React Podcast for 2 tickets to this year's Chain React conference in Portland. It's on track to sell out, so it'll be a hot ticket pretty soon. Find out more about their services and what they do at infinite.red. This episode of React Podcast was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson. You can find React Podcast on Spec, a network to help designers and developers level up. Visit spec.fm to find other shows that will take you further in your career. Help us out by reviewing this show on iTunes. Your reviews help the show grow and help us ensure great guests and awesome content week to week. To join the discussion, visit reactpodcast.com/discuss. Or follow us on Twitter @reactpodcast. I'm @chantastic. To stay out of the discussion but get updates, visit reactpodcast.com/news and sign up for emails. Thanks so much for giving us your attention. We'll be in your ears again next week.",
+   "overCorrection": {
+    "oldWords": [
+     "John,"
+    ],
+    "newWords": [
+     "Jon,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 106,
+   "ms": 1954039,
+   "speaker": "chantastic",
+   "old": "rail",
+   "new": "Rails",
+   "source": "model-knowledge",
+   "reason": "Refers to Ruby on Rails, as the next segment's 'Rails helper' confirms.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 11,
+   "replaced": [
+    "rail"
+   ],
+   "tokens": [
+    "Rails"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Totally, totally. Um, so you did that on the, on the rail side of things?",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "734d0828be",
+   "segment": 87,
+   "ms": 1687059,
+   "time": "00:28:07",
+   "speaker": "Jon Rohan",
+   "words": "There's be gems",
+   "note": "Low-confidence 'be' is probably 'Ruby' (RubyGems, mentioned in segment 39), but the audio should confirm it before any change.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d03e94d1a8",
+   "segment": 69,
+   "ms": 1363833,
+   "time": "00:22:43",
+   "speaker": "Jon Rohan",
+   "words": "remedial tasks",
+   "note": "Low-confidence word; the speaker may have said 'menial' instead.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "b90243d257",
+   "segment": 123,
+   "ms": 2251300,
+   "time": "00:37:31",
+   "speaker": "Jon Rohan",
+   "words": "those four formats",
+   "note": "The low-confidence 'four' might be 'file' or another word; check the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ae93601d23",
+   "segment": 132,
+   "ms": 2420520,
+   "time": "00:40:20",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name spelling is unverified.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:48:18.245Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,474 @@
+{
+ "stage": "B",
+ "slug": "49",
+ "version": 2,
+ "stageA": {
+  "providerId": "4b06e5db-6076-4f51-8f52-88e1d1aa788c",
+  "fingerprint": "438c97d497fe52c27bedab9551387413c04f58e1746f8562245009ed13182f6a",
+  "r2": "reactpodcast/transcripts/versions/49/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "b35df2cebbb47bbe1bdd2db797212a7879b0e40ca6e06a9da583653b90724755",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Scott Tolinski",
+  "Animating React",
+  "AngelFire",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 49: Break In with Scott Tolinski\n\nEpisode notes:\nScott Tolinski is creator of Level Up Tutorials and co-host of Syntax — a tasty treats podcast for web developers.\nHe joins us on React Podcast to talk about career, hobbies, and building a business.\nChantastic asks him about break dancing, YouTube as a career development platform, weeding out hators, and making the jump to independent creator.\nThey discuss podcasting, self-management, embracing ignorance, forcing confidence, determining content value, and importance of being kind to creators.\nFeaturing\nScott Tolinski — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nLevel Up Tutorials — Twitter , YouTube , Website\nAnimating React — Buy Scott's latest course on UI animation in React, using React Spring.\nScott on Instagram — Robotops Crew Bboy\nHow to Top Rock Tutorial\nHow to Breakdance | Footwork Combination\nAngelFire on Wikipedia\nvulfpeck.com\nsyntax.fm\nsyntax.fm live at Reactathon\n\nDescription:\nScott Tolinski is creator of Level Up Tutorials and co-host of Syntax — a tasty treats podcast for web developers.\nHe joins us on React Podcast to talk about career, hobbies, and building a business.\nChantastic asks him about break dancing, YouTube as a career development platform, weeding out hators, and making the jump to independent creator.\nThey discuss podcasting, self-management, embracing ignorance, forcing confidence, determining content value, and importance of being kind to your favorite content creators.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23914,
+  "outputTokens": 2261,
+  "usd": 0.1409,
+  "basis": "observed (87 runs)"
+ },
+ "usage": {
+  "input": 32917,
+  "output": 2158,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1748,
+ "runMs": 39585,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "b4f6c4cf-2817-4f3a-b596-9b0968a76468",
+   "ms": 3109,
+   "usage": {
+    "input": 7321,
+    "output": 117,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "3d3c9a97-4947-420f-bc5a-f67dbe389004",
+   "ms": 12253,
+   "usage": {
+    "input": 8071,
+    "output": 620,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 3
+  },
+  {
+   "chunk": 2,
+   "requestId": "593686e1-60c4-4b46-a9fe-d31ade4e1175",
+   "ms": 5052,
+   "usage": {
+    "input": 8915,
+    "output": 342,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "0e3b3bc5-b131-448f-8e28-48773cb8c968",
+   "ms": 13798,
+   "usage": {
+    "input": 8610,
+    "output": 1079,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 7,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 39,
+   "ms": 1133680,
+   "speaker": "Scott Tolinski",
+   "old": "Ruby SaaS",
+   "new": "Ruby Sass",
+   "source": "model-knowledge",
+   "reason": "Refers to the Ruby Sass CSS preprocessor discussed later in the segment, not SaaS.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 18,
+   "replaced": [
+    "Ruby",
+    "SaaS"
+   ],
+   "tokens": [
+    "Ruby",
+    "Sass"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. Yeah. I think the the first tutorials of mine that got popular uh were the my like Ruby SaaS tutorials, which at the time, like I'm looking back on, they're terrible, but like Um, because I didn't really know a ton about Ruby at the time, but I wanted to- I mean, I knew a lot about, um, using Sass in different environments just through things like, um, I'm trying to remember if it was like even CodeKit at the time was out, but just like really simple ways of using it. And when I made some videos on Sass, like, people had never heard of it, or SCSS. And oh, crazy, we- I had never even heard about it until I was at a meetup and somebody was talking about using Sass And, uh, once I used it for the first time, I was like, people have to know about this. So I like, I made this YouTube series about like the basics of Sass and, um, you know, the Sass team was retweeting them and the Compass team was retweeting them. And next thing I know, I like, you can look at my YouTube views and they're like, yep. Like they just go straight up from when that happened. Um, and then I had like, like 50-some Magento videos that got popular and the Drupal videos got popular. So it was just really funny because it's all born out of like just wanting to provide people the information that like didn't exist on YouTube, right? Yeah.",
+   "overCorrection": {
+    "oldWords": [
+     "SaaS"
+    ],
+    "newWords": [
+     "Sass"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 35,
+   "ms": 1090523,
+   "speaker": "Scott Tolinski",
+   "old": "Expression Engine.",
+   "new": "ExpressionEngine.",
+   "source": "model-knowledge",
+   "reason": "ExpressionEngine is the CMS name and is written as one word.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 225,
+   "replaced": [
+    "Expression",
+    "Engine."
+   ],
+   "tokens": [
+    "ExpressionEngine."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, the motivation was that we were, uh, me and my, my boss and I, Ben Schaff, he was, um, he was like a great mentor to me. And we had just been seeing a lot of YouTube tutorials whenever we were looking up stuff. We're like, oh, we need to do this. And we'd look it up and we'd find a YouTube tutorial and like half of them were terrible. You know, there's like no talking in them or the ones that were, we didn't like the, the guy doing it or it was just like not, not great. And, and we started to realize there was so much, uh, content missing, especially in like the stuff that we were working on day to day. Like we were building Drupal sites and we would run into this like mysterious Drupal bug. And then you had to go sift through errors and and people who were just like talking in a a forum about what the issue actually was. We're like, wouldn't it just be easier to like have someone say, this is how you do it. And if it messes up, then this is how you fix it. Uh, and so we started with that and we, we started it. Together. Uh, I was doing videos on Drupal and he was doing videos on Expression Engine. And uh, we just started as just like a fun little thing to do because we felt like there was all this gaps missing in the content available at the time.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 55,
+   "ms": 2041940,
+   "speaker": "Scott Tolinski",
+   "old": "SaaS",
+   "new": "Sass",
+   "source": "model-knowledge",
+   "reason": "Susy is a grid framework built on the Sass CSS preprocessor, not SaaS.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 645,
+   "replaced": [
+    "SaaS"
+   ],
+   "tokens": [
+    "Sass"
+   ],
+   "lane": "dictionary",
+   "segmentBefore": "Yeah. And it's maybe just because I'm like from uh like um, like Southwest or Southeast Michigan, that like doing the conference talk thing was gonna be kind of tough for me. And it wasn't necessarily- I had never done any public speaking, and even now it kind of freaks me out. So, uh, public speaking for me like wasn't the first inclination. And I, uh, I'm even- even putting up my microphone and start talking on a YouTube video was- take- took a lot of effort for me to get going. I had actually recorded some videos on After Effects first before I did even any web dev stuff. And and and I hated them. I was just like, these are bad. Everything about them is bad. So, um, it almost didn't happen. I almost didn't have the confidence to go through with it and do it. And for me, it was more just, let's just put this out here. And I had done a couple and I kind of found out that I was pretty good at it. I'm also the type of person who- it's not like I'm gonna obsess over things, but like, for instance, I I I get into a routine and that routine feels nice. So Before on Mondays and Wednesdays, I would go and go to breaking practice and I would go practice breakdancing. Uh, and then I got a concussion, which was my second concussion, uh, which uh, of course my two concussions are like big shifts in my life. So at that point I got the concussion the day before Valentine's Day and no, maybe it was on Valentine's Day. No, I mean the day before. Yeah. And, uh, so it was February and by March we had already started Level Up Tutorials. So, uh, I'm a busy person. I was just like, I gotta do something. I'm not gonna be able to- I couldn't work out and I ended up not even being able to work workout or go to the gym until August of that year. So it was like half a, half a year or more that I was like completely sidelined. So in that time, I was just like looking for stuff to do. And, uh, I just hopped on YouTube and, and, and once I got a couple videos up and I found out that people weren't going to massacre me for little mistakes, or, yeah, uh, or I could maybe ignore it a little bit, once I just started doing that, it was, it was just all about putting content out there. And even at the start, there was no necessarily inclinations of building a business or a brand or anything like that. And I had no greater ambitions. There was no like, this is going to help me in my career. It was, let's get this content out here and let's, uh, help some people out and maybe make some ad revenue while we're doing it as a side cash, maybe pay for the rent or something. And, uh, over the course of time, I think it was like my very first job interview after I had the YouTube channel, which would have been like, I don't even know what year, but it would have been like maybe 2014 or something. So a couple of years after I'd started the channel, I went into this interview and uh they asked about the YouTube channel because it was in my resume and they were like, you have 100,000 subscribers on YouTube? I was just like, oh yeah. And they were like, what? And it like got me like a, a really good job. And then the next job I went to, uh I had the same thing and I was like, oh yeah, I have these videos on this, uh SaaS framework called Suzy, which is like a grid framework. And the the the interviewer, like who's a web dev himself, pulls out a pen. He's like, what is this thing? And he starts like taking notes. Uh and so, he was learning from me in the interview. And then all of a sudden, uh I realized that this thing was a great opportunity, um to not only like- again, I had no ambitions of one, being an entrepreneur, two, doing this full-time. Uh I wanted to just work as a web dev in an agency. And that's like primarily where uh, I grew from was that, hey, it's all about the, the content. And, um, every single job interview I ever went to, people were blown away by it. So yeah, it ended up like being a huge driving force in that, in that regard.",
+   "overCorrection": {
+    "oldWords": [
+     "SaaS"
+    ],
+    "newWords": [
+     "Sass"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 55,
+   "ms": 2043290,
+   "speaker": "Scott Tolinski",
+   "old": "Suzy,",
+   "new": "Susy,",
+   "source": "model-knowledge",
+   "reason": "The Sass grid framework is spelled Susy.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 648,
+   "replaced": [
+    "Suzy,"
+   ],
+   "tokens": [
+    "Susy,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. And it's maybe just because I'm like from uh like um, like Southwest or Southeast Michigan, that like doing the conference talk thing was gonna be kind of tough for me. And it wasn't necessarily- I had never done any public speaking, and even now it kind of freaks me out. So, uh, public speaking for me like wasn't the first inclination. And I, uh, I'm even- even putting up my microphone and start talking on a YouTube video was- take- took a lot of effort for me to get going. I had actually recorded some videos on After Effects first before I did even any web dev stuff. And and and I hated them. I was just like, these are bad. Everything about them is bad. So, um, it almost didn't happen. I almost didn't have the confidence to go through with it and do it. And for me, it was more just, let's just put this out here. And I had done a couple and I kind of found out that I was pretty good at it. I'm also the type of person who- it's not like I'm gonna obsess over things, but like, for instance, I I I get into a routine and that routine feels nice. So Before on Mondays and Wednesdays, I would go and go to breaking practice and I would go practice breakdancing. Uh, and then I got a concussion, which was my second concussion, uh, which uh, of course my two concussions are like big shifts in my life. So at that point I got the concussion the day before Valentine's Day and no, maybe it was on Valentine's Day. No, I mean the day before. Yeah. And, uh, so it was February and by March we had already started Level Up Tutorials. So, uh, I'm a busy person. I was just like, I gotta do something. I'm not gonna be able to- I couldn't work out and I ended up not even being able to work workout or go to the gym until August of that year. So it was like half a, half a year or more that I was like completely sidelined. So in that time, I was just like looking for stuff to do. And, uh, I just hopped on YouTube and, and, and once I got a couple videos up and I found out that people weren't going to massacre me for little mistakes, or, yeah, uh, or I could maybe ignore it a little bit, once I just started doing that, it was, it was just all about putting content out there. And even at the start, there was no necessarily inclinations of building a business or a brand or anything like that. And I had no greater ambitions. There was no like, this is going to help me in my career. It was, let's get this content out here and let's, uh, help some people out and maybe make some ad revenue while we're doing it as a side cash, maybe pay for the rent or something. And, uh, over the course of time, I think it was like my very first job interview after I had the YouTube channel, which would have been like, I don't even know what year, but it would have been like maybe 2014 or something. So a couple of years after I'd started the channel, I went into this interview and uh they asked about the YouTube channel because it was in my resume and they were like, you have 100,000 subscribers on YouTube? I was just like, oh yeah. And they were like, what? And it like got me like a, a really good job. And then the next job I went to, uh I had the same thing and I was like, oh yeah, I have these videos on this, uh Sass framework called Suzy, which is like a grid framework. And the the the interviewer, like who's a web dev himself, pulls out a pen. He's like, what is this thing? And he starts like taking notes. Uh and so, he was learning from me in the interview. And then all of a sudden, uh I realized that this thing was a great opportunity, um to not only like- again, I had no ambitions of one, being an entrepreneur, two, doing this full-time. Uh I wanted to just work as a web dev in an agency. And that's like primarily where uh, I grew from was that, hey, it's all about the, the content. And, um, every single job interview I ever went to, people were blown away by it. So yeah, it ended up like being a huge driving force in that, in that regard.",
+   "overCorrection": {
+    "oldWords": [
+     "Suzy,"
+    ],
+    "newWords": [
+     "Susy,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 99,
+   "ms": 3074230,
+   "speaker": "Scott Tolinski",
+   "old": "Karley",
+   "new": "Carli",
+   "source": "model-knowledge",
+   "reason": "Spencer Carli is the React Native instructor; the surname was misspelled.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 65,
+   "replaced": [
+    "Karley"
+   ],
+   "tokens": [
+    "Carli"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Um, it's gonna be the second course released on Level Up Tutorials that I myself have not, uh, recorded. Um, that's something that I've been working with a little bit more lately. So it's a big jump for me. I'm like a big control, like I want to control all the the pieces to the pie here, but, um, it's gonna be recorded by Spencer Karley and he's brilliant. He's a a great teacher. So, uh, I'm really looking forward to that.",
+   "overCorrection": {
+    "oldWords": [
+     "Karley"
+    ],
+    "newWords": [
+     "Carli"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 101,
+   "ms": 3084190,
+   "speaker": "Scott Tolinski",
+   "old": "Nelson,",
+   "new": "Neilson,",
+   "source": "model-knowledge",
+   "reason": "The DevTips creator's surname is Neilson.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 17,
+   "replaced": [
+    "Nelson,"
+   ],
+   "tokens": [
+    "Neilson,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Oh, thank you. Yeah. And it's fun because the first one that we did was, uh, Travis Nelson, uh, who has another very popular YouTube channel, Dev Tips, or he used to, he no longer runs it. He now works for Google. And Travis is just a brilliant uh YouTuber. Um Travis started a couple of years after I did and just like shot up ahead of me in subscribers in no time. And there's like a part of me that was always super jealous, but I love Travis and we're, we're, we're tight. So like, I never wanted to be too jealous about it because it's like, man, he's good. His, his content's good. Like there, I have absolutely nothing to be upset about. The guy, the guy's great. So, uh when I asked, we were having like lunch or something, or we were having breakfast. And I mentioned that I was like looking to do, uh, expand and have people do courses. I didn't even ask him and he was like, oh, I want to do that. I haven't made a course in a long time. And I was just like, okay. Like, you know, I love all of your work. I would absolutely, you know, be happy, you know, if you were the first person to do that. So, um, it's been a big change for me, but, um, it's gonna be really, really super, uh, necessary, especially because we are having our daughter in May and, uh, stuff's gonna get real. So, uh, it's gonna be our second child and That's about to be, uh, it's about to be nuts. So I gotta, I gotta lighten my load just a little bit here.",
+   "overCorrection": {
+    "oldWords": [
+     "Nelson,"
+    ],
+    "newWords": [
+     "Neilson,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 101,
+   "ms": 3087610,
+   "speaker": "Scott Tolinski",
+   "old": "Dev Tips,",
+   "new": "DevTips,",
+   "source": "model-knowledge",
+   "reason": "The channel name is written as one word, DevTips.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 26,
+   "replaced": [
+    "Dev",
+    "Tips,"
+   ],
+   "tokens": [
+    "DevTips,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Oh, thank you. Yeah. And it's fun because the first one that we did was, uh, Travis Neilson, uh, who has another very popular YouTube channel, Dev Tips, or he used to, he no longer runs it. He now works for Google. And Travis is just a brilliant uh YouTuber. Um Travis started a couple of years after I did and just like shot up ahead of me in subscribers in no time. And there's like a part of me that was always super jealous, but I love Travis and we're, we're, we're tight. So like, I never wanted to be too jealous about it because it's like, man, he's good. His, his content's good. Like there, I have absolutely nothing to be upset about. The guy, the guy's great. So, uh when I asked, we were having like lunch or something, or we were having breakfast. And I mentioned that I was like looking to do, uh, expand and have people do courses. I didn't even ask him and he was like, oh, I want to do that. I haven't made a course in a long time. And I was just like, okay. Like, you know, I love all of your work. I would absolutely, you know, be happy, you know, if you were the first person to do that. So, um, it's been a big change for me, but, um, it's gonna be really, really super, uh, necessary, especially because we are having our daughter in May and, uh, stuff's gonna get real. So, uh, it's gonna be our second child and That's about to be, uh, it's about to be nuts. So I gotta, I gotta lighten my load just a little bit here.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 85,
+   "ms": 2747660,
+   "speaker": "Scott Tolinski",
+   "old": "syntax aspect",
+   "new": "Syntax aspect",
+   "source": "notes",
+   "reason": "Syntax is the podcast's proper name.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 170,
+   "replaced": [
+    "syntax",
+    "aspect"
+   ],
+   "tokens": [
+    "Syntax",
+    "aspect"
+   ],
+   "segmentBefore": "Well, it's different. I think Syntax was- so even though we started Level Up Tutorials with Ben and I, um, his, he, he, his career was going in sort of a different direction. Um, he was getting busier. His, uh, his family life was changing because he was, um, having a couple more kids here and there. And he he was just like not able to devote the time to it. So really by the end of 2012, uh, he was no longer doing anything with Level Up Tutorials. Uh, so he was only really making tutorials for the first year or so. And we have an open door policy. So if he ever wants to make any other content, he can come and make content. And that's like very cool with me. He can do it whenever he wants. Uh, but, you know, so Level Up Tutorials has largely felt to me like a totally solo venture with the exception of that inception of it. So for me, the syntax aspect of it was just so great to, uh, have someone like Wes, uh, who's so experienced and, um, we both had these very clear ideas of how we wanted it to be. Uh, it was just such a great experience because for me, I am used to doing everything myself. I programmed all of the Level Up the, the site and the store at the time were all like, you know, coded from scratch by me and all the videos and I did all the editing. It was just like a total one-man band for a long time. So, uh, Syntax for me was actually like a big difference where it felt like it was really, really, um, comfortable to work with somebody who was, you know, uh, like Wes and, you know, so, uh, skilled and talented as he is.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 96,
+   "ms": 3009524,
+   "speaker": "chantastic",
+   "old": "Up tutorials.",
+   "new": "Up Tutorials.",
+   "source": "notes",
+   "reason": "Level Up Tutorials is a proper name.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 28,
+   "replaced": [
+    "Up",
+    "tutorials."
+   ],
+   "tokens": [
+    "Up",
+    "Tutorials."
+   ],
+   "segmentBefore": "Cool. Well, um, tell me a little bit more about what you got going on, uh, coming in the next coming months, uh, with the podcast, your Level Up tutorials. What's going on?",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 3,
+   "segment": 91,
+   "ms": 2878250,
+   "speaker": "Scott Tolinski",
+   "old": "Wolfpack,",
+   "new": "Vulfpeck,",
+   "source": "notes",
+   "reason": "The band is Vulfpeck, listed in the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 3,
+   "segment": 109,
+   "ms": 3183130,
+   "speaker": "Scott Tolinski",
+   "old": "S. Tolinski,",
+   "new": "stolinski,",
+   "source": "model-knowledge",
+   "reason": "Scott's social handle is stolinski, which was split by the recogniser.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  }
+ ],
+ "listens": [
+  {
+   "id": "409eee32ce",
+   "segment": 4,
+   "ms": 146130,
+   "time": "00:02:26",
+   "speaker": "chantastic",
+   "words": "Amy Knight",
+   "note": "Name of developer with finesse strength; not in notes, verify spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7aaa4a7ba9",
+   "segment": 9,
+   "ms": 237390,
+   "time": "00:03:57",
+   "speaker": "Scott Tolinski",
+   "words": "E-Z Rock from Rock City Crew",
+   "note": "B-boy name and crew (possibly Rock Steady Crew); verify.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4a06da87fb",
+   "segment": 35,
+   "ms": 1032350,
+   "time": "00:17:12",
+   "speaker": "Scott Tolinski",
+   "words": "Ben Schaff",
+   "note": "Name of Scott's former boss isn't in the notes; please check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f5efb7660b",
+   "segment": 41,
+   "ms": 1211557,
+   "time": "00:20:11",
+   "speaker": "Scott Tolinski",
+   "words": "Mike McMillan",
+   "note": "Name of the intern designer isn't in the notes; please check the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e2ae3999d2",
+   "segment": 45,
+   "ms": 1441038,
+   "time": "00:24:01",
+   "speaker": "Scott Tolinski",
+   "words": "it was interesting, consuming",
+   "note": "Low-confidence word; the intended word is unclear (possibly 'just' or 'incessantly').",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "39e23721c0",
+   "segment": 97,
+   "ms": 3018530,
+   "time": "00:50:18",
+   "speaker": "Scott Tolinski",
+   "words": "this coming weekend in, uh, yeah.",
+   "note": "Possibly the location of the live show (Reactathon in the notes); unclear from the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e41d48f5cc",
+   "segment": 114,
+   "ms": 3271058,
+   "time": "00:54:31",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Check the spelling of the editor/producer name.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:47:22.383Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}
