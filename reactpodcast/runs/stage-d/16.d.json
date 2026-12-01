@@ -1,0 +1,162 @@
+{
+ "stage": "D",
+ "slug": "16",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "7471d1ec141895e190ae0e18c87a0429b498acc7568295d50401a7f4cf34f87d",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 325,
+ "estimate": {
+  "inputTokens": 18803,
+  "outputTokens": 1000,
+  "usd": 0.0952
+ },
+ "usage": {
+  "input": 25208,
+  "output": 673,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1143,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and speaking at meetups"
+  },
+  {
+   "start_ms": 373800,
+   "line": 50,
+   "title": "Retail e-commerce and Demandware"
+  },
+  {
+   "start_ms": 672720,
+   "line": 95,
+   "title": "Slick Carousel and open source anger"
+  },
+  {
+   "start_ms": 1143836,
+   "line": 131,
+   "title": "What makes open source worth it"
+  },
+  {
+   "start_ms": 1298290,
+   "line": 141,
+   "title": "Formidable projects and urql"
+  },
+  {
+   "start_ms": 1911010,
+   "line": 200,
+   "title": "Hacker News and the perf question"
+  },
+  {
+   "start_ms": 2305900,
+   "line": 231,
+   "title": "Render props versus function children"
+  },
+  {
+   "start_ms": 2816880,
+   "line": 282,
+   "title": "Seattle JS conference app"
+  },
+  {
+   "start_ms": 3034130,
+   "line": 315,
+   "title": "Wrap up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 244,
+   "title": "ReasonML and React Native",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 300,
+   "title": "Reason on the web and Reprocessing",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Ken Wheeler",
+   "kind": "person",
+   "mentions": 5
+  },
+  {
+   "name": "Slick",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "urql",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "ReasonML",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Formidable",
+   "kind": "organization",
+   "mentions": 10
+  },
+  {
+   "name": "Apollo",
+   "kind": "technology",
+   "mentions": 16
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "Reason React",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Reprocessing",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Demandware",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Shadowbox",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Hacker News",
+   "kind": "organization",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "open source maintenance",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "performance profiling",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T09:25:34.772Z"
+}

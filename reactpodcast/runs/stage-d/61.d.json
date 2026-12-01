@@ -1,0 +1,154 @@
+{
+ "stage": "D",
+ "slug": "61",
+ "version": 3,
+ "model": "claude-opus-5-5",
+ "key": "35b80c24a82c060c9f092c486c28919b9d753fbd0849c3811bd3b460fc85d4ae",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 172,
+ "estimate": {
+  "inputTokens": 16983,
+  "outputTokens": 1000,
+  "usd": 0.0879
+ },
+ "usage": {
+  "input": 19975,
+  "output": 684,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0936,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and G2i sponsor"
+  },
+  {
+   "start_ms": 136110,
+   "line": 5,
+   "title": "How GitHub Package Registry started"
+  },
+  {
+   "start_ms": 479270,
+   "line": 31,
+   "title": "What a package registry does"
+  },
+  {
+   "start_ms": 729050,
+   "line": 47,
+   "title": "Choosing ecosystems and delete policies"
+  },
+  {
+   "start_ms": 1015320,
+   "line": 62,
+   "title": "Package security and supply chain attacks"
+  },
+  {
+   "start_ms": 1407900,
+   "line": 87,
+   "title": "Trusting people and organizations"
+  },
+  {
+   "start_ms": 1626030,
+   "line": 99,
+   "title": "Monorepos with GitHub Actions"
+  },
+  {
+   "start_ms": 1974550,
+   "line": 116,
+   "title": "Dear GitHub and customer obsession"
+  },
+  {
+   "start_ms": 2518700,
+   "line": 147,
+   "title": "Beta feedback and what's next"
+  },
+  {
+   "start_ms": 2734920,
+   "line": 163,
+   "title": "Where to find Phani and outro"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "GitHub Package Registry",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "facts and opinions",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "supply chain attack",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "GitHub Actions",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "npm",
+   "kind": "technology",
+   "mentions": 19
+  },
+  {
+   "name": "Dear GitHub letter",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "customer obsession",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "The Problem of Package Manager Trust",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Phil Haack",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "SSDeep/Context-Triggered-Piecewise-Hashing",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "monorepo",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Docker",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "RubyGems",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "delete policies",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "GitHub",
+   "kind": "organization",
+   "mentions": 77
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Phani Raju leads GitHub Package Registry and splits every registry into facts and opinions: package metadata stored through GraphQL, with npm or RubyGems as the protocol on top. He and chantastic cover supply chain attacks, fuzzy hashing, organizational trust, delete policies, and monorepos with GitHub Actions. He explains how the Dear GitHub letter pushed GitHub toward customer obsession.",
+ "createdAt": "2026-12-01T09:30:28.862Z"
+}

@@ -1,0 +1,134 @@
+{
+ "stage": "D",
+ "slug": "14",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "4ad596538baf7d2b40ea8a9da3036977d0d6091e7b140f21babadb57bd8c8bf5",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 114,
+ "estimate": {
+  "inputTokens": 11673,
+  "outputTokens": 1000,
+  "usd": 0.0667
+ },
+ "usage": {
+  "input": 14493,
+  "output": 567,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0693,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "From electrical engineering to Airbnb"
+  },
+  {
+   "start_ms": 544550,
+   "line": 40,
+   "title": "Why VX is not a charting library"
+  },
+  {
+   "start_ms": 821630,
+   "line": 52,
+   "title": "Merging D3 and React"
+  },
+  {
+   "start_ms": 1089130,
+   "line": 65,
+   "title": "Unopinionated primitives and what people build"
+  },
+  {
+   "start_ms": 1340760,
+   "line": 76,
+   "title": "Road to v1 and design regrets"
+  },
+  {
+   "start_ms": 1791890,
+   "line": 103,
+   "title": "ReasonML, React Sketch.app and react-dates"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "VX",
+   "kind": "technology",
+   "mentions": 32
+  },
+  {
+   "name": "D3",
+   "kind": "technology",
+   "mentions": 23
+  },
+  {
+   "name": "Harrison Shoff",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Airbnb",
+   "kind": "organization",
+   "mentions": 21
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 35
+  },
+  {
+   "name": "Data UI",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "react-dates",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "My Airbnb Story",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Rails",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "D3 Brush",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "ReasonML",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Sketch.app",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "jQuery",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Chris Williams",
+   "kind": "person",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Harrison Shoff is building VX, a set of low-level D3 components for React that stays unopinionated about state, styling and animation. He explains why Airbnb teams kept outgrowing charting libraries, what still blocks v1 (brush and zoom), and the fill-function API he may drop. He also covers his path from electrical engineering to Airbnb, Data UI, and react-dates.",
+ "createdAt": "2026-12-01T09:21:37.270Z"
+}

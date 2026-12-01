@@ -1,0 +1,10 @@
+00:00:00 Meet the React core team
+00:03:05 Discovering React at Khan Academy
+00:10:02 Contributing and React as a product
+00:16:44 Upgrading 50,000 components
+00:21:03 The React 16 rewrite
+00:25:03 Testing bundles and the build process
+00:30:12 Async React at Facebook
+00:33:13 Being trans and inclusion
+00:38:57 Talking with kids
+00:41:05 Sign-off

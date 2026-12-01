@@ -1,0 +1,10 @@
+00:00:00 New house and Kurt's story
+00:04:37 GraphQL at Major League Soccer
+00:08:24 How to get buy-in
+00:14:07 Decision day and DataLoader
+00:20:13 Debugging Node with NodeSource
+00:25:52 Joining Gatsby
+00:31:28 Gatsby tooling and sensible defaults
+00:36:41 Plugin architectures and components
+00:44:02 React Native DOM and Lona
+00:49:16 Wrap-up

@@ -1,0 +1,156 @@
+{
+ "stage": "D",
+ "slug": "11",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "61cef9310e2b062e2c20a55efdf9904fe1588f33a90f5146ac7f2a2f76bfb0e4",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 132,
+ "estimate": {
+  "inputTokens": 12822,
+  "outputTokens": 1000,
+  "usd": 0.0713
+ },
+ "usage": {
+  "input": 15319,
+  "output": 637,
+  "cacheRead": 0
+ },
+ "costUsd": 0.074,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Meet the React core team"
+  },
+  {
+   "start_ms": 185453,
+   "line": 16,
+   "title": "Discovering React at Khan Academy"
+  },
+  {
+   "start_ms": 602150,
+   "line": 42,
+   "title": "Contributing and React as a product"
+  },
+  {
+   "start_ms": 1004670,
+   "line": 60,
+   "title": "Upgrading 50,000 components"
+  },
+  {
+   "start_ms": 1263470,
+   "line": 72,
+   "title": "The React 16 rewrite"
+  },
+  {
+   "start_ms": 1503350,
+   "line": 83,
+   "title": "Testing bundles and the build process"
+  },
+  {
+   "start_ms": 1812280,
+   "line": 98,
+   "title": "Async React at Facebook"
+  },
+  {
+   "start_ms": 1993697,
+   "line": 108,
+   "title": "Being trans and inclusion"
+  },
+  {
+   "start_ms": 2337580,
+   "line": 123,
+   "title": "Talking with kids"
+  },
+  {
+   "start_ms": 2465430,
+   "line": 131,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Sophie Alpert",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 92
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 23
+  },
+  {
+   "name": "Khan Academy",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "React 16",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "async rendering",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Sebastian",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Improving the Repository Infrastructure",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Dan Abramov",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "monorepo",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Rollup",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "gender dysphoria",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Backbone",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "codemods",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "fragments",
+   "kind": "technology",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T09:18:26.440Z"
+}

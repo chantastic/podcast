@@ -1,0 +1,6 @@
+00:00:00 From electrical engineering to Airbnb
+00:09:04 Why VX is not a charting library
+00:13:41 Merging D3 and React
+00:18:09 Unopinionated primitives and what people build
+00:22:20 Road to v1 and design regrets
+00:29:51 ReasonML, React Sketch.app and react-dates

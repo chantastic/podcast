@@ -1,0 +1,159 @@
+{
+ "stage": "D",
+ "slug": "12",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "6102c83841f273a9caf1b7247375674c5e8bb6c04150aaf25d77591d9ba37507",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 358,
+ "estimate": {
+  "inputTokens": 19881,
+  "outputTokens": 1000,
+  "usd": 0.0995
+ },
+ "usage": {
+  "input": 26310,
+  "output": 668,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1186,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Small towns and bad movies"
+  },
+  {
+   "start_ms": 220157,
+   "line": 33,
+   "title": "Developer relations and GraphQL at Joyent"
+  },
+  {
+   "start_ms": 598130,
+   "line": 73,
+   "title": "From WordPress and Angular to React"
+  },
+  {
+   "start_ms": 1136560,
+   "line": 117,
+   "title": "GraphQL and the end of loading"
+  },
+  {
+   "start_ms": 1374210,
+   "line": 137,
+   "title": "Naming render props"
+  },
+  {
+   "start_ms": 1683200,
+   "line": 184,
+   "title": "Testing without crying"
+  },
+  {
+   "start_ms": 2083180,
+   "line": 222,
+   "title": "React Component Component"
+  },
+  {
+   "start_ms": 2367900,
+   "line": 249,
+   "title": "Destructured pony and visual learning"
+  },
+  {
+   "start_ms": 2697840,
+   "line": 277,
+   "title": "Consistency and git blame"
+  },
+  {
+   "start_ms": 2846100,
+   "line": 302,
+   "title": "Workshops and AwesomeTalks.party"
+  },
+  {
+   "start_ms": 3180520,
+   "line": 336,
+   "title": "Shout out to Jared Palmer"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Sara Vieira",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 20
+  },
+  {
+   "name": "Apollo",
+   "kind": "technology",
+   "mentions": 22
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 67
+  },
+  {
+   "name": "render props",
+   "kind": "concept",
+   "mentions": 11
+  },
+  {
+   "name": "stateless components",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "testing",
+   "kind": "concept",
+   "mentions": 15
+  },
+  {
+   "name": "Angular 1",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "React Component Component",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "server-side rendering",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "AwesomeTalks.party",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "styled-components",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Jared Palmer",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "After.js",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "destructuring",
+   "kind": "concept",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Sara Vieira went from WordPress and Angular 1 timeouts to React, GraphQL and Apollo. She shares how one wrapped query component killed loading state, why she dislikes the term render props, and how to test React by keeping components stateless and passing them empty props. She also covers her free GraphQL workshops and server-rendering AwesomeTalks.party, with help from Jared Palmer.",
+ "createdAt": "2026-12-01T09:19:21.259Z"
+}

@@ -1,0 +1,181 @@
+{
+ "stage": "D",
+ "slug": "67",
+ "version": 3,
+ "model": "claude-opus-5-5",
+ "key": "6d992050bef093d6ce825daed75d526294fc3eb8f088bc9018050ae4cf9e0665",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 217,
+ "estimate": {
+  "inputTokens": 18408,
+  "outputTokens": 1000,
+  "usd": 0.0936
+ },
+ "usage": {
+  "input": 22441,
+  "output": 748,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1047,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 195630,
+   "line": 7,
+   "title": "Conference talks versus workshops"
+  },
+  {
+   "start_ms": 542180,
+   "line": 36,
+   "title": "Blogging and live coding"
+  },
+  {
+   "start_ms": 715690,
+   "line": 46,
+   "title": "Build an audience first"
+  },
+  {
+   "start_ms": 971280,
+   "line": 59,
+   "title": "Timeboxing and consistency"
+  },
+  {
+   "start_ms": 1331080,
+   "line": 74,
+   "title": "Side hustle and the day job"
+  },
+  {
+   "start_ms": 1662640,
+   "line": 100,
+   "title": "Talking openly about salary"
+  },
+  {
+   "start_ms": 1935990,
+   "line": 116,
+   "title": "Info products and scaling income"
+  },
+  {
+   "start_ms": 2169240,
+   "line": 132,
+   "title": "Burnout"
+  },
+  {
+   "start_ms": 2387160,
+   "line": 148,
+   "title": "Learn While You Poop"
+  },
+  {
+   "start_ms": 2641120,
+   "line": 167,
+   "title": "Writing books and video"
+  },
+  {
+   "start_ms": 2913080,
+   "line": 187,
+   "title": "Platforms for selling courses"
+  },
+  {
+   "start_ms": 3273350,
+   "line": 213,
+   "title": "Wrap-up and sponsors"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 137,
+   "title": "Hats, parrot and persona",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 193,
+   "title": "Serverless Handbook",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Swizec Teller",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "timeboxing",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "side hustle",
+   "kind": "concept",
+   "mentions": 10
+  },
+  {
+   "name": "live coding",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "blogging",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "info products",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "burnout",
+   "kind": "concept",
+   "mentions": 8
+  },
+  {
+   "name": "Learn While You Poop",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Serverless Handbook",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Why Programmers Work at Night",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Packt",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Teachable",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Gumroad",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "es6cheatsheet.com",
+   "kind": "work",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "salary transparency",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Swizec Teller works a startup job and still blogs two to three times a week, live codes, and sells info products. He tells chantastic the secret is strict timeboxing: 7 to 9 AM on the side hustle, then work, then gym. He covers sharing his salary, $150,000 from info products in five years, burnout, Learn While You Poop, self-publishing versus Packt, and his upcoming Serverless Handbook.",
+ "createdAt": "2026-12-01T09:31:28.852Z"
+}

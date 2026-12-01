@@ -1,0 +1,149 @@
+{
+ "stage": "D",
+ "slug": "15",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "9b03ca59567c287e23cc29cd550ab62870c2468f38645294f680ba807a2ff0c7",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 142,
+ "estimate": {
+  "inputTokens": 11703,
+  "outputTokens": 1000,
+  "usd": 0.0668
+ },
+ "usage": {
+  "input": 14643,
+  "output": 609,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0708,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and JSConf Asia"
+  },
+  {
+   "start_ms": 176960,
+   "line": 27,
+   "title": "Data Sketches with Nadieh Bremer"
+  },
+  {
+   "start_ms": 390359,
+   "line": 39,
+   "title": "Using D3 and React together"
+  },
+  {
+   "start_ms": 748780,
+   "line": 54,
+   "title": "Why D3 intimidates developers"
+  },
+  {
+   "start_ms": 1043589,
+   "line": 69,
+   "title": "Creative process for custom visualizations"
+  },
+  {
+   "start_ms": 1420143,
+   "line": 85,
+   "title": "Exploring unpkg data"
+  },
+  {
+   "start_ms": 1752880,
+   "line": 110,
+   "title": "Freelance data visualization work"
+  },
+  {
+   "start_ms": 1930690,
+   "line": 118,
+   "title": "Projects and people to follow"
+  },
+  {
+   "start_ms": 2309820,
+   "line": 141,
+   "title": "Wrap-up"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "D3",
+   "kind": "technology",
+   "mentions": 31
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 44
+  },
+  {
+   "name": "enter, update, exit pattern",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Data Sketches",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Nadieh Bremer",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "Frontend Masters",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Hamilton",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "unpkg",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Semiotic",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Elijah Meeks",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "RJ Andrews",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "data storytelling",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "generative art",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "teamLab",
+   "kind": "organization",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Shirley Wu thinks React developers already know the hard part of D3: React's diffing does the enter, update, exit pattern for them. She shares her process for custom visualizations with Data Sketches and Hamilton: start from curiosity and data, not a chart. She also covers freelance work for media, SFMOMA and a satellite imaging company, and her Frontend Masters workshops.",
+ "createdAt": "2026-12-01T09:24:38.728Z"
+}

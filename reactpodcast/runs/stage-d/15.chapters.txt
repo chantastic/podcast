@@ -1,0 +1,9 @@
+00:00:00 Intro and JSConf Asia
+00:02:56 Data Sketches with Nadieh Bremer
+00:06:30 Using D3 and React together
+00:12:28 Why D3 intimidates developers
+00:17:23 Creative process for custom visualizations
+00:23:40 Exploring unpkg data
+00:29:12 Freelance data visualization work
+00:32:10 Projects and people to follow
+00:38:29 Wrap-up

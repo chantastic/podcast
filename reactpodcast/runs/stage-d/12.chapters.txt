@@ -1,0 +1,11 @@
+00:00:00 Small towns and bad movies
+00:03:40 Developer relations and GraphQL at Joyent
+00:09:58 From WordPress and Angular to React
+00:18:56 GraphQL and the end of loading
+00:22:54 Naming render props
+00:28:03 Testing without crying
+00:34:43 React Component Component
+00:39:27 Destructured pony and visual learning
+00:44:57 Consistency and git blame
+00:47:26 Workshops and AwesomeTalks.party
+00:53:00 Shout out to Jared Palmer

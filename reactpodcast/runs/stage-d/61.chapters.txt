@@ -1,0 +1,10 @@
+00:00:00 Intro and G2i sponsor
+00:02:16 How GitHub Package Registry started
+00:07:59 What a package registry does
+00:12:09 Choosing ecosystems and delete policies
+00:16:55 Package security and supply chain attacks
+00:23:27 Trusting people and organizations
+00:27:06 Monorepos with GitHub Actions
+00:32:54 Dear GitHub and customer obsession
+00:41:58 Beta feedback and what's next
+00:45:34 Where to find Phani and outro
