@@ -1,0 +1,353 @@
+{
+ "stage": "B",
+ "slug": "50",
+ "version": 2,
+ "stageA": {
+  "providerId": "fb58bd20-001b-4e59-9b42-0be1229daab2",
+  "fingerprint": "5c95fb1ece31c6ec955c6b54f0109ac7f769c8190c6ab62c1e0b1b9f3c8c3112",
+  "r2": "reactpodcast/transcripts/versions/50/2.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "0967335ded7da1dea83a74268c7bade0dcb1df73e2e0115b5d16af61ab7078ec",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Saron Yitbarek",
+  "Flatiron School",
+  "Michel Martin",
+  "Recode Decode",
+  "Kara Swisher",
+  "CodeNewbie",
+  "#CodeNewbie Twitter Chats",
+  "Codeland",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 50: Code and Trust with Saron Yitbarek\n\nEpisode notes:\nSaron Yitbarek is the CEO and founder of CodeNewbie, the most supportive community of programmers and people learning to code. She's also the vibrant host of the CodeNewbie Podcast, Basecs Podcast, and Command Line Heroes (a Red Hat podcast).\nChantastic Asks her about learning in public, interviewing the world’s greatest developers, the art of storytelling, and aggressive kindness that surround her #CodeNewbie twitter chats.\nThey discuss podcasting, building a community you can trust, shower new developers with love and support, and what it takes to put on the most supportive conference in the world.\nFeaturing\nSaron Yitbarek — Twitter , Website\nchantastic — Twitter , GitHub , Website\nLinks\nCodeNewbie — Twitter , Website\nCodeland — Twitter , Website\nFlatiron School\nMichel Martin — Weekend Host, All Things Considered\nStarbucks’ Howard Schultz Doesn’t Sleep—But Don’t Blame the Coffee — Alec Baldwin’s abrupt interview style on Here’s the Thing\nRecode Decode — Kara Swisher ’s podcast on Vox\nCodeNewbie — Most supportive community of programmers and people learning to code\n#CodeNewbie Twitter Chats — Join our weekly #CodeNewbie twitter chat, every Wed @ 9PM EST\nSaron Yitbarek of CodeNewbie at Red Hat Summit 2018 — “Code and…”\nCodeland — The only conference designed for new and growing developers, July 22 in New York\nYour Perfect Tech Talk — Saron’s stellar advice on giving a great tech talk\nHow to Build a Magical Living Room by Saron Yitbarek — Saron’s 2018 RubyConf Keynote where she talks about interpreting constructive feedback\n\nDescription:\nSaron Yitbarek is the CEO and founder of CodeNewbie, the most supportive community of programmers and people learning to code. She's also the vibrant host of the CodeNewbie Podcast, Basecs Podcast, and Command Line Heroes (a Red Hat podcast).\nChantastic Asks her about learning in public, interviewing the world’s greatest developers, the art of storytelling, and aggressive kindness that surround her #CodeNewbie twitter chats.\nThey discuss podcasting, building a community you can trust, shower new developers with love and support, and what it takes to put on the most supportive conference in the world.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 24789,
+  "outputTokens": 2329,
+  "usd": 0.1457,
+  "basis": "observed (96 runs)"
+ },
+ "usage": {
+  "input": 33492,
+  "output": 1836,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1707,
+ "runMs": 39423,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "5fab35eb-f93d-4323-bd8d-de7b5b974c9c",
+   "ms": 8374,
+   "usage": {
+    "input": 8812,
+    "output": 556,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "5e8dff39-4645-457d-b507-7b7186bce87b",
+   "ms": 7649,
+   "usage": {
+    "input": 9233,
+    "output": 503,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "5df20a30-8020-4fc1-ba84-57dc5b2f40e1",
+   "ms": 6422,
+   "usage": {
+    "input": 9798,
+    "output": 405,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "bb4a6063-d45f-4aff-890a-75cdbbcd70ea",
+   "ms": 11209,
+   "usage": {
+    "input": 5649,
+    "output": 372,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 40843,
+   "speaker": "chantastic",
+   "old": "#BayCS",
+   "new": "#Basecs",
+   "source": "notes",
+   "reason": "The episode notes list the Basecs Podcast, which she co-hosts with Vaidehi Joshi.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 79,
+   "replaced": [
+    "#BayCS"
+   ],
+   "tokens": [
+    "#Basecs"
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. Are you new to web development and looking for a positive, inclusive community to join? Are you building a community right now and want to learn how to support it and foster the creative spirit? Have we got a show for you. Today we sit down with Saron Yitbarek to talk podcasting, community building, and organizing the most positive conference on the planet. She is the incredible host of 3 amazing shows: #CodeNewbie, #BayCS with Vaidehi Joshi, and #CommandLineHeroes. She's building community through her twice-weekly #CodeNewbie Twitter Chats and the positive, inclusive, inspiring conference Codeland. I wanted to have her on the show this week because tickets for Codeland just went on sale, and I think you should go. Codeland is packed with talks and workshops that show how code applies to art, music, health, and socioeconomic issues. It's July 22nd in New York City. Now, maybe you can't make it, that date doesn't work for you, but as you listen to this show, you're thinking, I really love this vision and I want to support it. You can do that through a pay-it-forward ticket. This is amazing. This allows someone to attend the conference who wouldn't be able to otherwise. Get your tickets at codelandconf.com. Through the course of this episode, I think that you will see why buying a ticket for someone to attend this conference is a great investment in the hands of Saron. And now into the show. Saron, welcome to the show.",
+   "overCorrection": {
+    "oldWords": [
+     "#BayCS"
+    ],
+    "newWords": [
+     "#Basecs"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 938250,
+   "speaker": "Saron Yitbarek",
+   "old": "first started Code Newbie,",
+   "new": "first started CodeNewbie,",
+   "source": "seed",
+   "reason": "Name of the community Saron founded is spelled as one word.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 204,
+   "replaced": [
+    "first",
+    "started",
+    "Code",
+    "Newbie,"
+   ],
+   "tokens": [
+    "first",
+    "started",
+    "CodeNewbie,"
+   ],
+   "segmentBefore": "I think it's very hard to be your listener if you don't spend time with your listener. So, for me, um, the kind of natural built-in way I spend regular quality time with the community is that I do the Twitter Chats, right? We do 2 Twitter Chats a week. We do the Wednesday Twitter Chats at 6:00 PM Pacific, 9:00 PM Eastern time. And then we have the Sunday Coding Check-ins at 11:00 AM Pacific, 2:00 PM Eastern time. And that's my like regular built-in scheduled opportunity to uh talk to people, hang out with them, hear their stories, get to know them a little bit better, figure out what they care about, what they're up to, what they're struggling with. And so the more time I get to spend directly engaging with the community, the better I can put on my like Code Newbie hat. And you know what I mean? And like pull that, because that's the thing that, um, you know, is, is tough about managing a community is the more experience you have managing the community, the easier it is to get away from that community, right? Like when I was, uh, like 5, 6 years ago when I first started Code Newbie, I was a Code Newbie. Now I'm kind of not, you know, like I've, I've, I've gotten better at coding and frankly, a lot of what I do isn't even technical work anymore. A lot of what I do with podcasting and writing is more like communication stuff. So, you know, me personally, like I don't live the life of a Code Newbie myself. And so, you know, the further away I get from that, um, you know, that, that opportunity to live it through myself, I have to live through my community and you can't do that unless you spend time with your community. So I think that's the, the biggest thing is to spend time with the people that you're trying to serve.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 52,
+   "ms": 1436420,
+   "speaker": "chantastic",
+   "old": "to Code Newbie through",
+   "new": "to CodeNewbie through",
+   "source": "seed",
+   "reason": "Refers to the CodeNewbie community via its hashtag.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "to",
+    "Code",
+    "Newbie",
+    "through"
+   ],
+   "tokens": [
+    "to",
+    "CodeNewbie",
+    "through"
+   ],
+   "segmentBefore": "I have to say, I, I was introduced to, uh, to Code Newbie through this hashtag and, you know, I was, I was on a couple of these and they're like, oh yeah, I listened to this episode or, you know, went through this like, you know, React resource. And I was like, oh, what is this? It really is kind of amazingly positive. Um, have have you found that, you know, having that air has kind of naturally uh kind of like kicked out certain, like certain attitudes? Um, or has has that kind of persisted and how do you manage that?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 33,
+   "ms": 922254,
+   "speaker": "Saron Yitbarek",
+   "old": "my like Code Newbie hat.",
+   "new": "my like CodeNewbie hat.",
+   "source": "seed",
+   "reason": "Refers to the CodeNewbie brand/community.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 142,
+   "replaced": [
+    "my",
+    "like",
+    "Code",
+    "Newbie",
+    "hat."
+   ],
+   "tokens": [
+    "my",
+    "like",
+    "CodeNewbie",
+    "hat."
+   ],
+   "segmentBefore": "I think it's very hard to be your listener if you don't spend time with your listener. So, for me, um, the kind of natural built-in way I spend regular quality time with the community is that I do the Twitter Chats, right? We do 2 Twitter Chats a week. We do the Wednesday Twitter Chats at 6:00 PM Pacific, 9:00 PM Eastern time. And then we have the Sunday Coding Check-ins at 11:00 AM Pacific, 2:00 PM Eastern time. And that's my like regular built-in scheduled opportunity to uh talk to people, hang out with them, hear their stories, get to know them a little bit better, figure out what they care about, what they're up to, what they're struggling with. And so the more time I get to spend directly engaging with the community, the better I can put on my like Code Newbie hat. And you know what I mean? And like pull that, because that's the thing that, um, you know, is, is tough about managing a community is the more experience you have managing the community, the easier it is to get away from that community, right? Like when I was, uh, like 5, 6 years ago when I first started CodeNewbie, I was a Code Newbie. Now I'm kind of not, you know, like I've, I've, I've gotten better at coding and frankly, a lot of what I do isn't even technical work anymore. A lot of what I do with podcasting and writing is more like communication stuff. So, you know, me personally, like I don't live the life of a Code Newbie myself. And so, you know, the further away I get from that, um, you know, that, that opportunity to live it through myself, I have to live through my community and you can't do that unless you spend time with your community. So I think that's the, the biggest thing is to spend time with the people that you're trying to serve.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 73,
+   "ms": 1939270,
+   "speaker": "Saron Yitbarek",
+   "old": "Their performances.",
+   "new": "They're performances.",
+   "source": "model-knowledge",
+   "reason": "Low-confidence homophone; the sentence needs 'They're'.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 20,
+   "replaced": [
+    "Their",
+    "performances."
+   ],
+   "tokens": [
+    "They're",
+    "performances."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "more than anything, talks are, at least good talks, are not lectures. They're not like, you know, they're not speeches. Their performances. And it is very hard- no matter how much time I spend with people, it's really hard to teach people how to be a good performer. That takes years of practice, you know. And so my goal is to make sure the content is very solid and that the speaker feels confident and comfortable giving the talk, and kind of like hoping the performance part is like mostly there. So yeah, that's how I approach uh coaching.",
+   "overCorrection": {
+    "oldWords": [
+     "Their"
+    ],
+    "newWords": [
+     "They're"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 134,
+   "ms": 3037220,
+   "speaker": "chantastic",
+   "old": "Michelle Wostrada,",
+   "new": "Michel Weststrate,",
+   "source": "model-knowledge",
+   "reason": "The creator of MobX and Immer is Michel Weststrate; the recogniser misheard his name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 160,
+   "replaced": [
+    "Michelle",
+    "Wostrada,"
+   ],
+   "tokens": [
+    "Michel",
+    "Weststrate,"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Thanks for listening to this episode of React Podcast. Show notes and links are available at reactpodcast.com/50. A reminder to go to codelandconf.com to buy your tickets or to buy your pay-it-forward tickets and send someone to this amazingly positive conference. Before I let you go, a little bit of personal information. I will be on vacation for 2 weeks and I will not be recording episodes, publishing episodes, or responding to tweets. So next week when you open up your podcatcher and feel that deafening silence, we haven't gone anywhere. I'm just sitting on a beach, getting some R&R with my family. Now, if you want to fill that space and you are all caught up on React Podcast episodes, I cannot recommend Saron's podcasts enough. CodeNewbie, BaseCS, and Command Line Heroes. If you like this show, you are going to love hers. She is an incredible host. We will return on June 20th with an amazing conversation with Michelle Wostrada, where we talk about MobX and Immer. You will not want to miss it. This episode of React Podcast was edited by Mikael Delport. It was produced by Mikael Delport and Sarah Jackson. You can find React Podcast on Spec, a network to help designers and developers level up. Visit spec.fm to find other shows that will take you further in your career. Help us out by reviewing this show on iTunes. Your reviews help the show grow and help us ensure great guests and awesome content week to week. To join the discussion, visit reactpodcast.com/chat or follow us on Twitter @reactpodcast. I'm @chantastic. To stay out of the discussion but get updates, visit reactpodcast.com/news and sign up for emails. Thanks so much for giving us your attention.",
+   "overCorrection": {
+    "oldWords": [
+     "Michelle",
+     "Wostrada,"
+    ],
+    "newWords": [
+     "Michel",
+     "Weststrate,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 85,
+   "ms": 2058289,
+   "speaker": "Saron Yitbarek",
+   "old": "Dwayne O'Brien.",
+   "new": "Duane O'Brien.",
+   "source": "model-knowledge",
+   "reason": "The open source figure is spelled Duane O'Brien.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "b0bbdc547a",
+   "segment": 2,
+   "ms": 128460,
+   "time": "00:02:08",
+   "speaker": "chantastic",
+   "words": "Tech Talk level",
+   "note": "This may be 'TED Talk level'. The word 'Tech' was low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "d031942e2d",
+   "segment": 24,
+   "ms": 707556,
+   "time": "00:11:47",
+   "speaker": "chantastic",
+   "words": "like a or question",
+   "note": "This may be an 'either-or' question. The wording is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cf5690df09",
+   "segment": 134,
+   "ms": 3049390,
+   "time": "00:50:49",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name is not in the seeds or notes; check the spelling.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T06:05:45.399Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 111,
+  "showPeople": 99
+ }
+}
