@@ -1,0 +1,151 @@
+{
+ "stage": "D",
+ "slug": "78",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "e6247156a05b3653f0bd6cd2d37ab02160f9d270a771b0e486a231c7f4cb5bda",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 177,
+ "estimate": {
+  "inputTokens": 14871,
+  "outputTokens": 1000,
+  "usd": 0.0795
+ },
+ "usage": {
+  "input": 18332,
+  "output": 657,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0865,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and jsandreact.com"
+  },
+  {
+   "start_ms": 256260,
+   "line": 14,
+   "title": "From medical to tech conferences"
+  },
+  {
+   "start_ms": 537740,
+   "line": 27,
+   "title": "Capturing the flavor of an event"
+  },
+  {
+   "start_ms": 961240,
+   "line": 47,
+   "title": "Stenographic code and dictionaries"
+  },
+  {
+   "start_ms": 1415160,
+   "line": 73,
+   "title": "Steno machines and Open Steno"
+  },
+  {
+   "start_ms": 1672636,
+   "line": 95,
+   "title": "Backups, AV setup, and fears"
+  },
+  {
+   "start_ms": 2293190,
+   "line": 135,
+   "title": "Prized captioning moments"
+  },
+  {
+   "start_ms": 2618500,
+   "line": 155,
+   "title": "The Curb-Cut Effect"
+  },
+  {
+   "start_ms": 2849250,
+   "line": 174,
+   "title": "Outro"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "What a captioner does",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 163,
+   "title": "Where to find Norma",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Norma Miller",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "White Coat Captioning",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "captioning",
+   "kind": "concept",
+   "mentions": 22
+  },
+  {
+   "name": "steno machine",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Open Steno Project",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "stenographic code",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "accessibility",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Curb-Cut Effect",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "court reporting",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "chorded keyboard",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "non-native English speakers",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "fingerspelling",
+   "kind": "concept",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T18:45:45.092Z"
+}

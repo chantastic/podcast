@@ -1,0 +1,164 @@
+{
+ "stage": "D",
+ "slug": "77",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "d9e7cec761bd5e37e7e13c91c2e029bdfa1661a02d91950f061d0bd2015cf20d",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 202,
+ "estimate": {
+  "inputTokens": 21253,
+  "outputTokens": 1000,
+  "usd": 0.105
+ },
+ "usage": {
+  "input": 25819,
+  "output": 689,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1171,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and jsandreact.com"
+  },
+  {
+   "start_ms": 145823,
+   "line": 11,
+   "title": "A love letter to PHP"
+  },
+  {
+   "start_ms": 460338,
+   "line": 24,
+   "title": "Tim Berners-Lee and the read-write web"
+  },
+  {
+   "start_ms": 780429,
+   "line": 37,
+   "title": "Personal homepages and MySpace CSS"
+  },
+  {
+   "start_ms": 1042930,
+   "line": 57,
+   "title": "XHP and the origins of JSX"
+  },
+  {
+   "start_ms": 1659020,
+   "line": 88,
+   "title": "The GraphQL documentary"
+  },
+  {
+   "start_ms": 1864101,
+   "line": 103,
+   "title": "GraphQL and the pivot to mobile"
+  },
+  {
+   "start_ms": 2169440,
+   "line": 121,
+   "title": "Open sourcing GraphQL as a spec"
+  },
+  {
+   "start_ms": 2654523,
+   "line": 141,
+   "title": "The new facebook.com"
+  },
+  {
+   "start_ms": 2889930,
+   "line": 151,
+   "title": "Joining Robinhood"
+  },
+  {
+   "start_ms": 3448930,
+   "line": 180,
+   "title": "The GraphQL Foundation"
+  },
+  {
+   "start_ms": 3756140,
+   "line": 194,
+   "title": "Where to find Lee and sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 46
+  },
+  {
+   "name": "PHP",
+   "kind": "technology",
+   "mentions": 29
+  },
+  {
+   "name": "XHP",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "JSX",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 41
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 51
+  },
+  {
+   "name": "GraphQL Foundation",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Robinhood",
+   "kind": "organization",
+   "mentions": 9
+  },
+  {
+   "name": "Linux Foundation",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Tim Berners-Lee",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "read-write internet",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Honeypot",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Relay",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "MySpace",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "GenXHP",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Lee Byron calls his talk a love letter to PHP, the first language built for the web. He tells chantastic how Facebook's XHP led to JSX, and how GraphQL came out of the risky pivot to mobile and was open-sourced as a spec. He also covers personal homepages and the read-write web, his move to Robinhood, and setting up the GraphQL Foundation with the Linux Foundation.",
+ "createdAt": "2026-12-01T18:46:51.284Z"
+}

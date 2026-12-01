@@ -1,0 +1,177 @@
+{
+ "stage": "D",
+ "slug": "79",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "292577a074c4adf5738f240d4e9c24789ab0bf434d1d5232120086880c4efc3d",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 231,
+ "estimate": {
+  "inputTokens": 17227,
+  "outputTokens": 1000,
+  "usd": 0.0889
+ },
+ "usage": {
+  "input": 22022,
+  "output": 755,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1032,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and JS and React"
+  },
+  {
+   "start_ms": 256620,
+   "line": 19,
+   "title": "Senior to principal engineer"
+  },
+  {
+   "start_ms": 657090,
+   "line": 44,
+   "title": "How Render ATL was born"
+  },
+  {
+   "start_ms": 991654,
+   "line": 69,
+   "title": "Including all the food"
+  },
+  {
+   "start_ms": 1173493,
+   "line": 83,
+   "title": "Experiencing Atlanta and the South"
+  },
+  {
+   "start_ms": 1340570,
+   "line": 89,
+   "title": "Speakers and Sophie Alpert"
+  },
+  {
+   "start_ms": 1675550,
+   "line": 111,
+   "title": "Dual tracks and AI bias"
+  },
+  {
+   "start_ms": 1953300,
+   "line": 132,
+   "title": "Culture instead of diversity"
+  },
+  {
+   "start_ms": 2204190,
+   "line": 153,
+   "title": "Justin's daily schedule"
+  },
+  {
+   "start_ms": 2490040,
+   "line": 177,
+   "title": "Shoutouts"
+  },
+  {
+   "start_ms": 2762260,
+   "line": 191,
+   "title": "Pitch and after party"
+  },
+  {
+   "start_ms": 2895450,
+   "line": 199,
+   "title": "Supporting the conference"
+  },
+  {
+   "start_ms": 3106050,
+   "line": 213,
+   "title": "Hack Sultan and wrap-up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Justin's background and Mailchimp",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Render ATL",
+   "kind": "work",
+   "mentions": 9
+  },
+  {
+   "name": "Justin E. Samuels",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Atlanta",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Mailchimp",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 23
+  },
+  {
+   "name": "principal engineer",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "AI bias",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Sophie Alpert",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "MagnoliaJS",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Ken",
+   "kind": "person",
+   "mentions": 9
+  },
+  {
+   "name": "Spread the Culture pass",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Zackary Chapple",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Hack Sultan",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "The Gathering Spot",
+   "kind": "organization",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "culture versus diversity",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T18:44:39.059Z"
+}

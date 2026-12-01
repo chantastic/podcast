@@ -1,0 +1,175 @@
+{
+ "stage": "D",
+ "slug": "81",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "b43e0bb092681ed079d9c5fd312994435a3be0a0c9d42e69ba92bb1cacfa7d0a",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 152,
+ "estimate": {
+  "inputTokens": 16041,
+  "outputTokens": 1000,
+  "usd": 0.0842
+ },
+ "usage": {
+  "input": 19273,
+  "output": 714,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0914,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "LEGO Master Builder"
+  },
+  {
+   "start_ms": 254690,
+   "line": 19,
+   "title": "Getting into Expo"
+  },
+  {
+   "start_ms": 420113,
+   "line": 28,
+   "title": "What Expo is"
+  },
+  {
+   "start_ms": 769480,
+   "line": 47,
+   "title": "React Native Windows"
+  },
+  {
+   "start_ms": 993700,
+   "line": 62,
+   "title": "Platform extensions and tree shaking"
+  },
+  {
+   "start_ms": 1168190,
+   "line": 71,
+   "title": "StyleSheet and pseudo classes"
+  },
+  {
+   "start_ms": 1637080,
+   "line": 97,
+   "title": "Integrating with Next and Gatsby"
+  },
+  {
+   "start_ms": 1762070,
+   "line": 103,
+   "title": "Write once, run everywhere"
+  },
+  {
+   "start_ms": 2144840,
+   "line": 121,
+   "title": "Starting small with one component"
+  },
+  {
+   "start_ms": 2285730,
+   "line": 129,
+   "title": "Desktop-class views on web"
+  },
+  {
+   "start_ms": 2430320,
+   "line": 135,
+   "title": "Universal testing with Jest"
+  },
+  {
+   "start_ms": 2662360,
+   "line": 146,
+   "title": "Where to find Evan"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 53,
+   "title": "React Native Web",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 78,
+   "title": "Betting on React Native Web",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Expo",
+   "kind": "technology",
+   "mentions": 74
+  },
+  {
+   "name": "Evan Bacon",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "React Native Web",
+   "kind": "technology",
+   "mentions": 33
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 87
+  },
+  {
+   "name": "tree shaking",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Nicolas Gallagher",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "Jest Expo",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "React Navigation",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "platform extensions",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "React Native Windows",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React Native Web Hooks",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Preact",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Software Mansion",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Reactathon",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "write once, run everywhere",
+   "kind": "concept",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Evan Bacon is building Expo into a universal platform for React apps on iOS, Android and web. He and chantastic dig into React Native Web, platform extensions and tree shaking, Preact support, and why navigation is still the trickiest part. You get his approach to media queries, hover effects, and testing four platforms at once with Jest Expo.",
+ "createdAt": "2026-12-01T18:42:29.596Z"
+}

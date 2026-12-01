@@ -1,0 +1,149 @@
+{
+ "stage": "D",
+ "slug": "83",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "d569e77426e42cb76fad3a67d40510c2c228b33afc32cf37dcdfaffd1e015fee",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 156,
+ "estimate": {
+  "inputTokens": 15871,
+  "outputTokens": 1000,
+  "usd": 0.0835
+ },
+ "usage": {
+  "input": 18409,
+  "output": 614,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0859,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Why statecharts now"
+  },
+  {
+   "start_ms": 474260,
+   "line": 22,
+   "title": "State machines and statecharts defined"
+  },
+  {
+   "start_ms": 644539,
+   "line": 34,
+   "title": "Framework-agnostic logic and React Context"
+  },
+  {
+   "start_ms": 1039770,
+   "line": 53,
+   "title": "Suspense and concurrent mode"
+  },
+  {
+   "start_ms": 1603720,
+   "line": 83,
+   "title": "Model-based testing with XState Test"
+  },
+  {
+   "start_ms": 2068390,
+   "line": 111,
+   "title": "Statecharts and design tooling"
+  },
+  {
+   "start_ms": 2466400,
+   "line": 128,
+   "title": "Getting started with useMachine"
+  },
+  {
+   "start_ms": 2666950,
+   "line": 138,
+   "title": "Keyframers and where to follow"
+  },
+  {
+   "start_ms": 2918810,
+   "line": 154,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "XState",
+   "kind": "technology",
+   "mentions": 33
+  },
+  {
+   "name": "statecharts",
+   "kind": "concept",
+   "mentions": 18
+  },
+  {
+   "name": "XState Test",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "model-based testing",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "state machines",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "concurrent mode",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "React Context",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "RxJS",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "useMachine",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Actor Model",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Sketch.systems",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Storybook",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Keyframers",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Reactathon",
+   "kind": "organization",
+   "mentions": 5
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "David Khourshid thinks developers have lost their way on state management, and statecharts from 1989 are the fix. He and chantastic cover XState, framework-agnostic logic, React Context, and why Suspense feels non-deterministic. David explains model-based testing with XState Test, why design tools miss behavior, and how you can start with useReducer, pencil and paper, then useMachine.",
+ "createdAt": "2026-12-01T18:40:14.531Z"
+}

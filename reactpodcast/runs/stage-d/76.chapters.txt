@@ -1,0 +1,12 @@
+00:00:00 Intro and sponsors
+00:02:58 First React Conf
+00:14:12 Surveying React Native documentation readers
+00:21:03 Writing for web and mobile developers
+00:24:23 From cartoonist to React team
+00:27:42 Concurrent mode and user experience
+00:34:15 Frameworks as the new standards
+00:37:01 Accessibility moving into JavaScript
+00:39:59 Contributing to React Native docs
+00:42:25 Post-episode chatter on hooks and classes
+00:48:41 Gaming the interview process
+00:57:38 Sign-off

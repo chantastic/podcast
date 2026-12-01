@@ -1,0 +1,9 @@
+00:00:00 Why statecharts now
+00:07:54 State machines and statecharts defined
+00:10:44 Framework-agnostic logic and React Context
+00:17:19 Suspense and concurrent mode
+00:26:43 Model-based testing with XState Test
+00:34:28 Statecharts and design tooling
+00:41:06 Getting started with useMachine
+00:44:26 Keyframers and where to follow
+00:48:38 Sign-off

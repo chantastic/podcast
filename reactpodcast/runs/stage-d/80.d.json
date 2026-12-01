@@ -1,0 +1,149 @@
+{
+ "stage": "D",
+ "slug": "80",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "d44bdc339eb4e2656b63e07315e896a81babd5228098180d14c82fafb2fc7af3",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 165,
+ "estimate": {
+  "inputTokens": 16931,
+  "outputTokens": 1000,
+  "usd": 0.0877
+ },
+ "usage": {
+  "input": 19654,
+  "output": 672,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0921,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "TypeScript as a tool for humans"
+  },
+  {
+   "start_ms": 266930,
+   "line": 12,
+   "title": "TypeScript versus Flow and CoffeeScript"
+  },
+  {
+   "start_ms": 507390,
+   "line": 25,
+   "title": "PropTypes, interfaces, and shared types"
+  },
+  {
+   "start_ms": 792500,
+   "line": 45,
+   "title": "Partial, Pick, any and unknown"
+  },
+  {
+   "start_ms": 1105150,
+   "line": 63,
+   "title": "Editor support and typed backgrounds"
+  },
+  {
+   "start_ms": 1406430,
+   "line": 82,
+   "title": "Typing children and DefinitelyTyped"
+  },
+  {
+   "start_ms": 1730550,
+   "line": 98,
+   "title": "Benefits, drawbacks, and integration"
+  },
+  {
+   "start_ms": 2011020,
+   "line": 111,
+   "title": "Amicable breakups with JavaScript libraries"
+  },
+  {
+   "start_ms": 2587350,
+   "line": 143,
+   "title": "Speed dating libraries"
+  },
+  {
+   "start_ms": 2832430,
+   "line": 155,
+   "title": "Wrap up"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 87
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 36
+  },
+  {
+   "name": "considerate React component APIs",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "How to Have an Amicable Breakup with a JavaScript Library",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "wrapper components",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "speed dating",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "PropTypes",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "DefinitelyTyped",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "utility types",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Flow",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "CanvasKit",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Workday",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "WebStorm",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Reactathon",
+   "kind": "organization",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Daria Caraway thinks TypeScript is a tool for people, not the compiler. She and chantastic cover interfaces, Partial versus Pick, any and unknown, DefinitelyTyped, and the trap of tricking the compiler. Daria also shares her talk on amicable breakups with JavaScript libraries: wrap them, speed date them, and you can swap them out later.",
+ "createdAt": "2026-12-01T18:43:34.749Z"
+}

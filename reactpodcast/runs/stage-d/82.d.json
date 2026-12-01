@@ -1,0 +1,152 @@
+{
+ "stage": "D",
+ "slug": "82",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "c1036cedf834e2e57023f8708125ba91849fcbb4d86020c7a55ad01d3f9cbf0f",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 157,
+ "estimate": {
+  "inputTokens": 13109,
+  "outputTokens": 1000,
+  "usd": 0.0724
+ },
+ "usage": {
+  "input": 15603,
+  "output": 644,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0753,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and moving to Seattle"
+  },
+  {
+   "start_ms": 243030,
+   "line": 16,
+   "title": "Conference speaking versus workplace respect"
+  },
+  {
+   "start_ms": 574820,
+   "line": 37,
+   "title": "Why refactoring matters now"
+  },
+  {
+   "start_ms": 910810,
+   "line": 56,
+   "title": "Testing behavior, not implementation"
+  },
+  {
+   "start_ms": 1298190,
+   "line": 82,
+   "title": "Code smells and API coupling"
+  },
+  {
+   "start_ms": 1597370,
+   "line": 98,
+   "title": "When to refactor"
+  },
+  {
+   "start_ms": 1860450,
+   "line": 116,
+   "title": "Code as a user interface"
+  },
+  {
+   "start_ms": 2279640,
+   "line": 134,
+   "title": "Reactathon and topic tables"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 145,
+   "title": "Where to find Becca",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Refactoring",
+   "kind": "concept",
+   "mentions": 24
+  },
+  {
+   "name": "Martin Fowler",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "React Testing Library",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Snapshot testing",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Enzyme",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "API coupling",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Nested conditional logic",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "The Power in Agile",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Sarah Mei",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Reactathon",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "Formidable",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Kent C. Dodds",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Code as a user interface",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Team power dynamics",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: APIs",
+ "createdAt": "2026-12-01T18:41:27.767Z"
+}

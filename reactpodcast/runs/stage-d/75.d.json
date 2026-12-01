@@ -1,0 +1,160 @@
+{
+ "stage": "D",
+ "slug": "75",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "921863b5c6a46721d090ee8ad5cb51a26c2215ec353b828fd3866fcc3b6a759a",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 218,
+ "estimate": {
+  "inputTokens": 16913,
+  "outputTokens": 1000,
+  "usd": 0.0877
+ },
+ "usage": {
+  "input": 21292,
+  "output": 669,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0985,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 162720,
+   "line": 6,
+   "title": "Joining the React team"
+  },
+  {
+   "start_ms": 544960,
+   "line": 37,
+   "title": "Facebook runs on React master"
+  },
+  {
+   "start_ms": 858970,
+   "line": 64,
+   "title": "React Flare and shipping less code"
+  },
+  {
+   "start_ms": 1063460,
+   "line": 80,
+   "title": "Competitors as React success stories"
+  },
+  {
+   "start_ms": 1192360,
+   "line": 91,
+   "title": "From developer experience to user experience"
+  },
+  {
+   "start_ms": 1626897,
+   "line": 112,
+   "title": "Styling and picking constraints"
+  },
+  {
+   "start_ms": 1923712,
+   "line": 136,
+   "title": "Design tools inside the IDE"
+  },
+  {
+   "start_ms": 2217010,
+   "line": 161,
+   "title": "Meta frameworks and designers"
+  },
+  {
+   "start_ms": 2570640,
+   "line": 187,
+   "title": "CSS Grid and Webflow"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 195,
+   "title": "Wrap-up and Useez",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Sunil Pai",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 106
+  },
+  {
+   "name": "Concurrent mode",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 32
+  },
+  {
+   "name": "Webflow",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "CSS-in-JS",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "SwiftUI",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "React Flare",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Gatsby",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "CSS Grid",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Svelte",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Preact",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Loading states",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Designer tooling",
+   "kind": "concept",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Sunil Pai thinks developers love building tools for other developers, not for designers. He tells chantastic how Facebook runs on React master, why 10 to 20 loading states per page push Concurrent mode and Suspense, and why styling needs constraints, not object notation. You hear why SwiftUI, Webflow in the IDE, and meta frameworks like Gatsby and Next point at real designer tooling.",
+ "createdAt": "2026-12-01T18:49:42.333Z"
+}

@@ -1,0 +1,111 @@
+{
+ "stage": "D",
+ "slug": "74",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "e2ccb93c07b3e3ec2c6de97d559e13afe5800e71aca096b39b17c7c67a23e037",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 9,
+ "estimate": {
+  "inputTokens": 1974,
+  "outputTokens": 1000,
+  "usd": 0.0279
+ },
+ "usage": {
+  "input": 2849,
+  "output": 539,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0222,
+ "chapters": [],
+ "chaptersRefused": [
+  {
+   "line": 2,
+   "title": "React Suspense workshop",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 3,
+   "title": "Sustainability and transcripts",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 6,
+   "title": "What you want in 2020",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "React Suspense",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Concurrent Mode",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "spec.fm",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Transcripts",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Sunil Pai",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Rachel Nabors",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Lee Byron",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Vaidehi Joshi",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Norma Miller",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Simplecast",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Conf",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Michael Jackson",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "note": "only 2 usable chapters (players need 3); none written",
+ "createdAt": "2026-12-01T18:50:46.979Z"
+}

@@ -1,0 +1,170 @@
+{
+ "stage": "D",
+ "slug": "76",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "7bcafdb4a042cbda871676206218d19e9aff9b5f3c4ce5b9f28669506600ea16",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 246,
+ "estimate": {
+  "inputTokens": 18916,
+  "outputTokens": 1000,
+  "usd": 0.0957
+ },
+ "usage": {
+  "input": 23001,
+  "output": 717,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1063,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 178957,
+   "line": 8,
+   "title": "First React Conf"
+  },
+  {
+   "start_ms": 852570,
+   "line": 50,
+   "title": "Surveying React Native documentation readers"
+  },
+  {
+   "start_ms": 1263756,
+   "line": 74,
+   "title": "Writing for web and mobile developers"
+  },
+  {
+   "start_ms": 1463980,
+   "line": 88,
+   "title": "From cartoonist to React team"
+  },
+  {
+   "start_ms": 1662530,
+   "line": 98,
+   "title": "Concurrent mode and user experience"
+  },
+  {
+   "start_ms": 2055220,
+   "line": 119,
+   "title": "Frameworks as the new standards"
+  },
+  {
+   "start_ms": 2221850,
+   "line": 129,
+   "title": "Accessibility moving into JavaScript"
+  },
+  {
+   "start_ms": 2399870,
+   "line": 141,
+   "title": "Contributing to React Native docs"
+  },
+  {
+   "start_ms": 2545220,
+   "line": 149,
+   "title": "Post-episode chatter on hooks and classes"
+  },
+  {
+   "start_ms": 2921870,
+   "line": 193,
+   "title": "Gaming the interview process"
+  },
+  {
+   "start_ms": 3458390,
+   "line": 241,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 20,
+   "title": "Women at the Heart of React zine",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Rachel Nabors",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Women at the Heart of React",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 26
+  },
+  {
+   "name": "documentation",
+   "kind": "concept",
+   "mentions": 19
+  },
+  {
+   "name": "Sailor Moon",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Alex.js",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "inclusion",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "concurrent mode",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Web Animations API",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "accessibility",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "W3C",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "hooks",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Sophie",
+   "kind": "person",
+   "mentions": 5
+  },
+  {
+   "name": "Cracking the Coding Interview",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Vaidehi Joshi",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Rachel Nabors is overhauling the React Native docs, and her surveys found 10% of respondents had no prior programming experience. She shares the Women at the Heart of React zine, writing for web and mobile vocabularies, Alex.js linting, and concurrent mode. In post-episode chatter she tells you to treat tech interviews as a maze you can game, not a gate.",
+ "createdAt": "2026-12-01T18:48:38.197Z"
+}

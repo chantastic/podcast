@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsors
+00:02:42 Joining the React team
+00:09:04 Facebook runs on React master
+00:14:18 React Flare and shipping less code
+00:17:43 Competitors as React success stories
+00:19:52 From developer experience to user experience
+00:27:06 Styling and picking constraints
+00:32:03 Design tools inside the IDE
+00:36:57 Meta frameworks and designers
+00:42:50 CSS Grid and Webflow

@@ -1,0 +1,12 @@
+00:00:00 Intro and jsandreact.com
+00:02:25 A love letter to PHP
+00:07:40 Tim Berners-Lee and the read-write web
+00:13:00 Personal homepages and MySpace CSS
+00:17:22 XHP and the origins of JSX
+00:27:39 The GraphQL documentary
+00:31:04 GraphQL and the pivot to mobile
+00:36:09 Open sourcing GraphQL as a spec
+00:44:14 The new facebook.com
+00:48:09 Joining Robinhood
+00:57:28 The GraphQL Foundation
+01:02:36 Where to find Lee and sign-off

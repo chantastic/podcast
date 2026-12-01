@@ -1,0 +1,12 @@
+00:00:00 LEGO Master Builder
+00:04:14 Getting into Expo
+00:07:00 What Expo is
+00:12:49 React Native Windows
+00:16:33 Platform extensions and tree shaking
+00:19:28 StyleSheet and pseudo classes
+00:27:17 Integrating with Next and Gatsby
+00:29:22 Write once, run everywhere
+00:35:44 Starting small with one component
+00:38:05 Desktop-class views on web
+00:40:30 Universal testing with Jest
+00:44:22 Where to find Evan
