@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { entitiesFromJson } from '../src/entities-json.js';
 import { stripDiscordPromo } from '../src/notes.js';
-import { buildFeed, feedItemNotes, summaryFeedHtml, writtenOutLinks, FEED_NOTES_MAX } from '../src/feed.js';
+import { buildFeed, feedItemNotes, feedPeopleLine, summaryFeedHtml, writtenOutLinks, FEED_NOTES_MAX } from '../src/feed.js';
 import { chaptersFeedHtml } from '../src/chapters.js';
 
 const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));
@@ -80,7 +80,7 @@ test('the intro is the one written into the notes; without one, the stored summa
   const notes = (n, extra = {}) => { const e = { ...byNum(n), hasTranscript: false, chapters: null, transcriptSummary: null, ...extra }; return feedItemNotes(show, env, e, e.contentHtml || e.descriptionHtml, entities); };
   assert.ok(notes(61).startsWith('<p>This week we sit down with Phani Raju.</p>'), 'written into the notes');
   assert.ok(notes(117).startsWith('<p>Tom Preston-Werner is building a full-stack framework for React and GraphQL developers.<br>'), 'from the stored summary');
-  assert.ok(notes(117, { transcriptSummary: summary }).startsWith(`<p>${summary}</p>\n<p>Links`), 'a generated summary stands in for a missing intro');
+  assert.ok(notes(117, { transcriptSummary: summary }).startsWith(`<p>${summary}</p>\n<p>Guest: Tom Preston-Werner<br>`), 'a generated summary stands in for a missing intro');
   const e99 = notes(99);
   assert.ok(e99.startsWith('<p>Michael Jackson and Ryan Florence join chantastic'), '99 opens with a bare list of links; it is left for the page');
   assert.doesNotMatch(e99, /remix\.run|<ul>/);
@@ -94,6 +94,17 @@ test('other sections stay, after the page address; no transcript means the line 
   assert.doesNotMatch(desc, /<h2>Chapters<\/h2>|transcript|<h2>Featuring|<h2>Links/);
   const withTr = feedItemNotes(show, env, { ...e, hasTranscript: true }, e.descriptionHtml, entities);
   assert.ok(withTr.includes('<p>Links, people and transcript: <a href="https://chantastic.fm/episodes/116">'));
+});
+
+test('who is in it: guest and host names as plain text, right before the page address', () => {
+  const e = byNum(117);
+  const desc = feedItemNotes(show, env, e, e.descriptionHtml, entities);
+  const who = '<p>Guest: Tom Preston-Werner<br>\nHost: chantastic</p>';
+  assert.ok(desc.includes(`${who}\n<p>Links`), desc.slice(0, 900));
+  assert.equal(feedPeopleLine([{ name: 'A', role: 'guest' }, { name: 'B & C', role: 'guest' }, { name: 'D', role: 'guest' }, { name: 'H', role: 'host' }, { name: 'I', role: 'host' }]), '<p>Guests: A, B &amp; C and D<br>\nHosts: H and I</p>');
+  assert.equal(feedPeopleLine([{ name: 'H', role: 'host' }]), '<p>Host: H</p>');
+  assert.equal(feedPeopleLine([]), '');
+  assert.doesNotMatch(desc, /twitter\.com\/mojombo/);
 });
 
 test('writtenOutLinks: link text that is not the address keeps its words and gains the address', () => {

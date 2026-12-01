@@ -26,7 +26,7 @@ A person's or sponsor's name/links/CTA are edited once and every episode page an
 
 | | Episode page | In-player (feed `<description>` / `<content:encoded>`, `feedItemNotes` in `src/feed.js`) |
 |---|---|---|
-| People | cards: photo, name linked to the person page, role, links | not in the text; `<podcast:person>` tags carry name, role, page and photo |
+| People | cards: photo, name linked to the person page, role, links | names only, as text ("Guest: … / Host: …"); `<podcast:person>` tags carry name, role, page and photo |
 | Links section | full list | left out; one written-out address for the episode page |
 | Intro | as written | the intro written into the notes; without one, the stored summary; a generated summary (stage D) goes first |
 | Chapters | list that seeks the player | `00:00:00 Title` lines, plus `<podcast:chapters>` |
