@@ -1,0 +1,161 @@
+{
+ "stage": "D",
+ "slug": "35",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "47182fcdc95e40706cd2145a4337f0346fedaefc7e06b43ee1601c5e5b33a129",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 250,
+ "estimate": {
+  "inputTokens": 15758,
+  "outputTokens": 1000,
+  "usd": 0.083
+ },
+ "usage": {
+  "input": 20345,
+  "output": 663,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0946,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 356382,
+   "line": 43,
+   "title": "From design to development"
+  },
+  {
+   "start_ms": 654530,
+   "line": 62,
+   "title": "Layers of abstraction in Pose"
+  },
+  {
+   "start_ms": 1184070,
+   "line": 107,
+   "title": "Why animation and the timeline"
+  },
+  {
+   "start_ms": 1561900,
+   "line": 139,
+   "title": "Advanced features and animation blending"
+  },
+  {
+   "start_ms": 1770840,
+   "line": 157,
+   "title": "Hooks and Suspense in Pose"
+  },
+  {
+   "start_ms": 1937470,
+   "line": 173,
+   "title": "Protecting the open web"
+  },
+  {
+   "start_ms": 2444460,
+   "line": 221,
+   "title": "The future of declarative interfaces"
+  },
+  {
+   "start_ms": 2756380,
+   "line": 247,
+   "title": "Wrap up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "First conference talk at React Conf",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 51,
+   "title": "How Popmotion and Pose began",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Popmotion",
+   "kind": "technology",
+   "mentions": 37
+  },
+  {
+   "name": "Pose",
+   "kind": "technology",
+   "mentions": 38
+  },
+  {
+   "name": "Matt Perry",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "declarative animation",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "open web",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "GreenSock",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Vue",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "animation blending",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "net neutrality",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "The Path to a Declaratively Animated Future",
+   "kind": "work",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "velocity-based animation",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "open source maintenance",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "React hooks",
+   "kind": "technology",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Matt Perry quit his job to work on open source and is building Popmotion and Pose, animation libraries for the web. He and chantastic dig into keeping a low-level library flexible while Pose stays simple across React, React Native and Vue, plus hooks, Suspense and tween blending. He argues animation keeps the open web from looking outdated, and that declarative APIs will keep shifting.",
+ "createdAt": "2026-12-01T20:08:15.688Z"
+}

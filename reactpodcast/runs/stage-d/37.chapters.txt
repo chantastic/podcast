@@ -1,0 +1,9 @@
+00:00:00 Intro and Linode sponsor
+00:02:30 The React Conf profiler talk
+00:07:12 React Core team dynamics
+00:15:27 How Brian came to React
+00:17:38 What React Virtualized does
+00:21:43 From React Virtualized to React Window
+00:25:43 The future of windowing in React
+00:32:42 Low-hanging profiling fruit
+00:38:23 Parting advice

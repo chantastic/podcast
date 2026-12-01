@@ -1,0 +1,150 @@
+{
+ "stage": "D",
+ "slug": "36",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "65e97f198a9a70a3584d4148cfb1013643b9a0e12ef85c6da8665041a201da12",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 189,
+ "estimate": {
+  "inputTokens": 14670,
+  "outputTokens": 1000,
+  "usd": 0.0787
+ },
+ "usage": {
+  "input": 18575,
+  "output": 626,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0868,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "From finance to Netlify"
+  },
+  {
+   "start_ms": 551790,
+   "line": 46,
+   "title": "Low-level versus high-level APIs"
+  },
+  {
+   "start_ms": 788620,
+   "line": 58,
+   "title": "Hooks and classless React"
+  },
+  {
+   "start_ms": 1116240,
+   "line": 83,
+   "title": "Suspense, churn, and React Cache"
+  },
+  {
+   "start_ms": 1360740,
+   "line": 104,
+   "title": "Ahead of time compilation"
+  },
+  {
+   "start_ms": 1890590,
+   "line": 150,
+   "title": "How to get started in React"
+  },
+  {
+   "start_ms": 2285800,
+   "line": 181,
+   "title": "Wrap-up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 111,
+   "title": "Building the r/reactjs community",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 155,
+   "title": "Learn in public",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "r/reactjs",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "learn in public",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "React Hooks",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Suspense",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Netlify",
+   "kind": "organization",
+   "mentions": 14
+  },
+  {
+   "name": "React Fiber",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Concurrent React",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "React Cache",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Apollo Boost",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Redux Starter Kit",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "freeCodeCamp",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Reactiflux",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "ahead of time compilation",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "creative exhaust",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "React Conf 2018",
+   "kind": "work",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Shawn Wang, aka swyx, thinks the best way to learn on the internet is to be wrong in public. Recording at React Conf 2018, he and chantastic cover his jump from finance to Netlify, Hooks, Suspense, React Fiber, and React Cache. He shares how r/reactjs, at 75,000 subscribers, runs job threads and a book club, and why you should learn in public and specialize in the new.",
+ "createdAt": "2026-12-01T20:07:09.869Z"
+}

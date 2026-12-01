@@ -1,0 +1,156 @@
+{
+ "stage": "D",
+ "slug": "37",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "4673c96ffd78f29fcc5000f12d41f4b1c9a23a16e410a744ca7f6242aea377bc",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 138,
+ "estimate": {
+  "inputTokens": 14370,
+  "outputTokens": 1000,
+  "usd": 0.0775
+ },
+ "usage": {
+  "input": 17209,
+  "output": 633,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0815,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Linode sponsor"
+  },
+  {
+   "start_ms": 150440,
+   "line": 7,
+   "title": "The React Conf profiler talk"
+  },
+  {
+   "start_ms": 432070,
+   "line": 24,
+   "title": "React Core team dynamics"
+  },
+  {
+   "start_ms": 927020,
+   "line": 51,
+   "title": "How Brian came to React"
+  },
+  {
+   "start_ms": 1058640,
+   "line": 60,
+   "title": "What React Virtualized does"
+  },
+  {
+   "start_ms": 1303871,
+   "line": 80,
+   "title": "From React Virtualized to React Window"
+  },
+  {
+   "start_ms": 1543370,
+   "line": 89,
+   "title": "The future of windowing in React"
+  },
+  {
+   "start_ms": 1962970,
+   "line": 112,
+   "title": "Low-hanging profiling fruit"
+  },
+  {
+   "start_ms": 2303310,
+   "line": 129,
+   "title": "Parting advice"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 135,
+   "title": "Sign-off",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Brian Vaughn",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "React Profiler",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Window",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "React Virtualized",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "windowing",
+   "kind": "concept",
+   "mentions": 13
+  },
+  {
+   "name": "Concurrent Mode",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "memoization",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "React.memo",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "useMemo",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "React Core team",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Fiber",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "FixedDataTable",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Treasure Data",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "PureComponent",
+   "kind": "technology",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "open source burnout",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Brian Vaughn built the new React Profiler for apps on React 16.5 or later. He tells chantastic how the React Core team works, why he burned out on React Virtualized and rewrote it as React Window, and how React and Chrome could fix windowing's lost state and find-in-page problems. You get a rule for tuning: measure, change, compare, and decide with your human brain.",
+ "createdAt": "2026-12-01T20:06:05.508Z"
+}

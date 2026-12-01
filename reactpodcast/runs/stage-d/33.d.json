@@ -1,0 +1,170 @@
+{
+ "stage": "D",
+ "slug": "33",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "cac19db1df2e5800488f3b53dd1d523a97cd3fe084130043cc40ea2a979909a4",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 190,
+ "estimate": {
+  "inputTokens": 17110,
+  "outputTokens": 1000,
+  "usd": 0.0884
+ },
+ "usage": {
+  "input": 20467,
+  "output": 717,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0962,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and the JSConf talk"
+  },
+  {
+   "start_ms": 237000,
+   "line": 17,
+   "title": "Getting into programming in Trinidad"
+  },
+  {
+   "start_ms": 441650,
+   "line": 28,
+   "title": "npm stats and frontend usage"
+  },
+  {
+   "start_ms": 665080,
+   "line": 50,
+   "title": "webpack, Browserify and React choices"
+  },
+  {
+   "start_ms": 1086200,
+   "line": 72,
+   "title": "Bold predictions and React transcending"
+  },
+  {
+   "start_ms": 1300800,
+   "line": 81,
+   "title": "Web components and WebAssembly"
+  },
+  {
+   "start_ms": 1666820,
+   "line": 105,
+   "title": "React at npm and the ESLint incident"
+  },
+  {
+   "start_ms": 1845630,
+   "line": 118,
+   "title": "Security, npm audit and npm ci"
+  },
+  {
+   "start_ms": 2181650,
+   "line": 137,
+   "title": "Diversity in hiring"
+  },
+  {
+   "start_ms": 2386190,
+   "line": 148,
+   "title": "The LGBTQ Slack"
+  },
+  {
+   "start_ms": 2614200,
+   "line": 165,
+   "title": "npm paid products"
+  },
+  {
+   "start_ms": 2764960,
+   "line": 180,
+   "title": "GraphQL and Ember in 2019"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 188,
+   "title": "Sign-off",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Laurie Voss",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "npm",
+   "kind": "organization",
+   "mentions": 67
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 62
+  },
+  {
+   "name": "npm and the future of JavaScript",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "webpack",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "Vue",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Ember",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "jQuery",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "web components",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "JSX",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "WebAssembly",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "npm audit",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "npm ci",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Lift Security",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "lgbtq.technology",
+   "kind": "organization",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Laurie Voss thinks React can transcend like jQuery did, if its components become truly reusable and browsers build in JSX and the component model. He shares npm survey data on webpack, Vue and Ember growth, web components and WebAssembly. He and chantastic cover npm audit fix, npm ci, the Lift Security purchase, why early hiring locks in diversity, and the lgbtq.technology Slack.",
+ "createdAt": "2026-12-01T20:11:31.718Z"
+}

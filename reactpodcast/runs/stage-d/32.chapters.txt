@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsor
+00:03:14 Building io-808
+00:06:50 Recreating how the 808 worked
+00:11:12 Response and getting into speaking
+00:18:08 Linters and type systems
+00:23:18 A sandbox for exploration
+00:25:59 Yoga, WebAssembly and layout
+00:28:43 Concurrent mode and Suspense
+00:34:17 Steal the platform
+00:37:43 Wrap up and next week

@@ -1,0 +1,167 @@
+{
+ "stage": "D",
+ "slug": "31",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "113b2ab91e04edbc97b52bfd6c0e79a1375baea192027e544cc843119c1b42b4",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 260,
+ "estimate": {
+  "inputTokens": 14945,
+  "outputTokens": 1000,
+  "usd": 0.0798
+ },
+ "usage": {
+  "input": 19370,
+  "output": 666,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0908,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Gabe Greenberg"
+  },
+  {
+   "start_ms": 223580,
+   "line": 13,
+   "title": "Library versus framework"
+  },
+  {
+   "start_ms": 645420,
+   "line": 52,
+   "title": "What are hooks"
+  },
+  {
+   "start_ms": 1139010,
+   "line": 100,
+   "title": "Hooks are mixins"
+  },
+  {
+   "start_ms": 1378580,
+   "line": 139,
+   "title": "90% cleaner React"
+  },
+  {
+   "start_ms": 1712430,
+   "line": 162,
+   "title": "Pushing stuff into render"
+  },
+  {
+   "start_ms": 1865020,
+   "line": 176,
+   "title": "Framework fears and React Cache"
+  },
+  {
+   "start_ms": 2303950,
+   "line": 219,
+   "title": "Directives in React"
+  },
+  {
+   "start_ms": 2475700,
+   "line": 241,
+   "title": "Caches, typing and parting wisdom"
+  },
+  {
+   "start_ms": 2609360,
+   "line": 258,
+   "title": "Outro and React.Holiday"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Is React getting too big",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 28,
+   "title": "Direct APIs over lifecycle methods",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 51
+  },
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "useEffect",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "Mixins",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "React Cache",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Render props",
+   "kind": "concept",
+   "mentions": 10
+  },
+  {
+   "name": "Lifecycle methods",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Co-location",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Redux",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "Directives",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "Dan",
+   "kind": "person",
+   "mentions": 10
+  },
+  {
+   "name": "90% Cleaner React",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Library versus framework",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: Angular-style",
+ "createdAt": "2026-12-01T20:13:58.730Z"
+}

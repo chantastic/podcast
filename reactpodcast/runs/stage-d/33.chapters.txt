@@ -1,0 +1,12 @@
+00:00:00 Intro and the JSConf talk
+00:03:57 Getting into programming in Trinidad
+00:07:21 npm stats and frontend usage
+00:11:05 webpack, Browserify and React choices
+00:18:06 Bold predictions and React transcending
+00:21:40 Web components and WebAssembly
+00:27:46 React at npm and the ESLint incident
+00:30:45 Security, npm audit and npm ci
+00:36:21 Diversity in hiring
+00:39:46 The LGBTQ Slack
+00:43:34 npm paid products
+00:46:04 GraphQL and Ember in 2019

@@ -1,0 +1,156 @@
+{
+ "stage": "D",
+ "slug": "38",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "ab37f19594d17d1f0d71d95e1a4028a61a0de68d9d2c45176c554d702466c0bf",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 130,
+ "estimate": {
+  "inputTokens": 13014,
+  "outputTokens": 1000,
+  "usd": 0.0721
+ },
+ "usage": {
+  "input": 15862,
+  "output": 651,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0765,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Linode sponsor"
+  },
+  {
+   "start_ms": 141620,
+   "line": 5,
+   "title": "Starting secondCareerDevs"
+  },
+  {
+   "start_ms": 321130,
+   "line": 17,
+   "title": "Empathy and giving back"
+  },
+  {
+   "start_ms": 782190,
+   "line": 39,
+   "title": "From pastor to first dev job"
+  },
+  {
+   "start_ms": 1060050,
+   "line": 53,
+   "title": "Reactiflux and community"
+  },
+  {
+   "start_ms": 1197540,
+   "line": 61,
+   "title": "Mentorship that scales"
+  },
+  {
+   "start_ms": 1598680,
+   "line": 84,
+   "title": "Agency work versus product work"
+  },
+  {
+   "start_ms": 1828350,
+   "line": 97,
+   "title": "Twitch streaming side projects"
+  },
+  {
+   "start_ms": 2110680,
+   "line": 118,
+   "title": "Live coding and learning to learn"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 127,
+   "title": "Wrap-up",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Kyle Shevlin",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "secondCareerDevs",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Empathy",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Reactiflux",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Twitch",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "More Than You Asked For",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Learn how to learn",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Mentorship",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Tribes",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Gatsby",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Codecademy",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Linode",
+   "kind": "organization",
+   "mentions": 11
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Career change",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Agency vs product work",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Kyle Shevlin went from pastor to programmer, teaching himself on Codecademy before landing at an agency where he worked on 80 projects his first year. He tells chantastic how Reactiflux, Twitter and a jobs advice channel shaped his career, and why agency and product work differ in pace and pay. He explains why he streams on Twitch and how watching him debug teaches you to learn how to learn.",
+ "createdAt": "2026-12-01T20:04:58.751Z"
+}

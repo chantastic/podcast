@@ -1,0 +1,161 @@
+{
+ "stage": "D",
+ "slug": "39",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "d21032ccadfbcb8bd3b0fbd70aac8cb736dc2cc893b22b652c604bbf8a67da9a",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 112,
+ "estimate": {
+  "inputTokens": 11136,
+  "outputTokens": 1000,
+  "usd": 0.0645
+ },
+ "usage": {
+  "input": 13777,
+  "output": 658,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0683,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro"
+  },
+  {
+   "start_ms": 497790,
+   "line": 23,
+   "title": "Webflow's interview process"
+  },
+  {
+   "start_ms": 677030,
+   "line": 36,
+   "title": "Hiring is intractable"
+  },
+  {
+   "start_ms": 854060,
+   "line": 46,
+   "title": "Personal brand and networking"
+  },
+  {
+   "start_ms": 1058150,
+   "line": 56,
+   "title": "How burnout happened"
+  },
+  {
+   "start_ms": 1356450,
+   "line": 73,
+   "title": "Flow and winding the rope"
+  },
+  {
+   "start_ms": 1590740,
+   "line": 84,
+   "title": "Overcoming the desire for more"
+  },
+  {
+   "start_ms": 1803180,
+   "line": 97,
+   "title": "Where to find Kyle"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 2,
+   "title": "Sponsor: Linode",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 4,
+   "title": "Job searching after burnout",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 109,
+   "title": "Sign-off",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Kyle Shevlin",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "burnout",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Webflow",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "personal brand building",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "networking",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Winding the Rope",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "hedonic treadmill",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Twitch",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Vlad",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Linode",
+   "kind": "organization",
+   "mentions": 8
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "technical interviewing",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "remote work",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "work-life balance",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Kyle Shevlin took 2 and a half months off to heal from burnout before landing at Webflow. He tells chantastic why he thinks hiring is an intractable problem, how a paid one-week contract trial beat 6 to 8 hour onsites, and how networking landed him a job with one application. You get his \"winding the rope\" metaphor for balancing work, golf, Twitch and Egghead without chasing the hedonic treadmill.",
+ "createdAt": "2026-12-01T20:03:54.936Z"
+}

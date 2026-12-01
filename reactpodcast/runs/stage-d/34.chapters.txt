@@ -1,0 +1,9 @@
+00:00:00 Intro and sponsor
+00:02:06 Fiber arts circle at React Conf
+00:09:12 Jacquard looms and punch cards
+00:13:58 Learning to program by knitting
+00:18:55 Reframing disability
+00:21:48 First steps: axe and linters
+00:26:46 Business value of accessibility
+00:29:11 Just use a button
+00:33:51 Closing wisdom and sign-off

@@ -1,0 +1,175 @@
+{
+ "stage": "D",
+ "slug": "40",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "7baa82fcbb9a1e3bd5b246562b5bfd57751ed708dc9b760d1b57a775105204eb",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 189,
+ "estimate": {
+  "inputTokens": 15448,
+  "outputTokens": 1000,
+  "usd": 0.0818
+ },
+ "usage": {
+  "input": 19177,
+  "output": 777,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0922,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and Linode sponsor"
+  },
+  {
+   "start_ms": 144010,
+   "line": 6,
+   "title": "Doing it all and Scrabble dreams"
+  },
+  {
+   "start_ms": 295330,
+   "line": 14,
+   "title": "React, Redux, and GraphQL at CodePen"
+  },
+  {
+   "start_ms": 643930,
+   "line": 41,
+   "title": "Origins as a programmer"
+  },
+  {
+   "start_ms": 985820,
+   "line": 63,
+   "title": "Building AdvisHer"
+  },
+  {
+   "start_ms": 1110080,
+   "line": 77,
+   "title": "Networking and lift as you climb"
+  },
+  {
+   "start_ms": 1277230,
+   "line": 86,
+   "title": "Meeting your heroes"
+  },
+  {
+   "start_ms": 1571280,
+   "line": 106,
+   "title": "Licensing the Scrabble keyboard"
+  },
+  {
+   "start_ms": 1824310,
+   "line": 131,
+   "title": "Making time for side projects"
+  },
+  {
+   "start_ms": 1985560,
+   "line": 143,
+   "title": "Building a Udemy course"
+  },
+  {
+   "start_ms": 2215210,
+   "line": 161,
+   "title": "Passive income and freedom"
+  },
+  {
+   "start_ms": 2438320,
+   "line": 172,
+   "title": "Supporting women in engineering"
+  },
+  {
+   "start_ms": 2626890,
+   "line": 183,
+   "title": "Wrap-up and credits"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 45,
+   "title": "The hackathon on a plane",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Cassidy Williams",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "CodePen",
+   "kind": "organization",
+   "mentions": 17
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Redux",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "Apollo Client",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Scrabble keyboard",
+   "kind": "work",
+   "mentions": 6
+  },
+  {
+   "name": "AdvisHer",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Ungrounded",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Lift as you climb",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Networking",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "Building Your Dream Network",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Kelly Hoey",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Seattle Mechanical Keyboard Meetup",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Udemy",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Passive income",
+   "kind": "concept",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Cassidy Williams is moving CodePen off Redux to React, Apollo and GraphQL, and she is glad. She tells chantastic about winning an 11-hour hackathon on a flight to London, founding AdvisHer, and cold-calling her way to a Hasbro license for a Scrabble keyboard she dreamed up. You get her rules for asking busy people for advice, building passive income, and leaving workplaces that don't support you.",
+ "createdAt": "2026-12-01T20:02:27.879Z"
+}

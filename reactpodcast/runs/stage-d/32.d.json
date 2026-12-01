@@ -1,0 +1,170 @@
+{
+ "stage": "D",
+ "slug": "32",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "4b6f259582421fb6957316470e8c61f9421bbf4351b46fbaeccfc9a840fe68b8",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 333,
+ "estimate": {
+  "inputTokens": 13038,
+  "outputTokens": 1000,
+  "usd": 0.0722
+ },
+ "usage": {
+  "input": 17962,
+  "output": 719,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0862,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 194630,
+   "line": 15,
+   "title": "Building io-808"
+  },
+  {
+   "start_ms": 410640,
+   "line": 49,
+   "title": "Recreating how the 808 worked"
+  },
+  {
+   "start_ms": 672820,
+   "line": 94,
+   "title": "Response and getting into speaking"
+  },
+  {
+   "start_ms": 1088880,
+   "line": 159,
+   "title": "Linters and type systems"
+  },
+  {
+   "start_ms": 1398200,
+   "line": 208,
+   "title": "A sandbox for exploration"
+  },
+  {
+   "start_ms": 1559690,
+   "line": 229,
+   "title": "Yoga, WebAssembly and layout"
+  },
+  {
+   "start_ms": 1723150,
+   "line": 256,
+   "title": "Concurrent mode and Suspense"
+  },
+  {
+   "start_ms": 2057771,
+   "line": 303,
+   "title": "Steal the platform"
+  },
+  {
+   "start_ms": 2263000,
+   "line": 331,
+   "title": "Wrap up and next week"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "808 shoes and 808 Day",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 106,
+   "title": "React Native DOM and web workers",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 178,
+   "title": "What React Native DOM means",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Vincent Riemer",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "io-808",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "React Native DOM",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Roland TR-808",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Web Audio API",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "web worker",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Yoga",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "WebAssembly",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Native Web",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "React Concurrent",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "linters",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Redux",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Synth Secrets",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "steal the platform",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Vincent Riemer built io-808, a one-to-one web recreation of the Roland TR-808 using the Web Audio API, React and Redux, pieced together from repair-manual block diagrams and YouTube videos. He explains React Native DOM: app logic in a web worker, Yoga compiled to WebAssembly, and best practices thrown out. He and chantastic cover linters, React Concurrent and why you should steal the platform.",
+ "createdAt": "2026-12-01T20:12:45.699Z"
+}

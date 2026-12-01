@@ -1,0 +1,9 @@
+00:00:00 Intro and sponsor
+00:05:56 From design to development
+00:10:54 Layers of abstraction in Pose
+00:19:44 Why animation and the timeline
+00:26:01 Advanced features and animation blending
+00:29:30 Hooks and Suspense in Pose
+00:32:17 Protecting the open web
+00:40:44 The future of declarative interfaces
+00:45:56 Wrap up

@@ -1,0 +1,7 @@
+00:00:00 From finance to Netlify
+00:09:11 Low-level versus high-level APIs
+00:13:08 Hooks and classless React
+00:18:36 Suspense, churn, and React Cache
+00:22:40 Ahead of time compilation
+00:31:30 How to get started in React
+00:38:05 Wrap-up

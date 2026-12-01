@@ -1,0 +1,149 @@
+{
+ "stage": "D",
+ "slug": "34",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "96e556a9844e2529f74adba0969dd03185eff5bd874434fb3de8f1a47994a892",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 228,
+ "estimate": {
+  "inputTokens": 12485,
+  "outputTokens": 1000,
+  "usd": 0.0699
+ },
+ "usage": {
+  "input": 15964,
+  "output": 623,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0763,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 126790,
+   "line": 6,
+   "title": "Fiber arts circle at React Conf"
+  },
+  {
+   "start_ms": 552400,
+   "line": 65,
+   "title": "Jacquard looms and punch cards"
+  },
+  {
+   "start_ms": 838420,
+   "line": 99,
+   "title": "Learning to program by knitting"
+  },
+  {
+   "start_ms": 1135710,
+   "line": 133,
+   "title": "Reframing disability"
+  },
+  {
+   "start_ms": 1308630,
+   "line": 144,
+   "title": "First steps: axe and linters"
+  },
+  {
+   "start_ms": 1606530,
+   "line": 176,
+   "title": "Business value of accessibility"
+  },
+  {
+   "start_ms": 1751200,
+   "line": 185,
+   "title": "Just use a button"
+  },
+  {
+   "start_ms": 2031360,
+   "line": 213,
+   "title": "Closing wisdom and sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Jen Luker",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Fiber Arts Corner",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "React Conf",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "Jacquard looms",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "punch card programming",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "knitting",
+   "kind": "concept",
+   "mentions": 30
+  },
+  {
+   "name": "accessibility",
+   "kind": "concept",
+   "mentions": 14
+  },
+  {
+   "name": "disability",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "axe",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Deque",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "ESLint plugin JSX A11y",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Husky",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "semantic HTML",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "debugging",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "screen readers",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Jen Luker thinks knitting is a programming simulator. She explains how Jacquard loom cards, 80 characters wide, became punch cards, and how she debugs yarn and code the same way. She then frames disability as a product of surrounding technology and gives you a plan: run axe, add ESLint plugin JSX A11y with Husky, tab through your page, and just use a button instead of a div.",
+ "createdAt": "2026-12-01T20:09:21.690Z"
+}
