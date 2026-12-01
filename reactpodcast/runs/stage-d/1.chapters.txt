@@ -1,0 +1,6 @@
+00:00:00 What React Native for Web is
+00:05:58 Fewer elements and accessibility
+00:12:45 Sharing code with native apps
+00:19:24 Styling and the style prop
+00:26:46 React Primitives and React Platform
+00:32:06 Trying it out and wrap-up

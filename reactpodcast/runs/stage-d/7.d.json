@@ -1,0 +1,154 @@
+{
+ "stage": "D",
+ "slug": "7",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "a33338474a540c5dbf3a58df01a73c38129c557a33446052cfdf4e786a80f805",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 178,
+ "estimate": {
+  "inputTokens": 20984,
+  "outputTokens": 1000,
+  "usd": 0.1039
+ },
+ "usage": {
+  "input": 24515,
+  "output": 612,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1103,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and James's React history"
+  },
+  {
+   "start_ms": 246730,
+   "line": 21,
+   "title": "From developer to business owner"
+  },
+  {
+   "start_ms": 540360,
+   "line": 37,
+   "title": "Why build budgeting software"
+  },
+  {
+   "start_ms": 924950,
+   "line": 53,
+   "title": "React and Electron setup"
+  },
+  {
+   "start_ms": 1364688,
+   "line": 79,
+   "title": "JSX and build processes"
+  },
+  {
+   "start_ms": 1553050,
+   "line": 88,
+   "title": "Error reporting with Sentry"
+  },
+  {
+   "start_ms": 1940740,
+   "line": 108,
+   "title": "Styling and libraries in Actual"
+  },
+  {
+   "start_ms": 2424330,
+   "line": 131,
+   "title": "Low-level APIs and abstractions"
+  },
+  {
+   "start_ms": 3119340,
+   "line": 160,
+   "title": "Monorepos and design system"
+  },
+  {
+   "start_ms": 3405060,
+   "line": 173,
+   "title": "Shout-outs and Actual beta"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Actual",
+   "kind": "work",
+   "mentions": 15
+  },
+  {
+   "name": "Electron",
+   "kind": "technology",
+   "mentions": 23
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 82
+  },
+  {
+   "name": "zero-based budgeting",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Sentry",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "Create React App",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "glamor",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Emotion",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "React Native Web",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "React Native SQLite storage",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "abstractions",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "JSX",
+   "kind": "technology",
+   "mentions": 13
+  },
+  {
+   "name": "Lerna",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Hazel",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "React Testing Library",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "James Long is building Actual, a zero-based budgeting app in React and Electron. He explains why apps like Mint never showed him one clear number, then walks through auto-updates with Hazel and GitHub releases, Sentry breadcrumbs, glamor styling, and forking React Native SQLite storage. You get his rule: dangerous low-level APIs first, safe high-level APIs second.",
+ "createdAt": "2026-12-01T23:13:14.996Z"
+}

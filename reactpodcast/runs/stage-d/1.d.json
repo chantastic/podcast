@@ -1,0 +1,135 @@
+{
+ "stage": "D",
+ "slug": "1",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "3cb64d97013580a044c3565ebd1b604f2564a044d86cbec0100e435c4c25040f",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 105,
+ "estimate": {
+  "inputTokens": 12394,
+  "outputTokens": 1000,
+  "usd": 0.0696
+ },
+ "usage": {
+  "input": 14681,
+  "output": 571,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0701,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "What React Native for Web is"
+  },
+  {
+   "start_ms": 358990,
+   "line": 19,
+   "title": "Fewer elements and accessibility"
+  },
+  {
+   "start_ms": 765710,
+   "line": 35,
+   "title": "Sharing code with native apps"
+  },
+  {
+   "start_ms": 1164180,
+   "line": 58,
+   "title": "Styling and the style prop"
+  },
+  {
+   "start_ms": 1606453,
+   "line": 81,
+   "title": "React Primitives and React Platform"
+  },
+  {
+   "start_ms": 1926280,
+   "line": 94,
+   "title": "Trying it out and wrap-up"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "React Native for Web",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Nicolas Gallagher",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 78
+  },
+  {
+   "name": "Twitter Lite",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "StyleSheet",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "accessibility",
+   "kind": "concept",
+   "mentions": 18
+  },
+  {
+   "name": "React DOM",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "React Platform",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "Glamor",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "React Primitives",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "ARIA",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "style prop",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "Normalize CSS",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "create-react-app",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Storybook",
+   "kind": "technology",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T23:12:16.000Z"
+}

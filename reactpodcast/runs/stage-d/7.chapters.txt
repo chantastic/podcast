@@ -1,0 +1,10 @@
+00:00:00 Intro and James's React history
+00:04:06 From developer to business owner
+00:09:00 Why build budgeting software
+00:15:24 React and Electron setup
+00:22:44 JSX and build processes
+00:25:53 Error reporting with Sentry
+00:32:20 Styling and libraries in Actual
+00:40:24 Low-level APIs and abstractions
+00:51:59 Monorepos and design system
+00:56:45 Shout-outs and Actual beta
