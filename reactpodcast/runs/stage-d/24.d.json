@@ -1,0 +1,145 @@
+{
+ "stage": "D",
+ "slug": "24",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "b376e62d27c51af0b84bee705ebe8f7ba4ab95d9a642b1361545497b89324013",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 215,
+ "estimate": {
+  "inputTokens": 13782,
+  "outputTokens": 1000,
+  "usd": 0.0751
+ },
+ "usage": {
+  "input": 17835,
+  "output": 615,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0836,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Five Things show"
+  },
+  {
+   "start_ms": 501950,
+   "line": 49,
+   "title": "Getting into programming"
+  },
+  {
+   "start_ms": 785740,
+   "line": 78,
+   "title": "React at Microsoft and Azure"
+  },
+  {
+   "start_ms": 1100670,
+   "line": 100,
+   "title": "VS Code and TypeScript"
+  },
+  {
+   "start_ms": 1410600,
+   "line": 134,
+   "title": "React Food Truck extensions"
+  },
+  {
+   "start_ms": 1633306,
+   "line": 155,
+   "title": "Finding Horse.js with machine learning"
+  },
+  {
+   "start_ms": 1997850,
+   "line": 191,
+   "title": "Awesome work in JavaScript"
+  },
+  {
+   "start_ms": 2167620,
+   "line": 202,
+   "title": "Wrap up"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Five Things",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "VS Code",
+   "kind": "technology",
+   "mentions": 20
+  },
+  {
+   "name": "Horse.js",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Azure",
+   "kind": "technology",
+   "mentions": 24
+  },
+  {
+   "name": "React Food Truck",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "Cosmos DB",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Microsoft",
+   "kind": "organization",
+   "mentions": 25
+  },
+  {
+   "name": "Windows 98",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Azure Functions",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Simple React Snippets",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Import Cost",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "John Papa",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Jasmine Greenaway",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Vue",
+   "kind": "technology",
+   "mentions": 5
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "names not said in the episode: Ferns-style",
+ "createdAt": "2026-12-01T20:41:49.670Z"
+}

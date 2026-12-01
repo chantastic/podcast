@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsor
+00:06:02 Teams across different tech stacks
+00:12:38 Organizational therapy through design
+00:19:16 Atomic Design and Pattern Lab
+00:28:10 Learning React and the zeitgeist
+00:37:19 JSX versus Mustache templates
+00:43:36 Getting dogpiled and needing nuance
+00:50:11 JavaScript swallowing HTML and CSS
+00:53:28 Sitting teams together and design tokens
+00:58:32 Sign-off

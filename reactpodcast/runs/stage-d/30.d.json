@@ -1,0 +1,166 @@
+{
+ "stage": "D",
+ "slug": "30",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "6df15f69b7d1f9c0fe91225478a945cc9e4e99d77ef9bd091539c396b0e3a5ef",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 200,
+ "estimate": {
+  "inputTokens": 11510,
+  "outputTokens": 1000,
+  "usd": 0.066
+ },
+ "usage": {
+  "input": 14764,
+  "output": 690,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0729,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 180870,
+   "line": 24,
+   "title": "Building brains in animation"
+  },
+  {
+   "start_ms": 380170,
+   "line": 48,
+   "title": "Changing careers into software"
+  },
+  {
+   "start_ms": 626090,
+   "line": 68,
+   "title": "Gamifying a to-do app"
+  },
+  {
+   "start_ms": 1093720,
+   "line": 112,
+   "title": "Firebase as backend and auth"
+  },
+  {
+   "start_ms": 1267340,
+   "line": 140,
+   "title": "Deploying with Now"
+  },
+  {
+   "start_ms": 1423080,
+   "line": 156,
+   "title": "Downsides, security and lock-in"
+  },
+  {
+   "start_ms": 1655460,
+   "line": 181,
+   "title": "Finding side project ideas"
+  },
+  {
+   "start_ms": 1821520,
+   "line": 189,
+   "title": "GraphQL and parting wisdom"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Live coding at React Conf",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 81,
+   "title": "Cloud IDEs and Cloud9",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 197,
+   "title": "Sign-off and React.Holiday",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Christina Holland",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "AWS Cloud9",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Firebase",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "Now",
+   "kind": "technology",
+   "mentions": 24
+  },
+  {
+   "name": "React Conf 2018",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Massive",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "DreamWorks",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "imposter syndrome",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Chromebook",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Glitch",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Netlify",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "EC2",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "cloud development",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Google Keep",
+   "kind": "technology",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Christina Holland builds and ships React apps from a factory Chromebook with nothing installed but the browser. She tells chantastic how she went from building crowd AI brains at DreamWorks to Google, and walks through AWS Cloud9, Firebase, and Now. You get the tradeoffs too: no offline work, open Firebase rules, lock-in, and a 30-day delete on projects.",
+ "createdAt": "2026-12-01T20:34:28.193Z"
+}

@@ -1,0 +1,159 @@
+{
+ "stage": "D",
+ "slug": "23",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "1e6ca5148f57fc73c9be600a9efb0de160f962e83cb6af5de525f690b48e8bc1",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 228,
+ "estimate": {
+  "inputTokens": 16571,
+  "outputTokens": 1000,
+  "usd": 0.0863
+ },
+ "usage": {
+  "input": 22016,
+  "output": 698,
+  "cacheRead": 0
+ },
+ "costUsd": 0.102,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Facebook boot camp and heroes"
+  },
+  {
+   "start_ms": 308930,
+   "line": 30,
+   "title": "College mistakes and train software"
+  },
+  {
+   "start_ms": 488348,
+   "line": 45,
+   "title": "Chandru, AJAX and Firebug"
+  },
+  {
+   "start_ms": 732820,
+   "line": 66,
+   "title": "Yahoo Maps and Myntra at India scale"
+  },
+  {
+   "start_ms": 1053278,
+   "line": 91,
+   "title": "glamor and CSS-in-JS criticism"
+  },
+  {
+   "start_ms": 1502490,
+   "line": 136,
+   "title": "Interviewing at Google and Facebook"
+  },
+  {
+   "start_ms": 1696150,
+   "line": 154,
+   "title": "Becoming the CSS guy at Oculus"
+  },
+  {
+   "start_ms": 1979500,
+   "line": 175,
+   "title": "Early React and inline everything"
+  },
+  {
+   "start_ms": 2237860,
+   "line": 198,
+   "title": "Reverse engineering React Native"
+  },
+  {
+   "start_ms": 2412410,
+   "line": 211,
+   "title": "Suspense, renderers and ditching authority"
+  },
+  {
+   "start_ms": 2591110,
+   "line": 224,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Sunil Pai",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "CSS-in-JS",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "glamor",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 21
+  },
+  {
+   "name": "Oculus",
+   "kind": "organization",
+   "mentions": 9
+  },
+  {
+   "name": "React Native",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Firebug",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Myntra",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Emotion.js",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Kye Hohenberger",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 43
+  },
+  {
+   "name": "Yahoo Maps",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Chandru",
+   "kind": "person",
+   "mentions": 3
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "FramerX",
+   "kind": "technology",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Sunil Pai thinks JavaScript is about to ditch authority and open up to beginners and designers. He traces his path from embedded train software and a 3-day AJAX struggle to Myntra, glamor, and Facebook's Social VR team, where he became the CSS guy again. He and chantastic cover the abuse that came with CSS-in-JS, why selectors fail, and reverse engineering React Native.",
+ "createdAt": "2026-12-01T20:42:56.484Z"
+}

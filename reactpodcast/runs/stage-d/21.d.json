@@ -1,0 +1,155 @@
+{
+ "stage": "D",
+ "slug": "21",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "59b016d1eb3e637845ed4304f4009fcb3e7ac031c4ce687ca0413dcceba4981b",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 242,
+ "estimate": {
+  "inputTokens": 17417,
+  "outputTokens": 1000,
+  "usd": 0.0897
+ },
+ "usage": {
+  "input": 22784,
+  "output": 643,
+  "cacheRead": 0
+ },
+ "costUsd": 0.104,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "React Rally 2018"
+  },
+  {
+   "start_ms": 149980,
+   "line": 10,
+   "title": "How Kent got into programming"
+  },
+  {
+   "start_ms": 322870,
+   "line": 26,
+   "title": "Privilege, ego and avoiding burnout"
+  },
+  {
+   "start_ms": 802570,
+   "line": 53,
+   "title": "Building Downshift"
+  },
+  {
+   "start_ms": 1611430,
+   "line": 114,
+   "title": "Downshift today and CodeSandbox"
+  },
+  {
+   "start_ms": 1838770,
+   "line": 145,
+   "title": "JSX is just JavaScript"
+  },
+  {
+   "start_ms": 2091280,
+   "line": 167,
+   "title": "Simply React and inversion of control"
+  },
+  {
+   "start_ms": 2499900,
+   "line": 193,
+   "title": "Deletability and premature abstraction"
+  },
+  {
+   "start_ms": 2707420,
+   "line": 209,
+   "title": "People to follow"
+  },
+  {
+   "start_ms": 2963630,
+   "line": 241,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Downshift",
+   "kind": "technology",
+   "mentions": 30
+  },
+  {
+   "name": "inversion of control",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "render props",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "deletability",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "compound components",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "PropGetters",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Simply React",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "CodeSandbox",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "burnout",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "JSX",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "premature abstraction",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 4
+  },
+  {
+   "name": "PayPal",
+   "kind": "organization",
+   "mentions": 5
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Kent C. Dodds",
+   "kind": "person",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T20:51:03.431Z"
+}

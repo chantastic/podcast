@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsor
+00:05:37 History of Primer at GitHub
+00:11:03 Why separated CSS fails
+00:14:14 Solving high-impact problems first
+00:21:19 Octicons, versioning, and Lerna
+00:25:26 Figma and Probot workflow
+00:27:58 Adoption and breaking changes
+00:30:08 styled-system and Emotion
+00:34:49 Next.js, MDX, and React Suspense
+00:38:56 Primer React public beta and outro

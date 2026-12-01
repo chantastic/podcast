@@ -1,0 +1,11 @@
+00:00:00 Facebook boot camp and heroes
+00:05:08 College mistakes and train software
+00:08:08 Chandru, AJAX and Firebug
+00:12:12 Yahoo Maps and Myntra at India scale
+00:17:33 glamor and CSS-in-JS criticism
+00:25:02 Interviewing at Google and Facebook
+00:28:16 Becoming the CSS guy at Oculus
+00:32:59 Early React and inline everything
+00:37:17 Reverse engineering React Native
+00:40:12 Suspense, renderers and ditching authority
+00:43:11 Sign-off

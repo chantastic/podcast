@@ -1,0 +1,9 @@
+00:00:00 Intro and sponsor
+00:03:00 Building brains in animation
+00:06:20 Changing careers into software
+00:10:26 Gamifying a to-do app
+00:18:13 Firebase as backend and auth
+00:21:07 Deploying with Now
+00:23:43 Downsides, security and lock-in
+00:27:35 Finding side project ideas
+00:30:21 GraphQL and parting wisdom

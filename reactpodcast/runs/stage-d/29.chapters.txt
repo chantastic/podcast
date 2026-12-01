@@ -1,0 +1,11 @@
+00:00:00 Intro and sponsor
+00:06:39 Hooks and TypeScript
+00:09:53 Hooks learning curve
+00:13:33 Moving logic into render
+00:16:02 What Suspense is
+00:24:46 Image placeholders with Suspense
+00:29:21 Server rendering and React Cache
+00:32:47 Removing time from the UI
+00:37:55 Strict mode and concurrent mode
+00:41:28 getDerivedStateFromProps breakage
+00:46:47 React Holiday and sign-off

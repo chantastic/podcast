@@ -1,0 +1,9 @@
+00:00:00 Fogust and San Francisco
+00:05:14 Getting into programming
+00:09:37 Starting the SF Bay Area ReactJS Meetup
+00:14:01 React Conf Rejects
+00:17:08 Favorite meetup moments
+00:19:12 Organizing inclusive events
+00:23:28 Why React Rally is special
+00:26:07 Apple at React Rally
+00:29:15 How people actually use React

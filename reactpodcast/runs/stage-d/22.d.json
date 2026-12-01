@@ -1,0 +1,154 @@
+{
+ "stage": "D",
+ "slug": "22",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "668e5c32590083689e769a675243a0dcf16ef3aa34323e504096bf3ac4cc29f5",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 226,
+ "estimate": {
+  "inputTokens": 16756,
+  "outputTokens": 1000,
+  "usd": 0.087
+ },
+ "usage": {
+  "input": 21261,
+  "output": 647,
+  "cacheRead": 0
+ },
+ "costUsd": 0.098,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Workouts and coding fatigue"
+  },
+  {
+   "start_ms": 242650,
+   "line": 19,
+   "title": "Getting into programming"
+  },
+  {
+   "start_ms": 708810,
+   "line": 59,
+   "title": "Discovering React and React Router"
+  },
+  {
+   "start_ms": 950430,
+   "line": 79,
+   "title": "Reach.tech and accessible components"
+  },
+  {
+   "start_ms": 1540750,
+   "line": 131,
+   "title": "Testing with screen readers"
+  },
+  {
+   "start_ms": 1815310,
+   "line": 150,
+   "title": "Accessibility as a promise"
+  },
+  {
+   "start_ms": 2188690,
+   "line": 174,
+   "title": "Reach Router and Suspense"
+  },
+  {
+   "start_ms": 2553720,
+   "line": 195,
+   "title": "Workshops and online courses"
+  },
+  {
+   "start_ms": 2778900,
+   "line": 204,
+   "title": "React Spring, Gatsby, and MDX"
+  },
+  {
+   "start_ms": 3055820,
+   "line": 222,
+   "title": "Sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Ryan Florence",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Reach UI",
+   "kind": "technology",
+   "mentions": 15
+  },
+  {
+   "name": "Accessibility",
+   "kind": "concept",
+   "mentions": 18
+  },
+  {
+   "name": "Reach Router",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "React Suspense",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Screen readers",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "NVDA",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "VoiceOver",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "React Training",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Reach.tech",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "MooTools",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "React Spring",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "MDX",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "Gatsby",
+   "kind": "technology",
+   "mentions": 7
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Ryan Florence is building Reach UI, an accessibility-first React component library, because React apps are less accessible than the apps they replaced. He tells chantastic how he tests with VoiceOver, NVDA and JAWS, why none of us are really full-stack developers, and how Reach Router and Suspense handle focus. You also get his path from MooTools to React and picks: React Spring, Gatsby, MDX.",
+ "createdAt": "2026-12-01T20:44:02.177Z"
+}

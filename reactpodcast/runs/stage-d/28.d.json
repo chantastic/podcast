@@ -1,0 +1,172 @@
+{
+ "stage": "D",
+ "slug": "28",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "72759cde7d2f56f79511f8aaeb09d356c0480398d6d131502746142c4f7fd658",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 173,
+ "estimate": {
+  "inputTokens": 18220,
+  "outputTokens": 1000,
+  "usd": 0.0929
+ },
+ "usage": {
+  "input": 21982,
+  "output": 704,
+  "cacheRead": 0
+ },
+ "costUsd": 0.102,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 359190,
+   "line": 25,
+   "title": "Investing in community"
+  },
+  {
+   "start_ms": 639300,
+   "line": 39,
+   "title": "What makes Gatsby special"
+  },
+  {
+   "start_ms": 976090,
+   "line": 56,
+   "title": "Every site could be static"
+  },
+  {
+   "start_ms": 1301100,
+   "line": 70,
+   "title": "Why GraphQL"
+  },
+  {
+   "start_ms": 1608630,
+   "line": 83,
+   "title": "Using existing REST APIs"
+  },
+  {
+   "start_ms": 1733760,
+   "line": 92,
+   "title": "More than hustle and grind"
+  },
+  {
+   "start_ms": 2101490,
+   "line": 108,
+   "title": "The 40-hour workweek"
+  },
+  {
+   "start_ms": 2360170,
+   "line": 127,
+   "title": "Five productivity tips"
+  },
+  {
+   "start_ms": 2770739,
+   "line": 149,
+   "title": "Don't multitask"
+  },
+  {
+   "start_ms": 3098930,
+   "line": 167,
+   "title": "Wrap-up"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Gatsby team and community",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 61,
+   "title": "Performance out of the box",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Gatsby",
+   "kind": "technology",
+   "mentions": 57
+  },
+  {
+   "name": "Jason Lengstorf",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 19
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 19
+  },
+  {
+   "name": "Burnout",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Context switching",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "Highlander technique",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Swag program",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Source plugins",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "GraphiQL",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "RescueTime",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "IBM",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "Jekyll",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "It Doesn't Have to Be Crazy at Work",
+   "kind": "work",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "Timeboxing",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T20:38:25.345Z"
+}

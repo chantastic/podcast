@@ -1,0 +1,8 @@
+00:00:00 Five Things show
+00:08:21 Getting into programming
+00:13:05 React at Microsoft and Azure
+00:18:20 VS Code and TypeScript
+00:23:30 React Food Truck extensions
+00:27:13 Finding Horse.js with machine learning
+00:33:17 Awesome work in JavaScript
+00:36:07 Wrap up

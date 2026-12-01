@@ -1,0 +1,10 @@
+00:00:00 Workouts and coding fatigue
+00:04:02 Getting into programming
+00:11:48 Discovering React and React Router
+00:15:50 Reach.tech and accessible components
+00:25:40 Testing with screen readers
+00:30:15 Accessibility as a promise
+00:36:28 Reach Router and Suspense
+00:42:33 Workshops and online courses
+00:46:18 React Spring, Gatsby, and MDX
+00:50:55 Sign-off

@@ -1,0 +1,171 @@
+{
+ "stage": "D",
+ "slug": "29",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "4488984bf2617cb0e1a264bbe89929f600ce1bd1935ab178e378536c910c3f61",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 258,
+ "estimate": {
+  "inputTokens": 18254,
+  "outputTokens": 1000,
+  "usd": 0.093
+ },
+ "usage": {
+  "input": 22780,
+  "output": 714,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1054,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 399627,
+   "line": 36,
+   "title": "Hooks and TypeScript"
+  },
+  {
+   "start_ms": 593970,
+   "line": 59,
+   "title": "Hooks learning curve"
+  },
+  {
+   "start_ms": 813990,
+   "line": 86,
+   "title": "Moving logic into render"
+  },
+  {
+   "start_ms": 962310,
+   "line": 102,
+   "title": "What Suspense is"
+  },
+  {
+   "start_ms": 1486356,
+   "line": 137,
+   "title": "Image placeholders with Suspense"
+  },
+  {
+   "start_ms": 1761160,
+   "line": 154,
+   "title": "Server rendering and React Cache"
+  },
+  {
+   "start_ms": 1967130,
+   "line": 175,
+   "title": "Removing time from the UI"
+  },
+  {
+   "start_ms": 2275000,
+   "line": 207,
+   "title": "Strict mode and concurrent mode"
+  },
+  {
+   "start_ms": 2488103,
+   "line": 228,
+   "title": "getDerivedStateFromProps breakage"
+  },
+  {
+   "start_ms": 2807780,
+   "line": 256,
+   "title": "React Holiday and sign-off"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Hooks replace render props",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 232,
+   "title": "Three steps to Suspense",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 31
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 50
+  },
+  {
+   "name": "render props",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "React Cache",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "Formik",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "React Functions",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "concurrent mode",
+   "kind": "concept",
+   "mentions": 10
+  },
+  {
+   "name": "React.StrictMode",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React.lazy",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "low-quality image placeholder",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "error boundaries",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "React Conf 2018",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Apollo",
+   "kind": "technology",
+   "mentions": 6
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "incremental adoption",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Jared Palmer thinks hooks fundamentally replace render props and Suspense deletes your isLoading state. He explains TypeScript inference with useState, a low-quality image placeholder built on React Cache, and StrictMode, createRoot and concurrent mode. His advice: don't rewrite your app. You leave with three steps: React.lazy for modules, React Cache for assets, and wait on data.",
+ "createdAt": "2026-12-01T20:35:33.473Z"
+}

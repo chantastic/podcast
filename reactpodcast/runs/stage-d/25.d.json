@@ -1,0 +1,165 @@
+{
+ "stage": "D",
+ "slug": "25",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "f8b892123233869e42c26f60e52dffaeb5e287bd97bbc2f94d8dddb945452c72",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 147,
+ "estimate": {
+  "inputTokens": 12931,
+  "outputTokens": 1000,
+  "usd": 0.0717
+ },
+ "usage": {
+  "input": 15406,
+  "output": 700,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0756,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 337840,
+   "line": 25,
+   "title": "History of Primer at GitHub"
+  },
+  {
+   "start_ms": 663980,
+   "line": 39,
+   "title": "Why separated CSS fails"
+  },
+  {
+   "start_ms": 854640,
+   "line": 50,
+   "title": "Solving high-impact problems first"
+  },
+  {
+   "start_ms": 1279070,
+   "line": 69,
+   "title": "Octicons, versioning, and Lerna"
+  },
+  {
+   "start_ms": 1526590,
+   "line": 83,
+   "title": "Figma and Probot workflow"
+  },
+  {
+   "start_ms": 1678650,
+   "line": 94,
+   "title": "Adoption and breaking changes"
+  },
+  {
+   "start_ms": 1808980,
+   "line": 101,
+   "title": "styled-system and Emotion"
+  },
+  {
+   "start_ms": 2089836,
+   "line": 118,
+   "title": "Next.js, MDX, and React Suspense"
+  },
+  {
+   "start_ms": 2336960,
+   "line": 134,
+   "title": "Primer React public beta and outro"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Guest introductions and meetups",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 54,
+   "title": "Supporting developers and component APIs",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Primer",
+   "kind": "technology",
+   "mentions": 17
+  },
+  {
+   "name": "GitHub",
+   "kind": "organization",
+   "mentions": 28
+  },
+  {
+   "name": "Design systems",
+   "kind": "concept",
+   "mentions": 16
+  },
+  {
+   "name": "Primer React",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Lerna",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Monorepo",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "styled-system",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "Emotion",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Figma",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "Octicons",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Probot",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "MDX",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "mdx-docs",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "SemVer",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Minimal API Surface",
+   "kind": "work",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Diana Mounter and Emily Plummer build GitHub's design system, Primer, on a 10-year-old Rails app. They walk chantastic through Primer's messy history, a Lerna monorepo, Octicons managed in Figma with Probot, and a React component library built on styled-system and Emotion. You get a playbook for supporting engineers and designers through migration: first responder rotations, PR reviews, pairing.",
+ "createdAt": "2026-12-01T20:40:40.348Z"
+}

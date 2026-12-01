@@ -1,0 +1,145 @@
+{
+ "stage": "D",
+ "slug": "20",
+ "version": 2,
+ "model": "claude-opus-5-5",
+ "key": "c92def465e809890ed19dc29be5ac6025b951f07def99584e3dfacb3d9cfabfc",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 211,
+ "estimate": {
+  "inputTokens": 11930,
+  "outputTokens": 1000,
+  "usd": 0.0677
+ },
+ "usage": {
+  "input": 15824,
+  "output": 628,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0759,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Fogust and San Francisco"
+  },
+  {
+   "start_ms": 314060,
+   "line": 33,
+   "title": "Getting into programming"
+  },
+  {
+   "start_ms": 577480,
+   "line": 72,
+   "title": "Starting the SF Bay Area ReactJS Meetup"
+  },
+  {
+   "start_ms": 841800,
+   "line": 101,
+   "title": "React Conf Rejects"
+  },
+  {
+   "start_ms": 1028020,
+   "line": 124,
+   "title": "Favorite meetup moments"
+  },
+  {
+   "start_ms": 1152100,
+   "line": 135,
+   "title": "Organizing inclusive events"
+  },
+  {
+   "start_ms": 1408750,
+   "line": 155,
+   "title": "Why React Rally is special"
+  },
+  {
+   "start_ms": 1567400,
+   "line": 171,
+   "title": "Apple at React Rally"
+  },
+  {
+   "start_ms": 1755360,
+   "line": 192,
+   "title": "How people actually use React"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "SF Bay Area ReactJS Meetup",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 45
+  },
+  {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "Apple",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "React Conf",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "React Router",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Michael Jackson",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "Telmate",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Angular",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "Christopher Chedeau",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "React Hardware",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Jawbreaker",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Garmin",
+   "kind": "organization",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "inclusive communities",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Devon Lindsey has run the SF Bay Area ReactJS Meetup since late 2013, after React fixed a state bug in Telmate's Angular app. She shares how she orders three talks, vets hosts and insists on non-alcoholic drinks. She and chantastic discuss React Conf Rejects, why React Rally has no corners to get lost in, and Apple recruiting there. You learn how she puts women and people of color on stage.",
+ "createdAt": "2026-12-01T20:52:17.468Z"
+}
