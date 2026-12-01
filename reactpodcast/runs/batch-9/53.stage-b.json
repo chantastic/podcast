@@ -1,0 +1,399 @@
+{
+ "stage": "B",
+ "slug": "53",
+ "version": 1,
+ "stageA": {
+  "providerId": "ecdeb869-00c9-4f9b-bdcf-80f92b75a354",
+  "fingerprint": "0f75109e2d213765bdf4f3700691fd1930344e36259cd19238f4948daeb2aac8",
+  "r2": "reactpodcast/transcripts/versions/53/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "e9aa2bbd75484b423c393d507f512554ba54d2e8951662e60faa1eb9a68b080e",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Tim Neutkens",
+  "GitPrime",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 53: Embrace the PHP with Next.js, Featuring Tim Neutkens\n\nEpisode notes:\nHave you had the privilege of working in PHP?\nIf you haven't let me tell you:\nYou can have a dynamic website just by putting a single PHP file on a host, anywhere.\nIt's magic\nFor us React developers, everything is a lot more complicated.\nWe want server-side rendering for Google crawl-ability,\nHot Module Replacement for quick feedback in development, and code-splitting to get quick initial page loads for users.\nNone of that is easy to implement.\nBut there's hope.\nThe team at Zeit wants you to have all that but with the simplicity of that beautiful PHP workflow.\nAnd they've done it.\nWe sit with Tim Neutkens, lead developer on Next.js, an open source framework, for react, by Zeit.\nHe tells us how you can get back to that beautiful, fun PHP experience but with all of the benefits of SSR, HMR, AMP, and so many more initialisms.\nI'm so excited to share this chat about Next.js the next-live of static site generation.\nFeaturing\nTim Neutkens — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nNext.js 9 is out now!\nNext.js — The React Framework\nnext/dynamic\nstyled-jsx — Full CSS support for JSX without compromises\nDynamic Pages with Next.js\nTech Choices I Regret at Spectrum — Blog — by Max Stoiber on why he would have used Next.js\nTech Choices I Regret at Spectrum — Talk\nNext for Next.js — Tim Neutkens at React React Amsterdam\nfacebook/codemod\nSponsors\nGitPrime\nGitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed. gitprime.com\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nHave you had the privilege of working in PHP?\nIf you haven't let me tell you:\nYou can have a dynamic website just by putting a single PHP file on a host, anywhere.\nIt's magic\nFor us React developers, everything is a lot more complicated.\nWe want server-side rendering for Google crawl-ability,\nHot Module Replacement for quick feedback in development, and code-splitting to get quick initial page loads for users.\nNone of that is easy to implement.\nBut there's hope.\nThe team at Zeit wants you to have all that but with the simplicity of that beautiful PHP workflow.\nAnd they've done it.\nWe sit with Tim Neutkens, lead developer on Nextjs, an open source framework, for react, by Zeit.\nHe tells us how you can get back to that beautiful, fun PHP experience but with all of the benefits of SSR, HMR, AMP, and so many more initialisms.\nI'm so excited to share this chat about Next.js the next-live of static site generation.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 23204,
+  "outputTokens": 2190,
+  "usd": 0.1366,
+  "basis": "observed (86 runs)"
+ },
+ "usage": {
+  "input": 31488,
+  "output": 2267,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1713,
+ "runMs": 37786,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "a63e45f4-7123-41c2-98e1-91f0d504bfdd",
+   "ms": 9921,
+   "usage": {
+    "input": 7198,
+    "output": 739,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "2de013bb-58d2-4bff-9f1f-84073c22a248",
+   "ms": 7602,
+   "usage": {
+    "input": 8157,
+    "output": 543,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "d2ed40fb-7050-420e-adbc-f796e89a19ad",
+   "ms": 10426,
+   "usage": {
+    "input": 8803,
+    "output": 736,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 2
+  },
+  {
+   "chunk": 3,
+   "requestId": "299223b1-0d52-47e4-8b76-0e6a4f26e0ff",
+   "ms": 4534,
+   "usage": {
+    "input": 7330,
+    "output": 249,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 656220,
+   "speaker": "Tim Neutkens",
+   "old": "called uh NextDynamic,",
+   "new": "called uh next/dynamic,",
+   "source": "notes",
+   "reason": "The wrapper library is next/dynamic, as listed in the episode links.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 236,
+   "replaced": [
+    "called",
+    "uh",
+    "NextDynamic,"
+   ],
+   "tokens": [
+    "called",
+    "uh",
+    "next/dynamic,"
+   ],
+   "segmentBefore": "Right, so by default, uh, what you do is when you build a Next.js application, you create a pages directory, uh, that in very, uh, in many ways it's very similar to PHP. For example, you create a um a document or a folder. You put in files that are uh React components. So you create, for example, about.js that exports uh a React component, and then Next.js will automatically server render and client render that React component, uh but also does routing for you. So the about.js becomes /about on your application, basically. So, we use React, uh the just vanilla React, uh using uh React um .hydrate, for example, for React DOM .hydrate for uh hydration. Um using uh for code splitting, we do we basically allow you to do 2 things, which is we code split by default per route, meaning that if you change one route and don't change another route, uh and it breaks, it will only break that one route. But next to that, there's also, for example, React.lazy, which allows you to do component— uh on the component level, do uh uh lazy loading of components uh or splitting out code. Um for that, uh you can use React.lazy, uh but it doesn't work on the server side. So you'd get, like, a loading state, for example. Um, but we provide a uh a a wrapper library that is called uh NextDynamic, which is— which has pretty much the same API as uh React.lazy, except what it does is it optimizes for- for example, if you do import some component uh inside of NextDynamic, it will inject the script tag uh to preload that component when you do server-side rendering, for example.",
+   "overCorrection": {
+    "oldWords": [
+     "NextDynamic,"
+    ],
+    "newWords": [
+     "next/dynamic,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 671530,
+   "speaker": "Tim Neutkens",
+   "old": "inside of NextDynamic,",
+   "new": "inside of next/dynamic,",
+   "source": "notes",
+   "reason": "The wrapper library is next/dynamic, as listed in the episode links.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 268,
+   "replaced": [
+    "inside",
+    "of",
+    "NextDynamic,"
+   ],
+   "tokens": [
+    "inside",
+    "of",
+    "next/dynamic,"
+   ],
+   "segmentBefore": "Right, so by default, uh, what you do is when you build a Next.js application, you create a pages directory, uh, that in very, uh, in many ways it's very similar to PHP. For example, you create a um a document or a folder. You put in files that are uh React components. So you create, for example, about.js that exports uh a React component, and then Next.js will automatically server render and client render that React component, uh but also does routing for you. So the about.js becomes /about on your application, basically. So, we use React, uh the just vanilla React, uh using uh React um .hydrate, for example, for React DOM .hydrate for uh hydration. Um using uh for code splitting, we do we basically allow you to do 2 things, which is we code split by default per route, meaning that if you change one route and don't change another route, uh and it breaks, it will only break that one route. But next to that, there's also, for example, React.lazy, which allows you to do component— uh on the component level, do uh uh lazy loading of components uh or splitting out code. Um for that, uh you can use React.lazy, uh but it doesn't work on the server side. So you'd get, like, a loading state, for example. Um, but we provide a uh a a wrapper library that is called uh next/dynamic, which is— which has pretty much the same API as uh React.lazy, except what it does is it optimizes for- for example, if you do import some component uh inside of NextDynamic, it will inject the script tag uh to preload that component when you do server-side rendering, for example.",
+   "overCorrection": {
+    "oldWords": [
+     "NextDynamic,"
+    ],
+    "newWords": [
+     "next/dynamic,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1073230,
+   "speaker": "chantastic",
+   "old": "unpackaged.com that",
+   "new": "unpkg.com that",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's npm CDN/directory site is unpkg.com.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 114,
+   "replaced": [
+    "unpackaged.com",
+    "that"
+   ],
+   "tokens": [
+    "unpkg.com",
+    "that"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "That's awesome. I I love seeing community efforts like that. Now, one thing that I'm super curious about is, as we've kind of established already, there's, there's a big gap in thinking between like a client-only uh application and a server-only application. And Next.js is doing a really great job of marrying those uh in a way that you don't have to think about it a whole lot. But it doesn't mean that the complexity goes away, and it doesn't mean that you're not going to do things on the server specifically. And one of those things is, is like dynamic routing. So when I think about dynamic routing, I'm thinking about something like unpackaged.com that Michael Jackson does, where, you know, you could— it's just a wrapper around or like kind of a directory view of everything that's on npm. Now, you wouldn't want to generate static routes for all of those things. So how would you take a Next app and kind of move it into or uh engineer it so that it could support uh a need like unpackaged.com?",
+   "overCorrection": {
+    "oldWords": [
+     "unpackaged.com"
+    ],
+    "newWords": [
+     "unpkg.com"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 32,
+   "ms": 1098830,
+   "speaker": "chantastic",
+   "old": "unpackaged.com?",
+   "new": "unpkg.com?",
+   "source": "model-knowledge",
+   "reason": "Michael Jackson's npm CDN/directory site is unpkg.com.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 181,
+   "replaced": [
+    "unpackaged.com?"
+   ],
+   "tokens": [
+    "unpkg.com?"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "That's awesome. I I love seeing community efforts like that. Now, one thing that I'm super curious about is, as we've kind of established already, there's, there's a big gap in thinking between like a client-only uh application and a server-only application. And Next.js is doing a really great job of marrying those uh in a way that you don't have to think about it a whole lot. But it doesn't mean that the complexity goes away, and it doesn't mean that you're not going to do things on the server specifically. And one of those things is, is like dynamic routing. So when I think about dynamic routing, I'm thinking about something like unpkg.com that Michael Jackson does, where, you know, you could— it's just a wrapper around or like kind of a directory view of everything that's on npm. Now, you wouldn't want to generate static routes for all of those things. So how would you take a Next app and kind of move it into or uh engineer it so that it could support uh a need like unpackaged.com?",
+   "overCorrection": {
+    "oldWords": [
+     "unpackaged.com?"
+    ],
+    "newWords": [
+     "unpkg.com?"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 48,
+   "ms": 1542520,
+   "speaker": "chantastic",
+   "old": "Soiba",
+   "new": "Stoiber",
+   "source": "notes",
+   "reason": "Max Stoiber of Spectrum is named in the episode notes.",
+   "confidence": 0.95,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 21,
+   "replaced": [
+    "Soiba"
+   ],
+   "tokens": [
+    "Stoiber"
+   ],
+   "segmentBefore": "So something that has, um, been kind of in the popular ear of the React community right now is, um, Max Soiba of, um, Spectrum.chat, which recently got acquired by GitHub. Has been talking about the things that he would have changed if he was building um Spectrum.chat today. And he's been talking a lot about how he would have started, started with Next. Now that's, that's kind of impressive given the fact that he kind of cut his teeth on open source in um React Boilerplate. Um, how does that feel as a maintainer to, to kind of have someone like Max uh who has been part of a successful startup say, hey, if I were to do this again, I would just use Next?",
+   "overCorrection": {
+    "oldWords": [
+     "Soiba"
+    ],
+    "newWords": [
+     "Stoiber"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 53,
+   "ms": 1811854,
+   "speaker": "Tim Neutkens",
+   "old": "start-jsx.",
+   "new": "styled-jsx.",
+   "source": "notes",
+   "reason": "Giuseppe maintains styled-jsx, which the episode notes list as part of Next.js.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 8,
+   "replaced": [
+    "start-jsx."
+   ],
+   "tokens": [
+    "styled-jsx."
+   ],
+   "segmentBefore": "Fun fact, Giuseppe is actually the person maintaining start-jsx. Uh, which is part of Next.js.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 63,
+   "ms": 1979308,
+   "speaker": "Tim Neutkens",
+   "old": "site dashboard",
+   "new": "Zeit dashboard",
+   "source": "notes",
+   "reason": "Speaker is listing Zeit products built with Next.js; 'site' is a mishearing of Zeit.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 51,
+   "replaced": [
+    "site",
+    "dashboard"
+   ],
+   "tokens": [
+    "Zeit",
+    "dashboard"
+   ],
+   "segmentBefore": "Yeah, uh, it takes a lot of effort, uh, especially uh when we want to like do this kind of optimization um on top of the existing uh applications. But we're also committed to um not breaking anything because we use Next.js for uh most Zeit products. So, for example, the site dashboard and that kind of thing. Uh, and those are over 400 pages.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 23,
+   "ms": 764180,
+   "speaker": "Tim Neutkens",
+   "old": "use Next Link,",
+   "new": "use next/link,",
+   "source": "model-knowledge",
+   "reason": "Refers to the next/link component mentioned earlier; this rejoins a split name.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.65)"
+  },
+  {
+   "chunk": 0,
+   "segment": 19,
+   "ms": 558180,
+   "speaker": "Tim Neutkens",
+   "old": "React DOM",
+   "new": "ReactDOM",
+   "source": "model-knowledge",
+   "reason": "The API name ReactDOM was split into two words.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "27b49fc325",
+   "segment": 24,
+   "ms": 857800,
+   "time": "00:14:17",
+   "speaker": "chantastic",
+   "words": "Next CSS.",
+   "note": "Possibly the package next-css (@zeit/next-css); left unchanged because unsure.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "400e67c73b",
+   "segment": 77,
+   "ms": 2331127,
+   "time": "00:38:51",
+   "speaker": "Tim Neutkens",
+   "words": "SiteNow.",
+   "note": "Likely 'Zeit Now.' (the Zeit Now platform), but correcting it would change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e59c15120a",
+   "segment": 82,
+   "ms": 2577350,
+   "time": "00:42:57",
+   "speaker": "chantastic",
+   "words": "hooks and caches",
+   "note": "Unclear what feature is meant; it may be a mishearing of another React feature.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "3c80c30e64",
+   "segment": 122,
+   "ms": 3204590,
+   "time": "00:53:24",
+   "speaker": "chantastic",
+   "words": "Spec.fm/react-native-chat,",
+   "note": "Low-confidence URL in the discussion call-to-action; it may not be the real address. Check the audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:11:48.157Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

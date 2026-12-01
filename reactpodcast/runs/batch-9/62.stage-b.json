@@ -1,0 +1,266 @@
+{
+ "stage": "B",
+ "slug": "62",
+ "version": 1,
+ "stageA": {
+  "providerId": "b8b05c5b-b2b9-463a-95af-45019b3b5b2f",
+  "fingerprint": "d33e792339a1753d11c8568a8f1ca65263f975f71d629c7a4daa1b66d8eb1d71",
+  "r2": "reactpodcast/transcripts/versions/62/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "dfa17e18175d8560c7d2aef6d0485a951dbf1bcdd7de49fa5c71894cbfde26e6",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Chris Biscardi",
+  "MDX",
+  "Gatsby Store",
+  "Contentful",
+  "Source Plugins",
+  "Yarn Workspaces",
+  "Carbon Design System",
+  "Linode",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 62: Chris Biscardi on Gatsby Themes and Developing a Content Pipeline\n\nEpisode notes:\nThis week we sit down with Chris Biscardi — open source developer and consultant.\nHe's working with Gatsby on projects like gatsby-mdx and gatsby-themes.\nSo we talk about what Gatsby Themes are, why they promise to bring a new wave of shareability to Gatsby sites, and what you need to know to start using them.\nWe also talk about designing a workflow around sharing what you know and building an effective content pipeline.\nFeaturing\nChris Biscardi — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nChris Biscardi — Egghead instructor profile\ngatsby-mdx — Gatsby+MDX • Transformers, CMS UI Extensions, and Ecosystem Components for ambitious projects\nMDX — Markdown for the component era\nWhat Are Gatsby Themes? , Gatsby doc\nJourney to the Content Mesh Conclusion: Creating Compelling Content Experiences on the Gatsby blog\nGatsby Store — A dynamic shop built on Gatsby\nContentful — How enterprises deliver better digital experiences\nSource Plugins , Gatsby Doc\nBuild an RSS feed-powered podcast site (with Amberley Romo) — Learn With Jason — Livestream where Jason Lengstorf and Amberley Romo build a Gatsby theme for podcasts\nWhat is Component Shadowing? on the Gatsby blog\nUsing a Gatsby Theme , Gatsby doc\ngatsby-theme-blog\ngatsby-theme-notes\nYarn Workspaces\nCarbon Design System , by IBM\nSponsors\nLinode\nInstantly deploy and manage an SSD server in the Linode Cloud, with your choice of Linux distro, resources and location. linode.com/react\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nThis week we sit down with Chris Biscardi — open source developer and consultant.\nHe's working with Gatsby on projects like gatsby-mdx and gatsby-themes.\nSo we talk about what Gatsby Themes are, why they promise to bring a new wave of shareability to Gatsby sites, and what you need to know to start using them.\nWe also talk about designing a workflow around sharing what you know and building an effective content pipeline.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 24397,
+  "outputTokens": 2330,
+  "usd": 0.1442,
+  "basis": "observed (78 runs)"
+ },
+ "usage": {
+  "input": 33251,
+  "output": 1493,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1629,
+ "runMs": 28595,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "dae081d9-b4d5-4da0-a17e-0629e4eb2842",
+   "ms": 7880,
+   "usage": {
+    "input": 7889,
+    "output": 568,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 3
+  },
+  {
+   "chunk": 1,
+   "requestId": "11a01669-ad04-422f-acb0-1ab1f4c6e383",
+   "ms": 2157,
+   "usage": {
+    "input": 8969,
+    "output": 64,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "3f645cf9-a566-4e08-a5c4-d3d8510c9609",
+   "ms": 5526,
+   "usage": {
+    "input": 7953,
+    "output": 349,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "7dd4c826-ff1d-4161-982d-7c66be9ab0c8",
+   "ms": 7517,
+   "usage": {
+    "input": 8440,
+    "output": 512,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1950,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "The host's handle is styled lowercase in the seed list and notes.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week we sit down with Chris Biscardi, open source developer and contractor. He's currently working with the Gatsby team on projects like Gatsby MDX and Gatsby Themes. So today we talk about his amazing work on Gatsby Themes, what they are, what you need to know to start, and why they promise to bring a new way of shareability to Gatsby sites. We also talk about designing a workflow around sharing what you know. This can be tricky. I haven't found one that I personally like yet, but Chris's thoughts on building an effective content pipeline just blew me away. If you're looking for ways to share more of what you know, stick around to the end. You will not regret it. This week we have 2 great sponsors, Linode and G2i. Linode is my favorite cloud computing company. When it's time to take a project from your local machine to production, no one is better than Linode. It's not just their speed, which they've totally got covered with SSD storage, a 40 gigabit network, and the industry's fastest processors. It's their unbelievable knowledge base, resources on open source, and support. When I was contracting, I couldn't have done it without Linode. I went from a total server noob to provisioning, deploying, and securing my own apps. Linode empowered me to put money in my pocket, and that app is still happily running on Linode servers today. If you want to see your ideas out in the world, start a relationship with Linode. Do it today and get a $20 credit with promo code REACT2019. We even have a super easy link so you can visit linode.com/react and have the promo code automatically applied like magic. Now, speaking of my contracting days, I would have given 2 of my 10 fingers for a company like G2i. For me, the worst part of contracting by far was shoring up and maintaining business. I just wanted to write code and push to production. G2i makes that possible. They market you directly. They manage all logistics, contracts, invoicing, and payments. You get personal support from their incredible team. So no previous contracting experience is required. And best of all, you join a unique collective of incredible React and React Native developers available in Slack to help you through those really tricky moments. If you're a contractor, don't go it alone. Partner with the amazing people at G2i. Visit g2i.co today. Go to the For Developers page, apply, and find opportunities you'll love. G2i. We vet, you get hired. It's that simple. Hello, Chris. Welcome to the show.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 141,
+   "ms": 2754567,
+   "speaker": "Chris Biscardi",
+   "old": "Otender,",
+   "new": "Otander,",
+   "source": "model-knowledge",
+   "reason": "John Otander is the co-creator of MDX; surname misspelled.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 161,
+   "replaced": [
+    "Otender,"
+   ],
+   "tokens": [
+    "Otander,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, so I will say the, um, The first thing I'll say is I don't have analytics on anything. I have zero analytics. I don't put Google Analytics on it. I don't care. I don't want to invade people's privacy, etc. Uh, so all of the development of my pipeline is based around continuation, right? If I continue to write more, that will lead to more success in my writing and more people seeing it and better writing, etc., right? So my entire Like the development of this content production pipeline is basically how do I sustainably do this as opposed to what content can I put out that the most people will see. Um, and that took me, I don't know, a few months at least. In January, I was just doing blog posts, right? It was just these small day, like 1-hour blog posts. Um, by February or March, I was building Gatsby-themed digital garden with John, um, John Otender, who's also created MDX. Um, so then I was doing notes and then they were going into blog posts. And then some one time in like March, um, like February, March, I started doing Egghead videos, right? So it was notes, blog posts, Egghead videos, Egghead videos back on the blog posts. And then suddenly I was like, okay, so what do I do with the like 6,000-word blog posts that I have now? Uh, well, I shipped them to my newsletter as deep dives. So like, if you have read my stuff and you like what I talk about and you think that it would be useful, then I have these deep dives into topics that are just like, um, these long reads if you like long reads. And I ship them to my newsletter and they go out, uh, and then I'll re-edit basically that for a blog post format and ship it back to my blog later, uh, when I have time. And like, that took me the course of 4 months to get all of that together. Um, and even now, 6 months later, I'm now just starting to think about how- okay, how do I use YouTube effectively as a communication method?",
+   "overCorrection": {
+    "oldWords": [
+     "Otender,"
+    ],
+    "newWords": [
+     "Otander,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 134,
+   "ms": 2395410,
+   "speaker": "chantastic",
+   "old": "evolve",
+   "new": "revolve",
+   "source": "model-knowledge",
+   "reason": "Low-confidence word; 'words that revolve around arrays' is clearly intended.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "a4813698d8",
+   "segment": 10,
+   "ms": 426030,
+   "time": "00:07:06",
+   "speaker": "chantastic",
+   "words": "COVID the basics",
+   "note": "Probably 'cover the basics', but the word is not marked low-confidence, so it was left unedited.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dea28092f1",
+   "segment": 3,
+   "ms": 206870,
+   "time": "00:03:26",
+   "speaker": "Chris Biscardi",
+   "words": "launched Stably",
+   "note": "Probably 'launched stable'; it is not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "4f12681fd6",
+   "segment": 0,
+   "ms": 31104,
+   "time": "00:00:31",
+   "speaker": "chantastic",
+   "words": "new way of shareability",
+   "note": "The notes say 'new wave of shareability'; this may be misheard, but the word is not marked low-confidence.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "0a021899e0",
+   "segment": 95,
+   "ms": 1721026,
+   "time": "00:28:41",
+   "speaker": "Chris Biscardi",
+   "words": "a amount",
+   "note": "Possibly 'an amount' or 'some amount'; low-confidence word, unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dc91043c98",
+   "segment": 103,
+   "ms": 1868504,
+   "time": "00:31:08",
+   "speaker": "Chris Biscardi",
+   "words": "createPageLifeCycles",
+   "note": "Likely 'createPage lifecycles' (Gatsby API); recogniser may have joined words.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ceafa2739c",
+   "segment": 166,
+   "ms": 3339426,
+   "time": "00:55:39",
+   "speaker": "chantastic",
+   "words": "linode.com/podcast. React today",
+   "note": "Notes give the sponsor URL as linode.com/react; the recogniser may have split the URL.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "1a0a08f39f",
+   "segment": 155,
+   "ms": 3147720,
+   "time": "00:52:27",
+   "speaker": "Chris Biscardi",
+   "words": "⟦short⟧ it",
+   "note": "Low-confidence word; intended word unclear (possibly 'call it').",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:03:50.651Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

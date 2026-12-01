@@ -1,0 +1,211 @@
+{
+ "stage": "B",
+ "slug": "57",
+ "version": 1,
+ "stageA": {
+  "providerId": "39ceb49b-1d60-4525-aecb-f010e58ea112",
+  "fingerprint": "4a65e842ec159f9e99883bd5c99304d8bd726f9490620c772d4894b48bad482f",
+  "r2": "reactpodcast/transcripts/versions/57/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "412099033fed64507ed9e7194c4c3996b998616238c934ae196a6b3e114f8a49",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Emma Bostian",
+  "Emma Wedekind",
+  "JS PARTY",
+  "GitPrime",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 57: Emma Bostian on Mentorship and codingcoach.io\n\nEpisode notes:\nWe sit down with venerable Emma Bostian to talk mentorship.\nShe tells us all about different types of mentorship you can find,\nAt what phases in your career each type is most valuable,\nAnd how to get a \"yes\" from someone you'd like to mentor you.\nWe also discuss her new mentoring platform codingcoach.io and how it's helping connect developers based on technology and field.\nBuckle in and get ready to get help.\nFeaturing\nEmma Bostian — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\ndon't touch my garbage!!! — the possum tweet\nBuilding a Design System with React - ReactJS Girls Conference — Emma's talk on the components of a design system\nEmma's writing on dev.to\nJS PARTY — A community celebration of JavaScript and the web\nladybug podcast — Kelly Vaughn, Ali Spittel, Emma Bostian, & Lindsey Kopacz debug the tech industry\nSponsors\nGitPrime\nGitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed. gitprime.com\n\nDescription:\nWe sit down with venerable Emma Bostian to talk mentorship.\nShe tells us all about different types of mentorship you can find,\nAt what phases in your career each type is most valuable,\nAnd how to get a \"yes\" from someone you'd like to mentor you.\nWe also discuss her new mentoring platform codingcoach.io and how it's helping connect developers based on technology and field.\nBuckle in and get ready to get help.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 18982,
+  "outputTokens": 1801,
+  "usd": 0.1119,
+  "basis": "observed (82 runs)"
+ },
+ "usage": {
+  "input": 24917,
+  "output": 1001,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1197,
+ "runMs": 22370,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "8a122fe3-8458-4b39-bca7-28a634400ad6",
+   "ms": 4566,
+   "usage": {
+    "input": 7859,
+    "output": 238,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "72188e33-9436-44dc-bf66-5bc634a5db3f",
+   "ms": 2230,
+   "usage": {
+    "input": 8760,
+    "output": 64,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "3388a770-279b-44a1-ab2c-6b7b4452442e",
+   "ms": 10159,
+   "usage": {
+    "input": 8298,
+    "output": 699,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 3
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 14134,
+   "speaker": "chantastic",
+   "old": "Emma Wedekind",
+   "new": "Emma Bostian",
+   "source": "notes",
+   "reason": "Guest is Emma Bostian per episode notes; the intro text matches the notes verbatim.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 14,
+   "replaced": [
+    "Emma",
+    "Wedekind"
+   ],
+   "tokens": [
+    "Emma",
+    "Bostian"
+   ],
+   "segmentBefore": "This is React Podcast. I'm chantastic. This week we sit down with the venerable Emma Wedekind to talk mentorship. She tells us all about the different types of mentorship you can find, at what phases in your career each type is most valuable, and how to get a yes from someone you'd like to mentor you. We also talk about her new mentoring platform, codingcoach.io, and how it's helping connect developers based on technology and field. Buckle in and get ready to get help. This week's sponsor is GitPrime. GitPrime wants to give listeners of React Podcast a free book, and not just an ebook, a printed book with beautiful illustrations. The book is 20 Patterns to Watch for in Your Engineering Team. It's a field guide to help you recognize achievement, spot bottlenecks, and debug your development process with data. So what does that mean? Every team can improve their development process no matter how good it is. Maybe you've waited for days to get a pull request reviewed only to have your teammates rubber stamp it with \"looks good to me,\" or maybe they miss the whole point of the PR and just point out pedantic syntactic nonsense, the easy meaningless stuff. 20 Patterns to Watch for in Your Engineering Team will help you identify and name those failing patterns so you can grow as a team, work happier, and build a product that builds a business. Visit gitprime.com/20patterns. That's the number 20 patterns and get this free book. GitPrime: Engineers Build Business. Emma, welcome. Welcome to React Podcast.",
+   "overCorrection": {
+    "oldWords": [
+     "Wedekind"
+    ],
+    "newWords": [
+     "Bostian"
+    ],
+    "soundsAlike": false
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 2,
+   "segment": 74,
+   "ms": 2452080,
+   "speaker": "Speaker C",
+   "old": "Code and Coach",
+   "new": "Coding Coach",
+   "source": "notes",
+   "reason": "The platform's name, Coding Coach (codingcoach.io), was misheard and split; rejoined as the name.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 2,
+   "segment": 77,
+   "ms": 2500130,
+   "speaker": "Emma Bostian",
+   "old": "hi, it probably",
+   "new": "hi, I probably",
+   "source": "model-knowledge",
+   "reason": "The low-confidence 'it' should be 'I'; the sentence is about her responding to DMs.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.75)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "b761123278",
+   "segment": 41,
+   "ms": 1098610,
+   "time": "00:18:18",
+   "speaker": "Emma Bostian",
+   "words": "and they want to take me on",
+   "note": "Low-confidence words throughout; no clear correction needed but verify if desired.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "284076ea18",
+   "segment": 80,
+   "ms": 2594270,
+   "time": "00:43:14",
+   "speaker": "Speaker C",
+   "words": "Mikael Delport",
+   "note": "The editor/producer's name spelling could not be verified from the seeds or notes.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "5c74128302",
+   "segment": 63,
+   "ms": 2109230,
+   "time": "00:35:09",
+   "speaker": "Emma Bostian",
+   "words": "we will also on the full",
+   "note": "The low-confidence 'on' is unclear.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "f740fd914b",
+   "segment": 57,
+   "ms": 1932570,
+   "time": "00:32:12",
+   "speaker": "Emma Bostian",
+   "words": "could to go",
+   "note": "The low-confidence 'to' may be 'just' or something else.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:07:32.553Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

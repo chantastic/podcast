@@ -1,0 +1,233 @@
+{
+ "stage": "B",
+ "slug": "55",
+ "version": 1,
+ "stageA": {
+  "providerId": "79b315c8-10df-48e2-859a-74dd9dba572f",
+  "fingerprint": "bd3f604b5f278782ad606b6c64a03ca087e748a550f5bd3a174efeeea294bea6",
+  "r2": "reactpodcast/transcripts/versions/55/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "534e92a4a7135d1058afa8c143c6eb9ed6e9350f182159aa981a36436b7e4cc0",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Erik Rasmussen",
+  "GitHub Sponsors",
+  "Redux Form",
+  "Flux",
+  "CodeFund",
+  "Seek Justice Podcast",
+  "GitPrime",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 55: Erik Rasmussen on Final Form\n\nEpisode notes:\nThis week we sit with Erik Rasmussen to discuss forms in React.\nWe talk about his library redux-form and it's evolution to final-form — a framework agnostic approach to making dynamic forms easy.\nAlong the way the talk open source maintenance and monetization struggles.\nIf you've wanted open source fame, this is a good one to listen to.\nFeaturing\nErik Rasmussen — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nGitHub Sponsors — Fund your work. Build what matters.\nForms — React Docs\nRedux Form — The best way to manage your form state in Redux\nFlux — Application architecture for building user interfaces\nreact-final-form — 🏁 High performance subscription-based form state management for React\nvue-final-form — 🏁 High performance subscription-based form state management for Vue.js\nfrontier-forms — Data-driven forms that let you focus on what matters: your application\nBuild forms with GraphQL — 2019 React Europe talk by Charly Poly\n\"Let a hundred flowers bloom\"\nCodeFund — Ethical Advertising\nSeek Justice Podcast — A weekly deep dive into Criminal Justice with Erik Rasmussen and Dennis Schrantz\nHappy Hour — A candid and open weekly discussion between Dennis and Erik over drinks\n💥 Introducing.... 🏁 React Final Form HOOKS!! 💥\nSponsors\nGitPrime\nGitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed. gitprime.com\n\nDescription:\nThis week we sit with Erik Rasmussen to discuss forms in React.\nWe talk about his library redux-form and it's evolution to final-form — a framework agnostic approach to making dynamic forms easy.\nAlong the way the talk open source maintenance and monetization struggles.\nIf you've wanted open source fame, this is a good one to listen to.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19239,
+  "outputTokens": 1830,
+  "usd": 0.1136,
+  "basis": "observed (84 runs)"
+ },
+ "usage": {
+  "input": 26860,
+  "output": 1479,
+  "cacheRead": 0
+ },
+ "costUsd": 0.137,
+ "runMs": 30582,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "2fd850c9-d335-46fa-881b-179ef73ea599",
+   "ms": 8742,
+   "usage": {
+    "input": 7066,
+    "output": 449,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "26ebdfc3-ce5a-41db-b55f-fd62f8c143ad",
+   "ms": 10258,
+   "usage": {
+    "input": 7631,
+    "output": 706,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 2,
+   "requestId": "595a5525-7522-45ec-802b-c7f6b3df36d2",
+   "ms": 1690,
+   "usage": {
+    "input": 7227,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "3667bd78-27ef-41e6-97e8-d495eea9804a",
+   "ms": 4572,
+   "usage": {
+    "input": 4936,
+    "output": 308,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 53,
+   "ms": 1365630,
+   "speaker": "Erik Rasmussen",
+   "old": "Charly Poli,",
+   "new": "Charly Poly,",
+   "source": "notes",
+   "reason": "The speaker's name is spelled Charly Poly in the episode notes.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 60,
+   "replaced": [
+    "Charly",
+    "Poli,"
+   ],
+   "tokens": [
+    "Charly",
+    "Poly,"
+   ],
+   "segmentBefore": "As the author of React Final Form, I thought there's no way, there's no reason that anyone would want to, at least not start building on top of React Final Form, to use Final Form in React. Boy, that's a complicated sentence. Uh but I was pleasantly surprised at this year's uh React Europe to see to see someone, uh Charly Poli, I think is how his name is pronounced, who has built a thing called React Apollo Form, which which combines, which sort of marries uh forms and and GraphQL, and he's doing this this stuff where it's like doing introspection on the GraphQL to sort of to create your form, uh to build your form and know what the fields are, and I guess do some validation on the on the typing or something. I I haven't actually attempted to use this thing, but it looks really cool.",
+   "overCorrection": {
+    "oldWords": [
+     "Poli,"
+    ],
+    "newWords": [
+     "Poly,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 15,
+   "ms": 441880,
+   "speaker": "Erik Rasmussen",
+   "old": "ReactiFlux,",
+   "new": "Reactiflux,",
+   "source": "model-knowledge",
+   "reason": "The Reactiflux community is spelled with a lowercase 'f', matching segment 13.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "81b77060b3",
+   "segment": 28,
+   "ms": 794270,
+   "time": "00:13:14",
+   "speaker": "chantastic",
+   "words": "bubbling them up",
+   "note": "Low-confidence word; the speaker may have said 'bungling' or 'jumbling' them up.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7bae70e605",
+   "segment": 24,
+   "ms": 660930,
+   "time": "00:11:00",
+   "speaker": "chantastic",
+   "words": "State cycle,",
+   "note": "Low-confidence word; unclear what the speaker meant here.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "cd9bd69a98",
+   "segment": 39,
+   "ms": 1012462,
+   "time": "00:16:52",
+   "speaker": "Erik Rasmussen",
+   "words": "Strada.",
+   "note": "This likely refers to Michel Weststrate (React Europe talk, recent React Podcast guest). 'Strada' may be a mishearing of 'Weststrate'. It is not in the seeds or notes, so I left it unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a835d47b92",
+   "segment": 37,
+   "ms": 1010450,
+   "time": "00:16:50",
+   "speaker": "Erik Rasmussen",
+   "words": "Michel uh yeah,",
+   "note": "The low-confidence name probably continues as Michel Weststrate across segments 37–39.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "211eae32c6",
+   "segment": 120,
+   "ms": 2907820,
+   "time": "00:48:27",
+   "speaker": "chantastic",
+   "words": "Visit gitprime.com. That's the number 2-0 patterns",
+   "note": "The sponsor URL is probably gitprime.com/20patterns, but the recognition is unclear, so I left it unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "6f743f6184",
+   "segment": 120,
+   "ms": 2927390,
+   "time": "00:48:47",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor/producer name is not in the seeds or notes; the spelling needs checking.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:09:51.680Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

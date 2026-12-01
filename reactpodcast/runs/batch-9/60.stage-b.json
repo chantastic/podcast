@@ -1,0 +1,271 @@
+{
+ "stage": "B",
+ "slug": "60",
+ "version": 1,
+ "stageA": {
+  "providerId": "6515516a-585a-4b91-9e9e-b32ef71bc36b",
+  "fingerprint": "8d6a4c8fa06f94da32b57fcbad2963e9e2f0f9835a54e977e98ed0abb75ccc52",
+  "r2": "reactpodcast/transcripts/versions/60/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "872fc10f0e7c7f060c5053712f0e946bb0c516ec4b9f4653850a0d2721c0c308",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "James K Nelson",
+  "ReactJS Tokyo",
+  "Navi",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 60: James K Nelson on React with the Buzzwords\n\nEpisode notes:\nThis week on React Podcast we sit down with James K Nelson. We discuss what makes React hard to learn and how he's addressing that with his teaching platform frontarm.com.\nWe talk about learning React without the buzzwords, his new router — Navi — and how to make some React bacon.\nThis is a great episode for those who have had trouble keeping up with React and want to discover and master the things have remained the same\nFeaturing\nJames K Nelson — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nWeird, or just different? — Derek Sivers’ TED talk on Japanese vs American street naming\nDan Abramov’s tweet about React without buzzwords\nLearn React’s fundamentals without the buzzwords\nThe Little Schemer — The book we mention that uses the Socratic method to teach functional programming\nrailstutorial.org — How chantastic learned Rails\n“What’s not going to change in the next 10 years?” — Jeff Bezos’ famous focusing question\nReactJS Tokyo\ncreate-react-app — Set up a modern web app by running one command\nNext.js — The React Framework for Everything\nNavi — Declarative, asynchronous routing for React\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nThis week on React Podcast we sit down with James K Nelson. We discuss what makes React hard to learn and how he's addressing that with his teaching platform frontarm.com.\nWe talk about learning React without the buzzwords, his new router — Navi — and how to make some React bacon.\nThis is a great episode for those who have had trouble keeping up with React and want to discover and master the things have remained the same",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 17338,
+  "outputTokens": 1649,
+  "usd": 0.1023,
+  "basis": "observed (79 runs)"
+ },
+ "usage": {
+  "input": 22854,
+  "output": 1323,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1179,
+ "runMs": 25106,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "80e84b43-5a43-40e8-aaa6-740288f155be",
+   "ms": 3776,
+   "usage": {
+    "input": 7621,
+    "output": 208,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "e60b0b09-7c0b-4623-986f-224fc8dab2ed",
+   "ms": 9596,
+   "usage": {
+    "input": 8238,
+    "output": 703,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "e29bf29c-67d7-4394-b020-f034e7ae4505",
+   "ms": 6107,
+   "usage": {
+    "input": 6995,
+    "output": 412,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 4,
+   "ms": 138010,
+   "speaker": "chantastic",
+   "old": "David Sivers",
+   "new": "Derek Sivers",
+   "source": "notes",
+   "reason": "Episode notes credit the TED talk on Japanese street naming to Derek Sivers.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 11,
+   "replaced": [
+    "David",
+    "Sivers"
+   ],
+   "tokens": [
+    "Derek",
+    "Sivers"
+   ],
+   "segmentBefore": "Nice. I was actually just watching a TED Talk with uh David Sivers and uh he was he he was introducing this concept that I've never even heard of before, but that in Japan they name their blocks, not their streets. Is that correct?",
+   "overCorrection": {
+    "oldWords": [
+     "David"
+    ],
+    "newWords": [
+     "Derek"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 45,
+   "ms": 1173560,
+   "speaker": "James K Nelson",
+   "old": "Schema",
+   "new": "Schemer",
+   "source": "notes",
+   "reason": "The book mentioned in the notes is The Little Schemer.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 134,
+   "replaced": [
+    "Schema"
+   ],
+   "tokens": [
+    "Schemer"
+   ],
+   "segmentBefore": "Yeah, so Frontend Armory is my platform for teaching React and JavaScript and just frontend engineering in general. And the the main feature of it is it encourages interaction. So it's got this editor called DemoBoard in it, and you can use DemoBoard yourself if you're learning, but it's also there so that authors can actually quickly write So the whole idea behind it is that it should be should be easy to create interactive content which encourages the people who are learning, encourages students to get in and try out examples and try everything out as often and as uh early as possible. So it's it's basically it's trying to teach through, I guess, I don't know what it I forget what it's called. There's a little there's a book called The Little Schema and",
+   "overCorrection": {
+    "oldWords": [
+     "Schema"
+    ],
+    "newWords": [
+     "Schemer"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 49,
+   "ms": 1196457,
+   "speaker": "James K Nelson",
+   "old": "little schema",
+   "new": "Little Schemer",
+   "source": "notes",
+   "reason": "Refers to the book The Little Schemer named in the notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 59,
+   "replaced": [
+    "little",
+    "schema"
+   ],
+   "tokens": [
+    "Little",
+    "Schemer"
+   ],
+   "segmentBefore": "Yeah, that's exactly the word I was looking for, the Socratic method. So I mean, I don't think I'm actually gonna be able to create a Socratic method introduction to React as much as I would like to because no one would read it. But, um, that was kind of my my thought is how could I turn the little schema into a website and front-end memory.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 49,
+   "ms": 1197780,
+   "speaker": "James K Nelson",
+   "old": "front-end memory.",
+   "new": "Frontend Armory.",
+   "source": "model-knowledge",
+   "reason": "The speaker's platform is Frontend Armory (frontarm.com), as named in segment 44.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 65,
+   "replaced": [
+    "front-end",
+    "memory."
+   ],
+   "tokens": [
+    "Frontend",
+    "Armory."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, that's exactly the word I was looking for, the Socratic method. So I mean, I don't think I'm actually gonna be able to create a Socratic method introduction to React as much as I would like to because no one would read it. But, um, that was kind of my my thought is how could I turn the Little Schemer into a website and front-end memory.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 93,
+   "ms": 2265130,
+   "speaker": "James K Nelson",
+   "old": "frontend.com,",
+   "new": "frontarm.com,",
+   "source": "notes",
+   "reason": "The site is frontarm.com, as he said just before in the same segment.",
+   "confidence": 0.9,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 83,
+   "replaced": [
+    "frontend.com,"
+   ],
+   "tokens": [
+    "frontarm.com,"
+   ],
+   "segmentBefore": "Okay, so Frontarm is frontarm.com and there's a whole bunch of free content. Um, the blog is— is everything on the blog is free. I haven't been updating that as much as I should be lately, but that's because I've been working on React and Bacon. And as that— I think we're up to about almost up to 3 sections now, and for each of those sections I'm gonna start putting some free content on the blog, so Yeah, if you go to frontend.com, you can just, uh, you can read whatever's available for free. And if you decide you want to go into the details and dive more into React and Bacon, then just, uh, follow the links, figure it out.",
+   "overCorrection": {
+    "oldWords": [
+     "frontend.com,"
+    ],
+    "newWords": [
+     "frontarm.com,"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "e1ff7bb8b4",
+   "segment": 61,
+   "ms": 1567270,
+   "time": "00:26:07",
+   "speaker": "James K Nelson",
+   "words": "to play basically a tiny little landing page to Firebase",
+   "note": "Possibly 'deploy' and the host may be Netlify rather than Firebase ('the Heroku of React'); verify by listening.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "18e0480729",
+   "segment": 83,
+   "ms": 2067115,
+   "time": "00:34:27",
+   "speaker": "James K Nelson",
+   "words": "frontend.amory,",
+   "note": "Likely 'Frontend Armory' (the site's name), but fixing it would turn one word into two, so it was left for a listen.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:04:46.112Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "stage": "B",
+ "slug": "54",
+ "version": 1,
+ "stageA": {
+  "providerId": "74954b14-8a86-4ede-95ea-2e4ee75642e6",
+  "fingerprint": "b8b3cb8f8bed3f468b96abdd694ef87b67a718297961efebc1200cfe77b3db28",
+  "r2": "reactpodcast/transcripts/versions/54/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "2543bb3a82ecd14ceb563174b44d1f3bb0dc6ea51388001ba5f67a4bc6c8d688",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Aaron Cannon",
+  "Accessible360",
+  "JAWS",
+  "NVDA",
+  "Reach UI",
+  "uBlock",
+  "GitPrime",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 54: Get Access with Aaron Cannon\n\nEpisode notes:\nThis week, we talk accessibility pitfalls with Aaron Cannon.\nAaron is the co-founder and chief accessibility engineer at Accessible360 — where he uses his experience as a blind developer to improve real-world accessibility for all citizens of the web.\nHe shares his first-hand experience on which practices work, which ones are bogus, where to focus our accessibility efforts, and which libraries provide the best starting point.\nI learned a ton. You will too.\nFeaturing\nAaron Cannon — Twitter , Website\nchantastic — Twitter , GitHub , Website\nLinks\nAaron Cannon — Accessible360\nAccessible360 — The digital accessibility company\nJAWS — The world’s most popular screen reader\nNVDA — Free, popular screen reader\nAaron's YouTube channel\nAccessible360's YouTube channel\nShould I Use A Carousel?\nReach UI — The accessible foundation of your React-based design system\nWebAIM: Screen Reader User Survey #7 Results\nARIA Live Regions Screen Reader Demo | Video\nuBlock — A Fast and Efficient Ad Blocker. Easy on CPU and Memory.\nSponsors\nGitPrime\nGitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed. gitprime.com\n\nDescription:\nThis week, we talk accessibility pitfalls with Aaron Cannon.\nAaron is the co-founder and chief accessibility engineer at Accessible360 — where he uses his experience as a blind developer to improve real-world accessibility for all citizens of the web.\nHe shares his first-hand experience on which practices work, which ones are bogus, where to focus our accessibility efforts, and which libraries provide the best starting point.\nI learned a ton. You will too.",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 19972,
+  "outputTokens": 1897,
+  "usd": 0.1178,
+  "basis": "observed (85 runs)"
+ },
+ "usage": {
+  "input": 27487,
+  "output": 685,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1236,
+ "runMs": 18905,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "923829e2-e4c8-4d05-a229-c1a69839693b",
+   "ms": 1444,
+   "usage": {
+    "input": 6912,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "35831f0d-ae86-4727-9b4f-72386f5274ea",
+   "ms": 4713,
+   "usage": {
+    "input": 8519,
+    "output": 289,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "a76220f1-c723-411a-91de-80cd59e6879f",
+   "ms": 4544,
+   "usage": {
+    "input": 7749,
+    "output": 258,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 3,
+   "requestId": "4c54f005-fab9-4f20-8931-712fdff9a0cb",
+   "ms": 2466,
+   "usage": {
+    "input": 4307,
+    "output": 122,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 1,
+   "segment": 28,
+   "ms": 1153270,
+   "speaker": "chantastic",
+   "old": "Accessibility360?",
+   "new": "Accessible360?",
+   "source": "seed",
+   "reason": "The company name is Accessible360, per the seed list and episode notes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 177,
+   "replaced": [
+    "Accessibility360?"
+   ],
+   "tokens": [
+    "Accessible360?"
+   ],
+   "segmentBefore": "Yeah, some of them are, are kind of old, but still, like, just, you have a very good way of, uh, very clearly describing kind of the problem and the solution for a lot of these ARIA attributes. Um, and even in just the, the maybe 15 minutes that I was watching some of your videos, I learned so many things that I, I hadn't known. And thanks. Um, yeah, it's just really amazing. So we'll be linking a bunch of those, but I wanted to ask you about the problem of dynamism. So in one of them, you're, you're navigating a Cheesecake Factory website, and you say that it's like, you know, it's pretty close but like not quite there. But one of the big challenges is that it seems like content was updating like either via carousel or, um, you know, something was being dynamically populated, and some of that stuff was kind of invisible, um, to you. Could you describe that problem a little bit more and how you attempt to solve it at Accessibility360?",
+   "overCorrection": {
+    "oldWords": [
+     "Accessibility360?"
+    ],
+    "newWords": [
+     "Accessible360?"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [],
+ "listens": [
+  {
+   "id": "39a6eefa97",
+   "segment": 42,
+   "ms": 1614620,
+   "time": "00:26:54",
+   "speaker": "chantastic",
+   "words": "toast box",
+   "note": "Possibly 'toast' or a different Reach UI component name; verify what was said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "89fa8155b4",
+   "segment": 67,
+   "ms": 2406070,
+   "time": "00:40:06",
+   "speaker": "Aaron Cannon",
+   "words": "reach out to him.",
+   "note": "Possibly 'reach out to me' — speaker is offering his own help; 'him' may be misheard.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "eef8417e09",
+   "segment": 88,
+   "ms": 2908817,
+   "time": "00:48:28",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "Editor/producer name not in seeds or notes; spelling unverified (possibly 'Michael').",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "ba29f10192",
+   "segment": 88,
+   "ms": 2859130,
+   "time": "00:47:39",
+   "speaker": "chantastic",
+   "words": "your ⟦Help⟧",
+   "note": "Words appear dropped after 'your' (likely 'career'); check audio.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:10:40.836Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

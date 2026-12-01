@@ -1,0 +1,526 @@
+{
+ "stage": "B",
+ "slug": "56",
+ "version": 1,
+ "stageA": {
+  "providerId": "bbccf872-ace0-436b-af15-60d375caa1f0",
+  "fingerprint": "a91c50c5f79c2fb040d84f1088454a686330c397e98f9e8fd6a0a00bd67e0bba",
+  "r2": "reactpodcast/transcripts/versions/56/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "9565d047a278dcfdc1727ceb6f55cdc3f38db1aa232b5342ade2a0586b8d35ad",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Paul Henschel",
+  "ReactCSSTransitionGroup",
+  "ReactTransitionGroup",
+  "ReactMotion",
+  "Animated",
+  "Three.js Fundamentals",
+  "GitPrime",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 56: Paul Henschel on React Spring\n\nEpisode notes:\nThis week, on React Podcast, We sit with Paul Henschel and talk animation.\nPaul is the creator of React-spring a library for animating UI based on spring physics.\nWe talk about the library's origin, its future, and how to create lasting beauty on the web.\nFeaturing\nPaul Henschel — Twitter , GitHub\nchantastic — Twitter , GitHub , Website\nLinks\nparanoid android — a custom ROM aiming to extend the system, working on enhancing the already existing beauty of Android and following the same design philosophies that were set forward by Google for Android Open Source Project\nReactCSSTransitionGroup — an easy way to perform CSS transitions and animations when a React component enters or leaves the DOM\nReactTransitionGroup — ReactTransitionGroup is the basis for animations in React\nReactMotion — A spring that solves your animation problems\nAnimated\nreact-use-gesture — 👇Bread n butter utility for component-tied mouse/touch gestures in React\nreact-three-fiber —👌A React-renderer for Three.js\nreact-reconciler — an experimental package for creating custom React renderers\nawwwards — The awards of design, creativity and innovation on the internet\nThree.js Fundamentals\nreact-blessed — A react renderer for blessed\nReact Podcast episode 35 with Matt Perry on Pose and Popmotion\nalec larson's react europe talk\nReact-spring: on animations and hooks — Alec Larson @alecdotbiz at ReactEurope 2019\nSponsors\nGitPrime\nGitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed. gitprime.com\n\nDescription:\nThis week, on React Podcast, We sit with Paul Henschel and talk animation.\nPaul is the creator of React-spring a library for animating UI based on spring physics.\nWe talk about the library's origin, its future, and how to create lasting beauty on the web.",
+ "estimate": {
+  "chunks": 5,
+  "inputTokens": 23561,
+  "outputTokens": 2227,
+  "usd": 0.1388,
+  "basis": "observed (83 runs)"
+ },
+ "usage": {
+  "input": 32671,
+  "output": 3079,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1923,
+ "runMs": 51243,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "fbaf90df-0f12-4d13-b029-5a6ca00b6657",
+   "ms": 6848,
+   "usage": {
+    "input": 6361,
+    "output": 441,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 2
+  },
+  {
+   "chunk": 1,
+   "requestId": "d3cc8a99-e15a-4892-95e9-b2278629c84b",
+   "ms": 11469,
+   "usage": {
+    "input": 6838,
+    "output": 685,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "210333f6-88dc-4b9d-9ecd-7ee74599e49f",
+   "ms": 13945,
+   "usage": {
+    "input": 7783,
+    "output": 1049,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 4,
+   "listen": 4
+  },
+  {
+   "chunk": 3,
+   "requestId": "83765cfc-15bf-4e61-8704-6f0c8923667e",
+   "ms": 6724,
+   "usage": {
+    "input": 7279,
+    "output": 464,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  },
+  {
+   "chunk": 4,
+   "requestId": "75a46ed7-4dea-45f9-b363-45fe9535f36c",
+   "ms": 6159,
+   "usage": {
+    "input": 4410,
+    "output": 440,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 1
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 0,
+   "segment": 0,
+   "ms": 1950,
+   "speaker": "chantastic",
+   "old": "Chantastic.",
+   "new": "chantastic.",
+   "source": "seed",
+   "reason": "Host handle is styled lowercase per seed list.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 5,
+   "replaced": [
+    "Chantastic."
+   ],
+   "tokens": [
+    "chantastic."
+   ],
+   "segmentBefore": "This is React Podcast. I'm Chantastic. This week on React Podcast, we sit with Paul Henschel and talk animation. Paul is the creator of React Spring, a library for animating UI based on spring physics. We talk about the library's origin, its future, and how to create lasting beauty on the web. Our sponsor is GitPrime. You know how to debug code, but how are you at debugging your development process? Drop in a console.log to see who's commenting on PRs, a timeout to see how long it takes to merge a feature after completion, maybe run a profile on who's giving the most actionable feedback or which parts of the codebase are chronically resistant to change. You probably don't do this because you don't have the tools. Well, now you do. GitPrime is a debugger for your development process where they know how to locate and eradicate bugs. They've done this with Atlassian, PayPal, Adobe, VMware, Sentry, and so many more. To learn about 20 ways they help teams debug their processes, check out their free book, 20 Patterns to Watch for in Your Engineering Team. Get it at gitprime.com/20patterns. That's the number 20 patterns. And start debugging your development process today. GitPrime. Engineers build business. Hey, Paul, welcome to the show.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 1,
+   "segment": 49,
+   "ms": 1451149,
+   "speaker": "Paul Henschel",
+   "old": "Chido",
+   "new": "Chedeau",
+   "source": "model-knowledge",
+   "reason": "Same person, the creator of Animated, Christopher Chedeau.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 34,
+   "replaced": [
+    "Chido"
+   ],
+   "tokens": [
+    "Chedeau"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "No, I mean, yes or no, uh, it depends, uh, because React Spring, it inherits, um, the, the roots, the core of Animated. It started out as a fork of the library that Christopher Chido made. So uh we always render outside of React if we can. So React isn't even even involved. Uh we directly mutate the view. So um you have a component, you render it, you could you could slap a console.log in there. You will see it just renders once, even if it animates, it doesn't matter because React Spring does this for you outside. And this remains the same uh with with hooks, but The problem is uh if you have something like events, uh like if you drag something around, then this causes uh this causes state because um you need to push state into the component again, and then uh the spring renders and so on. So previously with render props, uh it could be fast, but the moment you go into some event-driven stuff, it turns slow again because you need to render out uh event data, like where's the mouse pointer right now. Uh and with hooks, uh yes, you can uh change or mutate the animation completely outside of React, even in events. So this is, I think it's it's more performant in a way.",
+   "overCorrection": {
+    "oldWords": [
+     "Chido"
+    ],
+    "newWords": [
+     "Chedeau"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 50,
+   "ms": 1538930,
+   "speaker": "chantastic",
+   "old": "React.useGesture,",
+   "new": "react-use-gesture,",
+   "source": "notes",
+   "reason": "The library named in the notes is react-use-gesture.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 36,
+   "replaced": [
+    "React.useGesture,"
+   ],
+   "tokens": [
+    "react-use-gesture,"
+   ],
+   "segmentBefore": "Yeah. Now I'd like to talk about how this project, uh React Animated, relates to other projects. You've been doing a couple other things that are really fascinating with really, um, brilliant demos. Uh, you have React.useGesture, which is a new hook for, for gestures, um, and then also React Three Fiber. Uh, can you tell me how those are related to React Spring?",
+   "overCorrection": {
+    "oldWords": [
+     "React.useGesture,"
+    ],
+    "newWords": [
+     "react-use-gesture,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 1,
+   "segment": 50,
+   "ms": 1544213,
+   "speaker": "chantastic",
+   "old": "React Three Fiber.",
+   "new": "react-three-fiber.",
+   "source": "notes",
+   "reason": "The library name from the notes was split by the recogniser.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 49,
+   "replaced": [
+    "React",
+    "Three",
+    "Fiber."
+   ],
+   "tokens": [
+    "react-three-fiber."
+   ],
+   "segmentBefore": "Yeah. Now I'd like to talk about how this project, uh React Animated, relates to other projects. You've been doing a couple other things that are really fascinating with really, um, brilliant demos. Uh, you have react-use-gesture, which is a new hook for, for gestures, um, and then also React Three Fiber. Uh, can you tell me how those are related to React Spring?",
+   "overCorrection": {
+    "oldWords": [
+     "React",
+     "Three",
+     "Fiber."
+    ],
+    "newWords": [
+     "react-three-fiber."
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 3,
+   "segment": 81,
+   "ms": 2543950,
+   "speaker": "Paul Henschel",
+   "old": "Pop Motion,",
+   "new": "Popmotion,",
+   "source": "notes",
+   "reason": "The library by Matt Perry is Popmotion, per the episode notes; this rejoins a split name.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 147,
+   "replaced": [
+    "Pop",
+    "Motion,"
+   ],
+   "tokens": [
+    "Popmotion,"
+   ],
+   "segmentBefore": "Uh I think the animation problem has uh two sides. One is principles and one is the API. Like, uh one is the philosophy and the other has to do with uh how do I actually uh do it. And most of the time I see people only worry about the API. Like on Twitter I see Ah, the future is here. The Web Animation API will change everything. But they never talk about principles. And there everything for me starts. Um, because for some reason, I'm not sure what happened or how this came to be, but we think of animation in terms of duration and easing. This is a major, major pitfall. It's it's it's regrettable. I don't even know how. This came to pass. And this is not as it should be. Actually, there was something I remember now. Matt Perry, the creator of Pop Motion, he said something in the interview. What was it? Ah, right, he said, we create something and we may even like it, but then we come back to it like a week later, a month later, and we hate it. It falls apart. And I think this is, uh, everyone knows this, right? Uh, happens to the best of us. Uh, and he concluded saying that maybe animation is not timeless. What we like now, we may not like, uh, tomorrow. Was it something like this?",
+   "overCorrection": null
+  },
+  {
+   "chunk": 3,
+   "segment": 89,
+   "ms": 2635670,
+   "speaker": "Paul Henschel",
+   "old": "Cheng Lu,",
+   "new": "Cheng Lou,",
+   "source": "model-knowledge",
+   "reason": "The creator of ReactMotion who worked with Christopher Chedeau on Animated is Cheng Lou.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 129,
+   "replaced": [
+    "Cheng",
+    "Lu,"
+   ],
+   "tokens": [
+    "Cheng",
+    "Lou,"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "And on one side, I totally agree because it happens to me so often, especially with the Android stuff. When I come back to it now, it looks it looks horrible, like really embarrassing. Like, what the hell did I think when I did this? But at the same time, there's a reason why it looks uh like crap. It's uh and I'm also not really in agreement that animation is not timeless. And I think the- there's a- there's an answer for this, and it's an easy answer. Uh, nothing in the world we inhabit looks like what we animate. Nothing ever does. It just is not, uh, like, natural. Uh, and this is something which I think is super important for animation. And this actually- Christopher Chedeau, Cheng Lu, uh, the people behind these libraries, Animated, React Spring, and Facebook overall, because uh even in the beginning they always uh used springs also uh with chat heads and so on. They recognized this immediately. Um like there's something missing. Uh why do we think of animation in terms of duration, ease? Does this make sense? Like in front of me I have a table. And I've like a like an object and I slide it over to the other side. Like, how long do you think will take to to reach the other side?",
+   "overCorrection": {
+    "oldWords": [
+     "Lu,"
+    ],
+    "newWords": [
+     "Lou,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 103,
+   "ms": 3450465,
+   "speaker": "Paul Henschel",
+   "old": "Larsson,",
+   "new": "Larson,",
+   "source": "notes",
+   "reason": "The episode notes spell the contributor's name Alec Larson.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 89,
+   "replaced": [
+    "Larsson,"
+   ],
+   "tokens": [
+    "Larson,"
+   ],
+   "segmentBefore": "Yeah, it's just my background, uh, I guess. I'm not sure. I guess I'm I'm just happy that uh this thing goes goes forward. Um, I managed to put it on its own, like, neutral organization so that my name isn't uh necessarily attached to it anymore. And this makes it possible for other people to get involved, which I I like. Uh, I mean, it's it's it's totally cool to me that uh they they start to improve it and they go and they hold talks like Alec Larsson, for instance, he made a talk at uh React Europe recently. So I think this is the way forward. I don't want it to just fall asleep because maybe the maintainer does something else or something. So I hope it's something that will be always uh evolving. And yeah, we always like uh taking criticism and feedback into account. People know this. And yeah, I'm I'm super happy with uh where this this whole thing uh was going, and I hope it continues uh its path.",
+   "overCorrection": {
+    "oldWords": [
+     "Larsson,"
+    ],
+    "newWords": [
+     "Larson,"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 4,
+   "segment": 103,
+   "ms": 3453053,
+   "speaker": "Paul Henschel",
+   "old": "React Europe",
+   "new": "ReactEurope",
+   "source": "notes",
+   "reason": "The episode notes name the conference ReactEurope.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 98,
+   "replaced": [
+    "React",
+    "Europe"
+   ],
+   "tokens": [
+    "ReactEurope"
+   ],
+   "segmentBefore": "Yeah, it's just my background, uh, I guess. I'm not sure. I guess I'm I'm just happy that uh this thing goes goes forward. Um, I managed to put it on its own, like, neutral organization so that my name isn't uh necessarily attached to it anymore. And this makes it possible for other people to get involved, which I I like. Uh, I mean, it's it's it's totally cool to me that uh they they start to improve it and they go and they hold talks like Alec Larson, for instance, he made a talk at uh React Europe recently. So I think this is the way forward. I don't want it to just fall asleep because maybe the maintainer does something else or something. So I hope it's something that will be always uh evolving. And yeah, we always like uh taking criticism and feedback into account. People know this. And yeah, I'm I'm super happy with uh where this this whole thing uh was going, and I hope it continues uh its path.",
+   "overCorrection": null
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 35,
+   "ms": 695290,
+   "speaker": "Paul Henschel",
+   "old": "Tudor,",
+   "new": "Chedeau,",
+   "source": "model-knowledge",
+   "reason": "Animated was created by Christopher Chedeau; 'Tudor' is a mishearing of his surname.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.8)"
+  },
+  {
+   "chunk": 2,
+   "segment": 59,
+   "ms": 1921390,
+   "speaker": "Paul Henschel",
+   "old": "AWWW Awards,",
+   "new": "Awwwards,",
+   "source": "notes",
+   "reason": "The episode notes list the awards site as awwwards, and the recogniser split the name into two words.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "changes the word count (2 -> 1) without seed or notes evidence or low-confidence words"
+  },
+  {
+   "chunk": 2,
+   "segment": 71,
+   "ms": 2247290,
+   "speaker": "Paul Henschel",
+   "old": "React Blast",
+   "new": "React Blessed",
+   "source": "notes",
+   "reason": "The notes link react-blessed, a React renderer for the shell, which matches what the speaker describes.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 2,
+   "segment": 70,
+   "ms": 2210590,
+   "speaker": "chantastic",
+   "old": "react-spring/3.",
+   "new": "react-spring/three.",
+   "source": "model-knowledge",
+   "reason": "The target is react-spring/three, which the speaker names later in segment 75.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  },
+  {
+   "chunk": 2,
+   "segment": 51,
+   "ms": 1549070,
+   "speaker": "Paul Henschel",
+   "old": "Bismuth.",
+   "new": "Bismut.",
+   "source": "model-knowledge",
+   "reason": "The react-use-gesture maintainer is David Bismut.",
+   "confidence": 0.6,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.6)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "32ad8bd906",
+   "segment": 2,
+   "ms": 102100,
+   "time": "00:01:42",
+   "speaker": "chantastic",
+   "words": "wheelset",
+   "note": "Likely 'wheelhouse', but the word is not marked low-confidence, so it was left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a1fd31af34",
+   "segment": 33,
+   "ms": 653790,
+   "time": "00:10:53",
+   "speaker": "Paul Henschel",
+   "words": "Chathead's",
+   "note": "Probably 'Chat Heads' (the Facebook feature); fixing it would change the word count.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "dd5ea0dc33",
+   "segment": 50,
+   "ms": 1525870,
+   "time": "00:25:25",
+   "speaker": "chantastic",
+   "words": "React Animated",
+   "note": "Likely meant React Spring, but this may be what the speaker actually said.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a8dd3bd6e2",
+   "segment": 61,
+   "ms": 1967480,
+   "time": "00:32:47",
+   "speaker": "Paul Henschel",
+   "words": "Artiste Binois",
+   "note": "This sounds like the name of a creative developer or studio; check the actual name in the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "a4fc3c6390",
+   "segment": 67,
+   "ms": 2173180,
+   "time": "00:36:13",
+   "speaker": "Paul Henschel",
+   "words": "some and perspective like",
+   "note": "The word before 'perspective' was likely misheard, possibly 'UI' or 'DOM'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "95362b0dc3",
+   "segment": 76,
+   "ms": 2408650,
+   "time": "00:40:08",
+   "speaker": "chantastic",
+   "words": "Varenia90",
+   "note": "This is a Twitter handle; check the spelling in the audio.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "bf634e0585",
+   "segment": 51,
+   "ms": 1662370,
+   "time": "00:27:42",
+   "speaker": "Paul Henschel",
+   "words": "completely asinine uh different",
+   "note": "'asinine' is probably a misrecognition, possibly 'agnostic'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "79456f2300",
+   "segment": 93,
+   "ms": 2723540,
+   "time": "00:45:23",
+   "speaker": "Paul Henschel",
+   "words": "if you're bored midway",
+   "note": "Possibly 'abort midway' or 'board midway'; not flagged as low-confidence, so left unchanged.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "44322d1e52",
+   "segment": 106,
+   "ms": 3535308,
+   "time": "00:58:55",
+   "speaker": "chantastic",
+   "words": "Mikael Delport",
+   "note": "The editor's name spelling can't be verified from the seeds or notes.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:08:52.430Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

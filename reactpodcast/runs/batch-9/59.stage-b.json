@@ -1,0 +1,272 @@
+{
+ "stage": "B",
+ "slug": "59",
+ "version": 1,
+ "stageA": {
+  "providerId": "8a2996d6-cabb-4a0a-b7e1-97a5c2a72878",
+  "fingerprint": "c3f5a3f03abb1cd8558a28c415e696fc3e33c1ffe4b9eb72898b555abe44dc7e",
+  "r2": "reactpodcast/transcripts/versions/59/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "f6896f6266bfbf922eef32f93f2c9c4bf4f57297bd1e8ff9108b641e76a3c094",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Jamison Dance",
+  "WalMart Labs",
+  "React Rally 2019",
+  "React Conf 2019",
+  "Psychological Safety",
+  "React Hooks Announcement",
+  "G2i",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 59: Jamison Dance on Soft Skills and React Rally\n\nEpisode notes:\nThis week we talk Jamison Dance about the parts of programming that are distinctly non-technical.\nWe talk about the perfect TLD, working with a team, finding psychological safety, the organization of React Rally, and how to recycle batteries.\nJamison is co-host of the podcast Soft Skills Engineering where he and Dave Smith answer non-technical questions for technical folks.\nIt's a great show that I highly recommend.\ncheck it out at softskills.audio\nFeaturing\nJamison Dance — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nWalMart Labs\nReact Rally 2019 — August 22 & 23 in Salt Lake City, Utah\nReact Conf 2019 — October 24 & 25 in Henderson, Nevada\nSoft Skills Engineering podcast with Dave Smith and Jamison Dance — It takes more than great code to be a great engineer\nWhere to Recycle Batteries by Energizer\nPsychological Safety on Wikipedia\nReact Hooks Announcement from React Conf 2018\nSponsors\nG2i\nG2i is a hiring platform for remote developers devoted exclusively to React and React Native. We vet, you get hired. g2i.co\n\nDescription:\nThis week we talk Jamison Dance about the parts of programming that are distinctly non-technical.\nWe talk about the perfect TLD, working with a team, finding psychological safety, the organization of React Rally, and how to recycle batteries.\nJamison is co-host of the podcast Soft Skills Engineering where he and Dave Smith answer non-technical questions for technical folks.\nIt's a great show that I highly recommend.\ncheck it out at softskills.audio",
+ "estimate": {
+  "chunks": 4,
+  "inputTokens": 21316,
+  "outputTokens": 2026,
+  "usd": 0.1258,
+  "basis": "observed (80 runs)"
+ },
+ "usage": {
+  "input": 29174,
+  "output": 1193,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1406,
+ "runMs": 25258,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "8c55f495-7484-4853-832d-25e9ab0cad3c",
+   "ms": 5422,
+   "usage": {
+    "input": 7695,
+    "output": 329,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 2,
+   "listen": 0
+  },
+  {
+   "chunk": 1,
+   "requestId": "2d8ade34-220c-434b-a3cd-f276a3a26206",
+   "ms": 2301,
+   "usage": {
+    "input": 8782,
+    "output": 16,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 0
+  },
+  {
+   "chunk": 2,
+   "requestId": "2e76bc08-d063-48af-a57c-1aa42d4f44ee",
+   "ms": 6286,
+   "usage": {
+    "input": 8429,
+    "output": 461,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 0
+  },
+  {
+   "chunk": 3,
+   "requestId": "9c983ad1-db99-4847-b3da-254afe52f590",
+   "ms": 5900,
+   "usage": {
+    "input": 4268,
+    "output": 387,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 2
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 85,
+   "ms": 1915980,
+   "speaker": "Jamison Dance",
+   "old": "Zabrisky",
+   "new": "Zabriskie",
+   "source": "model-knowledge",
+   "reason": "React Rally co-organizer Matt Zabriskie; name misspelled.",
+   "confidence": 0.8,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 358,
+   "replaced": [
+    "Zabrisky"
+   ],
+   "tokens": [
+    "Zabriskie"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah, it's uh hubris. That's the root of it all. I I I'd spoken at a couple conferences, I'd attended a few, and I was just so convinced I could do a better job. Just young, dumb Jamison. Uh that was part of it. There were some things that I felt like I wanted to see at a conference that I didn't see at the ones I had attended. Um, another part of it is I really like community in general. I like interacting with people about technology. Um, and it's, it's really, it's, it's kind of, it kind of ties into the management thing where it's, it's creating an environment where people have good experiences. If you do a good job as a conference organizer, then speakers come in and they love it. Attendees come in and they love it. And people come away with, uh, feeling like it was a valuable use of their time. And, and it's so satisfying to me to see conversations happening just kind of in the hallways of a conference or see people talk afterwards about how they met some- they, they met somebody at the, at the conference they attended and they're collaborating now, or this cool idea came out of it. Um, so I think I wanted to see that too. I was volunteering at a local JavaScript conference, and so that was kind of a, a gentle introduction to the world of organization where I didn't have any money on the line and, and I still got to see a little bit about how it worked. And, and then, uh, React came out. It was, um, not immediately well received, but eventually well received. And there's this thing that is pretty well established now, but I hadn't quite caught onto it then, which is every time a new technology comes out, this ecosystem spins up around it of like conferences and training and podcasts as, as we are doing now. And there wasn't a React conference yet. Uh, and there was a Twitter thread of people saying, hey, like, should we do a React conference? And um, Matt Zabrisky and I both talked in that thread and said, hey, we'd we'd love to help out. And then everyone else kind of left. And Matt and I looked at each other and we're like, hey, I've I've seen you in person once before and we both live in Utah. Like, let's do it. Uh, and then we we talked to another friend who'd put on some conferences to give us um some advice about what to do and not do and and went from there. And the first year was small, but we loved it and people seemed to have a good experience. And then we've benefited a ton from the growth of the React community where like we started relatively early and and people seemed to have a good time. And so it's kind of grown organically there. And I should say there's a ton of great conferences in the React community. I don't think like we're this unique special snowflake of the people doing it right and everyone else is doing it wrong. There's a bunch of good stuff going on, but it's fun to be a part of that.",
+   "overCorrection": {
+    "oldWords": [
+     "Zabrisky"
+    ],
+    "newWords": [
+     "Zabriskie"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 98,
+   "ms": 2178239,
+   "speaker": "chantastic",
+   "old": "Sandy Metz.",
+   "new": "Sandi Metz.",
+   "source": "model-knowledge",
+   "reason": "Well-known conference speaker Sandi Metz.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 54,
+   "replaced": [
+    "Sandy",
+    "Metz."
+   ],
+   "tokens": [
+    "Sandi",
+    "Metz."
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "I remember the first conference talk I had ever given was at a, at a Multitrack conference and I was talking with someone about their talk and he was like, oh yeah, but you know, like, uh, you know, you won't, no one will see it because I'm on at the same time as Sandy Metz.",
+   "overCorrection": {
+    "oldWords": [
+     "Sandy"
+    ],
+    "newWords": [
+     "Sandi"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 101,
+   "ms": 2187960,
+   "speaker": "Jamison Dance",
+   "old": "Sandy Metz",
+   "new": "Sandi Metz",
+   "source": "model-knowledge",
+   "reason": "Well-known conference speaker Sandi Metz.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 10,
+   "replaced": [
+    "Sandy",
+    "Metz"
+   ],
+   "tokens": [
+    "Sandi",
+    "Metz"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "Yeah. Yeah. And, uh, I mean, I get it. Like, Sandy Metz is great. I've seen her talks and I would go to them again. She's fantastic. But also, um, it, it, it's more about curating an experience for the attendees when there's a single track. When it's multi-track, no one has the same conference cuz you just, you, you just all go to the talks you're interested in. And there's this weird like FOMO thing where if you're in a talk and it's not the greatest, it hasn't quite kicked in yet or, or hit you yet. There's like 10 other talks. So maybe you bounce around and it turns around, it turns out that when you go to 5 minutes of a talk, you don't get anything from it. So like, yeah, I, I just, I don't think it creates a good experience for it, or it, it can sometimes create a bad experience for attendees. I think people have great experiences still, but it's, it's not my jam, I guess.",
+   "overCorrection": {
+    "oldWords": [
+     "Sandy"
+    ],
+    "newWords": [
+     "Sandi"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 0,
+   "segment": 9,
+   "ms": 198440,
+   "speaker": "Jamison Dance",
+   "old": "hi@jameson.dance.",
+   "new": "hi@jamison.dance.",
+   "source": "notes",
+   "reason": "The domain is the guest's name, Jamison Dance, so the address is jamison.dance.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "source \"notes\" but the new words are not in the notes"
+  },
+  {
+   "chunk": 0,
+   "segment": 5,
+   "ms": 146070,
+   "speaker": "Jamison Dance",
+   "old": "Zabriskey.",
+   "new": "Zabriskie.",
+   "source": "model-knowledge",
+   "reason": "React Rally's co-organizer is Matt Zabriskie.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "model-knowledge below 0.9 confidence (0.7)"
+  }
+ ],
+ "listens": [
+  {
+   "id": "948b9638c5",
+   "segment": 138,
+   "ms": 2836385,
+   "time": "00:47:16",
+   "speaker": "chantastic",
+   "words": "Mikhail.",
+   "note": "The editor is transcribed as 'Mikael Delport' in segment 146; check whether this should be 'Mikael' for consistency. Neither the seed list nor the notes confirm the spelling.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7018b649d3",
+   "segment": 137,
+   "ms": 2827710,
+   "time": "00:47:07",
+   "speaker": "Jamison Dance",
+   "words": "premiumbeats.com?",
+   "note": "The real site is premiumbeat.com (singular); check whether the speaker said 'beats' or 'beat'.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:05:40.722Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}

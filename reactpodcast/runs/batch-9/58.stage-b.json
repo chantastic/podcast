@@ -1,0 +1,282 @@
+{
+ "stage": "B",
+ "slug": "58",
+ "version": 1,
+ "stageA": {
+  "providerId": "924bd079-b8b9-41e2-9f8e-1596449a813e",
+  "fingerprint": "d8276ee8dd7c0b95e39f4978d2ac3bc3749e83d799d0d0d9e1e570c4e4bb5d94",
+  "r2": "reactpodcast/transcripts/versions/58/1.json"
+ },
+ "model": "claude-opus-5-5",
+ "gateway": "assemblyai-llm-gateway",
+ "settings": {
+  "promptVersion": "c2",
+  "chunkMinutes": 15,
+  "contextSegments": 3,
+  "lowConfidence": 0.6,
+  "modelKnowledgeMinConfidence": 0.9,
+  "maxOutputTokens": 10000
+ },
+ "cacheKey": "39516becab247e08af88ae4681e99cfab5b967c1ab1c03535bed1557d71de99c",
+ "seeds": [
+  "chantastic",
+  "Michael Chan",
+  "Eve Porcello",
+  "GraphQL Query Language",
+  "Moon Highway",
+  "Apollo Server",
+  "SWAPI GraphQL API",
+  "GitHub GraphQL Explorer",
+  "OneGraph",
+  "Apollo Federation",
+  "ReactJS Girls Conference",
+  "Reactathon",
+  "GitPrime",
+  "React Podcast",
+  "spec.fm",
+  "React",
+  "React Native",
+  "JSX",
+  "JavaScript",
+  "TypeScript",
+  "GraphQL",
+  "Redux",
+  "npm",
+  "webpack",
+  "Spec"
+ ],
+ "evidence": "Title: 58: Eve Porcello on Learning GraphQL\n\nEpisode notes:\nThis week we talk with Eve Porcello about getting started with GraphQL.\nShe is the co-author of Learning React and Learning GraphQL. She travels the world with husband Alex Banks teaching JavaScript and telling jokes.\nWe talk about comedy and code and how to engage audiences with a little bit of funny.\nThis is a great episode if you want to add a little GraphQL to your stack or learn how to give a hilarious conference talks.\nFeaturing\nEve Porcello — Twitter , GitHub , Website\nchantastic — Twitter , GitHub , Website\nLinks\nGraphQL Query Language — Eve's new egghead.io course on GraphQL\nLearning React: Functional Web Development with React and Redux — Eve's React Book\nLearning GraphQL: Declarative Data Fetching for Modern Web Apps — Eve's GraphQL book\nMoon Highway — Eve and Alex's training company\nEverything You Need to Know About GraphQL in 3 Components — React Rally 2018 talk... the one with the tattoo bit\nApollo Server — the best way to quickly build a production-ready, self-documenting API for GraphQL clients, using data from any source\napollo-link-rest — Call your REST APIs inside your GraphQL queries\nMocking — Apollo Docs — Mock your GraphQL data based on a schema\nSWAPI GraphQL API — The one you're obligated to make your first request to\nGitHub GraphQL v4 API\nGitHub GraphQL Explorer\nOneGraph\nApollo Federation\nReactJS Girls Conference , Twitter , and videos\nReactathon\nSponsors\nGitPrime\nGitPrime turns historical git data into easy-to-understand insights and reports that help engineering teams succeed. gitprime.com\n\nDescription:\nThis week we talk with Eve Porcello about getting started with GraphQL.\nShe is the co-author of Learning React and Learning GraphQL. She travels the world with husband Alex Banks teaching JavaScript and telling jokes.\nWe talk about comedy and code and how to engage audiences with a little bit of funny.\nThis is a great episode if you want to add a little GraphQL to your stack or learn how to give a hilarious conference talks.",
+ "estimate": {
+  "chunks": 3,
+  "inputTokens": 16943,
+  "outputTokens": 1604,
+  "usd": 0.0999,
+  "basis": "observed (81 runs)"
+ },
+ "usage": {
+  "input": 23104,
+  "output": 1801,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1284,
+ "runMs": 30823,
+ "calls": [
+  {
+   "chunk": 0,
+   "requestId": "0a7ceed5-126d-41f1-9f1f-908d5026ef55",
+   "ms": 4741,
+   "usage": {
+    "input": 7513,
+    "output": 292,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 0,
+   "listen": 1
+  },
+  {
+   "chunk": 1,
+   "requestId": "9a6cd5b2-90a7-422b-bf0c-a975979a8625",
+   "ms": 6532,
+   "usage": {
+    "input": 7439,
+    "output": 448,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 1,
+   "listen": 1
+  },
+  {
+   "chunk": 2,
+   "requestId": "2031e04a-5109-4872-85f0-0310027de1bb",
+   "ms": 14202,
+   "usage": {
+    "input": 8152,
+    "output": 1061,
+    "cacheRead": 0
+   },
+   "finish": "end_turn",
+   "edits": 3,
+   "listen": 4
+  }
+ ],
+ "applied": [
+  {
+   "chunk": 2,
+   "segment": 69,
+   "ms": 1709100,
+   "speaker": "Eve Porcello",
+   "old": "Dan Shafer",
+   "new": "Dan Schafer",
+   "source": "model-knowledge",
+   "reason": "GraphQL co-creator Dan Schafer's surname is spelled Schafer.",
+   "confidence": 0.75,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 105,
+   "replaced": [
+    "Dan",
+    "Shafer"
+   ],
+   "tokens": [
+    "Dan",
+    "Schafer"
+   ],
+   "lane": "sounds-alike",
+   "segmentBefore": "A lot of people have a lot of different opinions about that. So, okay. Um, with REST, there was V1 of like the GitHub REST API, right? V2, V3, everything would be um sort of similar, but the API would change from version to version. The GraphQL spec says that you shouldn't version a GraphQL API. Instead, you should deprecate fields or um add things to that schema as needed. Um and that's that's what was introduced in the spec and that's what Facebook has done. So they have literally one schema for everything, which is pretty fascinating, actually. Um watch some Lee Byron or Dan Shafer talks about that. Um I won't speak to that in detail. But I think that um more organizations lately have found that versioning a GraphQL schema has worked for them. So, Shopify in Toronto did that. And they're like, we like this. So, it's worked for them. So, I think more organizations may do that. But the whole um kind of concept of managing a schema, managing the API, there are more tools. Emerging for that because it's tough, right? There's, yeah, uh, all these different people working on all these different products and they're like, I need that field, or conversely, don't take that field away or my clients are gonna break. So, um, it'll be interesting to see how those tools evolve and answer- solve problems like that. Apollo Engine, for example, has, uh, some schema tools where if you take away a field, uh it'll tell you before you push it to production, which is pretty cool. So, like, are you sure you want to do this? But yeah, the official documentation says not to do it, but I think it may be a thing moving forward. So.",
+   "overCorrection": {
+    "oldWords": [
+     "Shafer"
+    ],
+    "newWords": [
+     "Schafer"
+    ],
+    "soundsAlike": true
+   }
+  },
+  {
+   "chunk": 2,
+   "segment": 91,
+   "ms": 2227830,
+   "speaker": "Eve Porcello",
+   "old": "Swapi",
+   "new": "SWAPI",
+   "source": "seed",
+   "reason": "The Star Wars API is written SWAPI in the seed list.",
+   "confidence": 0.85,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 73,
+   "replaced": [
+    "Swapi"
+   ],
+   "tokens": [
+    "SWAPI"
+   ],
+   "segmentBefore": "Well, um, I'd say if you're learning GraphQL for the first time, uh, there's all these different products in the ecosystem and it feels super overwhelming. But um, what's really cool about GraphQL is you can play around with some of those APIs right away. So, no matter what your background is, if you've never written a line of code, you can get data from a GraphQL API using something like GitHub or Swapi or uh whatever you choose. So, um starting small with anything is what I always like to recommend to people. Even if they're- even if we're gonna get to very advanced concepts in a course or something like that, there's always people who um who won't admit that they don't know something. And I can be one of those people too. Like, oh, I don't want to let people know that I don't know this thing. But um like just making sure that you're learning the fundamentals of things really well um is a great place to get started. Particularly with GraphQL because these API explorers have made it pretty uh quick to get started. I won't say easy, but quick for sure. Yeah.",
+   "overCorrection": null
+  },
+  {
+   "chunk": 2,
+   "segment": 95,
+   "ms": 2350389,
+   "speaker": "Eve Porcello",
+   "old": "Sarah Vera",
+   "new": "Sara Vieira",
+   "source": "model-knowledge",
+   "reason": "The 'build dumb stuff' advice is associated with developer Sara Vieira.",
+   "confidence": 0.65,
+   "model": "claude-opus-5-5",
+   "status": "applied",
+   "at": 116,
+   "replaced": [
+    "Sarah",
+    "Vera"
+   ],
+   "tokens": [
+    "Sara",
+    "Vieira"
+   ],
+   "lane": "evidence",
+   "segmentBefore": "Let's see. I would probably say the talk at React Rally would probably represent that the best. Um, even though there's a lot of clown buffoonery at the beginning of that, I think that um these- there's a good place to get started there with GraphQL. Um, just learning things from scratch and hopefully that'll make people feel more welcome as they enter the GraphQL community and the React community. Um, I love creating resources that are, um, for aimed at beginners, hopefully, even though not everything I do is aimed at beginners. But I really want people to feel like, oh wow, I could try that out. I could build this dumb thing, um, as Sarah Vera would say, and I could, uh, make something that, uh, I think is fun. And if people like it, great. And if they don't, then I got to make this cool thing. So So, um, I think that's where I would begin.",
+   "overCorrection": {
+    "oldWords": [
+     "Sarah",
+     "Vera"
+    ],
+    "newWords": [
+     "Sara",
+     "Vieira"
+    ],
+    "soundsAlike": true
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "chunk": 1,
+   "segment": 40,
+   "ms": 905360,
+   "speaker": "chantastic",
+   "old": "GraphQL and Three",
+   "new": "GraphQL in Three",
+   "source": "notes",
+   "reason": "The talk title in the notes is 'Everything You Need to Know About GraphQL in 3 Components', and 'and' was low-confidence.",
+   "confidence": 0.7,
+   "model": "claude-opus-5-5",
+   "status": "rejected",
+   "why": "notes edit below 0.9 confidence (0.7) that is under the evidence bar"
+  }
+ ],
+ "listens": [
+  {
+   "id": "7c1dcc8ecf",
+   "segment": 38,
+   "ms": 838017,
+   "time": "00:13:58",
+   "speaker": "chantastic",
+   "words": "Moon Highways?",
+   "note": "The company is Moon Highway. Check whether the speaker actually said the plural or whether the recogniser added an 's'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "04b2e7ea24",
+   "segment": 45,
+   "ms": 954084,
+   "time": "00:15:54",
+   "speaker": "Eve Porcello",
+   "words": "associate it with uh new SQL",
+   "note": "This might be 'NoSQL' or 'a new SQL'; check the audio before changing it.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "7aea6c3074",
+   "segment": 82,
+   "ms": 2029743,
+   "time": "00:33:49",
+   "speaker": "chantastic",
+   "words": "ReactJS Ladies",
+   "note": "Conference is ReactJS Girls; check whether the speaker actually said 'Girls'.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "e41456c1b0",
+   "segment": 87,
+   "ms": 2130551,
+   "time": "00:35:30",
+   "speaker": "Eve Porcello",
+   "words": "ReactJS uh Ladies",
+   "note": "Possibly 'ReactJS Girls' (conference name).",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "c824e51171",
+   "segment": 88,
+   "ms": 2165953,
+   "time": "00:36:05",
+   "speaker": "chantastic",
+   "words": "ReactJS this lady is",
+   "note": "Likely a garbled reference to the ReactJS Girls conference.",
+   "model": "claude-opus-5-5"
+  },
+  {
+   "id": "deef90746d",
+   "segment": 85,
+   "ms": 2055769,
+   "time": "00:34:15",
+   "speaker": "Eve Porcello",
+   "words": "Saron the other day from Code Newbies.",
+   "note": "Likely Saron Yitbarek of CodeNewbie; confirm the spoken form of the brand.",
+   "model": "claude-opus-5-5"
+  }
+ ],
+ "createdAt": "2026-12-01T05:06:41.041Z",
+ "validation": {
+  "validator": "v6",
+  "soundsAlikeMin": 0.75,
+  "dictionaryMin": 0.6,
+  "dictionaryTerms": 110,
+  "showPeople": 99
+ }
+}
