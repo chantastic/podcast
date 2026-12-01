@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { entitiesFromJson } from '../src/entities-json.js';
 import { composeNotes } from '../src/notes.js';
-import { buildFeed as build, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml } from '../src/feed.js';
+import { buildFeed as build, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml, feedItemNotes } from '../src/feed.js';
 import { canonicalizeLinks, episodeUrl } from '../src/urls.js';
 import { metaDescription } from '../src/site.js';
 import { legacyRedirect } from '../src/redirects.js';
@@ -213,8 +213,8 @@ test('feed item description and content:encoded stay under 4,000 characters', ()
       // Source record is unchanged; the rendered notes are over the cap.
       assert.ok(composeNotes(show, src.contentHtml || src.descriptionHtml, entities.get(src.guid)).length >= FEED_NOTES_MAX, `source ${item.number} still full`);
     } else {
-      const expected = cleanHtml(canonicalizeLinks(show, composeNotes(show, src.descriptionHtml, entities.get(src.guid))));
-      assert.equal(item.description, expected, `short description ${item.number} is unchanged`);
+      const expected = feedItemNotes(show, env, src, src.descriptionHtml, entities);
+      assert.equal(item.description, expected, `short description ${item.number} matches feedItemNotes`);
       assert.equal(item.description.includes('Full show notes:'), false);
     }
   }

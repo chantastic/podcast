@@ -103,9 +103,46 @@ export function dropRelatedLinks(html, related = [], origins = []) {
   return html.replace(item, (li, n) => (numbers.has(n) ? '' : li));
 }
 
+// The imported Simplecast notes for episodes 116–123 include a show-wide Discord promo
+// (<h3>Discord</h3> … discord.gg/dx7ZWCy / "Listeners of React Podcast are chatting…").
+// Strip it at render time (page and feed) so the stored records stay untouched and a
+// genuine Discord link in a Links section is left alone.
+const DISCORD_PROMO_HEAD = /<h3\b[^>]*>\s*Discord\s*<\/h3>/i;
+const DISCORD_PROMO_MARK = /discord\.gg\/dx7ZWCy|Listeners of React Podcast are chatting on Discord/i;
+const DISCORD_PROMO_END = /<h[23]\b|<!--(?:featuring|sponsors)-->/i;
+
+export function stripDiscordPromo(html) {
+  if (!html) return html;
+  let out = '';
+  let i = 0;
+  let changed = false;
+  while (i < html.length) {
+    const m = html.slice(i).match(DISCORD_PROMO_HEAD);
+    if (!m) {
+      out += html.slice(i);
+      break;
+    }
+    const start = i + m.index;
+    const afterHead = start + m[0].length;
+    const endRel = html.slice(afterHead).search(DISCORD_PROMO_END);
+    const end = endRel < 0 ? html.length : afterHead + endRel;
+    const block = html.slice(start, end);
+    if (!DISCORD_PROMO_MARK.test(block)) {
+      out += html.slice(i, end);
+    } else {
+      out += html.slice(i, start).replace(/[ \t]+$/, '');
+      changed = true;
+    }
+    i = end;
+  }
+  return changed ? out : html;
+}
+
 export function composeNotes(show, html, { people = [], sponsors = [] } = {}) {
-  if (!html || !notesFromEntities(show)) return html;
-  return fillSlots(html, people, sponsors.filter((s) => s.cta));
+  if (!html) return html;
+  const stripped = stripDiscordPromo(html);
+  if (!notesFromEntities(show)) return stripped;
+  return fillSlots(stripped, people, sponsors.filter((s) => s.cta));
 }
 const rtrimNl = (s) => s.replace(/\s+$/, '');
 
