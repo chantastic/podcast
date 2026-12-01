@@ -30,6 +30,11 @@ button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;bor
 #player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
 #player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
 #player audio{margin:.25rem 0 0}
+.people{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem 1.25rem}
+.people li{display:flex;gap:.75rem;align-items:center;padding:0;border:0}.people .name{display:block;font-weight:600;text-decoration:none;color:inherit}.people .meta{display:block}
+.face{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#8883;display:grid;place-items:center;font-weight:700;font-size:1.25rem;color:var(--mut);text-decoration:none}
+.face img{width:100%;height:100%;object-fit:cover;display:block}.face.lg{width:96px;height:96px;font-size:2rem}
+.person-head{display:flex;gap:1.25rem;align-items:center;margin:1.25rem 0 .5rem}.person-head h1{margin:0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
 <meta name="astro-view-transitions-enabled" content="true">
@@ -39,7 +44,7 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <body>
 <header><a href="/"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
 <main>
-<h1>Cassidy Williams</h1>
+<div class="person-head"><span class="face lg"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/cassidy-williams.jpg" alt="" width="96" height="96" loading="lazy" decoding="async"></span><h1>Cassidy Williams</h1></div>
 <nav class="sub"><a href="https://twitter.com/cassidoo" rel="me noopener">X</a><a href="https://github.com/cassidoo" rel="me noopener">GitHub</a><a href="https://cassidoo.co" rel="me noopener">Website</a></nav><h2>Episodes</h2>
 <ol class="eps"><li><a href="/episodes/123">123: Cassidy Williams on Dreams and Disasters in 2020</a><div class="meta">Guest · December 17, 2020 · 00:59:33</div></li><li><a href="/episodes/40">40: Lift as you Climb with Cassidy Williams. On React, Redux, and GraphQL at CodePen, teaching, @smkmeetup, following your dreams (literally), and building your dream network.</a><div class="meta">Guest · March 21, 2019 · 00:46:12</div></li></ol>
 <p><a href="/people">All people →</a></p>
