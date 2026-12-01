@@ -180,14 +180,14 @@ const personTags = (people = []) => [...people.filter((p) => p.role === 'host'),
 // Feed item description / content:encoded: the in-player notes. The same HTML is used for both.
 // A podcast app shows plain text in a narrow pane and is unreliable with links (Apple Podcasts in particular; a
 // written-out https address is what gets linked everywhere), so the feed is not a copy of the episode page:
-//   1. the summary and the hand-written intro
+//   1. the summary and the hand-written intro, then who is in it (names only)
 //   2. one written-out address for the episode page, where the links, people and transcript are
 //   3. chapters as timestamp lines
 //   4. any other section the notes have (News!, Announcements...)
 //   5. sponsors, each link written out in full
 // The Featuring list and the Links section are on the page only; people reach apps through <podcast:person>.
 // Over the 4,000-character cap, the other sections go first, then the intro is trimmed. The page address, chapters
-// and sponsors are never cut.
+// names and sponsors are never cut.
 const joinBlocks = (blocks) => blocks.map((b) => (b || '').replace(/^\s+|\s+$/g, '')).filter(Boolean).join('\n');
 const isLinks = (t) => /^(links?|related episodes)\b/i.test(t);
 const plain = (h) => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -199,6 +199,15 @@ export function summaryFeedHtml(summary) {
 
 // A stored plain-text summary as paragraphs (blank line = new paragraph).
 const paragraphs = (text) => String(text || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => `<p>${esc(p).replace(/\n/g, '<br>\n')}</p>`).join('\n');
+
+// Who is in the episode, as plain text: "Guests: A and B" / "Host: C". Names only; their links are on the page.
+const listNames = (names) => (names.length < 3 ? names.join(' and ') : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`);
+export function feedPeopleLine(people = []) {
+  const of = (role) => people.filter((p) => p.role === role).map((p) => esc(p.name));
+  const guests = of('guest'), hosts = of('host');
+  const lines = [guests.length ? `${guests.length > 1 ? 'Guests' : 'Guest'}: ${listNames(guests)}` : '', hosts.length ? `${hosts.length > 1 ? 'Hosts' : 'Host'}: ${listNames(hosts)}` : ''].filter(Boolean);
+  return lines.length ? `<p>${lines.join('<br>\n')}</p>` : '';
+}
 
 export function feedPageLine(pageUrl, withTranscript) {
   return `<p>${withTranscript ? 'Links, people and transcript' : 'Links and people'}: <a href="${esc(pageUrl)}">${esc(pageUrl)}</a></p>`;
@@ -245,12 +254,13 @@ export function feedItemNotes(show, env, episode, html, entities) {
   const intro = plain(pre) ? pre : (generated ? '' : paragraphs(episode?.summary));
   const page = feedPageLine(pageUrl, hasTranscript(episode));
   const block = chaptersFeedHtml(episode?.chapters);
-  const assemble = (i, o, ch = block) => joinBlocks([generated, i, page, ch, o, sponsors]);
+  const who = feedPeopleLine(entities?.get(episode.guid)?.people);
+  const assemble = (i, o, ch = block) => joinBlocks([generated, i, who, page, ch, o, sponsors]);
   let out = assemble(intro, other);
   if (out.length < FEED_NOTES_MAX) return out;
   out = assemble(intro, '');
   if (out.length < FEED_NOTES_MAX) return out;
-  const room = FEED_NOTES_MAX - assemble('', '').length - 2;
+  const room = FEED_NOTES_MAX - assemble('', '').length - 8;
   if (room > 200) return assemble(trimFeedHtml(intro, pageUrl, room, { footer: false }), '');
   // Chapters too long for the cap: the podcast:chapters tag still carries them.
   return assemble(trimFeedHtml(intro, pageUrl, Math.max(FEED_NOTES_MAX - assemble('', '', '').length - 2, 2), { footer: false }), '', '');
