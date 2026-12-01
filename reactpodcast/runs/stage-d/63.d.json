@@ -1,0 +1,151 @@
+{
+ "stage": "D",
+ "slug": "63",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "8e0e2e24e7626d456392453bf817d345efb109269333d99bdefea96d6ce5e615",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 135,
+ "estimate": {
+  "inputTokens": 13293,
+  "outputTokens": 1000,
+  "usd": 0.0732
+ },
+ "usage": {
+  "input": 15984,
+  "output": 627,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0765,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 203580,
+   "line": 7,
+   "title": "Why email is just talking to people"
+  },
+  {
+   "start_ms": 665000,
+   "line": 33,
+   "title": "Dropping the formal voice"
+  },
+  {
+   "start_ms": 835300,
+   "line": 47,
+   "title": "Fix My Churn and retention"
+  },
+  {
+   "start_ms": 1114730,
+   "line": 59,
+   "title": "Jobs to be Done in email content"
+  },
+  {
+   "start_ms": 1442544,
+   "line": 75,
+   "title": "The email renaissance"
+  },
+  {
+   "start_ms": 1725490,
+   "line": 90,
+   "title": "Why developers need an email list"
+  },
+  {
+   "start_ms": 1973530,
+   "line": 102,
+   "title": "How to get started with email"
+  },
+  {
+   "start_ms": 2301670,
+   "line": 116,
+   "title": "Endless broadcasts"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 122,
+   "title": "Where to find Val and sign-off",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Val Geisler",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Fix My Churn",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "email marketing",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "The Dinner Party Strategy",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "email onboarding",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "churn",
+   "kind": "concept",
+   "mentions": 11
+  },
+  {
+   "name": "Jobs to be Done",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "endless broadcasts",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "welcome sequence",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Egghead",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "monthly recurring revenue",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "email list",
+   "kind": "concept",
+   "mentions": 19
+  },
+  {
+   "name": "MicroConf",
+   "kind": "organization",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "customer retention",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Val Geisler thinks email is just a person talking to a person. She writes to a friend's name, opens with 5 weird facts about herself, and tells chantastic why Fix My Churn leads with retention over onboarding, using Jobs to be Done. You get a starting plan: one list, a welcome sequence, one email a week, endless broadcasts, and her Dinner Party Strategy.",
+ "createdAt": "2026-12-01T19:16:47.004Z"
+}

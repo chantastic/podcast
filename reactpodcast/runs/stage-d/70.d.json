@@ -1,0 +1,154 @@
+{
+ "stage": "D",
+ "slug": "70",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "b2aee75754fa36ec7c629b61e77b918292e7c10b1823f46db97cb540e3e2960b",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 187,
+ "estimate": {
+  "inputTokens": 21556,
+  "outputTokens": 1000,
+  "usd": 0.1062
+ },
+ "usage": {
+  "input": 25627,
+  "output": 671,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1159,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 221120,
+   "line": 16,
+   "title": "From Fiber rewrite to Concurrent Mode"
+  },
+  {
+   "start_ms": 705610,
+   "line": 38,
+   "title": "Suspense in legacy and concurrent"
+  },
+  {
+   "start_ms": 880120,
+   "line": 46,
+   "title": "Multiple paints and new hooks"
+  },
+  {
+   "start_ms": 1446260,
+   "line": 83,
+   "title": "Building products at Facebook"
+  },
+  {
+   "start_ms": 1785360,
+   "line": 97,
+   "title": "Scheduler and cooperative concurrency"
+  },
+  {
+   "start_ms": 2411330,
+   "line": 123,
+   "title": "Server rendering and selective hydration"
+  },
+  {
+   "start_ms": 2818790,
+   "line": 142,
+   "title": "Suspense boundaries as typed exceptions"
+  },
+  {
+   "start_ms": 3235990,
+   "line": 164,
+   "title": "Experimental release channel"
+  },
+  {
+   "start_ms": 3673650,
+   "line": 183,
+   "title": "Outro"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Concurrent Mode",
+   "kind": "concept",
+   "mentions": 17
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 43
+  },
+  {
+   "name": "React Fiber",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Scheduler",
+   "kind": "technology",
+   "mentions": 14
+  },
+  {
+   "name": "useTransition",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "useDeferredValue",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "SuspenseList",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "cooperative concurrency",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "time slicing",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "selective hydration",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "server-side rendering",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "experimental channel",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Relay",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 30
+  },
+  {
+   "name": "Andrew Clark",
+   "kind": "person",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Andrew Clark thinks concurrent isn't an add-on to React; it is React, and Fiber, hooks and context were built to get there. He walks chantastic through useTransition, useDeferredValue, SuspenseList, Scheduler's time slicing and selective hydration. You learn why the experimental channel exists and how Suspense lets Relay, Apollo and Next.js share one loading pattern.",
+ "createdAt": "2026-12-01T19:07:04.296Z"
+}

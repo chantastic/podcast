@@ -1,0 +1,175 @@
+{
+ "stage": "D",
+ "slug": "71",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "4be0e0b8dfa9656398dfd0ace883d6a337a952e3d13a135ff507d504fa444615",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 238,
+ "estimate": {
+  "inputTokens": 21765,
+  "outputTokens": 1000,
+  "usd": 0.1071
+ },
+ "usage": {
+  "input": 26205,
+  "output": 749,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1198,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 211140,
+   "line": 9,
+   "title": "Waterfalls and perceived performance"
+  },
+  {
+   "start_ms": 616049,
+   "line": 35,
+   "title": "Selective hydration"
+  },
+  {
+   "start_ms": 815950,
+   "line": 47,
+   "title": "Building Relay hooks for facebook.com"
+  },
+  {
+   "start_ms": 1219870,
+   "line": 85,
+   "title": "Defer, stream and module"
+  },
+  {
+   "start_ms": 1580780,
+   "line": 113,
+   "title": "Render as you fetch"
+  },
+  {
+   "start_ms": 1807510,
+   "line": 124,
+   "title": "Relay Compiler and fragments"
+  },
+  {
+   "start_ms": 2216790,
+   "line": 149,
+   "title": "React Cache and preloading"
+  },
+  {
+   "start_ms": 2468800,
+   "line": 159,
+   "title": "React and Relay team collaboration"
+  },
+  {
+   "start_ms": 2826800,
+   "line": 179,
+   "title": "Getting started with Relay"
+  },
+  {
+   "start_ms": 3090180,
+   "line": 192,
+   "title": "Relay versus Apollo"
+  },
+  {
+   "start_ms": 3296300,
+   "line": 207,
+   "title": "Fragment subscriptions and re-rendering"
+  },
+  {
+   "start_ms": 3542500,
+   "line": 225,
+   "title": "Wrap-up and credits"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 184,
+   "title": "Relay's origins in routing",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Relay",
+   "kind": "technology",
+   "mentions": 58
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 39
+  },
+  {
+   "name": "Concurrent Mode",
+   "kind": "technology",
+   "mentions": 21
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 28
+  },
+  {
+   "name": "render as you fetch",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "waterfalls",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "Relay Compiler",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "selective hydration",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "data-driven dependencies",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "fragments",
+   "kind": "concept",
+   "mentions": 7
+  },
+  {
+   "name": "useQuery",
+   "kind": "technology",
+   "mentions": 7
+  },
+  {
+   "name": "React Cache",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Apollo",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "facebook.com",
+   "kind": "work",
+   "mentions": 7
+  },
+  {
+   "name": "Joe Savona",
+   "kind": "person",
+   "mentions": 2
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Joe Savona is building the Relay Suspense integration for the new facebook.com. He and chantastic dig into fetch-on-render waterfalls, perceived performance, selective hydration, @defer, @stream and @module, and why render-as-you-fetch beat useQuery and React's \"no\" to cancellation. You get how Relay Compiler and useFragment keep large apps fast, plus when to start with plain fetch instead.",
+ "createdAt": "2026-12-01T19:03:58.230Z"
+}

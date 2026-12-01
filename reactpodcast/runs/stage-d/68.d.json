@@ -1,0 +1,190 @@
+{
+ "stage": "D",
+ "slug": "68",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "9011141a7a182e97d94907b428ca9f1e5d4e56da6e7e6f32d238a30dd9f020ff",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 220,
+ "estimate": {
+  "inputTokens": 18387,
+  "outputTokens": 1000,
+  "usd": 0.0935
+ },
+ "usage": {
+  "input": 22358,
+  "output": 822,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1059,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 166570,
+   "line": 6,
+   "title": "Lara, not Laura"
+  },
+  {
+   "start_ms": 324540,
+   "line": 29,
+   "title": "From art school to WordPress"
+  },
+  {
+   "start_ms": 601890,
+   "line": 49,
+   "title": "Failing FizzBuzz"
+  },
+  {
+   "start_ms": 908500,
+   "line": 70,
+   "title": "Computer Science Bootcamp"
+  },
+  {
+   "start_ms": 1193286,
+   "line": 91,
+   "title": "Seeing CSS through the browser"
+  },
+  {
+   "start_ms": 1351680,
+   "line": 97,
+   "title": "Versions of the CSS Algorithms talk"
+  },
+  {
+   "start_ms": 1586640,
+   "line": 118,
+   "title": "Declarative vs imperative languages"
+  },
+  {
+   "start_ms": 1814470,
+   "line": 129,
+   "title": "Turd-Driven Development"
+  },
+  {
+   "start_ms": 1966650,
+   "line": 135,
+   "title": "Refactoring turdy codebases"
+  },
+  {
+   "start_ms": 2244060,
+   "line": 154,
+   "title": "Where CSS developers belong"
+  },
+  {
+   "start_ms": 2532990,
+   "line": 167,
+   "title": "The design engineer role"
+  },
+  {
+   "start_ms": 2755210,
+   "line": 181,
+   "title": "Design systems at PMC"
+  },
+  {
+   "start_ms": 2882930,
+   "line": 188,
+   "title": "HTML and CSS as an entry point"
+  },
+  {
+   "start_ms": 3077580,
+   "line": 197,
+   "title": "Most to least programming research"
+  },
+  {
+   "start_ms": 3287450,
+   "line": 211,
+   "title": "Where to find Lara"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 216,
+   "title": "Sponsors and sign-off",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Lara Schenck",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "CSS Algorithms",
+   "kind": "work",
+   "mentions": 7
+  },
+  {
+   "name": "Turd-Driven Development",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "CSS",
+   "kind": "technology",
+   "mentions": 71
+  },
+  {
+   "name": "declarative and imperative languages",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "design engineer",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "design systems",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "utility-oriented CSS",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Strangler Vine",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "PMC",
+   "kind": "organization",
+   "mentions": 6
+  },
+  {
+   "name": "FizzBuzz",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Computer Sceince Bootcamp",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Felienne",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "design tokens",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "WordPress",
+   "kind": "technology",
+   "mentions": 5
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Lara Schenck thinks the CSS we write is algorithms. She tells chantastic how failing FizzBuzz pushed her away from programming, then back into data structures, declarative vs imperative languages, and Turd-Driven Development. You get her fixes from PMC: utility classes, a Strangler Vine refactor, stylelint, and a case for the design engineer role and HTML and CSS as a door into programming.",
+ "createdAt": "2026-12-01T19:09:26.345Z"
+}

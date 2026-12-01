@@ -1,0 +1,15 @@
+00:00:00 Intro and sponsors
+00:04:15 JAMstack Conf and headless CMSs
+00:07:15 STAR Apps
+00:09:30 What Suspense and Concurrent Mode are
+00:15:10 createRoot and React Fiber
+00:19:56 maxDuration and priority levels
+00:24:34 useTransition and naming things
+00:30:47 Announcing early and ecosystem readiness
+00:37:46 React Cache and React as a runtime
+00:42:38 Streaming server-side rendering
+00:45:38 Facebook rewrite and Relay
+00:49:21 SuspenseList revealOrder and tail
+00:53:33 React Advanced and why you use React
+01:05:23 Compilers are the new frameworks
+01:07:37 Wrap up and sponsors

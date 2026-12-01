@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsors
+00:03:11 Thoughtbot and product consulting
+00:15:50 Coding as communication
+00:20:21 Benefits of type systems
+00:30:05 Elm versus TypeScript and React
+00:33:38 VS Code versus Vim
+00:38:06 GraphQL and fracturing clients
+00:45:12 Evolving a GraphQL API
+00:48:29 Where to find Chris
+00:51:00 Outro and sponsors

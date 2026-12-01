@@ -1,0 +1,161 @@
+{
+ "stage": "D",
+ "slug": "66",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "0675491f569b86c0da1b05a6bdd9179b717d48a5411b94ec5f97d6f83f9c4284",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 181,
+ "estimate": {
+  "inputTokens": 15878,
+  "outputTokens": 1000,
+  "usd": 0.0835
+ },
+ "usage": {
+  "input": 19311,
+  "output": 659,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0904,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 198860,
+   "line": 7,
+   "title": "Innovation and effective remote teams"
+  },
+  {
+   "start_ms": 477840,
+   "line": 24,
+   "title": "Perception as the remote roadblock"
+  },
+  {
+   "start_ms": 821560,
+   "line": 48,
+   "title": "Remote communication as performance"
+  },
+  {
+   "start_ms": 1068860,
+   "line": 62,
+   "title": "Asking how people changed their minds"
+  },
+  {
+   "start_ms": 1648000,
+   "line": 92,
+   "title": "When fear enters, work ends"
+  },
+  {
+   "start_ms": 1859760,
+   "line": 111,
+   "title": "Subjective context and equal agency"
+  },
+  {
+   "start_ms": 2402810,
+   "line": 141,
+   "title": "Sharing feelings at work"
+  },
+  {
+   "start_ms": 2569740,
+   "line": 148,
+   "title": "Advice: listen more"
+  },
+  {
+   "start_ms": 2841710,
+   "line": 170,
+   "title": "Where to find Jonathan"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 176,
+   "title": "React Day Berlin and sign-off",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Jonathan Cutrell",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "remote work",
+   "kind": "concept",
+   "mentions": 11
+  },
+  {
+   "name": "teamwork",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "perception",
+   "kind": "concept",
+   "mentions": 9
+  },
+  {
+   "name": "equal agency",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "subjective context",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "changing your mind",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "co-creation",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "one-on-ones",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "listening",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Developer Tea",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Marcus Aurelius",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
+   "name": "The Office",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Infinite Red",
+   "kind": "organization",
+   "mentions": 5
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "fear at work",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": "Jonathan Cutrell thinks perception is the biggest roadblock to good remote team culture. He and chantastic dig into why remote communication is performative, why changing your mind should be safe, and why fear ends work. He shares the 1-to-5 feelings scale, how it supports equal agency for quieter and underrepresented teammates, and his top advice for building relationships: listen more.",
+ "createdAt": "2026-12-01T19:13:29.637Z"
+}

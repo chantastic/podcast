@@ -1,0 +1,10 @@
+00:00:00 Intro and sponsors
+00:03:41 From Fiber rewrite to Concurrent Mode
+00:11:45 Suspense in legacy and concurrent
+00:14:40 Multiple paints and new hooks
+00:24:06 Building products at Facebook
+00:29:45 Scheduler and cooperative concurrency
+00:40:11 Server rendering and selective hydration
+00:46:58 Suspense boundaries as typed exceptions
+00:53:55 Experimental release channel
+01:01:13 Outro

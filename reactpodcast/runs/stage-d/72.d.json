@@ -1,0 +1,171 @@
+{
+ "stage": "D",
+ "slug": "72",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "9d88d5007a49e66aa1e0a871f10f86f2cfe3d85390064d02a5e6ff736ef521fc",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 198,
+ "estimate": {
+  "inputTokens": 19559,
+  "outputTokens": 1000,
+  "usd": 0.0982
+ },
+ "usage": {
+  "input": 23513,
+  "output": 735,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1088,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 188860,
+   "line": 7,
+   "title": "React Live and comedy in talks"
+  },
+  {
+   "start_ms": 394850,
+   "line": 24,
+   "title": "Navigating the hype-driven frontend world"
+  },
+  {
+   "start_ms": 599970,
+   "line": 39,
+   "title": "Rap songs about web development"
+  },
+  {
+   "start_ms": 795177,
+   "line": 52,
+   "title": "Forgetting the user and money"
+  },
+  {
+   "start_ms": 1029475,
+   "line": 65,
+   "title": "Automation and the end of the honeymoon"
+  },
+  {
+   "start_ms": 1185510,
+   "line": 75,
+   "title": "From ok-google.io to React Academy"
+  },
+  {
+   "start_ms": 1463020,
+   "line": 98,
+   "title": "Pricing workshops and teaching at scale"
+  },
+  {
+   "start_ms": 1710840,
+   "line": 118,
+   "title": "Taking Sizzy from open source to paid"
+  },
+  {
+   "start_ms": 2331340,
+   "line": 144,
+   "title": "Donations and talking about money"
+  },
+  {
+   "start_ms": 2539940,
+   "line": 155,
+   "title": "Open source ego and burnout"
+  },
+  {
+   "start_ms": 2888730,
+   "line": 179,
+   "title": "Why shipping paid products is scary"
+  },
+  {
+   "start_ms": 3066790,
+   "line": 186,
+   "title": "Where to find Kitze and outro"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Kitze",
+   "kind": "person",
+   "mentions": 10
+  },
+  {
+   "name": "Sizzy",
+   "kind": "technology",
+   "mentions": 11
+  },
+  {
+   "name": "hype-driven development",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "open source",
+   "kind": "concept",
+   "mentions": 44
+  },
+  {
+   "name": "Twizzy",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "React Academy",
+   "kind": "organization",
+   "mentions": 3
+  },
+  {
+   "name": "Electron",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "CodeSandbox",
+   "kind": "technology",
+   "mentions": 4
+  },
+  {
+   "name": "ok-google.io",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Navigating the Hype-Driven Frontend World",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Paddle",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Product Hunt",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
+   "name": "pricing",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "React Live",
+   "kind": "organization",
+   "mentions": 3
+  }
+ ],
+ "topicsRefused": [
+  {
+   "name": "automation of web development",
+   "kind": "concept",
+   "why": "not said in the episode"
+  }
+ ],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T19:02:52.701Z"
+}

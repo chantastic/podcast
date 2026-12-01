@@ -1,0 +1,15 @@
+00:00:00 Intro and sponsors
+00:03:31 Improving React developer experience
+00:06:00 Code mods with npx
+00:10:07 Updating Facebook's codebase
+00:14:01 Fast Refresh vs hot reloading
+00:17:35 Fast Refresh adoption at Facebook
+00:19:50 Bundler integrations and overlay
+00:23:37 Preserving state with hooks
+00:27:10 Profiler for concurrent mode
+00:33:06 Scheduler and the browser
+00:40:59 Suspending on high-priority updates
+00:43:37 Testing Suspense states in DevTools
+00:46:23 Selective hydration overlays
+00:50:33 Navigating unfamiliar React apps
+00:57:22 Wrap-up and sponsors

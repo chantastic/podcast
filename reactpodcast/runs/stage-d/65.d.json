@@ -1,0 +1,155 @@
+{
+ "stage": "D",
+ "slug": "65",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "275d9c941accf1a0bea8525c7cc1d6484f35e91daf381bc2cec6a0e3ce7d3a29",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 154,
+ "estimate": {
+  "inputTokens": 13970,
+  "outputTokens": 1000,
+  "usd": 0.0759
+ },
+ "usage": {
+  "input": 17180,
+  "output": 656,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0818,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 166670,
+   "line": 6,
+   "title": "Paternity leave and remote work"
+  },
+  {
+   "start_ms": 539590,
+   "line": 28,
+   "title": "Pilots and work psychology"
+  },
+  {
+   "start_ms": 784140,
+   "line": 47,
+   "title": "Theory with practical footholds"
+  },
+  {
+   "start_ms": 982390,
+   "line": 55,
+   "title": "Music as a constrained system"
+  },
+  {
+   "start_ms": 1232040,
+   "line": 68,
+   "title": "From communication to front-end"
+  },
+  {
+   "start_ms": 1524480,
+   "line": 83,
+   "title": "Digital media and the collective jukebox"
+  },
+  {
+   "start_ms": 1864380,
+   "line": 109,
+   "title": "Fun work versus business work"
+  },
+  {
+   "start_ms": 2029830,
+   "line": 121,
+   "title": "Autonomy and long-term teams"
+  },
+  {
+   "start_ms": 2492342,
+   "line": 150,
+   "title": "Sponsors and sign-off"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "Jonathan Cutrell",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Developer Tea",
+   "kind": "work",
+   "mentions": 3
+  },
+  {
+   "name": "Spec",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
+   "name": "Remote work",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Paternity leave",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "Constraints",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Music",
+   "kind": "concept",
+   "mentions": 15
+  },
+  {
+   "name": "Work psychology and team psychology",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Digital media",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "Georgia Tech",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Collective jukebox",
+   "kind": "work",
+   "mentions": 2
+  },
+  {
+   "name": "Break All the Rules",
+   "kind": "work",
+   "mentions": 1
+  },
+  {
+   "name": "Gallup",
+   "kind": "organization",
+   "mentions": 1
+  },
+  {
+   "name": "Autonomy",
+   "kind": "concept",
+   "mentions": 5
+  },
+  {
+   "name": "jQuery",
+   "kind": "technology",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-01T19:14:36.641Z"
+}

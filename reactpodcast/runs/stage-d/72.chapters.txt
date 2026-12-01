@@ -1,0 +1,13 @@
+00:00:00 Intro and sponsors
+00:03:08 React Live and comedy in talks
+00:06:34 Navigating the hype-driven frontend world
+00:09:59 Rap songs about web development
+00:13:15 Forgetting the user and money
+00:17:09 Automation and the end of the honeymoon
+00:19:45 From ok-google.io to React Academy
+00:24:23 Pricing workshops and teaching at scale
+00:28:30 Taking Sizzy from open source to paid
+00:38:51 Donations and talking about money
+00:42:19 Open source ego and burnout
+00:48:08 Why shipping paid products is scary
+00:51:06 Where to find Kitze and outro

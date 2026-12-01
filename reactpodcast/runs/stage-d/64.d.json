@@ -1,0 +1,154 @@
+{
+ "stage": "D",
+ "slug": "64",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "4c7bda25bce30204713248645b4e48b449da8b4f9f17f0f5dbd7f166d7fbc9a0",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 152,
+ "estimate": {
+  "inputTokens": 18360,
+  "outputTokens": 1000,
+  "usd": 0.0934
+ },
+ "usage": {
+  "input": 21352,
+  "output": 648,
+  "cacheRead": 0
+ },
+ "costUsd": 0.0984,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsors"
+  },
+  {
+   "start_ms": 191270,
+   "line": 7,
+   "title": "Thoughtbot and product consulting"
+  },
+  {
+   "start_ms": 950570,
+   "line": 42,
+   "title": "Coding as communication"
+  },
+  {
+   "start_ms": 1221410,
+   "line": 54,
+   "title": "Benefits of type systems"
+  },
+  {
+   "start_ms": 1805871,
+   "line": 85,
+   "title": "Elm versus TypeScript and React"
+  },
+  {
+   "start_ms": 2018230,
+   "line": 98,
+   "title": "VS Code versus Vim"
+  },
+  {
+   "start_ms": 2286400,
+   "line": 111,
+   "title": "GraphQL and fracturing clients"
+  },
+  {
+   "start_ms": 2712680,
+   "line": 129,
+   "title": "Evolving a GraphQL API"
+  },
+  {
+   "start_ms": 2909500,
+   "line": 138,
+   "title": "Where to find Chris"
+  },
+  {
+   "start_ms": 3060707,
+   "line": 148,
+   "title": "Outro and sponsors"
+  }
+ ],
+ "chaptersRefused": [],
+ "topics": [
+  {
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 31
+  },
+  {
+   "name": "GraphQL",
+   "kind": "technology",
+   "mentions": 28
+  },
+  {
+   "name": "Elm",
+   "kind": "technology",
+   "mentions": 23
+  },
+  {
+   "name": "Thoughtbot",
+   "kind": "organization",
+   "mentions": 14
+  },
+  {
+   "name": "Vim",
+   "kind": "technology",
+   "mentions": 17
+  },
+  {
+   "name": "VS Code",
+   "kind": "technology",
+   "mentions": 8
+  },
+  {
+   "name": "React",
+   "kind": "technology",
+   "mentions": 34
+  },
+  {
+   "name": "The Bike Shed",
+   "kind": "work",
+   "mentions": 7
+  },
+  {
+   "name": "Upcase",
+   "kind": "work",
+   "mentions": 4
+  },
+  {
+   "name": "Language server",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Minimum viable product",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Fracturing of clients",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "Facebook",
+   "kind": "organization",
+   "mentions": 7
+  },
+  {
+   "name": "NeoVim",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
+   "name": "Refactoring",
+   "kind": "concept",
+   "mentions": 4
+  }
+ ],
+ "topicsRefused": [],
+ "summary": "Chris Toomey thinks you should learn Elm before TypeScript. He and chantastic weigh Elm vs React, TypeScript vs JavaScript, VS Code vs Vim, and why he keeps pushing GraphQL. Chris shares Thoughtbot's product-first consulting, where to start converting a codebase to TypeScript, and how GraphQL ends API versioning through field deprecation.",
+ "createdAt": "2026-12-01T19:15:42.154Z"
+}

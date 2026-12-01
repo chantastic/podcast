@@ -1,0 +1,16 @@
+00:00:00 Intro and sponsors
+00:02:46 Lara, not Laura
+00:05:24 From art school to WordPress
+00:10:01 Failing FizzBuzz
+00:15:08 Computer Science Bootcamp
+00:19:53 Seeing CSS through the browser
+00:22:31 Versions of the CSS Algorithms talk
+00:26:26 Declarative vs imperative languages
+00:30:14 Turd-Driven Development
+00:32:46 Refactoring turdy codebases
+00:37:24 Where CSS developers belong
+00:42:12 The design engineer role
+00:45:55 Design systems at PMC
+00:48:02 HTML and CSS as an entry point
+00:51:17 Most to least programming research
+00:54:47 Where to find Lara
