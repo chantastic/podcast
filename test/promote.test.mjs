@@ -89,5 +89,7 @@ describe('promote', () => {
     await promoteEpisode(h.io, h.ctx, h.args(h.render('aaa')));
     h.db.prepare("UPDATE transcripts SET r2_json_key = 'elsewhere.json' WHERE slug = '61'").run();
     await assert.rejects(undoPromotion(h.io, h.ctx, { slug: '61' }), /changed since/);
+    h.db.prepare("UPDATE transcripts SET r2_json_key = 'v/61/3.opus.aaa.json', text = 'edited', updated_at = 'later' WHERE slug = '61'").run();
+    await assert.rejects(undoPromotion(h.io, h.ctx, { slug: '61' }), /changed since/, 'same file key, but edited since');
   });
 });

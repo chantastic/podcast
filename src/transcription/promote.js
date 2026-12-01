@@ -40,14 +40,14 @@ export async function promoteEpisode(io, ctx, { slug, guid, stageA, c, model = n
   if (dryRun) return { ...plan, status: 'would promote' };
 
   const t = iso(io.now());
-  await db.run(`INSERT INTO transcript_promotions (show_id, slug, version, model, render_key, status, who, assemblyai_id, speech_model, speakers, speaker_map, audio_duration_seconds, r2_json_key, r2_md_key, r2_vtt_key, created_at)
-    VALUES (?, ?, ?, ?, ?, 'staging', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+  const [{ id }] = await db.all(`INSERT INTO transcript_promotions (show_id, slug, version, model, render_key, status, who, assemblyai_id, speech_model, speakers, speaker_map, audio_duration_seconds, r2_json_key, r2_md_key, r2_vtt_key, created_at)
+    VALUES (?, ?, ?, ?, ?, 'staging', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING id`,
     [show.id, slug, stageA.version, model, c.cKey, who, stageA.provider_id, stageA.speech_model ?? null, JSON.stringify(c.named.speakers || []), JSON.stringify(c.named.speakerMap || null), stageA.audio_duration_seconds ?? null, c.keys.json, c.keys.md, c.keys.vtt, t]);
-  const [{ id }] = await db.all("SELECT MAX(id) AS id FROM transcript_promotions WHERE show_id = ? AND slug = ? AND status = 'staging' AND created_at = ?", [show.id, slug, t]);
   try {
-    if (live) await db.run(`UPDATE transcript_promotions SET had_live = 1, ${PREV.map((col) => `prev_${col} = (SELECT ${col} FROM transcripts WHERE show_id = ? AND slug = ?)`).join(', ')} WHERE id = ?`, [...PREV.flatMap(() => [show.id, slug]), id]);
     await setLarge(db, id, 'text', cues.map((x) => x.text).join(' '));
     await setLarge(db, id, 'segments', JSON.stringify(cues));
+    // The copy of the live row is taken last, right before the switch, so it is what the switch replaces.
+    if (live) await db.run(`UPDATE transcript_promotions SET had_live = 1, ${PREV.map((col) => `prev_${col} = (SELECT ${col} FROM transcripts WHERE show_id = ? AND slug = ?)`).join(', ')} WHERE id = ?`, [...PREV.flatMap(() => [show.id, slug]), id]);
     // Marked first: if the connection drops right after the switch, undo still finds this promotion. If the switch
     // itself fails, the row is marked failed below and the live transcript is untouched.
     await db.run("UPDATE transcript_promotions SET status = 'promoted', promoted_at = ? WHERE id = ?", [t, id]);
@@ -70,9 +70,9 @@ export async function undoPromotion(io, ctx, { slug, dryRun = false }) {
   const db = io.db;
   const p = await lastPromotion(db, show.id, slug);
   if (!p) throw new Error(`undo ${slug}: nothing promoted through this command (promotions made by other scripts keep their own backups)`);
-  const [live] = await db.all('SELECT r2_json_key FROM transcripts WHERE show_id = ? AND slug = ?', [show.id, slug]);
+  const [live] = await db.all('SELECT r2_json_key, updated_at FROM transcripts WHERE show_id = ? AND slug = ?', [show.id, slug]);
   const [mine] = await db.all('SELECT r2_json_key FROM transcript_promotions WHERE id = ?', [p.id]);
-  if (live?.r2_json_key !== mine.r2_json_key) throw new Error(`undo ${slug}: the live transcript is no longer promotion ${p.id}; it was changed since, so it is left alone`);
+  if (live?.r2_json_key !== mine.r2_json_key || live?.updated_at !== p.promoted_at) throw new Error(`undo ${slug}: the live transcript is no longer promotion ${p.id}; it was changed since, so it is left alone`);
   const plan = { slug, promotion: p.id, version: p.version, restores: p.had_live ? 'the transcript that was live before' : 'no transcript (there was none before)' };
   if (dryRun) return { ...plan, status: 'would undo' };
   const t = iso(io.now());
