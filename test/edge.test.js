@@ -179,7 +179,7 @@ describe('chantastic.fm (production environment, not indexable until the cutover
     if (process.env.UPDATE_FEEDS) writeFileSync(prodFeed, xml);
     expect(xml).toBe(readFileSync(prodFeed, 'utf8'));
     expect(xml).toContain('<atom:link href="https://chantastic.fm/feed.xml" rel="self" type="application/rss+xml"/>');
-    expect(xml).toContain('<title>chantastic.fm</title>');
+    expect(xml).toContain('<title>chantastic.fm (previously React Podcast)</title>');
     expect(xml).toContain('<link>https://chantastic.fm/</link>');
     expect(xml).not.toContain('itunes:block');
     expect(xml).toContain('<podcast:locked owner="hi+podcast@chan.dev">yes</podcast:locked>');
@@ -194,7 +194,7 @@ describe('chantastic.fm (production environment, not indexable until the cutover
     expect(res.status).toBe(200);
     expect(res.headers.get('content-type')).toBe('text/markdown; charset=utf-8');
     const txt = await res.text();
-    expect(txt).toMatch(/^# chantastic\.fm\n\n> Conversations with people who make things in tech/);
+    expect(txt).toMatch(/^# chantastic\.fm \(previously React Podcast\)\n\n> Conversations with people who make things in tech/);
     expect(txt).toContain('- [RSS feed](https://chantastic.fm/feed.xml)');
     expect(txt).toContain('\n## Episodes\n');
     const ep123 = txt.split('\n').find((l) => l.includes('](https://chantastic.fm/episodes/123)'));

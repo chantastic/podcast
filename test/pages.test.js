@@ -189,7 +189,7 @@ describe('robots: staging stays noindex, chantastic.fm is indexable (unlocked De
 describe('chantastic.fm content', () => {
   test('title, canonical, OG and media use chantastic.fm; legacy show-note links are rewritten', async () => {
     const html = await (await render(EpisodePage, 'production', '/episodes/100')).text();
-    expect(html).toContain('| chantastic.fm</title>');
+    expect(html).toContain('| chantastic.fm (previously React Podcast)</title>');
     expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/episodes/100">');
     expect(html).toContain('<meta property="og:url" content="https://chantastic.fm/episodes/100">');
     expect(html).toContain('src="https://chantastic.fm/media/reactpodcast/audio/');

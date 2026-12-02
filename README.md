@@ -103,7 +103,7 @@ No page code changes: the Astro pages read the show from the hostname.
 - reactpodcast.com / www.reactpodcast.com: mapped to 301 → chantastic.fm in config, **not attached** (its DNS is still at Squarespace).
 
 ## Show identity
-All of it lives in `shows/reactpodcast.json`: `title` (now "chantastic.fm"; feed `<title>`, page titles, OG tags, header),
+All of it lives in `shows/reactpodcast.json`: `title` (now "chantastic.fm (previously React Podcast)"; drop the suffix once old listeners have caught up; feed `<title>`, page titles, OG tags, header),
 `description`/`summary`/`subtitle` (channel `<itunes:subtitle>`), `image.key` (art), `keywords`, `links`. Change a field there, run `npm run feed:production` and
 `npm run feed:staging`, refresh the page fixtures (`UPDATE_FIXTURES=1 npx vitest run test/pages.test.js`, review the diff),
 `npm test`, `npm run deploy`. `legacyHosts` lists old hostnames whose absolute links in show notes are rewritten to the
