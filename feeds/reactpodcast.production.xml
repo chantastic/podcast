@@ -8,7 +8,7 @@
     <copyright>All rights reserved</copyright>
     <language>en-us</language>
     <pubDate>Thu, 17 Dec 2020 13:00:00 +0000</pubDate>
-    <lastBuildDate>Tue, 01 Dec 2026 20:40:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:50:00 +0000</lastBuildDate>
     <generator>podcast-host</generator>
     <image>
       <url>https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg</url>
@@ -30,7 +30,6 @@
       <itunes:email>hi+podcast@chan.dev</itunes:email>
     </itunes:owner>
     <itunes:category text="Technology"/>
-    <itunes:block>yes</itunes:block>
     <item>
       <guid isPermaLink="false">990a9681-9752-44cf-8821-650f267b2b87</guid>
       <title>123: Cassidy Williams on Dreams and Disasters in 2020</title>
