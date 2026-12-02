@@ -3,21 +3,25 @@
  "slug": "50",
  "version": 2,
  "model": "claude-opus-5-5",
- "key": "41252a660d1d791b811f1b15af746fa204b6f5111424a879e85c09225c27ee0b",
- "prompt": "d4",
+ "key": "f4b39e0cfab13171c4f1f88bb28826ccaab01e2bb3361cc498511f7eb933abc8",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 197,
  "estimate": {
-  "inputTokens": 19977,
+  "inputTokens": 20104,
   "outputTokens": 1000,
-  "usd": 0.0999
+  "usd": 0.1004
  },
  "usage": {
-  "input": 24203,
-  "output": 814,
+  "input": 24358,
+  "output": 734,
   "cacheRead": 0
  },
- "costUsd": 0.1131,
+ "costUsd": 0,
+ "replay": {
+  "originalCostUsd": 0.1121,
+  "originalCreatedAt": "2026-12-02T07:45:57.307Z"
+ },
  "chapters": [
   {
    "start_ms": 0,
@@ -27,12 +31,12 @@
   {
    "start_ms": 133820,
    "line": 7,
-   "title": "From NPR to coding"
+   "title": "From NPR to podcasting"
   },
   {
-   "start_ms": 369250,
-   "line": 24,
-   "title": "Learning in public"
+   "start_ms": 253830,
+   "line": 14,
+   "title": "Getting into code and learning in public"
   },
   {
    "start_ms": 567680,
@@ -40,19 +44,19 @@
    "title": "Storytelling and interviewing lessons"
   },
   {
-   "start_ms": 873440,
-   "line": 53,
+   "start_ms": 862860,
+   "line": 51,
    "title": "Being the voice of the listener"
   },
   {
-   "start_ms": 1034620,
-   "line": 64,
-   "title": "Interviewing big names"
+   "start_ms": 1024560,
+   "line": 60,
+   "title": "Interviewing big names and code and feelings"
   },
   {
    "start_ms": 1294210,
    "line": 76,
-   "title": "Aggressively nice Twitter Chats"
+   "title": "Aggressively nice Twitter chats"
   },
   {
    "start_ms": 1598010,
@@ -62,7 +66,7 @@
   {
    "start_ms": 1722500,
    "line": 98,
-   "title": "How Codeland should feel"
+   "title": "How people should feel at Codeland"
   },
   {
    "start_ms": 2046530,
@@ -72,36 +76,25 @@
   {
    "start_ms": 2298480,
    "line": 141,
-   "title": "Childcare at Codeland"
+   "title": "Childcare at the conference"
   },
   {
    "start_ms": 2511740,
    "line": 160,
-   "title": "Ticket prices and sponsors"
+   "title": "Ticket prices and planning"
   },
   {
    "start_ms": 2678200,
    "line": 174,
-   "title": "Why go to Codeland"
+   "title": "Why go and pay-it-forward tickets"
   },
   {
-   "start_ms": 2802420,
-   "line": 179,
-   "title": "Pay-it-forward tickets"
-  },
-  {
-   "start_ms": 2974470,
-   "line": 192,
+   "start_ms": 2930180,
+   "line": 187,
    "title": "Wrap-up and vacation notice"
   }
  ],
- "chaptersRefused": [
-  {
-   "line": 109,
-   "title": "Coaching Codeland speakers",
-   "why": "starts under 120s after the chapter before it"
-  }
- ],
+ "chaptersRefused": [],
  "topics": [
   {
    "name": "Saron Yitbarek",
@@ -109,14 +102,14 @@
    "mentions": 1
   },
   {
-   "name": "CodeNewbie",
-   "kind": "organization",
-   "mentions": 7
-  },
-  {
    "name": "Codeland",
    "kind": "work",
    "mentions": 18
+  },
+  {
+   "name": "CodeNewbie",
+   "kind": "organization",
+   "mentions": 7
   },
   {
    "name": "Twitter Chats",
@@ -134,23 +127,18 @@
    "mentions": 9
   },
   {
-   "name": "interviewing",
-   "kind": "concept",
-   "mentions": 4
-  },
-  {
    "name": "community building",
    "kind": "concept",
    "mentions": 1
   },
   {
-   "name": "code and",
+   "name": "closed questions",
    "kind": "concept",
-   "mentions": 9
+   "mentions": 1
   },
   {
-   "name": "Your Perfect Tech Talk",
-   "kind": "work",
+   "name": "code and feelings",
+   "kind": "concept",
    "mentions": 1
   },
   {
@@ -167,6 +155,11 @@
    "name": "pay-it-forward ticket",
    "kind": "concept",
    "mentions": 2
+  },
+  {
+   "name": "Command Line Heroes",
+   "kind": "work",
+   "mentions": 1
   }
  ],
  "topicsRefused": [
@@ -181,7 +174,6 @@
    "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T19:44:28.603Z"
+ "summary": "Saron Yitbarek thinks a community built on trust and aggressive kindness has little room for jerks. She tells chantastic what NPR taught her about closed questions, how CodeNewbie Twitter Chats run, and the idea of code and feelings. She walks through Codeland: attendee journey mapping, three-stage speaker coaching, on-site childcare, ticket costs, and pay-it-forward tickets.",
+ "createdAt": "2026-12-02T08:06:11.943Z"
 }
