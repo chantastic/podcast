@@ -308,9 +308,9 @@ describe('middleware', () => {
   test('HTML gets a CSP: scripts from this origin plus the player by hash, no framing, no plugins', async () => {
     const res = await onRequest(ctx('https://chantastic.fm/'), page);
     const csp = res.headers.get('content-security-policy');
-    expect(csp).toMatch(/^default-src 'self'; script-src 'self' 'sha256-[A-Za-z0-9+/]+={0,2}'; style-src 'self' 'unsafe-inline';/);
+    expect(csp).toMatch(/^default-src 'self'; script-src 'self' 'sha256-[A-Za-z0-9+/]+={0,2}' https:\/\/static\.cloudflareinsights\.com; style-src 'self' 'unsafe-inline';/);
     expect(csp).not.toMatch(/script-src[^;]*'unsafe-(inline|eval)'/);
-    for (const d of ["img-src 'self' https://chantastic.fm data:", "media-src 'self' https://chantastic.fm", "object-src 'none'", "base-uri 'self'", "frame-ancestors 'none'", 'upgrade-insecure-requests']) expect(csp).toContain(d);
+    for (const d of ["connect-src 'self' https://cloudflareinsights.com", "img-src 'self' https://chantastic.fm data:", "media-src 'self' https://chantastic.fm", "object-src 'none'", "base-uri 'self'", "frame-ancestors 'none'", 'upgrade-insecure-requests']) expect(csp).toContain(d);
     expect(res.headers.get('x-frame-options')).toBe('DENY');
     const staging = (await onRequest(ctx('https://podcast-host.chantastic.workers.dev/'), page)).headers.get('content-security-policy');
     expect(staging).toContain("media-src 'self' https://podcast-host.chantastic.workers.dev https://chantastic.fm");

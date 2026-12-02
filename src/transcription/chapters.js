@@ -15,7 +15,7 @@ import { renderChaptersJson, renderChapterLines, PODCAST_CHAPTERS_VERSION } from
 import * as store from './store.js';
 import { callGateway, modelPricing, tokenCostUsd, modelTag } from './correct.js';
 
-export const CHAPTERS_PROMPT_VERSION = 'd4';
+export const CHAPTERS_PROMPT_VERSION = 'd5';
 export const CHAPTERS_JUDGE_VERSION = 'j2';
 export const TOPIC_KINDS = ['person', 'technology', 'organization', 'work', 'concept'];
 export const CHAPTER_DEFAULTS = { lineMs: 30000, minGapMs: 120000, minChapters: 3, maxChapters: 20, maxTitleChars: 60, maxTopics: 15, firstWithinMs: 60000, firstTitle: 'Introduction', maxOutputTokens: 2000, estOutputTokens: 1000, summaryMinChars: 80, summaryMaxChars: 400 };
@@ -55,7 +55,10 @@ Summary
 - Two or three plain sentences saying what is actually discussed, for someone deciding whether to listen. Specific over general: name the things talked about.
 - Only what is said in the episode: every claim, number and name has to come from the transcript. No praise, no "in this episode", no questions, no first person.
 - If the show gives a voice below, write in it. The episode's opening lines are usually the host's spoken intro: take the framing from there and from the written intro, if one is given.
-- Use the spellings in the transcript. At most 400 characters.
+- Use the spellings in the transcript.
+- Hard limit: at most 400 characters including spaces and punctuation. Prefer two sentences if three would go over. Never exceed 400.
+- Plain text only: no markdown, HTML, asterisks, underscores, backticks, hash signs, brackets, or URLs. If a hashtag was said, write the words without the # character.
+- Mid-sentence capitalized words are treated as names and must appear as whole words in the transcript or the episode title. Do not invent hyphenated or stylized names.
 
 Return JSON only.`;
 
