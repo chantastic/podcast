@@ -3,26 +3,31 @@
  "slug": "16",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "7471d1ec141895e190ae0e18c87a0429b498acc7568295d50401a7f4cf34f87d",
- "prompt": "d4",
+ "key": "0faee5bdaf7abbae87748143d8cff641ecf518be7274459345603340b428062c",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 325,
  "estimate": {
-  "inputTokens": 18803,
+  "inputTokens": 18930,
   "outputTokens": 1000,
-  "usd": 0.0952
+  "usd": 0.0957
  },
  "usage": {
-  "input": 25208,
-  "output": 673,
+  "input": 25362,
+  "output": 678,
   "cacheRead": 0
  },
- "costUsd": 0.1143,
+ "costUsd": 0.115,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Intro and speaking at meetups"
+   "title": "Intro and React Conf nerves"
+  },
+  {
+   "start_ms": 157670,
+   "line": 27,
+   "title": "Meetups versus conferences"
   },
   {
    "start_ms": 373800,
@@ -37,7 +42,7 @@
   {
    "start_ms": 1143836,
    "line": 131,
-   "title": "What makes open source worth it"
+   "title": "What keeps him doing open source"
   },
   {
    "start_ms": 1298290,
@@ -47,7 +52,7 @@
   {
    "start_ms": 1911010,
    "line": 200,
-   "title": "Hacker News and the perf question"
+   "title": "Hacker News and what about perf"
   },
   {
    "start_ms": 2305900,
@@ -85,7 +90,7 @@
   },
   {
    "name": "Slick",
-   "kind": "technology",
+   "kind": "work",
    "mentions": 4
   },
   {
@@ -104,14 +109,14 @@
    "mentions": 10
   },
   {
-   "name": "Apollo",
-   "kind": "technology",
-   "mentions": 16
-  },
-  {
    "name": "GraphQL",
    "kind": "technology",
    "mentions": 12
+  },
+  {
+   "name": "Apollo",
+   "kind": "technology",
+   "mentions": 16
   },
   {
    "name": "React Native",
@@ -124,6 +129,16 @@
    "mentions": 4
   },
   {
+   "name": "performance",
+   "kind": "concept",
+   "mentions": 12
+  },
+  {
+   "name": "Hacker News",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
    "name": "Reprocessing",
    "kind": "technology",
    "mentions": 1
@@ -134,14 +149,9 @@
    "mentions": 2
   },
   {
-   "name": "Shadowbox",
-   "kind": "technology",
-   "mentions": 3
-  },
-  {
-   "name": "Hacker News",
-   "kind": "organization",
-   "mentions": 2
+   "name": "Victory",
+   "kind": "work",
+   "mentions": 4
   }
  ],
  "topicsRefused": [
@@ -149,14 +159,8 @@
    "name": "open source maintenance",
    "kind": "concept",
    "why": "not said in the episode"
-  },
-  {
-   "name": "performance profiling",
-   "kind": "concept",
-   "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T09:25:34.772Z"
+ "summary": "Ken Wheeler says almost all his open source came from anger, starting with Slick Carousel and entitled issue reports. He walks Michael Jackson and chantastic through urql, his one-import GraphQL client with type name cache invalidation, and why what about perf is not a real question. Then he makes the case for ReasonML in React Native, built on a Seattle JS app that worked first run.",
+ "createdAt": "2026-12-02T07:02:34.000Z"
 }

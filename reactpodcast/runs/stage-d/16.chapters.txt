@@ -1,9 +1,10 @@
-00:00:00 Intro and speaking at meetups
+00:00:00 Intro and React Conf nerves
+00:02:37 Meetups versus conferences
 00:06:13 Retail e-commerce and Demandware
 00:11:12 Slick Carousel and open source anger
-00:19:03 What makes open source worth it
+00:19:03 What keeps him doing open source
 00:21:38 Formidable projects and urql
-00:31:51 Hacker News and the perf question
+00:31:51 Hacker News and what about perf
 00:38:25 Render props versus function children
 00:46:56 Seattle JS conference app
 00:50:34 Wrap up
