@@ -3,21 +3,21 @@
  "slug": "78",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "e6247156a05b3653f0bd6cd2d37ab02160f9d270a771b0e486a231c7f4cb5bda",
- "prompt": "d4",
+ "key": "21ab290dccf3c2b171cff04c88d5a67b2547968c597269e6bb5f4dee5e2b0caa",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 177,
  "estimate": {
-  "inputTokens": 14871,
+  "inputTokens": 14998,
   "outputTokens": 1000,
-  "usd": 0.0795
+  "usd": 0.08
  },
  "usage": {
-  "input": 18332,
-  "output": 657,
+  "input": 18486,
+  "output": 651,
   "cacheRead": 0
  },
- "costUsd": 0.0865,
+ "costUsd": 0.087,
  "chapters": [
   {
    "start_ms": 0,
@@ -27,16 +27,16 @@
   {
    "start_ms": 256260,
    "line": 14,
-   "title": "From medical to tech conferences"
+   "title": "From medical to tech captioning"
   },
   {
    "start_ms": 537740,
    "line": 27,
-   "title": "Capturing the flavor of an event"
+   "title": "Capturing the flavor of the event"
   },
   {
-   "start_ms": 961240,
-   "line": 47,
+   "start_ms": 1126290,
+   "line": 59,
    "title": "Stenographic code and dictionaries"
   },
   {
@@ -47,12 +47,17 @@
   {
    "start_ms": 1672636,
    "line": 95,
-   "title": "Backups, AV setup, and fears"
+   "title": "Court reporting, backups and AV setup"
+  },
+  {
+   "start_ms": 1929360,
+   "line": 113,
+   "title": "Fears on the job"
   },
   {
    "start_ms": 2293190,
    "line": 135,
-   "title": "Prized captioning moments"
+   "title": "Prized moments"
   },
   {
    "start_ms": 2618500,
@@ -62,13 +67,13 @@
   {
    "start_ms": 2849250,
    "line": 174,
-   "title": "Outro"
+   "title": "Sign-off"
   }
  ],
  "chaptersRefused": [
   {
    "line": 3,
-   "title": "What a captioner does",
+   "title": "Captioning at tech conferences",
    "why": "starts under 120s after the chapter before it"
   },
   {
@@ -89,12 +94,12 @@
    "mentions": 5
   },
   {
-   "name": "captioning",
+   "name": "Captioning",
    "kind": "concept",
    "mentions": 22
   },
   {
-   "name": "steno machine",
+   "name": "Steno machine",
    "kind": "technology",
    "mentions": 9
   },
@@ -104,12 +109,7 @@
    "mentions": 1
   },
   {
-   "name": "stenographic code",
-   "kind": "concept",
-   "mentions": 1
-  },
-  {
-   "name": "accessibility",
+   "name": "Stenographic code",
    "kind": "concept",
    "mentions": 1
   },
@@ -124,28 +124,27 @@
    "mentions": 4
   },
   {
-   "name": "court reporting",
+   "name": "Court reporting",
    "kind": "concept",
    "mentions": 1
   },
   {
-   "name": "chorded keyboard",
+   "name": "Accessibility",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Fingerspelling",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Chorded keyboard",
    "kind": "technology",
-   "mentions": 1
-  },
-  {
-   "name": "non-native English speakers",
-   "kind": "concept",
-   "mentions": 1
-  },
-  {
-   "name": "fingerspelling",
-   "kind": "concept",
    "mentions": 1
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T18:45:45.092Z"
+ "summary": "Norma Miller runs White Coat Captioning, a firm that grew from medical school work into captioning tech conferences for deaf audiences and non-native English speakers. She and chantastic cover chorded steno keyboards, her $5,600 machine versus the $95 Open Steno Project keyboard, carrying backups of everything, a speaker at 600 words per minute, and the Curb-Cut Effect.",
+ "createdAt": "2026-12-02T08:26:31.498Z"
 }
