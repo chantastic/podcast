@@ -3,18 +3,18 @@
  "slug": "65",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "275d9c941accf1a0bea8525c7cc1d6484f35e91daf381bc2cec6a0e3ce7d3a29",
- "prompt": "d4",
+ "key": "f8d08e8311bf49b3f3b13b7c8cab37a9c8690dc0bbfea3976c7e3d9647d8f353",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 154,
  "estimate": {
-  "inputTokens": 13970,
+  "inputTokens": 14097,
   "outputTokens": 1000,
-  "usd": 0.0759
+  "usd": 0.0764
  },
  "usage": {
-  "input": 17180,
-  "output": 656,
+  "input": 17335,
+  "output": 621,
   "cacheRead": 0
  },
  "costUsd": 0.0818,
@@ -32,12 +32,7 @@
   {
    "start_ms": 539590,
    "line": 28,
-   "title": "Pilots and work psychology"
-  },
-  {
-   "start_ms": 784140,
-   "line": 47,
-   "title": "Theory with practical footholds"
+   "title": "Pilot license and team psychology"
   },
   {
    "start_ms": 982390,
@@ -45,8 +40,8 @@
    "title": "Music as a constrained system"
   },
   {
-   "start_ms": 1232040,
-   "line": 68,
+   "start_ms": 1222330,
+   "line": 67,
    "title": "From communication to front-end"
   },
   {
@@ -57,17 +52,17 @@
   {
    "start_ms": 1864380,
    "line": 109,
-   "title": "Fun work versus business work"
+   "title": "Building fun things versus business"
   },
   {
-   "start_ms": 2029830,
-   "line": 121,
-   "title": "Autonomy and long-term teams"
+   "start_ms": 2065430,
+   "line": 123,
+   "title": "Autonomy, research, and long-term focus"
   },
   {
    "start_ms": 2492342,
    "line": 150,
-   "title": "Sponsors and sign-off"
+   "title": "Sign-off"
   }
  ],
  "chaptersRefused": [],
@@ -88,34 +83,24 @@
    "mentions": 4
   },
   {
-   "name": "Remote work",
+   "name": "remote work",
    "kind": "concept",
    "mentions": 1
   },
   {
-   "name": "Paternity leave",
+   "name": "paternity leave",
    "kind": "concept",
    "mentions": 5
   },
   {
-   "name": "Constraints",
+   "name": "constraints",
    "kind": "concept",
    "mentions": 4
   },
   {
-   "name": "Music",
-   "kind": "concept",
-   "mentions": 15
-  },
-  {
-   "name": "Work psychology and team psychology",
+   "name": "team psychology",
    "kind": "concept",
    "mentions": 1
-  },
-  {
-   "name": "Digital media",
-   "kind": "concept",
-   "mentions": 3
   },
   {
    "name": "Georgia Tech",
@@ -123,8 +108,8 @@
    "mentions": 1
   },
   {
-   "name": "Collective jukebox",
-   "kind": "work",
+   "name": "MIT Media Lab",
+   "kind": "organization",
    "mentions": 2
   },
   {
@@ -138,7 +123,7 @@
    "mentions": 1
   },
   {
-   "name": "Autonomy",
+   "name": "autonomy",
    "kind": "concept",
    "mentions": 5
   },
@@ -146,10 +131,19 @@
    "name": "jQuery",
    "kind": "technology",
    "mentions": 4
+  },
+  {
+   "name": "Sara Vieira",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "collective jukebox",
+   "kind": "concept",
+   "mentions": 2
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T19:14:36.641Z"
+ "summary": "Jonathan Cutrell thinks the best teams focus on the long term. He traces his path from musician to communication student to front-end intern and a Georgia Tech digital media degree, where he built a collective jukebox. He and chantastic weigh fun tech against business goals, and he shares the Gallup research behind Break All the Rules and the interview question to ask: 2 years or 10?",
+ "createdAt": "2026-12-02T08:10:38.255Z"
 }
