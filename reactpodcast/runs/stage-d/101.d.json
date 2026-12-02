@@ -3,21 +3,21 @@
  "slug": "101",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "41c55fb0748529815fb72f2eb89a5f4fb00f608aaa0f7e2fe810eb0f891f09c0",
- "prompt": "d4",
+ "key": "e7f12016fb87cf6a4622cf453b945be6c6e9c4ceb2748937d7472c8e6dcb3fd5",
+ "prompt": "d6",
  "judge": "j2",
  "lines": 249,
  "estimate": {
-  "inputTokens": 17186,
+  "inputTokens": 17373,
   "outputTokens": 1000,
-  "usd": 0.0887
+  "usd": 0.0895
  },
  "usage": {
-  "input": 22329,
-  "output": 702,
+  "input": 22550,
+  "output": 693,
   "cacheRead": 0
  },
- "costUsd": 0.1034,
+ "costUsd": 0.1041,
  "chapters": [
   {
    "start_ms": 0,
@@ -32,12 +32,12 @@
   {
    "start_ms": 649050,
    "line": 52,
-   "title": "Pre-release and validating early"
+   "title": "Pre-release and launch strategy"
   },
   {
    "start_ms": 985950,
    "line": 81,
-   "title": "Streaming and recording course content"
+   "title": "Live streaming and course recording"
   },
   {
    "start_ms": 1274890,
@@ -47,7 +47,7 @@
   {
    "start_ms": 1650620,
    "line": 137,
-   "title": "Editorial role and the static redesign"
+   "title": "Redesigns and authentication pain"
   },
   {
    "start_ms": 1920470,
@@ -62,31 +62,30 @@
   {
    "start_ms": 2560040,
    "line": 211,
-   "title": "Cutting 20 apps in half"
+   "title": "Lessons from 20 React apps"
+  },
+  {
+   "start_ms": 2686330,
+   "line": 218,
+   "title": "JAMstack, no-code and AI tools"
   },
   {
    "start_ms": 2929530,
    "line": 239,
-   "title": "Live coding and sign-off"
+   "title": "Where to find Chris"
   }
  ],
- "chaptersRefused": [
-  {
-   "line": 217,
-   "title": "JAMstack, no-code and AI tools",
-   "why": "starts under 120s after the chapter before it"
-  }
- ],
+ "chaptersRefused": [],
  "topics": [
-  {
-   "name": "make-react-apps.com",
-   "kind": "work",
-   "mentions": 4
-  },
   {
    "name": "Scotch.io",
    "kind": "organization",
    "mentions": 3
+  },
+  {
+   "name": "make-react-apps.com",
+   "kind": "work",
+   "mentions": 4
   },
   {
    "name": "DigitalOcean",
@@ -104,16 +103,6 @@
    "mentions": 5
   },
   {
-   "name": "pre-release",
-   "kind": "concept",
-   "mentions": 7
-  },
-  {
-   "name": "sponsorships",
-   "kind": "concept",
-   "mentions": 3
-  },
-  {
    "name": "Laravel",
    "kind": "technology",
    "mentions": 7
@@ -129,6 +118,11 @@
    "mentions": 5
   },
   {
+   "name": "BuySellAds",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
    "name": "JAMstack",
    "kind": "technology",
    "mentions": 5
@@ -139,14 +133,14 @@
    "mentions": 1
   },
   {
-   "name": "BuySellAds",
-   "kind": "organization",
+   "name": "live coding",
+   "kind": "concept",
    "mentions": 2
   },
   {
-   "name": "deliberate practice",
-   "kind": "concept",
-   "mentions": 2
+   "name": "Kite",
+   "kind": "technology",
+   "mentions": 1
   }
  ],
  "topicsRefused": [
@@ -154,9 +148,13 @@
    "name": "blog monetization",
    "kind": "concept",
    "why": "not said in the episode"
+  },
+  {
+   "name": "pre-release validation",
+   "kind": "concept",
+   "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "names not said in the episode: Sev, JWT",
- "createdAt": "2026-12-01T18:02:03.527Z"
+ "summary": "Chris on Code thinks a blog alone can't be financially successful. He walks chantastic through seven years of Scotch.io: 9 redesigns, a move to JSON Web Tokens and Cloudflare, sponsorships at $1,300 a week, and the identity crisis of selling to DigitalOcean. You also get his pre-release strategy for make-react-apps.com and why 20 apps became fewer.",
+ "createdAt": "2026-12-02T16:59:52.208Z"
 }

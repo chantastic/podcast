@@ -1,10 +1,11 @@
 00:00:00 Intro and sponsors
 00:02:42 Make React Apps and learning by building
-00:10:49 Pre-release and validating early
-00:16:25 Streaming and recording course content
+00:10:49 Pre-release and launch strategy
+00:16:25 Live streaming and course recording
 00:21:14 Getting started and early Scotch
-00:27:30 Editorial role and the static redesign
+00:27:30 Redesigns and authentication pain
 00:32:00 Monetizing a blog
 00:34:57 Selling Scotch to DigitalOcean
-00:42:40 Cutting 20 apps in half
-00:48:49 Live coding and sign-off
+00:42:40 Lessons from 20 React apps
+00:44:46 JAMstack, no-code and AI tools
+00:48:49 Where to find Chris
