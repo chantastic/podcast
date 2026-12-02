@@ -13,6 +13,7 @@
 // sponsor. Notes without slots get the list before their first <h2> and the sponsors at the end (nothing
 // stored is ever removed at render time; scripts/strip-entity-notes.mjs --check guards that notes are stripped).
 // The feed then applies its usual cleanHtml / canonicalizeLinks / 4,000-character trim to the result.
+import { safeUrl } from './sanitize.js';
 
 export const FEATURING_SLOT = '<!--featuring-->';
 export const SPONSORS_SLOT = '<!--sponsors-->';
@@ -77,7 +78,7 @@ export function creditsHtml(people) {
   const ordered = [...people.filter((p) => p.role !== 'host'), ...people.filter((p) => p.role === 'host')];
   const li = ordered.map((p) => {
     // Profile links (egghead, YouTube, …) are shown on the person page only, not in every episode's credits.
-    const links = LINK_ORDER.filter((k) => p.links?.[k]).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
+    const links = LINK_ORDER.filter((k) => p.links?.[k] && safeUrl(p.links[k])).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
     return `<li>${esc(p.name)}${links.length ? ` — ${links.join(', ')}` : ''}</li>`;
   });
   return `<h2>Featuring</h2>\n<ul>\n${li.join('\n')}\n</ul>\n`;
@@ -94,7 +95,7 @@ export function creditsCardsHtml(people, { imageUrl, personHref } = {}) {
   if (!people?.length) return '';
   const ordered = [...people.filter((p) => p.role !== 'host'), ...people.filter((p) => p.role === 'host')];
   const li = ordered.map((p) => {
-    const links = LINK_ORDER.filter((k) => p.links?.[k]).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
+    const links = LINK_ORDER.filter((k) => p.links?.[k] && safeUrl(p.links[k])).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
     const href = personHref?.(p);
     const name = href ? `<a class="name" href="${esc(href)}">${esc(p.name)}</a>` : `<span class="name">${esc(p.name)}</span>`;
     const face = href ? `<a class="face" href="${esc(href)}" tabindex="-1" aria-hidden="true">${faceHtml(p, imageUrl)}</a>` : `<span class="face">${faceHtml(p, imageUrl)}</span>`;
@@ -105,7 +106,8 @@ export function creditsCardsHtml(people, { imageUrl, personHref } = {}) {
 
 const linkText = (u) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 export function sponsorCtaHtml(s) {
-  const url = s.cta_url || s.ctaUrl || s.url;
+  const raw = s.cta_url || s.ctaUrl || s.url;
+  const url = raw && safeUrl(raw) ? raw : null; // stored links are data: never render a javascript: or data: URL
   return `<h3>${esc(s.name)}</h3>\n<p>${esc(s.cta)}${url ? ` <a href="${esc(url)}">${esc(linkText(url))}</a>` : ''}</p>\n`;
 }
 

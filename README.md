@@ -44,16 +44,40 @@ docs/cutover.md            the checklist to run (DNS, Simplecast 301, directorie
 ## Commands
 ```
 npm test            node --test test/*.mjs && vitest run
-npm run db:local    build the local D1 (all migrations + seed); `-- --reset` starts from empty
-npm run dev         astro dev (workerd, local D1/R2 bindings) at http://localhost:4321 (serves the staging env)
-npm run preview     astro build && wrangler dev on the built Worker
+npm run dev         astro dev at http://localhost:4321 (builds the local D1 on first run)
+npm run db:local    rebuild the local D1 (all migrations + seed); `-- --reset` starts from empty
+npm run preview     astro build && wrangler dev on the built Worker (http://localhost:8787, the staging env)
 npm run deploy      astro build && wrangler deploy
 npm run validate:seed / validate:d1   check data against schemas/ (docs/schemas.md)
 npm run check:structured-data         live JSON-LD through validator.schema.org
 ```
-Local data: `npm run db:local` (runs each `migrations/*.sql` and the `seed-d1.py` / `seed-entities.py` output with
-`wrangler d1 execute podcast-host --local`). In `astro dev` only, localhost maps to the first show's staging environment
-(src/host.js); R2 is empty locally, so audio and images 404. Tests build the same database in memory (node:sqlite).
+
+## Local development
+Needs Node 26+ (`.node-version`; `.npmrc` sets `engine-strict`) and `python3` (the seed scripts).
+```
+npm ci && npm run dev
+```
+- **Host:** under `astro dev`, `localhost` / `127.0.0.1` serve the first show's staging environment over http, with links
+  back to the dev server (src/host.js). This is compiled out of the production bundle, so a forged `Host` header can't reach it.
+- **Data:** `predev` builds `.wrangler/state` once from `migrations/*.sql` plus `scripts/seed-d1.py` and
+  `scripts/seed-entities.py` (scripts/setup-local-db.mjs, always `--local`). Run `npm run db:local -- --reset` after
+  adding a migration or changing `data/`, then restart the dev server. Tests build the same database in memory (node:sqlite).
+- **Media:** local R2 starts empty, so a missing `/media/...` object redirects to the production copy (audio and art just work).
+  Transcript VTT/SRT and chapters are generated from local D1.
+- **Secrets:** copy `.dev.vars.example` to `.dev.vars` (gitignored) to turn on `/_jobs` or the AssemblyAI webhook locally.
+- **Preview:** `npm run preview` runs the built Worker as production would (the staging host, https, no dev branches).
+
+## Security
+- **Pages** (src/security.js, src/middleware.js): a Content-Security-Policy that allows only same-origin scripts plus the
+  inline player (src/player.js) by SHA-256 hash, so script that slips into stored notes can't run. Also no framing,
+  `Cross-Origin-Opener-Policy`, `Permissions-Policy`. Every Worker response gets `nosniff`, a referrer policy and HSTS over https;
+  static assets get the same through `public/_headers`.
+- **Stored HTML** (src/sanitize.js): episode notes and legacy transcripts go through an allowlist sanitizer at render time
+  (a no-op on today's data, enforced by test/sanitize.test.mjs). Person and sponsor links must be http(s)/mailto/tel.
+- **Media cache:** the edge cache key ignores the query string, so `?bust=N` can't force R2 reads.
+- **Secrets:** `/_jobs` and `/_hooks/assemblyai` are 404 unless their secret is set, and compare tokens in constant time.
+- **Supply chain:** CI actions are pinned by SHA; Dependabot proposes weekly updates (npm with a 7-day cooldown);
+  only `workerd` and `esbuild` may run install scripts (`allowScripts`).
 
 ## Adding a show
 1. `shows/<id>.json` (copy reactpodcast.json; set `environments.*.hostnames`, `r2Prefix`, `podcastGuid`).

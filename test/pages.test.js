@@ -13,6 +13,8 @@ import PersonPage from '../src/pages/people/[slug].astro';
 import SponsorsPage from '../src/pages/sponsors/index.astro';
 import SponsorPage from '../src/pages/sponsors/[slug].astro';
 import { onRequest } from '../src/middleware.js';
+import { inlineScriptHashes } from '../src/security.js';
+import { createHash } from 'node:crypto';
 import { env } from 'cloudflare:workers'; // in-memory D1 (test/support)
 
 // Golden files in test/fixtures/pages. First rendered by the pre-Astro src/render.js; refreshed for the
@@ -299,7 +301,29 @@ describe('middleware', () => {
     const c = ctx('https://podcast-host.chantastic.workers.dev/');
     const res = await onRequest(c, page);
     expect(c.locals.host.show.id).toBe('reactpodcast');
-    expect(Object.fromEntries(res.headers)).toEqual({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, must-revalidate', 'x-robots-tag': 'noindex' });
+    const h = Object.fromEntries(res.headers);
+    expect(h).toMatchObject({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, must-revalidate', 'x-robots-tag': 'noindex' });
+    expect(Object.keys(h).sort()).toEqual(['cache-control', 'content-security-policy', 'content-type', 'cross-origin-opener-policy', 'permissions-policy', 'x-frame-options', 'x-robots-tag']);
+  });
+  test('HTML gets a CSP: scripts from this origin plus the player by hash, no framing, no plugins', async () => {
+    const res = await onRequest(ctx('https://chantastic.fm/'), page);
+    const csp = res.headers.get('content-security-policy');
+    expect(csp).toMatch(/^default-src 'self'; script-src 'self' 'sha256-[A-Za-z0-9+/]+={0,2}'; style-src 'self' 'unsafe-inline';/);
+    expect(csp).not.toMatch(/script-src[^;]*'unsafe-(inline|eval)'/);
+    for (const d of ["img-src 'self' https://chantastic.fm data:", "media-src 'self' https://chantastic.fm", "object-src 'none'", "base-uri 'self'", "frame-ancestors 'none'", 'upgrade-insecure-requests']) expect(csp).toContain(d);
+    expect(res.headers.get('x-frame-options')).toBe('DENY');
+    const staging = (await onRequest(ctx('https://podcast-host.chantastic.workers.dev/'), page)).headers.get('content-security-policy');
+    expect(staging).toContain("media-src 'self' https://podcast-host.chantastic.workers.dev https://chantastic.fm");
+  });
+  test('every inline script a page runs is allowed by the CSP hash (JSON-LD data blocks need none)', async () => {
+    const allowed = await inlineScriptHashes();
+    const pages = [[HomePage, '/'], [EpisodePage, '/episodes/112'], [EpisodePage, '/episodes/1'], [PersonPage, '/people/chantastic'], [SponsorsPage, '/sponsors'], [CatchAllPage, '/nope']];
+    for (const [Page, path] of pages) {
+      const html = await (await render(Page, 'production', path)).text();
+      const inline = [...html.matchAll(/<script(\s[^>]*)?>([\s\S]*?)<\/script>/g)].filter(([, attrs = '']) => !/\bsrc=|type="application\/ld\+json"/.test(attrs));
+      expect(inline.length, path).toBeGreaterThan(0);
+      for (const [, , body] of inline) expect(allowed, path).toContain(createHash('sha256').update(body).digest('base64'));
+    }
   });
   test('chantastic.fm HTML has no x-robots-tag (indexable)', async () => {
     const res = await onRequest(ctx('https://chantastic.fm/'), page);
