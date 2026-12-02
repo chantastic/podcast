@@ -24,7 +24,7 @@ export async function handleEdge(request, bindings, ctx) {
   if (!host) return new Response('Unknown host', { status: 404 });
   const { show, env, role } = host;
 
-  if (url.protocol === 'http:' && !env.local) { url.protocol = 'https:'; return redirect(url.toString()); }
+  if (url.protocol === 'http:' && !env.allowHttp) { url.protocol = 'https:'; return redirect(url.toString()); }
   if (role === 'redirect-apex') return redirect(`${env.siteOrigin}${url.pathname}${url.search}`);
 
   const isMediaHost = role === 'media';
@@ -36,8 +36,8 @@ export async function handleEdge(request, bindings, ctx) {
     if (trFile) return serveGeneratedTranscript(request, bindings, show.id, decodeURIComponent(trFile[1]), trFile[2]);
     const chFile = key.slice(show.r2Prefix.length).match(/^chapters\/([^/]+)\.json$/);
     if (chFile) return serveChapters(request, bindings, show.id, decodeURIComponent(chFile[1]));
-    // Local dev: R2 starts empty, so send a missing object to the production copy (audio and art then just work).
-    if (env.local && !(await bindings.MEDIA.head(key))) {
+    // Local dev and the preview Worker: their R2 is empty, so a missing object redirects to the production copy.
+    if (env.mediaFallback && !(await bindings.MEDIA.head(key))) {
       return new Response(null, { status: 302, headers: { location: mediaUrl(show.environments.production, key), 'cache-control': 'no-store' } });
     }
     return serveMedia(request, bindings, ctx, key);
