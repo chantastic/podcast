@@ -1,10 +1,9 @@
-00:00:00 Intro and sponsor
+00:00:00 Intro and Infinite Red sponsor
 00:07:26 What a story is
-00:12:26 Snapshot vs visual testing
-00:16:03 Designers and failing tests
-00:20:11 Visual testing before Chromatic
-00:26:27 Team barriers and visual review
-00:36:05 Design and dev feedback loop
-00:42:10 Why components unlocked this
+00:12:26 Snapshot testing vs visual testing
+00:20:11 Visual regression testing before Chromatic
+00:26:27 Team dynamics and visual reviews
+00:36:05 Designers and developers collaborating
+00:42:10 Why components were the missing piece
 00:49:27 Separating presentation from data
 00:58:06 Where to follow and sign-off

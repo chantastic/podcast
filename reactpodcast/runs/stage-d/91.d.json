@@ -3,26 +3,26 @@
  "slug": "91",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "53d1a0cd32c6c46a486407f4731a46f831539f2dd3fe069943e6d34970e43656",
- "prompt": "d4",
+ "key": "2278d86c0dd9fd468d00b3aa81c502f4fa4085754068fc68e73b114e17caa21e",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 215,
  "estimate": {
-  "inputTokens": 20035,
+  "inputTokens": 20162,
   "outputTokens": 1000,
-  "usd": 0.1001
+  "usd": 0.1006
  },
  "usage": {
-  "input": 24361,
-  "output": 692,
+  "input": 24517,
+  "output": 690,
   "cacheRead": 0
  },
- "costUsd": 0.1113,
+ "costUsd": 0.1119,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Intro and sponsor"
+   "title": "Intro and Infinite Red sponsor"
   },
   {
    "start_ms": 446050,
@@ -32,32 +32,27 @@
   {
    "start_ms": 746290,
    "line": 47,
-   "title": "Snapshot vs visual testing"
-  },
-  {
-   "start_ms": 963620,
-   "line": 57,
-   "title": "Designers and failing tests"
+   "title": "Snapshot testing vs visual testing"
   },
   {
    "start_ms": 1211334,
    "line": 72,
-   "title": "Visual testing before Chromatic"
+   "title": "Visual regression testing before Chromatic"
   },
   {
    "start_ms": 1587250,
    "line": 91,
-   "title": "Team barriers and visual review"
+   "title": "Team dynamics and visual reviews"
   },
   {
    "start_ms": 2165190,
    "line": 126,
-   "title": "Design and dev feedback loop"
+   "title": "Designers and developers collaborating"
   },
   {
    "start_ms": 2530028,
    "line": 155,
-   "title": "Why components unlocked this"
+   "title": "Why components were the missing piece"
   },
   {
    "start_ms": 2967070,
@@ -78,7 +73,7 @@
   },
   {
    "line": 186,
-   "title": "Chromatic 2.0 and free plan",
+   "title": "Chromatic 2.0 and visual review",
    "why": "starts under 120s after the chapter before it"
   }
  ],
@@ -109,6 +104,11 @@
    "mentions": 12
   },
   {
+   "name": "Chroma",
+   "kind": "organization",
+   "mentions": 2
+  },
+  {
    "name": "visual review",
    "kind": "concept",
    "mentions": 3
@@ -119,9 +119,9 @@
    "mentions": 5
   },
   {
-   "name": "Jest",
-   "kind": "technology",
-   "mentions": 3
+   "name": "component testing",
+   "kind": "concept",
+   "mentions": 4
   },
   {
    "name": "design systems",
@@ -129,9 +129,9 @@
    "mentions": 3
   },
   {
-   "name": "Chroma",
-   "kind": "organization",
-   "mentions": 2
+   "name": "Jest",
+   "kind": "technology",
+   "mentions": 3
   },
   {
    "name": "atomic design",
@@ -144,23 +144,17 @@
    "mentions": 2
   },
   {
+   "name": "Model T",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
    "name": "Backstop",
    "kind": "technology",
    "mentions": 1
-  },
-  {
-   "name": "Ford",
-   "kind": "organization",
-   "mentions": 3
-  },
-  {
-   "name": "component testing",
-   "kind": "concept",
-   "mentions": 4
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "names not said in the episode: DIY",
- "createdAt": "2026-12-01T18:25:07.752Z"
+ "summary": "Dominic Nguyen, co-founder of Chroma, is building Chromatic, which turns Storybook stories into visual tests run in the cloud. He and chantastic cover why snapshot tests are noisy, what local setups like Backstop cost, and how accept and deny reviews pull designers in before staging. He uses Ford's Model T to explain component testing and previews Chromatic 2.0 with visual review and a free plan.",
+ "createdAt": "2026-12-02T11:10:00.115Z"
 }
