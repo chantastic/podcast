@@ -175,6 +175,11 @@ export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX, { footer = tru
   return best + suffix;
 }
 
+// Item itunes:summary / itunes:subtitle: the generated summary (what the description leads with) when the episode
+// has one, else the stored summary / subtitle. The subtitle is one line (before the 255-character cap).
+export const itemSummary = (e) => String(e?.transcriptSummary || e?.summary || '').trim();
+export const itemSubtitle = (e) => String(e?.transcriptSummary || e?.subtitle || e?.summary || '').replace(/\s+/g, ' ').trim();
+
 const personTags = (people = []) => [...people.filter((p) => p.role === 'host'), ...people.filter((p) => p.role === 'guest')];
 
 // Feed item description / content:encoded: the in-player notes. The same HTML is used for both.
@@ -299,6 +304,11 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
   // podcast:locked is a permanent Podcasting 2.0 flag (owner-controlled import lock).
   // It is independent of itunes:block / env.block and must not be cleared with the launch lock.
   if (show.locked) L.push(`    <podcast:locked owner="${esc(show.owner.email)}">${esc(show.locked)}</podcast:locked>`);
+  // What the feed is (Podcasting 2.0 podcast:medium); "podcast" unless the show says otherwise.
+  L.push(`    <podcast:medium>${esc(show.medium || 'podcast')}</podcast:medium>`);
+  // The show artwork with its real size, so apps can pick it without fetching it first (podcast:image, which
+  // replaces podcast:images). Only sizes that exist in R2 are listed; for this show that is the 3000px original.
+  if (show.image?.width) L.push(`    <podcast:image href="${esc(showImg)}" width="${show.image.width}" height="${show.image.height}"/>`);
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
   // Ownership proofs, added only while a directory is verifying a claim (show.verify in the show's settings).
   // applePodcasts: the claim token from Apple Podcasts Connect ("Claim existing show"). Hosts write it either as
@@ -338,12 +348,17 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
     if (e.author) L.push(`      <itunes:author>${esc(e.author)}</itunes:author>`);
     if (e.imageKey) L.push(`      <itunes:image href="${esc(imageUrl(show, env, e))}"/>`);
     L.push(`      <itunes:duration>${esc(e.duration)}</itunes:duration>`);
-    if (e.summary) L.push(`      <itunes:summary>${esc(e.summary)}</itunes:summary>`);
-    if (e.subtitle) L.push(`      <itunes:subtitle>${esc(subtitle255(e.subtitle))}</itunes:subtitle>`);
+    // The summary the description leads with (the generated one once the episode has it), so an app that shows
+    // itunes:summary or itunes:subtitle does not show older prose. The subtitle is a single line.
+    const summary = itemSummary(e), sub = itemSubtitle(e);
+    if (summary) L.push(`      <itunes:summary>${esc(summary)}</itunes:summary>`);
+    if (sub) L.push(`      <itunes:subtitle>${esc(subtitle255(sub))}</itunes:subtitle>`);
     if (e.keywords) L.push(`      <itunes:keywords>${esc(e.keywords)}</itunes:keywords>`);
     L.push(`      <itunes:explicit>${explicitValue(e.explicit)}</itunes:explicit>`);
     L.push(`      <itunes:episodeType>${esc(e.episodeType)}</itunes:episodeType>`);
     L.push(`      <itunes:episode>${e.number}</itunes:episode>`);
+    // Podcasting 2.0 episode number, alongside itunes:episode.
+    if (Number.isInteger(e.number)) L.push(`      <podcast:episode>${e.number}</podcast:episode>`);
     // VTT/SRT only, and only for episodes with timed transcripts. No text/html tag and no page/anchor URL.
     if (e.transcriptVttKey) {
       const vtt = mediaUrl(env, transcriptMediaKey(show, e.slug, 'vtt'));

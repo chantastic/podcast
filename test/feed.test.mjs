@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { entitiesFromJson } from '../src/entities-json.js';
 import { composeNotes } from '../src/notes.js';
-import { buildFeed as build, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml, feedItemNotes } from '../src/feed.js';
+import { buildFeed as build, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml, feedItemNotes, itemSummary, subtitle255 } from '../src/feed.js';
 import { canonicalizeLinks, episodeUrl } from '../src/urls.js';
 import { metaDescription } from '../src/site.js';
 import { legacyRedirect } from '../src/redirects.js';
@@ -230,4 +230,49 @@ test('every item credits its people as podcast:person (hosts, then guests) with 
   assert.match(ep52, /img="https:\/\/chantastic\.fm\/media\/reactpodcast\/people\/sophia-shoemaker\.jpg">Sophia Shoemaker</);
   for (const m of xml.matchAll(/<podcast:person role="([^"]+)"/g)) assert.ok(['host', 'guest'].includes(m[1]));
   for (const m of xml.matchAll(/<podcast:person [^>]*img="([^"]+)"/g)) assert.match(m[1], /^https:\/\/chantastic\.fm\/media\/reactpodcast\/people\/[a-z0-9-]+\.jpg$/, 'every photo is our R2 copy, never hotlinked');
+});
+
+test('channel declares podcast:medium podcast and the show artwork as podcast:image with its size, once each', () => {
+  const xml = buildFeed(show, env, eps);
+  const channel = xml.slice(0, xml.indexOf('<item>'));
+  assert.equal((xml.match(/<podcast:medium>/g) || []).length, 1);
+  assert.ok(channel.includes('<podcast:medium>podcast</podcast:medium>'));
+  assert.ok(buildFeed({ ...show, medium: 'music' }, env, eps).includes('<podcast:medium>music</podcast:medium>'));
+  assert.equal((xml.match(/<podcast:image /g) || []).length, 1);
+  assert.ok(channel.includes('<podcast:image href="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" width="3000" height="3000"/>'));
+  assert.ok(channel.includes('<itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg"/>'));
+});
+
+test('every item carries podcast:episode equal to its itunes:episode, once', () => {
+  const items = [...buildFeed(show, env, eps).matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]);
+  assert.equal(items.length, eps.length);
+  for (const it of items) {
+    const n = (it.match(/<itunes:episode>(\d+)<\/itunes:episode>/) || [])[1];
+    assert.ok(n);
+    assert.equal((it.match(/<podcast:episode>/g) || []).length, 1, `episode ${n}`);
+    assert.ok(it.includes(`<podcast:episode>${n}</podcast:episode>`), `episode ${n}`);
+  }
+});
+
+test('item itunes:summary and itunes:subtitle carry the summary the description leads with; the subtitle is one line', () => {
+  const unescape = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  const items = [...buildFeed(show, env, eps).matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]);
+  for (const it of items) {
+    const n = Number(it.match(/<itunes:episode>(\d+)</)[1]);
+    const sub = unescape(it.match(/<itunes:subtitle>([\s\S]*?)<\/itunes:subtitle>/)[1]);
+    assert.equal(/\n/.test(sub), false, `subtitle ${n} is one line`);
+    assert.equal(unescape(it.match(/<itunes:summary>([\s\S]*?)<\/itunes:summary>/)[1]), itemSummary(eps.find((e) => e.number === n)), `summary ${n}`);
+  }
+  // Episode 123: the old Simplecast prose had a paragraph break; the subtitle is now one line.
+  const it123 = items.find((it) => it.includes('<itunes:episode>123<'));
+  assert.ok(it123.includes('<itunes:subtitle>They say hindsight is 2020. And at the end of the year 2020, it sure feels hard to disagree. Cassidy Williams opens up'));
+
+  // With a generated summary, all three (description lead, itunes:summary, itunes:subtitle) say the same thing.
+  const generated = 'Cassidy Williams planned 2020 as her last big conference-travel year. Then the pandemic canceled her talks.';
+  const ep = { ...eps.find((e) => e.number === 123), transcriptSummary: generated };
+  const one = [...buildFeed(show, env, [ep]).matchAll(/<item>([\s\S]*?)<\/item>/g)][0][1];
+  assert.ok(one.includes(`<description><![CDATA[<p>${generated}</p>`));
+  assert.ok(one.includes(`<itunes:summary>${generated}</itunes:summary>`));
+  assert.ok(one.includes(`<itunes:subtitle>${subtitle255(generated)}</itunes:subtitle>`));
+  assert.equal(one.includes('hindsight'), false);
 });
