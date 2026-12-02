@@ -1,9 +1,10 @@
-00:00:00 From Sideway to Healthline
-00:07:51 Why mix CSS-in-JS strategies
+00:00:00 From Aphrodite to Glamorous to Glam
+00:07:51 Emotion's mix of CSS-in-JS APIs
 00:15:00 Emotion Next and Babel macros
 00:19:18 Runtime optimizations and stylis
 00:25:23 What the Babel plugin gives you
+00:34:31 Static versus dynamic approaches
 00:38:40 CSS modules and composition order
-00:41:04 Converting Sass to Emotion
-00:48:39 Learning from users and React Router
-00:52:46 Shout-outs and wrap-up
+00:41:04 Converting legacy Sass to Emotion
+00:48:39 React Router and dynamic routes
+00:52:46 Shout-outs and sign-off

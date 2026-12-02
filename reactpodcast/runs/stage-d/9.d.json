@@ -3,31 +3,31 @@
  "slug": "9",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "4b17e2b6faf66907de16862ddc72eca80aab0eadab1604f142fb2a5d84a81832",
- "prompt": "d4",
+ "key": "205c44113cf313a78c785259ae616f948cca6b8c5ec5e1122f2313cc38a9c922",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 186,
  "estimate": {
-  "inputTokens": 18750,
+  "inputTokens": 18877,
   "outputTokens": 1000,
-  "usd": 0.095
+  "usd": 0.0955
  },
  "usage": {
-  "input": 22932,
-  "output": 656,
+  "input": 23086,
+  "output": 677,
   "cacheRead": 0
  },
- "costUsd": 0.1048,
+ "costUsd": 0.1059,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "From Sideway to Healthline"
+   "title": "From Aphrodite to Glamorous to Glam"
   },
   {
    "start_ms": 471770,
    "line": 26,
-   "title": "Why mix CSS-in-JS strategies"
+   "title": "Emotion's mix of CSS-in-JS APIs"
   },
   {
    "start_ms": 900040,
@@ -45,6 +45,11 @@
    "title": "What the Babel plugin gives you"
   },
   {
+   "start_ms": 2071969,
+   "line": 123,
+   "title": "Static versus dynamic approaches"
+  },
+  {
    "start_ms": 2320830,
    "line": 133,
    "title": "CSS modules and composition order"
@@ -52,17 +57,17 @@
   {
    "start_ms": 2464700,
    "line": 140,
-   "title": "Converting Sass to Emotion"
+   "title": "Converting legacy Sass to Emotion"
   },
   {
    "start_ms": 2919571,
    "line": 159,
-   "title": "Learning from users and React Router"
+   "title": "React Router and dynamic routes"
   },
   {
    "start_ms": 3166040,
    "line": 173,
-   "title": "Shout-outs and wrap-up"
+   "title": "Shout-outs and sign-off"
   }
  ],
  "chaptersRefused": [],
@@ -144,7 +149,6 @@
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "names not said in the episode: Sass-to-Emotion",
- "createdAt": "2026-12-01T23:14:31.173Z"
+ "summary": "Kye Hohenberger built Emotion as a fork of Sunil's Glam after Glamorous hit performance walls at Healthline scale. He and Michael Jackson cover mixing styled, the CSS prop and the css function on one shared cache, stylis, the Babel plugin and macros in Emotion Next, CSS modules, and migrating a legacy Sass codebase at Gremlin using cx.",
+ "createdAt": "2026-12-02T06:58:54.724Z"
 }
