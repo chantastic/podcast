@@ -4,7 +4,7 @@ import { sitemap, robots } from './seo.js';
 import { serveMedia } from './media.js';
 import { legacyQueryRedirect } from './redirects.js';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
-import { episodePath } from './urls.js';
+import { episodePath, mediaUrl } from './urls.js';
 import { hasTimedSegments, renderWebVtt, renderSrt, transcriptMediaPath } from './transcripts.js';
 import { usableChapters, renderChaptersJson, CHAPTERS_TYPE } from './chapters.js';
 import { listPeople, listSponsors, notesEntities } from './entities.js';
@@ -36,6 +36,10 @@ export async function handleEdge(request, bindings, ctx) {
     if (trFile) return serveGeneratedTranscript(request, bindings, show.id, decodeURIComponent(trFile[1]), trFile[2]);
     const chFile = key.slice(show.r2Prefix.length).match(/^chapters\/([^/]+)\.json$/);
     if (chFile) return serveChapters(request, bindings, show.id, decodeURIComponent(chFile[1]));
+    // Local dev: R2 starts empty, so send a missing object to the production copy (audio and art then just work).
+    if (env.local && !(await bindings.MEDIA.head(key))) {
+      return new Response(null, { status: 302, headers: { location: mediaUrl(show.environments.production, key), 'cache-control': 'no-store' } });
+    }
     return serveMedia(request, bindings, ctx, key);
   }
   // On-demand jobs (src/jobs/http.js): 404 unless the JOBS_TOKEN secret is set.

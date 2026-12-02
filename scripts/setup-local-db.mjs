@@ -1,15 +1,19 @@
 // Builds the local D1 database that `npm run dev` reads (.wrangler/state): applies every migrations/*.sql in order,
 // then seeds episodes and entities from data/<show>/. Usage: npm run db:local [-- <show>] (default reactpodcast).
-// Pass --reset to delete the local D1 state first. Never touches the remote database.
+// Pass --reset to delete the local D1 state first; --if-missing (run by `predev`) does nothing when a local database
+// already exists. Never touches the remote database (every command passes --local).
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 const args = process.argv.slice(2);
 const show = args.find((a) => !a.startsWith('--')) || 'reactpodcast';
 if (!/^[a-z0-9-]+$/.test(show)) throw new Error(`bad show id: ${show}`);
-if (args.includes('--reset')) rmSync('.wrangler/state/v3/d1', { recursive: true, force: true });
+const STATE = '.wrangler/state/v3/d1';
+if (args.includes('--reset')) rmSync(STATE, { recursive: true, force: true });
+if (args.includes('--if-missing') && existsSync(STATE)) process.exit(0);
+if (args.includes('--if-missing')) console.log('No local D1 yet: building it once (npm run db:local -- --reset rebuilds it).');
 
 const d1 = (file) => execFileSync('npx', ['wrangler', 'd1', 'execute', 'podcast-host', '--local', '--file', file], { stdio: ['ignore', 'ignore', 'inherit'] });
 for (const f of readdirSync('migrations').filter((f) => f.endsWith('.sql')).sort()) { console.log(`migrate ${f}`); d1(join('migrations', f)); }
