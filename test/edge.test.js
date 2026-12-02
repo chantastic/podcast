@@ -1,6 +1,7 @@
 import { describe, test, expect } from 'vitest';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { handleEdge } from '../src/edge.js';
+import { llmsTxt } from '../src/seo.js';
 import { env as bindings } from 'cloudflare:workers'; // test/support fake D1 (see vitest.config.mjs)
 
 const S = 'https://podcast-host.chantastic.workers.dev';
@@ -187,6 +188,36 @@ describe('chantastic.fm (production environment, not indexable until the cutover
   });
   test('robots.txt allows everyone and points at the sitemap', async () => {
     expect(await (await at('https://chantastic.fm/robots.txt')).text()).toBe('User-agent: *\nAllow: /\nSitemap: https://chantastic.fm/sitemap.xml\n');
+  });
+  test('llms.txt is a Markdown map: title, summary, site links, one line per episode with transcript files', async () => {
+    const res = await at('https://chantastic.fm/llms.txt');
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('text/markdown; charset=utf-8');
+    const txt = await res.text();
+    expect(txt).toMatch(/^# chantastic\.fm\n\n> Conversations with people who make things in tech/);
+    expect(txt).toContain('- [RSS feed](https://chantastic.fm/feed.xml)');
+    expect(txt).toContain('\n## Episodes\n');
+    const ep123 = txt.split('\n').find((l) => l.includes('](https://chantastic.fm/episodes/123)'));
+    expect(ep123).toMatch(/^- \[123: .+\]\(https:\/\/chantastic\.fm\/episodes\/123\) \(2020-12-17\): \S/);
+    expect(txt.match(/^- \[\d+: /gm).length).toBe(123);
+  });
+  test('llms.txt links WebVTT, SRT and chapters for an episode that has them, and escapes brackets in titles', () => {
+    const show = { title: 'Show', description: 'About.', feedPath: '/feed.xml', r2Prefix: 'p/' };
+    const env = { siteOrigin: 'https://x.test', mediaOrigin: 'https://x.test/media' };
+    const chapters = [0, 60000, 120000].map((start_ms, i) => ({ start_ms, title: `c${i}` }));
+    const txt = llmsTxt(show, env, [{ slug: '7', title: 'Seven [live]', publishedAt: '2020-01-02T00:00:00Z', transcriptSummary: 'We talk.', transcriptVttKey: 'k', chapters }]);
+    expect(txt).toContain('- [Seven \\[live\\]](https://x.test/episodes/7) (2020-01-02): We talk. Transcript and chapters: [VTT](https://x.test/media/p/transcripts/7.vtt), [SRT](https://x.test/media/p/transcripts/7.srt), [chapters](https://x.test/media/p/chapters/7.json)\n');
+  });
+  test('security.txt (RFC 9116) names the podcast address and expires within a year', async () => {
+    const res = await at('https://chantastic.fm/.well-known/security.txt');
+    expect(res.status).toBe(200);
+    const txt = await res.text();
+    expect(txt).toContain('Contact: mailto:hi+podcast@chan.dev\n');
+    expect(txt).toContain('Canonical: https://chantastic.fm/.well-known/security.txt\n');
+    const expires = Date.parse(txt.match(/^Expires: (\S+)$/m)[1]);
+    expect(expires - Date.now()).toBeGreaterThan(30 * 86400e3);
+    expect(expires - Date.now()).toBeLessThan(365 * 86400e3);
+    expect(await (await at('https://chantastic.fm/security.txt')).text()).toBe(txt);
   });
   test('media outside the show prefix is 404 on chantastic.fm/media', async () => {
     expect((await at('https://chantastic.fm/media/other/a.mp3')).status).toBe(404);

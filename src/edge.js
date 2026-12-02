@@ -1,6 +1,6 @@
 import { resolveRequestHost } from './host.js';
 import { buildFeed, feedBuiltAt } from './feed.js';
-import { sitemap, robots } from './seo.js';
+import { sitemap, robots, llmsTxt, securityTxt } from './seo.js';
 import { serveMedia } from './media.js';
 import { legacyQueryRedirect } from './redirects.js';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
@@ -92,6 +92,14 @@ export async function handleEdge(request, bindings, ctx) {
   }
 
   if (p === '/robots.txt') return new Response(robots(show, env), { headers: { 'content-type': 'text/plain' } });
+
+  if (p === '/llms.txt') {
+    const eps = await listEpisodes(bindings.DB, show.id, { full: true });
+    return new Response(llmsTxt(show, env, eps), { headers: { 'content-type': 'text/markdown; charset=utf-8', 'cache-control': 'public, max-age=3600, must-revalidate' } });
+  }
+  if (p === '/.well-known/security.txt' || p === '/security.txt') {
+    return new Response(securityTxt(show, env), { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=86400' } });
+  }
 
   if (p === '/sitemap.xml') {
     const [eps, people, sponsors] = await Promise.all([listEpisodes(bindings.DB, show.id), listPeople(bindings.DB, show.id), listSponsors(bindings.DB, show.id)]);

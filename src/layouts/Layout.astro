@@ -24,7 +24,8 @@ const lang = show.language.split('-')[0];
 <meta property="og:url" content={canonical}>
 <meta property="og:image" content={image || imageUrl(show, env)}>
 <meta name="twitter:card" content="summary">
-<link rel="icon" href={imageUrl(show, env)}>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {ld && <script is:inline type="application/ld+json" set:html={jsonLd(ld)}></script>}
 <style is:inline>
 :root{color-scheme:light dark;--fg:#111;--bg:#fff;--mut:#666;--acc:#087ea4}
@@ -50,7 +51,7 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <ClientRouter />
 </head>
 <body>
-<header><a href="/"><img src={imageUrl(show, env)} alt="" width="56" height="56"></a><a href="/">{show.title}</a></header>
+<header><a href="/"><img src="/logo-112.png" alt="" width="56" height="56"></a><a href="/">{show.title}</a></header>
 <main><slot /></main>
 <footer><a href={feedUrl(show, env)} data-astro-reload>RSS feed</a>{show.links?.applePodcasts && <Fragment> · <a href={show.links.applePodcasts}>Apple Podcasts</a></Fragment>} · {show.copyright}</footer>
 <div id="player" transition:persist="player" data-show={show.title} data-art={imageUrl(show, env)} hidden><div><a id="player-title" href="/"></a><audio id="player-audio" controls preload="none"></audio></div></div>
