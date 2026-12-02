@@ -3,18 +3,18 @@
  "slug": "59",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "73629a17b63e1760a52f68886517c3f5ae62a90e01a3c8da73016be74bcaea2e",
- "prompt": "d4",
+ "key": "7c18e0520421b252a9011c1c34d13550bc7fd5b7ba554b684ced62a0c9800871",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 202,
  "estimate": {
-  "inputTokens": 16499,
+  "inputTokens": 16626,
   "outputTokens": 1000,
-  "usd": 0.086
+  "usd": 0.0865
  },
  "usage": {
-  "input": 20327,
-  "output": 649,
+  "input": 20481,
+  "output": 618,
   "cacheRead": 0
  },
  "costUsd": 0.0943,
@@ -37,12 +37,7 @@
   {
    "start_ms": 1128588,
    "line": 74,
-   "title": "Hostile teams"
-  },
-  {
-   "start_ms": 1595170,
-   "line": 107,
-   "title": "Psychological safety"
+   "title": "Hostile teams and psychological safety"
   },
   {
    "start_ms": 1779660,
@@ -50,14 +45,9 @@
    "title": "Starting React Rally"
   },
   {
-   "start_ms": 2231370,
-   "line": 145,
-   "title": "React Rally goals for 2019"
-  },
-  {
-   "start_ms": 2390460,
-   "line": 158,
-   "title": "Helping with React Conf"
+   "start_ms": 2282670,
+   "line": 150,
+   "title": "Improving React Rally for 2019"
   },
   {
    "start_ms": 2679187,
@@ -65,9 +55,9 @@
    "title": "Advice for first-time attendees"
   },
   {
-   "start_ms": 2810780,
-   "line": 187,
-   "title": "Intro music and sign-off"
+   "start_ms": 2885780,
+   "line": 199,
+   "title": "Sign-off"
   }
  ],
  "chaptersRefused": [
@@ -75,14 +65,14 @@
    "line": 4,
    "title": "Jamison.dance and Soft Skills Engineering",
    "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 158,
+   "title": "Helping run React Conf",
+   "why": "starts under 120s after the chapter before it"
   }
  ],
  "topics": [
-  {
-   "name": "Jamison Dance",
-   "kind": "person",
-   "mentions": 3
-  },
   {
    "name": "Soft Skills Engineering",
    "kind": "work",
@@ -94,19 +84,14 @@
    "mentions": 15
   },
   {
-   "name": "React Conf",
-   "kind": "organization",
-   "mentions": 4
-  },
-  {
    "name": "Psychological Safety",
    "kind": "concept",
    "mentions": 3
   },
   {
-   "name": "soft skills",
-   "kind": "concept",
-   "mentions": 11
+   "name": "React Conf",
+   "kind": "organization",
+   "mentions": 4
   },
   {
    "name": "Matt Zabriskie",
@@ -124,14 +109,14 @@
    "mentions": 1
   },
   {
+   "name": "agile retro",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
    "name": "Facebook",
    "kind": "organization",
    "mentions": 6
-  },
-  {
-   "name": "hooks",
-   "kind": "technology",
-   "mentions": 3
   },
   {
    "name": "WalMart Labs",
@@ -142,6 +127,11 @@
    "name": "G2i",
    "kind": "organization",
    "mentions": 9
+  },
+  {
+   "name": "hooks",
+   "kind": "technology",
+   "mentions": 3
   }
  ],
  "topicsRefused": [
@@ -149,9 +139,13 @@
    "name": "engineering management",
    "kind": "concept",
    "why": "not said in the episode"
+  },
+  {
+   "name": "hostile teams",
+   "kind": "concept",
+   "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T19:27:26.297Z"
+ "summary": "Jamison Dance thinks the hardest problems in software are not technical. He and chantastic discuss hostile teams, psychological safety, retros and engineering values, and his path from a CS degree to manager at WalMart Labs. He shares why React Rally is single track, how lunch gift cards build friendships, and how he came to help run React Conf for Facebook.",
+ "createdAt": "2026-12-02T08:08:51.566Z"
 }

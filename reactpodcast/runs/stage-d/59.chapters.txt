@@ -1,10 +1,8 @@
 00:00:00 Intro and G2i sponsor
 00:06:43 Paths into programming
 00:12:57 From developer to manager
-00:18:48 Hostile teams
-00:26:35 Psychological safety
+00:18:48 Hostile teams and psychological safety
 00:29:39 Starting React Rally
-00:37:11 React Rally goals for 2019
-00:39:50 Helping with React Conf
+00:38:02 Improving React Rally for 2019
 00:44:39 Advice for first-time attendees
-00:46:50 Intro music and sign-off
+00:48:05 Sign-off
