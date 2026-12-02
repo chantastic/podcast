@@ -3,21 +3,21 @@
  "slug": "79",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "292577a074c4adf5738f240d4e9c24789ab0bf434d1d5232120086880c4efc3d",
- "prompt": "d4",
+ "key": "1e554e077d06cbc3401b732ba571e079662810ebb07a87ba15c169bfb504f677",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 231,
  "estimate": {
-  "inputTokens": 17227,
+  "inputTokens": 17354,
   "outputTokens": 1000,
-  "usd": 0.0889
+  "usd": 0.0894
  },
  "usage": {
-  "input": 22022,
-  "output": 755,
+  "input": 22176,
+  "output": 706,
   "cacheRead": 0
  },
- "costUsd": 0.1032,
+ "costUsd": 0.1028,
  "chapters": [
   {
    "start_ms": 0,
@@ -35,11 +35,6 @@
    "title": "How Render ATL was born"
   },
   {
-   "start_ms": 991654,
-   "line": 69,
-   "title": "Including all the food"
-  },
-  {
    "start_ms": 1173493,
    "line": 83,
    "title": "Experiencing Atlanta and the South"
@@ -47,66 +42,56 @@
   {
    "start_ms": 1340570,
    "line": 89,
-   "title": "Speakers and Sophie Alpert"
+   "title": "Speakers and landing Sophie Alpert"
   },
   {
    "start_ms": 1675550,
    "line": 111,
-   "title": "Dual tracks and AI bias"
-  },
-  {
-   "start_ms": 1953300,
-   "line": 132,
-   "title": "Culture instead of diversity"
+   "title": "Culture and engineering tracks"
   },
   {
    "start_ms": 2204190,
    "line": 153,
-   "title": "Justin's daily schedule"
+   "title": "The 4 AM daily schedule"
   },
   {
    "start_ms": 2490040,
    "line": 177,
-   "title": "Shoutouts"
+   "title": "Shoutouts to the team"
   },
   {
    "start_ms": 2762260,
    "line": 191,
-   "title": "Pitch and after party"
+   "title": "After party and Spread the Culture pass"
   },
   {
-   "start_ms": 2895450,
-   "line": 199,
-   "title": "Supporting the conference"
+   "start_ms": 3102115,
+   "line": 212,
+   "title": "Hack Sultan and Thug Debugger"
   },
   {
-   "start_ms": 3106050,
-   "line": 213,
-   "title": "Hack Sultan and wrap-up"
+   "start_ms": 3344320,
+   "line": 228,
+   "title": "Outro"
   }
  ],
  "chaptersRefused": [
   {
    "line": 3,
-   "title": "Justin's background and Mailchimp",
+   "title": "Justin's path to Mailchimp",
    "why": "starts under 120s after the chapter before it"
   }
  ],
  "topics": [
   {
    "name": "Render ATL",
-   "kind": "work",
+   "kind": "organization",
    "mentions": 9
   },
   {
    "name": "Justin E. Samuels",
    "kind": "person",
    "mentions": 2
-  },
-  {
-   "name": "Atlanta",
-   "kind": "concept",
-   "mentions": 4
   },
   {
    "name": "Mailchimp",
@@ -124,9 +109,9 @@
    "mentions": 3
   },
   {
-   "name": "AI bias",
-   "kind": "concept",
-   "mentions": 1
+   "name": "MagnoliaJS",
+   "kind": "organization",
+   "mentions": 2
   },
   {
    "name": "Sophie Alpert",
@@ -134,14 +119,19 @@
    "mentions": 2
   },
   {
-   "name": "MagnoliaJS",
-   "kind": "work",
-   "mentions": 2
+   "name": "culture",
+   "kind": "concept",
+   "mentions": 19
   },
   {
-   "name": "Ken",
-   "kind": "person",
-   "mentions": 9
+   "name": "AI bias",
+   "kind": "concept",
+   "mentions": 1
+  },
+  {
+   "name": "Atlanta",
+   "kind": "concept",
+   "mentions": 4
   },
   {
    "name": "Spread the Culture pass",
@@ -166,12 +156,11 @@
  ],
  "topicsRefused": [
   {
-   "name": "culture versus diversity",
+   "name": "debugging",
    "kind": "concept",
    "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T18:44:39.059Z"
+ "summary": "Justin E. Samuels is building Render ATL, the first major React conference in the South, born from a conversation with Ken at MagnoliaJS. He shares how he landed Sophie Alpert, why the second track covers culture and AI bias instead of diversity, and his 4 AM daily schedule. You also get his take on going from senior to principal engineer: you have nothing but time.",
+ "createdAt": "2026-12-02T08:34:28.583Z"
 }
