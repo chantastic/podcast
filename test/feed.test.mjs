@@ -242,3 +242,14 @@ test('channel declares podcast:medium podcast and the show artwork as podcast:im
   assert.ok(channel.includes('<podcast:image href="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" width="3000" height="3000"/>'));
   assert.ok(channel.includes('<itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg"/>'));
 });
+
+test('every item carries podcast:episode equal to its itunes:episode, once', () => {
+  const items = [...buildFeed(show, env, eps).matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]);
+  assert.equal(items.length, eps.length);
+  for (const it of items) {
+    const n = (it.match(/<itunes:episode>(\d+)<\/itunes:episode>/) || [])[1];
+    assert.ok(n);
+    assert.equal((it.match(/<podcast:episode>/g) || []).length, 1, `episode ${n}`);
+    assert.ok(it.includes(`<podcast:episode>${n}</podcast:episode>`), `episode ${n}`);
+  }
+});

@@ -349,6 +349,8 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
     L.push(`      <itunes:explicit>${explicitValue(e.explicit)}</itunes:explicit>`);
     L.push(`      <itunes:episodeType>${esc(e.episodeType)}</itunes:episodeType>`);
     L.push(`      <itunes:episode>${e.number}</itunes:episode>`);
+    // Podcasting 2.0 episode number, alongside itunes:episode.
+    if (Number.isInteger(e.number)) L.push(`      <podcast:episode>${e.number}</podcast:episode>`);
     // VTT/SRT only, and only for episodes with timed transcripts. No text/html tag and no page/anchor URL.
     if (e.transcriptVttKey) {
       const vtt = mediaUrl(env, transcriptMediaKey(show, e.slug, 'vtt'));

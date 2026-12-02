@@ -8,7 +8,7 @@
     <copyright>All rights reserved</copyright>
     <language>en-us</language>
     <pubDate>Thu, 17 Dec 2020 13:00:00 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 16:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:01:07 +0000</lastBuildDate>
     <generator>podcast-host</generator>
     <image>
       <url>https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg</url>
@@ -72,6 +72,7 @@ Cassidy Williams opens up about her grand visions for 2020, the challenges she e
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>123</itunes:episode>
+      <podcast:episode>123</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/cassidy-williams" img="https://chantastic.fm/media/reactpodcast/people/cassidy-williams.jpg">Cassidy Williams</podcast:person>
     </item>
@@ -113,6 +114,7 @@ TJ VanToll shares his experiences with these challenges moving the DevReach conf
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>122</itunes:episode>
+      <podcast:episode>122</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/tj-vantoll" img="https://chantastic.fm/media/reactpodcast/people/tj-vantoll.jpg">TJ VanToll</podcast:person>
     </item>
@@ -156,6 +158,7 @@ At this year's NextJS conf, Vercel announced killer new performance features tha
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>121</itunes:episode>
+      <podcast:episode>121</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/tim-neutkens" img="https://chantastic.fm/media/reactpodcast/people/tim-neutkens.jpg">Tim Neutkens</podcast:person>
     </item>
@@ -223,6 +226,7 @@ He shares what he's doing at ui.dev to help new developers get a foothold in mod
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>120</itunes:episode>
+      <podcast:episode>120</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/tyler-mcginnis" img="https://chantastic.fm/media/reactpodcast/people/tyler-mcginnis.jpg">Tyler McGinnis</podcast:person>
     </item>
@@ -266,6 +270,7 @@ He shares what he's learned from other open source projects and vibrant communit
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>119</itunes:episode>
+      <podcast:episode>119</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/henry-zhu" img="https://chantastic.fm/media/reactpodcast/people/henry-zhu.jpg">Henry Zhu</podcast:person>
     </item>
@@ -309,6 +314,7 @@ She shows us how to save ourselves from the &quot;apropcalypse&quot; by…</itun
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>118</itunes:episode>
+      <podcast:episode>118</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jenn-creighton" img="https://chantastic.fm/media/reactpodcast/people/jenn-creighton.jpg">Jenn Creighton</podcast:person>
     </item>
@@ -360,6 +366,7 @@ Tom is a co-founder of GitHub, creator of Jekyll (the OG static site…</itunes:
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>117</itunes:episode>
+      <podcast:episode>117</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/tom-preston-werner" img="https://chantastic.fm/media/reactpodcast/people/tom-preston-werner.jpg">Tom Preston-Werner</podcast:person>
     </item>
@@ -409,6 +416,7 @@ In this episode Marcy illuminates the value of accessibility on the web, her fav
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>116</itunes:episode>
+      <podcast:episode>116</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/marcy-sutton" img="https://chantastic.fm/media/reactpodcast/people/marcy-sutton.jpg">Marcy Sutton</podcast:person>
     </item>
@@ -454,6 +462,7 @@ He shares some insights about how Facebook organizes around features…</itunes:
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>115</itunes:episode>
+      <podcast:episode>115</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/eli-white" img="https://chantastic.fm/media/reactpodcast/people/eli-white.jpg">Eli White</podcast:person>
     </item>
@@ -508,6 +517,7 @@ His book shines a spotlight on career patterns and practices that many had to le
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>114</itunes:episode>
+      <podcast:episode>114</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/shawn-wang" img="https://chantastic.fm/media/reactpodcast/people/shawn-wang.jpg">swyx</podcast:person>
     </item>
@@ -562,6 +572,7 @@ If you play Destiny, you've surely used this…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>113</itunes:episode>
+      <podcast:episode>113</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/rick-casey" img="https://chantastic.fm/media/reactpodcast/people/rick-casey.jpg">Rick Casey</podcast:person>
     </item>
@@ -620,6 +631,7 @@ When you finish this episode and think…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>112</itunes:episode>
+      <podcast:episode>112</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kent-c-dodds" img="https://chantastic.fm/media/reactpodcast/people/kent-c-dodds.jpg">Kent C. Dodds</podcast:person>
     </item>
@@ -665,6 +677,7 @@ Chris shares all the great things happening on Party Corgi Network — a communi
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>111</itunes:episode>
+      <podcast:episode>111</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/chris-biscardi" img="https://chantastic.fm/media/reactpodcast/people/chris-biscardi.jpg">Chris Biscardi</podcast:person>
     </item>
@@ -710,6 +723,7 @@ They discuss the virtues of full stack frameworks, common…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>110</itunes:episode>
+      <podcast:episode>110</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sam-selikoff" img="https://chantastic.fm/media/reactpodcast/people/sam-selikoff.jpg">Sam Selikoff</podcast:person>
     </item>
@@ -764,6 +778,7 @@ Then we take a 180 degree turn to talk about machine learning and…</itunes:sub
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>109</itunes:episode>
+      <podcast:episode>109</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/gant-laborde" img="https://chantastic.fm/media/reactpodcast/people/gant-laborde.jpg">Gant Laborde</podcast:person>
     </item>
@@ -807,6 +822,7 @@ Vaidehi is a hero of mine and I'm delighted to share this conversation. We talk 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>108</itunes:episode>
+      <podcast:episode>108</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/vaidehi-joshi" img="https://chantastic.fm/media/reactpodcast/people/vaidehi-joshi.jpg">Vaidehi Joshi</podcast:person>
     </item>
@@ -848,6 +864,7 @@ At the end of our chat she cracks open my mind with…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>107</itunes:episode>
+      <podcast:episode>107</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sara-vieira" img="https://chantastic.fm/media/reactpodcast/people/sara-vieira.jpg">Sara Vieira</podcast:person>
     </item>
@@ -887,6 +904,7 @@ We talk about the history of database ORMs (object-relational mappers), the prod
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>106</itunes:episode>
+      <podcast:episode>106</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/nikolas-burk" img="https://chantastic.fm/media/reactpodcast/people/nikolas-burk.jpg">Nikolas Burk</podcast:person>
     </item>
@@ -930,6 +948,7 @@ We discuss Storybook's history, it's relationship…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>105</itunes:episode>
+      <podcast:episode>105</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/tom-coleman" img="https://chantastic.fm/media/reactpodcast/people/tom-coleman.jpg">Tom Coleman</podcast:person>
     </item>
@@ -973,6 +992,7 @@ He and chantastic talk about the difference between associative and categorical 
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>104</itunes:episode>
+      <podcast:episode>104</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jani-evakallio" img="https://chantastic.fm/media/reactpodcast/people/jani-evakallio.jpg">Jani Eväkallio</podcast:person>
     </item>
@@ -1022,6 +1042,7 @@ She tells how her platform, Black Tech Pipeline, is…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>103</itunes:episode>
+      <podcast:episode>103</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/pariss-athena" img="https://chantastic.fm/media/reactpodcast/people/pariss-athena.jpg">Pariss Athena</podcast:person>
     </item>
@@ -1065,6 +1086,7 @@ We talk about how Learning React has changed over the years, the patterns and pr
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>102</itunes:episode>
+      <podcast:episode>102</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/eve-porcello" img="https://chantastic.fm/media/reactpodcast/people/eve-porcello.jpg">Eve Porcello</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/alex-banks" img="https://chantastic.fm/media/reactpodcast/people/alex-banks.jpg">Alex Banks</podcast:person>
@@ -1103,6 +1125,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>101</itunes:episode>
+      <podcast:episode>101</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/chris-sev">Chris Sev</podcast:person>
     </item>
@@ -1140,6 +1163,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>100</itunes:episode>
+      <podcast:episode>100</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/ryan-florence" img="https://chantastic.fm/media/reactpodcast/people/ryan-florence.jpg">Ryan Florence</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
@@ -1184,6 +1208,7 @@ This week, they dive into the technical challenges of building a React framework
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>99</itunes:episode>
+      <podcast:episode>99</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/ryan-florence" img="https://chantastic.fm/media/reactpodcast/people/ryan-florence.jpg">Ryan Florence</podcast:person>
@@ -1222,6 +1247,7 @@ Joel and chantastic talk about doing the work, the overrated role of passion, th
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>98</itunes:episode>
+      <podcast:episode>98</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/joel-hooks" img="https://chantastic.fm/media/reactpodcast/people/joel-hooks.jpg">Joel Hooks</podcast:person>
     </item>
@@ -1261,6 +1287,7 @@ Tomasz and chantastic talk serverless, end-to-end testing with cypress, and the 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>97</itunes:episode>
+      <podcast:episode>97</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/tomasz-lakomy" img="https://chantastic.fm/media/reactpodcast/people/tomasz-lakomy.jpg">Tomasz Łakomy</podcast:person>
     </item>
@@ -1304,6 +1331,7 @@ He’s the one who asked us to give React just 5 minutes, to reconsider our esta
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>96</itunes:episode>
+      <podcast:episode>96</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/pete-hunt" img="https://chantastic.fm/media/reactpodcast/people/pete-hunt.jpg">Pete Hunt</podcast:person>
     </item>
@@ -1343,6 +1371,7 @@ We talk about the importance of sleep for learning, the joy of graduating from e
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>95</itunes:episode>
+      <podcast:episode>95</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/dave-geddes" img="https://chantastic.fm/media/reactpodcast/people/dave-geddes.jpg">Dave Geddes</podcast:person>
     </item>
@@ -1382,6 +1411,7 @@ We talk about full-stack correction for FLIP animations, the virtuous relationsh
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>94</itunes:episode>
+      <podcast:episode>94</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/matt-perry" img="https://chantastic.fm/media/reactpodcast/people/matt-perry.jpg">Matt Perry</podcast:person>
     </item>
@@ -1421,6 +1451,7 @@ We talk about his meetup Reactadelphia, tips for finding the best Code Bootcamps
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>93</itunes:episode>
+      <podcast:episode>93</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/domitrius-clark" img="https://chantastic.fm/media/reactpodcast/people/domitrius-clark.jpg">Domitrius Clark</podcast:person>
     </item>
@@ -1460,6 +1491,7 @@ They talk about separation of logic with statecharts, the cascading complexity o
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>92</itunes:episode>
+      <podcast:episode>92</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/chance-strickland" img="https://chantastic.fm/media/reactpodcast/people/chance-strickland.jpg">Chance Strickland</podcast:person>
     </item>
@@ -1501,6 +1533,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>91</itunes:episode>
+      <podcast:episode>91</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/dominic-nguyen" img="https://chantastic.fm/media/reactpodcast/people/dominic-nguyen.jpg">Dominic Nguyen</podcast:person>
     </item>
@@ -1548,6 +1581,7 @@ Thanks Max for…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>90</itunes:episode>
+      <podcast:episode>90</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/max-stoiber" img="https://chantastic.fm/media/reactpodcast/people/max-stoiber.jpg">Max Stoiber</podcast:person>
     </item>
@@ -1583,6 +1617,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>89</itunes:episode>
+      <podcast:episode>89</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/laurie-barth" img="https://chantastic.fm/media/reactpodcast/people/laurie-barth.jpg">Laurie Barth</podcast:person>
     </item>
@@ -1626,6 +1661,7 @@ He shares a look into what it took to make Refactoring UI and Tailwind CSS smash
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>88</itunes:episode>
+      <podcast:episode>88</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/adam-wathan" img="https://chantastic.fm/media/reactpodcast/people/adam-wathan.jpg">Adam Wathan</podcast:person>
     </item>
@@ -1665,6 +1701,7 @@ We talk about the future of JavaScript meta frameworks, a return to Rails, serve
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>87</itunes:episode>
+      <podcast:episode>87</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/chris-biscardi" img="https://chantastic.fm/media/reactpodcast/people/chris-biscardi.jpg">Chris Biscardi</podcast:person>
     </item>
@@ -1698,6 +1735,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>86</itunes:episode>
+      <podcast:episode>86</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/maggie-appleton" img="https://chantastic.fm/media/reactpodcast/people/maggie-appleton.jpg">Maggie Appleton</podcast:person>
     </item>
@@ -1731,6 +1769,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>85</itunes:episode>
+      <podcast:episode>85</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
     </item>
@@ -1762,6 +1801,7 @@ Max is the creator of react-boilerploit and the co-creator of styled-components 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>84</itunes:episode>
+      <podcast:episode>84</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/max-stoiber" img="https://chantastic.fm/media/reactpodcast/people/max-stoiber.jpg">Max Stoiber</podcast:person>
     </item>
@@ -1812,6 +1852,7 @@ You…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>83</itunes:episode>
+      <podcast:episode>83</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/david-khourshid" img="https://chantastic.fm/media/reactpodcast/people/david-khourshid.jpg">David Khourshid</podcast:person>
     </item>
@@ -1855,6 +1896,7 @@ Reactathon is a top React…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>82</itunes:episode>
+      <podcast:episode>82</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/becca-bailey" img="https://chantastic.fm/media/reactpodcast/people/becca-bailey.jpg">Becca Bailey</podcast:person>
     </item>
@@ -1901,6 +1943,7 @@ You can hear more from Evan on the topic of using…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>81</itunes:episode>
+      <podcast:episode>81</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/evan-bacon" img="https://chantastic.fm/media/reactpodcast/people/evan-bacon.jpg">Evan Bacon</podcast:person>
     </item>
@@ -1947,6 +1990,7 @@ You can hear more from Daria on this topic of developing considerate…</itunes:
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>80</itunes:episode>
+      <podcast:episode>80</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/daria-caraway" img="https://chantastic.fm/media/reactpodcast/people/daria-caraway.jpg">Daria Caraway</podcast:person>
     </item>
@@ -1992,6 +2036,7 @@ Render(ATL) is a new conference in Atlanta that promises to introduce React deve
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>79</itunes:episode>
+      <podcast:episode>79</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/justin-e-samuels" img="https://chantastic.fm/media/reactpodcast/people/justin-e-samuels.jpg">Justin E. Samuels</podcast:person>
     </item>
@@ -2076,6 +2121,7 @@ I was…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>78</itunes:episode>
+      <podcast:episode>78</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/norma-miller">Norma Miller</podcast:person>
     </item>
@@ -2124,6 +2170,7 @@ And connects the dots between PHP and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>77</itunes:episode>
+      <podcast:episode>77</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/lee-byron" img="https://chantastic.fm/media/reactpodcast/people/lee-byron.jpg">Lee Byron</podcast:person>
     </item>
@@ -2167,6 +2214,7 @@ We talk about her journey to React, the Woman at the Heart of React zine (from�
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>76</itunes:episode>
+      <podcast:episode>76</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/rachel-nabors" img="https://chantastic.fm/media/reactpodcast/people/rachel-nabors.jpg">Rachel Nabors</podcast:person>
     </item>
@@ -2214,6 +2262,7 @@ React is a complicated project. It's open source but lead by facebook. That's a 
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>75</itunes:episode>
+      <podcast:episode>75</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sunil-pai" img="https://chantastic.fm/media/reactpodcast/people/sunil-pai.jpg">Sunil Pai</podcast:person>
     </item>
@@ -2249,6 +2298,7 @@ React is a complicated project. It's open source but lead by facebook. That's a 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>74</itunes:episode>
+      <podcast:episode>74</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
     </item>
     <item>
@@ -2303,6 +2353,7 @@ And new React Dev Tools features to help you profile, suspend component trees, a
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>73</itunes:episode>
+      <podcast:episode>73</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/brian-vaughn" img="https://chantastic.fm/media/reactpodcast/people/brian-vaughn.jpg">Brian Vaughn</podcast:person>
     </item>
@@ -2346,6 +2397,7 @@ We discuss what we think is wrong with the culture…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>72</itunes:episode>
+      <podcast:episode>72</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kitze" img="https://chantastic.fm/media/reactpodcast/people/kitze.jpg">Kitze</podcast:person>
     </item>
@@ -2413,6 +2465,7 @@ He's here for our 2nd of 6 React Conf 2019…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>71</itunes:episode>
+      <podcast:episode>71</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/joe-savona" img="https://chantastic.fm/media/reactpodcast/people/joe-savona.jpg">Joe Savona</podcast:person>
     </item>
@@ -2464,6 +2517,7 @@ He's a core team member who cut his React teeth on the fiber re-write and he's b
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>70</itunes:episode>
+      <podcast:episode>70</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/andrew-clark" img="https://chantastic.fm/media/reactpodcast/people/andrew-clark.jpg">Andrew Clark</podcast:person>
     </item>
@@ -2518,6 +2572,7 @@ So — in anticipation and excitement — I asked friend of the show, Swyx, to j
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>69</itunes:episode>
+      <podcast:episode>69</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/shawn-wang" img="https://chantastic.fm/media/reactpodcast/people/shawn-wang.jpg">swyx</podcast:person>
     </item>
@@ -2576,6 +2631,7 @@ And It's a real treat to chat with someone who shares my affinity for CSS and a 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>68</itunes:episode>
+      <podcast:episode>68</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/lara-schenck" img="https://chantastic.fm/media/reactpodcast/people/lara-schenck.jpg">Lara Schenck</podcast:person>
     </item>
@@ -2629,6 +2685,7 @@ How does he do all…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>67</itunes:episode>
+      <podcast:episode>67</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/swizec-teller" img="https://chantastic.fm/media/reactpodcast/people/swizec-teller.jpg">Swizec Teller</podcast:person>
     </item>
@@ -2704,6 +2761,7 @@ How do you…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>66</itunes:episode>
+      <podcast:episode>66</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jonathan-cutrell" img="https://chantastic.fm/media/reactpodcast/people/jonathan-cutrell.jpg">Jonathan Cutrell</podcast:person>
     </item>
@@ -2766,6 +2824,7 @@ So this is part one of a…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>65</itunes:episode>
+      <podcast:episode>65</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jonathan-cutrell" img="https://chantastic.fm/media/reactpodcast/people/jonathan-cutrell.jpg">Jonathan Cutrell</podcast:person>
     </item>
@@ -2815,6 +2874,7 @@ Elm vs React, TypeScript vs JavaScript, product vs development, and even VS Code
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>64</itunes:episode>
+      <podcast:episode>64</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/chris-toomey" img="https://chantastic.fm/media/reactpodcast/people/chris-toomey.jpg">Chris Toomey</podcast:person>
     </item>
@@ -2898,6 +2958,7 @@ you are…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>63</itunes:episode>
+      <podcast:episode>63</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/val-geisler" img="https://chantastic.fm/media/reactpodcast/people/val-geisler.jpg">Val Geisler</podcast:person>
     </item>
@@ -2951,6 +3012,7 @@ So we talk about what Gatsby Themes are, why they promise to bring a new wave of
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>62</itunes:episode>
+      <podcast:episode>62</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/chris-biscardi" img="https://chantastic.fm/media/reactpodcast/people/chris-biscardi.jpg">Chris Biscardi</podcast:person>
     </item>
@@ -3001,6 +3063,7 @@ He tells us what package registries are and why GitHub is uniquely suited to tak
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>61</itunes:episode>
+      <podcast:episode>61</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/phani-raju" img="https://chantastic.fm/media/reactpodcast/people/phani-raju.jpg">Phani Raju</podcast:person>
     </item>
@@ -3044,6 +3107,7 @@ We talk about learning React without the buzzwords, his new router — Navi — 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>60</itunes:episode>
+      <podcast:episode>60</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/james-k-nelson" img="https://chantastic.fm/media/reactpodcast/people/james-k-nelson.jpg">James K Nelson</podcast:person>
     </item>
@@ -3095,6 +3159,7 @@ Jamison…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>59</itunes:episode>
+      <podcast:episode>59</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jamison-dance" img="https://chantastic.fm/media/reactpodcast/people/jamison-dance.jpg">Jamison Dance</podcast:person>
     </item>
@@ -3146,6 +3211,7 @@ We talk about comedy and code and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>58</itunes:episode>
+      <podcast:episode>58</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/eve-porcello" img="https://chantastic.fm/media/reactpodcast/people/eve-porcello.jpg">Eve Porcello</podcast:person>
     </item>
@@ -3189,6 +3255,7 @@ And how to get a &quot;yes&quot; from someone you'd like to…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>57</itunes:episode>
+      <podcast:episode>57</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/emma-bostian">Emma Bostian</podcast:person>
     </item>
@@ -3234,6 +3301,7 @@ We talk about the library's origin, its future, and how to create lasting beauty
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>56</itunes:episode>
+      <podcast:episode>56</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/paul-henschel" img="https://chantastic.fm/media/reactpodcast/people/paul-henschel.jpg">Paul Henschel</podcast:person>
     </item>
@@ -3278,6 +3346,7 @@ Along the way the talk open source maintenance and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>55</itunes:episode>
+      <podcast:episode>55</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/erik-rasmussen" img="https://chantastic.fm/media/reactpodcast/people/erik-rasmussen.jpg">Erik Rasmussen</podcast:person>
     </item>
@@ -3325,6 +3394,7 @@ Aaron is the co-founder and chief accessibility engineer at Accessible360 — wh
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>54</itunes:episode>
+      <podcast:episode>54</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/aaron-cannon">Aaron Cannon</podcast:person>
     </item>
@@ -3422,6 +3492,7 @@ We want…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>53</itunes:episode>
+      <podcast:episode>53</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/tim-neutkens" img="https://chantastic.fm/media/reactpodcast/people/tim-neutkens.jpg">Tim Neutkens</podcast:person>
     </item>
@@ -3503,6 +3574,7 @@ Today, Sophia Shoemaker sits…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>52</itunes:episode>
+      <podcast:episode>52</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sophia-shoemaker" img="https://chantastic.fm/media/reactpodcast/people/sophia-shoemaker.jpg">Sophia Shoemaker</podcast:person>
     </item>
@@ -3578,6 +3650,7 @@ Maybe you're whip smart and you've got the theory on lock but the resulting…</
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>51</itunes:episode>
+      <podcast:episode>51</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/michel-weststrate" img="https://chantastic.fm/media/reactpodcast/people/michel-weststrate.jpg">Michel Weststrate</podcast:person>
     </item>
@@ -3613,6 +3686,7 @@ They discuss podcasting, building a community you can trust, shower new develope
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>50</itunes:episode>
+      <podcast:episode>50</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/saron-yitbarek" img="https://chantastic.fm/media/reactpodcast/people/saron-yitbarek.jpg">Saron Yitbarek</podcast:person>
     </item>
@@ -3654,6 +3728,7 @@ Chantastic asks him about break dancing, YouTube as…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>49</itunes:episode>
+      <podcast:episode>49</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/scott-tolinski" img="https://chantastic.fm/media/reactpodcast/people/scott-tolinski.jpg">Scott Tolinski</podcast:person>
     </item>
@@ -3697,6 +3772,7 @@ Chantastic asks about his 6 year tenure at GitHub, the inspiration behind his pr
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>48</itunes:episode>
+      <podcast:episode>48</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jon-rohan" img="https://chantastic.fm/media/reactpodcast/people/jon-rohan.jpg">Jon Rohan</podcast:person>
     </item>
@@ -3740,6 +3816,7 @@ Chantastic asks about the approach Kent took while developing his career PayPal,
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>47</itunes:episode>
+      <podcast:episode>47</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kent-c-dodds" img="https://chantastic.fm/media/reactpodcast/people/kent-c-dodds.jpg">Kent C. Dodds</podcast:person>
     </item>
@@ -3787,6 +3864,7 @@ Chantastic asks about his experience creating…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>46</itunes:episode>
+      <podcast:episode>46</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/houssein-djirdeh" img="https://chantastic.fm/media/reactpodcast/people/houssein-djirdeh.jpg">Houssein Djirdeh</podcast:person>
     </item>
@@ -3840,6 +3918,7 @@ Chantastic asks about…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>45</itunes:episode>
+      <podcast:episode>45</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
     </item>
@@ -3896,6 +3975,7 @@ Chantastic asks about Amplify and AppSync, where they fit into AWS offerings, wh
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>44</itunes:episode>
+      <podcast:episode>44</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/nader-dabit" img="https://chantastic.fm/media/reactpodcast/people/nader-dabit.jpg">Nader Dabit</podcast:person>
     </item>
@@ -3945,6 +4025,7 @@ Chantastic asks about Jamon's start in programming and entrepreneurship, why con
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>43</itunes:episode>
+      <podcast:episode>43</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jamon-holmgren" img="https://chantastic.fm/media/reactpodcast/people/jamon-holmgren.jpg">Jamon Holmgren</podcast:person>
     </item>
@@ -3992,6 +4073,7 @@ Chantastic asks her about succeeding against mental illness…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>42</itunes:episode>
+      <podcast:episode>42</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sara-vieira" img="https://chantastic.fm/media/reactpodcast/people/sara-vieira.jpg">Sara Vieira</podcast:person>
     </item>
@@ -4042,6 +4124,7 @@ There he uses TypeScript every day to keep code sturdy and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>41</itunes:episode>
+      <podcast:episode>41</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jared-palmer" img="https://chantastic.fm/media/reactpodcast/people/jared-palmer.jpg">Jared Palmer</podcast:person>
     </item>
@@ -4085,6 +4168,7 @@ Chantastic asks about building a startup on a plane, maximizing side hustle…</
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>40</itunes:episode>
+      <podcast:episode>40</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/cassidy-williams" img="https://chantastic.fm/media/reactpodcast/people/cassidy-williams.jpg">Cassidy Williams</podcast:person>
     </item>
@@ -4131,6 +4215,7 @@ They discuss the…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>39</itunes:episode>
+      <podcast:episode>39</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kyle-shevlin" img="https://chantastic.fm/media/reactpodcast/people/kyle-shevlin.jpg">Kyle Shevlin</podcast:person>
     </item>
@@ -4174,6 +4259,7 @@ Chantastic asks Kyle about his experience breaking into web development, how he 
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>38</itunes:episode>
+      <podcast:episode>38</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kyle-shevlin" img="https://chantastic.fm/media/reactpodcast/people/kyle-shevlin.jpg">Kyle Shevlin</podcast:person>
     </item>
@@ -4218,6 +4304,7 @@ Chantastic asks Brian about the new profiler tools he's been…</itunes:subtitle
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>37</itunes:episode>
+      <podcast:episode>37</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/brian-vaughn" img="https://chantastic.fm/media/reactpodcast/people/brian-vaughn.jpg">Brian Vaughn</podcast:person>
     </item>
@@ -4262,6 +4349,7 @@ Shawn is a voracious learner and loves to share what he's learning and believes 
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>36</itunes:episode>
+      <podcast:episode>36</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/shawn-wang" img="https://chantastic.fm/media/reactpodcast/people/shawn-wang.jpg">swyx</podcast:person>
     </item>
@@ -4290,6 +4378,7 @@ Host: chantastic</p>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>35</itunes:episode>
+      <podcast:episode>35</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/matt-perry" img="https://chantastic.fm/media/reactpodcast/people/matt-perry.jpg">Matt Perry</podcast:person>
     </item>
@@ -4318,6 +4407,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>34</itunes:episode>
+      <podcast:episode>34</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jen-luker" img="https://chantastic.fm/media/reactpodcast/people/jen-luker.jpg">Jen Luker</podcast:person>
     </item>
@@ -4346,6 +4436,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>33</itunes:episode>
+      <podcast:episode>33</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/laurie-voss" img="https://chantastic.fm/media/reactpodcast/people/laurie-voss.jpg">Laurie Voss</podcast:person>
     </item>
@@ -4374,6 +4465,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>32</itunes:episode>
+      <podcast:episode>32</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/vincent-riemer" img="https://chantastic.fm/media/reactpodcast/people/vincent-riemer.jpg">Vincent Riemer</podcast:person>
     </item>
@@ -4408,6 +4500,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>31</itunes:episode>
+      <podcast:episode>31</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/ryan-florence" img="https://chantastic.fm/media/reactpodcast/people/ryan-florence.jpg">Ryan Florence</podcast:person>
     </item>
@@ -4446,6 +4539,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>30</itunes:episode>
+      <podcast:episode>30</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/christina-holland" img="https://chantastic.fm/media/reactpodcast/people/christina-holland.jpg">Christina Holland</podcast:person>
     </item>
@@ -4480,6 +4574,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>29</itunes:episode>
+      <podcast:episode>29</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jared-palmer" img="https://chantastic.fm/media/reactpodcast/people/jared-palmer.jpg">Jared Palmer</podcast:person>
     </item>
@@ -4508,6 +4603,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>28</itunes:episode>
+      <podcast:episode>28</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jason-lengstorf" img="https://chantastic.fm/media/reactpodcast/people/jason-lengstorf.jpg">Jason Lengstorf</podcast:person>
     </item>
@@ -4536,6 +4632,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>27</itunes:episode>
+      <podcast:episode>27</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sebastian-markbage" img="https://chantastic.fm/media/reactpodcast/people/sebastian-markbage.jpg">Sebastian Markbåge</podcast:person>
@@ -4569,6 +4666,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>26</itunes:episode>
+      <podcast:episode>26</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/brad-frost" img="https://chantastic.fm/media/reactpodcast/people/brad-frost.jpg">Brad Frost</podcast:person>
     </item>
@@ -4608,6 +4706,7 @@ They talk Rails, Lerna, monorepos, Figma…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>25</itunes:episode>
+      <podcast:episode>25</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/diana-mounter" img="https://chantastic.fm/media/reactpodcast/people/diana-mounter.jpg">Diana Mounter</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/emily-plummer" img="https://chantastic.fm/media/reactpodcast/people/emily-plummer.jpg">Emily Plummer</podcast:person>
@@ -4637,6 +4736,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>24</itunes:episode>
+      <podcast:episode>24</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/burke-holland" img="https://chantastic.fm/media/reactpodcast/people/burke-holland.jpg">Burke Holland</podcast:person>
     </item>
@@ -4665,6 +4765,7 @@ Host: chantastic</p>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>23</itunes:episode>
+      <podcast:episode>23</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sunil-pai" img="https://chantastic.fm/media/reactpodcast/people/sunil-pai.jpg">Sunil Pai</podcast:person>
     </item>
@@ -4693,6 +4794,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>22</itunes:episode>
+      <podcast:episode>22</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/ryan-florence" img="https://chantastic.fm/media/reactpodcast/people/ryan-florence.jpg">Ryan Florence</podcast:person>
     </item>
@@ -4721,6 +4823,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>21</itunes:episode>
+      <podcast:episode>21</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kent-c-dodds" img="https://chantastic.fm/media/reactpodcast/people/kent-c-dodds.jpg">Kent C. Dodds</podcast:person>
     </item>
@@ -4749,6 +4852,7 @@ Host: chantastic</p>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>20</itunes:episode>
+      <podcast:episode>20</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/devon-lindsey" img="https://chantastic.fm/media/reactpodcast/people/devon-lindsey.jpg">Devon Lindsey</podcast:person>
     </item>
@@ -4777,6 +4881,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>19</itunes:episode>
+      <podcast:episode>19</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
     </item>
@@ -4805,6 +4910,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>18</itunes:episode>
+      <podcast:episode>18</podcast:episode>
       <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/18.vtt" type="text/vtt"/>
       <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/18.srt" type="application/x-subrip"/>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
@@ -4837,6 +4943,7 @@ Host: chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>17</itunes:episode>
+      <podcast:episode>17</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/alex-reardon" img="https://chantastic.fm/media/reactpodcast/people/alex-reardon.jpg">Alex Reardon</podcast:person>
     </item>
@@ -4865,6 +4972,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>16</itunes:episode>
+      <podcast:episode>16</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/ken-wheeler" img="https://chantastic.fm/media/reactpodcast/people/ken-wheeler.jpg">Ken Wheeler</podcast:person>
@@ -4894,6 +5002,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>15</itunes:episode>
+      <podcast:episode>15</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/shirley-wu" img="https://chantastic.fm/media/reactpodcast/people/shirley-wu.jpg">Shirley Wu</podcast:person>
@@ -4923,6 +5032,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>14</itunes:episode>
+      <podcast:episode>14</podcast:episode>
       <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/14.vtt" type="text/vtt"/>
       <podcast:transcript url="https://chantastic.fm/media/reactpodcast/transcripts/14.srt" type="application/x-subrip"/>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
@@ -4954,6 +5064,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>13</itunes:episode>
+      <podcast:episode>13</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kurt-kemple" img="https://chantastic.fm/media/reactpodcast/people/kurt-kemple.jpg">Kurt Kemple</podcast:person>
@@ -4985,6 +5096,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>12</itunes:episode>
+      <podcast:episode>12</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sara-vieira" img="https://chantastic.fm/media/reactpodcast/people/sara-vieira.jpg">Sara Vieira</podcast:person>
@@ -5016,6 +5128,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>11</itunes:episode>
+      <podcast:episode>11</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/sophie-alpert" img="https://chantastic.fm/media/reactpodcast/people/sophie-alpert.jpg">Sophie Alpert</podcast:person>
@@ -5049,6 +5162,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>10</itunes:episode>
+      <podcast:episode>10</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/ives-van-hoorne" img="https://chantastic.fm/media/reactpodcast/people/ives-van-hoorne.jpg">Ives van Hoorne</podcast:person>
     </item>
@@ -5079,6 +5193,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>9</itunes:episode>
+      <podcast:episode>9</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/kye-hohenberger" img="https://chantastic.fm/media/reactpodcast/people/kye-hohenberger.jpg">Kye Hohenberger</podcast:person>
     </item>
@@ -5109,6 +5224,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>8</itunes:episode>
+      <podcast:episode>8</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/nitin-tulswani" img="https://chantastic.fm/media/reactpodcast/people/nitin-tulswani.jpg">Nitin Tulswani</podcast:person>
     </item>
@@ -5139,6 +5255,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>7</itunes:episode>
+      <podcast:episode>7</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="host" href="https://chantastic.fm/people/chantastic" img="https://chantastic.fm/media/reactpodcast/people/chantastic.jpg">chantastic</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/james-long" img="https://chantastic.fm/media/reactpodcast/people/james-long.jpg">James Long</podcast:person>
@@ -5171,6 +5288,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>6</itunes:episode>
+      <podcast:episode>6</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/andrew-clark" img="https://chantastic.fm/media/reactpodcast/people/andrew-clark.jpg">Andrew Clark</podcast:person>
     </item>
@@ -5201,6 +5319,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>5</itunes:episode>
+      <podcast:episode>5</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/david-khourshid" img="https://chantastic.fm/media/reactpodcast/people/david-khourshid.jpg">David Khourshid</podcast:person>
     </item>
@@ -5233,6 +5352,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>4</itunes:episode>
+      <podcast:episode>4</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/henry-zhu" img="https://chantastic.fm/media/reactpodcast/people/henry-zhu.jpg">Henry Zhu</podcast:person>
     </item>
@@ -5263,6 +5383,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>3</itunes:episode>
+      <podcast:episode>3</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/dan-abramov" img="https://chantastic.fm/media/reactpodcast/people/dan-abramov.jpg">Dan Abramov</podcast:person>
     </item>
@@ -5295,6 +5416,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>2</itunes:episode>
+      <podcast:episode>2</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/jared-palmer" img="https://chantastic.fm/media/reactpodcast/people/jared-palmer.jpg">Jared Palmer</podcast:person>
     </item>
@@ -5325,6 +5447,7 @@ Host: Michael Jackson</p>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>1</itunes:episode>
+      <podcast:episode>1</podcast:episode>
       <podcast:person role="host" href="https://chantastic.fm/people/michael-jackson" img="https://chantastic.fm/media/reactpodcast/people/michael-jackson.jpg">Michael Jackson</podcast:person>
       <podcast:person role="guest" href="https://chantastic.fm/people/nicolas-gallagher" img="https://chantastic.fm/media/reactpodcast/people/nicolas-gallagher.jpg">Nicolas Gallagher</podcast:person>
     </item>
