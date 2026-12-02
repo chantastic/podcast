@@ -4,6 +4,8 @@
 // The CSP allows scripts from this origin plus exactly the inline player (src/player.js) by hash, so markup that
 // slips into stored show notes or transcripts cannot run script (inline <script>, on* handlers or javascript: URLs).
 // JSON-LD blocks are data, not script, so they need no hash. Styles stay 'unsafe-inline' (the shell inlines its CSS).
+// Cloudflare Web Analytics is injected at the edge (not in our markup): its beacon script loads from
+// static.cloudflareinsights.com and reports to cloudflareinsights.com, so both are allowed by name.
 import { PLAYER_JS } from './player.js';
 
 const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf)));
@@ -14,17 +16,19 @@ let inlineHashes;
 export const inlineScriptHashes = () => (inlineHashes ??= Promise.all([PLAYER_JS].map(sha256Base64)));
 
 const origin = (u) => new URL(u).origin;
+const ANALYTICS_SCRIPT = 'https://static.cloudflareinsights.com';
+const ANALYTICS_REPORT = 'https://cloudflareinsights.com';
 
 export function contentSecurityPolicy(show, env, hashes) {
   // Audio and art come from the environment's media origin; in local dev a missing R2 object redirects to production.
   const media = [...new Set(["'self'", origin(env.mediaOrigin), origin(show.environments.production.mediaOrigin)])].join(' ');
   return [
     "default-src 'self'",
-    `script-src 'self' ${hashes.map((h) => `'sha256-${h}'`).join(' ')}`,
+    `script-src 'self' ${hashes.map((h) => `'sha256-${h}'`).join(' ')} ${ANALYTICS_SCRIPT}`,
     "style-src 'self' 'unsafe-inline'",
     `img-src ${media} data:`,
     `media-src ${media}`,
-    "connect-src 'self'",
+    `connect-src 'self' ${ANALYTICS_REPORT}`,
     "font-src 'self'",
     "object-src 'none'",
     "base-uri 'self'",
