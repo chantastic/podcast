@@ -1,4 +1,4 @@
-import { resolveHost } from '../shows/index.js';
+import { resolveRequestHost } from './host.js';
 import { buildFeed, feedBuiltAt } from './feed.js';
 import { sitemap, robots } from './seo.js';
 import { serveMedia } from './media.js';
@@ -20,11 +20,11 @@ const redirect = (location, status = 301) => new Response(null, { status, header
 // This is the pre-Astro src/index.js with only the HTML branches removed; the code paths are unchanged.
 export async function handleEdge(request, bindings, ctx) {
   const url = new URL(request.url);
-  const host = resolveHost(url.hostname);
+  const host = resolveRequestHost(url);
   if (!host) return new Response('Unknown host', { status: 404 });
   const { show, env, role } = host;
 
-  if (url.protocol === 'http:') { url.protocol = 'https:'; return redirect(url.toString()); }
+  if (url.protocol === 'http:' && !env.local) { url.protocol = 'https:'; return redirect(url.toString()); }
   if (role === 'redirect-apex') return redirect(`${env.siteOrigin}${url.pathname}${url.search}`);
 
   const isMediaHost = role === 'media';

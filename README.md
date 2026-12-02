@@ -44,15 +44,16 @@ docs/cutover.md            the checklist to run (DNS, Simplecast 301, directorie
 ## Commands
 ```
 npm test            node --test test/*.mjs && vitest run
-npm run dev         astro dev (workerd, local D1/R2 bindings)
+npm run db:local    build the local D1 (all migrations + seed); `-- --reset` starts from empty
+npm run dev         astro dev (workerd, local D1/R2 bindings) at http://localhost:4321 (serves the staging env)
 npm run preview     astro build && wrangler dev on the built Worker
 npm run deploy      astro build && wrangler deploy
 npm run validate:seed / validate:d1   check data against schemas/ (docs/schemas.md)
 npm run check:structured-data         live JSON-LD through validator.schema.org
 ```
-Local data: run each `migrations/*.sql` with `wrangler d1 execute podcast-host --local --file <file>`, then
-`scripts/seed-d1.py reactpodcast > seed.sql && wrangler d1 execute podcast-host --local --file seed.sql` and the same
-for `scripts/seed-entities.py reactpodcast > entities.sql`. Tests build the same database in memory (node:sqlite).
+Local data: `npm run db:local` (runs each `migrations/*.sql` and the `seed-d1.py` / `seed-entities.py` output with
+`wrangler d1 execute podcast-host --local`). In `astro dev` only, localhost maps to the first show's staging environment
+(src/host.js); R2 is empty locally, so audio and images 404. Tests build the same database in memory (node:sqlite).
 
 ## Adding a show
 1. `shows/<id>.json` (copy reactpodcast.json; set `environments.*.hostnames`, `r2Prefix`, `podcastGuid`).
