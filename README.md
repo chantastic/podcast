@@ -48,6 +48,8 @@ npm run dev         astro dev at http://localhost:4321 (builds the local D1 on f
 npm run db:local    rebuild the local D1 (all migrations + seed); `-- --reset` starts from empty
 npm run preview     astro build && wrangler dev on the built Worker (http://localhost:8787, the staging env)
 npm run deploy      astro build && wrangler deploy
+npm run deploy:preview / upload:preview   build for the preview Worker, rebuild its D1, deploy / upload a branch version
+npm run db:preview  rebuild the remote preview D1 (podcast-host-preview only) from migrations/ + data/
 npm run validate:seed / validate:d1   check data against schemas/ (docs/schemas.md)
 npm run check:structured-data         live JSON-LD through validator.schema.org
 ```
@@ -60,7 +62,7 @@ npm ci && npm run dev
 - **Host:** under `astro dev`, `localhost` / `127.0.0.1` serve the first show's staging environment over http, with links
   back to the dev server (src/host.js). This is compiled out of the production bundle, so a forged `Host` header can't reach it.
 - **Data:** `predev` builds `.wrangler/state` once from `migrations/*.sql` plus `scripts/seed-d1.py` and
-  `scripts/seed-entities.py` (scripts/setup-local-db.mjs, always `--local`). Run `npm run db:local -- --reset` after
+  `scripts/seed-entities.py` (scripts/setup-db.mjs, always `--local`). Run `npm run db:local -- --reset` after
   adding a migration or changing `data/`, then restart the dev server. Tests build the same database in memory (node:sqlite).
 - **Media:** local R2 starts empty, so a missing `/media/...` object redirects to the production copy (audio and art just work).
   Transcript VTT/SRT and chapters are generated from local D1.
@@ -94,6 +96,8 @@ No page code changes: the Astro pages read the show from the hostname.
 
 ## Environments
 - staging: https://podcast-host.chantastic.workers.dev (feed, site and media at `/media/...`; `noindex`, `itunes:block`)
+- preview: https://podcast-host-preview.chantastic.workers.dev and `https://<branch>-podcast-host-preview.chantastic.workers.dev`
+  for every branch (a separate Worker with its own seeded D1, empty R2 and no secrets; `noindex`, `itunes:block`). docs/deploy.md.
 - production: https://chantastic.fm (site, feed and media at `/media/...`; www.chantastic.fm 301s to the apex). Live and
   **indexable** (`indexable: true`, unlocked Dec 1 2026; `false` would bring back `noindex`, `itunes:block` and `Disallow: /`). See docs/cutover.md.
 - reactpodcast.com / www.reactpodcast.com: mapped to 301 → chantastic.fm in config, **not attached** (its DNS is still at Squarespace).

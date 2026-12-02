@@ -27,6 +27,25 @@
       "persist": true,
       "invocation_logs": true
     }
+  },
+  // Preview Worker (podcast-host-preview): every branch and PR, plus main as staging-with-seed-data. Built with
+  // CLOUDFLARE_ENV=preview (npm run deploy:preview / upload:preview; docs/deploy.md). It is isolated from production:
+  // its own D1 (rebuilt from migrations/ + data/ on every deploy), its own empty R2 bucket (missing media redirects to
+  // chantastic.fm), no secrets (/_jobs and the AssemblyAI webhook stay 404), and no routes.
+  "env": {
+    "preview": {
+      "name": "podcast-host-preview",
+      "routes": [], // routes are inherited from the top level: without this a preview deploy would claim chantastic.fm
+      "workers_dev": true,
+      "preview_urls": true,
+      "d1_databases": [{ "binding": "DB", "database_name": "podcast-host-preview", "database_id": "3d5897d9-7071-4b60-bd97-f6ff06e3f46b" }],
+      "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "podcast-host-preview-media" }],
+      "version_metadata": { "binding": "CF_VERSION_METADATA" },
+      "images": { "binding": "IMAGES" }, // declared so the config is complete; only jobs use it, and jobs are off here
+      // src/host.js serves the staging site for any hostname ending in this (the Worker's workers.dev name and its
+      // per-branch/per-version preview URLs). The production Worker has no such var, so it never takes that branch.
+      "vars": { "PREVIEW_HOST_SUFFIX": "podcast-host-preview.chantastic.workers.dev" }
+    }
   }
   // reactpodcast.com is NOT attached. After its DNS moves to Cloudflare (docs/cutover.md, needs approval), add
   // { "pattern": "reactpodcast.com", "custom_domain": true } and www: both 301 to chantastic.fm (already in config).

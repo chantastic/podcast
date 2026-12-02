@@ -20,7 +20,7 @@ const ANALYTICS_SCRIPT = 'https://static.cloudflareinsights.com';
 const ANALYTICS_REPORT = 'https://cloudflareinsights.com';
 
 export function contentSecurityPolicy(show, env, hashes) {
-  // Audio and art come from the environment's media origin; in local dev a missing R2 object redirects to production.
+  // Audio and art come from the environment's media origin; in local dev and on previews a missing R2 object redirects to production.
   const media = [...new Set(["'self'", origin(env.mediaOrigin), origin(show.environments.production.mediaOrigin)])].join(' ');
   return [
     "default-src 'self'",
@@ -34,7 +34,7 @@ export function contentSecurityPolicy(show, env, hashes) {
     "base-uri 'self'",
     "form-action 'self'",
     "frame-ancestors 'none'",
-    ...(env.local ? [] : ['upgrade-insecure-requests']),
+    ...(env.allowHttp ? [] : ['upgrade-insecure-requests']),
   ].join('; ');
 }
 

@@ -6,12 +6,15 @@
     "node": ">=26"
   },
   "scripts": {
-    "predev": "node scripts/setup-local-db.mjs --if-missing",
+    "predev": "node scripts/setup-db.mjs --if-missing",
     "dev": "astro dev",
-    "db:local": "node scripts/setup-local-db.mjs",
+    "db:local": "node scripts/setup-db.mjs",
+    "db:preview": "node scripts/setup-db.mjs --remote-preview",
     "build": "astro build",
     "preview": "astro build && wrangler dev -c dist/server/wrangler.json --persist-to .wrangler/state --upstream-protocol https --local-upstream podcast-host.chantastic.workers.dev",
     "deploy": "astro build && wrangler deploy",
+    "deploy:preview": "CLOUDFLARE_ENV=preview astro build && npm run db:preview && wrangler deploy",
+    "upload:preview": "CLOUDFLARE_ENV=preview astro build && npm run db:preview && wrangler versions upload",
     "feed:production": "node scripts/build-feed.mjs reactpodcast production > feeds/reactpodcast.production.xml",
     "feed:staging": "node scripts/build-feed.mjs reactpodcast staging > feeds/reactpodcast.staging.xml",
     "test": "node --test test/*.mjs && vitest run",
