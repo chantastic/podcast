@@ -6,6 +6,7 @@ import { entitiesFromJson } from '../src/entities-json.js';
 import { stripDiscordPromo } from '../src/notes.js';
 import { buildFeed, feedItemNotes, feedPeopleLine, summaryFeedHtml, writtenOutLinks, FEED_NOTES_MAX } from '../src/feed.js';
 import { chaptersFeedHtml } from '../src/chapters.js';
+import { esc } from '../src/xml.js';
 
 const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));
 const eps = JSON.parse(readFileSync(new URL('../data/reactpodcast/episodes.json', import.meta.url)));
@@ -71,8 +72,9 @@ test('in-player notes: summary, intro, one written-out page address, chapters, s
   assert.ok(desc.includes('<a href="https://aws.amazon.com/amplify/">https://aws.amazon.com/amplify/</a>'));
   assert.doesNotMatch(desc, />aws\.amazon\.com\/amplify</);
   assert.doesNotMatch(desc, /<h3>Discord<\/h3>|discord\.gg\/dx7ZWCy/);
-  // itunes:summary stays the stored episode summary, not the stage D paragraph.
-  assert.equal(it.includes(e.summary), true);
+  // itunes:summary and itunes:subtitle carry the stage D paragraph too, not the older stored summary.
+  assert.ok(it.includes(`<itunes:summary>${summary}</itunes:summary>`));
+  assert.equal(it.includes(`<itunes:summary>${esc(e.summary)}</itunes:summary>`), false);
   assert.equal((it.match(/<guid[^>]*>295ab005-6933-4b49-8a0b-841e7931ba76<\/guid>/) || []).length, 1);
 });
 

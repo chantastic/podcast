@@ -8,7 +8,7 @@
     <copyright>All rights reserved</copyright>
     <language>en-us</language>
     <pubDate>Thu, 17 Dec 2020 13:00:00 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 16:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:01:55 +0000</lastBuildDate>
     <generator>podcast-host</generator>
     <image>
       <url>https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg</url>
@@ -66,9 +66,7 @@ Host: chantastic</p>
       <itunes:summary>They say hindsight is 2020. And at the end of the year 2020, it sure feels hard to disagree.
 
 Cassidy Williams opens up about her grand visions for 2020, the challenges she encountered this year, and how the effect they had on her job and Make 100 Kickstarter project Go on the Go. She shares what skills and habits were important in navigating these surprises and how to share your reach with others.</itunes:summary>
-      <itunes:subtitle>They say hindsight is 2020. And at the end of the year 2020, it sure feels hard to disagree.
-
-Cassidy Williams opens up about her grand visions for 2020, the challenges she encountered this year, and how the effect they had on her job and Make 100…</itunes:subtitle>
+      <itunes:subtitle>They say hindsight is 2020. And at the end of the year 2020, it sure feels hard to disagree. Cassidy Williams opens up about her grand visions for 2020, the challenges she encountered this year, and how the effect they had on her job and Make 100…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>123</itunes:episode>
@@ -109,8 +107,7 @@ Host: chantastic</p>
       <itunes:duration>00:55:08</itunes:duration>
       <itunes:summary>This year, COVID changed the way developers meet up and share ideas.
 TJ VanToll shares his experiences with these challenges moving the DevReach conference online. We talk about surprising trends, failure traps, and opportunities for you to find a unique voice in all of it.</itunes:summary>
-      <itunes:subtitle>This year, COVID changed the way developers meet up and share ideas.
-TJ VanToll shares his experiences with these challenges moving the DevReach conference online. We talk about surprising trends, failure traps, and opportunities for you to find a…</itunes:subtitle>
+      <itunes:subtitle>This year, COVID changed the way developers meet up and share ideas. TJ VanToll shares his experiences with these challenges moving the DevReach conference online. We talk about surprising trends, failure traps, and opportunities for you to find a…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>122</itunes:episode>
@@ -152,9 +149,7 @@ Host: chantastic</p>
       <itunes:summary>Tim Neutkens details the new tech in Next.js 10!
 
 At this year's NextJS conf, Vercel announced killer new performance features that came from their partnerships with Google and the React Core team. Tim shares shares what these improvements mean for users and developers alike.</itunes:summary>
-      <itunes:subtitle>Tim Neutkens details the new tech in Next.js 10!
-
-At this year's NextJS conf, Vercel announced killer new performance features that came from their partnerships with Google and the React Core team. Tim shares shares what these improvements mean for…</itunes:subtitle>
+      <itunes:subtitle>Tim Neutkens details the new tech in Next.js 10! At this year's NextJS conf, Vercel announced killer new performance features that came from their partnerships with Google and the React Core team. Tim shares shares what these improvements mean for users…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>121</itunes:episode>
@@ -220,9 +215,7 @@ With their guidance and permission — we have edited both the audio and descrip
 
 I am ashamed that my words caused harm to friends, colleges, and listeners of this show.
 I am committed to learning from this mistake and continuing to work toward the welcoming show listeners and guests deserve.</itunes:summary>
-      <itunes:subtitle>Tyler McGinnis takes it back to the first few years of React and the birth of the modern JavaScript ecosystem.
-
-He shares what he's doing at ui.dev to help new developers get a foothold in modern web development, and how put in the daily work of…</itunes:subtitle>
+      <itunes:subtitle>Tyler McGinnis takes it back to the first few years of React and the birth of the modern JavaScript ecosystem. He shares what he's doing at ui.dev to help new developers get a foothold in modern web development, and how put in the daily work of reaching…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>120</itunes:episode>
@@ -264,9 +257,7 @@ Host: chantastic</p>
       <itunes:summary>Henry Zhu opens up about building Babel and the challenges in maintaining communities that maintain open source.
 
 He shares what he's learned from other open source projects and vibrant communities throughout history.</itunes:summary>
-      <itunes:subtitle>Henry Zhu opens up about building Babel and the challenges in maintaining communities that maintain open source.
-
-He shares what he's learned from other open source projects and vibrant communities throughout history.</itunes:subtitle>
+      <itunes:subtitle>Henry Zhu opens up about building Babel and the challenges in maintaining communities that maintain open source. He shares what he's learned from other open source projects and vibrant communities throughout history.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>119</itunes:episode>
@@ -308,9 +299,7 @@ Host: chantastic</p>
       <itunes:summary>Jenn Creighton talks with chantastic about component architecture, composition from a perspective of writing, mastering interpersonal communication, and feeling your feelings.
 
 She shows us how to save ourselves from the &quot;apropcalypse&quot; by leaning into age-old patterns of composition and organization.</itunes:summary>
-      <itunes:subtitle>Jenn Creighton talks with chantastic about component architecture, composition from a perspective of writing, mastering interpersonal communication, and feeling your feelings.
-
-She shows us how to save ourselves from the &quot;apropcalypse&quot; by…</itunes:subtitle>
+      <itunes:subtitle>Jenn Creighton talks with chantastic about component architecture, composition from a perspective of writing, mastering interpersonal communication, and feeling your feelings. She shows us how to save ourselves from the &quot;apropcalypse&quot; by…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>118</itunes:episode>
@@ -359,10 +348,7 @@ In this episode we talk about RedwoodJS, a framework that's bringing full-stack 
 Tom is a co-founder of GitHub, creator of Jekyll (the OG static site generator), TOML, and Semantic Versioning.
 
 If you've been hunting for a full-stack React and GraphQL solution, and envy the integration of frameworks like Rails and Laravel, listen up, because RedwoodJS might just be for for you.</itunes:summary>
-      <itunes:subtitle>Tom Preston-Werner is building a full-stack framework for React and GraphQL developers.
-In this episode we talk about RedwoodJS, a framework that's bringing full-stack to Jamstack.
-
-Tom is a co-founder of GitHub, creator of Jekyll (the OG static site…</itunes:subtitle>
+      <itunes:subtitle>Tom Preston-Werner is building a full-stack framework for React and GraphQL developers. In this episode we talk about RedwoodJS, a framework that's bringing full-stack to Jamstack. Tom is a co-founder of GitHub, creator of Jekyll (the OG static site…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>117</itunes:episode>
@@ -410,9 +396,7 @@ Host: chantastic</p>
 In this episode Marcy illuminates the value of accessibility on the web, her favorite tools and services, and the necessity to &quot;shift left&quot; — ensuring that accessibility becomes a discussion at the planning phase instead of on &quot;nice to have&quot; at the development phase.
 
 Marcy shares killer strategies for doing work you believe in, even when your job makes it hard.</itunes:summary>
-      <itunes:subtitle>Marcy Sutton cares about the humans trying to use your site.
-
-In this episode Marcy illuminates the value of accessibility on the web, her favorite tools and services, and the necessity to &quot;shift left&quot; — ensuring that accessibility becomes a…</itunes:subtitle>
+      <itunes:subtitle>Marcy Sutton cares about the humans trying to use your site. In this episode Marcy illuminates the value of accessibility on the web, her favorite tools and services, and the necessity to &quot;shift left&quot; — ensuring that accessibility becomes a…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>116</itunes:episode>
@@ -456,9 +440,7 @@ Host: chantastic</p>
       <itunes:summary>Eli White shares the five core principles guiding React Native devolvement: native experience, at massive scale, fueling developer velocity, on every platform, with declarative ui.
 
 He shares some insights about how Facebook organizes around features and products — not platforms — and shares news about exciting React Native collaborations with Microsoft.</itunes:summary>
-      <itunes:subtitle>Eli White shares the five core principles guiding React Native devolvement: native experience, at massive scale, fueling developer velocity, on every platform, with declarative ui.
-
-He shares some insights about how Facebook organizes around features…</itunes:subtitle>
+      <itunes:subtitle>Eli White shares the five core principles guiding React Native devolvement: native experience, at massive scale, fueling developer velocity, on every platform, with declarative ui. He shares some insights about how Facebook organizes around features and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>115</itunes:episode>
@@ -511,9 +493,7 @@ His book shines a spotlight on career patterns and practices that many had to le
 
 chantastic asks about his favorite lessons in the book but there are so many more that they don't cover.
 If you have an appetite for more, get your copy of The Coding Career Handbook at learninpublic.org.</itunes:summary>
-      <itunes:subtitle>Shawn Swyx Wang opens up about his new book The Coding Career Handbook: Guides, Principles, Strategies, and Tactics from Code Newbie to Senior Dev.
-
-His book shines a spotlight on career patterns and practices that many had to learn the hard way — you…</itunes:subtitle>
+      <itunes:subtitle>Shawn Swyx Wang opens up about his new book The Coding Career Handbook: Guides, Principles, Strategies, and Tactics from Code Newbie to Senior Dev. His book shines a spotlight on career patterns and practices that many had to learn the hard way — you…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>114</itunes:episode>
@@ -564,11 +544,7 @@ The app is Destiny Item Manager — a companion to Bungie's wildly popular loot
 
 If you play Destiny, you've surely used this or scene it on stream.
 But even if you're not a gamer you'll learn a lot about what it takes to manage and succeed with open source at this scale.</itunes:summary>
-      <itunes:subtitle>Rick Casey shares what he's learned building, managing, funding an open source project over 8 million users.
-
-The app is Destiny Item Manager — a companion to Bungie's wildly popular looter-shooter Destiny.
-
-If you play Destiny, you've surely used this…</itunes:subtitle>
+      <itunes:subtitle>Rick Casey shares what he's learned building, managing, funding an open source project over 8 million users. The app is Destiny Item Manager — a companion to Bungie's wildly popular looter-shooter Destiny. If you play Destiny, you've surely used this or…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>113</itunes:episode>
@@ -623,11 +599,7 @@ When you finish this episode and think &quot;wow, I wish there were 8 more hours
 
 Kent and I recorded a new podcast series for Epic React.
 You can listen to all 9 episodes, for free, at epicreact.dev/podcast.</itunes:summary>
-      <itunes:subtitle>Kent C. Dodds spills the tea on his latest course, workshop, masterclass, creation Epic React.
-
-He shares what he's learned as a React educator and why *how* you learn is even more important than *what* you learn.
-
-When you finish this episode and think…</itunes:subtitle>
+      <itunes:subtitle>Kent C. Dodds spills the tea on his latest course, workshop, masterclass, creation Epic React. He shares what he's learned as a React educator and why *how* you learn is even more important than *what* you learn. When you finish this episode and think…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>112</itunes:episode>
@@ -671,9 +643,7 @@ Host: chantastic</p>
       <itunes:summary>Friend of the show Chris Biscardi and I talk about building community in a pandemic-ruled world.
 
 Chris shares all the great things happening on Party Corgi Network — a community of practice — and they touch on the topics of Discord, live streaming, community management, and why you need to be what you want to see in community…</itunes:summary>
-      <itunes:subtitle>Friend of the show Chris Biscardi and I talk about building community in a pandemic-ruled world.
-
-Chris shares all the great things happening on Party Corgi Network — a community of practice — and they touch on the topics of Discord, live streaming…</itunes:subtitle>
+      <itunes:subtitle>Friend of the show Chris Biscardi and I talk about building community in a pandemic-ruled world. Chris shares all the great things happening on Party Corgi Network — a community of practice — and they touch on the topics of Discord, live streaming…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>111</itunes:episode>
@@ -717,9 +687,7 @@ Host: chantastic</p>
       <itunes:summary>Sam Selikoff and chantastic dissect the challenges of transitioning from bundled, batteries-included frameworks (like Rails) to unbundled, choose your own adventures frameworks like React.
 
 They discuss the virtues of full stack frameworks, common pitfalls found when building your own framework, and the great tooling that's emerging to fill gaps in authentication, data storage, and developer-designer experience…</itunes:summary>
-      <itunes:subtitle>Sam Selikoff and chantastic dissect the challenges of transitioning from bundled, batteries-included frameworks (like Rails) to unbundled, choose your own adventures frameworks like React.
-
-They discuss the virtues of full stack frameworks, common…</itunes:subtitle>
+      <itunes:subtitle>Sam Selikoff and chantastic dissect the challenges of transitioning from bundled, batteries-included frameworks (like Rails) to unbundled, choose your own adventures frameworks like React. They discuss the virtues of full stack frameworks, common…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>110</itunes:episode>
@@ -772,9 +740,7 @@ Then we take a 180 degree turn to talk about machine learning and leveraging it 
 
 We tried something new this week and streamed this chat on Youtube!
 If you want to take part in these conversations real-time, subscribe to our new channel — linked in the description…</itunes:summary>
-      <itunes:subtitle>Gant Laborde tells us how to present ourselves well, virtually.
-In the world of online conferences, streaming, and meetings at a distance, your screen presence is your only presence.
-Then we take a 180 degree turn to talk about machine learning and…</itunes:subtitle>
+      <itunes:subtitle>Gant Laborde tells us how to present ourselves well, virtually. In the world of online conferences, streaming, and meetings at a distance, your screen presence is your only presence. Then we take a 180 degree turn to talk about machine learning and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>109</itunes:episode>
@@ -816,9 +782,7 @@ Host: chantastic</p>
       <itunes:summary>Vaidehi Joshi tells us about building BaseCS — a fun and approachable exploration of computer science.
 
 Vaidehi is a hero of mine and I'm delighted to share this conversation. We talk about making yourself to do the work , never selling yourself short, and handling negative feedback with grace…</itunes:summary>
-      <itunes:subtitle>Vaidehi Joshi tells us about building BaseCS — a fun and approachable exploration of computer science.
-
-Vaidehi is a hero of mine and I'm delighted to share this conversation. We talk about making yourself to do the work , never selling yourself short…</itunes:subtitle>
+      <itunes:subtitle>Vaidehi Joshi tells us about building BaseCS — a fun and approachable exploration of computer science. Vaidehi is a hero of mine and I'm delighted to share this conversation. We talk about making yourself to do the work , never selling yourself short…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>108</itunes:episode>
@@ -856,11 +820,7 @@ Host: chantastic</p>
 She breaks down here experience build large apps, at scale, into easy to digest gold for React n00bs and seasoned pros alike.
 
 At the end of our chat she cracks open my mind with her unique approach to book publishing and how he builds purchase parity power into every copy of The Opinionated Guide to React sold.</itunes:summary>
-      <itunes:subtitle>Sara Vieira tells us about her new book: The Opinionated Guide to React.
-
-She breaks down here experience build large apps, at scale, into easy to digest gold for React n00bs and seasoned pros alike.
-
-At the end of our chat she cracks open my mind with…</itunes:subtitle>
+      <itunes:subtitle>Sara Vieira tells us about her new book: The Opinionated Guide to React. She breaks down here experience build large apps, at scale, into easy to digest gold for React n00bs and seasoned pros alike. At the end of our chat she cracks open my mind with…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>107</itunes:episode>
@@ -898,9 +858,7 @@ Host: chantastic</p>
       <itunes:summary>Nikolas Burk tells us about Prisma 2 — &quot;modern database access for TypeScript and node&quot;
 
 We talk about the history of database ORMs (object-relational mappers), the product journey of graph.cool to Prisma 2, and how Prisma is powering new full stack frameworks like Redwood and Blitz.js.</itunes:summary>
-      <itunes:subtitle>Nikolas Burk tells us about Prisma 2 — &quot;modern database access for TypeScript and node&quot;
-
-We talk about the history of database ORMs (object-relational mappers), the product journey of graph.cool to Prisma 2, and how Prisma is powering new full…</itunes:subtitle>
+      <itunes:subtitle>Nikolas Burk tells us about Prisma 2 — &quot;modern database access for TypeScript and node&quot; We talk about the history of database ORMs (object-relational mappers), the product journey of graph.cool to Prisma 2, and how Prisma is powering new full…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>106</itunes:episode>
@@ -941,10 +899,7 @@ Host: chantastic</p>
 He elaborates on headline features of controls, composition, and args and how they'll take your component documentation and exploration to the next level!
 
 We discuss Storybook's history, it's relationship to Chromatic visual testing tools, and the power of component-driven development.</itunes:summary>
-      <itunes:subtitle>Tom Coleman tells us what's new in Storybook 6.
-He elaborates on headline features of controls, composition, and args and how they'll take your component documentation and exploration to the next level!
-
-We discuss Storybook's history, it's relationship…</itunes:subtitle>
+      <itunes:subtitle>Tom Coleman tells us what's new in Storybook 6. He elaborates on headline features of controls, composition, and args and how they'll take your component documentation and exploration to the next level! We discuss Storybook's history, it's relationship…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>105</itunes:episode>
@@ -986,9 +941,7 @@ Host: chantastic</p>
       <itunes:summary>Today, Jani Eväkallio tells us about Foam, an open source project that's bringing the power of networked note-taking to your code editor.
 
 He and chantastic talk about the difference between associative and categorical (traditional) note-taking and how Foam transforming VSCode into an IDE for thoughts.</itunes:summary>
-      <itunes:subtitle>Today, Jani Eväkallio tells us about Foam, an open source project that's bringing the power of networked note-taking to your code editor.
-
-He and chantastic talk about the difference between associative and categorical (traditional) note-taking and how…</itunes:subtitle>
+      <itunes:subtitle>Today, Jani Eväkallio tells us about Foam, an open source project that's bringing the power of networked note-taking to your code editor. He and chantastic talk about the difference between associative and categorical (traditional) note-taking and how…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>104</itunes:episode>
@@ -1036,9 +989,7 @@ Host: chantastic</p>
 She tells how her platform, Black Tech Pipeline, is bridging the diversity, equity, and inclusion gap as new Black and Brown developers join a largely white and Asian dominated industry.
 
 To close she gives us tremendous insight how it feels to be the sole representation of a minority group at a company, and ways all of us can be better allies in our meetings, projects, and communities.</itunes:summary>
-      <itunes:subtitle>Pariss Athena share the history of #blacktechtwitter — how she discovered a vibrant community of Black and Brown technologists and what she's doing to amplify their voices and experiences in tech.
-
-She tells how her platform, Black Tech Pipeline, is…</itunes:subtitle>
+      <itunes:subtitle>Pariss Athena share the history of #blacktechtwitter — how she discovered a vibrant community of Black and Brown technologists and what she's doing to amplify their voices and experiences in tech. She tells how her platform, Black Tech Pipeline, is…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>103</itunes:episode>
@@ -1080,9 +1031,7 @@ Host: chantastic</p>
       <itunes:summary>Eve Porcello and Alex Banks stop in to drop Learning React knowledge for noob, novice, and knowledgable React developers alike.
 
 We talk about how Learning React has changed over the years, the patterns and practices that have stood the test of time, and why streaming is still the next big thing.</itunes:summary>
-      <itunes:subtitle>Eve Porcello and Alex Banks stop in to drop Learning React knowledge for noob, novice, and knowledgable React developers alike.
-
-We talk about how Learning React has changed over the years, the patterns and practices that have stood the test of time…</itunes:subtitle>
+      <itunes:subtitle>Eve Porcello and Alex Banks stop in to drop Learning React knowledge for noob, novice, and knowledgable React developers alike. We talk about how Learning React has changed over the years, the patterns and practices that have stood the test of time, and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>102</itunes:episode>
@@ -1201,10 +1150,7 @@ Host: chantastic</p>
 
 This is a two part conversation.
 This week, they dive into the technical challenges of building a React framework and why the ancient techniques found in Turbolinks and PJAX could be the key to high performance server-side rendered and generated React apps….</itunes:summary>
-      <itunes:subtitle>Michael Jackson and Ryan Florence join chantastic to talk about Remix — a killer React framework from the creators of React Router.
-
-This is a two part conversation.
-This week, they dive into the technical challenges of building a React framework and…</itunes:subtitle>
+      <itunes:subtitle>Michael Jackson and Ryan Florence join chantastic to talk about Remix — a killer React framework from the creators of React Router. This is a two part conversation. This week, they dive into the technical challenges of building a React framework and why…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>99</itunes:episode>
@@ -1241,9 +1187,7 @@ Host: chantastic</p>
       <itunes:summary>Joel Hooks shares the story of egghead.io.
 
 Joel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss.</itunes:summary>
-      <itunes:subtitle>Joel Hooks shares the story of egghead.io.
-
-Joel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss.</itunes:subtitle>
+      <itunes:subtitle>Joel Hooks shares the story of egghead.io. Joel and chantastic talk about doing the work, the overrated role of passion, the power of a grudge, and building yourself into your own boss.</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>98</itunes:episode>
@@ -1281,9 +1225,7 @@ Host: chantastic</p>
       <itunes:summary>Tomasz Łakomy shares how to survive the rapidly changing frontend landscape.
 
 Tomasz and chantastic talk serverless, end-to-end testing with cypress, and the greatest frontend tool of all time: jQuery.</itunes:summary>
-      <itunes:subtitle>Tomasz Łakomy shares how to survive the rapidly changing frontend landscape.
-
-Tomasz and chantastic talk serverless, end-to-end testing with cypress, and the greatest frontend tool of all time: jQuery.</itunes:subtitle>
+      <itunes:subtitle>Tomasz Łakomy shares how to survive the rapidly changing frontend landscape. Tomasz and chantastic talk serverless, end-to-end testing with cypress, and the greatest frontend tool of all time: jQuery.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>97</itunes:episode>
@@ -1325,9 +1267,7 @@ Host: chantastic</p>
 He’s the one who asked us to give React just 5 minutes, to reconsider our established frontend practices, and see if separation of technologies was serving us as well as we thought. 
 
 Pete tells us about the early days of React — it’s rocky community reception, Facebook’s struggle to create meaningful open source, and betting big on CommonJS and a little-known bundler named Webpack.</itunes:summary>
-      <itunes:subtitle>To celebrate 7 years of React, we have a very special guest: Pete Hunt.
-
-He’s the one who asked us to give React just 5 minutes, to reconsider our established frontend practices, and see if separation of technologies was serving us as well as we…</itunes:subtitle>
+      <itunes:subtitle>To celebrate 7 years of React, we have a very special guest: Pete Hunt. He’s the one who asked us to give React just 5 minutes, to reconsider our established frontend practices, and see if separation of technologies was serving us as well as we thought…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>96</itunes:episode>
@@ -1365,9 +1305,7 @@ Host: chantastic</p>
       <itunes:summary>Dave Geddes tells us about the science of learning and how he uses it to ensure success at mastery.games — where he teaches CSS layout, service workers, and more.
 
 We talk about the importance of sleep for learning, the joy of graduating from employee to entrepreneur, and how exterminating a few critters can help you master CSS Grid once and for all</itunes:summary>
-      <itunes:subtitle>Dave Geddes tells us about the science of learning and how he uses it to ensure success at mastery.games — where he teaches CSS layout, service workers, and more.
-
-We talk about the importance of sleep for learning, the joy of graduating from employee…</itunes:subtitle>
+      <itunes:subtitle>Dave Geddes tells us about the science of learning and how he uses it to ensure success at mastery.games — where he teaches CSS layout, service workers, and more. We talk about the importance of sleep for learning, the joy of graduating from employee to…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>95</itunes:episode>
@@ -1405,9 +1343,7 @@ Host: chantastic</p>
       <itunes:summary>This week Matt Perry tells about Magic Motion — the killer new feature for Framer Motion that makes shared element transitions easy for React developers
 
 We talk about full-stack correction for FLIP animations, the virtuous relationship between product and open source, and how “fear-driven development” kept him from finding a Magic Motion solutions earlier…</itunes:summary>
-      <itunes:subtitle>This week Matt Perry tells about Magic Motion — the killer new feature for Framer Motion that makes shared element transitions easy for React developers
-
-We talk about full-stack correction for FLIP animations, the virtuous relationship between product…</itunes:subtitle>
+      <itunes:subtitle>This week Matt Perry tells about Magic Motion — the killer new feature for Framer Motion that makes shared element transitions easy for React developers We talk about full-stack correction for FLIP animations, the virtuous relationship between product…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>94</itunes:episode>
@@ -1443,11 +1379,8 @@ Host: chantastic</p>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/093.jpg"/>
       <itunes:duration>00:56:51</itunes:duration>
       <itunes:summary>Domitrius Clark joins us to drop some good nuggets on building community.
-We talk about his meetup Reactadelphia, tips for finding the best Code Bootcamps, and how to supercharge your career after graduation — using all the corniest career advice.
-</itunes:summary>
-      <itunes:subtitle>Domitrius Clark joins us to drop some good nuggets on building community.
-We talk about his meetup Reactadelphia, tips for finding the best Code Bootcamps, and how to supercharge your career after graduation — using all the corniest career advice.
-</itunes:subtitle>
+We talk about his meetup Reactadelphia, tips for finding the best Code Bootcamps, and how to supercharge your career after graduation — using all the corniest career advice.</itunes:summary>
+      <itunes:subtitle>Domitrius Clark joins us to drop some good nuggets on building community. We talk about his meetup Reactadelphia, tips for finding the best Code Bootcamps, and how to supercharge your career after graduation — using all the corniest career advice.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>93</itunes:episode>
@@ -1485,9 +1418,7 @@ Host: chantastic</p>
       <itunes:summary>Chance Strickland (@chancethedev) and chantastic talk about Reach UI and building flexible libraries for the web.
 
 They talk about separation of logic with statecharts, the cascading complexity of accessibility, unopinionated approaches to styling, and the career effects of great open source.</itunes:summary>
-      <itunes:subtitle>Chance Strickland (@chancethedev) and chantastic talk about Reach UI and building flexible libraries for the web.
-
-They talk about separation of logic with statecharts, the cascading complexity of accessibility, unopinionated approaches to styling, and…</itunes:subtitle>
+      <itunes:subtitle>Chance Strickland (@chancethedev) and chantastic talk about Reach UI and building flexible libraries for the web. They talk about separation of logic with statecharts, the cascading complexity of accessibility, unopinionated approaches to styling, and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>92</itunes:episode>
@@ -1529,7 +1460,7 @@ Host: chantastic</p>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/091.jpg"/>
       <itunes:duration>01:00:29</itunes:duration>
       <itunes:summary>Dominic Nguyen joins us to talk about visual regression testing for design systems with chromatic — the important differences between snapshot testing and visual testing, why the component construct was the missing piece, and how chromatic gives teams confidence.</itunes:summary>
-      <itunes:subtitle>Dominic Nguyen joins us to talk about visual regression testing for design systems with chromatic — the important differences between snapshot testing and visual testing, why the component construct was the missing piece, and how chromatic gives teams…</itunes:subtitle>
+      <itunes:subtitle>Dominic Nguyen joins us to talk about visual regression testing for design systems with chromatic — the important differences between snapshot testing and visual testing, why the component construct was the missing piece, and how chromatic gives teams…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>91</itunes:episode>
@@ -1573,11 +1504,7 @@ Max Stoiber takes the host seat to ask about my journey from unemployment line t
 Nothing is off limits. We talk faith, family, cancer, death, and finding a place in tech…
 
 Thanks Max for dreaming up this episode and convincing me to do it.</itunes:summary>
-      <itunes:subtitle>This week on React Podcast our guest is… me!
-Max Stoiber takes the host seat to ask about my journey from unemployment line to React Podcaster.
-Nothing is off limits. We talk faith, family, cancer, death, and finding a place in tech…
-
-Thanks Max for…</itunes:subtitle>
+      <itunes:subtitle>This week on React Podcast our guest is… me! Max Stoiber takes the host seat to ask about my journey from unemployment line to React Podcaster. Nothing is off limits. We talk faith, family, cancer, death, and finding a place in tech… Thanks Max for…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>90</itunes:episode>
@@ -1610,10 +1537,8 @@ Host: chantastic</p>
       <itunes:author>Michael Chan</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/089.jpg"/>
       <itunes:duration>00:55:36</itunes:duration>
-      <itunes:summary>Laurie Barth joins us to talk about building a career you’ll love, networking you won’t hate, and a proven strategy to beat imposter syndrome.
-</itunes:summary>
-      <itunes:subtitle>Laurie Barth joins us to talk about building a career you’ll love, networking you won’t hate, and a proven strategy to beat imposter syndrome.
-</itunes:subtitle>
+      <itunes:summary>Laurie Barth joins us to talk about building a career you’ll love, networking you won’t hate, and a proven strategy to beat imposter syndrome.</itunes:summary>
+      <itunes:subtitle>Laurie Barth joins us to talk about building a career you’ll love, networking you won’t hate, and a proven strategy to beat imposter syndrome.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>89</itunes:episode>
@@ -1650,14 +1575,11 @@ Host: chantastic</p>
       <itunes:author>Michael Chan</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/088.jpg"/>
       <itunes:duration>01:02:59</itunes:duration>
-      <itunes:summary> Adam Wathan tells us what it takes to make your own money.
+      <itunes:summary>Adam Wathan tells us what it takes to make your own money.
 
 He’s a prolific author, podcaster, educator, open source creator, and true fullstack developer.
 He shares a look into what it took to make Refactoring UI and Tailwind CSS smash hits.</itunes:summary>
-      <itunes:subtitle> Adam Wathan tells us what it takes to make your own money.
-
-He’s a prolific author, podcaster, educator, open source creator, and true fullstack developer.
-He shares a look into what it took to make Refactoring UI and Tailwind CSS smash hits.</itunes:subtitle>
+      <itunes:subtitle>Adam Wathan tells us what it takes to make your own money. He’s a prolific author, podcaster, educator, open source creator, and true fullstack developer. He shares a look into what it took to make Refactoring UI and Tailwind CSS smash hits.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>88</itunes:episode>
@@ -1695,9 +1617,7 @@ Host: chantastic</p>
       <itunes:summary>Chris Biscardi and I talk about using the platform — what happened in the browser while we were webpacking all-the-things-in-js.
 
 We talk about the future of JavaScript meta frameworks, a return to Rails, serverless provider lock-in, and the value of content creation in an economic downturn.</itunes:summary>
-      <itunes:subtitle>Chris Biscardi and I talk about using the platform — what happened in the browser while we were webpacking all-the-things-in-js.
-
-We talk about the future of JavaScript meta frameworks, a return to Rails, serverless provider lock-in, and the value of…</itunes:subtitle>
+      <itunes:subtitle>Chris Biscardi and I talk about using the platform — what happened in the browser while we were webpacking all-the-things-in-js. We talk about the future of JavaScript meta frameworks, a return to Rails, serverless provider lock-in, and the value of…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>87</itunes:episode>
@@ -1796,8 +1716,7 @@ Host: chantastic</p>
       <itunes:duration>01:00:38</itunes:duration>
       <itunes:summary>We sit down with Max Stoiber and find out what it takes to find luck in open source.
 Max is the creator of react-boilerploit and the co-creator of styled-components and spectrum.chat.</itunes:summary>
-      <itunes:subtitle>We sit down with Max Stoiber and find out what it takes to find luck in open source.
-Max is the creator of react-boilerploit and the co-creator of styled-components and spectrum.chat.</itunes:subtitle>
+      <itunes:subtitle>We sit down with Max Stoiber and find out what it takes to find luck in open source. Max is the creator of react-boilerploit and the co-creator of styled-components and spectrum.chat.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>84</itunes:episode>
@@ -1844,11 +1763,7 @@ You can hear more from David on the topic state-charts for UI development this m
 Reactathon is a top React conference in the heart of San Francisco.
 David and I will be there, chewing people's ears off about better designer tooling.
 Get a ticket at reactathon.com.</itunes:summary>
-      <itunes:subtitle>David Khourshid is the man bringing statecharts to the frontend.
-We talk about XState, model-based testing with xstate-test, and the future designer/coder integration
-
-For the month of february, we're chatting exclusively with Reactathon speakers.
-You…</itunes:subtitle>
+      <itunes:subtitle>David Khourshid is the man bringing statecharts to the frontend. We talk about XState, model-based testing with xstate-test, and the future designer/coder integration For the month of february, we're chatting exclusively with Reactathon speakers. You…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>83</itunes:episode>
@@ -1889,10 +1804,7 @@ You can hear more from Becca this march, on finding  joy in refactoring.
 Reactathon is a top React conference in the heart of San Francisco.
 Becca and I will be there, passing out high fives and excited to meet you.
 Get a ticket at reactathon.com.</itunes:summary>
-      <itunes:subtitle>Today we chat with Becca Bailey about Refactoring — how to make your React code a little more liveable, human-friendly, and ready for anything.
-
-You can hear more from Becca this march, on finding  joy in refactoring.
-Reactathon is a top React…</itunes:subtitle>
+      <itunes:subtitle>Today we chat with Becca Bailey about Refactoring — how to make your React code a little more liveable, human-friendly, and ready for anything. You can hear more from Becca this march, on finding joy in refactoring. Reactathon is a top React conference…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>82</itunes:episode>
@@ -1936,10 +1848,7 @@ You can hear more from Evan on the topic of using Expo for universal React devel
 Reactathon is a top React conference in the heart of San Francisco.
 Evan and I will be there, having a good time and happy to chat with you.
 Get a ticket at [reactathon.com](https://www.reactathon.com).</itunes:summary>
-      <itunes:subtitle>Today we chat with Evan Bacon about Expo and delivering on the illusive promise of &quot;write once. run anywhere.&quot;
-
-For the month of february, we're chatting exclusively with Reactathon speakers.
-You can hear more from Evan on the topic of using…</itunes:subtitle>
+      <itunes:subtitle>Today we chat with Evan Bacon about Expo and delivering on the illusive promise of &quot;write once. run anywhere.&quot; For the month of february, we're chatting exclusively with Reactathon speakers. You can hear more from Evan on the topic of using…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>81</itunes:episode>
@@ -1983,10 +1892,7 @@ You can hear more from Daria on this topic of developing considerate React compo
 Reactathon is a top React conference in the heart of San Francisco.
 Daria and I will be there, high-fiving people and having a good time.
 Get a ticket at reactathon.com.</itunes:summary>
-      <itunes:subtitle>Today we chat with Daria Caraway and learn how to build considerate React components with TypeScript.
-
-For the month of february, we're chatting exclusively with Reactathon speakers.
-You can hear more from Daria on this topic of developing considerate…</itunes:subtitle>
+      <itunes:subtitle>Today we chat with Daria Caraway and learn how to build considerate React components with TypeScript. For the month of february, we're chatting exclusively with Reactathon speakers. You can hear more from Daria on this topic of developing considerate…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>80</itunes:episode>
@@ -2030,9 +1936,7 @@ This year, there's a conference that stands out from the rest: Render(ATL).
 Render(ATL) is a new conference in Atlanta that promises to introduce React developers to the voice and culture of the south.
 
 Today we sit with Justin E. Samuels to hear his vision for the conference, how much he loves his city, and what amazing things await attendees in Atlanta this year.</itunes:summary>
-      <itunes:subtitle>Conferences are a big part of the React ecosystem.  
-This year, there's a conference that stands out from the rest: Render(ATL).  
-Render(ATL) is a new conference in Atlanta that promises to introduce React developers to the voice and culture of the…</itunes:subtitle>
+      <itunes:subtitle>Conferences are a big part of the React ecosystem. This year, there's a conference that stands out from the rest: Render(ATL). Render(ATL) is a new conference in Atlanta that promises to introduce React developers to the voice and culture of the south…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>79</itunes:episode>
@@ -2113,11 +2017,7 @@ The $6000 keyboards that make it little easier,
 And the open source that powers it.
 
 I think you love this chat, as we learn how captioners are making our technical events more multi-cultural, accessible, and inclusive.</itunes:summary>
-      <itunes:subtitle>Every few months, I like to explore professions that are adjacent to programming.  
-Today we're exploring captioning and its impact on our industry.
-
-Our guide for this industry is the fabulously giften Norma Miller of White Coat Captioning.  
-I was…</itunes:subtitle>
+      <itunes:subtitle>Every few months, I like to explore professions that are adjacent to programming. Today we're exploring captioning and its impact on our industry. Our guide for this industry is the fabulously giften Norma Miller of White Coat Captioning. I was…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>78</itunes:episode>
@@ -2162,11 +2062,8 @@ Learn these 5 JavaScript patterns for React developers at <a href="https://jsand
 Our guest today is Lee Byron.  
 He takes us on a tour of the early web and personal home pages.  
 And connects the dots between PHP and technologies like React and GraphQL.  
-His work — inside Facebook during a critical pivot to mobile — provides a unique vantage point on the progress of web technologies over the past 20 years.  </itunes:summary>
-      <itunes:subtitle>We're kicking off a new decade by going back in time time to 1999, just 10 years after the birth of the internet.  
-Our guest today is Lee Byron.  
-He takes us on a tour of the early web and personal home pages.  
-And connects the dots between PHP and…</itunes:subtitle>
+His work — inside Facebook during a critical pivot to mobile — provides a unique vantage point on the progress of web technologies over the past 20 years.</itunes:summary>
+      <itunes:subtitle>We're kicking off a new decade by going back in time time to 1999, just 10 years after the birth of the internet. Our guest today is Lee Byron. He takes us on a tour of the early web and personal home pages. And connects the dots between PHP and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>77</itunes:episode>
@@ -2208,9 +2105,7 @@ Host: chantastic</p>
       <itunes:summary>Today we sit down with award winning cartoonist, a book apart author, web animations expert, new member to the React Core Team, and all round lovely human Rachel Nabors.
 
 We talk about her journey to React, the Woman at the Heart of React zine (from this years React Conf), and her charter to make React and React Native documentation friendly, powerful, and inclusive.</itunes:summary>
-      <itunes:subtitle>Today we sit down with award winning cartoonist, a book apart author, web animations expert, new member to the React Core Team, and all round lovely human Rachel Nabors.
-
-We talk about her journey to React, the Woman at the Heart of React zine (from…</itunes:subtitle>
+      <itunes:subtitle>Today we sit down with award winning cartoonist, a book apart author, web animations expert, new member to the React Core Team, and all round lovely human Rachel Nabors. We talk about her journey to React, the Woman at the Heart of React zine (from this…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>76</itunes:episode>
@@ -2256,9 +2151,7 @@ Host: chantastic</p>
 React is a complicated project. It's open source but lead by facebook. That's a hard pill for many to swollow. But, for it, we get a framework that's battle-tested at facebook scale — every experimental API tested by billions of users.
 
 Today, Sunil and I dive into the future of React as a UI framework, how Concurrent mode marks a shift in focus from developer experience to user experience, and what it'll take to finally get better designer tooling for React.</itunes:summary>
-      <itunes:subtitle>React Core Team member Sunil Pai in the chair today.
-
-React is a complicated project. It's open source but lead by facebook. That's a hard pill for many to swollow. But, for it, we get a framework that's battle-tested at facebook scale — every…</itunes:subtitle>
+      <itunes:subtitle>React Core Team member Sunil Pai in the chair today. React is a complicated project. It's open source but lead by facebook. That's a hard pill for many to swollow. But, for it, we get a framework that's battle-tested at facebook scale — every…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>75</itunes:episode>
@@ -2345,11 +2238,7 @@ New developer convienciences around codemods,
 And new React Dev Tools features to help you profile, suspend component trees, and find your way around unfamiliar React apps.
 
 This chat is guaranteed to help you be a quicker, happier, more productive React developer.</itunes:summary>
-      <itunes:subtitle>Brian Vaughn joins us for an update on React Developer Tools.
-
-We talk about Fast Refresh for the web,
-New developer convienciences around codemods,
-And new React Dev Tools features to help you profile, suspend component trees, and find your way around…</itunes:subtitle>
+      <itunes:subtitle>Brian Vaughn joins us for an update on React Developer Tools. We talk about Fast Refresh for the web, New developer convienciences around codemods, And new React Dev Tools features to help you profile, suspend component trees, and find your way around…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>73</itunes:episode>
@@ -2391,9 +2280,7 @@ Host: chantastic</p>
       <itunes:summary>Today we're talking with Kitze about his transition from open source to product, what his development browser Sizzy has taught him about business, and the dangers of our hype-driven development cycles.
 
 We discuss what we think is wrong with the culture of web development today and how to keep focused on skills that won't be consumed by designer/developer robots.</itunes:summary>
-      <itunes:subtitle>Today we're talking with Kitze about his transition from open source to product, what his development browser Sizzy has taught him about business, and the dangers of our hype-driven development cycles.
-
-We discuss what we think is wrong with the culture…</itunes:subtitle>
+      <itunes:subtitle>Today we're talking with Kitze about his transition from open source to product, what his development browser Sizzy has taught him about business, and the dangers of our hype-driven development cycles. We discuss what we think is wrong with the culture…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>72</itunes:episode>
@@ -2456,12 +2343,8 @@ He shares the lessons and patterns they've learned and how they're baking great 
 
 Fetch-on-render, fetch-then-render, and Render-as-you-fetch are patterns you'll be hearing more often as Suspense picks up steam.  
 
-Thankfully, in today's episode Joe helps us navigate that verbiage and determine what our first steps with Suspense should be.  </itunes:summary>
-      <itunes:subtitle>In the immortal words of TLC, &quot;Don't go chasing waterfalls&quot;.  
-Turns out they're really easy to find in React today.  
-
-Joe Savona joins us to talk about avoiding waterfalls in your React code.  
-He's here for our 2nd of 6 React Conf 2019…</itunes:subtitle>
+Thankfully, in today's episode Joe helps us navigate that verbiage and determine what our first steps with Suspense should be.</itunes:summary>
+      <itunes:subtitle>In the immortal words of TLC, &quot;Don't go chasing waterfalls&quot;. Turns out they're really easy to find in React today. Joe Savona joins us to talk about avoiding waterfalls in your React code. He's here for our 2nd of 6 React Conf 2019 interviews…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>71</itunes:episode>
@@ -2510,10 +2393,7 @@ We start with Andrew Clark to learn what this React Conf 2019 means for us — 
 He's a core team member who cut his React teeth on the fiber re-write and he's been deep in Concurrent React for 3 years.
 
 We chat about future features, prerelease channels, and how Suspense is preparing the way for others to bring cooperative concurrency to their libraries, applications, and frameworks.</itunes:summary>
-      <itunes:subtitle>Today we kick off our first of 6 React Conf interviews.
-
-We start with Andrew Clark to learn what this React Conf 2019 means for us — our libraries and apps.
-He's a core team member who cut his React teeth on the fiber re-write and he's been deep in…</itunes:subtitle>
+      <itunes:subtitle>Today we kick off our first of 6 React Conf interviews. We start with Andrew Clark to learn what this React Conf 2019 means for us — our libraries and apps. He's a core team member who cut his React teeth on the fiber re-write and he's been deep in…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>70</itunes:episode>
@@ -2564,11 +2444,8 @@ And I suspect that Suspense and Concurrent Mode will have a good showing.
 So — in anticipation and excitement — I asked friend of the show, Swyx, to join me for a Suspense/Concurrent React rundown episode — covering everything you need to know so far and what we hope to see at this year's event.  
 
 Neither of us have priviliged info.  
-We're just two nerds who like to keep abreast of React's most exciting future feature.  </itunes:summary>
-      <itunes:subtitle>This week is React Conf!  
-And I suspect that Suspense and Concurrent Mode will have a good showing.  
-
-So — in anticipation and excitement — I asked friend of the show, Swyx, to join me for a Suspense/Concurrent React rundown episode — covering…</itunes:subtitle>
+We're just two nerds who like to keep abreast of React's most exciting future feature.</itunes:summary>
+      <itunes:subtitle>This week is React Conf! And I suspect that Suspense and Concurrent Mode will have a good showing. So — in anticipation and excitement — I asked friend of the show, Swyx, to join me for a Suspense/Concurrent React rundown episode — covering everything…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>69</itunes:episode>
@@ -2624,10 +2501,7 @@ But she offers hope, to teams that prioritize the work of design engineering.
 
 Do not miss her talk CSS Algorithms.
 It's — hands down — my favorite talk of 2019.</itunes:summary>
-      <itunes:subtitle>Today we sit with Lara Schenck to discuss CSS Algorithms and my favorite term of the year: Turd Driven Development.  
-
-She's brilliant, obviously.
-And It's a real treat to chat with someone who shares my affinity for CSS and a stoic acceptance of how…</itunes:subtitle>
+      <itunes:subtitle>Today we sit with Lara Schenck to discuss CSS Algorithms and my favorite term of the year: Turd Driven Development. She's brilliant, obviously. And It's a real treat to chat with someone who shares my affinity for CSS and a stoic acceptance of how…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>68</itunes:episode>
@@ -2677,11 +2551,7 @@ Swizec has an incredible work ethic — regularly blogging, vlogging, live strea
 How does he do all that and keep a full-time job at a startup?
 
 Today, we try to find out what his secret is and how to mimic that focus.</itunes:summary>
-      <itunes:subtitle>This week we sit with Swizec Teller and learn how to get more done in every day.
-
-Swizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3.
-
-How does he do all…</itunes:subtitle>
+      <itunes:subtitle>This week we sit with Swizec Teller and learn how to get more done in every day. Swizec has an incredible work ethic — regularly blogging, vlogging, live streaming, and writing books on your favorite web technologies React and D3. How does he do all…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>67</itunes:episode>
@@ -2751,13 +2621,8 @@ And how do you make sure everyone is heard and feels good about their work?
 If you work remote — or hope to work remote — these questions are at the forefront of your mind as you decide whether or not to DM that co-worker or waffle between which emoji expresses your sentiment best.  
 
 We got you.  
-This episode is brimming with tips and tricks for you.  </itunes:summary>
-      <itunes:subtitle>This week we continue our discussion with Jonathan Cutrell about the future of work.  
-This time, we're talking about teamwork.  
-
-We tackle a few important questions.  
-How do you invest in a team that is separated by hundreds of miles?  
-How do you…</itunes:subtitle>
+This episode is brimming with tips and tricks for you.</itunes:summary>
+      <itunes:subtitle>This week we continue our discussion with Jonathan Cutrell about the future of work. This time, we're talking about teamwork. We tackle a few important questions. How do you invest in a team that is separated by hundreds of miles? How do you find…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>66</itunes:episode>
@@ -2814,13 +2679,8 @@ So this is part one of a two parter.
 
 Today, we glean from Jonathan's transition from musician to developer.
 We discover how constrained systems like music primed him for life as a developer, and the  ways in which all systems being infused with our humanity.
-We talk about how to keep doing work you love and finding, or creating, a company that will help you do.
-</itunes:summary>
-      <itunes:subtitle>This week we sit down with Jonathan Cutrell.
-He's the host of the beloved podcast Developer Tea and co-found Spec, the very Network that this show belongs to.
-
-Now, when podcasters get together and talk. They talk... for hours.
-So this is part one of a…</itunes:subtitle>
+We talk about how to keep doing work you love and finding, or creating, a company that will help you do.</itunes:summary>
+      <itunes:subtitle>This week we sit down with Jonathan Cutrell. He's the host of the beloved podcast Developer Tea and co-found Spec, the very Network that this show belongs to. Now, when podcasters get together and talk. They talk... for hours. So this is part one of a…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>65</itunes:episode>
@@ -2869,8 +2729,7 @@ Host: chantastic</p>
       <itunes:duration>00:52:54</itunes:duration>
       <itunes:summary>This week we sit down with Chris Toomey and address all the holy wars:
 Elm vs React, TypeScript vs JavaScript, product vs development, and even VS Code vs Vim.</itunes:summary>
-      <itunes:subtitle>This week we sit down with Chris Toomey and address all the holy wars:
-Elm vs React, TypeScript vs JavaScript, product vs development, and even VS Code vs Vim.</itunes:subtitle>
+      <itunes:subtitle>This week we sit down with Chris Toomey and address all the holy wars: Elm vs React, TypeScript vs JavaScript, product vs development, and even VS Code vs Vim.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>64</itunes:episode>
@@ -2948,13 +2807,7 @@ Why it’s critical for building and branding your business,
 And how we get started.
 
 I believe it has the potential to change your career.</itunes:summary>
-      <itunes:subtitle>This week we diverge from our typical technical focus to talk about communication.
-
-Many of you are developing a product.
-Whether that be an open source library,
-course material on your favorite framework,
-or your skills a freelance developer —
-you are…</itunes:subtitle>
+      <itunes:subtitle>This week we diverge from our typical technical focus to talk about communication. Many of you are developing a product. Whether that be an open source library, course material on your favorite framework, or your skills a freelance developer — you are…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>63</itunes:episode>
@@ -3004,11 +2857,7 @@ He's working with Gatsby on projects like gatsby-mdx and gatsby-themes.
 So we talk about what Gatsby Themes are, why they promise to bring a new wave of shareability to Gatsby sites, and what you need to know to start using them.
 
 We also talk about designing a workflow around sharing what you know and building an effective content pipeline.</itunes:summary>
-      <itunes:subtitle>This week we sit down with Chris Biscardi — open source developer and consultant.
-
-He's working with Gatsby on projects like gatsby-mdx and gatsby-themes.
-
-So we talk about what Gatsby Themes are, why they promise to bring a new wave of shareability to…</itunes:subtitle>
+      <itunes:subtitle>This week we sit down with Chris Biscardi — open source developer and consultant. He's working with Gatsby on projects like gatsby-mdx and gatsby-themes. So we talk about what Gatsby Themes are, why they promise to bring a new wave of shareability to…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>62</itunes:episode>
@@ -3056,10 +2905,7 @@ He tells us what package registries are and why GitHub is uniquely suited to tak
 
 This is an awesome chat if you'd like to learn more about where your packages may be coming from in the future.
 It's also a fantastic lens into the great engineering and design thinking that is alive and well at GitHub — and how the Dear GitHub letter sparked a new wave of innovation.</itunes:summary>
-      <itunes:subtitle>This week we sit down with Phani Raju.
-
-He's a Staff Engineer at GitHub and lead on the GitHub Package Registry.
-He tells us what package registries are and why GitHub is uniquely suited to take them to the next step in security, trust, and user…</itunes:subtitle>
+      <itunes:subtitle>This week we sit down with Phani Raju. He's a Staff Engineer at GitHub and lead on the GitHub Package Registry. He tells us what package registries are and why GitHub is uniquely suited to take them to the next step in security, trust, and user…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>61</itunes:episode>
@@ -3101,9 +2947,7 @@ Host: chantastic</p>
 We talk about learning React without the buzzwords, his new router — Navi — and how to make some React bacon.
 
 This is a great episode for those who have had trouble keeping up with React and want to discover and master the things have remained the same</itunes:summary>
-      <itunes:subtitle>This week on React Podcast we sit down with James K Nelson. We discuss what makes React hard to learn and how he's addressing that with his teaching platform frontarm.com.
-
-We talk about learning React without the buzzwords, his new router — Navi — and…</itunes:subtitle>
+      <itunes:subtitle>This week on React Podcast we sit down with James K Nelson. We discuss what makes React hard to learn and how he's addressing that with his teaching platform frontarm.com. We talk about learning React without the buzzwords, his new router — Navi — and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>60</itunes:episode>
@@ -3151,11 +2995,7 @@ We talk about the perfect TLD, working with a team, finding psychological safety
 Jamison is co-host of the podcast Soft Skills Engineering where he and Dave Smith answer non-technical questions for technical folks.
 It's a great show that I highly recommend.
 check it out at softskills.audio</itunes:summary>
-      <itunes:subtitle>This week we talk Jamison Dance about the parts of programming that are distinctly non-technical.
-
-We talk about the perfect TLD, working with a team, finding psychological safety, the organization of React Rally, and how to recycle batteries.
-
-Jamison…</itunes:subtitle>
+      <itunes:subtitle>This week we talk Jamison Dance about the parts of programming that are distinctly non-technical. We talk about the perfect TLD, working with a team, finding psychological safety, the organization of React Rally, and how to recycle batteries. Jamison is…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>59</itunes:episode>
@@ -3203,11 +3043,7 @@ She is the co-author of Learning React and Learning GraphQL. She travels the wor
 We talk about comedy and code and how to engage audiences with a little bit of funny.
 
 This is a great episode if you want to add a little GraphQL to your stack or learn how to give a hilarious conference talks.</itunes:summary>
-      <itunes:subtitle>This week we talk with Eve Porcello about getting started with GraphQL.
-
-She is the co-author of Learning React and Learning GraphQL. She travels the world with husband Alex Banks teaching JavaScript and telling jokes.
-
-We talk about comedy and code and…</itunes:subtitle>
+      <itunes:subtitle>This week we talk with Eve Porcello about getting started with GraphQL. She is the co-author of Learning React and Learning GraphQL. She travels the world with husband Alex Banks teaching JavaScript and telling jokes. We talk about comedy and code and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>58</itunes:episode>
@@ -3248,10 +3084,7 @@ And how to get a &quot;yes&quot; from someone you'd like to mentor you.
 We also discuss her new mentoring platform codingcoach.io and how it's helping connect developers based on technology and field.
 
 Buckle in and get ready to get help.</itunes:summary>
-      <itunes:subtitle>We sit down with venerable  Emma Bostian to talk mentorship.  
-She tells us all about different types of mentorship you can find,  
-At what phases in your career each type is most valuable,  
-And how to get a &quot;yes&quot; from someone you'd like to…</itunes:subtitle>
+      <itunes:subtitle>We sit down with venerable Emma Bostian to talk mentorship. She tells us all about different types of mentorship you can find, At what phases in your career each type is most valuable, And how to get a &quot;yes&quot; from someone you'd like to mentor…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>57</itunes:episode>
@@ -3293,11 +3126,7 @@ Host: chantastic</p>
 Paul is the creator of React-spring a library for animating UI based on spring physics.
 
 We talk about the library's origin, its future, and how to create lasting beauty on the web.</itunes:summary>
-      <itunes:subtitle>This week, on React Podcast, We sit with Paul Henschel and talk animation.
-
-Paul is the creator of React-spring a library for animating UI based on spring physics.
-
-We talk about the library's origin, its future, and how to create lasting beauty on the…</itunes:subtitle>
+      <itunes:subtitle>This week, on React Podcast, We sit with Paul Henschel and talk animation. Paul is the creator of React-spring a library for animating UI based on spring physics. We talk about the library's origin, its future, and how to create lasting beauty on the web.</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>56</itunes:episode>
@@ -3340,9 +3169,7 @@ Host: chantastic</p>
 We talk about his library redux-form and it's evolution to final-form — a framework agnostic approach to making dynamic forms easy.
 Along the way the talk open source maintenance and monetization struggles.
 If you've wanted open source fame, this is a good one to listen to.</itunes:summary>
-      <itunes:subtitle>This week we sit with Erik Rasmussen to discuss forms in React.
-We talk about his library redux-form and it's evolution to final-form — a framework agnostic approach to making dynamic forms easy.
-Along the way the talk open source maintenance and…</itunes:subtitle>
+      <itunes:subtitle>This week we sit with Erik Rasmussen to discuss forms in React. We talk about his library redux-form and it's evolution to final-form — a framework agnostic approach to making dynamic forms easy. Along the way the talk open source maintenance and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>55</itunes:episode>
@@ -3388,9 +3215,7 @@ Aaron is the co-founder and chief accessibility engineer at Accessible360 — wh
 He shares his first-hand experience on which practices work, which ones are bogus, where to focus our accessibility efforts, and which libraries provide the best starting point.
 
 I learned a ton. You will too.</itunes:summary>
-      <itunes:subtitle>This week, we talk accessibility pitfalls with Aaron Cannon.
-
-Aaron is the co-founder and chief accessibility engineer at Accessible360 — where he uses his experience as a blind developer to improve real-world accessibility for all citizens of the…</itunes:subtitle>
+      <itunes:subtitle>This week, we talk accessibility pitfalls with Aaron Cannon. Aaron is the co-founder and chief accessibility engineer at Accessible360 — where he uses his experience as a blind developer to improve real-world accessibility for all citizens of the web…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>54</itunes:episode>
@@ -3477,18 +3302,8 @@ We sit with Tim Neutkens, lead developer on Nextjs, an open source framework, fo
 
 He tells us how you can get back to that beautiful, fun PHP experience but with all of the benefits of SSR, HMR, AMP, and so many more initialisms.
 
-I'm so excited to share this chat about Next.js the next-live of static site generation.
-</itunes:summary>
-      <itunes:subtitle>Have you had the privilege of working in PHP?
-
-If you haven't let me tell you:
-You can have a dynamic website just by putting a single PHP file on a host, anywhere.
-
-It's magic
-
-For us React developers, everything is a lot more complicated.
-
-We want…</itunes:subtitle>
+I'm so excited to share this chat about Next.js the next-live of static site generation.</itunes:summary>
+      <itunes:subtitle>Have you had the privilege of working in PHP? If you haven't let me tell you: You can have a dynamic website just by putting a single PHP file on a host, anywhere. It's magic For us React developers, everything is a lot more complicated. We want…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>53</itunes:episode>
@@ -3562,15 +3377,7 @@ I'm excited that we get to learn more about one of the types of challenges that 
 And I'm so grateful that Sophia brought us into her story.  
 
 I know that her experience can give you hope — as you find a career that works for your specific cocktail of complications.</itunes:summary>
-      <itunes:subtitle>Navigating a career is tricky.  
-This is double true for women in tech.  
-Add a spouses career,
-traditional gender expectations,
-Single-parenting,
-Or illness to the mix
-And finding a satisfying career can feel impossible.
-
-Today, Sophia Shoemaker sits…</itunes:subtitle>
+      <itunes:subtitle>Navigating a career is tricky. This is double true for women in tech. Add a spouses career, traditional gender expectations, Single-parenting, Or illness to the mix And finding a satisfying career can feel impossible. Today, Sophia Shoemaker sits with…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>52</itunes:episode>
@@ -3640,13 +3447,7 @@ We talk with Michel about this wild of idea of state producers (not reducers) in
 
 Listen cautiously though.
 After this episode, you may never write a state reducer again...</itunes:summary>
-      <itunes:subtitle>How many times have you written a state reducer?
-100 times?
-100 times a month?
-
-Truth is, it's tricky for human brains to write performant state mutations in immutable terms.
-
-Maybe you're whip smart and you've got the theory on lock but the resulting…</itunes:subtitle>
+      <itunes:subtitle>How many times have you written a state reducer? 100 times? 100 times a month? Truth is, it's tricky for human brains to write performant state mutations in immutable terms. Maybe you're whip smart and you've got the theory on lock but the resulting…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>51</itunes:episode>
@@ -3682,7 +3483,7 @@ Host: chantastic</p>
 Chantastic Asks her about learning in public, interviewing the world’s greatest developers, the art of storytelling, and aggressive kindness that surround her #CodeNewbie twitter chats.
 
 They discuss podcasting, building a community you can trust, shower new developers with love and support, and what it takes to put on the most supportive conference in the world.</itunes:summary>
-      <itunes:subtitle>Saron Yitbarek is the CEO and founder of CodeNewbie, the most supportive community of programmers and people learning to code. She's also the vibrant host of the CodeNewbie Podcast, Basecs Podcast, and Command Line Heroes (a Red Hat…</itunes:subtitle>
+      <itunes:subtitle>Saron Yitbarek is the CEO and founder of CodeNewbie, the most supportive community of programmers and people learning to code. She's also the vibrant host of the CodeNewbie Podcast, Basecs Podcast, and Command Line Heroes (a Red Hat podcast). Chantastic…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>50</itunes:episode>
@@ -3721,10 +3522,7 @@ He joins us on React Podcast to talk about career, hobbies, and building a busin
 Chantastic asks him about break dancing, YouTube as a career development platform, weeding out hators, and making the jump to independent creator.
 
 They discuss podcasting, self-management, embracing ignorance, forcing confidence, determining content value, and importance of being kind to your favorite content creators.</itunes:summary>
-      <itunes:subtitle>Scott Tolinski is creator of Level Up Tutorials and co-host of Syntax — a tasty treats podcast for web developers.
-He joins us on React Podcast to talk about career, hobbies, and building a business.
-
-Chantastic asks him about break dancing, YouTube as…</itunes:subtitle>
+      <itunes:subtitle>Scott Tolinski is creator of Level Up Tutorials and co-host of Syntax — a tasty treats podcast for web developers. He joins us on React Podcast to talk about career, hobbies, and building a business. Chantastic asks him about break dancing, YouTube as a…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>49</itunes:episode>
@@ -3766,9 +3564,7 @@ Host: chantastic</p>
 Chantastic asks about his 6 year tenure at GitHub, the inspiration behind his primer.css slam poem, how their using CSS-in-JS and Lerna to structure their work, and his project Figma Actions for seamlessly building icons from Figma design files.
 
 They discuss design apps, Monorepos, GitHub Actions, CSS-in-JS, and why you should open source your systems.</itunes:summary>
-      <itunes:subtitle>Jon Rohan is an Engineer on the Design Systems Team at GitHub, building tooling for Octicons and Primer — their React component library.
-
-Chantastic asks about his 6 year tenure at GitHub, the inspiration behind his primer.css slam poem, how their using…</itunes:subtitle>
+      <itunes:subtitle>Jon Rohan is an Engineer on the Design Systems Team at GitHub, building tooling for Octicons and Primer — their React component library. Chantastic asks about his 6 year tenure at GitHub, the inspiration behind his primer.css slam poem, how their using…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>48</itunes:episode>
@@ -3810,9 +3606,7 @@ Host: chantastic</p>
 Chantastic asks about the approach Kent took while developing his career PayPal, what he had to give up to stay focused, and what's changed now that he's independent.
 
 They discuss learning by teaching, the importance of being consistent, avoiding the permission trap, and what it means to &quot;increase the impact of your value&quot;.</itunes:summary>
-      <itunes:subtitle>Kent C. Dodds is a blogger, podcaster, open sorcerer, and community builder that recently made the leap to full-time, independent educator.
-
-Chantastic asks about the approach Kent took while developing his career PayPal, what he had to give up to stay…</itunes:subtitle>
+      <itunes:subtitle>Kent C. Dodds is a blogger, podcaster, open sorcerer, and community builder that recently made the leap to full-time, independent educator. Chantastic asks about the approach Kent took while developing his career PayPal, what he had to give up to stay…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>47</itunes:episode>
@@ -3857,10 +3651,7 @@ He created the world best iPhone and Android app for GitHub — GitPoint.
 Chantastic asks about his experience creating GitPoint (a fully featured GitHub client, built in React Native), what performance vernacular like `tti`, `fcp`, and `Web Workers` mean, and common performance pitfalls and misunderstandings found in React apps.
 
 They discuss the importance of limiting scope to ship a product, the performance value of Hooks, tools and automations you can use today, and which projects to follow for inspiration.</itunes:summary>
-      <itunes:subtitle>Houssein Djirdeh works with the Developer Relations team at Google, educating React developers on web application performance.
-He created the world best iPhone and Android app for GitHub — GitPoint.
-
-Chantastic asks about his experience creating…</itunes:subtitle>
+      <itunes:subtitle>Houssein Djirdeh works with the Developer Relations team at Google, educating React developers on web application performance. He created the world best iPhone and Android app for GitHub — GitPoint. Chantastic asks about his experience creating GitPoint…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>46</itunes:episode>
@@ -3911,10 +3702,7 @@ This week Michael Jackson joins us again to discuss the pains of versioning, how
 Chantastic asks about upcoming how React Router v5 will take advantage of new features like Hooks and what versioning strategy they intend to employ with for legacy React Router users.
 
 They fumble clumsily around what the various characters in a package.json file mean, discuss outrageous prefixing as a defense mechanism, and partying at the 2019 JSConfUS in Carlsbad.</itunes:summary>
-      <itunes:subtitle>Versioning. How do we do it? It's a lot more complicated than &quot;just use semver!&quot;
-This week Michael Jackson joins us again to discuss the pains of versioning, how to avoid them, and why it all comes down to communication.
-
-Chantastic asks about…</itunes:subtitle>
+      <itunes:subtitle>Versioning. How do we do it? It's a lot more complicated than &quot;just use semver!&quot; This week Michael Jackson joins us again to discuss the pains of versioning, how to avoid them, and why it all comes down to communication. Chantastic asks about…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>45</itunes:episode>
@@ -3967,11 +3755,8 @@ Signup to learn more: <a href="https://chantastic.fm/news">https://chantastic.fm
 
 Chantastic asks about Amplify and AppSync, where they fit into AWS offerings, why they make authentication and GraphQL server setup a breeze, and how we can start using them.
 
-They discuss the opportunity and difficulty in podcast, the challenges of author a book, and travel the world speaking and educating.
-</itunes:summary>
-      <itunes:subtitle>Nader Dabit is the author on React Native in Action, Host of React Native Radio, Educator, Speaker, and doing developer relations for AWS Cloud.
-
-Chantastic asks about Amplify and AppSync, where they fit into AWS offerings, why they make authentication…</itunes:subtitle>
+They discuss the opportunity and difficulty in podcast, the challenges of author a book, and travel the world speaking and educating.</itunes:summary>
+      <itunes:subtitle>Nader Dabit is the author on React Native in Action, Host of React Native Radio, Educator, Speaker, and doing developer relations for AWS Cloud. Chantastic asks about Amplify and AppSync, where they fit into AWS offerings, why they make authentication…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>44</itunes:episode>
@@ -4019,9 +3804,7 @@ Signup to learn more: https://chantastic.fm/news</p>]]></content:encoded>
 Chantastic asks about Jamon's start in programming and entrepreneurship, why consultancies have an edge in Open Source, and how the Chain React conference plays into their business strategy.
 
 They discuss the team benefits of TypeScript, humble PHP beginnings, and the big differences between consultancy and product.</itunes:summary>
-      <itunes:subtitle>Jamon Holmgren is CTO and cofounder of Infinite Red, a consultancy that specializes in React Native.
-
-Chantastic asks about Jamon's start in programming and entrepreneurship, why consultancies have an edge in Open Source, and how the Chain React…</itunes:subtitle>
+      <itunes:subtitle>Jamon Holmgren is CTO and cofounder of Infinite Red, a consultancy that specializes in React Native. Chantastic asks about Jamon's start in programming and entrepreneurship, why consultancies have an edge in Open Source, and how the Chain React…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>43</itunes:episode>
@@ -4066,10 +3849,7 @@ She's worked for years as a developer advocate, giving brilliant talks across th
 Chantastic asks her about succeeding against mental illness, how she achieved meme status, why we should &quot;build dumb shit&quot;, and what the heck a developer advocate does.
 
 They discuss corporate &quot;change the world&quot; bullshit, casual racism, why you should teach what you know, and the shockingly unglamorous lifestyle of a conference speaker.</itunes:summary>
-      <itunes:subtitle>Sara is a developer on the beloved CodeSandbox app.
-She's worked for years as a developer advocate, giving brilliant talks across the world, and building some of the wildest sites on the web.
-
-Chantastic asks her about succeeding against mental illness…</itunes:subtitle>
+      <itunes:subtitle>Sara is a developer on the beloved CodeSandbox app. She's worked for years as a developer advocate, giving brilliant talks across the world, and building some of the wildest sites on the web. Chantastic asks her about succeeding against mental illness…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>42</itunes:episode>
@@ -4117,10 +3897,7 @@ There he uses TypeScript every day to keep code sturdy and maintainable.
 
 Chantastic asks Jared what we need to know to get a little TypeScript into our apps.
 They discuss the joys and pains of TypeScript in 2019 and how it compares to languages like Reason, OCaml, Fable, and Elm.</itunes:summary>
-      <itunes:subtitle>TypeScript. What is it? How does it help you write better code? Will it help you sleep better at night?
-
-Jared is a lead engineer at The Palmer Group, a strategy, design, and engineering firm.
-There he uses TypeScript every day to keep code sturdy and…</itunes:subtitle>
+      <itunes:subtitle>TypeScript. What is it? How does it help you write better code? Will it help you sleep better at night? Jared is a lead engineer at The Palmer Group, a strategy, design, and engineering firm. There he uses TypeScript every day to keep code sturdy and…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>41</itunes:episode>
@@ -4162,9 +3939,7 @@ Host: chantastic</p>
 Chantastic asks about building a startup on a plane, maximizing side hustle effort, the importance of networking, and what it's like to meet your heroes.
 
 They discuss  tips for getting great advice from smart people, building passive income, finding safe workplaces, and what it looks like to lift as you climb.</itunes:summary>
-      <itunes:subtitle>Cassidy Williams is a Senior Software Engineer CodePen in Seattle — using React, Redux, GraphQL, and Apollo Client to build the frontend of CodePen and CodePen Projects.
-
-Chantastic asks about building a startup on a plane, maximizing side hustle…</itunes:subtitle>
+      <itunes:subtitle>Cassidy Williams is a Senior Software Engineer CodePen in Seattle — using React, Redux, GraphQL, and Apollo Client to build the frontend of CodePen and CodePen Projects. Chantastic asks about building a startup on a plane, maximizing side hustle effort…</itunes:subtitle>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>40</itunes:episode>
@@ -4206,11 +3981,7 @@ Host: chantastic</p>
 Chantastic asks Kyle about his experience healing from burnout, identifying his value, interviewing as a senior developer, and evaluating team fit.
 
 They discuss the importance of networking, brand building, managing your energy, fighting the desire for more, and weaving it all together.</itunes:summary>
-      <itunes:subtitle>Kyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer.
-
-Chantastic asks Kyle about his experience healing from burnout, identifying his value, interviewing as a senior developer, and evaluating team fit.
-
-They discuss the…</itunes:subtitle>
+      <itunes:subtitle>Kyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer. Chantastic asks Kyle about his experience healing from burnout, identifying his value, interviewing as a senior developer, and evaluating team fit. They discuss the…</itunes:subtitle>
       <itunes:keywords>senior dev, reacts, javascript, flow, burnout, interviewing, react, brand building, web development</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -4253,9 +4024,7 @@ Host: chantastic</p>
 Chantastic asks Kyle about his experience breaking into web development, how he navigated the early portion of his career, and the inspiration behind his show secondCareerDevs.
 
 They discuss the importance of finding your community, learning how to learn, and how to make progress on your side projects by live streaming your work.</itunes:summary>
-      <itunes:subtitle>Kyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer.
-
-Chantastic asks Kyle about his experience breaking into web development, how he navigated the early portion of his career, and the inspiration behind his show…</itunes:subtitle>
+      <itunes:subtitle>Kyle is a JavaScript engineer at Webflow, speaker, educator, and Twitch streamer. Chantastic asks Kyle about his experience breaking into web development, how he navigated the early portion of his career, and the inspiration behind his show…</itunes:subtitle>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>38</itunes:episode>
@@ -4297,9 +4066,7 @@ Host: chantastic</p>
 Chantastic asks Brian about the new profiler tools he's been working on (available to React v16.5 apps), React Core team dynamics, and the future of windowing in React and browsers.
 
 They discuss a handful of practical performance tips, Concurrent rendering in React, React.memo and the useMemo Hook, and how to decide with your human brain when performance tuning is necessary.</itunes:summary>
-      <itunes:subtitle>Brian Vaughn is a member of the React Core team and creator of libraries like react-virtualized and react-window. He's a wealth of knowledge in React performance and application profiling.
-
-Chantastic asks Brian about the new profiler tools he's been…</itunes:subtitle>
+      <itunes:subtitle>Brian Vaughn is a member of the React Core team and creator of libraries like react-virtualized and react-window. He's a wealth of knowledge in React performance and application profiling. Chantastic asks Brian about the new profiler tools he's been…</itunes:subtitle>
       <itunes:keywords>accessibility, javascript, performance, a11y, react, reacts, web development</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -4342,9 +4109,7 @@ Shawn is a voracious learner and loves to share what he's learning and believes 
 Chantastic asks Shawn about what's new in React and how r/reactjs is helping developers learn React, get connected in the community, and find jobs.
 
 They discuss strategies for being a lifelong learner, how to get started in React, the growth of React's API surface area, Hooks, Suspense, Concurrent Mode, designing APIs, and the future of React.</itunes:summary>
-      <itunes:subtitle>Shawn Swyx Wang moderates and organizes r/reactjs on Reddit.
-He also works on developer experience at Netlify.
-Shawn is a voracious learner and loves to share what he's learning and believes that everyone — regardless of experience — should &quot;learn…</itunes:subtitle>
+      <itunes:subtitle>Shawn Swyx Wang moderates and organizes r/reactjs on Reddit. He also works on developer experience at Netlify. Shawn is a voracious learner and loves to share what he's learning and believes that everyone — regardless of experience — should &quot;learn…</itunes:subtitle>
       <itunes:keywords>react fiber, javascript, react suspense, reacts, react hooks, react, web development, r/reactjs</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -4699,9 +4464,7 @@ Host: chantastic</p>
 Chantastic asks them about the story of design at GitHub, what role React will play in future systems, and what community tools that make their job easier.
 They talk Rails, Lerna, monorepos, Figma, component APIs, and the importance of supporting your design system by supporting designers and engineers.
 It’s a great discussion for everyone looking to improve processes in a legacy application.</itunes:summary>
-      <itunes:subtitle>Diana and Emily create design systems at GitHub.
-Chantastic asks them about the story of design at GitHub, what role React will play in future systems, and what community tools that make their job easier.
-They talk Rails, Lerna, monorepos, Figma…</itunes:subtitle>
+      <itunes:subtitle>Diana and Emily create design systems at GitHub. Chantastic asks them about the story of design at GitHub, what role React will play in future systems, and what community tools that make their job easier. They talk Rails, Lerna, monorepos, Figma…</itunes:subtitle>
       <itunes:keywords>design, javascript, software development, coding, open source, microsoft, figma, react, programming, github, front-end, design systems</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -5088,10 +4851,8 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:author>Michael Jackson and Michael Chan</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/012.jpg"/>
       <itunes:duration>00:55:28</itunes:duration>
-      <itunes:summary>Sara Vieira is easily one of the most entertaining people we've ever had on this show. She has been working with React over the past few years and has recently been traveling around Europe and giving free workshops on React in London and at React Finland.
-
-</itunes:summary>
-      <itunes:subtitle>Sara Vieira is easily one of the most entertaining people we've ever had on this show. She has been working with React over the past few years and has recently been traveling around Europe and giving free workshops on React in London and at React…</itunes:subtitle>
+      <itunes:summary>Sara Vieira is easily one of the most entertaining people we've ever had on this show. She has been working with React over the past few years and has recently been traveling around Europe and giving free workshops on React in London and at React Finland.</itunes:summary>
+      <itunes:subtitle>Sara Vieira is easily one of the most entertaining people we've ever had on this show. She has been working with React over the past few years and has recently been traveling around Europe and giving free workshops on React in London and at React Finland.</itunes:subtitle>
       <itunes:keywords>javascript, react native, front-end, software development, coding, react, programming</itunes:keywords>
       <itunes:explicit>true</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -5120,9 +4881,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:author>Michael Jackson and Michael Chan</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/011.jpg"/>
       <itunes:duration>00:41:33</itunes:duration>
-      <itunes:summary>Sophie Alpert is a core contributor to React and is currently the engineering manager for the React team at Facebook. She has been contributing to React for over 3 years now, making her first contributions while she was working as an engineer at Khan Academy.
-
-</itunes:summary>
+      <itunes:summary>Sophie Alpert is a core contributor to React and is currently the engineering manager for the React team at Facebook. She has been contributing to React for over 3 years now, making her first contributions while she was working as an engineer at Khan Academy.</itunes:summary>
       <itunes:subtitle>Sophie Alpert is a core contributor to React and is currently the engineering manager for the React team at Facebook. She has been contributing to React for over 3 years now, making her first contributions while she was working as an engineer at Khan…</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
@@ -5152,12 +4911,8 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/010.jpg"/>
       <itunes:duration>00:33:43</itunes:duration>
-      <itunes:summary>Ives van Hoorne is the creator of CodeSandbox; an online code editor written completely in React. Although CodeSandbox is written in React, it can be used to build applications for any front-end framework.
-
-</itunes:summary>
-      <itunes:subtitle>Ives van Hoorne is the creator of CodeSandbox; an online code editor written completely in React. Although CodeSandbox is written in React, it can be used to build applications for any front-end framework.
-
-</itunes:subtitle>
+      <itunes:summary>Ives van Hoorne is the creator of CodeSandbox; an online code editor written completely in React. Although CodeSandbox is written in React, it can be used to build applications for any front-end framework.</itunes:summary>
+      <itunes:subtitle>Ives van Hoorne is the creator of CodeSandbox; an online code editor written completely in React. Although CodeSandbox is written in React, it can be used to build applications for any front-end framework.</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -5185,9 +4940,7 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/009.jpg"/>
       <itunes:duration>00:56:19</itunes:duration>
-      <itunes:summary>Kye Hohenberger is the author of the Emotion JavaScript library, a popular choice among React developers who prefer using CSS-in-JS to traditional CSS stylesheets. In this episode we discuss his work on Emotion including where he got the initial inspiration for the project and his motivation for creating it. We also discuss the future of the project and what may be in store for the future of CSS-in-JS.
-
-</itunes:summary>
+      <itunes:summary>Kye Hohenberger is the author of the Emotion JavaScript library, a popular choice among React developers who prefer using CSS-in-JS to traditional CSS stylesheets. In this episode we discuss his work on Emotion including where he got the initial inspiration for the project and his motivation for creating it. We also discuss the future of the project and what may be in store for the future of CSS-in-JS.</itunes:summary>
       <itunes:subtitle>Kye Hohenberger is the author of the Emotion JavaScript library, a popular choice among React developers who prefer using CSS-in-JS to traditional CSS stylesheets. In this episode we discuss his work on Emotion including where he got the initial…</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
@@ -5216,9 +4969,7 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/008.jpg"/>
       <itunes:duration>00:38:36</itunes:duration>
-      <itunes:summary>Nitin Tulswani is a prolific developer and the creator of react-perf-devtool, a library that helps with profiling the performance of your React components since react-addons-perf was deprecated in React 16. In this episode we discuss Nitin's approach to writing code and the motivation behind several of his open source projects.
-
-</itunes:summary>
+      <itunes:summary>Nitin Tulswani is a prolific developer and the creator of react-perf-devtool, a library that helps with profiling the performance of your React components since react-addons-perf was deprecated in React 16. In this episode we discuss Nitin's approach to writing code and the motivation behind several of his open source projects.</itunes:summary>
       <itunes:subtitle>Nitin Tulswani is a prolific developer and the creator of react-perf-devtool, a library that helps with profiling the performance of your React components since react-addons-perf was deprecated in React 16. In this episode we discuss Nitin's approach to…</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
@@ -5247,9 +4998,7 @@ Hosts: Michael Jackson and chantastic</p>
       <itunes:author>Michael Jackson, Jed Watson, and Michael Chan</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/007.jpg"/>
       <itunes:duration>00:59:08</itunes:duration>
-      <itunes:summary>James Long is a prolific blogger and the author of several open source libraries including Prettier. He has recently started developing Actual, a budgeting app built in React and Electron. In this episode we talk about James' approach to business, as well as take a peek behind the scenes at how he works with React.
-
-</itunes:summary>
+      <itunes:summary>James Long is a prolific blogger and the author of several open source libraries including Prettier. He has recently started developing Actual, a budgeting app built in React and Electron. In this episode we talk about James' approach to business, as well as take a peek behind the scenes at how he works with React.</itunes:summary>
       <itunes:subtitle>James Long is a prolific blogger and the author of several open source libraries including Prettier. He has recently started developing Actual, a budgeting app built in React and Electron. In this episode we talk about James' approach to business, as…</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
@@ -5280,9 +5029,7 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/006.jpg"/>
       <itunes:duration>00:45:39</itunes:duration>
-      <itunes:summary>Andrew Clark is a developer on the React core team at Facebook who has been working on asynchronous rendering. In this episode we do a deep dive on some of the decisions behind the implementation of async mode in React 16 as well as talk about how applications can benefit from using it.
-
-</itunes:summary>
+      <itunes:summary>Andrew Clark is a developer on the React core team at Facebook who has been working on asynchronous rendering. In this episode we do a deep dive on some of the decisions behind the implementation of async mode in React 16 as well as talk about how applications can benefit from using it.</itunes:summary>
       <itunes:subtitle>Andrew Clark is a developer on the React core team at Facebook who has been working on asynchronous rendering. In this episode we do a deep dive on some of the decisions behind the implementation of async mode in React 16 as well as talk about how…</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
@@ -5311,9 +5058,7 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/005.jpg"/>
       <itunes:duration>00:36:36</itunes:duration>
-      <itunes:summary>In this episode Michael Jackson talks with David Khourshid about State Machines. David is a developer on the Visual Studio Live Share team at Microsoft. Recently, he's been exploring methods of using finite state machines together with React to create predictable flows through applications that are easy to follow and test.
-
-</itunes:summary>
+      <itunes:summary>In this episode Michael Jackson talks with David Khourshid about State Machines. David is a developer on the Visual Studio Live Share team at Microsoft. Recently, he's been exploring methods of using finite state machines together with React to create predictable flows through applications that are easy to follow and test.</itunes:summary>
       <itunes:subtitle>In this episode Michael Jackson talks with David Khourshid about State Machines. David is a developer on the Visual Studio Live Share team at Microsoft. Recently, he's been exploring methods of using finite state machines together with React to create…</itunes:subtitle>
       <itunes:keywords>front-end, javascript, react native, software development, coding, react, programming</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
@@ -5342,12 +5087,8 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/004.jpg"/>
       <itunes:duration>00:45:55</itunes:duration>
-      <itunes:summary>In this episode Michael Jackson talks with Henry Zhu, maintainer of the hugely popular Babel project, about open source sustainability and what's coming next for the Babel project.
-
-</itunes:summary>
-      <itunes:subtitle>In this episode Michael Jackson talks with Henry Zhu, maintainer of the hugely popular Babel project, about open source sustainability and what's coming next for the Babel project.
-
-</itunes:subtitle>
+      <itunes:summary>In this episode Michael Jackson talks with Henry Zhu, maintainer of the hugely popular Babel project, about open source sustainability and what's coming next for the Babel project.</itunes:summary>
+      <itunes:subtitle>In this episode Michael Jackson talks with Henry Zhu, maintainer of the hugely popular Babel project, about open source sustainability and what's coming next for the Babel project.</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -5375,9 +5116,7 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/003.jpg"/>
       <itunes:duration>00:35:40</itunes:duration>
-      <itunes:summary>In this episode Michael Jackson talks with Dan Abramov, author of Redux and create-react-app, about the responsibility that comes with being an influential voice for React, how future versions of React will leverage requestIdleCallback to schedule work, and the possibility of a future API for React that makes it easier to do async work.
-
-</itunes:summary>
+      <itunes:summary>In this episode Michael Jackson talks with Dan Abramov, author of Redux and create-react-app, about the responsibility that comes with being an influential voice for React, how future versions of React will leverage requestIdleCallback to schedule work, and the possibility of a future API for React that makes it easier to do async work.</itunes:summary>
       <itunes:subtitle>In this episode Michael Jackson talks with Dan Abramov, author of Redux and create-react-app, about the responsibility that comes with being an influential voice for React, how future versions of React will leverage requestIdleCallback to schedule work…</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, front-end, react, programming</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
@@ -5406,12 +5145,8 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/002.jpg"/>
       <itunes:duration>00:35:43</itunes:duration>
-      <itunes:summary>In this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.
-
-</itunes:summary>
-      <itunes:subtitle>In this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.
-
-</itunes:subtitle>
+      <itunes:summary>In this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.</itunes:summary>
+      <itunes:subtitle>In this episode Michael Jackson talks with Jared Palmer about Razzle, After.js, Formik, several other open source libraries from Jared, as well as TypeScript and the implications of the upcoming async APIs in React.</itunes:subtitle>
       <itunes:keywords>javascript, react native, front-end, software development, coding, react, programming</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -5439,9 +5174,7 @@ Host: Michael Jackson</p>
       <itunes:author>Michael Jackson</itunes:author>
       <itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/001.jpg"/>
       <itunes:duration>00:35:06</itunes:duration>
-      <itunes:summary>Welcome to the inaugural episode of The React Podcast. In this episode Michael Jackson talks with Nicolas Gallagher about his project React Native for Web, the React Native API, how Twitter's new mobile website is powered by React Native for Web, and more.
-
-</itunes:summary>
+      <itunes:summary>Welcome to the inaugural episode of The React Podcast. In this episode Michael Jackson talks with Nicolas Gallagher about his project React Native for Web, the React Native API, how Twitter's new mobile website is powered by React Native for Web, and more.</itunes:summary>
       <itunes:subtitle>Welcome to the inaugural episode of The React Podcast. In this episode Michael Jackson talks with Nicolas Gallagher about his project React Native for Web, the React Native API, how Twitter's new mobile website is powered by React Native for Web, and…</itunes:subtitle>
       <itunes:keywords>javascript, react native, software development, coding, react, programming, front-end</itunes:keywords>
       <itunes:explicit>false</itunes:explicit>

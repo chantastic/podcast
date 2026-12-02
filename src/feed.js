@@ -175,6 +175,11 @@ export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX, { footer = tru
   return best + suffix;
 }
 
+// Item itunes:summary / itunes:subtitle: the generated summary (what the description leads with) when the episode
+// has one, else the stored summary / subtitle. The subtitle is one line (before the 255-character cap).
+export const itemSummary = (e) => String(e?.transcriptSummary || e?.summary || '').trim();
+export const itemSubtitle = (e) => String(e?.transcriptSummary || e?.subtitle || e?.summary || '').replace(/\s+/g, ' ').trim();
+
 const personTags = (people = []) => [...people.filter((p) => p.role === 'host'), ...people.filter((p) => p.role === 'guest')];
 
 // Feed item description / content:encoded: the in-player notes. The same HTML is used for both.
@@ -343,8 +348,11 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
     if (e.author) L.push(`      <itunes:author>${esc(e.author)}</itunes:author>`);
     if (e.imageKey) L.push(`      <itunes:image href="${esc(imageUrl(show, env, e))}"/>`);
     L.push(`      <itunes:duration>${esc(e.duration)}</itunes:duration>`);
-    if (e.summary) L.push(`      <itunes:summary>${esc(e.summary)}</itunes:summary>`);
-    if (e.subtitle) L.push(`      <itunes:subtitle>${esc(subtitle255(e.subtitle))}</itunes:subtitle>`);
+    // The summary the description leads with (the generated one once the episode has it), so an app that shows
+    // itunes:summary or itunes:subtitle does not show older prose. The subtitle is a single line.
+    const summary = itemSummary(e), sub = itemSubtitle(e);
+    if (summary) L.push(`      <itunes:summary>${esc(summary)}</itunes:summary>`);
+    if (sub) L.push(`      <itunes:subtitle>${esc(subtitle255(sub))}</itunes:subtitle>`);
     if (e.keywords) L.push(`      <itunes:keywords>${esc(e.keywords)}</itunes:keywords>`);
     L.push(`      <itunes:explicit>${explicitValue(e.explicit)}</itunes:explicit>`);
     L.push(`      <itunes:episodeType>${esc(e.episodeType)}</itunes:episodeType>`);
