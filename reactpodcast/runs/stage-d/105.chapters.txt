@@ -1,11 +1,10 @@
-00:00:00 Intro and Infinite Red sponsor
+00:00:00 Intro and sponsor
 00:02:03 From Rails and Meteor to Chromatic
-00:04:49 How Storybook came to Chromatic
+00:04:49 History of Storybook
 00:08:26 What Storybook and stories are
 00:11:40 Stories as tests and documentation
-00:17:29 Args and controls preview
-00:21:40 Storybook Server for Rails
-00:29:36 Composition of Storybooks
-00:38:51 Writing stories with args
+00:21:40 Storybook 6 server support
+00:29:36 Storybook composition
+00:38:51 Args, controls, and actions
 00:45:28 Essential add-ons
 00:51:22 Getting involved and sign-off

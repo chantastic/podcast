@@ -3,26 +3,26 @@
  "slug": "105",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "bcbfb044d188086e40db258ab433552137833af419b413ee491895774e07a1a2",
- "prompt": "d4",
+ "key": "7c9415fd5c1324ea0c9bebc1e93be9c925367d54e26a3768103bddcdcf80fbca",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 201,
  "estimate": {
-  "inputTokens": 18548,
+  "inputTokens": 18675,
   "outputTokens": 1000,
-  "usd": 0.0942
+  "usd": 0.0947
  },
  "usage": {
-  "input": 22364,
-  "output": 680,
+  "input": 22517,
+  "output": 640,
   "cacheRead": 0
  },
- "costUsd": 0.1031,
+ "costUsd": 0.1029,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Intro and Infinite Red sponsor"
+   "title": "Intro and sponsor"
   },
   {
    "start_ms": 123287,
@@ -32,7 +32,7 @@
   {
    "start_ms": 289820,
    "line": 18,
-   "title": "How Storybook came to Chromatic"
+   "title": "History of Storybook"
   },
   {
    "start_ms": 506640,
@@ -45,24 +45,19 @@
    "title": "Stories as tests and documentation"
   },
   {
-   "start_ms": 1049730,
-   "line": 56,
-   "title": "Args and controls preview"
-  },
-  {
    "start_ms": 1300280,
    "line": 70,
-   "title": "Storybook Server for Rails"
+   "title": "Storybook 6 server support"
   },
   {
    "start_ms": 1776360,
    "line": 102,
-   "title": "Composition of Storybooks"
+   "title": "Storybook composition"
   },
   {
    "start_ms": 2331900,
    "line": 141,
-   "title": "Writing stories with args"
+   "title": "Args, controls, and actions"
   },
   {
    "start_ms": 2728500,
@@ -89,11 +84,6 @@
    "mentions": 87
   },
   {
-   "name": "Storybook 6",
-   "kind": "work",
-   "mentions": 4
-  },
-  {
    "name": "Tom Coleman",
    "kind": "person",
    "mentions": 3
@@ -109,14 +99,14 @@
    "mentions": 24
   },
   {
+   "name": "composition",
+   "kind": "concept",
+   "mentions": 10
+  },
+  {
    "name": "controls",
    "kind": "technology",
    "mentions": 4
-  },
-  {
-   "name": "Composition",
-   "kind": "concept",
-   "mentions": 10
   },
   {
    "name": "component-driven development",
@@ -134,9 +124,19 @@
    "mentions": 17
   },
   {
+   "name": "visual testing",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
    "name": "Meteor",
    "kind": "technology",
    "mentions": 16
+  },
+  {
+   "name": "Arunoda",
+   "kind": "person",
+   "mentions": 3
   },
   {
    "name": "Knobs",
@@ -149,18 +149,12 @@
    "mentions": 3
   },
   {
-   "name": "Arunoda",
-   "kind": "person",
-   "mentions": 3
-  },
-  {
-   "name": "John Palmer",
-   "kind": "person",
+   "name": "add-on essentials",
+   "kind": "technology",
    "mentions": 1
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "names not said in the episode: Storybook-only",
- "createdAt": "2026-12-01T17:51:27.819Z"
+ "summary": "Tom Coleman shares what's new in Storybook 6: args, controls, composition, and Storybook Server for Rails and other server-rendered frameworks. He traces Storybook from Arunoda's React Storybook to Chromatic hiring its maintainers, and explains how stories double as tests and docs. You walk away with his case for component-driven development across the whole company.",
+ "createdAt": "2026-12-02T16:04:41.331Z"
 }
