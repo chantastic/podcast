@@ -3,31 +3,36 @@
  "slug": "94",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "a269383d381123dcf03f98863c9cf4435935ae496ad481dfbc38d33e31672500",
- "prompt": "d4",
+ "key": "3dfb46c1c27d38581eb475cc20fa0de3eb65dfa6e682816abd97880f10b4e461",
+ "prompt": "d6",
  "judge": "j2",
  "lines": 217,
  "estimate": {
-  "inputTokens": 17571,
+  "inputTokens": 17758,
   "outputTokens": 1000,
-  "usd": 0.0903
+  "usd": 0.091
  },
  "usage": {
-  "input": 21689,
-  "output": 654,
+  "input": 21909,
+  "output": 653,
   "cacheRead": 0
  },
- "costUsd": 0.0998,
+ "costUsd": 0.1007,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Intro and sponsor"
+   "title": "Intro and Infinite Red"
   },
   {
    "start_ms": 155500,
    "line": 14,
    "title": "Moving from Pose to Framer"
+  },
+  {
+   "start_ms": 375230,
+   "line": 26,
+   "title": "Product and open source together"
   },
   {
    "start_ms": 649870,
@@ -37,12 +42,17 @@
   {
    "start_ms": 1001530,
    "line": 64,
-   "title": "Product requirements and fear-driven development"
+   "title": "Eight weeks and fear-driven development"
   },
   {
    "start_ms": 1533830,
    "line": 95,
    "title": "Full stack correction for FLIP"
+  },
+  {
+   "start_ms": 2004620,
+   "line": 131,
+   "title": "Crossfade and orchestration"
   },
   {
    "start_ms": 2210290,
@@ -57,17 +67,17 @@
   {
    "start_ms": 2761710,
    "line": 185,
-   "title": "Open source at a company"
+   "title": "Open source as a job"
   },
   {
    "start_ms": 2945083,
    "line": 196,
-   "title": "Future of web animation and 3D"
+   "title": "The future of web animation and 3D"
   },
   {
    "start_ms": 3120280,
    "line": 208,
-   "title": "Wrap up"
+   "title": "Sign-off"
   }
  ],
  "chaptersRefused": [],
@@ -81,11 +91,6 @@
    "name": "Framer Motion",
    "kind": "technology",
    "mentions": 13
-  },
-  {
-   "name": "Matt Perry",
-   "kind": "person",
-   "mentions": 3
   },
   {
    "name": "Framer",
@@ -108,12 +113,12 @@
    "mentions": 2
   },
   {
-   "name": "shared layout transitions",
+   "name": "fear-driven development",
    "kind": "concept",
    "mentions": 2
   },
   {
-   "name": "fear-driven development",
+   "name": "shared layout transitions",
    "kind": "concept",
    "mentions": 2
   },
@@ -146,10 +151,14 @@
    "name": "react-three-fiber",
    "kind": "technology",
    "mentions": 1
+  },
+  {
+   "name": "Matt Perry",
+   "kind": "person",
+   "mentions": 3
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "names not said in the episode: React-first",
- "createdAt": "2026-12-01T18:10:53.868Z"
+ "summary": "Matt Perry is building Magic Motion into Framer Motion, using the same open source library that powers Framer's prototypes. He walks chantastic through the AnimateSharedLayout component, full stack correction for FLIP distortion, and how product demands broke his fear of querying the DOM. You also hear why it stays React first and where he wants declarative 3D to go.",
+ "createdAt": "2026-12-02T16:57:50.354Z"
 }
