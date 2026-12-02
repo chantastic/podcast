@@ -3,21 +3,21 @@
  "slug": "85",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "adf60e257aae73c0175b4ec8b2ac7236e5c27814d29133bdead966c0b48acf1d",
- "prompt": "d4",
+ "key": "ecc2778c4c1b376d6e53d646411b91e655d9cb6392289c8b728792161d9b745f",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 345,
  "estimate": {
-  "inputTokens": 30331,
+  "inputTokens": 30458,
   "outputTokens": 1000,
-  "usd": 0.1413
+  "usd": 0.1418
  },
  "usage": {
-  "input": 36476,
-  "output": 713,
+  "input": 36630,
+  "output": 736,
   "cacheRead": 0
  },
- "costUsd": 0.1602,
+ "costUsd": 0.1612,
  "chapters": [
   {
    "start_ms": 0,
@@ -35,19 +35,19 @@
    "title": "React Router v6 and Reach Router"
   },
   {
-   "start_ms": 1087840,
-   "line": 68,
-   "title": "Empathy and the migration path"
+   "start_ms": 1142530,
+   "line": 70,
+   "title": "Empathy and the upgrade path"
   },
   {
    "start_ms": 1717620,
    "line": 109,
-   "title": "useRoutes and object route config"
+   "title": "useRoutes and route config"
   },
   {
-   "start_ms": 1959540,
-   "line": 119,
-   "title": "Preloading data and Suspense"
+   "start_ms": 1971342,
+   "line": 120,
+   "title": "Preloading and Suspense"
   },
   {
    "start_ms": 2729010,
@@ -62,17 +62,17 @@
   {
    "start_ms": 3661160,
    "line": 231,
-   "title": "Upgrading from v5 and hooks in 5.1"
+   "title": "Migrating from v5 and hooks in 5.1"
   },
   {
-   "start_ms": 4249520,
-   "line": 263,
-   "title": "Publishing TypeScript types"
+   "start_ms": 4153710,
+   "line": 257,
+   "title": "Secret menu API"
   },
   {
    "start_ms": 4630540,
    "line": 287,
-   "title": "Rollup and Closure Compiler builds"
+   "title": "Closure Compiler and Rollup builds"
   },
   {
    "start_ms": 5304680,
@@ -80,17 +80,23 @@
    "title": "React Training and sign-off"
   }
  ],
- "chaptersRefused": [],
+ "chaptersRefused": [
+  {
+   "line": 5,
+   "title": "Back on React Podcast",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 263,
+   "title": "TypeScript types",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
  "topics": [
   {
    "name": "React Router v6",
    "kind": "technology",
    "mentions": 18
-  },
-  {
-   "name": "Michael Jackson",
-   "kind": "person",
-   "mentions": 4
   },
   {
    "name": "history",
@@ -108,8 +114,8 @@
    "mentions": 7
   },
   {
-   "name": "Hooks",
-   "kind": "technology",
+   "name": "hooks",
+   "kind": "concept",
    "mentions": 35
   },
   {
@@ -156,10 +162,14 @@
    "name": "Ryan Florence",
    "kind": "person",
    "mentions": 1
+  },
+  {
+   "name": "Relay",
+   "kind": "technology",
+   "mentions": 7
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T18:32:36.125Z"
+ "summary": "Michael Jackson is rebuilding React Router v6 on hooks, merging the best of Reach Router with a smooth upgrade path for v3, v5 and Reach users. He and chantastic cover the History v5 rewrite, useRoutes, preload for Suspense, ranked routing and cd-style relative links. You also get his case for in-house TypeScript types and a build of Rollup and Google Closure Compiler.",
+ "createdAt": "2026-12-02T08:38:26.708Z"
 }
