@@ -3,21 +3,21 @@
  "slug": "73",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "5f9a5a1f85b63b796549b2a5dabb7940b083c152b93e311e2a0ac488cec7ed54",
- "prompt": "d4",
+ "key": "df1bacfdae371d5a4486a1ebcd1f8dba605185a2b5a560a43f282d088e08648f",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 198,
  "estimate": {
-  "inputTokens": 20611,
+  "inputTokens": 20738,
   "outputTokens": 1000,
-  "usd": 0.1024
+  "usd": 0.103
  },
  "usage": {
-  "input": 24853,
-  "output": 779,
+  "input": 25007,
+  "output": 685,
   "cacheRead": 0
  },
- "costUsd": 0.115,
+ "costUsd": 0.1137,
  "chapters": [
   {
    "start_ms": 0,
@@ -27,47 +27,27 @@
   {
    "start_ms": 211460,
    "line": 10,
-   "title": "Improving React developer experience"
+   "title": "Improving developer experience"
   },
   {
-   "start_ms": 360990,
-   "line": 18,
-   "title": "Code mods with npx"
-  },
-  {
-   "start_ms": 607080,
-   "line": 30,
-   "title": "Updating Facebook's codebase"
+   "start_ms": 473650,
+   "line": 24,
+   "title": "Code mods and deprecations"
   },
   {
    "start_ms": 841440,
    "line": 46,
-   "title": "Fast Refresh vs hot reloading"
-  },
-  {
-   "start_ms": 1055940,
-   "line": 56,
-   "title": "Fast Refresh adoption at Facebook"
-  },
-  {
-   "start_ms": 1190110,
-   "line": 62,
-   "title": "Bundler integrations and overlay"
-  },
-  {
-   "start_ms": 1417860,
-   "line": 78,
-   "title": "Preserving state with hooks"
+   "title": "Fast Refresh for the web"
   },
   {
    "start_ms": 1630400,
    "line": 89,
-   "title": "Profiler for concurrent mode"
+   "title": "Profiler in a concurrent world"
   },
   {
    "start_ms": 1986760,
    "line": 103,
-   "title": "Scheduler and the browser"
+   "title": "Scheduler and browser priorities"
   },
   {
    "start_ms": 2459820,
@@ -82,7 +62,7 @@
   {
    "start_ms": 2783524,
    "line": 155,
-   "title": "Selective hydration overlays"
+   "title": "Selective hydration"
   },
   {
    "start_ms": 3033300,
@@ -98,6 +78,11 @@
  "chaptersRefused": [],
  "topics": [
   {
+   "name": "Brian Vaughn",
+   "kind": "person",
+   "mentions": 2
+  },
+  {
    "name": "React DevTools",
    "kind": "technology",
    "mentions": 5
@@ -106,11 +91,6 @@
    "name": "Fast Refresh",
    "kind": "technology",
    "mentions": 13
-  },
-  {
-   "name": "Brian Vaughn",
-   "kind": "person",
-   "mentions": 2
   },
   {
    "name": "concurrent mode",
@@ -123,24 +103,19 @@
    "mentions": 15
   },
   {
-   "name": "Profiler",
+   "name": "code mods",
    "kind": "technology",
-   "mentions": 15
+   "mentions": 5
   },
   {
-   "name": "code mods",
-   "kind": "concept",
-   "mentions": 5
+   "name": "profiler",
+   "kind": "technology",
+   "mentions": 15
   },
   {
    "name": "Scheduler",
    "kind": "technology",
    "mentions": 8
-  },
-  {
-   "name": "class components",
-   "kind": "concept",
-   "mentions": 7
   },
   {
    "name": "selective hydration",
@@ -168,13 +143,17 @@
    "mentions": 19
   },
   {
-   "name": "Dan",
-   "kind": "person",
-   "mentions": 10
+   "name": "cooperative scheduling",
+   "kind": "concept",
+   "mentions": 2
+  },
+  {
+   "name": "useDeferredValue",
+   "kind": "technology",
+   "mentions": 2
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T19:01:46.712Z"
+ "summary": "Brian Vaughn is making React easier to write, debug, and upgrade. He and chantastic cover Fast Refresh coming to webpack and Parcel, npx code mods that updated 8,500 Facebook files, and new React DevTools features: the profiler, a Scheduler API, forcing Suspense fallbacks, and component filters and owner trees that help you find your way around an unfamiliar codebase.",
+ "createdAt": "2026-12-02T08:24:15.340Z"
 }
