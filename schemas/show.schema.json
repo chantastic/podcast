@@ -152,6 +152,15 @@
     "channelPubDate": {
       "$ref": "defs.schema.json#/$defs/rfc2822"
     },
+    "verify": {
+      "description": "Temporary ownership proofs written into the feed's channel while a directory verifies a claim. Remove once the claim is done, and bump feedUpdatedAt each time this changes.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "applePodcasts": { "type": "string", "minLength": 1, "description": "Claim token from Apple Podcasts Connect (Claim existing show)." },
+        "txt": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Other directories' verification codes, each as <podcast:txt purpose=\"verify\">." }
+      }
+    },
     "feedUpdatedAt": {
       "$ref": "defs.schema.json#/$defs/rfc2822",
       "description": "Floor for channel lastBuildDate / Last-Modified. The live feed uses the later of this value, max(episode.updated_at) in D1, and the Worker deploy timestamp."

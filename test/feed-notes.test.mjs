@@ -144,3 +144,13 @@ test('summaryFeedHtml and chaptersFeedHtml are omitted when empty', () => {
   assert.equal(chaptersFeedHtml([]), '');
   assert.match(summaryFeedHtml('A <b> & c'), /A &lt;b&gt; &amp; c/);
 });
+
+test('ownership proofs appear in the channel only while configured', () => {
+  const plainXml = buildFeed(show, env, [byNum(117)], { entities });
+  assert.doesNotMatch(plainXml, /applepodcastsverify|purpose="verify"/);
+  const xml = buildFeed({ ...show, verify: { applePodcasts: 'abc<123', txt: ['S6lpp'] } }, env, [byNum(117)], { entities });
+  const channel = xml.split('<item>')[0];
+  assert.ok(channel.includes('<itunes:applepodcastsverify>abc&lt;123</itunes:applepodcastsverify>'));
+  assert.ok(channel.includes('<podcast:txt purpose="applepodcastsverify">abc&lt;123</podcast:txt>'));
+  assert.ok(channel.includes('<podcast:txt purpose="verify">S6lpp</podcast:txt>'));
+});

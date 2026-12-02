@@ -57,6 +57,13 @@ Current records (recreate first so nothing breaks while nameservers propagate):
 ## 5. Directories
 - [ ] **Apple Podcasts Connect** (id 1341969432): the 301 + `itunes:new-feed-url` migrate it automatically; the show name becomes
       chantastic.fm on refresh. Confirm the feed URL under Show → Availability/RSS shows https://chantastic.fm/feed.xml and "Refresh feed". Check that no episodes duplicated.
+- [ ] **Apple Podcasts Connect: claim the show into Chan's own account** (only needed if Spec has not added Chan as
+      an Admin). Works once Apple reads our feed (after step 4). In Podcasts Connect: the + menu → "Claim existing
+      show" → paste the show's Apple Podcasts URL → copy the claim token. Put it in `shows/reactpodcast.json` as
+      `"verify": { "applePodcasts": "<token>" }`, bump `feedUpdatedAt` (and feeds/reactpodcast.format.json), deploy.
+      Apple checks the feed within about 24 hours and moves the show; the token expires after 7 days. Remove
+      `verify` afterwards. Claiming does not work if the show is in a channel or has claiming disabled; then Spec or
+      Apple support has to move it.
 - [ ] **Apple Podcasts Connect: use our transcripts.** Apple shows its own auto-generated transcript unless told otherwise.
       Show → Availability tab → Transcripts → choose the option to display transcripts you provide. Apple then reads the
       feed's `<podcast:transcript>` tags (it prefers the VTT, which carries speaker names). Do this after the feed
