@@ -1,0 +1,15 @@
+# Local secrets for `npm run dev` / `npm run preview`. Copy to .dev.vars (gitignored) and fill in only what you need.
+# Every one is optional: without it the matching route is a 404 or the job step is skipped, exactly as in production.
+# Use throwaway local values; never paste the production secrets here.
+
+# POST /_jobs/<name> (docs/jobs.md). Locally: JOBS_TOKEN=... node scripts/run-job.mjs --origin http://localhost:4321 --list
+# JOBS_TOKEN=local-dev-token
+
+# POST /_hooks/assemblyai (src/jobs/transcribe.js)
+# TRANSCRIBE_WEBHOOK_SECRET=local-dev-secret
+
+# Transcription (docs/transcription.md). This is billed: leave it unset unless you mean to transcribe.
+# ASSEMBLYAI_API_KEY=
+
+# person-photos job (docs/jobs.md)
+# UNAVATAR_API_KEY=

@@ -2,9 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 import { episodePath, mediaUrl } from '../site.js';
 import { renderTranscriptHtml } from '../transcripts.js';
+import { sanitizeHtml } from '../sanitize.js';
 import * as LD from '../structured-data.js';
 const { show, env, e, transcript } = Astro.props;
-const html = transcript ? renderTranscriptHtml(transcript.segments, { speakers: transcript.speakers }) : e.transcriptHtml;
+const html = transcript ? renderTranscriptHtml(transcript.segments, { speakers: transcript.speakers }) : sanitizeHtml(e.transcriptHtml);
 const ld = LD.transcriptLd(show, e, transcript?.text);
 const audio = mediaUrl(env, e.audioKey);
 ---

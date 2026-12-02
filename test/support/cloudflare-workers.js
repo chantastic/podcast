@@ -34,6 +34,7 @@ const objects = new Map([
   ['transcripts/18.vtt', vttBody],
   ['transcripts/14.vtt', vttBody],
   ['reactpodcast/transcripts/versions/51/2.vtt', vttBody],
+  ['reactpodcast/test/art.jpg', new Uint8Array([0xff, 0xd8, 0xff, 0xd9])], // a plain media object (edge cache tests)
 ]);
 export const env = {
   DB: { prepare: (sql) => statement(sql) },

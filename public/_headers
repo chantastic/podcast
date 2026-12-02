@@ -1,0 +1,5 @@
+# Static assets are served by Workers Assets without running src/worker.js, so its security headers are set here.
+# @astrojs/cloudflare adds the immutable Cache-Control for /_astro/* to this file at build time.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

@@ -4,12 +4,13 @@ import { episodePath, personPath, fmtDate, LINK_LABELS } from '../site.js';
 import * as LD from '../structured-data.js';
 import { faceHtml } from '../notes.js';
 import { personImageUrl } from '../urls.js';
+import { safeUrl } from '../sanitize.js';
 const { show, env, person } = Astro.props;
 // Profile links (egghead, YouTube, …) are listed here only, not in each episode's credits.
 const links = [
   ...Object.entries(LINK_LABELS).filter(([k]) => person.links[k]).map(([k, label]) => ({ label, url: person.links[k] })),
   ...(person.profileLinks || []).map((l) => ({ label: l.label, url: l.url })),
-];
+].filter((l) => safeUrl(l.url)); // stored links are data: never render a javascript: or data: URL
 const ld = LD.personLd(show, person);
 const n = person.episodes.length;
 ---
