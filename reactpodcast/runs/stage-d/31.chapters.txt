@@ -1,10 +1,12 @@
-00:00:00 Intro and Gabe Greenberg
+00:00:00 Intro and silent sponsor
 00:03:43 Library versus framework
 00:10:45 What are hooks
+00:14:55 Which hooks are there
 00:18:59 Hooks are mixins
 00:22:58 90% cleaner React
 00:28:32 Pushing stuff into render
-00:31:05 Framework fears and React Cache
+00:31:05 Framework fears and primitives
+00:35:40 Redux versus React Cache
 00:38:23 Directives in React
-00:41:15 Caches, typing and parting wisdom
+00:41:15 Caches and parting wisdom
 00:43:29 Outro and React.Holiday

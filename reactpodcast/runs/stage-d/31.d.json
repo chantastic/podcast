@@ -3,26 +3,30 @@
  "slug": "31",
  "version": 2,
  "model": "claude-opus-5-5",
- "key": "113b2ab91e04edbc97b52bfd6c0e79a1375baea192027e544cc843119c1b42b4",
- "prompt": "d4",
+ "key": "ce66aa71ebfde98264627b546c3ae6c8d64a28c235674fdeb5e4055a90fc3179",
+ "prompt": "d6",
  "judge": "j2",
  "lines": 260,
  "estimate": {
-  "inputTokens": 14945,
+  "inputTokens": 15132,
   "outputTokens": 1000,
-  "usd": 0.0798
+  "usd": 0.0805
  },
  "usage": {
-  "input": 19370,
-  "output": 666,
+  "input": 19591,
+  "output": 668,
   "cacheRead": 0
  },
- "costUsd": 0.0908,
+ "costUsd": 0,
+ "replay": {
+  "originalCostUsd": 0.0917,
+  "originalCreatedAt": "2026-12-02T16:50:42.546Z"
+ },
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Intro and Gabe Greenberg"
+   "title": "Intro and silent sponsor"
   },
   {
    "start_ms": 223580,
@@ -33,6 +37,11 @@
    "start_ms": 645420,
    "line": 52,
    "title": "What are hooks"
+  },
+  {
+   "start_ms": 895370,
+   "line": 74,
+   "title": "Which hooks are there"
   },
   {
    "start_ms": 1139010,
@@ -52,7 +61,12 @@
   {
    "start_ms": 1865020,
    "line": 176,
-   "title": "Framework fears and React Cache"
+   "title": "Framework fears and primitives"
+  },
+  {
+   "start_ms": 2140160,
+   "line": 200,
+   "title": "Redux versus React Cache"
   },
   {
    "start_ms": 2303950,
@@ -62,7 +76,7 @@
   {
    "start_ms": 2475700,
    "line": 241,
-   "title": "Caches, typing and parting wisdom"
+   "title": "Caches and parting wisdom"
   },
   {
    "start_ms": 2609360,
@@ -73,12 +87,7 @@
  "chaptersRefused": [
   {
    "line": 3,
-   "title": "Is React getting too big",
-   "why": "starts under 120s after the chapter before it"
-  },
-  {
-   "line": 28,
-   "title": "Direct APIs over lifecycle methods",
+   "title": "React is getting too big",
    "why": "starts under 120s after the chapter before it"
   }
  ],
@@ -139,14 +148,14 @@
    "mentions": 9
   },
   {
-   "name": "Dan",
-   "kind": "person",
-   "mentions": 10
-  },
-  {
    "name": "90% Cleaner React",
    "kind": "work",
    "mentions": 2
+  },
+  {
+   "name": "Dan",
+   "kind": "person",
+   "mentions": 10
   },
   {
    "name": "React Router",
@@ -161,7 +170,6 @@
    "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "names not said in the episode: Angular-style",
- "createdAt": "2026-12-01T20:13:58.730Z"
+ "summary": "Ryan Florence thinks hooks are mixins that don't suck, and that React will feel smaller even as its API grows. He and chantastic talk the night before React Conf about useEffect, co-locating concerns, Suspense and React Cache replacing Redux, and whether React is a framework. You get the case for adopting hooks fast, plus directives in React.",
+ "createdAt": "2026-12-02T16:53:40.738Z"
 }
