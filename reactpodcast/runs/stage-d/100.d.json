@@ -3,26 +3,26 @@
  "slug": "100",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "fb5d47a079ad19fe903c7e4ff67521dbbdc8db19edc7f59ed8ff58fdf4dc8519",
- "prompt": "d4",
+ "key": "7a1844a5b752b834b1d4dc8655a56ca66d729b721410b4c91981cd05866c65a9",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 259,
  "estimate": {
-  "inputTokens": 17558,
+  "inputTokens": 17685,
   "outputTokens": 1000,
-  "usd": 0.0902
+  "usd": 0.0907
  },
  "usage": {
-  "input": 22386,
-  "output": 731,
+  "input": 22540,
+  "output": 680,
   "cacheRead": 0
  },
- "costUsd": 0.1042,
+ "costUsd": 0.1038,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Episode 100 intro and sponsors"
+   "title": "Intro and sponsors"
   },
   {
    "start_ms": 142864,
@@ -30,8 +30,8 @@
    "title": "COVID and React Training layoffs"
   },
   {
-   "start_ms": 551620,
-   "line": 41,
+   "start_ms": 592610,
+   "line": 43,
    "title": "Remix as the long-term plan"
   },
   {
@@ -47,26 +47,21 @@
   {
    "start_ms": 1613640,
    "line": 147,
-   "title": "1.2 million React Router users"
+   "title": "React Router usage and the opportunity"
   },
   {
    "start_ms": 1765730,
    "line": 161,
-   "title": "Building hype with a newsletter"
+   "title": "Building hype with the newsletter"
   },
   {
    "start_ms": 2225110,
    "line": 188,
-   "title": "Feedback from subscribers"
+   "title": "Newsletter feedback and caching"
   },
   {
    "start_ms": 2392010,
    "line": 199,
-   "title": "Building the other half of apps"
-  },
-  {
-   "start_ms": 2574500,
-   "line": 215,
    "title": "Scratching their own itch"
   },
   {
@@ -78,7 +73,7 @@
  "chaptersRefused": [
   {
    "line": 126,
-   "title": "Other paid software examples",
+   "title": "Examples of paid open source",
    "why": "starts under 120s after the chapter before it"
   },
   {
@@ -109,6 +104,11 @@
    "mentions": 6
   },
   {
+   "name": "Reach UI",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
    "name": "Adam Wathan",
    "kind": "person",
    "mentions": 3
@@ -124,24 +124,9 @@
    "mentions": 2
   },
   {
-   "name": "Reach UI",
-   "kind": "technology",
-   "mentions": 3
-  },
-  {
    "name": "Sidekiq",
    "kind": "technology",
    "mentions": 3
-  },
-  {
-   "name": "Unreal Engine",
-   "kind": "technology",
-   "mentions": 2
-  },
-  {
-   "name": "Newsletter",
-   "kind": "concept",
-   "mentions": 10
   },
   {
    "name": "ag-Grid",
@@ -152,21 +137,30 @@
    "name": "HTTP caching",
    "kind": "concept",
    "mentions": 2
+  },
+  {
+   "name": "Unreal Engine",
+   "kind": "technology",
+   "mentions": 2
   }
  ],
  "topicsRefused": [
+  {
+   "name": "Open source sustainability",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
   {
    "name": "Open core licensing",
    "kind": "concept",
    "why": "not said in the episode"
   },
   {
-   "name": "Open source sustainability",
+   "name": "Newsletter marketing",
    "kind": "concept",
    "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "names not said in the episode: MIT-licensed",
- "createdAt": "2026-12-01T18:03:10.242Z"
+ "summary": "Michael Jackson and Ryan Florence are selling Remix as a licensed product while React Router and History stay MIT open source. They tell chantastic how COVID wiped out React Training's workshops, why 1.2 million dependent repos convinced them, and how Shadowbox, Tailwind UI, Sidekiq and ag-Grid show open source can pay. You get their open core license plan and newsletter-first launch approach.",
+ "createdAt": "2026-12-02T14:08:24.785Z"
 }

@@ -1,11 +1,10 @@
-00:00:00 Episode 100 intro and sponsors
+00:00:00 Intro and sponsors
 00:02:22 COVID and React Training layoffs
-00:09:11 Remix as the long-term plan
+00:09:52 Remix as the long-term plan
 00:13:06 Charging for open source
 00:21:47 Remix licensing model
-00:26:53 1.2 million React Router users
-00:29:25 Building hype with a newsletter
-00:37:05 Feedback from subscribers
-00:39:52 Building the other half of apps
-00:42:54 Scratching their own itch
+00:26:53 React Router usage and the opportunity
+00:29:25 Building hype with the newsletter
+00:37:05 Newsletter feedback and caching
+00:39:52 Scratching their own itch
 00:46:05 Where to follow Remix
