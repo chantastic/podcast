@@ -3,26 +3,26 @@
  "slug": "92",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "3206d624afd88bf174bc0e51221acfd4ca4d6d2f2f468b0aba2c2ff26c5708cf",
- "prompt": "d4",
+ "key": "eae416f1193e4d9605c115bc1729cbfaabed7eb6154b094797589d493c3afc56",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 146,
  "estimate": {
-  "inputTokens": 17075,
+  "inputTokens": 17202,
   "outputTokens": 1000,
-  "usd": 0.0883
+  "usd": 0.0888
  },
  "usage": {
-  "input": 19772,
-  "output": 660,
+  "input": 19926,
+  "output": 647,
   "cacheRead": 0
  },
- "costUsd": 0.0923,
+ "costUsd": 0.0926,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Intro and Infinite Red sponsor"
+   "title": "Intro and sponsor"
   },
   {
    "start_ms": 310410,
@@ -30,9 +30,9 @@
    "title": "What Reach UI is"
   },
   {
-   "start_ms": 834980,
-   "line": 48,
-   "title": "Unopinionated styling and overrides"
+   "start_ms": 763484,
+   "line": 43,
+   "title": "Unopinionated styling and accessibility"
   },
   {
    "start_ms": 1093400,
@@ -47,7 +47,7 @@
   {
    "start_ms": 1713510,
    "line": 89,
-   "title": "Statecharts with plain reducers"
+   "title": "Reducers as finite state machines"
   },
   {
    "start_ms": 2137650,
@@ -72,13 +72,8 @@
  ],
  "chaptersRefused": [
   {
-   "line": 3,
+   "line": 6,
    "title": "Moving to San Diego",
-   "why": "starts under 120s after the chapter before it"
-  },
-  {
-   "line": 143,
-   "title": "Sign-off",
    "why": "starts under 120s after the chapter before it"
   }
  ],
@@ -129,19 +124,24 @@
    "mentions": 5
   },
   {
+   "name": "useReducer",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
    "name": "TypeScript",
    "kind": "technology",
    "mentions": 7
   },
   {
-   "name": "tsdx",
-   "kind": "technology",
-   "mentions": 3
-  },
-  {
    "name": "Lerna",
    "kind": "technology",
    "mentions": 2
+  },
+  {
+   "name": "tsdx",
+   "kind": "technology",
+   "mentions": 3
   },
   {
    "name": "Modulz",
@@ -152,15 +152,9 @@
    "name": "low-code",
    "kind": "concept",
    "mentions": 4
-  },
-  {
-   "name": "composition",
-   "kind": "concept",
-   "mentions": 2
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T18:24:02.423Z"
+ "summary": "Chance Strickland builds and maintains Reach UI, a component library that ships almost no styling so you can throw your whimsy at it. He and chantastic cover data attribute selectors, accessibility that still needs your context, and statecharts with XState FSM explained through a traffic-light reducer. He also shares how public open source work eased his job search after React Training broke up.",
+ "createdAt": "2026-12-02T12:48:43.120Z"
 }
