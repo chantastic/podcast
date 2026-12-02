@@ -3,46 +3,46 @@
  "slug": "19",
  "version": 2,
  "model": "claude-opus-5-5",
- "key": "40912556be43c1b1eb60cbbf7ae16eb72176f457f215048d587ed3b2fb1b9a08",
- "prompt": "d4",
+ "key": "e22d0bc4805d2abab6cf696731dd8adb56a4ea3ee039df3ec9df80ac21d99a8b",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 216,
  "estimate": {
-  "inputTokens": 16567,
+  "inputTokens": 16694,
   "outputTokens": 1000,
-  "usd": 0.0863
+  "usd": 0.0868
  },
  "usage": {
-  "input": 20810,
-  "output": 644,
+  "input": 20963,
+  "output": 579,
   "cacheRead": 0
  },
- "costUsd": 0.0961,
+ "costUsd": 0.0954,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Michael in the guest seat"
+   "title": "Getting into programming"
   },
   {
    "start_ms": 416204,
    "line": 38,
-   "title": "MooTools, jQuery and early libraries"
+   "title": "MooTools and early JavaScript libraries"
   },
   {
    "start_ms": 833560,
    "line": 78,
-   "title": "Shadowbox, first open source project"
+   "title": "Shadowbox, his first open source project"
   },
   {
    "start_ms": 992360,
    "line": 98,
-   "title": "Funding open source with React Training"
+   "title": "Building a business around open source"
   },
   {
    "start_ms": 1247280,
    "line": 110,
-   "title": "React Router and React's growth"
+   "title": "React Router and just components"
   },
   {
    "start_ms": 1681151,
@@ -57,16 +57,10 @@
   {
    "start_ms": 2572798,
    "line": 194,
-   "title": "Babel, Suspense and Jordan Walke"
+   "title": "Babel, Suspense and projects to watch"
   }
  ],
- "chaptersRefused": [
-  {
-   "line": 9,
-   "title": "GeoCities, PHP and CodeIgniter",
-   "why": "starts under 120s after the chapter before it"
-  }
- ],
+ "chaptersRefused": [],
  "topics": [
   {
    "name": "unpkg",
@@ -84,16 +78,6 @@
    "mentions": 4
   },
   {
-   "name": "web modules",
-   "kind": "concept",
-   "mentions": 4
-  },
-  {
-   "name": "cdnjs",
-   "kind": "technology",
-   "mentions": 5
-  },
-  {
    "name": "MooTools",
    "kind": "technology",
    "mentions": 7
@@ -109,6 +93,26 @@
    "mentions": 2
   },
   {
+   "name": "cdnjs",
+   "kind": "technology",
+   "mentions": 5
+  },
+  {
+   "name": "web modules",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Context API",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React Broadcast",
+   "kind": "technology",
+   "mentions": 1
+  },
+  {
    "name": "Babel",
    "kind": "technology",
    "mentions": 4
@@ -119,23 +123,13 @@
    "mentions": 3
   },
   {
-   "name": "React Broadcast",
+   "name": "GeoCities",
    "kind": "technology",
-   "mentions": 1
+   "mentions": 5
   },
   {
-   "name": "Context API",
+   "name": "Ext JS",
    "kind": "technology",
-   "mentions": 2
-  },
-  {
-   "name": "Henry Zhu",
-   "kind": "person",
-   "mentions": 1
-  },
-  {
-   "name": "Jordan Walke",
-   "kind": "person",
    "mentions": 1
   }
  ],
@@ -146,7 +140,6 @@
    "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T21:02:55.121Z"
+ "summary": "Michael Jackson funds open source through React Training, splitting his time between teaching and maintaining React Router and History. He shares getting kicked off MooTools, building Shadowbox, and hacking together unpkg in an airport after a frustrating cdnjs PR, now 9 billion hits a month. You hear why he wants web modules and plain HTML as the starting API, and why Babel needs more support.",
+ "createdAt": "2026-12-02T07:04:25.512Z"
 }
