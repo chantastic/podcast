@@ -8,7 +8,7 @@
     <copyright>All rights reserved</copyright>
     <language>en-us</language>
     <pubDate>Thu, 17 Dec 2020 13:00:00 +0000</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 03:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:50 +0000</lastBuildDate>
     <generator>podcast-host</generator>
     <image>
       <url>https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg</url>
@@ -17,6 +17,8 @@
     </image>
     <podcast:guid>7b52726f-4fe8-525e-9e5d-8e9320f34a3e</podcast:guid>
     <podcast:locked owner="hi+podcast@chan.dev">yes</podcast:locked>
+    <podcast:medium>podcast</podcast:medium>
+    <podcast:image href="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" width="3000" height="3000"/>
     <itunes:new-feed-url>https://chantastic.fm/feed.xml</itunes:new-feed-url>
     <itunes:type>episodic</itunes:type>
     <itunes:summary>Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.</itunes:summary>

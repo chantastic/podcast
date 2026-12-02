@@ -299,6 +299,11 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
   // podcast:locked is a permanent Podcasting 2.0 flag (owner-controlled import lock).
   // It is independent of itunes:block / env.block and must not be cleared with the launch lock.
   if (show.locked) L.push(`    <podcast:locked owner="${esc(show.owner.email)}">${esc(show.locked)}</podcast:locked>`);
+  // What the feed is (Podcasting 2.0 podcast:medium); "podcast" unless the show says otherwise.
+  L.push(`    <podcast:medium>${esc(show.medium || 'podcast')}</podcast:medium>`);
+  // The show artwork with its real size, so apps can pick it without fetching it first (podcast:image, which
+  // replaces podcast:images). Only sizes that exist in R2 are listed; for this show that is the 3000px original.
+  if (show.image?.width) L.push(`    <podcast:image href="${esc(showImg)}" width="${show.image.width}" height="${show.image.height}"/>`);
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
   // Ownership proofs, added only while a directory is verifying a claim (show.verify in the show's settings).
   // applePodcasts: the claim token from Apple Podcasts Connect ("Claim existing show"). Hosts write it either as

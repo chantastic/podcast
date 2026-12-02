@@ -231,3 +231,14 @@ test('every item credits its people as podcast:person (hosts, then guests) with 
   for (const m of xml.matchAll(/<podcast:person role="([^"]+)"/g)) assert.ok(['host', 'guest'].includes(m[1]));
   for (const m of xml.matchAll(/<podcast:person [^>]*img="([^"]+)"/g)) assert.match(m[1], /^https:\/\/chantastic\.fm\/media\/reactpodcast\/people\/[a-z0-9-]+\.jpg$/, 'every photo is our R2 copy, never hotlinked');
 });
+
+test('channel declares podcast:medium podcast and the show artwork as podcast:image with its size, once each', () => {
+  const xml = buildFeed(show, env, eps);
+  const channel = xml.slice(0, xml.indexOf('<item>'));
+  assert.equal((xml.match(/<podcast:medium>/g) || []).length, 1);
+  assert.ok(channel.includes('<podcast:medium>podcast</podcast:medium>'));
+  assert.ok(buildFeed({ ...show, medium: 'music' }, env, eps).includes('<podcast:medium>music</podcast:medium>'));
+  assert.equal((xml.match(/<podcast:image /g) || []).length, 1);
+  assert.ok(channel.includes('<podcast:image href="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg" width="3000" height="3000"/>'));
+  assert.ok(channel.includes('<itunes:image href="https://chantastic.fm/media/reactpodcast/artwork/show-3000x3000.jpg"/>'));
+});
