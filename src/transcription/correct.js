@@ -34,8 +34,8 @@ const round4 = (n) => Math.round(n * 10000) / 10000;
 const stripTags = (s) => decode(String(s ?? '').replace(/<(br|\/p|\/li|\/h\d)[^>]*>/gi, '\n').replace(/<[^>]+>/g, ' '));
 export const stripUrls = (s) => String(s ?? '').replace(/\bhttps?:\/\/\S+/gi, ' ').replace(/\bwww\.\S+/gi, ' ');
 // Notes as plain text (link TEXT kept, hrefs dropped), then the description, then note fixes. URLs stripped.
-export function evidenceText({ episode, people = [], sponsors = [], notesFromEntities = false, noteFixes = [] }) {
-  const html = notesFromEntities ? composeNotes({ notesFromEntities: true }, episode.notesHtml || '', { people, sponsors }) : episode.notesHtml || '';
+export function evidenceText({ episode, people = [], sponsors = [], noteFixes = [] }) {
+  const html = composeNotes(episode.notesHtml || '', { people, sponsors });
   const tidy = (t) => stripUrls(t).split('\n').map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n');
   const parts = [`Title: ${episode.title}`, `Episode notes:\n${tidy(stripTags(html))}`];
   if (episode.summary) parts.push(`Description:\n${tidy(stripTags(episode.summary))}`);
@@ -298,7 +298,7 @@ export async function correctionPlan(io, ctx, { slug, version, model, input }) {
   const params = JSON.parse(v.params);
   const seeds = params.keyterms_prompt || [];
   const noteFixes = (await store.fixes(io.db, show.id, slug, 'note')).map((f) => f.payload);
-  const evidence = evidenceText({ ...input, notesFromEntities: show.notesFromEntities === true, noteFixes });
+  const evidence = evidenceText({ ...input, noteFixes });
   const settings = { promptVersion: PROMPT_VERSION, chunkMinutes: c.chunkMinutes, contextSegments: c.contextSegments, lowConfidence: c.lowConfidence, modelKnowledgeMinConfidence: c.modelKnowledgeMinConfidence, maxOutputTokens: c.maxOutputTokens };
   // proposalKey: everything the model is asked. Same key, same question, so its stored answer is reused.
   // cacheKey: the question plus how code judges the answer (validator version, lanes, dictionary).

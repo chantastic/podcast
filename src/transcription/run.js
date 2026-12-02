@@ -23,7 +23,7 @@ const mediaUrl = (show, key) => `${show.environments.production.mediaOrigin}/${k
 
 export async function planEpisode(io, { show, config }, input) {
   const showTerms = await store.showSeedTerms(io.db, show.id);
-  const seeds = buildSeeds({ config, ...input, showTerms, notesFromEntities: show.notesFromEntities === true });
+  const seeds = buildSeeds({ config, ...input, showTerms });
   const head = await io.media.head(input.episode.audioKey);
   if (!head) throw new Error(`audio not found in R2: ${input.episode.audioKey}`);
   const seconds = Number(input.episode.durationSeconds);

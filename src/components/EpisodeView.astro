@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Credits from './Credits.astro';
-import { episodePath, personPath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks, metaDescription } from '../site.js';
+import { episodePath, personPath, mediaUrl, imageUrl, fmtDate, metaDescription } from '../site.js';
 import { renderTranscriptHtml, hasTranscript } from '../transcripts.js';
 import { chaptersHtml } from '../chapters.js';
 import * as LD from '../structured-data.js';
@@ -23,7 +23,7 @@ const transcriptInner = transcript ? renderTranscriptHtml(transcript.segments, {
 <Credits people={people} sponsors={sponsors} />
 <audio id="episode-audio" controls preload="none" src={audio}></audio><button type="button" class="play" data-play data-seek data-src={audio} data-title={e.title} data-href={path} hidden>Play episode</button>
 <p class="meta"><a href={audio} download>Download MP3</a>{showTranscript && <Fragment> · <a href="#transcript">Jump to transcript</a></Fragment>}</p>
-<div class="notes" set:html={dropRelatedLinks(canonicalizeLinks(show, composeNotes(show, sanitizeHtml(e.contentHtml || e.descriptionHtml || ''), { people, sponsors }, { credits: cards })), related, [show.environments.production.siteOrigin, env.siteOrigin])}></div>
+<div class="notes" set:html={dropRelatedLinks(composeNotes(sanitizeHtml(e.contentHtml || e.descriptionHtml || ''), { people, sponsors }, { credits: cards }), related, [show.environments.production.siteOrigin, env.siteOrigin])}></div>
 {transcript?.summary && <section class="about"><h2 id="about">What we cover</h2><p>{transcript.summary}</p></section>}{chapterList && <section class="chapters-block">
 <h2 id="chapters">Chapters</h2>
 <Fragment set:html={chapterList} />

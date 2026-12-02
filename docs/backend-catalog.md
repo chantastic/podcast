@@ -28,9 +28,9 @@ Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast
 - **[ongoing] Calibration (Chan, 2026-11-30).** Transcripts don't have to be perfect. A finding earns a change only if it
   recurs: a code rule if any show would need it, otherwise a show dictionary term. Per batch, check three things: did it
   run, are the speakers named, is a guest's or sponsor's name wrong.
-- **[one-time → change it] "Stored records stay verbatim; reformat at render time."** This kept D1 diffable against
-  Simplecast during the migration. Now that the migration is over, the backend should write clean records once, and the
-  client's render-time rewrites (§3c) can go.
+- **[ongoing, changed Dec 2 2026] Store final data; the client doesn't repair records.** During the migration,
+  records stayed verbatim and the client rewrote them at render time, so D1 stayed diffable against Simplecast. Those
+  rewrites were applied to D1 once and removed from the client (§3c).
 
 ## 1. Media and R2 layout
 - Production bucket `reactpodcast-media` (binding `MEDIA`). Every key starts with `show.r2Prefix` (`reactpodcast/`). The
@@ -118,11 +118,12 @@ Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast
   (egghead, YouTube…) appear on the person page only.
 - **Sponsor block:** `<h3>{name}</h3><p>{cta} <a href="{cta_url||url}">{bare url}</a></p>`. Only sponsors with a `cta`
   are rendered. Only http(s), mailto and tel links are ever rendered.
-- **Render-time rewrites the backend should do once in the data instead:**
-  - Strip the Discord promo on eps 116–123 (`<h3>Discord</h3>` with `discord.gg/dx7ZWCy`; 8 episodes).
-  - Rewrite absolute links to reactpodcast.com / www.reactpodcast.com as `https://chantastic.fm`, keeping the path
-    (22 episodes).
-  - On the page only: drop a hand-written list item that links to an episode already shown under "More with <guest>".
+- **Former render-time rewrites, applied to D1 once on 2026-12-02 (28 episodes) and gone from the client.** New notes
+  must not need them:
+  - No show-wide promos inside episode notes (the old Discord promo on eps 116–123).
+  - No links to old hosts: write `https://chantastic.fm/...`, never reactpodcast.com.
+- **Page-only presentation rule (stays in the client):** drop a hand-written list item that links to an episode already
+  shown under "More with <guest>".
 
 ### 3d. Feed item description: "in-player notes" [ongoing; the client does this]
 - **Order:**

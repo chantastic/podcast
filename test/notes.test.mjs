@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { seedSql } from '../scripts/seed.mjs';
 import { DatabaseSync } from 'node:sqlite';
-import { composeNotes, creditsHtml, h2Sections, notesFromEntities, stripDiscordPromo, FEATURING_SLOT, SPONSORS_SLOT } from '../src/notes.js';
+import { composeNotes, creditsHtml, h2Sections, FEATURING_SLOT, SPONSORS_SLOT } from '../src/notes.js';
 import { buildFeed, FEED_NOTES_MAX } from '../src/feed.js';
 
 const root = new URL('../', import.meta.url);
@@ -20,16 +20,12 @@ const ctx = (e) => ({
   people: ent.episodePeople.filter((r) => r.guid === e.guid).sort((a, b) => a.position - b.position).map((r) => ({ ...people.get(r.person), role: r.role })),
   sponsors: ent.episodeSponsors.filter((r) => r.guid === e.guid).map((r) => ent.sponsors.find((x) => x.slug === r.sponsor)),
 });
-const off = { ...show, notesFromEntities: false };
 const byNum = (n) => eps.find((e) => e.number === n);
-const page = (n) => composeNotes(show, byNum(n).contentHtml, ctx(byNum(n)));
+const page = (n) => composeNotes(byNum(n).contentHtml, ctx(byNum(n)));
 const count = (s, re) => (s.match(re) || []).length;
 
-test('the show renders notes from entities', () => assert.equal(notesFromEntities(show), true));
-
-test('with the flag off, composeNotes returns the stored notes byte for byte, except the Discord promo is stripped', () => {
-  for (const e of eps) for (const h of [e.contentHtml, e.descriptionHtml]) assert.equal(composeNotes(off, h, ctx(e)), stripDiscordPromo(h), `episode ${e.number}`);
-  for (const h of [null, undefined, '']) assert.equal(composeNotes(show, h, ctx(eps[0])), h);
+test('composeNotes leaves empty notes alone', () => {
+  for (const h of [null, undefined, '']) assert.equal(composeNotes(h, ctx(eps[0])), h);
 });
 
 test('stored notes carry no credits or sponsor reads, only the slots', () => {
@@ -47,7 +43,7 @@ test('rendered notes: credits from entities, guests before hosts, everything els
   assert.ok(out.indexOf('Nicolas Gallagher —') < out.indexOf('Michael Jackson —'), 'guests before hosts');
   assert.ok(out.includes(byNum(1).contentHtml.slice(byNum(1).contentHtml.indexOf('<h2>Links</h2>')).trim()), 'Links unchanged');
   for (const e of eps) {
-    const o = composeNotes(show, e.contentHtml, ctx(e));
+    const o = composeNotes(e.contentHtml, ctx(e));
     assert.ok(!o.includes(FEATURING_SLOT) && !o.includes(SPONSORS_SLOT), `episode ${e.number}`);
     assert.equal(count(o, /<h2>Featuring<\/h2>/g), 1, `episode ${e.number} has one credits list`);
     assert.ok(count(o, /<h2>Spons/g) <= 1, `episode ${e.number}`);
@@ -57,7 +53,7 @@ test('rendered notes: credits from entities, guests before hosts, everything els
 test('a name or link edited on the entity changes every episode that credits the person', () => {
   for (const n of [25, 74, 108, 123]) {
     const c = ctx(byNum(n)); c.people = c.people.map((p) => (p.slug === 'chantastic' ? { ...p, name: 'Chan', links: { ...p.links, website: 'https://example.com' } } : p));
-    const out = composeNotes(show, byNum(n).contentHtml, c);
+    const out = composeNotes(byNum(n).contentHtml, c);
     assert.match(out, /<li>Chan — .*<a href="https:\/\/example\.com">Website<\/a>/, `episode ${n}`);
     assert.doesNotMatch(out, /chan\.dev[^"]*">Website/);
   }
@@ -111,7 +107,8 @@ test('content that sat under Featuring stays, after the generated list', () => {
   }
 });
 
-test('the show-wide Discord promo is stripped from page notes; a Links-section Discord link is kept', () => {
+test('stored notes: the old show-wide Discord promo is gone, Links-section Discord links stay, no old-host links', () => {
+  for (const e of eps) assert.doesNotMatch(e.contentHtml + e.descriptionHtml, /https?:\/\/(www\.)?reactpodcast\.com/, `episode ${e.number}`);
   for (const n of [116, 117, 118, 119, 120, 121, 122, 123]) {
     const o = page(n);
     assert.doesNotMatch(o, /<h3>Discord<\/h3>/, `episode ${n} promo heading`);
@@ -137,7 +134,6 @@ test('the feed keeps 123 items, the same GUIDs, and notes under 4,000 characters
   const xml = buildFeed(show, env, eps, { lastBuildDate: show.feedUpdatedAt, entities });
   const guids = (x) => [...x.matchAll(/<guid[^>]*>([^<]+)<\/guid>/g)].map((m) => m[1]);
   assert.equal(guids(xml).length, 123);
-  assert.deepEqual(guids(xml), guids(buildFeed(off, env, eps, { lastBuildDate: show.feedUpdatedAt })));
   for (const m of xml.matchAll(/<(description|content:encoded)><!\[CDATA\[([\s\S]*?)\]\]><\/\1>/g)) assert.ok(m[2].length <= FEED_NOTES_MAX, `${m[1]} ${m[2].length}`);
   assert.doesNotMatch(xml, /<!--(featuring|sponsors)-->/);
 });
