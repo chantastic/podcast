@@ -4,3 +4,7 @@ bundle/
 __pycache__/
 dist/
 .astro/
+# Local secrets (.dev.vars.example documents them)
+.dev.vars*
+!.dev.vars.example
+.env*

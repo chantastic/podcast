@@ -26,19 +26,19 @@ test('feed keeps every GUID, pubDate, title and duration verbatim', () => {
   assert.equal((xml.match(/<item>/g) || []).length, eps.length);
 });
 
-test('channel copy, subtitle, keywords, Technology category and itunes:block stay as configured', () => {
-  const blocked = { ...env, block: !show.environments.production.indexable };
-  const xml = buildFeed(show, blocked, eps);
+test('channel copy, subtitle, keywords and Technology category stay as configured; itunes:block follows indexable', () => {
+  const xml = buildFeed(show, { ...env, block: !show.environments.production.indexable }, eps);
   const line = 'Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.';
   const channel = xml.slice(0, xml.indexOf('<item>'));
-  assert.equal(show.environments.production.indexable, false);
+  assert.equal(show.environments.production.indexable, true); // unlocked Dec 1 2026
   assert.equal(show.environments.staging.indexable, false);
   assert.ok(channel.includes(`<description>${line}</description>`));
   assert.ok(channel.includes(`<itunes:summary>${line}</itunes:summary>`));
   assert.ok(channel.includes(`<itunes:subtitle>${line}</itunes:subtitle>`));
   assert.ok(channel.includes('<itunes:keywords>AI, Software, Hardware, Content Creation, React, React Podcast, JavaScript, Programming</itunes:keywords>'));
   assert.ok(channel.includes('<itunes:category text="Technology"/>'));
-  assert.ok(channel.includes('<itunes:block>yes</itunes:block>'));
+  assert.ok(!channel.includes('itunes:block'));
+  assert.ok(buildFeed(show, { ...env, block: true }, eps).includes('<itunes:block>yes</itunes:block>'));
   assert.equal((channel.match(/<itunes:subtitle>/g) || []).length, 1);
 });
 
@@ -197,7 +197,6 @@ test('feed item description and content:encoded stay under 4,000 characters', ()
   const xml = buildFeed(show, env, eps);
   const items = feedItemBodies(xml);
   assert.equal(items.length, eps.length);
-  const long = new Set([69, 83, 85, 87, 98]);
   let maxLen = 0;
   for (const item of items) {
     const src = eps.find((e) => e.number === item.number);
@@ -206,17 +205,11 @@ test('feed item description and content:encoded stay under 4,000 characters', ()
     maxLen = Math.max(maxLen, item.description.length, item.content.length);
     assertBalancedHtml(item.description, `description ${item.number}`);
     if (item.content) assertBalancedHtml(item.content, `content ${item.number}`);
-    if (long.has(item.number)) {
-      const url = episodeUrl(env, src);
-      assert.ok(item.description.includes(`Full show notes: <a href="${url}">${url}</a>`), `footer ${item.number}`);
-      assert.ok(item.description.includes('Featuring') || /chantastic|Chantastic/.test(item.description), `names ${item.number}`);
-      // Source record is unchanged; the rendered notes are over the cap.
-      assert.ok(composeNotes(show, src.contentHtml || src.descriptionHtml, entities.get(src.guid)).length >= FEED_NOTES_MAX, `source ${item.number} still full`);
-    } else {
-      const expected = feedItemNotes(show, env, src, src.descriptionHtml, entities);
-      assert.equal(item.description, expected, `short description ${item.number} matches feedItemNotes`);
-      assert.equal(item.description.includes('Full show notes:'), false);
-    }
+    // In-player notes: one written-out address for the episode page; the Links and Featuring lists are on the page.
+    const url = episodeUrl(env, src);
+    assert.ok(item.description.includes(`<a href="${url}">${url}</a>`), `page address ${item.number}`);
+    assert.equal(/<h2>(Featuring|Links)<\/h2>/.test(item.description), false, `no page-only sections ${item.number}`);
+    assert.equal(item.description, feedItemNotes(show, env, src, src.descriptionHtml, entities), `description ${item.number} matches feedItemNotes`);
   }
   assert.ok(maxLen < FEED_NOTES_MAX);
 });

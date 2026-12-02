@@ -1,0 +1,13 @@
+# Static assets are served by Workers Assets without running src/worker.js, so its security headers are set here.
+# @astrojs/cloudflare adds the immutable Cache-Control for /_astro/* to this file at build time.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Icons: browsers re-request these often; a day is plenty and lets a new icon roll out quickly.
+/favicon.ico
+  Cache-Control: public, max-age=86400
+/apple-touch-icon.png
+  Cache-Control: public, max-age=86400
+/logo-112.png
+  Cache-Control: public, max-age=86400

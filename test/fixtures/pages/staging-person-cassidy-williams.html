@@ -14,7 +14,8 @@
 <meta property="og:url" content="https://chantastic.fm/people/cassidy-williams">
 <meta property="og:image" content="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://chantastic.fm/people/cassidy-williams","url":"https://chantastic.fm/people/cassidy-williams","name":"Cassidy Williams","isPartOf":{"@id":"https://chantastic.fm/#website"},"inLanguage":"en-us","breadcrumb":{"@id":"https://chantastic.fm/people/cassidy-williams#breadcrumb"},"mainEntity":{"@id":"https://chantastic.fm/people/cassidy-williams#person"}},{"@type":"Person","@id":"https://chantastic.fm/people/cassidy-williams#person","name":"Cassidy Williams","url":"https://chantastic.fm/people/cassidy-williams","sameAs":["https://cassidoo.co","https://twitter.com/cassidoo","https://github.com/cassidoo"],"image":"https://chantastic.fm/media/reactpodcast/people/cassidy-williams.jpg","mainEntityOfPage":{"@id":"https://chantastic.fm/people/cassidy-williams"}},{"@type":"BreadcrumbList","@id":"https://chantastic.fm/people/cassidy-williams#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chantastic.fm/"},{"@type":"ListItem","position":2,"name":"People","item":"https://chantastic.fm/people"},{"@type":"ListItem","position":3,"name":"Cassidy Williams","item":"https://chantastic.fm/people/cassidy-williams"}]}]}</script>
 <style>
 :root{color-scheme:light dark;--fg:#111;--bg:#fff;--mut:#666;--acc:#087ea4}
@@ -30,6 +31,11 @@ button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;bor
 #player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
 #player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
 #player audio{margin:.25rem 0 0}
+.people{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem 1.25rem}
+.people li{display:flex;gap:.75rem;align-items:center;padding:0;border:0}.people .name{display:block;font-weight:600;text-decoration:none;color:inherit}.people .meta{display:block}
+.face{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#8883;display:grid;place-items:center;font-weight:700;font-size:1.25rem;color:var(--mut);text-decoration:none}
+.face img{width:100%;height:100%;object-fit:cover;display:block}.face.lg{width:96px;height:96px;font-size:2rem}
+.person-head{display:flex;gap:1.25rem;align-items:center;margin:1.25rem 0 .5rem}.person-head h1{margin:0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
 <meta name="astro-view-transitions-enabled" content="true">
@@ -37,9 +43,9 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <script type="module" src="[client-router]"></script>
 </head>
 <body>
-<header><a href="/"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
+<header><a href="/"><img src="/logo-112.png" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
 <main>
-<h1>Cassidy Williams</h1>
+<div class="person-head"><span class="face lg"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/people/cassidy-williams.jpg" alt="" width="96" height="96" loading="lazy" decoding="async"></span><h1>Cassidy Williams</h1></div>
 <nav class="sub"><a href="https://twitter.com/cassidoo" rel="me noopener">X</a><a href="https://github.com/cassidoo" rel="me noopener">GitHub</a><a href="https://cassidoo.co" rel="me noopener">Website</a></nav><h2>Episodes</h2>
 <ol class="eps"><li><a href="/episodes/123">123: Cassidy Williams on Dreams and Disasters in 2020</a><div class="meta">Guest · December 17, 2020 · 00:59:33</div></li><li><a href="/episodes/40">40: Lift as you Climb with Cassidy Williams. On React, Redux, and GraphQL at CodePen, teaching, @smkmeetup, following your dreams (literally), and building your dream network.</a><div class="meta">Guest · March 21, 2019 · 00:46:12</div></li></ol>
 <p><a href="/people">All people →</a></p>

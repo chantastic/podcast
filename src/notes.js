@@ -13,6 +13,7 @@
 // sponsor. Notes without slots get the list before their first <h2> and the sponsors at the end (nothing
 // stored is ever removed at render time; scripts/strip-entity-notes.mjs --check guards that notes are stripped).
 // The feed then applies its usual cleanHtml / canonicalizeLinks / 4,000-character trim to the result.
+import { safeUrl } from './sanitize.js';
 
 export const FEATURING_SLOT = '<!--featuring-->';
 export const SPONSORS_SLOT = '<!--sponsors-->';
@@ -77,15 +78,36 @@ export function creditsHtml(people) {
   const ordered = [...people.filter((p) => p.role !== 'host'), ...people.filter((p) => p.role === 'host')];
   const li = ordered.map((p) => {
     // Profile links (egghead, YouTube, …) are shown on the person page only, not in every episode's credits.
-    const links = LINK_ORDER.filter((k) => p.links?.[k]).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
+    const links = LINK_ORDER.filter((k) => p.links?.[k] && safeUrl(p.links[k])).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
     return `<li>${esc(p.name)}${links.length ? ` — ${links.join(', ')}` : ''}</li>`;
   });
   return `<h2>Featuring</h2>\n<ul>\n${li.join('\n')}\n</ul>\n`;
 }
 
+// The same credits for the episode page: a face, the name linked to the person's page, their role, their links.
+// The feed keeps the plain list above (apps strip or mangle images in descriptions; people's photos reach apps
+// through <podcast:person img>). imageUrl: (person) => absolute photo URL or null. personHref: (person) => path.
+export function faceHtml(p, imageUrl, size = 56) {
+  const src = imageUrl?.(p);
+  return src ? `<img src="${esc(src)}" alt="" width="${size}" height="${size}" loading="lazy" decoding="async">` : `<span aria-hidden="true">${esc((p.name || '?').trim()[0].toUpperCase())}</span>`;
+}
+export function creditsCardsHtml(people, { imageUrl, personHref } = {}) {
+  if (!people?.length) return '';
+  const ordered = [...people.filter((p) => p.role !== 'host'), ...people.filter((p) => p.role === 'host')];
+  const li = ordered.map((p) => {
+    const links = LINK_ORDER.filter((k) => p.links?.[k] && safeUrl(p.links[k])).map((k) => `<a href="${esc(p.links[k])}">${linkLabel(k, p.links[k])}</a>`);
+    const href = personHref?.(p);
+    const name = href ? `<a class="name" href="${esc(href)}">${esc(p.name)}</a>` : `<span class="name">${esc(p.name)}</span>`;
+    const face = href ? `<a class="face" href="${esc(href)}" tabindex="-1" aria-hidden="true">${faceHtml(p, imageUrl)}</a>` : `<span class="face">${faceHtml(p, imageUrl)}</span>`;
+    return `<li>${face}<div>${name}<span class="meta">${p.role === 'host' ? 'Host' : 'Guest'}${links.length ? ` · ${links.join(' · ')}` : ''}</span></div></li>`;
+  });
+  return `<h2>Featuring</h2>\n<ul class="people">\n${li.join('\n')}\n</ul>\n`;
+}
+
 const linkText = (u) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 export function sponsorCtaHtml(s) {
-  const url = s.cta_url || s.ctaUrl || s.url;
+  const raw = s.cta_url || s.ctaUrl || s.url;
+  const url = raw && safeUrl(raw) ? raw : null; // stored links are data: never render a javascript: or data: URL
   return `<h3>${esc(s.name)}</h3>\n<p>${esc(s.cta)}${url ? ` <a href="${esc(url)}">${esc(linkText(url))}</a>` : ''}</p>\n`;
 }
 
@@ -138,15 +160,16 @@ export function stripDiscordPromo(html) {
   return changed ? out : html;
 }
 
-export function composeNotes(show, html, { people = [], sponsors = [] } = {}) {
+// credits: how the Featuring list is drawn (default: the plain list; the episode page passes cards).
+export function composeNotes(show, html, { people = [], sponsors = [] } = {}, { credits = creditsHtml } = {}) {
   if (!html) return html;
   const stripped = stripDiscordPromo(html);
   if (!notesFromEntities(show)) return stripped;
-  return fillSlots(stripped, people, sponsors.filter((s) => s.cta));
+  return fillSlots(stripped, people, sponsors.filter((s) => s.cta), credits);
 }
 const rtrimNl = (s) => s.replace(/\s+$/, '');
 
-function fillSlots(html, people, withCta) {
+function fillSlots(html, people, withCta, drawCredits = creditsHtml) {
   const blocks = withCta.map(sponsorCtaHtml).join('');
   let out = html;
   const si = out.indexOf(SPONSORS_SLOT);
@@ -158,7 +181,7 @@ function fillSlots(html, people, withCta) {
     out = kept ? out.slice(0, kept.end).replace(/\s+$/, '') + '\n' + blocks + out.slice(kept.end)
       : rtrimNl(out) + `\n<h2>Sponsors</h2>\n${blocks}`;
   }
-  const credits = creditsHtml(people);
+  const credits = drawCredits(people);
   const fi = out.indexOf(FEATURING_SLOT);
   if (fi >= 0) out = out.slice(0, fi) + credits + out.slice(fi + FEATURING_SLOT.length);
   else if (credits) {

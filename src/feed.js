@@ -1,6 +1,6 @@
 import { esc, cdata } from './xml.js';
 import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks, personImageUrl } from './urls.js';
-import { composeNotes, notesFromEntities, h2Sections, isFeaturing } from './notes.js';
+import { composeNotes, notesFromEntities, h2Sections, isFeaturing, isSponsors } from './notes.js';
 import { transcriptMediaKey, hasTranscript } from './transcripts.js';
 import { chaptersFeedHtml, usableChapters, chaptersMediaKey, CHAPTERS_TYPE } from './chapters.js';
 
@@ -177,84 +177,93 @@ export function trimFeedHtml(html, pageUrl, max = FEED_NOTES_MAX, { footer = tru
 
 const personTags = (people = []) => [...people.filter((p) => p.role === 'host'), ...people.filter((p) => p.role === 'guest')];
 
-// Feed item description / content:encoded. Order is summary (no header), Featuring, Chapters,
-// remaining notes (Links and anything else), Sponsors, then a transcript link when the episode
-// has a promoted/live transcript. Same HTML is used for <description> and <content:encoded>.
-// Notes are trimmed to leave room for chapters and the transcript link, so a long description
-// never cuts those off; the podcast:chapters tag still carries chapters if the block is omitted.
+// Feed item description / content:encoded: the in-player notes. The same HTML is used for both.
+// A podcast app shows plain text in a narrow pane and is unreliable with links (Apple Podcasts in particular; a
+// written-out https address is what gets linked everywhere), so the feed is not a copy of the episode page:
+//   1. the summary and the hand-written intro, then who is in it (names only)
+//   2. one written-out address for the episode page, where the links, people and transcript are
+//   3. chapters as timestamp lines
+//   4. any other section the notes have (News!, Announcements...)
+//   5. sponsors, each link written out in full
+// The Featuring list and the Links section are on the page only; people reach apps through <podcast:person>.
+// Over the 4,000-character cap, the other sections go first, then the intro is trimmed. The page address, chapters
+// names and sponsors are never cut.
 const joinBlocks = (blocks) => blocks.map((b) => (b || '').replace(/^\s+|\s+$/g, '')).filter(Boolean).join('\n');
-
-function splitNotes(html) {
-  if (!html) return { before: '', featuring: '', after: '' };
-  const feat = h2Sections(html).find((s) => isFeaturing(s.title));
-  if (!feat) return { before: html, featuring: '', after: '' };
-  return {
-    before: html.slice(0, feat.start),
-    featuring: html.slice(feat.start, feat.end),
-    after: html.slice(feat.end),
-  };
-}
+const isLinks = (t) => /^(links?|related episodes)\b/i.test(t);
+const plain = (h) => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ').trim();
 
 export function summaryFeedHtml(summary) {
   const text = String(summary || '').trim();
   return text ? `<p>${esc(text)}</p>` : '';
 }
 
-export function feedTranscriptFooter(pageUrl) {
-  const href = `${pageUrl}#transcript`;
-  return `<p>Transcript: <a href="${esc(href)}">${esc(href)}</a></p>`;
+// A stored plain-text summary as paragraphs (blank line = new paragraph).
+const paragraphs = (text) => String(text || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).map((p) => `<p>${esc(p).replace(/\n/g, '<br>\n')}</p>`).join('\n');
+
+// Who is in the episode, as plain text: "Guests: A and B" / "Host: C". Names only; their links are on the page.
+const listNames = (names) => (names.length < 3 ? names.join(' and ') : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`);
+export function feedPeopleLine(people = []) {
+  const of = (role) => people.filter((p) => p.role === role).map((p) => esc(p.name));
+  const guests = of('guest'), hosts = of('host');
+  const lines = [guests.length ? `${guests.length > 1 ? 'Guests' : 'Guest'}: ${listNames(guests)}` : '', hosts.length ? `${hosts.length > 1 ? 'Hosts' : 'Host'}: ${listNames(hosts)}` : ''].filter(Boolean);
+  return lines.length ? `<p>${lines.join('<br>\n')}</p>` : '';
+}
+
+export function feedPageLine(pageUrl, withTranscript) {
+  return `<p>${withTranscript ? 'Links, people and transcript' : 'Links and people'}: <a href="${esc(pageUrl)}">${esc(pageUrl)}</a></p>`;
+}
+
+// <a href="U">text</a> -> text (U), with U as the visible, linked text. A link whose text is already its address
+// just shows the full address.
+export function writtenOutLinks(html) {
+  const bare = (u) => u.replace(/&amp;/g, '&').replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '').toLowerCase();
+  return String(html || '').replace(/<a\b[^>]*\bhref="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi, (m, url, inner) => {
+    if (!/^https?:/i.test(url)) return m;
+    const text = plain(inner);
+    const link = `<a href="${url}">${url}</a>`;
+    return !text || bare(text) === bare(url) ? link : `${inner} (${link})`;
+  });
+}
+
+// Lists of links in the intro (some notes open with one, with no Links heading) belong on the page too.
+function dropLinkLists(html) {
+  const src = String(html || '');
+  const tag = /<(\/?)(ul|ol)\b[^>]*>/gi;
+  let out = '', depth = 0, start = 0, last = 0, m;
+  while ((m = tag.exec(src))) {
+    if (!m[1]) { if (depth++ === 0) start = m.index; continue; }
+    if (depth === 0 || --depth > 0) continue;
+    const list = src.slice(start, tag.lastIndex);
+    const items = (list.match(/<li\b/gi) || []).length, linked = (list.match(/<li\b[^>]*>\s*(?:<p>\s*)?<a\b/gi) || []).length;
+    out += src.slice(last, start) + (items && linked * 2 >= items ? '' : list);
+    last = tag.lastIndex;
+  }
+  return out + src.slice(last);
 }
 
 export function feedItemNotes(show, env, episode, html, entities) {
   const pageUrl = episodeUrl(env, episode);
   const composed = html ? cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))) : '';
-  const { before, featuring, after } = splitNotes(composed);
-  const summary = summaryFeedHtml(episode?.transcriptSummary);
+  const sections = h2Sections(composed);
+  const cut = (x) => composed.slice(x.start, x.end);
+  const pre = dropLinkLists(composed.slice(0, sections[0] ? sections[0].start : composed.length));
+  const sponsors = sections.filter((x) => isSponsors(x.title)).map((x) => writtenOutLinks(cut(x))).join('\n');
+  const other = sections.filter((x) => !isFeaturing(x.title) && !isSponsors(x.title) && !isLinks(x.title)).map(cut).join('\n');
+  const generated = summaryFeedHtml(episode?.transcriptSummary);
+  // The intro written into the notes; without one (and without a generated summary), the episode's stored summary.
+  const intro = plain(pre) ? pre : (generated ? '' : paragraphs(episode?.summary));
+  const page = feedPageLine(pageUrl, hasTranscript(episode));
   const block = chaptersFeedHtml(episode?.chapters);
-  // A chapters block too long to leave the notes 1,000 characters is left out here; the podcast:chapters tag still carries it.
-  const chapters = block.length && block.length <= FEED_NOTES_MAX - 1001 ? block : '';
-  const transcript = hasTranscript(episode) ? feedTranscriptFooter(pageUrl) : '';
-  const footer = feedNotesFooter(pageUrl);
-  const assemble = (pre, post, withFooter = false) => joinBlocks([summary, pre, featuring, chapters, post, withFooter ? footer : '', transcript]);
-  const full = assemble(before, after, false);
-  if (full.length < FEED_NOTES_MAX) return full || composed || html || '';
-
-  const cut = (s, max) => (s ? trimFeedHtml(s, pageUrl, Math.max(max, 2), { footer: false }) : '');
-  const pack = (pre, post) => assemble(pre, post, true);
-
-  // Prefer trimming trailing notes (Links, Sponsors) so the opening credits and chapters stay intact.
-  if (after) {
-    let maxV = after.length;
-    for (let i = 0; i < 8; i++) {
-      const t = cut(after, maxV);
-      const out = pack(before, t);
-      if (out.length < FEED_NOTES_MAX) return out;
-      const overflow = out.length - (FEED_NOTES_MAX - 1);
-      if (t.length <= overflow) break;
-      maxV = t.length - overflow;
-    }
-  }
-
-  // Still over: trim the preamble too (Featuring / Chapters / transcript stay).
-  const shrinkPre = (keptPost) => {
-    if (!before) return pack('', keptPost).length < FEED_NOTES_MAX ? pack('', keptPost) : null;
-    let maxV = before.length;
-    for (let i = 0; i < 8; i++) {
-      const t = cut(before, maxV);
-      const out = pack(t, keptPost);
-      if (out.length < FEED_NOTES_MAX) return out;
-      const overflow = out.length - (FEED_NOTES_MAX - 1);
-      if (!t || t.length <= overflow) break;
-      maxV = t.length - overflow;
-    }
-    return null;
-  };
-  for (const keptPost of after ? [cut(after, Math.max(2, Math.floor(after.length / 4))), ''] : ['']) {
-    const out = shrinkPre(keptPost);
-    if (out) return out;
-  }
-  const fallback = assemble('', '', true);
-  return fallback.length < FEED_NOTES_MAX ? fallback : assemble('', '', false);
+  const who = feedPeopleLine(entities?.get(episode.guid)?.people);
+  const assemble = (i, o, ch = block) => joinBlocks([generated, i, who, page, ch, o, sponsors]);
+  let out = assemble(intro, other);
+  if (out.length < FEED_NOTES_MAX) return out;
+  out = assemble(intro, '');
+  if (out.length < FEED_NOTES_MAX) return out;
+  const room = FEED_NOTES_MAX - assemble('', '').length - 8;
+  if (room > 200) return assemble(trimFeedHtml(intro, pageUrl, room, { footer: false }), '');
+  // Chapters too long for the cap: the podcast:chapters tag still carries them.
+  return assemble(trimFeedHtml(intro, pageUrl, Math.max(FEED_NOTES_MAX - assemble('', '', '').length - 2, 2), { footer: false }), '', '');
 }
 
 // Builds the RSS 2.0 feed. Item GUIDs, pubDates, titles and durations are emitted verbatim
@@ -291,6 +300,14 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
   // It is independent of itunes:block / env.block and must not be cleared with the launch lock.
   if (show.locked) L.push(`    <podcast:locked owner="${esc(show.owner.email)}">${esc(show.locked)}</podcast:locked>`);
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
+  // Ownership proofs, added only while a directory is verifying a claim (show.verify in the show's settings).
+  // applePodcasts: the claim token from Apple Podcasts Connect ("Claim existing show"). Hosts write it either as
+  // itunes:applepodcastsverify or as podcast:txt; both are emitted. txt: any other directory's code.
+  if (show.verify?.applePodcasts) {
+    L.push(`    <itunes:applepodcastsverify>${esc(show.verify.applePodcasts)}</itunes:applepodcastsverify>`);
+    L.push(`    <podcast:txt purpose="applepodcastsverify">${esc(show.verify.applePodcasts)}</podcast:txt>`);
+  }
+  for (const code of show.verify?.txt || []) L.push(`    <podcast:txt purpose="verify">${esc(code)}</podcast:txt>`);
   L.push(`    <itunes:type>${esc(show.type)}</itunes:type>`);
   L.push(`    <itunes:summary>${esc(show.summary || show.description)}</itunes:summary>`);
   if (show.subtitle) L.push(`    <itunes:subtitle>${esc(subtitle255(show.subtitle))}</itunes:subtitle>`);

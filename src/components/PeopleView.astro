@@ -2,6 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import { personPath } from '../site.js';
 import * as LD from '../structured-data.js';
+import { faceHtml } from '../notes.js';
+import { personImageUrl } from '../urls.js';
+const face = (p) => faceHtml(p, (x) => personImageUrl(Astro.props.env, x));
 const { show, env, people } = Astro.props;
 const hosts = people.filter((p) => p.hostCount > 0);
 const guests = people.filter((p) => p.guestCount > 0);
@@ -10,7 +13,7 @@ const count = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 <Layout show={show} env={env} title={`People | ${show.title}`} description={`Hosts and guests of ${show.title}.`} path="/people" ld={LD.peopleLd(show, people)}>
 <h1>People</h1>
 <h2>Hosts</h2>
-<ol class="eps">{hosts.map((p) => <li><a href={personPath(p)}>{p.name}</a><div class="meta">Host on {count(p.hostCount, 'episode')}</div></li>)}</ol>
+<ul class="people">{hosts.map((p) => <li><a class="face" href={personPath(p)} tabindex="-1" aria-hidden="true" set:html={face(p)} /><div><a class="name" href={personPath(p)}>{p.name}</a><span class="meta">Host on {count(p.hostCount, 'episode')}</span></div></li>)}</ul>
 <h2>Guests</h2>
-<ol class="eps">{guests.map((p) => <li><a href={personPath(p)}>{p.name}</a><div class="meta">{count(p.guestCount, 'episode')}</div></li>)}</ol>
+<ul class="people">{guests.map((p) => <li><a class="face" href={personPath(p)} tabindex="-1" aria-hidden="true" set:html={face(p)} /><div><a class="name" href={personPath(p)}>{p.name}</a><span class="meta">{count(p.guestCount, 'episode')}</span></div></li>)}</ul>
 </Layout>

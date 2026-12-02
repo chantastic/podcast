@@ -33,7 +33,10 @@ export async function serveMedia(request, envBindings, ctx, key) {
   if (!['GET', 'HEAD'].includes(request.method)) return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
   if (isStagedTranscript(key)) return serveStaged(request, envBindings, key);
   const cache = caches.default;
-  const cacheKey = new Request(new URL(request.url).toString(), { method: 'GET' });
+  // The key ignores the query string: media URLs never carry one, and ?anything would otherwise miss the cache
+  // and re-read the object from R2 on every request (a cheap way to run up R2 reads).
+  const keyUrl = new URL(request.url); keyUrl.search = '';
+  const cacheKey = new Request(keyUrl.toString(), { method: 'GET' });
   const cached = await cache.match(new Request(cacheKey, { headers: request.headers }));
   if (cached) { const r = new Response(request.method === 'HEAD' ? null : cached.body, cached); r.headers.set('x-media-cache', 'HIT'); return r; }
 

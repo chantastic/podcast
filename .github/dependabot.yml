@@ -1,0 +1,19 @@
+# Weekly dependency PRs. CI (ci.yml) runs the full test suite and build on each; nothing merges or deploys on its own.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      actions: { patterns: ['*'] }
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    # Wait a week after a release before proposing it: most malicious npm versions are caught and pulled within days.
+    cooldown: { default-days: 7 }
+    groups:
+      astro-cloudflare:
+        patterns: ['astro', '@astrojs/*', 'wrangler']
+      dev-tools:
+        patterns: ['*']
+        exclude-patterns: ['astro', '@astrojs/*', 'wrangler']

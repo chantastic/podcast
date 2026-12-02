@@ -51,10 +51,10 @@ export async function episodeSponsors(db, showId, guid) {
 // [{ slug, name, hostCount, guestCount, lastAt }] for everyone on this show
 export async function listPeople(db, showId) {
   const { results } = await db.prepare(
-    `SELECT p.slug, p.name, SUM(ep.role = 'host') AS hostCount, SUM(ep.role = 'guest') AS guestCount, MAX(e.published_at) AS lastAt
+    `SELECT p.slug, p.name, p.image_key AS imageKey, SUM(ep.role = 'host') AS hostCount, SUM(ep.role = 'guest') AS guestCount, MAX(e.published_at) AS lastAt
      FROM episode_people ep JOIN people p ON p.slug = ep.person_slug
      JOIN episodes e ON e.show_id = ep.show_id AND e.guid = ep.episode_guid
-     WHERE ep.show_id = ? GROUP BY p.slug, p.name ORDER BY p.name COLLATE NOCASE`).bind(showId).all();
+     WHERE ep.show_id = ? GROUP BY p.slug, p.name, p.image_key ORDER BY p.name COLLATE NOCASE`).bind(showId).all();
   return results.map((r) => ({ ...r, hostCount: Number(r.hostCount), guestCount: Number(r.guestCount) }));
 }
 

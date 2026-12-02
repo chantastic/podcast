@@ -5,15 +5,18 @@ import { episodePath, personPath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks
 import { renderTranscriptHtml, withSeekableTimestamps, hasTranscript } from '../transcripts.js';
 import { chaptersHtml } from '../chapters.js';
 import * as LD from '../structured-data.js';
-import { composeNotes, dropRelatedLinks } from '../notes.js';
+import { composeNotes, dropRelatedLinks, creditsCardsHtml } from '../notes.js';
+import { personImageUrl } from '../urls.js';
+import { sanitizeHtml } from '../sanitize.js';
 const { show, env, e, people = [], sponsors = [], transcript = null, related = [] } = Astro.props;
 const path = episodePath(e);
 const audio = mediaUrl(env, e.audioKey);
 const showTranscript = hasTranscript(e, transcript);
+const cards = (list) => creditsCardsHtml(list, { imageUrl: (p) => personImageUrl(env, p), personHref: personPath });
 const chapterList = chaptersHtml(transcript?.chapters);
 const transcriptInner = transcript
   ? renderTranscriptHtml(transcript.segments, { speakers: transcript.speakers })
-  : (e.transcriptHtml ? `<div class="transcript">\n${withSeekableTimestamps(canonicalizeLinks(show, e.transcriptHtml))}\n</div>` : '');
+  : (e.transcriptHtml ? `<div class="transcript">\n${withSeekableTimestamps(canonicalizeLinks(show, sanitizeHtml(e.transcriptHtml)))}\n</div>` : '');
 ---
 <Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={metaDescription(e.summary || e.subtitle || show.description)} path={path} ld={LD.episodeLd(show, e, { people, sponsors, chapters: transcript?.chapters, topics: transcript?.topics, summary: transcript?.summary })} image={imageUrl(show, env, e)}>
 <article>
@@ -22,7 +25,7 @@ const transcriptInner = transcript
 <Credits people={people} sponsors={sponsors} />
 <audio id="episode-audio" controls preload="none" src={audio}></audio><button type="button" class="play" data-play data-seek data-src={audio} data-title={e.title} data-href={path} hidden>Play episode</button>
 <p class="meta"><a href={audio} download>Download MP3</a>{showTranscript && <Fragment> · <a href="#transcript">Jump to transcript</a></Fragment>}</p>
-<div class="notes" set:html={dropRelatedLinks(canonicalizeLinks(show, composeNotes(show, e.contentHtml || e.descriptionHtml || '', { people, sponsors })), related, [show.environments.production.siteOrigin, env.siteOrigin])}></div>
+<div class="notes" set:html={dropRelatedLinks(canonicalizeLinks(show, composeNotes(show, sanitizeHtml(e.contentHtml || e.descriptionHtml || ''), { people, sponsors }, { credits: cards })), related, [show.environments.production.siteOrigin, env.siteOrigin])}></div>
 {transcript?.summary && <section class="about"><h2 id="about">What we cover</h2><p>{transcript.summary}</p></section>}{chapterList && <section class="chapters-block">
 <h2 id="chapters">Chapters</h2>
 <Fragment set:html={chapterList} />

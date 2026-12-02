@@ -14,7 +14,8 @@
 <meta property="og:url" content="https://chantastic.fm/sponsors">
 <meta property="og:image" content="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://chantastic.fm/sponsors","url":"https://chantastic.fm/sponsors","name":"Sponsors | chantastic.fm","isPartOf":{"@id":"https://chantastic.fm/#website"},"inLanguage":"en-us","breadcrumb":{"@id":"https://chantastic.fm/sponsors#breadcrumb"},"about":{"@id":"https://chantastic.fm/#series"},"mainEntity":{"@id":"https://chantastic.fm/sponsors#list"}},{"@type":"ItemList","@id":"https://chantastic.fm/sponsors#list","numberOfItems":12,"itemListOrder":"https://schema.org/ItemListOrderAscending","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/aws-amplify#organization","name":"AWS Amplify","url":"https://chantastic.fm/sponsors/aws-amplify"}},{"@type":"ListItem","position":2,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/clubhouse#organization","name":"Clubhouse","url":"https://chantastic.fm/sponsors/clubhouse"}},{"@type":"ListItem","position":3,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/g2i#organization","name":"G2i","url":"https://chantastic.fm/sponsors/g2i"}},{"@type":"ListItem","position":4,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/gitprime#organization","name":"GitPrime","url":"https://chantastic.fm/sponsors/gitprime"}},{"@type":"ListItem","position":5,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/honeybadger#organization","name":"Honeybadger","url":"https://chantastic.fm/sponsors/honeybadger"}},{"@type":"ListItem","position":6,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/imgix#organization","name":"imgix","url":"https://chantastic.fm/sponsors/imgix"}},{"@type":"ListItem","position":7,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/infinite-red#organization","name":"Infinite Red","url":"https://chantastic.fm/sponsors/infinite-red"}},{"@type":"ListItem","position":8,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/level-up-tutorials#organization","name":"Level Up Tutorials","url":"https://chantastic.fm/sponsors/level-up-tutorials"}},{"@type":"ListItem","position":9,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/linode#organization","name":"Linode","url":"https://chantastic.fm/sponsors/linode"}},{"@type":"ListItem","position":10,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/retool#organization","name":"Retool","url":"https://chantastic.fm/sponsors/retool"}},{"@type":"ListItem","position":11,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/testcafe#organization","name":"TestCafe","url":"https://chantastic.fm/sponsors/testcafe"}},{"@type":"ListItem","position":12,"item":{"@type":"Organization","@id":"https://chantastic.fm/sponsors/toptal#organization","name":"Toptal","url":"https://chantastic.fm/sponsors/toptal"}}]},{"@type":"BreadcrumbList","@id":"https://chantastic.fm/sponsors#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chantastic.fm/"},{"@type":"ListItem","position":2,"name":"Sponsors","item":"https://chantastic.fm/sponsors"}]}]}</script>
 <style>
 :root{color-scheme:light dark;--fg:#111;--bg:#fff;--mut:#666;--acc:#087ea4}
@@ -30,6 +31,11 @@ button.play{font:inherit;font-weight:600;margin:1rem 0;padding:.55rem 1.1rem;bor
 #player{position:sticky;bottom:0;z-index:10;background:var(--bg);border-top:1px solid #8885;padding:.5rem 1.25rem}
 #player>div{max-width:46rem;margin:0 auto}#player a{display:block;font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
 #player audio{margin:.25rem 0 0}
+.people{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem 1.25rem}
+.people li{display:flex;gap:.75rem;align-items:center;padding:0;border:0}.people .name{display:block;font-weight:600;text-decoration:none;color:inherit}.people .meta{display:block}
+.face{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#8883;display:grid;place-items:center;font-weight:700;font-size:1.25rem;color:var(--mut);text-decoration:none}
+.face img{width:100%;height:100%;object-fit:cover;display:block}.face.lg{width:96px;height:96px;font-size:2rem}
+.person-head{display:flex;gap:1.25rem;align-items:center;margin:1.25rem 0 .5rem}.person-head h1{margin:0}
 footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 </style>
 <meta name="astro-view-transitions-enabled" content="true">
@@ -37,7 +43,7 @@ footer{color:var(--mut);font-size:.85rem;border-top:1px solid #8883}
 <script type="module" src="[client-router]"></script>
 </head>
 <body>
-<header><a href="/"><img src="https://podcast-host.chantastic.workers.dev/media/reactpodcast/artwork/show-3000x3000.jpg" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
+<header><a href="/"><img src="/logo-112.png" alt="" width="56" height="56"></a><a href="/">chantastic.fm</a></header>
 <main>
 <h1>Sponsors</h1>
 <p>Thank you to everyone who supported the show.</p>

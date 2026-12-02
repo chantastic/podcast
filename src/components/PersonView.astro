@@ -2,17 +2,20 @@
 import Layout from '../layouts/Layout.astro';
 import { episodePath, personPath, fmtDate, LINK_LABELS } from '../site.js';
 import * as LD from '../structured-data.js';
+import { faceHtml } from '../notes.js';
+import { personImageUrl } from '../urls.js';
+import { safeUrl } from '../sanitize.js';
 const { show, env, person } = Astro.props;
 // Profile links (egghead, YouTube, …) are listed here only, not in each episode's credits.
 const links = [
   ...Object.entries(LINK_LABELS).filter(([k]) => person.links[k]).map(([k, label]) => ({ label, url: person.links[k] })),
   ...(person.profileLinks || []).map((l) => ({ label: l.label, url: l.url })),
-];
+].filter((l) => safeUrl(l.url)); // stored links are data: never render a javascript: or data: URL
 const ld = LD.personLd(show, person);
 const n = person.episodes.length;
 ---
 <Layout show={show} env={env} title={`${person.name} | ${show.title}`} description={`${person.name} on ${n} episode${n === 1 ? '' : 's'} of ${show.title}.`} path={personPath(person)} ld={ld}>
-<h1>{person.name}</h1>
+<div class="person-head"><span class="face lg" set:html={faceHtml(person, (p) => personImageUrl(env, p), 96)} /><h1>{person.name}</h1></div>
 {links.length > 0 && <nav class="sub">{links.map((l) => <a href={l.url} rel="me noopener">{l.label}</a>)}</nav>}
 <h2>Episodes</h2>
 <ol class="eps">{person.episodes.map((e) => <li><a href={episodePath(e)}>{e.title}</a><div class="meta">{e.role === 'host' ? 'Host' : 'Guest'} · {fmtDate(e.publishedAt)} · {e.duration}</div></li>)}</ol>
