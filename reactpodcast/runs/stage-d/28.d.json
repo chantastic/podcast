@@ -3,21 +3,21 @@
  "slug": "28",
  "version": 2,
  "model": "claude-opus-5-5",
- "key": "72759cde7d2f56f79511f8aaeb09d356c0480398d6d131502746142c4f7fd658",
- "prompt": "d4",
+ "key": "d0c01ef95e555723722fc99bc1a23ca33f93ad7eca7dc0fa9674738afbd6148d",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 173,
  "estimate": {
-  "inputTokens": 18220,
+  "inputTokens": 18347,
   "outputTokens": 1000,
-  "usd": 0.0929
+  "usd": 0.0934
  },
  "usage": {
-  "input": 21982,
-  "output": 704,
+  "input": 22135,
+  "output": 703,
   "cacheRead": 0
  },
- "costUsd": 0.102,
+ "costUsd": 0.1026,
  "chapters": [
   {
    "start_ms": 0,
@@ -27,7 +27,7 @@
   {
    "start_ms": 359190,
    "line": 25,
-   "title": "Investing in community"
+   "title": "Swag and community investment"
   },
   {
    "start_ms": 639300,
@@ -47,38 +47,38 @@
   {
    "start_ms": 1608630,
    "line": 83,
-   "title": "Using existing REST APIs"
+   "title": "Using your existing REST API"
   },
   {
    "start_ms": 1733760,
    "line": 92,
-   "title": "More than hustle and grind"
+   "title": "More to life than hustle and grind"
   },
   {
    "start_ms": 2101490,
    "line": 108,
-   "title": "The 40-hour workweek"
+   "title": "The 40-hour work week"
   },
   {
    "start_ms": 2360170,
    "line": 127,
-   "title": "Five productivity tips"
+   "title": "Five productivity recommendations"
   },
   {
-   "start_ms": 2770739,
-   "line": 149,
-   "title": "Don't multitask"
+   "start_ms": 2954210,
+   "line": 159,
+   "title": "The atom technique"
   },
   {
    "start_ms": 3098930,
    "line": 167,
-   "title": "Wrap-up"
+   "title": "Wrap up"
   }
  ],
  "chaptersRefused": [
   {
    "line": 4,
-   "title": "Gatsby team and community",
+   "title": "Jason and the Gatsby team",
    "why": "starts under 120s after the chapter before it"
   },
   {
@@ -94,14 +94,14 @@
    "mentions": 57
   },
   {
-   "name": "Jason Lengstorf",
-   "kind": "person",
-   "mentions": 2
-  },
-  {
    "name": "GraphQL",
    "kind": "technology",
    "mentions": 19
+  },
+  {
+   "name": "Jason Lengstorf",
+   "kind": "person",
+   "mentions": 2
   },
   {
    "name": "React",
@@ -109,12 +109,17 @@
    "mentions": 19
   },
   {
-   "name": "Burnout",
+   "name": "burnout",
    "kind": "concept",
    "mentions": 1
   },
   {
-   "name": "Context switching",
+   "name": "static site generator",
+   "kind": "concept",
+   "mentions": 3
+  },
+  {
+   "name": "context switching",
    "kind": "concept",
    "mentions": 9
   },
@@ -124,12 +129,7 @@
    "mentions": 3
   },
   {
-   "name": "Swag program",
-   "kind": "concept",
-   "mentions": 2
-  },
-  {
-   "name": "Source plugins",
+   "name": "source plugins",
    "kind": "technology",
    "mentions": 1
   },
@@ -144,14 +144,9 @@
    "mentions": 1
   },
   {
-   "name": "IBM",
+   "name": "IBM Cloud",
    "kind": "organization",
-   "mentions": 6
-  },
-  {
-   "name": "Jekyll",
-   "kind": "technology",
-   "mentions": 6
+   "mentions": 3
   },
   {
    "name": "It Doesn't Have to Be Crazy at Work",
@@ -161,12 +156,16 @@
  ],
  "topicsRefused": [
   {
-   "name": "Timeboxing",
+   "name": "open source community",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "timeboxing",
    "kind": "concept",
    "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T20:38:25.345Z"
+ "summary": "Jason Lengstorf thinks there is no web app that couldn't be static assets. He and chantastic cover Gatsby's swag program and free pair programming, rehydrating React apps, GraphQL versus REST, and source plugins. Then he shares how burnout cost him his beard, and his rules for working better: track time with RescueTime, timebox, front-load, use the Highlander technique, and don't multitask.",
+ "createdAt": "2026-12-02T07:30:36.753Z"
 }

@@ -1,11 +1,11 @@
 00:00:00 Intro and sponsor
-00:05:59 Investing in community
+00:05:59 Swag and community investment
 00:10:39 What makes Gatsby special
 00:16:16 Every site could be static
 00:21:41 Why GraphQL
-00:26:48 Using existing REST APIs
-00:28:53 More than hustle and grind
-00:35:01 The 40-hour workweek
-00:39:20 Five productivity tips
-00:46:10 Don't multitask
-00:51:38 Wrap-up
+00:26:48 Using your existing REST API
+00:28:53 More to life than hustle and grind
+00:35:01 The 40-hour work week
+00:39:20 Five productivity recommendations
+00:49:14 The atom technique
+00:51:38 Wrap up
