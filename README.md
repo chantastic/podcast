@@ -69,8 +69,8 @@ No page code changes: the Astro pages read the show from the hostname.
 
 ## Environments
 - staging: https://podcast-host.chantastic.workers.dev (feed, site and media at `/media/...`; `noindex`, `itunes:block`)
-- production: https://chantastic.fm (site, feed and media at `/media/...`; www.chantastic.fm 301s to the apex). Live but
-  **not indexable yet** (`indexable: false` → `noindex`, `itunes:block`) until the cutover in docs/cutover.md is approved.
+- production: https://chantastic.fm (site, feed and media at `/media/...`; www.chantastic.fm 301s to the apex). Live and
+  **indexable** (`indexable: true`, unlocked Dec 1 2026; `false` would bring back `noindex`, `itunes:block` and `Disallow: /`). See docs/cutover.md.
 - reactpodcast.com / www.reactpodcast.com: mapped to 301 → chantastic.fm in config, **not attached** (its DNS is still at Squarespace).
 
 ## Show identity

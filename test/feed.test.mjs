@@ -26,19 +26,19 @@ test('feed keeps every GUID, pubDate, title and duration verbatim', () => {
   assert.equal((xml.match(/<item>/g) || []).length, eps.length);
 });
 
-test('channel copy, subtitle, keywords, Technology category and itunes:block stay as configured', () => {
-  const blocked = { ...env, block: !show.environments.production.indexable };
-  const xml = buildFeed(show, blocked, eps);
+test('channel copy, subtitle, keywords and Technology category stay as configured; itunes:block follows indexable', () => {
+  const xml = buildFeed(show, { ...env, block: !show.environments.production.indexable }, eps);
   const line = 'Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.';
   const channel = xml.slice(0, xml.indexOf('<item>'));
-  assert.equal(show.environments.production.indexable, false);
+  assert.equal(show.environments.production.indexable, true); // unlocked Dec 1 2026
   assert.equal(show.environments.staging.indexable, false);
   assert.ok(channel.includes(`<description>${line}</description>`));
   assert.ok(channel.includes(`<itunes:summary>${line}</itunes:summary>`));
   assert.ok(channel.includes(`<itunes:subtitle>${line}</itunes:subtitle>`));
   assert.ok(channel.includes('<itunes:keywords>AI, Software, Hardware, Content Creation, React, React Podcast, JavaScript, Programming</itunes:keywords>'));
   assert.ok(channel.includes('<itunes:category text="Technology"/>'));
-  assert.ok(channel.includes('<itunes:block>yes</itunes:block>'));
+  assert.ok(!channel.includes('itunes:block'));
+  assert.ok(buildFeed(show, { ...env, block: true }, eps).includes('<itunes:block>yes</itunes:block>'));
   assert.equal((channel.match(/<itunes:subtitle>/g) || []).length, 1);
 });
 

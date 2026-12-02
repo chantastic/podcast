@@ -109,7 +109,7 @@ describe('people and sponsors', () => {
     expect(html).toContain('<a href="https://egghead.io/instructors/michael-chan?af=1x80ad" rel="me noopener">egghead</a>');
     const ep87 = await (await render(EpisodePage, 'production', '/episodes/87')).text();
     expect(ep87).toContain('<a class="name" href="/people/chantastic">chantastic</a><span class="meta">Host · <a href="https://twitter.com/chantastic">Twitter</a> · <a href="https://github.com/chantastic">GitHub</a> · <a href="https://chan.dev">Website</a></span>');
-    expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
+    expect(html).not.toMatch(/<meta name="robots"/);
     expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/people/chantastic">');
   });
 
@@ -175,9 +175,12 @@ describe('people and sponsors', () => {
   });
 });
 
-describe('robots: staging and chantastic.fm stay noindex until the cutover is approved', () => {
-  test.each(['staging', 'production'])('%s meta robots', async (envName) => {
-    expect(await (await render(HomePage, envName, '/')).text()).toContain('<meta name="robots" content="noindex, nofollow">');
+describe('robots: staging stays noindex, chantastic.fm is indexable (unlocked Dec 1 2026)', () => {
+  test('staging meta robots', async () => {
+    expect(await (await render(HomePage, 'staging', '/')).text()).toContain('<meta name="robots" content="noindex, nofollow">');
+  });
+  test('production has no meta robots', async () => {
+    expect(await (await render(HomePage, 'production', '/')).text()).not.toMatch(/<meta name="robots"/);
   });
 });
 
@@ -210,7 +213,7 @@ describe('D1 transcripts', () => {
     expect(html).toContain('<a href="/people/nikolai-tillmann">Nikolai Tillmann</a>');
     expect(html).toContain('Sponsor:');
     expect(html).not.toContain('/people/sponsor');
-    expect(html).toContain('<meta name="robots" content="noindex, nofollow">');
+    expect(html).not.toMatch(/<meta name="robots"/);
     const ld = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
     expect(ld).toBeTruthy();
     expect(ld[1]).not.toContain("I'm Chantastic");
@@ -298,9 +301,9 @@ describe('middleware', () => {
     expect(c.locals.host.show.id).toBe('reactpodcast');
     expect(Object.fromEntries(res.headers)).toEqual({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, must-revalidate', 'x-robots-tag': 'noindex' });
   });
-  test('chantastic.fm HTML is noindex too (not indexable until the cutover)', async () => {
+  test('chantastic.fm HTML has no x-robots-tag (indexable)', async () => {
     const res = await onRequest(ctx('https://chantastic.fm/'), page);
-    expect(res.headers.get('x-robots-tag')).toBe('noindex');
+    expect(res.headers.get('x-robots-tag')).toBeNull();
   });
   test('redirects pass through untouched', async () => {
     const res = await onRequest(ctx('https://chantastic.fm/42'), async () => new Response(null, { status: 301, headers: { location: '/episodes/42' } }));
