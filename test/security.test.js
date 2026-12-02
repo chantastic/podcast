@@ -67,3 +67,36 @@ describe('media edge cache key (src/media.js)', () => {
     expect(new Set(keys.filter((k) => !k.startsWith('put ')))).toEqual(new Set(['https://chantastic.fm/media/reactpodcast/test/art.jpg']));
   });
 });
+
+describe('preview Worker hostnames (src/host.js, wrangler.jsonc env.preview)', () => {
+  const SUFFIX = 'podcast-host-preview.chantastic.workers.dev';
+  afterEach(() => { delete bindings.PREVIEW_HOST_SUFFIX; });
+  test('the production Worker (no PREVIEW_HOST_SUFFIX) does not know preview hostnames', () => {
+    expect(resolveRequestHost(new URL(`https://${SUFFIX}/`))).toBeNull();
+    expect(resolveRequestHost(new URL(`https://my-branch-${SUFFIX}/`))).toBeNull();
+  });
+  test('on the preview Worker, its workers.dev name and per-branch preview URLs serve staging at their own origin', () => {
+    bindings.PREVIEW_HOST_SUFFIX = SUFFIX;
+    for (const host of [SUFFIX, `my-branch-${SUFFIX}`, `0f1e2d3c-${SUFFIX}`]) {
+      const h = resolveRequestHost(new URL(`https://${host}/episodes`));
+      expect([h.envName, h.env.siteOrigin, h.env.mediaOrigin, h.env.indexable, h.env.block, h.env.mediaFallback, h.env.allowHttp]).toEqual(['preview', `https://${host}`, `https://${host}/media`, false, true, true, undefined]);
+    }
+    expect(resolveRequestHost(new URL(`https://${SUFFIX}.example.com/`))).toBeNull();
+    expect(resolveRequestHost(new URL(`https://not${SUFFIX}/`))).toBeNull();
+    expect(resolveRequestHost(new URL('https://chantastic.fm/')).envName).toBe('production');
+  });
+  test('previews redirect http to https, are noindex, and send missing media to production', async () => {
+    bindings.PREVIEW_HOST_SUFFIX = SUFFIX;
+    const at = (url) => handleEdge(new Request(url), bindings, { waitUntil() {} });
+    const http = await at(`http://pr-9-${SUFFIX}/episodes`);
+    expect([http.status, http.headers.get('location')]).toEqual([301, `https://pr-9-${SUFFIX}/episodes`]);
+    const feed = await (await at(`https://pr-9-${SUFFIX}/feed.xml`)).text();
+    expect(feed).toMatch(/<itunes:block>yes<\/itunes:block>/i);
+    expect(feed).toContain(`<link>https://pr-9-${SUFFIX}/</link>`);
+    const media = await at(`https://pr-9-${SUFFIX}/media/reactpodcast/audio/1.mp3`);
+    expect([media.status, media.headers.get('location')]).toEqual([302, 'https://chantastic.fm/media/reactpodcast/audio/1.mp3']);
+    const page = await onRequest({ request: new Request(`https://pr-9-${SUFFIX}/`), locals: {} }, async () => new Response('<p>hi</p>', { headers: { 'content-type': 'text/html' } }));
+    expect(page.headers.get('x-robots-tag')).toBe('noindex');
+    expect(page.headers.get('content-security-policy')).toContain('upgrade-insecure-requests');
+  });
+});
