@@ -1,11 +1,10 @@
-00:00:00 Intro and Infinite Red
-00:03:23 Why React developers need a backend
-00:10:46 Vendor lock-in with backends as a service
-00:15:13 Finding the sweet spot in code
+00:00:00 Intro and sponsor
+00:03:23 Backend as a service or your own
+00:10:46 Vendor lock-in
 00:19:26 REST, GraphQL and choosing a database
-00:25:01 Plain SQL and query builders
-00:27:11 ORMs and the impedance mismatch
-00:34:22 Where Prisma fits
+00:25:01 Plain SQL, query builders and ORMs
+00:31:45 The Vietnam of Computer Science
+00:35:19 Where Prisma fits
 00:43:49 From graph.cool to Prisma 2
 00:50:17 Type safety and autocompletion
 00:54:26 Getting started and sign-off

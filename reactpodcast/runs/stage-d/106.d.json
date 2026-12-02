@@ -3,41 +3,36 @@
  "slug": "106",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "bc77ebe47ac25c7c29de74ca600bf48c1df4b54a96336f107126e74e056eeca8",
- "prompt": "d4",
+ "key": "bcfb0d8176da4a79e85ad9a30505dee8f5975287d2686c2cce3878d70d991482",
+ "prompt": "d6",
  "judge": "j2",
  "lines": 160,
  "estimate": {
-  "inputTokens": 18120,
+  "inputTokens": 18307,
   "outputTokens": 1000,
-  "usd": 0.0925
+  "usd": 0.0932
  },
  "usage": {
-  "input": 20829,
+  "input": 21050,
   "output": 719,
   "cacheRead": 0
  },
- "costUsd": 0.0977,
+ "costUsd": 0.0986,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Intro and Infinite Red"
+   "title": "Intro and sponsor"
   },
   {
    "start_ms": 203170,
    "line": 9,
-   "title": "Why React developers need a backend"
+   "title": "Backend as a service or your own"
   },
   {
    "start_ms": 646580,
    "line": 29,
-   "title": "Vendor lock-in with backends as a service"
-  },
-  {
-   "start_ms": 913974,
-   "line": 43,
-   "title": "Finding the sweet spot in code"
+   "title": "Vendor lock-in"
   },
   {
    "start_ms": 1166310,
@@ -47,16 +42,16 @@
   {
    "start_ms": 1501160,
    "line": 66,
-   "title": "Plain SQL and query builders"
+   "title": "Plain SQL, query builders and ORMs"
   },
   {
-   "start_ms": 1631790,
-   "line": 71,
-   "title": "ORMs and the impedance mismatch"
+   "start_ms": 1905500,
+   "line": 82,
+   "title": "The Vietnam of Computer Science"
   },
   {
-   "start_ms": 2062250,
-   "line": 88,
+   "start_ms": 2119130,
+   "line": 90,
    "title": "Where Prisma fits"
   },
   {
@@ -75,12 +70,18 @@
    "title": "Getting started and sign-off"
   }
  ],
- "chaptersRefused": [],
+ "chaptersRefused": [
+  {
+   "line": 3,
+   "title": "Nikolas and developer success",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
  "topics": [
   {
-   "name": "Prisma",
+   "name": "Prisma 2",
    "kind": "technology",
-   "mentions": 80
+   "mentions": 3
   },
   {
    "name": "Prisma Client",
@@ -88,12 +89,12 @@
    "mentions": 15
   },
   {
-   "name": "Object-relational mapping",
+   "name": "Object Relational Mapper",
    "kind": "concept",
-   "mentions": 3
+   "mentions": 2
   },
   {
-   "name": "Backend as a service",
+   "name": "backend as a service",
    "kind": "concept",
    "mentions": 12
   },
@@ -113,12 +114,7 @@
    "mentions": 26
   },
   {
-   "name": "Vendor lock-in",
-   "kind": "concept",
-   "mentions": 2
-  },
-  {
-   "name": "Object-relational impedance mismatch",
+   "name": "object-relational impedance mismatch",
    "kind": "concept",
    "mentions": 1
   },
@@ -128,9 +124,9 @@
    "mentions": 1
   },
   {
-   "name": "SQL query builders",
+   "name": "vendor lock-in",
    "kind": "concept",
-   "mentions": 1
+   "mentions": 2
   },
   {
    "name": "Prisma Migrate",
@@ -138,13 +134,18 @@
    "mentions": 3
   },
   {
-   "name": "Firebase",
+   "name": "Prisma Studio",
    "kind": "technology",
-   "mentions": 7
+   "mentions": 1
   },
   {
-   "name": "Type safety",
-   "kind": "concept",
+   "name": "TypeScript",
+   "kind": "technology",
+   "mentions": 12
+  },
+  {
+   "name": "Firebase",
+   "kind": "technology",
    "mentions": 7
   },
   {
@@ -154,7 +155,6 @@
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "names not said in the episode: JVM-based",
- "createdAt": "2026-12-01T17:50:23.252Z"
+ "summary": "Nikolas Burk leads developer success at Prisma, an open source database toolkit for Node and TypeScript. He and chantastic weigh backend as a service against coding your own backend, and climb from plain SQL to query builders to ORMs and the object-relational impedance mismatch. Nikolas explains the move from graph.cool to Prisma 1 to Prisma 2, its Rust query engine, and type-safe Prisma Client.",
+ "createdAt": "2026-12-02T17:04:08.723Z"
 }
