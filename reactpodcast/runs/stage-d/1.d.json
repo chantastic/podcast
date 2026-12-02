@@ -3,31 +3,31 @@
  "slug": "1",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "3cb64d97013580a044c3565ebd1b604f2564a044d86cbec0100e435c4c25040f",
- "prompt": "d4",
+ "key": "0cd654c906d51bd009837f2a78e1d174c356f4b1e31f8f452c3bb2e0ec83ecd2",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 105,
  "estimate": {
-  "inputTokens": 12394,
+  "inputTokens": 12521,
   "outputTokens": 1000,
-  "usd": 0.0696
+  "usd": 0.0701
  },
  "usage": {
-  "input": 14681,
-  "output": 571,
+  "input": 14834,
+  "output": 553,
   "cacheRead": 0
  },
- "costUsd": 0.0701,
+ "costUsd": 0.0704,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "What React Native for Web is"
+   "title": "What is React Native for Web"
   },
   {
    "start_ms": 358990,
    "line": 19,
-   "title": "Fewer elements and accessibility"
+   "title": "Accessibility in React Native"
   },
   {
    "start_ms": 765710,
@@ -47,7 +47,7 @@
   {
    "start_ms": 1926280,
    "line": 94,
-   "title": "Trying it out and wrap-up"
+   "title": "Getting started and wrap-up"
   }
  ],
  "chaptersRefused": [],
@@ -68,14 +68,14 @@
    "mentions": 78
   },
   {
-   "name": "Twitter Lite",
-   "kind": "technology",
-   "mentions": 3
-  },
-  {
    "name": "StyleSheet",
    "kind": "technology",
    "mentions": 5
+  },
+  {
+   "name": "Twitter Lite",
+   "kind": "work",
+   "mentions": 3
   },
   {
    "name": "accessibility",
@@ -83,19 +83,9 @@
    "mentions": 18
   },
   {
-   "name": "React DOM",
-   "kind": "technology",
-   "mentions": 10
-  },
-  {
    "name": "React Platform",
    "kind": "concept",
    "mentions": 6
-  },
-  {
-   "name": "Glamor",
-   "kind": "technology",
-   "mentions": 9
   },
   {
    "name": "React Primitives",
@@ -103,18 +93,23 @@
    "mentions": 5
   },
   {
+   "name": "glamor",
+   "kind": "technology",
+   "mentions": 9
+  },
+  {
+   "name": "React DOM",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
    "name": "ARIA",
    "kind": "technology",
    "mentions": 7
   },
   {
-   "name": "style prop",
-   "kind": "concept",
-   "mentions": 9
-  },
-  {
    "name": "Normalize CSS",
-   "kind": "technology",
+   "kind": "work",
    "mentions": 1
   },
   {
@@ -126,10 +121,14 @@
    "name": "Storybook",
    "kind": "technology",
    "mentions": 6
+  },
+  {
+   "name": "Twitter",
+   "kind": "organization",
+   "mentions": 8
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T23:12:16.000Z"
+ "summary": "Nicolas Gallagher is building React Native for Web, the web backend for the React Native interface that powers Twitter Lite. He and Michael Jackson discuss accessibility traits over ARIA roles, why StyleSheet beats bolting Glamor onto the style prop, React Primitives, and a future React Platform. You get the case for trying it yourself in create-react-app.",
+ "createdAt": "2026-12-02T06:49:57.857Z"
 }
