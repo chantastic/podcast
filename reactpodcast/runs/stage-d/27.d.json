@@ -1,0 +1,176 @@
+{
+ "stage": "D",
+ "slug": "27",
+ "version": 1,
+ "model": "claude-opus-5-5",
+ "key": "1d2272ccd44fe7f7b3c4960d378e7a7c6e7c1bbc335b226cc85e9b2eb073d472",
+ "prompt": "d4",
+ "judge": "j2",
+ "lines": 235,
+ "estimate": {
+  "inputTokens": 19839,
+  "outputTokens": 1000,
+  "usd": 0.0994
+ },
+ "usage": {
+  "input": 24121,
+  "output": 789,
+  "cacheRead": 0
+ },
+ "costUsd": 0.1123,
+ "chapters": [
+  {
+   "start_ms": 0,
+   "line": 0,
+   "title": "Intro and sponsor"
+  },
+  {
+   "start_ms": 292770,
+   "line": 27,
+   "title": "Suspense and React.lazy in 16.6"
+  },
+  {
+   "start_ms": 554640,
+   "line": 43,
+   "title": "Releasing 16.7 alpha"
+  },
+  {
+   "start_ms": 749870,
+   "line": 62,
+   "title": "Concurrent Mode and Strict Mode"
+  },
+  {
+   "start_ms": 932450,
+   "line": 71,
+   "title": "Testing concurrent mode"
+  },
+  {
+   "start_ms": 1082610,
+   "line": 78,
+   "title": "Scheduler package and browser scheduling"
+  },
+  {
+   "start_ms": 1509770,
+   "line": 99,
+   "title": "React Cache and createResource"
+  },
+  {
+   "start_ms": 2054010,
+   "line": 125,
+   "title": "Hooks"
+  },
+  {
+   "start_ms": 2548770,
+   "line": 188,
+   "title": "The second argument of useEffect"
+  },
+  {
+   "start_ms": 2898770,
+   "line": 203,
+   "title": "React becoming more framework-y"
+  },
+  {
+   "start_ms": 3358340,
+   "line": 224,
+   "title": "React Fire and React Fusion"
+  },
+  {
+   "start_ms": 3521890,
+   "line": 233,
+   "title": "Outro"
+  }
+ ],
+ "chaptersRefused": [
+  {
+   "line": 4,
+   "title": "Meet the React core team",
+   "why": "starts under 120s after the chapter before it"
+  },
+  {
+   "line": 103,
+   "title": "DevTools profiler and Trace API",
+   "why": "starts under 120s after the chapter before it"
+  }
+ ],
+ "topics": [
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 29
+  },
+  {
+   "name": "Suspense",
+   "kind": "technology",
+   "mentions": 17
+  },
+  {
+   "name": "Concurrent Mode",
+   "kind": "concept",
+   "mentions": 26
+  },
+  {
+   "name": "useEffect",
+   "kind": "technology",
+   "mentions": 6
+  },
+  {
+   "name": "Scheduler",
+   "kind": "technology",
+   "mentions": 10
+  },
+  {
+   "name": "DevTools profiler",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React.lazy",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "React Cache",
+   "kind": "technology",
+   "mentions": 3
+  },
+  {
+   "name": "Strict Mode",
+   "kind": "concept",
+   "mentions": 6
+  },
+  {
+   "name": "React Fusion",
+   "kind": "concept",
+   "mentions": 4
+  },
+  {
+   "name": "Prepack",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Sebastian Markbåge",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Dan Abramov",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Andrew Clark",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
+   "name": "Sophie Alpert",
+   "kind": "person",
+   "mentions": 1
+  }
+ ],
+ "topicsRefused": [],
+ "summary": null,
+ "summaryRefused": "over 400 characters",
+ "createdAt": "2026-12-02T00:43:29.358Z"
+}
