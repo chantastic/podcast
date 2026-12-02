@@ -1,9 +1,7 @@
-00:00:00 Piano and web development
-00:02:34 Working on VS Live Share
+00:00:00 Piano and Live Share at Microsoft
 00:06:45 State machines in Live Share
 00:09:49 What is a state machine
-00:15:14 XState and visualization
+00:15:14 XState and visualizing state
 00:21:06 Hierarchical and parallel states
-00:29:03 React Automata and Storybook
-00:31:05 State machines with Redux
+00:31:05 XState alongside Redux and MobX
 00:33:47 Suspense and async rendering
