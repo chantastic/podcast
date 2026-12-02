@@ -3,31 +3,31 @@
  "slug": "24",
  "version": 2,
  "model": "claude-opus-5-5",
- "key": "b376e62d27c51af0b84bee705ebe8f7ba4ab95d9a642b1361545497b89324013",
- "prompt": "d4",
+ "key": "45696983732983beccc93efb05f74015f77b776dd42f77a87dc6bc026ea24e43",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 215,
  "estimate": {
-  "inputTokens": 13782,
+  "inputTokens": 13909,
   "outputTokens": 1000,
-  "usd": 0.0751
+  "usd": 0.0756
  },
  "usage": {
-  "input": 17835,
-  "output": 615,
+  "input": 17989,
+  "output": 619,
   "cacheRead": 0
  },
- "costUsd": 0.0836,
+ "costUsd": 0.0843,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "Five Things show"
+   "title": "Five Things and its guests"
   },
   {
    "start_ms": 501950,
    "line": 49,
-   "title": "Getting into programming"
+   "title": "From Windows 98 to JavaScript"
   },
   {
    "start_ms": 785740,
@@ -37,12 +37,12 @@
   {
    "start_ms": 1100670,
    "line": 100,
-   "title": "VS Code and TypeScript"
+   "title": "VS Code extensions and TypeScript"
   },
   {
    "start_ms": 1410600,
    "line": 134,
-   "title": "React Food Truck extensions"
+   "title": "React Food Truck"
   },
   {
    "start_ms": 1633306,
@@ -63,6 +63,11 @@
  "chaptersRefused": [],
  "topics": [
   {
+   "name": "Burke Holland",
+   "kind": "person",
+   "mentions": 1
+  },
+  {
    "name": "Five Things",
    "kind": "work",
    "mentions": 1
@@ -73,14 +78,14 @@
    "mentions": 20
   },
   {
-   "name": "Horse.js",
-   "kind": "person",
-   "mentions": 2
-  },
-  {
    "name": "Azure",
    "kind": "technology",
    "mentions": 24
+  },
+  {
+   "name": "Horse.js",
+   "kind": "person",
+   "mentions": 2
   },
   {
    "name": "React Food Truck",
@@ -93,17 +98,12 @@
    "mentions": 9
   },
   {
-   "name": "Cosmos DB",
-   "kind": "technology",
-   "mentions": 5
-  },
-  {
    "name": "Microsoft",
    "kind": "organization",
    "mentions": 25
   },
   {
-   "name": "Windows 98",
+   "name": "Cosmos DB",
    "kind": "technology",
    "mentions": 5
   },
@@ -111,6 +111,11 @@
    "name": "Azure Functions",
    "kind": "technology",
    "mentions": 2
+  },
+  {
+   "name": "Windows 98",
+   "kind": "technology",
+   "mentions": 5
   },
   {
    "name": "Simple React Snippets",
@@ -123,23 +128,17 @@
    "mentions": 2
   },
   {
-   "name": "John Papa",
-   "kind": "person",
-   "mentions": 2
-  },
-  {
-   "name": "Jasmine Greenaway",
-   "kind": "person",
-   "mentions": 1
-  },
-  {
    "name": "Vue",
    "kind": "technology",
    "mentions": 5
+  },
+  {
+   "name": "Cycle.js",
+   "kind": "technology",
+   "mentions": 1
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "names not said in the episode: Ferns-style",
- "createdAt": "2026-12-01T20:41:49.670Z"
+ "summary": "Burke Holland makes technical shows ridiculous on purpose, like Between Two Ferns. He tells chantastic how a Windows 98 obsession and a hog slaughter facility led him into JavaScript, why Azure and VS Code changed his view of Microsoft, and what is in his React Food Truck extension pack. He also previews a JSConf talk using Azure and Cosmos DB to unmask Horse.js.",
+ "createdAt": "2026-12-02T07:20:48.927Z"
 }
