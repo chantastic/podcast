@@ -1,8 +1,9 @@
 00:00:00 Intro and moving to Seattle
-00:04:03 Conference speaking versus workplace respect
-00:09:34 Why refactoring matters now
-00:15:10 Testing behavior, not implementation
-00:21:38 Code smells and API coupling
+00:04:03 Speaking versus workplace respect
+00:09:34 What is refactoring
+00:14:17 Testing behavior, not implementation
+00:21:38 Code smells in React components
 00:26:37 When to refactor
 00:31:00 Code as a user interface
-00:37:59 Reactathon and topic tables
+00:37:59 Reactathon and where to follow
+00:41:00 Sign-off

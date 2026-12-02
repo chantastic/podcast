@@ -3,21 +3,21 @@
  "slug": "82",
  "version": 1,
  "model": "claude-opus-5-5",
- "key": "c1036cedf834e2e57023f8708125ba91849fcbb4d86020c7a55ad01d3f9cbf0f",
- "prompt": "d4",
+ "key": "8f221727d6e75e0f1a9db6155043b97c8f9aef745c4d1d74d7767bab469cc323",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 157,
  "estimate": {
-  "inputTokens": 13109,
+  "inputTokens": 13236,
   "outputTokens": 1000,
-  "usd": 0.0724
+  "usd": 0.0729
  },
  "usage": {
-  "input": 15603,
-  "output": 644,
+  "input": 15758,
+  "output": 624,
   "cacheRead": 0
  },
- "costUsd": 0.0753,
+ "costUsd": 0.0755,
  "chapters": [
   {
    "start_ms": 0,
@@ -27,22 +27,22 @@
   {
    "start_ms": 243030,
    "line": 16,
-   "title": "Conference speaking versus workplace respect"
+   "title": "Speaking versus workplace respect"
   },
   {
    "start_ms": 574820,
    "line": 37,
-   "title": "Why refactoring matters now"
+   "title": "What is refactoring"
   },
   {
-   "start_ms": 910810,
-   "line": 56,
+   "start_ms": 857090,
+   "line": 52,
    "title": "Testing behavior, not implementation"
   },
   {
    "start_ms": 1298190,
    "line": 82,
-   "title": "Code smells and API coupling"
+   "title": "Code smells in React components"
   },
   {
    "start_ms": 1597370,
@@ -57,16 +57,15 @@
   {
    "start_ms": 2279640,
    "line": 134,
-   "title": "Reactathon and topic tables"
-  }
- ],
- "chaptersRefused": [
+   "title": "Reactathon and where to follow"
+  },
   {
-   "line": 145,
-   "title": "Where to find Becca",
-   "why": "starts under 120s after the chapter before it"
+   "start_ms": 2460370,
+   "line": 155,
+   "title": "Sign-off"
   }
  ],
+ "chaptersRefused": [],
  "topics": [
   {
    "name": "Refactoring",
@@ -74,27 +73,12 @@
    "mentions": 24
   },
   {
-   "name": "Martin Fowler",
+   "name": "Becca Bailey",
    "kind": "person",
-   "mentions": 3
+   "mentions": 2
   },
   {
    "name": "React Testing Library",
-   "kind": "technology",
-   "mentions": 2
-  },
-  {
-   "name": "Hooks",
-   "kind": "technology",
-   "mentions": 7
-  },
-  {
-   "name": "Snapshot testing",
-   "kind": "concept",
-   "mentions": 2
-  },
-  {
-   "name": "Enzyme",
    "kind": "technology",
    "mentions": 2
   },
@@ -104,19 +88,29 @@
    "mentions": 1
   },
   {
-   "name": "Nested conditional logic",
+   "name": "Nested conditionals",
    "kind": "concept",
    "mentions": 1
+  },
+  {
+   "name": "Snapshot testing",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Enzyme",
+   "kind": "technology",
+   "mentions": 2
+  },
+  {
+   "name": "Hooks",
+   "kind": "technology",
+   "mentions": 7
   },
   {
    "name": "The Power in Agile",
    "kind": "work",
    "mentions": 1
-  },
-  {
-   "name": "Sarah Mei",
-   "kind": "person",
-   "mentions": 2
   },
   {
    "name": "Reactathon",
@@ -127,14 +121,19 @@
    "name": "Formidable",
    "kind": "organization",
    "mentions": 2
-  },
-  {
-   "name": "Kent C. Dodds",
-   "kind": "person",
-   "mentions": 1
   }
  ],
  "topicsRefused": [
+  {
+   "name": "Refactoring by Martin Fowler",
+   "kind": "work",
+   "why": "not said in the episode"
+  },
+  {
+   "name": "Testing behavior over implementation",
+   "kind": "concept",
+   "why": "not said in the episode"
+  },
   {
    "name": "Code as a user interface",
    "kind": "concept",
@@ -146,7 +145,6 @@
    "why": "not said in the episode"
   }
  ],
- "summary": null,
- "summaryRefused": "names not said in the episode: APIs",
- "createdAt": "2026-12-01T18:41:27.767Z"
+ "summary": "Becca Bailey thinks the first things to refactor are nested conditionals and components tightly coupled to an API, not class components waiting to become hooks. She and chantastic cover testing behavior over implementation with React Testing Library, snapshot overload, and Martin Fowler's Refactoring. You leave seeing code as a user interface for developers, built for teams.",
+ "createdAt": "2026-12-02T08:36:28.905Z"
 }
