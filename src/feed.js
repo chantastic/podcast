@@ -300,6 +300,14 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
   // It is independent of itunes:block / env.block and must not be cleared with the launch lock.
   if (show.locked) L.push(`    <podcast:locked owner="${esc(show.owner.email)}">${esc(show.locked)}</podcast:locked>`);
   L.push(`    <itunes:new-feed-url>${esc(self)}</itunes:new-feed-url>`);
+  // Ownership proofs, added only while a directory is verifying a claim (show.verify in the show's settings).
+  // applePodcasts: the claim token from Apple Podcasts Connect ("Claim existing show"). Hosts write it either as
+  // itunes:applepodcastsverify or as podcast:txt; both are emitted. txt: any other directory's code.
+  if (show.verify?.applePodcasts) {
+    L.push(`    <itunes:applepodcastsverify>${esc(show.verify.applePodcasts)}</itunes:applepodcastsverify>`);
+    L.push(`    <podcast:txt purpose="applepodcastsverify">${esc(show.verify.applePodcasts)}</podcast:txt>`);
+  }
+  for (const code of show.verify?.txt || []) L.push(`    <podcast:txt purpose="verify">${esc(code)}</podcast:txt>`);
   L.push(`    <itunes:type>${esc(show.type)}</itunes:type>`);
   L.push(`    <itunes:summary>${esc(show.summary || show.description)}</itunes:summary>`);
   if (show.subtitle) L.push(`    <itunes:subtitle>${esc(subtitle255(show.subtitle))}</itunes:subtitle>`);
