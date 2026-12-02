@@ -1,10 +1,8 @@
-00:00:00 React Rally 2018
-00:02:29 How Kent got into programming
-00:05:22 Privilege, ego and avoiding burnout
+00:00:00 React Rally and getting into programming
+00:05:22 Sharing work, ego and burnout
 00:13:22 Building Downshift
-00:26:51 Downshift today and CodeSandbox
-00:30:38 JSX is just JavaScript
+00:26:04 Prop getters and CodeSandbox
+00:30:38 Composition and JSX is just JavaScript
 00:34:51 Simply React and inversion of control
 00:41:39 Deletability and premature abstraction
-00:45:07 People to follow
-00:49:23 Sign-off
+00:45:07 People and projects to follow

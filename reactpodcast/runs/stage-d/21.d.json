@@ -3,36 +3,31 @@
  "slug": "21",
  "version": 2,
  "model": "claude-opus-5-5",
- "key": "59b016d1eb3e637845ed4304f4009fcb3e7ac031c4ce687ca0413dcceba4981b",
- "prompt": "d4",
+ "key": "4a5e7470b26ca4b123f3e31e9cf97f011a60425590daea198df9b8e9d36682d6",
+ "prompt": "d5",
  "judge": "j2",
  "lines": 242,
  "estimate": {
-  "inputTokens": 17417,
+  "inputTokens": 17544,
   "outputTokens": 1000,
-  "usd": 0.0897
+  "usd": 0.0902
  },
  "usage": {
-  "input": 22784,
-  "output": 643,
+  "input": 22938,
+  "output": 598,
   "cacheRead": 0
  },
- "costUsd": 0.104,
+ "costUsd": 0.1037,
  "chapters": [
   {
    "start_ms": 0,
    "line": 0,
-   "title": "React Rally 2018"
-  },
-  {
-   "start_ms": 149980,
-   "line": 10,
-   "title": "How Kent got into programming"
+   "title": "React Rally and getting into programming"
   },
   {
    "start_ms": 322870,
    "line": 26,
-   "title": "Privilege, ego and avoiding burnout"
+   "title": "Sharing work, ego and burnout"
   },
   {
    "start_ms": 802570,
@@ -40,14 +35,14 @@
    "title": "Building Downshift"
   },
   {
-   "start_ms": 1611430,
-   "line": 114,
-   "title": "Downshift today and CodeSandbox"
+   "start_ms": 1564740,
+   "line": 112,
+   "title": "Prop getters and CodeSandbox"
   },
   {
    "start_ms": 1838770,
    "line": 145,
-   "title": "JSX is just JavaScript"
+   "title": "Composition and JSX is just JavaScript"
   },
   {
    "start_ms": 2091280,
@@ -62,12 +57,7 @@
   {
    "start_ms": 2707420,
    "line": 209,
-   "title": "People to follow"
-  },
-  {
-   "start_ms": 2963630,
-   "line": 241,
-   "title": "Sign-off"
+   "title": "People and projects to follow"
   }
  ],
  "chaptersRefused": [],
@@ -76,6 +66,11 @@
    "name": "Downshift",
    "kind": "technology",
    "mentions": 30
+  },
+  {
+   "name": "Kent C. Dodds",
+   "kind": "person",
+   "mentions": 3
   },
   {
    "name": "inversion of control",
@@ -108,6 +103,11 @@
    "mentions": 2
   },
   {
+   "name": "React Rally",
+   "kind": "organization",
+   "mentions": 4
+  },
+  {
    "name": "CodeSandbox",
    "kind": "technology",
    "mentions": 9
@@ -116,16 +116,6 @@
    "name": "burnout",
    "kind": "concept",
    "mentions": 4
-  },
-  {
-   "name": "JSX",
-   "kind": "technology",
-   "mentions": 8
-  },
-  {
-   "name": "premature abstraction",
-   "kind": "concept",
-   "mentions": 2
   },
   {
    "name": "Ryan Florence",
@@ -138,18 +128,17 @@
    "mentions": 5
   },
   {
-   "name": "React Rally",
-   "kind": "organization",
-   "mentions": 4
+   "name": "JSX",
+   "kind": "technology",
+   "mentions": 8
   },
   {
-   "name": "Kent C. Dodds",
-   "kind": "person",
-   "mentions": 3
+   "name": "mdx-deck",
+   "kind": "technology",
+   "mentions": 1
   }
  ],
  "topicsRefused": [],
- "summary": null,
- "summaryRefused": "over 400 characters",
- "createdAt": "2026-12-01T20:51:03.431Z"
+ "summary": "Kent C. Dodds thinks you should optimize code for deletability. At React Rally 2018 he and chantastic trace how Downshift went from compound components to render props, prop collections and prop getters, and why inversion of control beats a date picker with 125 props. He also shares how he avoids burnout, tames his ego, and why you should wait for 3 use cases before abstracting.",
+ "createdAt": "2026-12-02T07:18:30.295Z"
 }
