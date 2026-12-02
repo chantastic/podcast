@@ -1,5 +1,5 @@
 {
-  "_comment": "Feed format lock (test/feed-dates.test.js): sha256 of feeds/reactpodcast.staging.xml without its <lastBuildDate>, and the show.feedUpdatedAt that goes with it. When code or config changes the feed bytes, bump feedUpdatedAt and update both here.",
+  "_comment": "Feed format lock (test/feed-dates.test.js): sha256 of feeds/reactpodcast.production.xml without its <lastBuildDate>, and the show.feedUpdatedAt that goes with it. When code or config changes the feed bytes, bump feedUpdatedAt and update both here.",
   "feedUpdatedAt": "Wed, 02 Dec 2026 20:57:37 +0000",
-  "sha256": "dc3bbacc2e9c2344fc1718779ad5df8df6e47a6b92fe75823666f941536499b0"
+  "sha256": "d2abc3202dd49e6fc64c5f5a098cdd6078f1c702e6e0f1cc052881ea54527b2f"
 }

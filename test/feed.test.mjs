@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { entitiesFromJson } from '../src/entities-json.js';
+import { entitiesFromJson } from './support/entities-json.js';
 import { composeNotes } from '../src/notes.js';
 import { buildFeed as build, trimFeedHtml, FEED_NOTES_MAX, feedNotesFooter, cleanHtml, feedItemNotes, itemSummary, subtitle255 } from '../src/feed.js';
 import { canonicalizeLinks, episodeUrl } from '../src/urls.js';

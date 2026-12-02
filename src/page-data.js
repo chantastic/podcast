@@ -1,10 +1,10 @@
 // Data loading for the Astro pages: show + environment come from the hostname (src/middleware.js),
-// episodes from D1. Returns props for <Page>, or a Response (legacy redirect / transcript fallback).
+// episodes from D1. Returns props for <Page>, or a Response (legacy redirect).
 import { env as bindings } from 'cloudflare:workers';
 import { listEpisodes, getEpisode, getTranscript } from './db.js';
 import { episodePeople, episodeSponsors, episodeRelated, listPeople, getPerson, listSponsors, getSponsor, notesEntities } from './entities.js';
 import { notesFromEntities } from './notes.js';
-import { matchRoute, legacyOrNull, redirect, episodePath } from './site.js';
+import { matchRoute, legacyOrNull } from './site.js';
 
 export async function loadPage(Astro, expected) {
   const { show, env } = Astro.locals.host;
@@ -26,7 +26,6 @@ export async function loadPage(Astro, expected) {
     } else {
       const e = await getEpisode(db, show.id, route.slug);
       if (e) {
-        if (expected === 'transcript') return redirect(`${episodePath(e)}#transcript`);
         const [people, sponsors, transcript, related] = await Promise.all([
           episodePeople(db, show.id, e.guid),
           episodeSponsors(db, show.id, e.guid),

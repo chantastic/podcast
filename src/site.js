@@ -26,8 +26,8 @@ export const redirect = (location, status = 301) => new Response(null, { status,
 export function matchRoute(pathname) {
   if (pathname === '/') return { page: 'home' };
   if (pathname === '/episodes') return { page: 'episodes' };
-  const m = pathname.match(/^\/episodes\/([^/]+)(\/transcript)?$/);
-  if (m) return { page: m[2] ? 'transcript' : 'episode', slug: m[1] };
+  const m = pathname.match(/^\/episodes\/([^/]+)$/);
+  if (m) return { page: 'episode', slug: m[1] };
   if (pathname === '/people') return { page: 'people' };
   if (pathname === '/sponsors') return { page: 'sponsors' };
   const e = pathname.match(/^\/(people|sponsors)\/([a-z0-9-]+)$/);

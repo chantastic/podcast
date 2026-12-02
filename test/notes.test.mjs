@@ -3,10 +3,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { seedSql } from '../scripts/seed.mjs';
 import { DatabaseSync } from 'node:sqlite';
 import { composeNotes, creditsHtml, h2Sections, notesFromEntities, stripDiscordPromo, FEATURING_SLOT, SPONSORS_SLOT } from '../src/notes.js';
-import { stripStoredNotes } from '../src/notes-strip.js';
 import { buildFeed, FEED_NOTES_MAX } from '../src/feed.js';
 
 const root = new URL('../', import.meta.url);
@@ -33,11 +32,9 @@ test('with the flag off, composeNotes returns the stored notes byte for byte, ex
   for (const h of [null, undefined, '']) assert.equal(composeNotes(show, h, ctx(eps[0])), h);
 });
 
-test('stored notes carry no credits or sponsor reads (strip-entity-notes.mjs has run; it is idempotent)', () => {
+test('stored notes carry no credits or sponsor reads, only the slots', () => {
   for (const e of eps) for (const h of [e.contentHtml, e.descriptionHtml]) {
     assert.equal(h2Sections(h).some((s) => /^featuring/i.test(s.title)), false, `episode ${e.number}`);
-    const r = stripStoredNotes(h, ctx(e));
-    assert.equal(r.html, h, `episode ${e.number}`);
     for (const s of ctx(e).sponsors) assert.doesNotMatch(h, new RegExp(`<h3>${s.name}</h3>`), `episode ${e.number} ${s.name}`);
   }
   assert.equal(eps.filter((e) => e.contentHtml.includes(FEATURING_SLOT)).length, 121); // 99 and 107 never had credits
@@ -135,19 +132,6 @@ test('the show-wide Discord promo is stripped from page notes; a Links-section D
   ]) assert.match(page(n), re, `episode ${n} keeps its Links Discord mention`);
 });
 
-test('stripStoredNotes: credits, company links, sponsor reads; other content and non-sponsors stay', () => {
-  const pp = [{ name: 'Ann', aliases: [], links: { x: 'https://twitter.com/ann' } }, { name: 'chantastic', aliases: ['Michael Chan'], links: { website: 'https://chan.dev' } }];
-  const sp = [{ name: 'Acme', url: 'https://acme.dev' }];
-  const html = '<p>Intro.</p>\n<h2>Featuring</h2>\n<ul>\n<li>Ann — <a href="https://twitter.com/ann">Twitter</a>, <a href="https://co.dev">Co</a></li>\n<li>Michael Chan — <a href="https://chan.dev/blog">Website</a></li>\n</ul>\n<h3>Extra</h3>\n<p>Keep.</p>\n'
-    + '<h2>Links</h2>\n<ul>\n<li><a href="https://x.dev">x</a></li>\n</ul>\n<h2>Sponsors</h2>\n<h3>Acme</h3>\n<p>Buy <a href="https://acme.dev/?utm=1">Acme</a>.</p>\n<h3>Conf discount</h3>\n<p>Code X.</p>\n';
-  const r = stripStoredNotes(html, { people: pp, sponsors: sp });
-  assert.equal(r.html, `<p>Intro.</p>\n${FEATURING_SLOT}<h3>Extra</h3>\n<p>Keep.</p>\n<h2>Links</h2>\n<ul>\n<li>Ann — <a href="https://co.dev">Co</a></li>\n<li><a href="https://x.dev">x</a></li>\n</ul>\n<h2>Sponsors</h2>\n${SPONSORS_SLOT}<h3>Conf discount</h3>\n<p>Code X.</p>\n`);
-  assert.equal(stripStoredNotes(r.html, { people: pp, sponsors: sp }).html, r.html, 'idempotent');
-  const out = composeNotes(show, r.html, { people: pp.map((p, i) => ({ ...p, role: i ? 'host' : 'guest' })), sponsors: [{ ...sp[0], cta: 'Acme ships.' }] });
-  assert.equal(out, '<p>Intro.</p>\n<h2>Featuring</h2>\n<ul>\n<li>Ann — <a href="https://twitter.com/ann">Twitter</a></li>\n<li>chantastic — <a href="https://chan.dev">Website</a></li>\n</ul>\n<h3>Extra</h3>\n<p>Keep.</p>\n'
-    + '<h2>Links</h2>\n<ul>\n<li>Ann — <a href="https://co.dev">Co</a></li>\n<li><a href="https://x.dev">x</a></li>\n</ul>\n<h2>Sponsors</h2>\n<h3>Acme</h3>\n<p>Acme ships. <a href="https://acme.dev">acme.dev</a></p>\n<h3>Conf discount</h3>\n<p>Code X.</p>');
-});
-
 test('the feed keeps 123 items, the same GUIDs, and notes under 4,000 characters', () => {
   const entities = new Map(eps.map((e) => [e.guid, ctx(e)]));
   const xml = buildFeed(show, env, eps, { lastBuildDate: show.feedUpdatedAt, entities });
@@ -163,54 +147,17 @@ test('creditsHtml escapes names and links', () => {
     '<h2>Featuring</h2>\n<ul>\n<li>A &lt;b&gt;&amp; — <a href="https://a.dev/?x=&quot;1&quot;">Website</a></li>\n</ul>\n');
 });
 
-// ---- migration 0005 ----
-const migrations = readdirSync(new URL('migrations/', root)).filter((f) => f.endsWith('.sql')).sort();
-const sql0005 = readFileSync(new URL('migrations/0005_entity_notes.sql', root), 'utf8');
-const seed = (s) => execFileSync('python3', [`scripts/${s}`, 'reactpodcast'], { cwd: new URL('.', root), encoding: 'utf8', maxBuffer: 1 << 28 });
-function db(upTo) {
+// ---- updated_at triggers (the feed's Last-Modified follows entity edits) ----
+function db() {
   const d = new DatabaseSync(':memory:');
   d.exec('PRAGMA foreign_keys = ON;');
-  for (const f of migrations.filter((f) => f <= upTo)) d.exec(readFileSync(new URL(`migrations/${f}`, root), 'utf8'));
-  const entitiesSql = seed('seed-entities.py').split('\n').filter((l) => (upTo >= '0006' || !l.startsWith('UPDATE people SET image_')) && (upTo >= '0007' || !l.startsWith('UPDATE person_aliases SET kind'))).join('\n');
-  if (upTo >= '0005') d.exec(entitiesSql);
-  else {
-    // A pre-0005 database: today's entities minus what only exists from 0005 on (profile links, sponsor CTAs).
-    d.exec(entitiesSql.split('\n').filter((l) => !l.startsWith('INSERT INTO person_profile_links') && !l.startsWith('INSERT INTO episode_terms'))
-      .map((l) => l.replace(/^INSERT INTO sponsors \(slug, name, url, cta, cta_url\) VALUES \(('(?:[^']|'')*'), ('(?:[^']|'')*'), ('(?:[^']|'')*'|NULL), .*$/, 'INSERT INTO sponsors (slug, name, url) VALUES ($1, $2, $3);')).join('\n'));
-  }
-  d.exec(seed('seed-d1.py'));
+  for (const f of readdirSync(new URL('migrations/', root)).filter((f) => f.endsWith('.sql')).sort()) d.exec(readFileSync(new URL(`migrations/${f}`, root), 'utf8'));
+  d.exec(seedSql('reactpodcast'));
   return d;
 }
-const dump = (d, tables) => Object.fromEntries(tables.map((t) => [t, JSON.stringify(d.prepare(`SELECT * FROM ${t}`).all().map((r) => JSON.stringify(r)).sort())]));
-const OLD = ['episodes', 'people', 'person_aliases', 'person_links', 'episode_people', 'sponsors', 'episode_sponsors', 'transcripts'];
 
-test('0005 is purely additive: only CREATE TABLE, ADD COLUMN and CREATE TRIGGER', () => {
-  const stmts = sql0005.replace(/--.*$/gm, '').replace(/BEGIN[\s\S]*?END;/g, 'BEGIN END;').split(';').map((s) => s.trim()).filter((s) => s && s !== 'END');
-  for (const s of stmts) assert.match(s, /^(CREATE TABLE IF NOT EXISTS|ALTER TABLE \w+ ADD COLUMN \w+ TEXT$|CREATE TRIGGER IF NOT EXISTS)/, s);
-  // Trigger bodies only ever touch episodes.updated_at.
-  for (const body of sql0005.matchAll(/BEGIN([\s\S]*?)END;/g)) assert.match(body[1].trim(), /^UPDATE episodes SET updated_at = strftime\('%Y-%m-%dT%H:%M:%SZ', 'now'\)\s+WHERE [^;]+;$/);
-});
-
-test('applying 0005 to a seeded 0004 database changes no existing row or column', () => {
-  const d = db('0004_episode_updated_at.sql');
-  const before = dump(d, OLD);
-  const cols = (t) => d.prepare(`PRAGMA table_info(${t})`).all().map((c) => c.name);
-  const colsBefore = Object.fromEntries(OLD.map((t) => [t, cols(t)]));
-  d.exec(sql0005);
-  for (const t of OLD) {
-    if (t === 'sponsors') {
-      assert.deepEqual(cols(t), [...colsBefore[t], 'cta', 'cta_url']);
-      assert.equal(JSON.stringify(d.prepare('SELECT slug, name, url FROM sponsors').all().map((r) => JSON.stringify(r)).sort()), before[t]);
-      assert.equal(d.prepare('SELECT COUNT(*) n FROM sponsors WHERE cta IS NOT NULL OR cta_url IS NOT NULL').get().n, 0);
-    } else {
-      assert.deepEqual(cols(t), colsBefore[t], t);
-      assert.equal(dump(d, [t])[t], before[t], t);
-    }
-  }
-});
-
-test('0005 triggers move episodes.updated_at only for episodes that render the changed entity', () => {
-  const d = db('0005_entity_notes.sql');
+test('entity triggers move episodes.updated_at only for episodes that render the changed entity', () => {
+  const d = db();
   const stamp = '2000-01-01T00:00:00Z';
   // Only rows that differ: setting updated_at to its current value lets episodes_touch_updated_at (0004) stamp "now".
   const reset = () => d.exec(`UPDATE episodes SET updated_at = '${stamp}' WHERE updated_at <> '${stamp}'`);
@@ -235,42 +182,4 @@ test('0005 triggers move episodes.updated_at only for episodes that render the c
   assert.deepEqual(touched(), [74]); reset();
   d.prepare("UPDATE people SET name = 'Nobody' WHERE slug = 'kent-c-dodds'").run();
   assert.equal(d.prepare("SELECT COUNT(*) n FROM episodes WHERE number = 74 AND updated_at <> ?").get(stamp).n, 0);
-});
-
-test('0006 only adds nullable people.image_* columns', () => {
-  const sql = readFileSync(new URL('migrations/0006_person_images.sql', root), 'utf8').replace(/--.*$/gm, '');
-  const stmts = sql.split(';').map((x) => x.trim()).filter(Boolean);
-  assert.deepEqual(stmts, ['ALTER TABLE people ADD COLUMN image_key TEXT', 'ALTER TABLE people ADD COLUMN image_source TEXT', 'ALTER TABLE people ADD COLUMN image_exclude TEXT']);
-});
-
-test('0007 is additive: a nullable person_aliases.kind and the transcript_versions table, no triggers', () => {
-  const sql = readFileSync(new URL('migrations/0007_transcript_versions.sql', root), 'utf8').replace(/--.*$/gm, '');
-  const stmts = sql.split(';').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
-  assert.ok(stmts.every((x) => /^(ALTER TABLE person_aliases ADD COLUMN kind TEXT CHECK|CREATE TABLE IF NOT EXISTS transcript_versions|CREATE (UNIQUE )?INDEX IF NOT EXISTS transcript_versions_)/.test(x)), stmts.join('\n'));
-  assert.ok(!/\b(TRIGGER|UPDATE|DELETE|DROP|INSERT)\b/i.test(sql));
-  // seeding fills kinds; a pre-0007 seed skips them; every row and column that existed before is unchanged
-  const before = db('0006~'), after = db('0007~');
-  const tables = ['episodes', 'people', 'person_links', 'episode_people', 'sponsors', 'episode_sponsors', 'transcripts'];
-  assert.deepEqual(dump(after, tables), dump(before, tables));
-  assert.deepEqual(after.prepare("SELECT alias, kind FROM person_aliases WHERE person_slug IN ('emma-bostian', 'phani-raju') ORDER BY alias").all().map((r) => ({ ...r })), [{ alias: 'Emma Wedekind', kind: 'former_name' }, { alias: 'Rajuyn', kind: 'typo' }]);
-});
-
-test('0008 added transcripts.hand_edited and hand_edit_note (removed again by 0009)', () => {
-  const sql = readFileSync(new URL('migrations/0008_transcripts_hand_edited.sql', root), 'utf8').replace(/--.*$/gm, '');
-  const stmts = sql.split(';').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
-  assert.deepEqual(stmts, ['ALTER TABLE transcripts ADD COLUMN hand_edited INTEGER NOT NULL DEFAULT 0 CHECK (hand_edited IN (0, 1))', 'ALTER TABLE transcripts ADD COLUMN hand_edit_note TEXT']);
-});
-
-test('0009 drops only the hand-edited columns and adds the workflow tables; every other row and column is unchanged', () => {
-  const sql = readFileSync(new URL('migrations/0009_transcript_workflow.sql', root), 'utf8').replace(/--.*$/gm, '');
-  const stmts = sql.split(';').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean);
-  assert.deepEqual(stmts.filter((x) => !/^CREATE (TABLE|(UNIQUE )?INDEX) IF NOT EXISTS transcript_(fixes|stale|corrections)/.test(x)), ['ALTER TABLE transcripts DROP COLUMN hand_edited', 'ALTER TABLE transcripts DROP COLUMN hand_edit_note']);
-  assert.ok(!/\b(TRIGGER|UPDATE|DELETE|INSERT)\b/i.test(sql));
-  const before = db('0008~'), after = db('0009~');
-  before.exec("UPDATE transcripts SET hand_edited = 0"); // (none seeded here; the 48 live flags are dropped with the column)
-  const strip = (d) => d.prepare('SELECT * FROM transcripts').all().map(({ hand_edited, hand_edit_note, ...r }) => JSON.stringify(r)).sort();
-  assert.deepEqual(strip(after), strip(before));
-  const others = OLD.filter((t) => t !== 'transcripts').concat(['transcript_versions', 'episode_terms']);
-  assert.deepEqual(dump(after, others), dump(before, others));
-  assert.ok(!after.prepare('PRAGMA table_info(transcripts)').all().some((c) => /hand_edit/.test(c.name)));
 });

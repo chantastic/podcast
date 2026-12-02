@@ -4,6 +4,11 @@ Everything this repo knows about **getting content in** (uploading, importing, t
 down so a separate backend service can take it over and this repo can shrink to the client: site, feed and media served from
 D1/R2. Compiled 2026-12-02 from docs/, scripts/, src/transcription, src/jobs, data/, migrations/ and git history.
 
+One-time migration tools were removed from this repo afterwards; read them at commit `5a027a9` (`git show 5a027a9:<path>`):
+`scripts/import-simplecast.py`, `scripts/normalize-episode-data.py`, `scripts/strip-entity-notes.mjs` + `src/notes-strip.js`,
+`scripts/fetch-person-photos.py`, `data/reactpodcast/content-fixes.json`, `data/reactpodcast/seed-terms.*`,
+`docs/sponsor-ctas-review.md`, `docs/seed-cleanup-diffs.md`, `docs/show-notes-review-diffs.md`.
+
 Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast-era migration step, don't repeat it ·
 **[gap]** the repo never decided this, so the backend has to.
 
@@ -322,7 +327,7 @@ Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast
   - `src/transcription/`, `src/jobs/` (transcribe, person-photos, png), the `/_jobs` and `/_hooks/assemblyai` routes
   - `scripts/{transcribe,transcribe-io,run-job,add-entities,extract-entities,export-d1,validate-records}.mjs|py`
   - `shows/transcription/`
-- **Data:** `schemas/`, and from `data/`: `english-10k.txt`, `content-fixes.json`, `title-fixes.json`, `guests.json`,
+- **Data:** `schemas/`, and from `data/`: `english-10k.txt`, `title-fixes.json`, `guests.json`,
   `entities-overrides.json`, `person-photos.json`, `sponsor-ctas.json`, `trial-checks.json`.
 - **Docs:** `docs/{transcription,transcription-learnings,jobs,schemas}.md`
 - **Tests and config:** `test/{transcription,chapters,promote,jobs,schemas}.*`, `test/fixtures/jobs/`,

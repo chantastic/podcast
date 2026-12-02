@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { entitiesFromJson } from '../src/entities-json.js';
+import { entitiesFromJson } from './support/entities-json.js';
 import { stripDiscordPromo } from '../src/notes.js';
 import { buildFeed, feedItemNotes, feedPeopleLine, summaryFeedHtml, writtenOutLinks, FEED_NOTES_MAX } from '../src/feed.js';
 import { chaptersFeedHtml } from '../src/chapters.js';
@@ -89,7 +89,7 @@ test('the intro is the one written into the notes; without one, the stored summa
 });
 
 test('other sections stay, after the page address; no transcript means the line does not promise one', () => {
-  const e = { ...byNum(116), transcriptHtml: null, hasTranscript: false, chapters: null, transcriptSummary: null };
+  const e = { ...byNum(116), hasTranscript: false, chapters: null, transcriptSummary: null };
   const desc = feedItemNotes(show, env, e, e.descriptionHtml, entities);
   const [pageAt, newsAt, spAt] = indexes(desc, ['<p>Links and people: <a href="https://chantastic.fm/episodes/116">https://chantastic.fm/episodes/116</a></p>', '<h2>News!</h2>', '<h2>Sponsors</h2>']);
   assert.ok(pageAt < newsAt && newsAt < spAt);

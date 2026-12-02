@@ -15,8 +15,6 @@
     "deploy": "astro build && wrangler deploy",
     "deploy:preview": "CLOUDFLARE_ENV=preview astro build && npm run db:preview && wrangler deploy",
     "upload:preview": "CLOUDFLARE_ENV=preview astro build && npm run db:preview && wrangler versions upload",
-    "feed:production": "node scripts/build-feed.mjs reactpodcast production > feeds/reactpodcast.production.xml",
-    "feed:staging": "node scripts/build-feed.mjs reactpodcast staging > feeds/reactpodcast.staging.xml",
     "test": "node --test test/*.mjs && vitest run",
     "validate:seed": "node scripts/validate-records.mjs --seed reactpodcast",
     "validate:d1": "node scripts/export-d1.mjs > /tmp/podcast-d1-export.json && node scripts/validate-records.mjs /tmp/podcast-d1-export.json",

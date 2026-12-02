@@ -18,7 +18,6 @@ export const ids = (show) => {
     list: (path) => `${o}${path}#list`,
     episode: (e) => `${o}${episodePath(e)}#episode`,
     audio: (e) => `${o}${episodePath(e)}#audio`,
-    transcript: (e) => `${o}${episodePath(e)}/transcript`,
     person: (p) => `${o}/people/${p.slug}#person`,
     organization: (s) => `${o}/sponsors/${s.slug}#organization`,
   };
@@ -135,7 +134,7 @@ export function episodeLd(show, e, { people = [], sponsors = [], chapters = [], 
   );
 }
 
-function audioNode(show, e, transcript) {
+function audioNode(show, e) {
   const prod = show.environments.production;
   return {
     '@type': 'AudioObject',
@@ -144,28 +143,15 @@ function audioNode(show, e, transcript) {
     encodingFormat: e.audioType,
     contentSize: String(e.audioBytes),
     duration: isoDuration(e.durationSeconds),
-    ...(transcript ? { transcript } : {}),
   };
 }
 
-// HTML transcript -> plain text for AudioObject.transcript (schema.org: Text, on AudioObject/VideoObject only)
+// HTML -> plain text (llms.txt summaries).
 export const plainText = (html) => html
   .replace(/<(br|\/p|\/li|\/h\d)[^>]*>/gi, '\n').replace(/<[^>]+>/g, '')
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'")
   .replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
 
-export function transcriptLd(show, e, transcriptText) {
-  const I = ids(show);
-  const path = `${episodePath(e)}/transcript`;
-  const crumbs = [['Episodes', '/episodes'], [e.title, episodePath(e)], ['Transcript', path]];
-  const text = transcriptText || (e.transcriptHtml ? plainText(e.transcriptHtml) : '');
-  return graph(
-    pageNode(show, 'WebPage', path, `Transcript: ${e.title}`, crumbs, { about: ref(I.episode(e)), mainEntity: ref(I.audio(e)) }),
-    { '@type': 'PodcastEpisode', '@id': I.episode(e), name: e.title, url: I.page(episodePath(e)), associatedMedia: ref(I.audio(e)), subjectOf: ref(I.transcript(e)) },
-    audioNode(show, e, text),
-    breadcrumbs(show, path, crumbs),
-  );
-}
 
 export function peopleLd(show, people) {
   const I = ids(show);
@@ -208,5 +194,3 @@ export function sponsorLd(show, sponsor) {
     breadcrumbs(show, path, crumbs),
   );
 }
-
-export const notFoundLd = (show) => graph(pageNode(show, 'WebPage', '/404', `Not found | ${show.title}`, null, { isPartOf: ref(ids(show).website) }));

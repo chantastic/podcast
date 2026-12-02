@@ -1,18 +1,16 @@
 // Test stand-in for `cloudflare:workers`: env.DB is an in-memory SQLite database (node:sqlite) built the same
-// way production D1 is: every migrations/*.sql file, then the SQL emitted by scripts/seed-d1.py and
-// scripts/seed-entities.py. It implements the slice of the D1 API the app uses: prepare().bind().all()/first().
+// way production D1 is: every migrations/*.sql file, then the seed SQL from scripts/seed.mjs. It implements the slice of the D1 API the app uses: prepare().bind().all()/first().
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, readdirSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { seedSql } from '../../scripts/seed.mjs';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const db = new DatabaseSync(':memory:');
 db.exec('PRAGMA foreign_keys = ON;');
 for (const f of readdirSync(`${root}migrations`).filter((f) => f.endsWith('.sql')).sort()) db.exec(readFileSync(`${root}migrations/${f}`, 'utf8'));
-// Entities before episodes: the 0005 triggers touch episodes.updated_at on entity inserts, and seeding them first keeps
-// the fixture's updated_at at the column default (deterministic Last-Modified) exactly as before 0005.
-for (const script of ['seed-entities.py', 'seed-d1.py']) db.exec(execFileSync('python3', [`scripts/${script}`, 'reactpodcast'], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 }));
+// Entities before episodes (seedSql's order) keeps the fixture's updated_at at the column default: a deterministic Last-Modified.
+db.exec(seedSql('reactpodcast'));
 db.exec(readFileSync(`${root}test/fixtures/d1/transcripts.sql`, 'utf8'));
 
 const plain = (r) => (r ? { ...r } : null);

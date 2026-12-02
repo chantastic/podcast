@@ -2,8 +2,7 @@
 //
 // Credits ("Featuring") and sponsor reads live in entities (docs/entities.md): people + person_links for
 // credits, sponsors.cta for sponsor blocks, so a name or link is changed once. The stored notes
-// (episodes.content_html / description_html) no longer carry them; scripts/strip-entity-notes.mjs removed
-// them and left two slots where they were:
+// (episodes.content_html / description_html) no longer carry them; two slots mark where they go:
 //   <!--featuring-->  where the Featuring list goes (else: before the first <h2>),
 //   <!--sponsors-->   where the sponsor blocks go (else: appended as a Sponsors section).
 //
@@ -11,7 +10,7 @@
 // unchanged. With the flag on it fills the slots with a generated Featuring list (guests by position, then
 // hosts; Twitter / GitHub / Website only, profile links stay on person pages) and one normalized CTA per
 // sponsor. Notes without slots get the list before their first <h2> and the sponsors at the end (nothing
-// stored is ever removed at render time; scripts/strip-entity-notes.mjs --check guards that notes are stripped).
+// stored is ever removed at render time; test/notes.test.mjs checks that stored notes carry no credits).
 // The feed then applies its usual cleanHtml / canonicalizeLinks / 4,000-character trim to the result.
 import { safeUrl } from './sanitize.js';
 
@@ -70,7 +69,6 @@ export function matchSponsor(block, blockHtml, sponsors) {
 }
 const namedIn = (blockHtml, s) => new RegExp(`\\b${s.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(text(blockHtml));
 
-export const namedInText = namedIn;
 export const sponsorMentions = (blockHtml, sponsors) => sponsors.filter((s) => { const h = hostOf(s.url); return (h && blockHtml.includes(h)) || namedIn(blockHtml, s); }).length;
 
 export function creditsHtml(people) {

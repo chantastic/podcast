@@ -18,7 +18,7 @@ function parseTime(v) {
 
 // Latest moment any feed INPUT changed, from content only: show.feedUpdatedAt (show config / feed format floor; bump
 // it whenever a code or config change alters the feed bytes, which test/feed-dates.test.js enforces with
-// feeds/<show>.format.json), max(episode.updatedAt) (D1; entity changes bump it through the 0005 triggers) and
+// feeds/<show>.format.json), max(episode.updatedAt) (D1; entity changes bump it through the updated_at triggers) and
 // max(transcript.updatedAt) (a transcript row adds the podcast:transcript tags). Never the deploy or build time and
 // never the clock, so a redeploy with no content change serves identical bytes, ETag and Last-Modified.
 // ETag stays a content hash; this timestamp drives lastBuildDate / Last-Modified.

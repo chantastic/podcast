@@ -1,5 +1,5 @@
 // Allowlist sanitizer for stored HTML rendered into pages: episode notes (contentHtml / descriptionHtml) and legacy
-// transcripts (transcriptHtml). Those come from imports and D1 rows, not from code, so they are treated as untrusted.
+// transcripts. Those come from imports and D1 rows, not from code, so they are treated as untrusted.
 //
 // It never passes markup through: every tag in the output is re-serialized from an allowlist, every other `<` is
 // escaped to `&lt;`, and attribute values are re-quoted, so a browser can only ever see tags emitted here. Elements

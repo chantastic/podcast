@@ -1,6 +1,6 @@
 // Same shape as notesEntities (src/entities.js), built from data/<show>/entities.json instead of D1:
 // Map guid -> { people: [{ slug, name, role, links, imageKey }], sponsors: [{ slug, name, url, cta, cta_url }] }.
-// For offline feed builds (scripts/build-feed.mjs) and tests.
+// For tests that build the feed without D1.
 export function entitiesFromJson(ent) {
   const people = new Map(ent.people.map((p) => [p.slug, p]));
   const sponsors = new Map(ent.sponsors.map((s) => [s.slug, s]));

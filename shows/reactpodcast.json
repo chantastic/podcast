@@ -39,8 +39,7 @@
         "chantastic.fm": "site+media",
         "www.chantastic.fm": "redirect-apex",
         "reactpodcast.com": "redirect-apex",
-        "www.reactpodcast.com": "redirect-apex",
-        "media.reactpodcast.com": "media"
+        "www.reactpodcast.com": "redirect-apex"
       },
       "indexable": true
     },

@@ -199,8 +199,6 @@
               "additionalProperties": {
                 "enum": [
                   "site+media",
-                  "site",
-                  "media",
                   "redirect-apex"
                 ]
               }
@@ -238,8 +236,6 @@
               "additionalProperties": {
                 "enum": [
                   "site+media",
-                  "site",
-                  "media",
                   "redirect-apex"
                 ]
               }

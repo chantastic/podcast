@@ -27,10 +27,9 @@ export async function handleEdge(request, bindings, ctx) {
   if (url.protocol === 'http:' && !env.allowHttp) { url.protocol = 'https:'; return redirect(url.toString()); }
   if (role === 'redirect-apex') return redirect(`${env.siteOrigin}${url.pathname}${url.search}`);
 
-  const isMediaHost = role === 'media';
   const mediaPrefix = new URL(env.mediaOrigin).pathname.replace(/\/$/, '');
-  if (isMediaHost || (role === 'site+media' && mediaPrefix && url.pathname.startsWith(mediaPrefix + '/'))) {
-    const key = decodeURIComponent(url.pathname.slice(isMediaHost ? 1 : mediaPrefix.length + 1));
+  if (mediaPrefix && url.pathname.startsWith(mediaPrefix + '/')) {
+    const key = decodeURIComponent(url.pathname.slice(mediaPrefix.length + 1));
     if (!key.startsWith(show.r2Prefix)) return new Response('Not found', { status: 404 });
     const trFile = key.slice(show.r2Prefix.length).match(/^transcripts\/([^/]+)\.(vtt|srt)$/);
     if (trFile) return serveGeneratedTranscript(request, bindings, show.id, decodeURIComponent(trFile[1]), trFile[2]);

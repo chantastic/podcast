@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Credits from './Credits.astro';
 import { episodePath, personPath, mediaUrl, imageUrl, fmtDate, canonicalizeLinks, metaDescription } from '../site.js';
-import { renderTranscriptHtml, withSeekableTimestamps, hasTranscript } from '../transcripts.js';
+import { renderTranscriptHtml, hasTranscript } from '../transcripts.js';
 import { chaptersHtml } from '../chapters.js';
 import * as LD from '../structured-data.js';
 import { composeNotes, dropRelatedLinks, creditsCardsHtml } from '../notes.js';
@@ -14,9 +14,7 @@ const audio = mediaUrl(env, e.audioKey);
 const showTranscript = hasTranscript(e, transcript);
 const cards = (list) => creditsCardsHtml(list, { imageUrl: (p) => personImageUrl(env, p), personHref: personPath });
 const chapterList = chaptersHtml(transcript?.chapters);
-const transcriptInner = transcript
-  ? renderTranscriptHtml(transcript.segments, { speakers: transcript.speakers })
-  : (e.transcriptHtml ? `<div class="transcript">\n${withSeekableTimestamps(canonicalizeLinks(show, sanitizeHtml(e.transcriptHtml)))}\n</div>` : '');
+const transcriptInner = transcript ? renderTranscriptHtml(transcript.segments, { speakers: transcript.speakers }) : '';
 ---
 <Layout show={show} env={env} title={`${e.title} | ${show.title}`} description={metaDescription(e.summary || e.subtitle || show.description)} path={path} ld={LD.episodeLd(show, e, { people, sponsors, chapters: transcript?.chapters, topics: transcript?.topics, summary: transcript?.summary })} image={imageUrl(show, env, e)}>
 <article>

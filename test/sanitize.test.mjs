@@ -7,7 +7,7 @@ const data = (f) => JSON.parse(readFileSync(new URL(`../data/reactpodcast/${f}`,
 
 test('sanitizeHtml is a no-op on every stored episode field (notes and legacy transcripts render byte-for-byte)', () => {
   for (const e of data('episodes.json')) {
-    for (const k of ['descriptionHtml', 'contentHtml', 'transcriptHtml']) if (e[k]) assert.equal(sanitizeHtml(e[k]), e[k], `episode ${e.number} ${k}`);
+    for (const k of ['descriptionHtml', 'contentHtml']) if (e[k]) assert.equal(sanitizeHtml(e[k]), e[k], `episode ${e.number} ${k}`);
   }
 });
 
