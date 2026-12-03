@@ -32,7 +32,7 @@ legacy URLs Astro would otherwise match (`/episodes/114/`, `/episodes/123-XHRPTL
 headers: `text/html; charset=utf-8`, `cache-control: public, max-age=300`, and `x-robots-tag: noindex` when the
 environment is not indexable. `Layout.astro` adds `<meta name="robots" content="noindex, nofollow">` on staging.
 Canonical URLs and JSON-LD always use the production origin (https://chantastic.fm). All show values come from
-`shows/<id>.json`; links to `legacyHosts` in show notes are rewritten to that origin (`canonicalizeLinks` in src/urls.js).
+`shows/<id>.json`.
 
 ## Config choices (astro.config.mjs)
 - `session: false` and `imageService: 'passthrough'`: no SESSION KV namespace or Images binding is

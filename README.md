@@ -103,6 +103,6 @@ No page code changes: the Astro pages read the show from the hostname.
 ## Show identity
 All of it lives in `shows/reactpodcast.json`: `title` (now "chantastic.fm (previously React Podcast)"; drop the suffix once old listeners have caught up; feed `<title>`, page titles, OG tags, header),
 `description`/`summary`/`subtitle` (channel `<itunes:subtitle>`), `image.key` (art), `keywords`, `links`. Change a field there, bump `feedUpdatedAt`, refresh the golden files
-(`UPDATE_FEEDS=1 UPDATE_FIXTURES=1 npx vitest run`, review the diff) and copy the new sha256 into `feeds/reactpodcast.format.json`, then `npm test`. `legacyHosts` lists old hostnames whose absolute links in show notes are rewritten to the
-production origin at render time (stored episode records stay verbatim). The show id/R2 prefix `reactpodcast` is internal and stays.
+(`UPDATE_FEEDS=1 UPDATE_FIXTURES=1 npx vitest run`, review the diff) and copy the new sha256 into `feeds/reactpodcast.format.json`, then `npm test`. Stored show notes are final: nothing
+rewrites them at render time (old reactpodcast.com links were rewritten in D1 on Dec 2 2026). The show id/R2 prefix `reactpodcast` is internal and stays.
 `podcastGuid` (channel `<podcast:guid>`) is `7b52726f-4fe8-525e-9e5d-8e9320f34a3e`: uuidv5 of `feeds.simplecast.com/JoR28o79` (podcast namespace `ead4c236-bf58-58c6-a2c6-a6b28d128cb6`). It must never change. Do not re-hash a later feed URL such as `chantastic.fm/feed.xml` or `reactpodcast.com/feed.xml`.

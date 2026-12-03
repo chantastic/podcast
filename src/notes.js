@@ -6,12 +6,11 @@
 //   <!--featuring-->  where the Featuring list goes (else: before the first <h2>),
 //   <!--sponsors-->   where the sponsor blocks go (else: appended as a Sponsors section).
 //
-// Until a show sets `notesFromEntities: true` (shows/<id>.json), composeNotes returns the stored HTML
-// unchanged. With the flag on it fills the slots with a generated Featuring list (guests by position, then
-// hosts; Twitter / GitHub / Website only, profile links stay on person pages) and one normalized CTA per
-// sponsor. Notes without slots get the list before their first <h2> and the sponsors at the end (nothing
-// stored is ever removed at render time; test/notes.test.mjs checks that stored notes carry no credits).
-// The feed then applies its usual cleanHtml / canonicalizeLinks / 4,000-character trim to the result.
+// composeNotes fills the slots with a generated Featuring list (guests by position, then hosts; Twitter / GitHub /
+// Website only, profile links stay on person pages) and one normalized CTA per sponsor. Notes without slots get the
+// list before their first <h2> and the sponsors at the end. Nothing stored is rewritten at render time: stored notes
+// are expected to be final (test/notes.test.mjs checks they carry no credits, sponsor reads or old-host links).
+// The feed then applies its cleanHtml and 4,000-character trim to the result.
 import { safeUrl } from './sanitize.js';
 
 export const FEATURING_SLOT = '<!--featuring-->';
@@ -30,8 +29,6 @@ export function linkLabel(kind, url) {
   if (kind === 'website') { const h = hostOf(url); if (h && WEBSITE_HOST_LABELS[h]) return WEBSITE_HOST_LABELS[h]; }
   return LINK_LABELS[kind];
 }
-
-export const notesFromEntities = (show) => show?.notesFromEntities === true;
 
 // [{ start, end, title }] for every <h2> section: from the heading to the next <h2> (or the end).
 export function h2Sections(html) {
@@ -113,8 +110,8 @@ export function sponsorCtaHtml(s) {
 // sponsors: [{ name, url, cta, cta_url }]; only sponsors with a cta are rendered from the entity.
 // The page lists a guest's other episodes itself (episodeRelated in ./entities.js). A hand-written list item in the
 // notes that links to one of those same episodes would say it twice, so it is left out of the page. Only list items
-// whose first link is this show's own /episodes/<number> (a relative link, or one of `origins`; run after
-// canonicalizeLinks so old hostnames already point here). The stored notes, and the feed, are not changed.
+// whose first link is this show's own /episodes/<number> (a relative link, or one of `origins`). The stored notes,
+// and the feed, are not changed.
 export function dropRelatedLinks(html, related = [], origins = []) {
   const numbers = new Set(related.flatMap((g) => g.episodes.map((e) => String(e.number))));
   if (!html || !numbers.size) return html;
@@ -123,47 +120,11 @@ export function dropRelatedLinks(html, related = [], origins = []) {
   return html.replace(item, (li, n) => (numbers.has(n) ? '' : li));
 }
 
-// The imported Simplecast notes for episodes 116–123 include a show-wide Discord promo
-// (<h3>Discord</h3> … discord.gg/dx7ZWCy / "Listeners of React Podcast are chatting…").
-// Strip it at render time (page and feed) so the stored records stay untouched and a
-// genuine Discord link in a Links section is left alone.
-const DISCORD_PROMO_HEAD = /<h3\b[^>]*>\s*Discord\s*<\/h3>/i;
-const DISCORD_PROMO_MARK = /discord\.gg\/dx7ZWCy|Listeners of React Podcast are chatting on Discord/i;
-const DISCORD_PROMO_END = /<h[23]\b|<!--(?:featuring|sponsors)-->/i;
-
-export function stripDiscordPromo(html) {
-  if (!html) return html;
-  let out = '';
-  let i = 0;
-  let changed = false;
-  while (i < html.length) {
-    const m = html.slice(i).match(DISCORD_PROMO_HEAD);
-    if (!m) {
-      out += html.slice(i);
-      break;
-    }
-    const start = i + m.index;
-    const afterHead = start + m[0].length;
-    const endRel = html.slice(afterHead).search(DISCORD_PROMO_END);
-    const end = endRel < 0 ? html.length : afterHead + endRel;
-    const block = html.slice(start, end);
-    if (!DISCORD_PROMO_MARK.test(block)) {
-      out += html.slice(i, end);
-    } else {
-      out += html.slice(i, start).replace(/[ \t]+$/, '');
-      changed = true;
-    }
-    i = end;
-  }
-  return changed ? out : html;
-}
 
 // credits: how the Featuring list is drawn (default: the plain list; the episode page passes cards).
-export function composeNotes(show, html, { people = [], sponsors = [] } = {}, { credits = creditsHtml } = {}) {
+export function composeNotes(html, { people = [], sponsors = [] } = {}, { credits = creditsHtml } = {}) {
   if (!html) return html;
-  const stripped = stripDiscordPromo(html);
-  if (!notesFromEntities(show)) return stripped;
-  return fillSlots(stripped, people, sponsors.filter((s) => s.cta), credits);
+  return fillSlots(html, people, sponsors.filter((s) => s.cta), credits);
 }
 const rtrimNl = (s) => s.replace(/\s+$/, '');
 
