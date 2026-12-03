@@ -11,15 +11,14 @@ describe('src/edge.js hands HTML routes to Astro and keeps everything else', () 
   test.each(['/', '/episodes', '/episodes/112', '/people', '/people/chantastic', '/sponsors', '/sponsors/retool', '/42', '/nope'])('%s -> Astro', async (p) => {
     expect(await edge(p)).toBeNull();
   });
-  test('feed is byte-identical to feeds/reactpodcast.staging.xml (the live staging feed)', async () => {
+  test('staging feed is the production golden feed with the staging origin and itunes:block', async () => {
     const res = await edge('/feed.xml');
     expect(res.status).toBe(200);
     expect(res.headers.get('content-type')).toBe('application/rss+xml; charset=utf-8');
     const xml = await res.text();
-    const stagingFeed = new URL('../feeds/reactpodcast.staging.xml', import.meta.url);
-    if (process.env.UPDATE_FEEDS) writeFileSync(stagingFeed, xml);
-    expect(xml).toBe(readFileSync(stagingFeed, 'utf8'));
-    expect(xml).toContain('<itunes:block>yes</itunes:block>');
+    const BLOCK = '    <itunes:block>yes</itunes:block>\n';
+    expect(xml).toContain(BLOCK);
+    expect(xml.replaceAll(S, 'https://chantastic.fm').replace(BLOCK, '')).toBe(readFileSync(new URL('../feeds/reactpodcast.production.xml', import.meta.url), 'utf8'));
     expect(res.headers.get('content-length')).toBe(String(new TextEncoder().encode(xml).byteLength));
   });
   test('feed returns 304 for If-None-Match and If-Modified-Since', async () => {

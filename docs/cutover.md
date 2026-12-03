@@ -12,7 +12,7 @@ Channel `podcast:guid` is **7b52726f-4fe8-525e-9e5d-8e9320f34a3e**. It is uuidv5
 - [x] **Owner email decided:** `itunes:owner` email is **hi+podcast@chan.dev** (set in `shows/reactpodcast.json`). Per-episode `<author>` still carries Simplecast's shows@spec.fm.
 - [x] Chan has access to Apple Podcasts Connect for show id 1341969432 and can edit the show's settings there, including the feed URL (confirmed by Chan, Dec 1 2026). **Do not change the feed URL in Apple while our feed still carries `itunes:block`** (step 1).
 - [x] Chan has claimed the show in Spotify for Creators (confirmed by Chan, Dec 1 2026).
-- [x] ~~Ask Spec to hand Apple Podcasts Connect back to Chan~~ Not needed: Chan already has access (above). Draft email kept in `docs/spec-apple-connect-email.md` in case the role turns out to be too limited.
+- [x] ~~Ask Spec to hand Apple Podcasts Connect back to Chan~~ Not needed: Chan already has access (above).
 - [ ] Approve the feed (feed-rebuild/diff-production-vs-simplecast.txt) and the redirect table (docs/redirects.csv).
 
 ## 1. chantastic.fm

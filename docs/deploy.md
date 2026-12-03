@@ -12,7 +12,7 @@ Cloudflare Workers Builds (the Worker's Git integration). Nothing else deploys t
 | Branch control > Enable Preview Builds | **unchecked** (no branch or PR builds on this Worker: a preview version of it would run against the production D1/R2 with the production secrets. Branches build on the preview Worker below instead) |
 | Root directory | `/` |
 
-Node comes from `.node-version` (24; the tests use `node:sqlite`).
+Node comes from `.node-version` (26; the tests use `node:sqlite`).
 
 A deploy does not move the feed's `Last-Modified` or `lastBuildDate`: they come from content only (`feedBuiltAt` in
 `src/feed.js`). If a code or config change alters the feed bytes, `test/feed-dates.test.js` fails until

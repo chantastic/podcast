@@ -21,9 +21,9 @@ export function schemaValidator() {
 
 const fmt = (e) => `${e.instancePath || '/'} ${e.message}${e.params?.additionalProperty ? ` (${e.params.additionalProperty})` : ''}${e.params?.allowedValues ? ` ${JSON.stringify(e.params.allowedValues)}` : ''}`;
 
-// seed-d1.py column mapping: camelCase episodes.json -> D1 row
+// scripts/seed.mjs column mapping: camelCase episodes.json -> D1 row
 const snake = (k) => (k === 'guidIsPermaLink' ? 'guid_is_permalink' : k.replace(/[A-Z]/g, (c) => '_' + c.toLowerCase()));
-export const episodeRowFromSeed = (showId, e) => ({ show_id: showId, ...Object.fromEntries(Object.entries(e).filter(([k]) => k !== 'source').map(([k, v]) => [snake(k), k === 'guidIsPermaLink' ? (v ? 1 : 0) : v])) });
+export const episodeRowFromSeed = (showId, e) => ({ show_id: showId, ...Object.fromEntries(Object.entries(e).map(([k, v]) => [snake(k), k === 'guidIsPermaLink' ? (v ? 1 : 0) : v])) });
 
 const MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const rfc2822ToIso = (s) => {

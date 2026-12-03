@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://chantastic.fm/schemas/episode.schema.json",
   "title": "Episode (D1 episodes row)",
-  "description": "One row of the D1 episodes table. data/<show>/episodes.json holds the same fields in camelCase (plus `source`, the original Simplecast URLs, which is not stored); scripts/seed-d1.py maps one to the other.",
+  "description": "One row of the D1 episodes table. data/<show>/episodes.json holds the same fields in camelCase; scripts/seed.mjs maps one to the other.",
   "type": "object",
   "additionalProperties": false,
   "required": [

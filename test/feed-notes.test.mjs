@@ -2,8 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { entitiesFromJson } from '../src/entities-json.js';
-import { stripDiscordPromo } from '../src/notes.js';
+import { entitiesFromJson } from './support/entities-json.js';
 import { buildFeed, feedItemNotes, feedPeopleLine, summaryFeedHtml, writtenOutLinks, FEED_NOTES_MAX } from '../src/feed.js';
 import { chaptersFeedHtml } from '../src/chapters.js';
 import { esc } from '../src/xml.js';
@@ -29,29 +28,6 @@ function indexes(html, parts) {
     return i;
   });
 }
-
-test('stripDiscordPromo removes every 116–123 promo variant and is a no-op on notes without it', () => {
-  for (const n of [116, 117, 118, 119, 120, 121, 122, 123]) {
-    const e = byNum(n);
-    for (const h of [e.contentHtml, e.descriptionHtml]) {
-      const out = stripDiscordPromo(h);
-      assert.doesNotMatch(out, /<h3>Discord<\/h3>/, `episode ${n}`);
-      assert.doesNotMatch(out, /discord\.gg\/dx7ZWCy/, `episode ${n}`);
-      assert.doesNotMatch(out, /Listeners of React Podcast are chatting on Discord/, `episode ${n}`);
-      assert.doesNotMatch(out, /Join the discussion(?: in)? Discord/, `episode ${n}`);
-      assert.ok(out.includes('<h2>Links'), `episode ${n} keeps Links`);
-    }
-  }
-  const e1 = byNum(1).contentHtml;
-  assert.equal(stripDiscordPromo(e1), e1);
-  assert.equal(stripDiscordPromo(''), '');
-  assert.equal(stripDiscordPromo(null), null);
-});
-
-test('stripDiscordPromo keeps a Links-section Discord URL (episode 117 Redwood)', () => {
-  const out = stripDiscordPromo(byNum(117).contentHtml);
-  assert.match(out, /<a href="https:\/\/discord\.com\/invite\/jjSYEQd">Discord<\/a>/);
-});
 
 test('in-player notes: summary, intro, one written-out page address, chapters, sponsors with written-out links', () => {
   const e = { ...byNum(117), chapters, transcriptSummary: summary, hasTranscript: true };
@@ -89,7 +65,7 @@ test('the intro is the one written into the notes; without one, the stored summa
 });
 
 test('other sections stay, after the page address; no transcript means the line does not promise one', () => {
-  const e = { ...byNum(116), transcriptHtml: null, hasTranscript: false, chapters: null, transcriptSummary: null };
+  const e = { ...byNum(116), hasTranscript: false, chapters: null, transcriptSummary: null };
   const desc = feedItemNotes(show, env, e, e.descriptionHtml, entities);
   const [pageAt, newsAt, spAt] = indexes(desc, ['<p>Links and people: <a href="https://chantastic.fm/episodes/116">https://chantastic.fm/episodes/116</a></p>', '<h2>News!</h2>', '<h2>Sponsors</h2>']);
   assert.ok(pageAt < newsAt && newsAt < spAt);
@@ -117,7 +93,7 @@ test('writtenOutLinks: link text that is not the address keeps its words and gai
 test('over the cap: other sections go first, then the intro is trimmed; page address, chapters and sponsors stay', () => {
   const e = { ...byNum(116), chapters, hasTranscript: true };
   const long = `<p>${'word '.repeat(1200)}</p>\n<h2>News!</h2>\n<p>${'news '.repeat(300)}</p>\n<h2>Sponsors</h2>\n<p>Sponsor line.</p>`;
-  const desc = feedItemNotes({ ...show, notesFromEntities: false }, env, e, long, entities);
+  const desc = feedItemNotes(show, env, e, long, new Map()) // no entities: only the notes' own sections;
   assert.ok(desc.length < FEED_NOTES_MAX, String(desc.length));
   assert.doesNotMatch(desc, /<h2>News!<\/h2>/);
   assert.ok(desc.includes('https://chantastic.fm/episodes/116</a></p>') && desc.includes('00:20:00 GraphQL') && desc.endsWith('<p>Sponsor line.</p>'));

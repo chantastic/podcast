@@ -1,4 +1,4 @@
-// People (hosts, guests) and sponsors from D1 (migrations/0002_entities.sql). Everything is scoped to a show
+// People (hosts, guests) and sponsors from D1 (migrations/0001_init.sql). Everything is scoped to a show
 // through the episode relations, so a person only appears on the sites of shows they were on.
 
 const EP = 'e.number, e.title, e.slug, e.published_at AS publishedAt, e.duration';

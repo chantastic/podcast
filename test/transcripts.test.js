@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { clockTime, timestampHash, parseTimestampHash, renderTranscriptHtml, withSeekableTimestamps, clockToMs, renderWebVtt, renderSrt, formatVttTime, hasTimedSegments } from '../src/transcripts.js';
+import { clockTime, timestampHash, renderTranscriptHtml, renderWebVtt, renderSrt, formatVttTime, hasTimedSegments } from '../src/transcripts.js';
 import { getTranscript, getEpisode, listEpisodes } from '../src/db.js';
 import { env } from 'cloudflare:workers';
 import { buildFeed } from '../src/feed.js';
@@ -20,9 +20,6 @@ describe('timestamp links', () => {
     expect(timestampHash(20510)).toBe('#t=00:20');
     expect(timestampHash(357580)).toBe('#t=05:57');
     expect(timestampHash(3723000)).toBe('#t=1:02:03');
-    expect(parseTimestampHash('#t=00:20')).toBe(20);
-    expect(parseTimestampHash('#t=05:57')).toBe(5 * 60 + 57);
-    expect(parseTimestampHash('#t=1:02:03')).toBe(3723);
   });
 });
 
@@ -61,12 +58,10 @@ describe('D1 accessors', () => {
     const e18 = await getEpisode(env.DB, 'reactpodcast', '18');
     expect(e18.hasTranscript).toBe(true);
     expect(e18.transcriptVttKey).toBe('transcripts/18.vtt');
-    expect(e18.transcriptHtml).toBeFalsy();
     const e1 = await getEpisode(env.DB, 'reactpodcast', '1');
     expect(e1.hasTranscript).toBe(false);
     const e112 = await getEpisode(env.DB, 'reactpodcast', '112');
-    expect(e112.hasTranscript).toBe(true);
-    expect(e112.transcriptHtml.length).toBeGreaterThan(100);
+    expect(e112.hasTranscript).toBe(false); // the test D1 has transcripts for 18 and 14 only
     const e14 = await getTranscript(env.DB, 'reactpodcast', '14');
     expect(e14.speakers.every((s) => s.slug == null)).toBe(true);
     expect(await getTranscript(env.DB, 'reactpodcast', '112')).toBeNull();
@@ -91,13 +86,6 @@ describe('cue formats', () => {
     expect(srt).toContain('00:00:06,660 --> 00:00:20,510');
     expect(srt).toContain('Sponsor: Brought to you by <React>.');
     expect(srt).toContain("Michael Chan: I'm Chantastic.");
-  });
-  test('Simplecast [M:SS] timestamps become seek links; other brackets stay text', () => {
-    const html = withSeekableTimestamps('<p>Kent: [0:03] Hello</p><p>[laughter]</p>');
-    expect(html).toContain('<a class="t" href="#t=00:03">[0:03]</a>');
-    expect(html).toContain('[laughter]');
-    expect(clockToMs('0:03')).toBe(3000);
-    expect(clockToMs('1:02:03')).toBe(3723000);
   });
   test('hasTimedSegments requires start_ms', () => {
     expect(hasTimedSegments({ segments: segs })).toBe(true);

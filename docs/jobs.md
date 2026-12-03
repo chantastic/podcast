@@ -27,7 +27,7 @@ Switch a job off without a code change: set the Worker var `JOB_<NAME>_DISABLED=
    (`test/jobs.test.mjs` checks they match both ways); `src/worker.js`'s `scheduled()` then runs it. No job has a cron today.
 4. Test it with fakes for the bindings (see `test/jobs.test.mjs`).
 
-Jobs should avoid writing D1 rows that the 0005 triggers watch (people, links, sponsors, ...) unless the feed should
+Jobs should avoid writing D1 rows that the updated_at triggers watch (people, links, sponsors, ...) unless the feed should
 change: those move `episodes.updated_at` and therefore the feed's dates.
 
 ## Jobs

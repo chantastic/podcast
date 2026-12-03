@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://chantastic.fm/schemas/sponsor.schema.json",
   "title": "Sponsor",
-  "description": "D1 sponsors row. cta / cta_url (migration 0005) are the one normalized call to action used on every sponsored episode; NULL until approved.",
+  "description": "D1 sponsors row. cta / cta_url are the one normalized call to action used on every sponsored episode; NULL until approved.",
   "type": "object",
   "additionalProperties": false,
   "required": [

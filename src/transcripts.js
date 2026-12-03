@@ -17,20 +17,7 @@ export function timestampHash(ms) {
   return `#t=${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
-export function parseTimestampHash(hash) {
-  const m = /^#t=(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(hash || '');
-  if (!m) return null;
-  const h = m[1] != null ? Number(m[1]) : 0;
-  return h * 3600 + Number(m[2]) * 60 + Number(m[3]);
-}
 
-// "0:07", "50:42", or "1:10:00" -> milliseconds. Two-part clocks are M:SS (minutes may exceed 59).
-export function clockToMs(clock) {
-  const m = /^(?:(\d+):)?(\d{1,2}):(\d{2})$/.exec(String(clock || '').trim());
-  if (!m) return null;
-  const h = m[1] != null ? Number(m[1]) : 0;
-  return ((h * 60 + Number(m[2])) * 60 + Number(m[3])) * 1000;
-}
 
 export const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;')
@@ -67,16 +54,8 @@ export function renderTranscriptHtml(segments, { speakers = [] } = {}) {
   return `<div class="transcript">\n${parts.join('\n')}\n</div>`;
 }
 
-// Simplecast HTML transcripts (episodes 112-121 and 123) already include speaker names; wrap [M:SS] times as seek links when present.
-export function withSeekableTimestamps(html) {
-  return String(html || '').replace(/\[(\d+:\d{2}(?::\d{2})?)\]/g, (all, clock) => {
-    const ms = clockToMs(clock);
-    if (ms == null) return all;
-    return `<a class="t" href="${timestampHash(ms)}">[${clock}]</a>`;
-  });
-}
 
-export const hasTranscript = (e, transcript) => !!(transcript || e?.hasTranscript || e?.transcriptHtml || e?.transcriptVttKey);
+export const hasTranscript = (e, transcript) => !!(transcript || e?.hasTranscript || e?.transcriptVttKey);
 
 export const hasTimedSegments = (transcript) =>
   Array.isArray(transcript?.segments) && transcript.segments.some((s) => s && s.start_ms != null);

@@ -1,6 +1,6 @@
 import { esc, cdata } from './xml.js';
-import { mediaUrl, episodeUrl, feedUrl, imageUrl, canonicalizeLinks, personImageUrl } from './urls.js';
-import { composeNotes, notesFromEntities, h2Sections, isFeaturing, isSponsors } from './notes.js';
+import { mediaUrl, episodeUrl, feedUrl, imageUrl, personImageUrl } from './urls.js';
+import { composeNotes, h2Sections, isFeaturing, isSponsors } from './notes.js';
 import { transcriptMediaKey, hasTranscript } from './transcripts.js';
 import { chaptersFeedHtml, usableChapters, chaptersMediaKey, CHAPTERS_TYPE } from './chapters.js';
 
@@ -18,7 +18,7 @@ function parseTime(v) {
 
 // Latest moment any feed INPUT changed, from content only: show.feedUpdatedAt (show config / feed format floor; bump
 // it whenever a code or config change alters the feed bytes, which test/feed-dates.test.js enforces with
-// feeds/<show>.format.json), max(episode.updatedAt) (D1; entity changes bump it through the 0005 triggers) and
+// feeds/<show>.format.json), max(episode.updatedAt) (D1; entity changes bump it through the updated_at triggers) and
 // max(transcript.updatedAt) (a transcript row adds the podcast:transcript tags). Never the deploy or build time and
 // never the clock, so a redeploy with no content change serves identical bytes, ETag and Last-Modified.
 // ETag stays a content hash; this timestamp drives lastBuildDate / Last-Modified.
@@ -248,7 +248,7 @@ function dropLinkLists(html) {
 
 export function feedItemNotes(show, env, episode, html, entities) {
   const pageUrl = episodeUrl(env, episode);
-  const composed = html ? cleanHtml(canonicalizeLinks(show, composeNotes(show, html, entities?.get(episode.guid)))) : '';
+  const composed = html ? cleanHtml(composeNotes(html, entities?.get(episode.guid))) : '';
   const sections = h2Sections(composed);
   const cut = (x) => composed.slice(x.start, x.end);
   const pre = dropLinkLists(composed.slice(0, sections[0] ? sections[0].start : composed.length));
@@ -273,10 +273,10 @@ export function feedItemNotes(show, env, episode, html, entities) {
 
 // Builds the RSS 2.0 feed. Item GUIDs, pubDates, titles and durations are emitted verbatim
 // from the stored episode records; never regenerate them.
-// `entities` (Map guid -> { people, sponsors }) is only needed when the show renders notes from entities.
+// `entities` (Map guid -> { people, sponsors }) supplies credits, sponsor blocks and podcast:person tags.
 export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {}) {
-  // Stored notes no longer carry credits or sponsor reads; building without entities would drop them.
-  if (notesFromEntities(show) && !entities) throw new Error('buildFeed: show renders notes from entities; pass { entities }');
+  // Stored notes carry no credits or sponsor reads; building without entities would drop them.
+  if (!entities) throw new Error('buildFeed: pass { entities }');
   const self = feedUrl(show, env);
   const eps = [...episodes].sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1));
   const showImg = imageUrl(show, env);
@@ -335,14 +335,16 @@ export function buildFeed(show, env, episodes, { lastBuildDate, entities } = {})
   }
   if (env.block) L.push('    <itunes:block>yes</itunes:block>');
   for (const e of eps) {
+    // One notes field: description_html and content_html hold the same HTML, so both tags carry the same notes.
+    const notes = cdata(feedItemNotes(show, env, e, e.contentHtml || e.descriptionHtml, entities));
     L.push('    <item>');
     L.push(`      <guid isPermaLink="${e.guidIsPermaLink ? 'true' : 'false'}">${esc(e.guid)}</guid>`);
     L.push(`      <title>${esc(e.title)}</title>`);
-    L.push(`      <description>${cdata(feedItemNotes(show, env, e, e.descriptionHtml, entities))}</description>`);
+    L.push(`      <description>${notes}</description>`);
     L.push(`      <pubDate>${esc(e.pubDate)}</pubDate>`);
     if (e.rssAuthor) L.push(`      <author>${esc(rssAuthor(e.rssAuthor))}</author>`);
     L.push(`      <link>${esc(episodeUrl(env, e))}</link>`);
-    if (e.contentHtml) L.push(`      <content:encoded>${cdata(feedItemNotes(show, env, e, e.contentHtml, entities))}</content:encoded>`);
+    if (e.contentHtml) L.push(`      <content:encoded>${notes}</content:encoded>`);
     L.push(`      <enclosure url="${esc(mediaUrl(env, e.audioKey))}" length="${e.audioBytes}" type="${esc(e.audioType)}"/>`);
     L.push(`      <itunes:title>${esc(e.itunesTitle || e.title)}</itunes:title>`);
     if (e.author) L.push(`      <itunes:author>${esc(e.author)}</itunes:author>`);

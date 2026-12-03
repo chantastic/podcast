@@ -4,6 +4,11 @@ Everything this repo knows about **getting content in** (uploading, importing, t
 down so a separate backend service can take it over and this repo can shrink to the client: site, feed and media served from
 D1/R2. Compiled 2026-12-02 from docs/, scripts/, src/transcription, src/jobs, data/, migrations/ and git history.
 
+One-time migration tools were removed from this repo afterwards; read them at commit `5a027a9` (`git show 5a027a9:<path>`):
+`scripts/import-simplecast.py`, `scripts/normalize-episode-data.py`, `scripts/strip-entity-notes.mjs` + `src/notes-strip.js`,
+`scripts/fetch-person-photos.py`, `data/reactpodcast/content-fixes.json`, `data/reactpodcast/seed-terms.*`,
+`docs/sponsor-ctas-review.md`, `docs/seed-cleanup-diffs.md`, `docs/show-notes-review-diffs.md`.
+
 Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast-era migration step, don't repeat it ·
 **[gap]** the repo never decided this, so the backend has to.
 
@@ -23,9 +28,9 @@ Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast
 - **[ongoing] Calibration (Chan, 2026-11-30).** Transcripts don't have to be perfect. A finding earns a change only if it
   recurs: a code rule if any show would need it, otherwise a show dictionary term. Per batch, check three things: did it
   run, are the speakers named, is a guest's or sponsor's name wrong.
-- **[one-time → change it] "Stored records stay verbatim; reformat at render time."** This kept D1 diffable against
-  Simplecast during the migration. Now that the migration is over, the backend should write clean records once, and the
-  client's render-time rewrites (§3c) can go.
+- **[ongoing, changed Dec 2 2026] Store final data; the client doesn't repair records.** During the migration,
+  records stayed verbatim and the client rewrote them at render time, so D1 stayed diffable against Simplecast. Those
+  rewrites were applied to D1 once and removed from the client (§3c).
 
 ## 1. Media and R2 layout
 - Production bucket `reactpodcast-media` (binding `MEDIA`). Every key starts with `show.r2Prefix` (`reactpodcast/`). The
@@ -113,11 +118,12 @@ Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast
   (egghead, YouTube…) appear on the person page only.
 - **Sponsor block:** `<h3>{name}</h3><p>{cta} <a href="{cta_url||url}">{bare url}</a></p>`. Only sponsors with a `cta`
   are rendered. Only http(s), mailto and tel links are ever rendered.
-- **Render-time rewrites the backend should do once in the data instead:**
-  - Strip the Discord promo on eps 116–123 (`<h3>Discord</h3>` with `discord.gg/dx7ZWCy`; 8 episodes).
-  - Rewrite absolute links to reactpodcast.com / www.reactpodcast.com as `https://chantastic.fm`, keeping the path
-    (22 episodes).
-  - On the page only: drop a hand-written list item that links to an episode already shown under "More with <guest>".
+- **Former render-time rewrites, applied to D1 once on 2026-12-02 (28 episodes) and gone from the client.** New notes
+  must not need them:
+  - No show-wide promos inside episode notes (the old Discord promo on eps 116–123).
+  - No links to old hosts: write `https://chantastic.fm/...`, never reactpodcast.com.
+- **Page-only presentation rule (stays in the client):** drop a hand-written list item that links to an episode already
+  shown under "More with <guest>".
 
 ### 3d. Feed item description: "in-player notes" [ongoing; the client does this]
 - **Order:**
@@ -322,7 +328,7 @@ Tags: **[ongoing]** a rule new ingest must follow · **[one-time]** a Simplecast
   - `src/transcription/`, `src/jobs/` (transcribe, person-photos, png), the `/_jobs` and `/_hooks/assemblyai` routes
   - `scripts/{transcribe,transcribe-io,run-job,add-entities,extract-entities,export-d1,validate-records}.mjs|py`
   - `shows/transcription/`
-- **Data:** `schemas/`, and from `data/`: `english-10k.txt`, `content-fixes.json`, `title-fixes.json`, `guests.json`,
+- **Data:** `schemas/`, and from `data/`: `english-10k.txt`, `title-fixes.json`, `guests.json`,
   `entities-overrides.json`, `person-photos.json`, `sponsor-ctas.json`, `trial-checks.json`.
 - **Docs:** `docs/{transcription,transcription-learnings,jobs,schemas}.md`
 - **Tests and config:** `test/{transcription,chapters,promote,jobs,schemas}.*`, `test/fixtures/jobs/`,

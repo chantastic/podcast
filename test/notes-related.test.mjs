@@ -46,10 +46,9 @@ test('people cards: guest first, a face and a name that both link to the person 
   assert.equal(creditsCardsHtml([], cardOpts), '');
 });
 test('the feed keeps the plain list; only the page asks for cards', () => {
-  const show = { notesFromEntities: true };
   const notes = `<p>Intro.</p>\n${FEATURING_SLOT}<h2>Links</h2>`;
-  const feed = composeNotes(show, notes, { people: cardPeople });
-  const page = composeNotes(show, notes, { people: cardPeople }, { credits: (p) => creditsCardsHtml(p, cardOpts) });
+  const feed = composeNotes(notes, { people: cardPeople });
+  const page = composeNotes(notes, { people: cardPeople }, { credits: (p) => creditsCardsHtml(p, cardOpts) });
   assert.ok(feed.includes(creditsHtml(cardPeople)) && !feed.includes('<img') && !feed.includes('class='));
   assert.ok(page.includes('<ul class="people">') && page.indexOf('<ul class="people">') < page.indexOf('<h2>Links</h2>'));
 });

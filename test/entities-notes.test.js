@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest';
-import { env } from 'cloudflare:workers'; // in-memory D1 built from migrations/ (incl. 0005) + seed scripts
+import { env } from 'cloudflare:workers'; // in-memory D1 built from migrations/ + scripts/seed.mjs
 import { notesEntities } from '../src/entities.js';
 
 test('notesEntities loads credits with links and sponsors with their approved CTA from D1', async () => {
