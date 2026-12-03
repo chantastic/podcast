@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { chaptersHtml, chaptersFeedHtml, renderChaptersJson, topicsLd, chaptersLd, usableChapters } from '../src/chapters.js';
 import { buildFeed, FEED_NOTES_MAX } from '../src/feed.js';
-import { entitiesFromJson } from '../src/entities-json.js';
+import { entitiesFromJson } from './support/entities-json.js';
 import { episodeLd } from '../src/structured-data.js';
 
 const show = JSON.parse(readFileSync(new URL('../shows/reactpodcast.json', import.meta.url)));

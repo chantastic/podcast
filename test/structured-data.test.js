@@ -53,7 +53,7 @@ describe('every page type has valid schema.org JSON-LD', () => {
 describe('page shapes', () => {
   test('home: WebSite + PodcastSeries with hosts', async () => {
     const b = await ld(HomePage, '/');
-    expect(node(b, 'WebSite', `${O}/#website`)).toMatchObject({ url: `${O}/`, name: 'chantastic.fm', about: { '@id': `${O}/#series` } });
+    expect(node(b, 'WebSite', `${O}/#website`)).toMatchObject({ url: `${O}/`, name: 'chantastic.fm (previously React Podcast)', about: { '@id': `${O}/#series` } });
     const s = node(b, 'PodcastSeries', `${O}/#series`);
     expect(s).toMatchObject({ webFeed: `${O}/feed.xml`, author: { '@id': `${O}/people/chantastic#person` } });
     expect(s.actor).toEqual([{ '@id': `${O}/people/chantastic#person` }, { '@id': `${O}/people/michael-jackson#person` }]);

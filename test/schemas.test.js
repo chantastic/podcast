@@ -1,15 +1,13 @@
 import { describe, test, expect } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
-import { env } from 'cloudflare:workers'; // in-memory D1 built from migrations/ + seed scripts (test/support)
+import { env } from 'cloudflare:workers'; // in-memory D1 built from migrations/ + scripts/seed.mjs (test/support)
 import { schemaValidator, validateRecords, seedRecords } from '../scripts/validate-records.mjs';
 import { buildExport } from '../scripts/export-d1.mjs';
 
-// JSON Schemas (schemas/*.schema.json, draft 2020-12) for the records, checked against the seed data, the D1
-// built from it, and a sample export of production D1 (test/fixtures/d1/export-sample.json, made with
-// `node scripts/export-d1.mjs --sample`). Known data problems are listed in test/fixtures/known-data-errors.json.
+// JSON Schemas (schemas/*.schema.json, draft 2020-12) for the records, checked against the seed data and the D1
+// built from it. Check production with `npm run validate:d1`.
 const read = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
 const sv = schemaValidator();
-const known = read('test/fixtures/known-data-errors.json');
 const lines = (problems) => problems.map((p) => `${p.record} ${p.key}: ${p.message}`).sort();
 const query = async (sql, params = []) => (await env.DB.prepare(sql).bind(...params).all()).results;
 
@@ -63,22 +61,16 @@ describe('data', () => {
   test('show configs', () => {
     for (const f of readdirSync(new URL('../shows/', import.meta.url)).filter((f) => f.endsWith('.json'))) expect(lines(validateRecords({ shows: [read(`shows/${f}`)] }, sv)), f).toEqual([]);
   });
-  test('seed data (shows, episodes.json, entities.json) has only the known problems', () => {
-    expect(lines(validateRecords(seedRecords('reactpodcast'), sv))).toEqual(known.seed);
+  test('seed data (shows, episodes.json, entities.json) is valid', () => {
+    expect(lines(validateRecords(seedRecords('reactpodcast'), sv))).toEqual([]);
   });
-  test('entities.json matches its schema apart from the known person-link problems', () => {
-    const ents = read('data/reactpodcast/entities.json');
+  test('entities.json matches its schema', () => {
     const v = sv.get('entities');
-    v(ents);
-    const slugs = [...new Set((v.errors || []).map((e) => ents.people[Number(e.instancePath.match(/^\/people\/(\d+)\/links\//)?.[1])]?.slug))];
-    expect(slugs.every((s) => s && known.seed.some((l) => l.startsWith(`person ${s}:`))), JSON.stringify(v.errors)).toBe(true);
+    expect(v(read('data/reactpodcast/entities.json')), JSON.stringify(v.errors)).toBe(true);
   });
   test('D1 built from the seed exports records with only the known problems', async () => {
     const exp = await buildExport(query);
     expect(exp.episodes).toHaveLength(123);
-    expect(lines(validateRecords(exp, sv))).toEqual(known.seed.filter((l) => !l.startsWith('entities ')));
-  });
-  test('production D1 sample export has only the known problems', () => {
-    expect(lines(validateRecords(read('test/fixtures/d1/export-sample.json'), sv))).toEqual(known.d1);
+    expect(lines(validateRecords(exp, sv))).toEqual([]);
   });
 });

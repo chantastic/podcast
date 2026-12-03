@@ -1,6 +1,6 @@
 // Legacy URL handling. Returns { location, status } or null.
 // Patterns were collected from the live Simplecast site, its sitemap and the Wayback Machine
-// (see docs/redirects.md for the full table).
+// (docs/redirects.csv has the full table with evidence).
 export function legacyRedirect(show, pathname, episodeNumbers) {
   const r = show.legacyRedirects || {};
   if (r.exact && r.exact[pathname]) return { location: r.exact[pathname], status: 301 };

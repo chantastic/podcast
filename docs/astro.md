@@ -32,7 +32,7 @@ legacy URLs Astro would otherwise match (`/episodes/114/`, `/episodes/123-XHRPTL
 headers: `text/html; charset=utf-8`, `cache-control: public, max-age=300`, and `x-robots-tag: noindex` when the
 environment is not indexable. `Layout.astro` adds `<meta name="robots" content="noindex, nofollow">` on staging.
 Canonical URLs and JSON-LD always use the production origin (https://chantastic.fm). All show values come from
-`shows/<id>.json`; links to `legacyHosts` in show notes are rewritten to that origin (`canonicalizeLinks` in src/urls.js).
+`shows/<id>.json`.
 
 ## Config choices (astro.config.mjs)
 - `session: false` and `imageService: 'passthrough'`: no SESSION KV namespace or Images binding is
@@ -43,11 +43,12 @@ Canonical URLs and JSON-LD always use the production origin (https://chantastic.
 
 ## Tests
 - `test/feed.test.mjs` (node --test): every GUID/pubDate/title/duration, legacy redirect patterns.
-- `test/pages.test.js` (vitest + Astro Container API): every page for staging and production compared with
-  `test/fixtures/pages/*.html`, first rendered by the pre-Astro `src/render.js` from the same data, refreshed for chantastic.fm with
-  `UPDATE_FIXTURES=1`; fallbacks
+- `test/pages.test.js` (vitest + Astro Container API): every page compared with the production golden files in
+  `test/fixtures/pages/*.html` (refresh with `UPDATE_FIXTURES=1`); staging must render the same page with its own origin
+  and a noindex robots meta; fallbacks
   (redirects, 404); middleware headers. `cloudflare:workers` is aliased to a fake D1 (test/support).
-- `test/edge.test.js`: HTML routes go to Astro; the staging feed equals `feeds/reactpodcast.staging.xml` byte for byte.
+- `test/edge.test.js`: HTML routes go to Astro; the production feed equals `feeds/reactpodcast.production.xml` byte for byte
+  (refresh with `UPDATE_FEEDS=1`), and staging is the same feed with its own origin plus `itunes:block`.
 
 ## Differences from the pre-Astro output
 Astro writes `<!DOCTYPE html>` (was `<!doctype html>`) and escapes `'` in text as `&#39;`. Both are the same HTML.

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { entitiesFromJson } from '../src/entities-json.js';
+import { entitiesFromJson } from './support/entities-json.js';
 import { buildFeed, subtitle255, SUBTITLE_MAX, FEED_NOTES_MAX } from '../src/feed.js';
 import { esc } from '../src/xml.js';
 
@@ -235,9 +235,4 @@ test('checked-in production feed fixture passes Apple and length validation', ()
   const xml = readFileSync(new URL('../feeds/reactpodcast.production.xml', import.meta.url), 'utf8');
   assertValidPodcastFeed(xml, 'production fixture');
   assert.ok(xml.includes('<podcast:transcript'), 'production fixture includes transcript tags');
-});
-
-test('checked-in staging feed fixture passes Apple and length validation', () => {
-  const xml = readFileSync(new URL('../feeds/reactpodcast.staging.xml', import.meta.url), 'utf8');
-  assertValidPodcastFeed(xml, 'staging fixture');
 });

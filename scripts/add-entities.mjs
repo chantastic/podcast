@@ -3,12 +3,13 @@
 // Use it after adding an episode (or people) to data/<show>/entities.json (scripts/extract-entities.py):
 //   node scripts/add-entities.mjs reactpodcast            # dry run: writes the SQL and shows what would happen
 //   JOBS_TOKEN=... node scripts/add-entities.mjs reactpodcast --apply
-// --apply: 1. scripts/seed-entities.py <show> (adds missing rows only; D1 edits win) -> wrangler d1 execute --remote
+// --apply: 1. scripts/seed.mjs entitiesSql(<show>) (adds missing rows only; D1 edits win) -> wrangler d1 execute --remote
 //          2. POST /_jobs/person-photos {missing:true}: every person on an episode with no photo gets one from their
 //             linked X (else GitHub) avatar, uploaded to R2 at <show>/people/<slug>.jpg and set on people.image_key
 //          3. records the new photos in data/<show>/person-photos.json so git matches production
 //             (then re-run extract-entities.py and commit; review the new photo: it was picked automatically)
 // Options: --origin (default https://chantastic.fm), --database (default podcast-host), --skip-photos.
+import { entitiesSql } from './seed.mjs';
 import { parseArgs } from 'node:util';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
@@ -22,7 +23,7 @@ const { values: o, positionals: [show] } = parseArgs({ allowPositionals: true, o
 if (!show) { console.error('usage: add-entities.mjs <show> [--apply] [--skip-photos]'); process.exit(2); }
 
 const sqlFile = join(mkdtempSync(join(tmpdir(), 'entities-')), `${show}-entities.sql`);
-writeFileSync(sqlFile, execFileSync('python3', ['scripts/seed-entities.py', show], { encoding: 'utf8' }));
+writeFileSync(sqlFile, entitiesSql(show));
 console.log(`1. seed SQL: ${sqlFile}`);
 if (!o.apply) {
   console.log(`   dry run: would run  npx wrangler d1 execute ${o.database} --remote --file ${sqlFile}`);

@@ -2,13 +2,12 @@
 import HomeView from './HomeView.astro';
 import EpisodesView from './EpisodesView.astro';
 import EpisodeView from './EpisodeView.astro';
-import TranscriptView from './TranscriptView.astro';
 import NotFoundView from './NotFoundView.astro';
 import PeopleView from './PeopleView.astro';
 import PersonView from './PersonView.astro';
 import SponsorsView from './SponsorsView.astro';
 import SponsorView from './SponsorView.astro';
 const { view, ...props } = Astro.props;
-const View = { home: HomeView, episodes: EpisodesView, episode: EpisodeView, transcript: TranscriptView, notFound: NotFoundView, people: PeopleView, person: PersonView, sponsors: SponsorsView, sponsor: SponsorView }[view];
+const View = { home: HomeView, episodes: EpisodesView, episode: EpisodeView, notFound: NotFoundView, people: PeopleView, person: PersonView, sponsors: SponsorsView, sponsor: SponsorView }[view];
 ---
 <View {...props} />

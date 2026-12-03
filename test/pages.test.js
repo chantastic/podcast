@@ -6,7 +6,6 @@ import { matchRoute } from '../src/site.js';
 import HomePage from '../src/pages/index.astro';
 import EpisodesPage from '../src/pages/episodes/index.astro';
 import EpisodePage from '../src/pages/episodes/[slug].astro';
-import TranscriptPage from '../src/pages/episodes/[slug]/transcript.astro';
 import CatchAllPage from '../src/pages/[...path].astro';
 import PeoplePage from '../src/pages/people/index.astro';
 import PersonPage from '../src/pages/people/[slug].astro';
@@ -17,8 +16,8 @@ import { inlineScriptHashes } from '../src/security.js';
 import { createHash } from 'node:crypto';
 import { env } from 'cloudflare:workers'; // in-memory D1 (test/support)
 
-// Golden files in test/fixtures/pages. First rendered by the pre-Astro src/render.js; refreshed for the
-// chantastic.fm move with `UPDATE_FIXTURES=1 npx vitest run test/pages.test.js` (review the git diff).
+// Golden files in test/fixtures/pages (production). Refresh with `UPDATE_FIXTURES=1 npx vitest run test/pages.test.js`
+// and review the git diff. Staging must render the same page with its own origin and a noindex robots meta.
 // Astro writes <!DOCTYPE html> and escapes ' as &#39;; both are the same HTML, so they are normalized.
 const fixture = (name) => new URL(`./fixtures/pages/${name}.html`, import.meta.url);
 const golden = (name, actual) => {
@@ -39,34 +38,37 @@ async function render(Page, envName, path) {
   return container.renderToResponse(Page, { request: new Request(url), locals: { host }, partial: false });
 }
 
-for (const envName of ['staging', 'production']) {
-  describe(`${envName} pages match the pre-Astro output`, () => {
-    test.each([
-      ['home', HomePage, '/'],
-      ['episodes', EpisodesPage, '/episodes'],
-      ['episode-1', EpisodePage, '/episodes/1'],
-      ['episode-112', EpisodePage, '/episodes/112'],
-      ['episode-123', EpisodePage, '/episodes/123'],
-      ['people', PeoplePage, '/people'],
-      ['person-chantastic', PersonPage, '/people/chantastic'],
-      ['person-cassidy-williams', PersonPage, '/people/cassidy-williams'],
-      ['sponsors', SponsorsPage, '/sponsors'],
-      ['sponsor-infinite-red', SponsorPage, '/sponsors/infinite-red'],
-    ])('%s', async (name, Page, path) => {
-      const res = await render(Page, envName, path);
-      expect(res.status).toBe(200);
-      const html = norm(await res.text());
-      expect(html).toBe(golden(`${envName}-${name}`, html));
-    });
+const ROBOTS = '<meta name="robots" content="noindex, nofollow">\n';
+// Staging = production with the staging origin for site/media links (canonical and JSON-LD stay on production)
+// and the noindex robots meta.
+const fromStaging = (html) => html.replaceAll(ORIGINS.staging, ORIGINS.production).replace(ROBOTS, '');
 
-    test('404 page', async () => {
-      const res = await render(CatchAllPage, envName, '/no-such-page');
-      expect(res.status).toBe(404);
-      const html = norm(await res.text());
-      expect(html).toBe(golden(`${envName}-404`, html));
-    });
-  });
+async function checkGolden(name, Page, path, status) {
+  const prod = await render(Page, 'production', path);
+  expect(prod.status).toBe(status);
+  const html = norm(await prod.text());
+  expect(html).toBe(golden(`production-${name}`, html));
+  const staging = norm(await (await render(Page, 'staging', path)).text());
+  expect(staging).toContain(ROBOTS);
+  expect(fromStaging(staging)).toBe(html);
 }
+
+describe('pages match the golden files (production; staging derived)', () => {
+  test.each([
+    ['home', HomePage, '/'],
+    ['episodes', EpisodesPage, '/episodes'],
+    ['episode-1', EpisodePage, '/episodes/1'],
+    ['episode-112', EpisodePage, '/episodes/112'],
+    ['episode-123', EpisodePage, '/episodes/123'],
+    ['people', PeoplePage, '/people'],
+    ['person-chantastic', PersonPage, '/people/chantastic'],
+    ['person-cassidy-williams', PersonPage, '/people/cassidy-williams'],
+    ['sponsors', SponsorsPage, '/sponsors'],
+    ['sponsor-infinite-red', SponsorPage, '/sponsors/infinite-red'],
+  ])('%s', (name, Page, path) => checkGolden(name, Page, path, 200));
+
+  test('404 page', () => checkGolden('404', CatchAllPage, '/no-such-page', 404));
+});
 
 describe('people and sponsors', () => {
   test.each([
@@ -189,7 +191,7 @@ describe('robots: staging stays noindex, chantastic.fm is indexable (unlocked De
 describe('chantastic.fm content', () => {
   test('title, canonical, OG and media use chantastic.fm; legacy show-note links are rewritten', async () => {
     const html = await (await render(EpisodePage, 'production', '/episodes/100')).text();
-    expect(html).toContain('| chantastic.fm</title>');
+    expect(html).toContain('| chantastic.fm (previously React Podcast)</title>');
     expect(html).toContain('<link rel="canonical" href="https://chantastic.fm/episodes/100">');
     expect(html).toContain('<meta property="og:url" content="https://chantastic.fm/episodes/100">');
     expect(html).toContain('src="https://chantastic.fm/media/reactpodcast/audio/');
@@ -237,7 +239,7 @@ describe('D1 transcripts', () => {
       ['/episodes/112/transcript', '/episodes/112#transcript'],
       ['/episodes/1/transcript', '/episodes/1#transcript'],
     ]) {
-      const res = await render(TranscriptPage, 'production', path);
+      const res = await render(CatchAllPage, 'production', path);
       expect([res.status, res.headers.get('location')], path).toEqual([301, location]);
     }
   });
@@ -247,9 +249,9 @@ describe('fallbacks keep the pre-Astro routing', () => {
   const cases = [
     [EpisodePage, '/episodes/123-XHRPTLZZ', 301, '/episodes/123'],
     [EpisodePage, '/episodes/114/', 301, '/episodes/114'],
-    [TranscriptPage, '/episodes/123-XHRPTLZZ/transcript', 301, '/episodes/123#transcript'],
-    [TranscriptPage, '/episodes/1/transcript', 301, '/episodes/1#transcript'],
-    [TranscriptPage, '/episodes/112/transcript', 301, '/episodes/112#transcript'],
+    [CatchAllPage, '/episodes/123-XHRPTLZZ/transcript', 301, '/episodes/123#transcript'],
+    [CatchAllPage, '/episodes/1/transcript', 301, '/episodes/1#transcript'],
+    [CatchAllPage, '/episodes/112/transcript', 301, '/episodes/112#transcript'],
     [EpisodesPage, '/episodes/', 301, '/episodes'],
     [CatchAllPage, '/42', 301, '/episodes/42'],
     [CatchAllPage, '/rss', 301, '/feed.xml'],
@@ -289,7 +291,7 @@ describe('matchRoute mirrors the old Worker regexes', () => {
     expect(matchRoute('/episodes')).toEqual({ page: 'episodes' });
     expect(matchRoute('/episodes/')).toEqual({ page: null });
     expect(matchRoute('/episodes/12')).toEqual({ page: 'episode', slug: '12' });
-    expect(matchRoute('/episodes/12/transcript')).toEqual({ page: 'transcript', slug: '12' });
+    expect(matchRoute('/episodes/12/transcript')).toEqual({ page: null });
     expect(matchRoute('/episodes/12/')).toEqual({ page: null });
   });
 });

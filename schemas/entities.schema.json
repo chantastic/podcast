@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://chantastic.fm/schemas/entities.schema.json",
   "title": "Entities seed (data/<show>/entities.json)",
-  "description": "Output of scripts/extract-entities.py, loaded into D1 by scripts/seed-entities.py.",
+  "description": "Output of scripts/extract-entities.py, loaded into D1 by scripts/seed.mjs.",
   "type": "object",
   "additionalProperties": false,
   "required": [

@@ -13,6 +13,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { seedSql } from './seed.mjs';
 
 const args = process.argv.slice(2);
 const remotePreview = args.includes('--remote-preview');
@@ -44,10 +45,8 @@ try {
     if (drops.length) { const f = join(dir, 'drop.sql'); writeFileSync(f, ['PRAGMA defer_foreign_keys = on;', ...drops].join('\n')); d1(f); }
   }
   for (const f of readdirSync('migrations').filter((f) => f.endsWith('.sql')).sort()) { console.log(`migrate ${f}`); d1(join('migrations', f)); }
-  for (const script of ['seed-entities.py', 'seed-d1.py']) {
-    const file = join(dir, script.replace('.py', '.sql'));
-    writeFileSync(file, execFileSync('python3', [join('scripts', script), show], { maxBuffer: 1 << 28 }));
-    console.log(`seed ${script} ${show}`); d1(file);
-  }
+  const file = join(dir, 'seed.sql');
+  writeFileSync(file, seedSql(show));
+  console.log(`seed ${show}`); d1(file);
 } finally { rmSync(dir, { recursive: true, force: true }); }
 console.log(remotePreview ? 'podcast-host-preview D1 rebuilt from the repo' : 'local D1 ready: npm run dev, then open http://localhost:4321');

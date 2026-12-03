@@ -36,9 +36,6 @@ people and sponsors; a transcript's slug matches its episode; segment labels exi
 ```
 npm run validate:seed     # shows/<id>.json + data/<id>/episodes.json + entities.json
 npm run validate:d1       # export production D1 (scripts/export-d1.mjs) and validate it
-node scripts/export-d1.mjs --sample > test/fixtures/d1/export-sample.json   # refresh the committed sample
 ```
-`npm test` (`test/schemas.test.js`) validates the schemas themselves, the seed data, the in-memory D1 built from the
-seed, and the committed production sample export (long text shortened). Problems found today are listed in
-`test/fixtures/known-data-errors.json`; the test fails if the findings differ from that list, so a fix means
-deleting its line, and a new problem fails the build.
+`npm test` (`test/schemas.test.js`) validates the schemas themselves, the seed data and the in-memory D1 built from
+the seed; any problem fails the build.

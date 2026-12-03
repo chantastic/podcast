@@ -47,8 +47,8 @@ export function notesLinks(html) {
 }
 
 // The episode page's visible links: stored notes, plus credits and sponsor CTAs when the show renders them from entities.
-export function visibleLinks({ episode, people = [], sponsors = [], notesFromEntities = false }) {
-  const html = notesFromEntities ? composeNotes({ notesFromEntities: true }, episode.notesHtml || '', { people, sponsors }) : episode.notesHtml;
+export function visibleLinks({ episode, people = [], sponsors = [] }) {
+  const html = composeNotes(episode.notesHtml || '', { people, sponsors });
   return notesLinks(html);
 }
 
@@ -71,7 +71,7 @@ export function isCommonWord(w) {
   return l.length > 4 && STEMS.some(([re, to]) => re.test(l) && COMMON_WORDS.has(l.replace(re, to)));
 }
 
-export function buildSeeds({ config = {}, episode, people = [], sponsors = [], episodeTerms = [], showTerms = [], notesFromEntities = false }) {
+export function buildSeeds({ config = {}, episode, people = [], sponsors = [], episodeTerms = [], showTerms = [] }) {
   const terms = new Map(); // fold -> { term, sources: [] }
   const conflicts = [], dropped = [], aliases = [];
   const glossary = [...(config.glossary || []), ...showTerms];
@@ -102,7 +102,7 @@ export function buildSeeds({ config = {}, episode, people = [], sponsors = [], e
       if (use) add(alias.alias, 'person', { detail: `${p.slug}:${alias.kind}` });
     }
   }
-  for (const l of visibleLinks({ episode, people, sponsors, notesFromEntities })) {
+  for (const l of visibleLinks({ episode, people, sponsors })) {
     const t = tidy(l.text);
     if (!t || CHROME.has(t.toLowerCase())) continue;
     if (looksLikeDomain(t)) { add(t, 'link'); continue; } // kept only if glossary term / guest's own site (rule in add)

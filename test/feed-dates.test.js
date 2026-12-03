@@ -62,12 +62,12 @@ describe('feed dates come from content, never from the deploy or the clock', () 
   });
   test('feed format lock: a change to the feed bytes from code or config must bump show.feedUpdatedAt', () => {
     // The hash leaves out <lastBuildDate> (it is the date itself). If this fails after a code or config change
-    // altered the feed (UPDATE_FEEDS=1 rewrote feeds/reactpodcast.staging.xml): set feedUpdatedAt in
+    // altered the feed (UPDATE_FEEDS=1 rewrote feeds/reactpodcast.production.xml): set feedUpdatedAt in
     // shows/reactpodcast.json to now (RFC 2822 UTC) and copy it plus the new sha256 into feeds/reactpodcast.format.json.
     // Otherwise clients using If-Modified-Since would keep a stale feed. (A change that comes only from fixture data
     // mirrors a D1 change, which moves updated_at on its own: update sha256 alone and say so in the PR.)
     const lock = JSON.parse(readFileSync(new URL('../feeds/reactpodcast.format.json', import.meta.url), 'utf8'));
-    const sha256 = createHash('sha256').update(readFileSync(new URL('../feeds/reactpodcast.staging.xml', import.meta.url), 'utf8').replace(/<lastBuildDate>[^<]*<\/lastBuildDate>/, '')).digest('hex');
+    const sha256 = createHash('sha256').update(readFileSync(new URL('../feeds/reactpodcast.production.xml', import.meta.url), 'utf8').replace(/<lastBuildDate>[^<]*<\/lastBuildDate>/, '')).digest('hex');
     expect({ sha256, feedUpdatedAt: show.feedUpdatedAt }).toEqual({ sha256: lock.sha256, feedUpdatedAt: lock.feedUpdatedAt });
   });
 });

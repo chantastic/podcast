@@ -1,12 +1,11 @@
 {
   "id": "reactpodcast",
-  "title": "chantastic.fm",
+  "title": "chantastic.fm (previously React Podcast)",
   "description": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
   "summary": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
   "subtitle": "Conversations with people who make things in tech, hosted by chantastic. Previously React Podcast.",
   "author": "Michael Chan",
   "authorPerson": "chantastic",
-  "notesFromEntities": true,
   "owner": {
     "name": "Michael Chan",
     "email": "hi+podcast@chan.dev"
@@ -39,8 +38,7 @@
         "chantastic.fm": "site+media",
         "www.chantastic.fm": "redirect-apex",
         "reactpodcast.com": "redirect-apex",
-        "www.reactpodcast.com": "redirect-apex",
-        "media.reactpodcast.com": "media"
+        "www.reactpodcast.com": "redirect-apex"
       },
       "indexable": true
     },
@@ -53,10 +51,6 @@
       "indexable": false
     }
   },
-  "legacyHosts": [
-    "reactpodcast.com",
-    "www.reactpodcast.com"
-  ],
   "links": {
     "applePodcasts": "https://podcasts.apple.com/us/podcast/react-podcast/id1341969432",
     "overcast": "https://overcast.fm/itunes1341969432",
@@ -97,5 +91,5 @@
     },
     "notes": "Episode patterns (/N, /episodes/N-TOKEN, /episodes/N/) and WordPress-era patterns are handled in src/redirects.js using episode numbers from the database."
   },
-  "feedUpdatedAt": "Wed, 02 Dec 2026 16:01:55 +0000"
+  "feedUpdatedAt": "Wed, 02 Dec 2026 20:57:37 +0000"
 }

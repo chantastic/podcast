@@ -70,7 +70,7 @@ describe('seed terms (lean)', () => {
   test('visible link text only: rendered sponsor CTAs are not seeded as URLs; credit labels are page chrome', () => {
     const s = sample();
     s.sponsors[0].cta = 'Acme runs your stuff.';
-    const r = buildSeeds({ ...s, notesFromEntities: true });
+    const r = buildSeeds(s);
     assert.ok(!r.keyterms.some((t) => /acme\.example/.test(t)), JSON.stringify(r.keyterms));
     assert.ok(r.keyterms.includes('Acme Cloud'));
     assert.ok(!r.keyterms.includes('Website') && !r.keyterms.includes('Twitter'));
@@ -90,7 +90,7 @@ describe('seed terms (lean)', () => {
     assert.equal(buildSeeds(sample()).overLimit, false);
   });
   test('real data: lean seeds for 51, 61, 67', () => {
-    const k = (n) => buildSeeds({ config, ...inputsFromData(entities, episodes, n), notesFromEntities: show.notesFromEntities === true }).keyterms;
+    const k = (n) => buildSeeds({ config, ...inputsFromData(entities, episodes, n) }).keyterms;
     assert.ok(k(57).includes('Emma Wedekind') && k(57).includes('Emma Bostian'));
     assert.ok(!k(61).includes('Rajuyn'));
     assert.ok(k(61).includes('Phani Raju') && !k(61).includes('phanatic.github.io'));
